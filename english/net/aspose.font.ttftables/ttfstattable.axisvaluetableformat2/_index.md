@@ -3,7 +3,7 @@ title: Class TtfStatTable.AxisValueTableFormat2
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.TtfTables.TtfStatTableAxisValueTableFormat2 class. Represents Axis value table format 2
 type: docs
-weight: 1360
+weight: 1400
 url: /net/aspose.font.ttftables/ttfstattable.axisvaluetableformat2/
 ---
 ## TtfStatTable.AxisValueTableFormat2 class

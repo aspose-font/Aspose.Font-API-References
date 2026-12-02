@@ -3,7 +3,7 @@ title: Class FontMergeException
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Exceptions.FontMergeException class. Represents Font merge exception. The exception may be thrown in case of errors while merging fonts
 type: docs
-weight: 210
+weight: 250
 url: /net/aspose.font.exceptions/fontmergeexception/
 ---
 ## FontMergeException class

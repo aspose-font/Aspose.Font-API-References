@@ -40,7 +40,8 @@ public class CffFont : Font
 
 | Name | Description |
 | --- | --- |
-| override [Convert](../../aspose.font.cff/cfffont/convert/)(FontType) | Converts the Font into another format. |
+| override [Convert](../../aspose.font.cff/cfffont/convert/#convert_1)(FontType) | Converts the Font into another format. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Converts the font into another format using the specified conversion options. |
 | override [GetAllGlyphIds](../../aspose.font.cff/cfffont/getallglyphids/)() | Returns array of all glyph ids, available in the Font. Glyph id is a unique number for a glyph, which is font type dependent. CFF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | override [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid)(GlyphId) | Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. CFF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | [GetGlyphById](../../aspose.font.cff/cfffont/getglyphbyid/#getglyphbyid_1)(string) | Returns glyph by glyph name. |
