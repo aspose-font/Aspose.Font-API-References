@@ -2,6 +2,8 @@
 title: Aspose.Font Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: font
 url: /
 keywords: "Font, Aspose.Font Features, documentation"
 description: "Aspose.Font APIs for the .NET, Java and C++ developers, building cool fonts processing applicaitons."
