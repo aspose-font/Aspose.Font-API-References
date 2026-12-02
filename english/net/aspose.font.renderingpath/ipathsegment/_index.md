@@ -3,7 +3,7 @@ title: Interface IPathSegment
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.RenderingPath.IPathSegment interface. Represents interface of any path segment
 type: docs
-weight: 660
+weight: 700
 url: /net/aspose.font.renderingpath/ipathsegment/
 ---
 ## IPathSegment interface

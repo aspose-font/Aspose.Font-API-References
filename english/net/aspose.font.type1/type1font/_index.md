@@ -3,7 +3,7 @@ title: Class Type1Font
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Type1.Type1Font class. Represents Type1 Font
 type: docs
-weight: 1460
+weight: 1500
 url: /net/aspose.font.type1/type1font/
 ---
 ## Type1Font class
@@ -37,7 +37,8 @@ public class Type1Font : Font
 
 | Name | Description |
 | --- | --- |
-| override [Convert](../../aspose.font.type1/type1font/convert/)(FontType) | Converts the Font into another format. |
+| override [Convert](../../aspose.font.type1/type1font/convert/#convert_1)(FontType) | Converts the Font into another format. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Converts the font into another format using the specified conversion options. |
 | override [GetAllGlyphIds](../../aspose.font.type1/type1font/getallglyphids/)() | Returns array of all glyph ids, available in the Font. Glyph id is a unique number for a glyph, which is font type dependent. Type1 Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | override [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid/#getglyphbyid)(GlyphId) | Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. Type1 Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | virtual [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid/#getglyphbyid_1)(string) | Returns glyph by glyph id. |

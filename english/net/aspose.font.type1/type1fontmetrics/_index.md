@@ -3,7 +3,7 @@ title: Class Type1FontMetrics
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Type1.Type1FontMetrics class. Represents Type1 Font metrics
 type: docs
-weight: 1470
+weight: 1510
 url: /net/aspose.font.type1/type1fontmetrics/
 ---
 ## Type1FontMetrics class
@@ -50,7 +50,7 @@ public class Type1FontMetrics : FontMetrics
 | virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | Returns descender for specific Font size. |
 | virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | Returns line gap for specific Font size. |
 | override [MeasureString](../../aspose.font.type1/type1fontmetrics/measurestring/)(string, double) | Measures string and returns string width. |
-| override [SetGlyphWidth](../../aspose.font.type1/type1fontmetrics/setglyphwidth/)(GlyphId, double) | Sets glyph width. |
+| override [SetGlyphWidth](../../aspose.font.type1/type1fontmetrics/setglyphwidth/)(GlyphId, double) | Sets glyph width. Not currently supported. |
 
 ### See Also
 

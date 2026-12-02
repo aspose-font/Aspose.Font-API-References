@@ -6,7 +6,7 @@ type: docs
 weight: 160
 url: /net/aspose.font/font/convert/
 ---
-## Font.Convert method
+## Convert(FontType) {#convert_1}
 
 Converts the Font into another format.
 
@@ -24,11 +24,43 @@ Font converted into new format.
 
 ## Remarks
 
-Note: TTF Font type is now supported only.
+Note: TTF and CFF font types are now supported only.
 
 ### See Also
 
 * enum [FontType](../../fonttype/)
+* class [Font](../)
+* namespace [Aspose.Font](../../../aspose.font/)
+* assembly [Aspose.Font](../../../)
+
+---
+
+## Convert(FontType, ConversionOptions) {#convert}
+
+Converts the font into another format using the specified conversion options.
+
+```csharp
+public virtual FontConversionResult Convert(FontType fontType, ConversionOptions options)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontType | FontType | Font format type to convert into. |
+| options | ConversionOptions | Options that control the conversion process. |
+
+### Return Value
+
+A conversion result containing the converted font and additional conversion-specific information, if available.
+
+## Remarks
+
+Note: TTF and CFF font types are now supported only.
+
+### See Also
+
+* class [FontConversionResult](../../../aspose.font.conversion/fontconversionresult/)
+* enum [FontType](../../fonttype/)
+* class [ConversionOptions](../../../aspose.font.conversion/conversionoptions/)
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)
 * assembly [Aspose.Font](../../../)
