@@ -2,6 +2,9 @@
 title: Aspose.Font عائلة المنتج
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: font
+family_translated: [net, cpp, java, javascript-cpp, nodejs-cpp]
 url: /ar/
 keywords: "Font, Aspose.Font Features, documentation"
 description: "Aspose.Font APIs لمطوري .NET و Java و C ++ ، لبناء تطبيقات معالجة الخطوط الرائعة."

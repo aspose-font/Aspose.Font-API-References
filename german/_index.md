@@ -2,6 +2,10 @@
 title: Aspose.Font-Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 type: docs
+layout: family
+family: font
+family_translated: [net, cpp, java, javascript-cpp, nodejs-cpp]
+family_english: ["net/aspose.font.cffdataproviders", "net/aspose.font.cffdataproviders/topdictdataprovider"]
 url: /de/
 keywords: "Font, Aspose.Font Features, documentation"
 description: "Aspose.Font-APIs für .NET-, Java- und C++-Entwickler, die coole Anwendungen zur Verarbeitung von Schriftarten erstellen."

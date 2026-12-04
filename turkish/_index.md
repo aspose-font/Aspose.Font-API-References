@@ -2,6 +2,10 @@
 title: Aspose.Font Ürün Ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: font
+family_translated: [net, cpp]
+family_english: ["net/aspose.font.cffdataproviders", "net/aspose.font.cffdataproviders/topdictdataprovider"]
 url: /tr/
 keywords: "Font, Aspose.Font Features, documentation"
 description: ".NET, Java ve C++ geliştiricileri için Aspose.Font API'leri, harika yazı tipleri işleme uygulamaları oluşturuyor."
