@@ -1,10 +1,10 @@
 ---
-title: "مساحة الاسم Aspose::Font::Ttf"
+title: "نطاق الاسم Aspose::Font::Ttf"
 linktitle: "Aspose::Font::Ttf"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الاسم Aspose::Font::Ttf في C++."
+description: "كيفية استخدام نطاق الاسم Aspose::Font::Ttf في C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /ar/cpp/aspose.font.ttf/
 ---
 
@@ -20,4 +20,4 @@ url: /ar/cpp/aspose.font.ttf/
 | [TtfEncoding](./ttfencoding/) | يمثل ترميز TTF [Font](../aspose.font/font/). |
 | [TtfEncodingParameters](./ttfencodingparameters/) | يمثل معلمات ترميز TTF. |
 | [TtfFont](./ttffont/) | يمثل TrueType [Font](../aspose.font/font/) (TTF). |
-| [TtfFontMetrics](./ttffontmetrics/) | يمثل مقاييس TTF [Font](../aspose.font/font/). |
+| [TtfFontMetrics](./ttffontmetrics/) | يمثل مقاييس TTF [Font](../aspose.font/font/) |

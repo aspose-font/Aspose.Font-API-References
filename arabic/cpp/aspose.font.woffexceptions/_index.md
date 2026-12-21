@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::WoffExceptions"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام مساحة الأسماء Aspose::Font::WoffExceptions في C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /ar/cpp/aspose.font.woffexceptions/
 ---
 

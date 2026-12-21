@@ -1,10 +1,10 @@
 ---
-title: "مساحة الأسماء Aspose::Font::TtfCMapFormats"
+title: "نطاق Aspose::Font::TtfCMapFormats"
 linktitle: "Aspose::Font::TtfCMapFormats"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام مساحة الأسماء Aspose::Font::TtfCMapFormats في C++."
+description: "كيفية استخدام نطاق Aspose::Font::TtfCMapFormats في C++."
 type: docs
-weight: 1800
+weight: 2000
 url: /ar/cpp/aspose.font.ttfcmapformats/
 ---
 
@@ -21,4 +21,4 @@ url: /ar/cpp/aspose.font.ttfcmapformats/
 | [TtfCMapFormat4Table](./ttfcmapformat4table/) | يمثل جدول فرعي Format4 CMap لملف TTF [Font](../aspose.font/font/). |
 | [TtfCMapFormat6Table](./ttfcmapformat6table/) | يمثل جدول فرعي Format6 CMap لملف TTF [Font](../aspose.font/font/). |
 | [TtfCMapFormat8Table](./ttfcmapformat8table/) | يمثل جدول فرعي Format8 CMap لملف TTF [Font](../aspose.font/font/). |
-| [TtfCMapFormatBaseTable](./ttfcmapformatbasetable/) | يمثل الفئة الأساسية للجدول الفرعي CMap. |
+| [TtfCMapFormatBaseTable](./ttfcmapformatbasetable/) | يمثل الفئة الأساسية لجدول فرعي CMap. |

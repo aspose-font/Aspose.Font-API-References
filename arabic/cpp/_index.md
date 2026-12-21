@@ -9,20 +9,22 @@ description: "Aspose.Font هي مكتبة فئات يمكن للمطورين ا�
 is_root: true
 ---
 
-## مساحات الأسماء
+## نطاقات الأسماء
 
-| مساحة الاسم | الوصف |
+| نطاق الاسم | الوصف |
 | --- | --- |
 | [Aspose::Font](./aspose.font/) |  |
 | [Aspose::Font::Cff](./aspose.font.cff/) |  |
 | [Aspose::Font::CffDataProviders](./aspose.font.cffdataproviders/) |  |
 | [Aspose::Font::CffExceptions](./aspose.font.cffexceptions/) |  |
 | [Aspose::Font::Common_FontMerger](./aspose.font.common_fontmerger/) |  |
+| [Aspose::Font::Conversion](./aspose.font.conversion/) |  |
 | [Aspose::Font::Exceptions](./aspose.font.exceptions/) |  |
 | [Aspose::Font::Factories](./aspose.font.factories/) |  |
 | [Aspose::Font::Glyphs](./aspose.font.glyphs/) |  |
 | [Aspose::Font::Interfaces](./aspose.font.interfaces/) |  |
 | [Aspose::Font::Licensing](./aspose.font.licensing/) |  |
+| [Aspose::Font::Otl::AdvancedTypographicTables](./aspose.font.otl.advancedtypographictables/) |  |
 | [Aspose::Font::Renderers](./aspose.font.renderers/) |  |
 | [Aspose::Font::Rendering](./aspose.font.rendering/) |  |
 | [Aspose::Font::RenderingPath](./aspose.font.renderingpath/) |  |
@@ -38,6 +40,8 @@ is_root: true
 | [Aspose::Font::Utils](./aspose.font.utils/) |  |
 | [Aspose::Font::WoffExceptions](./aspose.font.woffexceptions/) |  |
 | [System](./system/) |  |
+| [System::Buffers](./system.buffers/) |  |
+| [System::Buffers::Text](./system.buffers.text/) |  |
 | [System::Collections](./system.collections/) |  |
 | [System::Collections::Concurrent](./system.collections.concurrent/) |  |
 | [System::Collections::Generic](./system.collections.generic/) |  |
@@ -65,6 +69,7 @@ is_root: true
 | [System::Net::NetworkInformation](./system.net.networkinformation/) |  |
 | [System::Net::Security](./system.net.security/) |  |
 | [System::Net::Sockets](./system.net.sockets/) |  |
+| [System::Numerics](./system.numerics/) |  |
 | [System::Reflection](./system.reflection/) |  |
 | [System::Resources](./system.resources/) |  |
 | [System::Runtime::CompilerServices](./system.runtime.compilerservices/) |  |
@@ -80,7 +85,14 @@ is_root: true
 | [System::Security::Policy](./system.security.policy/) |  |
 | [System::TestPredicates::TypeTraits](./system.testpredicates.typetraits/) |  |
 | [System::Text](./system.text/) |  |
+| [System::Text::Encodings::Web](./system.text.encodings.web/) |  |
+| [System::Text::Json](./system.text.json/) |  |
+| [System::Text::Json::Nodes](./system.text.json.nodes/) |  |
+| [System::Text::Json::Serialization](./system.text.json.serialization/) |  |
+| [System::Text::Json::Serialization::Converters](./system.text.json.serialization.converters/) |  |
+| [System::Text::Json::Serialization::Metadata](./system.text.json.serialization.metadata/) |  |
 | [System::Text::RegularExpressions](./system.text.regularexpressions/) |  |
+| [System::Text::Unicode](./system.text.unicode/) |  |
 | [System::Threading](./system.threading/) |  |
 | [System::Threading::Tasks](./system.threading.tasks/) |  |
 | [System::Timers](./system.timers/) |  |
