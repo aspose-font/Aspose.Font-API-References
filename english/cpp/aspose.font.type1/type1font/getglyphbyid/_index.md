@@ -7,19 +7,19 @@ type: docs
 weight: 1500
 url: /cpp/aspose.font.type1/type1font/getglyphbyid/
 ---
-## Type1Font::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1Font::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
 Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. [Type1](../../)[Font](../../../aspose.font/font/) glyph id can be instance of ([GlyphStringId](../)) class or ([GlyphUInt32Id](../)) class.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Glyph id. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph id. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glyph.
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(System::String) method
+## Type1Font::GetGlyphById(const System::String\&) method
 
 
 Returns glyph by glyph id.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::String id)
+virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::String &id)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::String | Glyph id. |
+| id | const System::String\& | Glyph id. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glyph.
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(uint32_t) method
+## Type1Font::GetGlyphById(const uint32_t\&) method
 
 
 Returns glyph by glyph id.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | uint32_t | Glyph id. |
+| id | const uint32_t\& | Glyph id. |
 
 ### ReturnValue
 

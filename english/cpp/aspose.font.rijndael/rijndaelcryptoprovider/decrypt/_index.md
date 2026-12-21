@@ -13,13 +13,13 @@ url: /cpp/aspose.font.rijndael/rijndaelcryptoprovider/decrypt/
 Decrypts a stream.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Decrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| input | System::SharedPtr\<System::IO::Stream\> | The input stream to decrypt. |
+| input | const System::SharedPtr\<System::IO::Stream\>\& | The input stream to decrypt. |
 
 ### ReturnValue
 

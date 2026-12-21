@@ -20,7 +20,7 @@ class IFontDefinitionParser : public System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [Parse](./parse/)(System::SharedPtr\<Sources::StreamSource\>) | Parses font file. |
+| virtual [Parse](./parse/)(const System::SharedPtr\<Sources::StreamSource\>\&) | Parses font file. |
 ## See Also
 
 * Class [Object](../../system/object/)

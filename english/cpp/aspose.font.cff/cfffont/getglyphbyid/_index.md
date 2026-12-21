@@ -7,19 +7,19 @@ type: docs
 weight: 1800
 url: /cpp/aspose.font.cff/cfffont/getglyphbyid/
 ---
-## CffFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## CffFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
 Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. CFF [Font](../../../aspose.font/font/) glyph id can be instance of ([GlyphStringId](../)) class or ([GlyphUInt32Id](../)) class.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Glyph id. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph id. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glyph.
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(System::String) method
+## CffFont::GetGlyphById(const System::String\&) method
 
 
 Returns glyph by glyph name.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphName | System::String | Glyph name. |
+| glyphName | const System::String\& | Glyph name. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glyph.
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)
 * Library [Aspose.Font for C++](../../../)
-## CffFont::GetGlyphById(uint32_t) method
+## CffFont::GetGlyphById(const uint32_t\&) method
 
 
 Returns glyph by glyph id.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Cff::CffFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | uint32_t | Glyph id. |
+| id | const uint32_t\& | Glyph id. |
 
 ### ReturnValue
 

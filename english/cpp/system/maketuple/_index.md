@@ -4,7 +4,7 @@ linktitle: MakeTuple
 second_title: Aspose.Font for C++
 description: 'System::MakeTuple method. Creates tuple on stack in C++.'
 type: docs
-weight: 25100
+weight: 26900
 url: /cpp/system/maketuple/
 ---
 ## System::MakeTuple method

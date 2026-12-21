@@ -20,7 +20,7 @@ class IMorseDecoder : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code. |
+| virtual [Decode](./decode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code. |
 ## See Also
 
 * Class [Object](../../system/object/)

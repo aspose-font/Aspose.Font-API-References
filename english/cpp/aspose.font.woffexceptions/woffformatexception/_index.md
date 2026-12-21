@@ -13,7 +13,7 @@ url: /cpp/aspose.font.woffexceptions/woffformatexception/
 
 
 ```cpp
-using Aspose::Font::WoffExceptions::WoffFormatException =  System::ExceptionWrapper<Details_WoffFormatException>
+using Aspose::Font::WoffExceptions::WoffFormatException = System::ExceptionWrapper<Details_WoffFormatException>
 ```
 
 ## See Also

@@ -4,7 +4,7 @@ linktitle: MakeSharedPtr
 second_title: Aspose.Font for C++
 description: 'System::MakeSharedPtr method. Converts raw pointer to smart pointer. Overload for const pointers. Useful e. g. when using ''this'' variable in C# methods translated as const in C++.'
 type: docs
-weight: 24900
+weight: 26700
 url: /cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method

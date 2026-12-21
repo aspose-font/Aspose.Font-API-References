@@ -32,8 +32,8 @@ class TtfPostTable : public Aspose::Font::TtfTables::TtfTableBase
 | static [get_Tag](./get_tag/)() | Gets table tag. |
 | [get_UnderlinePosition](./get_underlineposition/)() | Gets FWord underlinePosition value. |
 | [get_UnderlineThickness](./get_underlinethickness/)() | Gets FWord underlineThickness value. |
-| [GetAllGlyphIndexesForGlyphName](./getallglyphindexesforglyphname/)(System::String) | Gets array of glyphs indexes by glyph name. |
-| [GetGlyphIndex](./getglyphindex/)(System::String) | Gets glyph index by glyph name. |
+| [GetAllGlyphIndexesForGlyphName](./getallglyphindexesforglyphname/)(const System::String\&) | Gets array of glyphs indexes by glyph name. |
+| [GetGlyphIndex](./getglyphindex/)(const System::String\&) | Gets glyph index by glyph name. |
 | [GetGlyphName](./getglyphname/)(uint32_t) | Gets glyph name by glyph index. |
 ## See Also
 

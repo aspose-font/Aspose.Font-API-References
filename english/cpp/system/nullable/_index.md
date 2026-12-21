@@ -4,7 +4,7 @@ linktitle: Nullable
 second_title: Aspose.Font for C++
 description: 'System::Nullable class. Forward declaration in C++.'
 type: docs
-weight: 4600
+weight: 5200
 url: /cpp/system/nullable/
 ---
 ## Nullable class

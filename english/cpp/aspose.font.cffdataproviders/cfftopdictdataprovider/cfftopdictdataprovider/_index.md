@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/cfftopdictdataprovider/cfftopdictdataprov
 
 
 ```cpp
-Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(System::SharedPtr<Cff::Internals::CffCidChildFont> font)
+Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(const System::SharedPtr<Cff::Internals::CffCidChildFont> &font)
 ```
 
 ## See Also

@@ -13,7 +13,7 @@ url: /cpp/aspose.font/ifontdefinitionparser/parse/
 Parses font file.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## See Also

@@ -20,8 +20,8 @@ class IFontMorseDecoder : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code into glyphs of the specified font. |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code and draws result in PNG-format. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code into glyphs of the specified font. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Deciphers Morse code and draws result in PNG-format. |
 ## See Also
 
 * Class [Object](../../system/object/)

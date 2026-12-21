@@ -4,7 +4,7 @@ linktitle: System::ComponentModel
 second_title: Aspose.Font for C++
 description: 'How to use System::ComponentModel namespace in C++.'
 type: docs
-weight: 3100
+weight: 3500
 url: /cpp/system.componentmodel/
 ---
 

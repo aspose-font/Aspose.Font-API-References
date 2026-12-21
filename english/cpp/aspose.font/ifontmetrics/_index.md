@@ -32,19 +32,19 @@ class IFontMetrics : public virtual System::Object
 | virtual [get_UnitsPerEM](./get_unitsperem/)() | Gets units per em. |
 | virtual [GetAscender](./getascender/)(double) | Returns ascender for specific [Font](../font/) size. |
 | virtual [GetDescender](./getdescender/)(double) | Returns descender for specific [Font](../font/) size. |
-| virtual [GetGlyphBBox](./getglyphbbox/)(System::SharedPtr\<Glyphs::GlyphId\>) | Returns glyph BBox. |
-| virtual [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) | Returns glyph width. |
-| virtual [GetKerningValue](./getkerningvalue/)(System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::GlyphId\>) | Returns kerning value for the glyph pair. |
+| virtual [GetGlyphBBox](./getglyphbbox/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | Returns glyph BBox. |
+| virtual [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | Returns glyph width. |
+| virtual [GetKerningValue](./getkerningvalue/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) | Returns kerning value for the glyph pair. |
 | virtual [GetTypoAscender](./gettypoascender/)(double) | Returns typographic ascender for specific [Font](../font/) size. |
 | virtual [GetTypoDescender](./gettypodescender/)(double) | Returns typographic descender for specific [Font](../font/) size. |
 | virtual [GetTypoLineGap](./gettypolinegap/)(double) | Returns line gap for specific [Font](../font/) size. |
-| virtual [MeasureString](./measurestring/)(System::String, double) | Measures string and returns string width. |
+| virtual [MeasureString](./measurestring/)(const System::String\&, double) | Measures string and returns string width. |
 | virtual [set_Ascender](./set_ascender/)(double) | Gets ascender value of the [Font](../font/) in font units. |
 | virtual [set_Descender](./set_descender/)(double) | Gets descender value of the [Font](../font/) in font units. |
 | virtual [set_TypoAscender](./set_typoascender/)(double) | Gets typographic ascender value of the [Font](../font/) in font units. |
 | virtual [set_TypoDescender](./set_typodescender/)(double) | Gets typographic descender value of the [Font](../font/) in [Font](../font/) units. |
 | virtual [set_UnitsPerEM](./set_unitsperem/)(uint32_t) | Gets units per em. |
-| virtual [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) | Sets glyph width. |
+| virtual [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) | Sets glyph width. |
 ## See Also
 
 * Class [Object](../../system/object/)

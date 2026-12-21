@@ -20,7 +20,7 @@ class FontSpecificEncodings : public System::Object
 
 | Method | Description |
 | --- | --- |
-| [RegisterEncoding](./registerencoding/)(System::String, System::ArrayPtr\<System::String\>) | Register encoding for consumer-aware Fonts. |
+| [RegisterEncoding](./registerencoding/)(const System::String\&, const System::ArrayPtr\<System::String\>\&) | Register encoding for consumer-aware Fonts. |
 ## See Also
 
 * Class [Object](../../system/object/)

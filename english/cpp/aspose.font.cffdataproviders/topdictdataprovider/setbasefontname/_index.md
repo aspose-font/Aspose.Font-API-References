@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 Sets string value for the BaseFontName field and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | Value for BaseFontName field |
+| value | const System::String\& | Value for BaseFontName field |
 
 ### ReturnValue
 

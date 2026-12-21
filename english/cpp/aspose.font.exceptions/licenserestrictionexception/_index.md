@@ -13,7 +13,7 @@ url: /cpp/aspose.font.exceptions/licenserestrictionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::LicenseRestrictionException =  System::ExceptionWrapper<Details_LicenseRestrictionException>
+using Aspose::Font::Exceptions::LicenseRestrictionException = System::ExceptionWrapper<Details_LicenseRestrictionException>
 ```
 
 ## See Also

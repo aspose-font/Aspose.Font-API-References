@@ -4,7 +4,7 @@ linktitle: get_AsyncState
 second_title: Aspose.Font for C++
 description: 'System::Threading::Tasks::Task::get_AsyncState method. Gets the user-defined state object associated with the task in C++.'
 type: docs
-weight: 1100
+weight: 1200
 url: /cpp/system.threading.tasks/task/get_asyncstate/
 ---
 ## Task::get_AsyncState method
@@ -24,7 +24,6 @@ const SharedPtr<Object> & System::Threading::Tasks::Task::get_AsyncState() const
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

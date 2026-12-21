@@ -23,7 +23,7 @@ class IPathSegment : public System::ICloneable
 | virtual [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) |  |
 | virtual [Copy](./copy/)() | Creates copy of the segment object. |
 | virtual [Shift](./shift/)(double, double) | Performs shift by x and y coordinates. |
-| virtual [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) | Transforms coordinates with the transformation matrix. |
+| virtual [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) | Transforms coordinates with the transformation matrix. |
 ## See Also
 
 * Class [ICloneable](../../system/icloneable/)

@@ -20,10 +20,10 @@ class IUnicodeList : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [CodesCount](./codescount/)(System::String) |  |
+| virtual [CodesCount](./codescount/)(const System::String\&) |  |
 | virtual [NamesCount](./namescount/)(uint32_t) |  |
-| virtual [NameToUnicode](./nametounicode/)(System::String, int32_t) |  |
-| virtual [NameToUnicode](./nametounicode/)(System::String) |  |
+| virtual [NameToUnicode](./nametounicode/)(const System::String\&, int32_t) |  |
+| virtual [NameToUnicode](./nametounicode/)(const System::String\&) |  |
 | virtual [UnicodeToName](./unicodetoname/)(uint32_t, int32_t) |  |
 | virtual [UnicodeToName](./unicodetoname/)(uint32_t) |  |
 ## See Also

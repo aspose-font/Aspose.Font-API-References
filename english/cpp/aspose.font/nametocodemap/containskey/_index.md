@@ -13,13 +13,13 @@ url: /cpp/aspose.font/nametocodemap/containskey/
 Returns true in case the key is already in the map.
 
 ```cpp
-bool Aspose::Font::NameToCodeMap::ContainsKey(System::String name)
+bool Aspose::Font::NameToCodeMap::ContainsKey(const System::String &name)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | Glyph name. |
+| name | const System::String\& | Glyph name. |
 
 ### ReturnValue
 

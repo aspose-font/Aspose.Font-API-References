@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
 Gets/sets Notice.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(const System::String &value)
 ```
 
 ## See Also

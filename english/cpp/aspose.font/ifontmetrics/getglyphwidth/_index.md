@@ -13,13 +13,13 @@ url: /cpp/aspose.font/ifontmetrics/getglyphwidth/
 Returns glyph width.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph identifier. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph identifier. |
 
 ### ReturnValue
 

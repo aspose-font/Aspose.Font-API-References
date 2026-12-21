@@ -7,20 +7,20 @@ type: docs
 weight: 100
 url: /cpp/aspose.font.renderers/glyphrendererbase/renderglyph/
 ---
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
 Renders glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | The [Font](../../../aspose.font/font/) that contains the glyph. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
+| font | const System::SharedPtr\<IFont\>\& | The [Font](../../../aspose.font/font/) that contains the glyph. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
 
 ## See Also
 
@@ -30,22 +30,22 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Renders glyph, an objective of this overloaded version - to be used with cache for glyphs.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | The font that contains the glyph. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
-| glyph | System::SharedPtr\<Glyphs::Glyph\> | Glyph to render. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrix that is applied to glyph coordinates. |
+| font | const System::SharedPtr\<IFont\>\& | The font that contains the glyph. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
+| glyph | const System::SharedPtr\<Glyphs::Glyph\>\& | Glyph to render. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrix that is applied to glyph coordinates. |
 
 ## See Also
 
@@ -57,21 +57,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Renders glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | The [Font](../../../aspose.font/font/) that contains the glyph. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrix that is applied to glyph coordinates. |
+| font | const System::SharedPtr\<IFont\>\& | The [Font](../../../aspose.font/font/) that contains the glyph. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrix that is applied to glyph coordinates. |
 
 ## See Also
 
@@ -82,19 +82,19 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t) method
 
 
 Renders glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | The [Font](../../../aspose.font/font/) that contains the glyph. |
+| font | const System::SharedPtr\<IFont\>\& | The [Font](../../../aspose.font/font/) that contains the glyph. |
 | glyphIndex | uint32_t | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
 
 ## See Also
@@ -104,21 +104,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Renders glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | The [Font](../../../aspose.font/font/) that contains the glyph. |
+| font | const System::SharedPtr\<IFont\>\& | The [Font](../../../aspose.font/font/) that contains the glyph. |
 | glyphIndex | uint32_t | Physical glyph index inside [Font](../../../aspose.font/font/). Note that this is not a unicode. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrix that is applied to glyph coordinates. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrix that is applied to glyph coordinates. |
 
 ## See Also
 

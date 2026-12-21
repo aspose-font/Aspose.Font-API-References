@@ -21,10 +21,10 @@ class FileSystemStreamSource : public Aspose::Font::Sources::StreamSource
 | Method | Description |
 | --- | --- |
 | [Clone](./clone/)() override | Clones the [FileSystemStreamSource](./) object. |
-| [FileSystemStreamSource](./filesystemstreamsource/)(System::String) | Initializes new [FileSystemStreamSource](./) object. |
+| [FileSystemStreamSource](./filesystemstreamsource/)(const System::String\&) | Initializes new [FileSystemStreamSource](./) object. |
 | [get_FileName](./get_filename/)() const | Gets file name. |
 | [GetFontStream](./getfontstream/)() override | Returns font file stream. Don't forget to close the stream after use. |
-| [set_FileName](./set_filename/)(System::String) | Sets file name. |
+| [set_FileName](./set_filename/)(const System::String\&) | Sets file name. |
 ## See Also
 
 * Class [StreamSource](../streamsource/)

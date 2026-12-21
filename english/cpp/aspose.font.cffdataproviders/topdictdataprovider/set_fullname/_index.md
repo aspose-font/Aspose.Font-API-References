@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
 Gets/sets FullName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(const System::String &value)
 ```
 
 ## See Also

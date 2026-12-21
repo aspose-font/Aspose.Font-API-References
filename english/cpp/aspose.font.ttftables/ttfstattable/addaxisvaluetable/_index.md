@@ -13,13 +13,13 @@ url: /cpp/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
 Adds an Axis Value Table structure to the table.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(System::SharedPtr<TtfStatTable::AxisValueTableBase> axisValueTable)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(const System::SharedPtr<TtfStatTable::AxisValueTableBase> &axisValueTable)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| axisValueTable | System::SharedPtr\<TtfStatTable::AxisValueTableBase\> | Axis value table structure |
+| axisValueTable | const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\& | Axis value table structure |
 
 ## See Also
 

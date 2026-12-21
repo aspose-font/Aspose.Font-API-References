@@ -13,7 +13,7 @@ url: /cpp/aspose.font.glyphs/glyphideventargs/glyphideventargs/
 
 
 ```cpp
-Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(System::SharedPtr<Aspose::Font::Glyphs::GlyphId> glyphId)
+Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(const System::SharedPtr<Aspose::Font::Glyphs::GlyphId> &glyphId)
 ```
 
 ## See Also

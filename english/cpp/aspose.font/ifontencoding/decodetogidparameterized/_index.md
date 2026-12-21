@@ -13,13 +13,13 @@ url: /cpp/aspose.font/ifontencoding/decodetogidparameterized/
 Parameterized decode method.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implementation of [IEncodingParameters](../../iencodingparameters/) interface. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Implementation of [IEncodingParameters](../../iencodingparameters/) interface. |
 | charCode | uint32_t | Character code to get glyph identifier for. |
 
 ### ReturnValue

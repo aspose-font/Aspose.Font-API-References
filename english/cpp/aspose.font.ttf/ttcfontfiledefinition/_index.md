@@ -21,7 +21,7 @@ class TtcFontFileDefinition : public Aspose::Font::Sources::FontFileDefinition
 | Method | Description |
 | --- | --- |
 | [get_FontIndex](./get_fontindex/)() const | Gets [Font](../../aspose.font/font/) index inside TTC [Font](../../aspose.font/font/). |
-| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) | Creates a file definition using file content only. |
+| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) | Creates a file definition using file content only. |
 ## See Also
 
 * Class [FontFileDefinition](../../aspose.font.sources/fontfiledefinition/)

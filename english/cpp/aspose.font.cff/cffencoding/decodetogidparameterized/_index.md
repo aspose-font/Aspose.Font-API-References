@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cff/cffencoding/decodetogidparameterized/
 Parameterized decode method. Not supported for CFF [Font](../../../aspose.font/font/) type.
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implementation of [IEncodingParameters](../../../aspose.font/iencodingparameters/)interface. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Implementation of [IEncodingParameters](../../../aspose.font/iencodingparameters/)interface. |
 | charCode | uint32_t | Character code to get glyph identifier for. |
 
 ### ReturnValue

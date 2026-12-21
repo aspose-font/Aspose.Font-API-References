@@ -10,7 +10,7 @@ url: /cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
 ## TtfLtshTable::get_NumGlyphs method
 
 
-Number of glyphs (from “numGlyphs” in 'maxp' table)
+Number of glyphs (from “numGlyphs” in 'maxp' table).
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs()

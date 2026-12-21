@@ -13,13 +13,13 @@ url: /cpp/aspose.font.renderingpath/ipathsegment/transform/
 Transforms coordinates with the transformation matrix.
 
 ```cpp
-virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(System::SharedPtr<TransformationMatrix> matrix)=0
+virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(const System::SharedPtr<TransformationMatrix> &matrix)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| matrix | System::SharedPtr\<TransformationMatrix\> | Transformation matrix. |
+| matrix | const System::SharedPtr\<TransformationMatrix\>\& | Transformation matrix. |
 
 ## See Also
 

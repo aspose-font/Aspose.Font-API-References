@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_basefontname/
 Gets/sets BaseFontName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName(const System::String &value)
 ```
 
 ## See Also

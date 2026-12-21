@@ -4,7 +4,7 @@ linktitle: System::Security::Policy
 second_title: Aspose.Font for C++
 description: 'How to use System::Security::Policy namespace in C++.'
 type: docs
-weight: 6500
+weight: 7000
 url: /cpp/system.security.policy/
 ---
 

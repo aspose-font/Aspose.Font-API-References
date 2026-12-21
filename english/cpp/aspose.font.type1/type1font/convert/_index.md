@@ -32,7 +32,6 @@ Note: TTF [Font](../../../aspose.font/font/) type is now supported only.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)

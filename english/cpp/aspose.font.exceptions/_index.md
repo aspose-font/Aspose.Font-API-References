@@ -4,7 +4,7 @@ linktitle: Aspose::Font::Exceptions
 second_title: Aspose.Font for C++
 description: 'How to use Aspose::Font::Exceptions namespace in C++.'
 type: docs
-weight: 600
+weight: 700
 url: /cpp/aspose.font.exceptions/
 ---
 

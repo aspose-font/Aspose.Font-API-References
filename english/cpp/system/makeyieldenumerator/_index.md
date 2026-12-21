@@ -4,7 +4,7 @@ linktitle: MakeYieldEnumerator
 second_title: Aspose.Font for C++
 description: 'System::MakeYieldEnumerator method. Creates an IEnumerator from a yield function in C++.'
 type: docs
-weight: 25500
+weight: 27500
 url: /cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method

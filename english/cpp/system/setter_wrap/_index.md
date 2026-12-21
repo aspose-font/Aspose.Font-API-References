@@ -4,7 +4,7 @@ linktitle: setter_wrap
 second_title: Aspose.Font for C++
 description: 'System::setter_wrap method. Overload for instance setter functions with type conversion in C++.'
 type: docs
-weight: 38300
+weight: 40300
 url: /cpp/system/setter_wrap/
 ---
 ## System::setter_wrap(Host *const, void(HostSet::*)(T2), T) method
@@ -36,7 +36,6 @@ set value.
 
 ## See Also
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_wrap(void(*)(T2), T) method

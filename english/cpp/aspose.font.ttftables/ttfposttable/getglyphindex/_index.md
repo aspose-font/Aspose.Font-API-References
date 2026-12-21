@@ -13,13 +13,13 @@ url: /cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
 Gets glyph index by glyph name.
 
 ```cpp
-uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(System::String glyphName)
+uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(const System::String &glyphName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphName | System::String | Glyph name. |
+| glyphName | const System::String\& | Glyph name. |
 
 ### ReturnValue
 

@@ -34,8 +34,8 @@ class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Method | Description |
 | --- | --- |
-| [AddAxisRecord](./addaxisrecord/)(System::SharedPtr\<TtfStatTable::AxisRecord\>) | Adds an Axis Record structure to the table. |
-| [AddAxisValueTable](./addaxisvaluetable/)(System::SharedPtr\<TtfStatTable::AxisValueTableBase\>) | Adds an Axis Value Table structure to the table. |
+| [AddAxisRecord](./addaxisrecord/)(const System::SharedPtr\<TtfStatTable::AxisRecord\>\&) | Adds an Axis Record structure to the table. |
+| [AddAxisValueTable](./addaxisvaluetable/)(const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\&) | Adds an Axis Value Table structure to the table. |
 | [ClearAxisRecords](./clearaxisrecords/)() | Removes all axis records from the table. |
 | [ClearAxisValueTables](./clearaxisvaluetables/)() | Removes all axis value tables from the table. |
 | [get_AxisRecords](./get_axisrecords/)() | Returns design axes array. Axes array is array of structures of type Axis Record. Spec: the axis record provides information about a single design axis. |

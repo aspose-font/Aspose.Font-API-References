@@ -13,13 +13,13 @@ url: /cpp/aspose.font/multilanguagestring/addlanguagestring/
 Adds string of specific language.
 
 ```cpp
-void Aspose::Font::MultiLanguageString::AddLanguageString(System::String str, int32_t languageId)
+void Aspose::Font::MultiLanguageString::AddLanguageString(const System::String &str, int32_t languageId)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| str | System::String | String to add |
+| str | const System::String\& | String to add |
 | languageId | int32_t | Language identifier |
 
 ## See Also

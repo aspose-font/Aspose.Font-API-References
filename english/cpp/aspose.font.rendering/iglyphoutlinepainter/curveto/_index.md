@@ -13,13 +13,13 @@ url: /cpp/aspose.font.rendering/iglyphoutlinepainter/curveto/
 Processes CurveTo operation.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo(System::SharedPtr<Aspose::Font::RenderingPath::CurveTo> curveTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::CurveTo(const System::SharedPtr<Aspose::Font::RenderingPath::CurveTo> &curveTo)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| curveTo | System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\> | CurveTo reference |
+| curveTo | const System::SharedPtr\<Aspose::Font::RenderingPath::CurveTo\>\& | CurveTo reference |
 
 ## See Also
 
