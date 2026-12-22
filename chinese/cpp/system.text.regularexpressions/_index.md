@@ -4,7 +4,7 @@ linktitle: "System::Text::RegularExpressions"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Text::RegularExpressions 命名空间。"
 type: docs
-weight: 6800
+weight: 7900
 url: /zh/cpp/system.text.regularexpressions/
 ---
 
@@ -14,14 +14,14 @@ url: /zh/cpp/system.text.regularexpressions/
 
 | 类 | 描述 |
 | --- | --- |
-| [Capture](./capture/) | 单子表达式匹配的结果。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [CaptureCollection](./capturecollection/) | 单捕获组完成的捕获列表。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [Group](./group/) | 单捕获组完成的匹配结果。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [GroupCollection](./groupcollection/) | 单次匹配中的捕获组列表。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [GroupCollectionPtr](./groupcollectionptr/) | [Group](./group/) 集合指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值或 const 引用方式传递给函数。 |
-| [Match](./match/) | [Single](../system/single/) 对字符串的正则表达式匹配。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [MatchCollection](./matchcollection/) | 通过反复对字符串应用正则表达式完成的匹配集合。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [Regex](./regex/) | 遵循 C# 类似语法的正则表达式。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
+| [Capture](./capture/) | 单个子表达式匹配的结果。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [CaptureCollection](./capturecollection/) | 单个捕获组完成的捕获列表。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [Group](./group/) | 单个捕获组完成的匹配结果。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [GroupCollection](./groupcollection/) | 单次匹配中的捕获组列表。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [GroupCollectionPtr](./groupcollectionptr/) | [Group](./group/) 集合指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值或 const 引用的方式传递给函数。 |
+| [Match](./match/) | [Single](../system/single/) 对字符串的正则表达式匹配。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [MatchCollection](./matchcollection/) | 通过反复对字符串应用正则表达式得到的匹配集合。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
+| [Regex](./regex/) | 遵循类似 C# 语法的正则表达式。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将对象作为参数传递给函数。 |
 ## Enums
 
 | 枚举 | 描述 |

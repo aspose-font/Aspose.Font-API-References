@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Rijndael"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Rijndael 命名空间。"
 type: docs
-weight: 1400
+weight: 1600
 url: /zh/cpp/aspose.font.rijndael/
 ---
 

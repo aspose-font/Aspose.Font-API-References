@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Utils"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Utils 命名空间。"
 type: docs
-weight: 2300
+weight: 2500
 url: /zh/cpp/aspose.font.utils/
 ---
 
