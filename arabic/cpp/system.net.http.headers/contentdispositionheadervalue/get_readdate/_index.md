@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate طريقة"
 linktitle: "get_ReadDate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate method. يحصل على التاريخ الذي تم فيه قراءة الملف في المرة الأخيرة في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate طريقة. يحصل على التاريخ الذي تم فيه قراءة الملف للمرة الأخيرة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_readdate/
@@ -19,7 +19,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderVal
 
 ### ReturnValue
 
-التاريخ الذي تم فيه قراءة الملف في المرة الأخيرة.
+التاريخ الذي تم فيه قراءة الملف للمرة الأخيرة.
 
 ## انظر أيضًا
 

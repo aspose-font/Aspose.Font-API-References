@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Decrypt"
-linktitle: "فك التشفير"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Decrypt طريقة"
+linktitle: "Decrypt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Decrypt. تقوم بفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Decrypt طريقة. يفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/decrypt/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/decrypt/
 ## RSACryptoServiceProvider::Decrypt(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) method
 
 
-يفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد.
+فك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding) override
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) مصفوفة لفك التشفير. |
+| data | ByteArrayPtr | مصفوفة [Byte](../../../system/byte/) لفك التشفير. |
 | حشو | SharedPtr\<RSAEncryptionPadding\> | وضع الحشو. |
 
 ### ReturnValue
@@ -47,7 +47,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rgb | const ByteArrayPtr\& | [Data](../../../system.data/) لفك التشفير. |
-| use_oaep | bool | True لاستخدام حشو OAEP، false لاستخدام حشو PKCS#1 v1.5. |
+| use_oaep | bool | صحيح لاستخدام حشو OAEP، خطأ لاستخدام حشو PKCS#1 v1.5. |
 
 ### ReturnValue
 

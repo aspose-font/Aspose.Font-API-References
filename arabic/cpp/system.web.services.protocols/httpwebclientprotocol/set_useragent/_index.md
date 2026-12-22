@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent طريقة"
 linktitle: "set_UserAgent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent. تعيين قيمة رأس ''User-Agent'' في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent طريقة. يحدد قيمة رأس ''User-Agent'' في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

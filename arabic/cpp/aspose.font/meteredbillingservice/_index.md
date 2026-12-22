@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/meteredbillingservice/
 ## MeteredBillingService class
 
 
-هذا الصنف الداخلي يُستخدم لمعالجة حالة الفوترة للعميل.
+يُستخدم هذا الصنف الداخلي لمعالجة حالة العميل المقاسة.
 
 ```cpp
 class MeteredBillingService : public System::Object
@@ -28,7 +28,7 @@ class MeteredBillingService : public System::Object
 | static [GetMeteredState](./getmeteredstate/)() | يحصل على الحالة المتقاسة. |
 | [MeteredBillingService](./meteredbillingservice/)() |  |
 | static [ResetMeteredKey](./resetmeteredkey/)() |  |
-| [Setkey](./setkey/)(System::String, System::String) | يضبط المفتاح العام والخاص للاشتراك. |
+| [Setkey](./setkey/)(const System::String\&, const System::String\&) | يضبط المفتاح العام والخاص للاشتراك. |
 | [UploadCustomerData](./uploadcustomerdata/)() | يرفع بيانات استهلاك العميل. |
 ## الحقول
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::NetworkStream::get_Socket"
 linktitle: "get_Socket"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::NetworkStream::get_Socket. يحصل على الـ Socket الأساسي في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::get_Socket. تحصل على الـ Socket الأساسي في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.sockets/networkstream/get_socket/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/get_socket/
 ## NetworkStream::get_Socket method
 
 
-يحصل على الـ [Socket](../../socket/) الأساسي.
+تحصل على الـ [Socket](../../socket/) الأساسي.
 
 ```cpp
 System::SharedPtr<System::Net::Sockets::Socket> System::Net::Sockets::NetworkStream::get_Socket()

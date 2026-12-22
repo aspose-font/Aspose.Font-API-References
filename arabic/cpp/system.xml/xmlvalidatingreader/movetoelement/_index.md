@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlValidatingReader::MoveToElement"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::MoveToElement. ينتقل إلى العنصر الذي يحتوي على عقدة السمة الحالية في C++."
+description: "طريقة System::Xml::XmlValidatingReader::MoveToElement. تنتقل إلى العنصر الذي يحتوي على عقدة السمة الحالية في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.xml/xmlvalidatingreader/movetoelement/

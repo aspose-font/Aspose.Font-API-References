@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ObjectExt::Box"
-linktitle: "تغليف"
+title: "System::ObjectExt::Box طريقة"
+linktitle: "Box"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::Box. يغلف قيم السلاسل في C++."
+description: "System::ObjectExt::Box طريقة. تُعبئ قيم السلاسل النصية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/objectext/box/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/objectext/box/
 ## ObjectExt::Box(const String\&) method
 
 
-يعبئ قيم السلاسل.
+يُغلف قيم السلاسل.
 
 ```cpp
 SmartPtr<Object> System::ObjectExt::Box(const String &value)
@@ -19,11 +19,11 @@ SmartPtr<Object> System::ObjectExt::Box(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | قيمة للتغليف. |
+| القيمة | const String\& | قيمة للتعبئة. |
 
 ### ReturnValue
 
-قيمة مُغَلَّفة أو null إذا كانت سلسلة المصدر null.
+قيمة مُعبأة أو null إذا كانت السلسلة المصدرية null.
 
 ## انظر أيضًا
 
@@ -36,65 +36,7 @@ SmartPtr<Object> System::ObjectExt::Box(const String &value)
 ## ObjectExt::Box(const T\&) method
 
 
-يغلف أنواع القيم للتحويل إلى [Object](../../object/). تنفيذ لأنواع التعداد.
-
-```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع [Enum](../../enum/). |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| value | const T\& | [Enum](../../enum/) قيمة للتغليف. |
-
-### ReturnValue
-
-مؤشر ذكي إلى كائن يحتفظ بالقيمة المغلفة.
-
-## انظر أيضًا
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Box(const T\&) method
-
-
-يغلف أنواع القيم للتحويل إلى [Object](../../object/). تنفيذ للأنواع غير تعداد.
-
-```cpp
-template<typename T> static std::enable_if<!std::is_enum<T>::value &&!IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| T | نوع القيمة. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| قيمة | const T\& | قيمة للتغليف. |
-
-### ReturnValue
-
-مؤشر ذكي إلى كائن يحتفظ بالقيمة المغلفة.
-
-## انظر أيضًا
-
-* Class [SmartPtr](../../smartptr/)
-* Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Box(const T\&) method
-
-
-يغلف أنواع [Nullable](../../nullable/) للتحويل إلى [Object](../../object/).
+تُعبئ أنواع [Nullable](../../nullable/) للتحويل إلى [Object](../../object/).
 
 ```cpp
 template<typename T> static std::enable_if<IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
@@ -107,11 +49,69 @@ template<typename T> static std::enable_if<IsNullable<T>::value, System::SmartPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | قيمة للتغليف. |
+| القيمة | const T\& | قيمة للتعبئة. |
 
 ### ReturnValue
 
-مؤشر ذكي إلى كائن يحتفظ بالقيمة المغلفة.
+مؤشر ذكي إلى كائن يحتفظ بالقيمة المُعبأة.
+
+## انظر أيضًا
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Box(const T\&) method
+
+
+تُعبئ أنواع القيم للتحويل إلى [Object](../../object/). تنفيذ للأنواع غير الـ enum.
+
+```cpp
+template<typename T> static std::enable_if<!std::is_enum<T>::value &&!IsNullable<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع القيمة. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | const T\& | قيمة للتعبئة. |
+
+### ReturnValue
+
+مؤشر ذكي إلى كائن يحتفظ بالقيمة المُعبأة.
+
+## انظر أيضًا
+
+* Class [SmartPtr](../../smartptr/)
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Box(const T\&) method
+
+
+تُعبئ أنواع القيم للتحويل إلى [Object](../../object/). تنفيذ لأنواع الـ enum.
+
+```cpp
+template<typename T> static std::enable_if<std::is_enum<T>::value, System::SmartPtr<System::Object>>::type System::ObjectExt::Box(const T &value)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| T | نوع [Enum](../../enum/). |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| value | const T\& | قيمة [Enum](../../enum/) لتعبئتها. |
+
+### ReturnValue
+
+مؤشر ذكي إلى كائن يحتفظ بالقيمة المُعبأة.
 
 ## انظر أيضًا
 

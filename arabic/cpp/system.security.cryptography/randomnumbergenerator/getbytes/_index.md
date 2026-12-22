@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetBytes method"
+title: "طريقة System::Security::Cryptography::RandomNumberGenerator::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes method. يملأ عناصر المصفوفة الحالية ببايتات عشوائية في C++."
+description: "طريقة System::Security::Cryptography::RandomNumberGenerator::GetBytes. تملأ عناصر المصفوفة الموجودة ببايتات عشوائية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
 ## RandomNumberGenerator::GetBytes(ArrayPtr\<uint8_t\>) method
 
 
-يملأ عناصر المصفوفة الحالية ببايتات عشوائية.
+يملأ عناصر المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(ArrayPtr<uint8_t> bytes)=0
@@ -30,7 +30,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 ## RandomNumberGenerator::GetBytes(ArrayPtr\<uint8_t\>, int, int) method
 
 
-يملأ شريحة المصفوفة الحالية ببايتات عشوائية.
+يملأ شريحة المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(ArrayPtr<uint8_t> bytes, int offset, int count)
@@ -40,8 +40,8 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | بايتات | ArrayPtr\<uint8_t\> | مصفوفة البايتات لتعبئة جزء منها. |
-| إزاحة | int | فهرس بداية الجزء. |
-| count | int | حجم القطعة. |
+| الإزاحة | int | فهرس بداية الجزء. |
+| عدد | int | حجم الجزء. |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 ## RandomNumberGenerator::GetBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-يملأ عناصر عرض المصفوفة الحالية ببايتات عشوائية.
+يملأ عناصر عرض المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::ArrayView<uint8_t> bytes)
@@ -71,7 +71,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 ## RandomNumberGenerator::GetBytes(System::Details::ArrayView\<uint8_t\>, int, int) method
 
 
-يملأ شريحة عرض المصفوفة الحالية ببايتات عشوائية.
+يملأ شريحة عرض المصفوفة الموجودة بالبايتات العشوائية.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::ArrayView<uint8_t> bytes, int offset, int count)
@@ -80,9 +80,9 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | System::Details::ArrayView\<uint8_t\> | عرض مصفوفة البايتات لملء القطعة. |
-| إزاحة | int | فهرس بداية الجزء. |
-| count | int | حجم القطعة. |
+| بايتات | System::Details::ArrayView\<uint8_t\> | عرض مصفوفة البايتات لتعبئة جزء منها. |
+| الإزاحة | int | فهرس بداية الجزء. |
+| عدد | int | حجم الجزء. |
 
 ## انظر أيضًا
 
@@ -92,7 +92,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 ## RandomNumberGenerator::GetBytes(System::Details::StackArray\<uint8_t, N\>\&) method
 
 
-يملأ عناصر مصفوفة المكدس الحالية ببايتات عشوائية.
+يملأ عناصر مصفوفة المكدس الموجودة بالبايتات العشوائية.
 
 ```cpp
 template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::StackArray<uint8_t, N> &bytes)
@@ -111,7 +111,7 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 ## RandomNumberGenerator::GetBytes(System::Details::StackArray\<uint8_t, N\>\&, int, int) method
 
 
-يملأ شريحة مصفوفة المكدس الحالية ببايتات عشوائية.
+يملأ شريحة مصفوفة المكدس الموجودة بالبايتات العشوائية.
 
 ```cpp
 template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::StackArray<uint8_t, N> &bytes, int offset, int count)
@@ -120,9 +120,9 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة مكدس البايتات لملء القطعة. |
-| إزاحة | int | فهرس بداية الجزء. |
-| count | int | حجم القطعة. |
+| بايتات | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة بايتات المكدس لتعبئة جزء منها. |
+| الإزاحة | int | فهرس بداية الجزء. |
+| عدد | int | حجم الجزء. |
 
 ## انظر أيضًا
 

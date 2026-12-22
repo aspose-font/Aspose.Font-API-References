@@ -2,7 +2,7 @@
 title: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::operator(). تستدعي دالة أو طريقة أو كائن دالة يتم الإشارة إليه بواسطة كائن delegate الحالي في C++."
+description: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::operator(). تستدعي دالة أو طريقة أو كائن دالة يتم الإشارة إليه بواسطة كائن الـ Delegate الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
 ## Delegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-ينفّذ دالة أو طريقة أو كائن دالة يشير إليه كائن التفويض الحالي.
+ينفذ دالة أو طريقة أو كائن دالة يشير إليه كائن التفويض الحالي.
 
 ```cpp
 ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const

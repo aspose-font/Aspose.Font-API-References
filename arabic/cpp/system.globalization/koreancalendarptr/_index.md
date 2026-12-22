@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanCalendarPtr تعريف typedef"
+title: "System::Globalization::KoreanCalendarPtr تعريف نوع"
 linktitle: "KoreanCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::KoreanCalendarPtr تعريف typedef. نوع مؤشر KoreanCalendar في C++."
+description: "System::Globalization::KoreanCalendarPtr تعريف نوع. نوع مؤشر KoreanCalendar في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.globalization/koreancalendarptr/

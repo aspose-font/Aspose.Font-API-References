@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::Message حقل"
-linktitle: "Message"
+linktitle: "رسالة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Element::Message حقل. تمثيل السلسلة لاسم العنصر ''Message'' في C++."
 type: docs

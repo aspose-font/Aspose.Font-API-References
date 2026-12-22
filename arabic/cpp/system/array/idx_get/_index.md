@@ -1,8 +1,8 @@
 ---
-title: "System::Array::idx_get method"
+title: "System::Array::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::idx_get method. يُرجِع العنصر عند الفهرس المحدد في C++."
+description: "طريقة System::Array::idx_get. تُرجع العنصر في الفهرس المحدد في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system/array/idx_get/
@@ -19,11 +19,11 @@ virtual T System::Array<T>::idx_get(int index) const override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر المراد إرجاعه |
+| index | int | [Index](../../index/) للعنصر المراد إرجاعه |
 
 ### ReturnValue
 
-العنصر عند الفهرس المحدد في المصفوفة
+العنصر في الفهرس المحدد في المصفوفة
 
 ## انظر أيضًا
 

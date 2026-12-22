@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName طريقة"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName طريقة. يضبط الاسم الودي للشهادة'' في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName طريقة. يضبط الاسم الودي للـ certificate''s في C++."
 type: docs
-weight: 2700
+weight: 2100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/set_friendlyname/
 ---
 ## X509Certificate2::set_FriendlyName method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Fri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | الاسم الودي للشهادة. |
+| القيمة | const String\& | الاسم الودي للشهادة. |
 
 ## انظر أيضًا
 

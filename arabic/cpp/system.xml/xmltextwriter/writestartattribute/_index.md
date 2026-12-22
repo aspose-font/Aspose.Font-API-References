@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::WriteStartAttribute"
+title: "System::Xml::XmlTextWriter::WriteStartAttribute method"
 linktitle: "WriteStartAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteStartAttribute. يكتب بداية سمة في C++."
+description: "System::Xml::XmlTextWriter::WriteStartAttribute method. يكتب بداية سمة في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.xml/xmltextwriter/writestartattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/writestartattribute/
 ## XmlTextWriter::WriteStartAttribute method
 
 
-يكتب بداية السمة.
+يكتب بداية سمة.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteStartAttribute(const String &prefix, const String &localName, const String &ns) override
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteStartAttribute(const String &prefix, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البادئة | const String\& | بادئة **Namespace** للخاصية. |
-| localName | const String\& | **LocalName** للخاصية. |
-| ns | const String\& | **NamespaceURI** للخاصية. |
+| البادئة | const String\& | **Namespace** بادئة السمة. |
+| localName | const String\& | **LocalName** اسم السمة المحلي. |
+| ns | const String\& | **NamespaceURI** معرف مساحة الاسم للسمة. |
 
 ## انظر أيضًا
 

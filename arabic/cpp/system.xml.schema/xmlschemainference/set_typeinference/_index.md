@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainference/set_typeinference/
 ## XmlSchemaInference::set_TypeInference method
 
 
-تُعيّن قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على الأنواع المستنتجة من مستند XML.
+يضبط قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على الأنواع المستنتجة من مستند XML.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInference::set_TypeInference(XmlSchemaInference::InferenceOption value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInference::set_TypeInference(XmlSchemaInferen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaInference::InferenceOption | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaInference::InferenceOption | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

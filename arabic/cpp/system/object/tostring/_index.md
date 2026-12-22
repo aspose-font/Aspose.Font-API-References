@@ -2,7 +2,7 @@
 title: "طريقة System::Object::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
+description: "طريقة System::Object::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/object/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/tostring/
 ## Object::ToString method
 
 
-تماثل طريقة C# [Object.ToString()](./). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية.
+تماثل طريقة C# [Object.ToString()](./). تمكّن من تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 virtual String System::Object::ToString() const

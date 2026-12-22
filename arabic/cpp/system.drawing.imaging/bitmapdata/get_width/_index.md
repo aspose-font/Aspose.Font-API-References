@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::BitmapData::get_Width"
+title: "System::Drawing::Imaging::BitmapData::get_Width طريقة"
 linktitle: "get_Width"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::BitmapData::get_Width. تُرجع عرض الصورة بالبكسل في C++."
+description: "System::Drawing::Imaging::BitmapData::get_Width طريقة. تُرجع عرض الصورة بالبكسل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.imaging/bitmapdata/get_width/

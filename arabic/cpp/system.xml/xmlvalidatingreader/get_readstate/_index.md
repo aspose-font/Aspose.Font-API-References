@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_ReadState method"
+title: "System::Xml::XmlValidatingReader::get_ReadState طريقة"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_ReadState method. يرجع حالة القارئ في C++."
+description: "System::Xml::XmlValidatingReader::get_ReadState طريقة. يرجع حالة القارئ في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_readstate/

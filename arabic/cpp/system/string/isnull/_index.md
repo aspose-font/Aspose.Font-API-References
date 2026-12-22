@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/isnull/
 ## String::IsNull method
 
 
-تتحقق مما إذا كانت السلسلة تُعتبر null. [String](../) تكون null فقط إذا تم إنشاؤها عبر المُنشئ [String()](../string/)، أو تم نقلها، أو نسخها أو تعيينها من سلسلة null أو تم استدعاء طريقة [reset()](../reset/).
+تتحقق مما إذا كانت السلسلة تُعتبر null. تكون [String](../) null فقط إذا تم إنشاؤها عبر مُنشئ [String()](../string/)، أو تم نقلها، أو نسخها أو تعيينها من سلسلة null أو تم استدعاء طريقة [reset()](../reset/).
 
 ```cpp
 bool System::String::IsNull() const
@@ -19,7 +19,7 @@ bool System::String::IsNull() const
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة تُعتبر null، وإلا خطأ.
+صحيح إذا كانت السلسلة تُعتبر null، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

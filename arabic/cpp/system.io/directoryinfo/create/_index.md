@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::Create method"
+title: "System::IO::DirectoryInfo::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::DirectoryInfo::Create method. ينشئ مجلدًا في المسار الممثل بالكائن الحالي في C++."
+description: "System::IO::DirectoryInfo::Create طريقة. تُنشئ دليلًا في المسار الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/directoryinfo/create/

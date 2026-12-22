@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendarPtr typedef"
+title: "System::Globalization::JapaneseCalendarPtr تعريف نوع"
 linktitle: "JapaneseCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseCalendarPtr typedef. نوع مؤشر JapaneseCalendar في C++."
+description: "System::Globalization::JapaneseCalendarPtr تعريف نوع. نوع مؤشر JapaneseCalendar في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.globalization/japanesecalendarptr/

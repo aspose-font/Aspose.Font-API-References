@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::GetAttribute طريقة"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeReader::GetAttribute طريقة. تُعيد قيمة السمة ذات الفهرس المحدد في C++."
+description: "System::Xml::XmlNodeReader::GetAttribute طريقة. تُرجِع قيمة السمة ذات الفهرس المحدد في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml/xmlnodereader/getattribute/
@@ -43,11 +43,11 @@ String System::Xml::XmlNodeReader::GetAttribute(String name) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، تُرجَع **nullptr**.
 
 ## انظر أيضًا
 
@@ -58,7 +58,7 @@ String System::Xml::XmlNodeReader::GetAttribute(String name) override
 ## XmlNodeReader::GetAttribute(String, String) method
 
 
-يعيد قيمة السمة ذات الاسم المحلي المحدد ومسار URI مساحة الاسم.
+يعيد قيمة السمة ذات الاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI) override
@@ -67,12 +67,12 @@ String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| name | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، تُرجَع **nullptr**.
 
 ## انظر أيضًا
 

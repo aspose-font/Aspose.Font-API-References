@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::get_Guid طريقة"
 linktitle: "get_Guid"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Guid طريقة. تُرجِع GUID المرتبط بتنسيق الصورة الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Guid طريقة. يرجع GUID المرتبط بتنسيق الصورة الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/imageformat/get_guid/

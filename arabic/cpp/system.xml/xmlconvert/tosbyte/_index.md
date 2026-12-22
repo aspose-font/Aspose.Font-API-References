@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::ToSByte"
+title: "System::Xml::XmlConvert::ToSByte طريقة"
 linktitle: "ToSByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToSByte. تُحوِّل الـString إلى ما يعادلها من SByte في C++."
+description: "طريقة System::Xml::XmlConvert::ToSByte. تقوم بتحويل الـ String إلى ما يعادل SByte في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.xml/xmlconvert/tosbyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/tosbyte/
 ## XmlConvert::ToSByte method
 
 
-يحوِّل الـ[String](../../../system/string/) إلى ما يعادلها من [SByte](../../../system/sbyte/).
+يقوم بتحويل الـ [String](../../../system/string/) إلى ما يعادل [SByte](../../../system/sbyte/).
 
 ```cpp
 static int8_t System::Xml::XmlConvert::ToSByte(const String &s)
@@ -23,7 +23,7 @@ static int8_t System::Xml::XmlConvert::ToSByte(const String &s)
 
 ### ReturnValue
 
-ما يعادل الـ**[SByte](../../../system/sbyte/)** للسلسلة.
+ما يعادل **[SByte](../../../system/sbyte/)** للسلسلة.
 
 ## انظر أيضًا
 

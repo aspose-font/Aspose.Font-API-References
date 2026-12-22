@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::Color مُنشئ"
-linktitle: "Color"
+linktitle: "اللون"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Color::Color مُنشئ. يُنشئ نسخة \"فارغة\" من فئة Color لا تمثل أي لون في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/color/
 ## Color::Color constructor
 
 
-يُنشئ نسخة "فارغة" من فئة [Color](../) التي لا تمثل أي لون.
+يُنشئ نسخة "فارغة" من فئة [Color](../) لا تمثل أي لون.
 
 ```cpp
 System::Drawing::Color::Color()

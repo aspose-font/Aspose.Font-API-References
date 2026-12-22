@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_CanResolveEntity طريقة"
+title: "طريقة System::Xml::XmlTextReader::get_CanResolveEntity"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::get_CanResolveEntity طريقة. يُعيد قيمة تشير إلى ما إذا كان هذا القارئ يمكنه تحليل الكيانات وحلها في C++."
+description: "طريقة System::Xml::XmlTextReader::get_CanResolveEntity. تُرجع قيمة تشير إلى ما إذا كان هذا القارئ يستطيع تحليل وحل الكيانات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmltextreader/get_canresolveentity/

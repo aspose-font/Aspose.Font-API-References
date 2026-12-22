@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_Ticks طريقة"
 linktitle: "get_Ticks"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::get_Ticks. يسترجع عدد النقرات للكيان الحالي في C++."
+description: "System::DateTimeOffset::get_Ticks طريقة. يحصل على عدد النقرات للكائن الحالي في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system/datetimeoffset/get_ticks/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/get_ticks/
 ## DateTimeOffset::get_Ticks method
 
 
-يحصل على عدد النقاط الزمنية للكائن الحالي.
+يحصل على عدد الـ ticks للكائن الحالي.
 
 ```cpp
 int64_t System::DateTimeOffset::get_Ticks() const

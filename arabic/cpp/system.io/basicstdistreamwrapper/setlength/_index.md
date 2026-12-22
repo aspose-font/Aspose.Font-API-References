@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSTDIStreamWrapper::SetLength"
+title: "System::IO::BasicSTDIStreamWrapper::SetLength طريقة"
 linktitle: "SetLength"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSTDIStreamWrapper::SetLength. تعيين طول التدفق الممثل بالكائن الحالي. غير مدعوم! في C++."
+description: "System::IO::BasicSTDIStreamWrapper::SetLength طريقة. تعيين طول التدفق الممثل بواسطة الكائن الحالي. غير مدعوم! في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/basicstdistreamwrapper/setlength/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicstdistreamwrapper/setlength/
 ## BasicSTDIStreamWrapper::SetLength method
 
 
-يضبط طول الدفق الممثل بواسطة الكائن الحالي. غير مدعوم!
+يضبط طول الدفق الممثّل بواسطة الكائن الحالي. غير مدعوم!
 
 ```cpp
 virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::SetLength(int64_t value) override
@@ -19,7 +19,7 @@ virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::SetLength(int64_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | الطول بالبايت لتعيينه |
+| القيمة | int64_t | الطول بالبايت لتعيينه |
 
 ## انظر أيضًا
 

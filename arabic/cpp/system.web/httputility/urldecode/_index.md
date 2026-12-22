@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlDecode طريقة"
+title: "System::Web::HttpUtility::UrlDecode method"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::HttpUtility::UrlDecode طريقة. يقوم بفك ترميز جزء URI من مصفوفة بايتات في C++."
+description: "System::Web::HttpUtility::UrlDecode method. يقوم بفك ترميز جزء URI من مصفوفة بايت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web/httputility/urldecode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web/httputility/urldecode/
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-يفك تشفير جزء URI من مصفوفة البايتات.
+يفك ترميز جزء URI من مصفوفة بايت.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, const System::SharedPtr<Text::Encoding> &e)
@@ -19,12 +19,12 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI مُرمّز. |
+| بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI المُرمّز. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | الترميز للاستخدام. |
 
 ### ReturnValue
 
-جزء URI المفكك.
+جزء URI المفكك الترميز.
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 ## HttpUtility::UrlDecode(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-يفك تشفير جزء URI من مصفوفة البايتات.
+يفك ترميز جزء URI من مصفوفة بايت.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count, const System::SharedPtr<Text::Encoding> &e)
@@ -47,14 +47,14 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI مُرمّز. |
-| إزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
-| count | int32_t | عدد البايتات للقراءة من. |
+| بايتات | const System::ArrayPtr\<uint8_t\>\& | جزء URI المُرمّز. |
+| الإزاحة | int32_t | الإزاحة في مصفوفة البايتات المعطاة. |
+| عدد | int32_t | عدد البايتات للقراءة من. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | الترميز للاستخدام. |
 
 ### ReturnValue
 
-جزء URI المفكك.
+جزء URI المفكك الترميز.
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 ## HttpUtility::UrlDecode(String) method
 
 
-يفك ترميز مقطع URI من سلسلة.
+يفك ترميز جزء URI من سلسلة.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(String str)
@@ -77,11 +77,11 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | جزء URI مُرمّز. |
+| str | سلسلة | جزء URI المُرمّز. |
 
 ### ReturnValue
 
-جزء URI المفكك.
+جزء URI المفكك الترميز.
 
 ## انظر أيضًا
 
@@ -92,7 +92,7 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 ## HttpUtility::UrlDecode(String, System::SharedPtr\<Text::Encoding\>) method
 
 
-يفك ترميز مقطع URI من سلسلة.
+يفك ترميز جزء URI من سلسلة.
 
 ```cpp
 static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<Text::Encoding> e)
@@ -101,12 +101,12 @@ static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | جزء URI مُرمّز. |
+| str | سلسلة | جزء URI المُرمّز. |
 | e | System::SharedPtr\<Text::Encoding\> | الترميز للاستخدام. |
 
 ### ReturnValue
 
-جزء URI المفكك.
+جزء URI المفكك الترميز.
 
 ## انظر أيضًا
 

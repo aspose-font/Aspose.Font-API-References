@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::StreamWriter constructor"
+title: "System::IO::StreamWriter::StreamWriter مُنشئ"
 linktitle: "StreamWriter"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamWriter::StreamWriter constructor. ينشئ نسخة من كائن StreamWriter يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام ترميز UTF-8 ومخزن مؤقت بحجم افتراضي 1024 بايت في C++."
+description: "System::IO::StreamWriter::StreamWriter مُنشئ. يُنشئ نسخة من كائن StreamWriter الذي يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام ترميز UTF-8 ومخزن مؤقت بحجم افتراضي 1024 بايت في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/streamwriter/streamwriter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/streamwriter/streamwriter/
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام ترميز UTF-8 ومخزن مؤقت بحجم افتراضي 1024 بايت.
+يُنشئ نسخة من كائن [StreamWriter](../) الذي يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام ترميز UTF-8 ومخزن مؤقت بحجم افتراضي 1024 بايت.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
@@ -19,7 +19,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const SharedPtr\<Stream\>\& | الدفق الأساسي لكتابة الأحرف إليه |
+| دفق | const SharedPtr\<Stream\>\& | دفق البيانات الأساسي لكتابة الأحرف إليه |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&, const EncodingPtr\&) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام الترميز المحدد ومخزن مؤقت بحجم افتراضي 1024 بايت.
+ينشئ مثيلاً لكائن [StreamWriter](../) يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام الترميز المحدد ومخزن بحد حجم افتراضي قدره 1024 بايت.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const EncodingPtr &encoding)
@@ -40,8 +40,8 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const SharedPtr\<Stream\>\& | الدفق الأساسي لكتابة الأحرف إليه |
-| encoding | const EncodingPtr\& | الترميز المراد استخدامه |
+| دفق | const SharedPtr\<Stream\>\& | دفق البيانات الأساسي لكتابة الأحرف إليه |
+| encoding | const EncodingPtr\& | الترميز للاستخدام |
 
 ## انظر أيضًا
 
@@ -54,7 +54,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&, const EncodingPtr\&, int, bool) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام الترميز المحدد ومخزن مؤقت بالحجم المحدد. يحدد أحد المعاملات ما إذا كان يجب إغلاق الدفق الأساسي عندما يتم التخلص من كائن [StreamWriter](../).
+ينشئ مثيلاً لكائن [StreamWriter](../) يكتب الأحرف إلى الدفق الأساسي المحدد باستخدام الترميز المحدد ومخزن بالحجم المحدد. تُحدِّد معلمة ما إذا كان يجب إغلاق الدفق الأساسي عند التخلص من كائن [StreamWriter](../).
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, int buffer_size, bool leave_open=false)
@@ -63,10 +63,10 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const SharedPtr\<Stream\>\& | الدفق الأساسي لكتابة الأحرف إليه |
-| encoding | const EncodingPtr\& | الترميز المراد استخدامه |
-| buffer_size | int | الحد الأدنى لحجم الذاكرة المؤقتة بالبايت |
-| leave_open | bool | يحدد ما إذا كان يجب ترك الدفق الأساسي مفتوحًا بعد التخلص من كائن [StreamWriter](../) الحالي |
+| دفق | const SharedPtr\<Stream\>\& | دفق البيانات الأساسي لكتابة الأحرف إليه |
+| encoding | const EncodingPtr\& | الترميز للاستخدام |
+| buffer_size | int | الحد الأدنى لحجم المخزن بالبايت |
+| leave_open | bool | يحدد ما إذا كان يجب ترك الدفق الأساسي مفتوحًا بعد التخلص من كائن [StreamWriter](../) الحالي. |
 
 ## انظر أيضًا
 
@@ -79,7 +79,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 ## StreamWriter::StreamWriter(const String\&) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام ترميز UTF-8 وذاكرة مؤقتة بحجم افتراضي 1024 بايت.
+ينشئ مثيلاً لكائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام ترميز UTF-8 ومخزن بحجم افتراضي قدره 1024 بايت.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path)
@@ -88,7 +88,7 @@ System::IO::StreamWriter::StreamWriter(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي تُكتب إليه الأحرف |
+| مسار | const String\& | مسار الملف لكتابة الأحرف إليه |
 
 ## انظر أيضًا
 
@@ -99,7 +99,7 @@ System::IO::StreamWriter::StreamWriter(const String &path)
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&, int) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام الترميز المحدد وحجم الذاكرة المؤقتة. تُحدد معلمة ما إذا كان يجب إلحاق البيانات بالملف أو استبدال محتوى الملف.
+ينشئ مثيلاً لكائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام الترميز المحدد وحجم المخزن. تُحدِّد معلمة ما إذا كان يجب إلحاق البيانات بالملف أو استبدال الملف.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding, int buffer_size)
@@ -108,10 +108,10 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي تُكتب إليه الأحرف |
-| إلحاق | bool | يحدد ما إذا كان يجب إلحاق البيانات بالملف المحدد (true) أو استبدال محتوى الملف (false) |
-| encoding | const EncodingPtr\& | الترميز المراد استخدامه |
-| buffer_size | int | حجم الذاكرة المؤقتة المراد استخدامها |
+| مسار | const String\& | مسار الملف لكتابة الأحرف إليه |
+| append | bool | يحدد ما إذا كان يجب إلحاق البيانات بالملف المحدد (true) أو استبدال الملف (false). |
+| encoding | const EncodingPtr\& | الترميز للاستخدام |
+| buffer_size | int | حجم المخزن للاستخدام |
 
 ## انظر أيضًا
 
@@ -123,7 +123,7 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&) constructor
 
 
-ينشئ نسخة من كائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام الترميز المحدد وذاكرة مؤقتة بحجم افتراضي 1024 بايت. تُحدد معلمة ما إذا كان يجب إلحاق البيانات بالملف أو استبدال محتوى الملف.
+ينشئ مثيلاً لكائن [StreamWriter](../) يكتب الأحرف إلى الملف المحدد باستخدام الترميز المحدد ومخزن بحجم افتراضي قدره 1024 بايت. تُحدِّر معلمة ما إذا كان يجب إلحاق البيانات بالملف أو استبدال الملف.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding=System::Text::Encoding::get_UTF8Unmarked())
@@ -132,9 +132,9 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي تُكتب إليه الأحرف |
-| إلحاق | bool | يحدد ما إذا كان يجب إلحاق البيانات بالملف المحدد (true) أو استبدال محتوى الملف (false) |
-| encoding | const EncodingPtr\& | الترميز المراد استخدامه |
+| مسار | const String\& | مسار الملف لكتابة الأحرف إليه |
+| append | bool | يحدد ما إذا كان يجب إلحاق البيانات بالملف المحدد (true) أو استبدال الملف (false). |
+| encoding | const EncodingPtr\& | الترميز للاستخدام |
 
 ## انظر أيضًا
 

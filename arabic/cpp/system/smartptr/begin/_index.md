@@ -2,7 +2,7 @@
 title: "طريقة System::SmartPtr::begin"
 linktitle: "begin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::begin. مُدخل للطريقة begin() لمجموعة أساسية. تُترجم فقط إذا كان SmartPtr_ نوعًا متخصصًا يحتوي على طريقة begin() في C++."
+description: "طريقة System::SmartPtr::begin. مُستخرج لطريقة begin() لمجموعة أساسية. تُجمع فقط إذا كان SmartPtr_ نوعًا متخصصًا يحتوي على طريقة begin() في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/smartptr/begin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/begin/
 ## SmartPtr::begin() method
 
 
-مُدخل للطريقة [begin()](./) لمجموعة أساسية. تُترجم فقط إذا كان [SmartPtr_](../smartptr_/) نوعًا متخصصًا يحتوي على الطريقة [begin()](./).
+مستخرج لطريقة [begin()](./) لمجموعة أساسية. تُجمع فقط إذا كان [SmartPtr_](../smartptr_/) نوعًا متخصصًا يحتوي على طريقة [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::begin()
@@ -19,7 +19,7 @@ template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::be
 
 ### ReturnValue
 
-مُكرّر إلى بداية المجموعة
+مؤشر إلى بداية المجموعة
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::be
 ## SmartPtr::begin() const method
 
 
-مُدخل للطريقة [begin()](./) لمجموعة أساسية. تُترجم فقط إذا كان [SmartPtr_](../smartptr_/) نوعًا متخصصًا يحتوي على الطريقة [begin()](./).
+مستخرج لطريقة [begin()](./) لمجموعة أساسية. تُجمع فقط إذا كان [SmartPtr_](../smartptr_/) نوعًا متخصصًا يحتوي على طريقة [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<T>::begin() const
@@ -38,7 +38,7 @@ template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<
 
 ### ReturnValue
 
-مُكرّر إلى بداية المجموعة
+مؤشر إلى بداية المجموعة
 
 ## انظر أيضًا
 

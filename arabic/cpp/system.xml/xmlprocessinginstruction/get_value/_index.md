@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Value() override
 
 ### ReturnValue
 
-المحتوى الكامل لتعليمات المعالجة، مستثنياً الهدف.
+المحتوى الكامل لتعليمات المعالجة، باستثناء الهدف.
 
 ## انظر أيضًا
 

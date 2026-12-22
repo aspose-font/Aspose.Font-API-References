@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocumenttype/get_systemid/
 ## XmlDocumentType::get_SystemId method
 
 
-يعيد قيمة المعرف النظامي في بيان DOCTYPE.
+يرجع قيمة المعرف النظامي في إعلان DOCTYPE.
 
 ```cpp
 String System::Xml::XmlDocumentType::get_SystemId()

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::Reset طريقة"
-linktitle: "إعادة تعيين"
+title: "طريقة System::Collections::Generic::ReverseEnumerator::Reset"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ReverseEnumerator::Reset طريقة. يعيد ضبط المُعدِّد للسماح بإعادة تعداد العناصر في C++."
+description: "طريقة System::Collections::Generic::ReverseEnumerator::Reset. تعيد ضبط العداد للسماح بإعادة تعداد العناصر في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/reverseenumerator/reset/

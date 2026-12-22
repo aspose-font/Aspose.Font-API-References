@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_Capacity طريقة"
+title: "طريقة System::IO::MemoryStream::get_Capacity"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::get_Capacity طريقة. تُرجِع السعة الحالية للذاكرة الداخلية في C++."
+description: "طريقة System::IO::MemoryStream::get_Capacity. تُرجع السعة الحالية للمخزن المؤقت للذاكرة الأساسي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/memorystream/get_capacity/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/memorystream/get_capacity/
 ## MemoryStream::get_Capacity method
 
 
-يعيد السعة الحالية لمخزن الذاكرة الأساسي.
+يرجع السعة الحالية للمخزن المؤقت للذاكرة الأساسي.
 
 ```cpp
 int System::IO::MemoryStream::get_Capacity()

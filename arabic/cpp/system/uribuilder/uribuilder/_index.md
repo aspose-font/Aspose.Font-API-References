@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::UriBuilder::UriBuilder"
+title: "System::UriBuilder::UriBuilder constructor"
 linktitle: "UriBuilder"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::UriBuilder::UriBuilder . ينشئ كائن UriBuilder يمثل الـ URI المحدد في C++."
+description: "System::UriBuilder::UriBuilder constructor. ينشئ كائن UriBuilder يمثل الـ URI المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/uribuilder/uribuilder/

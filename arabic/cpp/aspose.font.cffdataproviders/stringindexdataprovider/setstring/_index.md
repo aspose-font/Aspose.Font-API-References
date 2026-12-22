@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString method"
 linktitle: "SetString"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString method. يضبط السلسلة في بنية فهرس السلسلة CFF عند الفهرس المحدد في C++."
+description: "طريقة Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString. يضبط السلسلة في بنية فهرس السلاسل CFF في الفهرس المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
@@ -10,17 +10,17 @@ url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
 ## StringIndexDataProvider::SetString method
 
 
-يضبط السلسلة في بنية CFF String Index في الفهرس المحدد.
+يضبط سلسلة في بنية CFF String Index في الفهرس المحدد.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(System::String value, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(const System::String &value, int32_t index)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | قيمة السلسلة |
-| الفهرس | int32_t | فهرس السلسلة، الفهرس يعني رقمًا ترتيبيًا في بنية CFF INDEX، وليس SID |
+| القيمة | const System::String\& | قيمة السلسلة |
+| المؤشر | int32_t | فهرس السلسلة، الفهرس يعني الرقم الترتيبي في بنية CFF INDEX، وليس SID |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::get_NodeType"
+title: "System::Xml::XmlReader::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_NodeType. عند تجاوزها في فئة مشتقة، تحصل على نوع العقدة الحالية في C++."
+description: "System::Xml::XmlReader::get_NodeType طريقة. عند تجاوزها في فئة مشتقة، تحصل على نوع العقدة الحالية في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml/xmlreader/get_nodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_nodetype/
 ## XmlReader::get_NodeType method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على نوع العقدة الحالية.
+عند تجاوزها في فئة مشتقة، يحصل على نوع العقدة الحالية.
 
 ```cpp
 virtual XmlNodeType System::Xml::XmlReader::get_NodeType()=0
@@ -19,7 +19,7 @@ virtual XmlNodeType System::Xml::XmlReader::get_NodeType()=0
 
 ### ReturnValue
 
-أحد قيم التعداد التي تحدد نوع العقدة الحالية.
+إحدى قيم التعداد التي تحدد نوع العقدة الحالية.
 
 ## انظر أيضًا
 

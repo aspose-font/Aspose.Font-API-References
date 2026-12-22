@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_MonthDayPattern"
+title: "System::Globalization::DateTimeFormatInfo::get_MonthDayPattern طريقة"
 linktitle: "get_MonthDayPattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_MonthDayPattern. يحصل على نمط يوم الشهر في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_MonthDayPattern طريقة. يحصل على نمط يوم الشهر في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_monthdaypattern/

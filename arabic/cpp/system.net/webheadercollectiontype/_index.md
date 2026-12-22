@@ -2,9 +2,9 @@
 title: "التعداد System::Net::WebHeaderCollectionType"
 linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font لـ C++"
-description: "التعداد System::Net::WebHeaderCollectionType. يعدد أنواع مجموعة رؤوس البروتوكول في C++."
+description: "System::Net::WebHeaderCollectionType enum. يعدد أنواع مجموعة رؤوس البروتوكول في C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /ar/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum

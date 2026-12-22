@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::GetAttribute"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::GetAttribute. تُرجع القيمة للخاصية ذات الاسم المحلي ومساحة الاسم المحددين في C++."
+description: "طريقة System::Xml::XmlElement::GetAttribute. تُرجِع قيمة السمة بالاسم المحلي ومساحة الاسم المحددين في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlelement/getattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/getattribute/
 ## XmlElement::GetAttribute(String, String) method
 
 
-يعيد القيمة للخاصية ذات الاسم المحلي المحدد ومسار مساحة الاسم.
+يرجع القيمة للخاصية ذات الاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 virtual String System::Xml::XmlElement::GetAttribute(String localName, String namespaceURI)
@@ -19,12 +19,12 @@ virtual String System::Xml::XmlElement::GetAttribute(String localName, String na
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية المراد استرجاعها. |
-| namespaceURI | String | URI مساحة الاسم للخاصية المراد استرجاعها. |
+| localName | سلسلة | الاسم المحلي للصفة المراد استرجاعها. |
+| namespaceURI | سلسلة | URI مساحة الاسم للصفة المراد استرجاعها. |
 
 ### ReturnValue
 
-قيمة الخاصية المحددة. تُرجع سلسلة فارغة إذا لم يتم العثور على خاصية مطابقة أو إذا لم تكن للخاصية قيمة محددة أو افتراضية.
+قيمة الصفة المحددة. تُرجَع سلسلة فارغة إذا لم يتم العثور على صفة مطابقة أو إذا لم تكن الصفة لها قيمة محددة أو افتراضية.
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ virtual String System::Xml::XmlElement::GetAttribute(String localName, String na
 ## XmlElement::GetAttribute(String) method
 
 
-يعيد القيمة للخاصية ذات الاسم المحدد.
+يرجع القيمة للخاصية ذات الاسم المحدد.
 
 ```cpp
 virtual String System::Xml::XmlElement::GetAttribute(String name)
@@ -44,11 +44,11 @@ virtual String System::Xml::XmlElement::GetAttribute(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية المراد استرجاعها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعقدة المطابقة. |
+| name | سلسلة | اسم الصفة المراد استرجاعها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعنصر المطابق. |
 
 ### ReturnValue
 
-قيمة الخاصية المحددة. تُرجع سلسلة فارغة إذا لم يتم العثور على خاصية مطابقة أو إذا لم تكن للخاصية قيمة محددة أو افتراضية.
+قيمة الصفة المحددة. تُرجَع سلسلة فارغة إذا لم يتم العثور على صفة مطابقة أو إذا لم تكن الصفة لها قيمة محددة أو افتراضية.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::reverse_iterator typedef"
+title: "System::Collections::Generic::SortedList::reverse_iterator تعريف نوع"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::reverse_iterator typedef. نوع المُؤشر العكسي في C++."
+description: "System::Collections::Generic::SortedList::reverse_iterator تعريف نوع. نوع المؤشر العكسي في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.collections.generic/sortedlist/reverse_iterator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedlist/reverse_iterator/
 ## reverse_iterator typedef
 
 
-نوع المكرر العكسي.
+نوع المكرِّر العكسي.
 
 ```cpp
 typedef map_t::reverse_iterator System::Collections::Generic::SortedList< TKey, TValue >::reverse_iterator

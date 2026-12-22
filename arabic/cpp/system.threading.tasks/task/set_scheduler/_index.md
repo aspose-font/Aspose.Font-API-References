@@ -4,7 +4,7 @@ linktitle: "set_Scheduler"
 second_title: "Aspose.Font لـ C++"
 description: "System::Threading::Tasks::Task::set_Scheduler طريقة. يحدد المجدول المرتبط بهذه المهمة في C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ar/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method

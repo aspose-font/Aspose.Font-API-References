@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/captureptr/
 ## CapturePtr typedef
 
 
-مؤشر إلى كائن التقاط فردي.
+مؤشر إلى كائن التقاط واحد.
 
 ```cpp
 typedef SharedPtr<Capture> System::Text::RegularExpressions::CapturePtr

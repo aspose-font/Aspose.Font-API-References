@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::Serialize طريقة"
-linktitle: "Serialize"
+title: "طريقة System::Xml::Serialization::XmlSerializer::Serialize"
+linktitle: "تسلسل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializer::Serialize طريقة. يسلسل المستند إلى XML في C++."
+description: "طريقة System::Xml::Serialization::XmlSerializer::Serialize. تقوم بتسلسل المستند إلى XML في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.serialization/xmlserializer/serialize/
@@ -26,7 +26,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,13 +43,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | --- | --- | --- |
 | دفق | System::SharedPtr\<IO::Stream\> | دفق الوجهة. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) للتسلسل. |
-| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
+| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -74,7 +72,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,13 +89,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | --- | --- | --- |
 | textWriter | System::SharedPtr\<IO::TextWriter\> | دفق الوجهة. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) للتسلسل. |
-| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
+| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -122,7 +118,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -140,13 +135,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | دفق الوجهة. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) للتسلسل. |
-| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
+| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -165,14 +159,13 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | دفق الوجهة. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) للتسلسل. |
-| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
-| encodingStyle | String | النمط المستخدم أثناء تسلسل الكائن. |
+| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
+| encodingStyle | سلسلة | النمط المستخدم أثناء تسلسل الكائن. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)
@@ -192,15 +185,14 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | دفق الوجهة. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) للتسلسل. |
-| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين النطاق. |
-| encodingStyle | String | النمط المستخدم أثناء تسلسل الكائن. |
-| id | String | [Object](../../../system/object/) المعرف لاستخدامه أثناء تسلسله. |
+| مساحات الأسماء | System::SharedPtr\<XmlSerializerNamespaces\> | تخزين مساحة الأسماء. |
+| encodingStyle | سلسلة | النمط المستخدم أثناء تسلسل الكائن. |
+| id | String | [Object](../../../system/object/) معرف لاستخدامه أثناء تسلسله. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::Intersect"
 linktitle: "Intersect"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::Intersect. تستبدل المستطيل الممثل بالكائن الحالي بالمستطيل الناتج عن تقاطعه مع المستطيل الممثل بالكائن المحدد في C++."
+description: "طريقة System::Drawing::RectangleF::Intersect. تستبدل المستطيل المُمَثَّل بالكيان الحالي بالمستطيل الناتج عن تقاطعه مع المستطيل المُمَثَّل بالكيان المحدد في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing/rectanglef/intersect/
@@ -19,18 +19,17 @@ void System::Drawing::RectangleF::Intersect(const RectangleF &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const RectangleF\& | الكائن [RectangleF](../) الذي يمثل المستطيل لتقاطع المستطيل الممثل بالكائن الحالي معه |
+| rect | const RectangleF\& | الكائن [RectangleF](../) الذي يمثل المستطيل لتقاطع المستطيل المُمَثَّل بالكيان الحالي معه |
 
 ## انظر أيضًا
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RectangleF::Intersect(const RectangleF\&, const RectangleF\&) method
 
 
-يعيد مستطيلًا يكون نتيجة تقاطع المستطيلات المحددة.
+يعيد مستطيلًا هو نتيجة تقاطع المستطيلات المحددة.
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::Intersect(const RectangleF &a, const RectangleF &b)
@@ -39,7 +38,7 @@ static RectangleF System::Drawing::RectangleF::Intersect(const RectangleF &a, co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | const RectangleF\& | المستطيل الأول للتقاطع |
+| a | const RectangleF\& | المستطيل الأول للتقاطع |
 | b | const RectangleF\& | المستطيل الثاني للتقاطع |
 
 ### ReturnValue
@@ -48,7 +47,6 @@ static RectangleF System::Drawing::RectangleF::Intersect(const RectangleF &a, co
 
 ## انظر أيضًا
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

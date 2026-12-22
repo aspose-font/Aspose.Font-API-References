@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::EnumConverter::ConvertTo"
+title: "System::ComponentModel::EnumConverter::ConvertTo طريقة"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::EnumConverter::ConvertTo. تقوم بالتحويل الفعلي للنوع؛ غير مُنفَّذة في C++."
+description: "System::ComponentModel::EnumConverter::ConvertTo طريقة. يقوم بالتحويل الفعلي للنوع؛ غير مُنفّذة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.componentmodel/enumconverter/convertto/

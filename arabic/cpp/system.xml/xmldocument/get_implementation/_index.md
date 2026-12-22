@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/get_implementation/
 ## XmlDocument::get_Implementation method
 
 
-يرجع كائن [XmlImplementation](../../xmlimplementation/) للمستند الحالي.
+يعيد كائن [XmlImplementation](../../xmlimplementation/) للمستند الحالي.
 
 ```cpp
 SharedPtr<XmlImplementation> System::Xml::XmlDocument::get_Implementation()

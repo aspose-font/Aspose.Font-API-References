@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/parse/
 ## TimeSpan::Parse(const String\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ.
+يحول السلسلة إلى كائن [TimeSpan](../) مكافئ.
 
 ```cpp
 static TimeSpan System::TimeSpan::Parse(const String &input)
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -71,7 +68,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 ## TimeSpan::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام موفر التنسيق المحدد.
+يحول السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام موفر الصيغة المحدد.
 
 ```cpp
 static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFormatProvider> &provider)
@@ -80,7 +77,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
@@ -89,7 +86,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

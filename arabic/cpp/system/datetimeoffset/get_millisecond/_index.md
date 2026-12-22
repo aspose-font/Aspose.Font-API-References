@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Millisecond طريقة"
+title: "طريقة System::DateTimeOffset::get_Millisecond"
 linktitle: "get_Millisecond"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Millisecond طريقة. يحصل على مكوّن المللي ثانية للكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Millisecond. يحصل على مكوّن المللي ثانية للكيان الحالي في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system/datetimeoffset/get_millisecond/

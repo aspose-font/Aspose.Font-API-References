@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ConvertFromUtf32 method"
+title: "طريقة System::Char::ConvertFromUtf32"
 linktitle: "ConvertFromUtf32"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::ConvertFromUtf32 method. يحول وحدة رمز UTF-32 إلى نسخة من فئة System::String في C++."
+description: "طريقة System::Char::ConvertFromUtf32. يحول وحدة شفرة UTF-32 إلى نسخة من فئة System::String في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/char/convertfromutf32/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/convertfromutf32/
 ## Char::ConvertFromUtf32 method
 
 
-يحول وحدة رمز UTF-32 إلى نسخة من فئة [System::String](../../string/)
+يحول وحدة شفرة UTF-32 إلى نسخة من فئة [System::String](../../string/)
 
 ```cpp
 static String System::Char::ConvertFromUtf32(uint32_t utf32)
@@ -19,11 +19,11 @@ static String System::Char::ConvertFromUtf32(uint32_t utf32)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| utf32 | uint32_t | وحدة رمز UTF-32 للتحويل |
+| utf32 | uint32_t | وحدة شفرة UTF-32 للتحويل |
 
 ### ReturnValue
 
-مثال من فئة [System::String](../../string/) تمثّل وحدة الشيفرة UTF-32 المحددة.
+نسخة من فئة [System::String](../../string/) تمثل وحدة شفرة UTF-32 المحددة
 
 ## انظر أيضًا
 

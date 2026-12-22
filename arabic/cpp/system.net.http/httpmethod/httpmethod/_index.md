@@ -19,7 +19,7 @@ System::Net::Http::HttpMethod::HttpMethod(String method)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| طريقة | String | تمثيل نصي لطريقة HTTP. |
+| طريقة | سلسلة | تمثيل نصي لطريقة HTTP. |
 
 ## انظر أيضًا
 

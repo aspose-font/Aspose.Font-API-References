@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::IsDaylightSavingTime"
+title: "System::DateTime::IsDaylightSavingTime طريقة"
 linktitle: "IsDaylightSavingTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::IsDaylightSavingTime. تحدد ما إذا كانت قيمة التاريخ والوقت الممثلة بواسطة الكائن الحالي تقع ضمن نطاق التوقيت الصيفي للمنطقة الزمنية الحالية في C++."
+description: "System::DateTime::IsDaylightSavingTime طريقة. تحدد ما إذا كانت قيمة التاريخ والوقت الممثلة بواسطة الكائن الحالي تقع ضمن نطاق التوقيت الصيفي للمنطقة الزمنية الحالية في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system/datetime/isdaylightsavingtime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/isdaylightsavingtime/
 ## DateTime::IsDaylightSavingTime method
 
 
-يحدد ما إذا كانت قيمة التاريخ والوقت التي يمثلها الكائن الحالي تقع ضمن نطاق التوقيت الصيفي للمنطقة الزمنية الحالية.
+يحدد ما إذا كانت قيمة التاريخ والوقت الممثلة بالكائن الحالي تقع ضمن نطاق التوقيت الصيفي للمنطقة الزمنية الحالية.
 
 ```cpp
 bool System::DateTime::IsDaylightSavingTime() const

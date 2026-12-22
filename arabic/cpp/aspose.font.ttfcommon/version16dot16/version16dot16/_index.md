@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 منشئ"
 linktitle: "Version16Dot16"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 منشئ. المنشئ في C++."
+description: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttfcommon/version16dot16/version16dot16/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttfcommon/version16dot16/version16dot16/
 ## Version16Dot16::Version16Dot16() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16()
@@ -24,7 +24,7 @@ Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16()
 ## Version16Dot16::Version16Dot16(uint16_t, uint16_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16(uint16_t majorNumber, uint16_t minorNumber)
@@ -34,7 +34,7 @@ Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16(uint16_t majorNumber, ui
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | majorNumber | uint16_t | رقم الإصدار الرئيسي |
-| minorNumber | uint16_t | رقم الإصدار الفرعي |
+| minorNumber | uint16_t | رقم الإصدار الثانوي |
 
 ## انظر أيضًا
 

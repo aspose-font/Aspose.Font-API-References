@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_PaleVioletRed"
+title: "System::Drawing::Pens::get_PaleVioletRed طريقة"
 linktitle: "get_PaleVioletRed"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_PaleVioletRed. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFDB7093 في C++."
+description: "System::Drawing::Pens::get_PaleVioletRed طريقة. يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FFDB7093 في C++."
 type: docs
 weight: 10600
 url: /ar/cpp/system.drawing/pens/get_palevioletred/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_palevioletred/
 ## Pens::get_PaleVioletRed method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFDB7093.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FFDB7093.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PaleVioletRed()

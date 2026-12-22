@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/screen/rectangle_/rectangle_/
 ## Rectangle_::Rectangle_ constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Windows::Forms::Screen::Rectangle_::Rectangle_(int x, int y, int width, int height)

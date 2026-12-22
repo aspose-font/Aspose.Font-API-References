@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::JapaneseCalendar::GetMonth"
+title: "System::Globalization::JapaneseCalendar::GetMonth طريقة"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseCalendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::JapaneseCalendar::GetMonth طريقة. يحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/japanesecalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::JapaneseCalendar::GetMonth(DateTime time) const overr
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

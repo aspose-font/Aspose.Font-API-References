@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::EndPixelProcessing طريقة"
+title: "طريقة System::Drawing::Bitmap::EndPixelProcessing"
 linktitle: "EndPixelProcessing"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::EndPixelProcessing طريقة. يعطل وضع معالجة البكسل في C++."
+description: "طريقة System::Drawing::Bitmap::EndPixelProcessing. تعطل وضع معالجة البكسل في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/bitmap/endpixelprocessing/

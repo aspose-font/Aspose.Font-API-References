@@ -19,7 +19,7 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const UTF7Encoding\& | [Encoding](../../encoding/) لمقارنة المعلمات معه. |
+| other | const UTF7Encoding\& | [Encoding](../../encoding/) للمقارنة مع المعلمات. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 ## انظر أيضًا
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

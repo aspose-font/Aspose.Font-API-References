@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNodeList::Item"
-linktitle: "العنصر"
+title: "System::Xml::XmlNodeList::Item طريقة"
+linktitle: "عنصر"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeList::Item. تسترجع عقدة في الفهرس المحدد في C++."
+description: "System::Xml::XmlNodeList::Item طريقة. تسترجع عقدة في الفهرس المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlnodelist/item/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::Item(int32_t index)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | الفهرس الصفري إلى قائمة العقد. |
+| المؤشر | int32_t | الفهرس الصفري إلى قائمة العقد. |
 
 ### ReturnValue
 
-الـ [XmlNode](../../xmlnode/) بالفهارس المحددة في المجموعة. إذا كان **index** أكبر من أو يساوي عدد العقد في القائمة، فإن هذا يرجع **nullptr**.
+العقدة [XmlNode](../../xmlnode/) ذات الفهرس المحدد في المجموعة. إذا كان **index** أكبر من أو يساوي عدد العقد في القائمة، فإن هذا يُرجِع **nullptr**.
 
 ## انظر أيضًا
 

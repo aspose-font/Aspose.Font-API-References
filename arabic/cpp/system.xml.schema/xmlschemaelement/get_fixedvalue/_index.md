@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_FixedValue"
+title: "System::Xml::Schema::XmlSchemaElement::get_FixedValue طريقة"
 linktitle: "get_FixedValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_FixedValue. تُرجع القيمة الثابتة في C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_FixedValue طريقة. يرجع القيمة الثابتة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_fixedvalue/

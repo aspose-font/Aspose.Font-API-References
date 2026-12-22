@@ -19,7 +19,7 @@ Sockets::AddressFamily System::Net::SocketAddress::get_Family()
 
 ### ReturnValue
 
-عائلة العناوين.
+فئة العنوان.
 ## ملاحظات
 
 

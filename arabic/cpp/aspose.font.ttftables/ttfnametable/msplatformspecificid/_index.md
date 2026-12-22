@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId تعداد"
+title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId enum"
 linktitle: "MSPlatformSpecificId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId تعداد. يمثل تعداد PlatformSpecificId الخاص بمنصة Microsoft في C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId enum. يمثل تعداد PlatformSpecificId الخاص بمنصة Microsoft في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/msplatformspecificid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/msplatformspecificid/
 ## MSPlatformSpecificId enum
 
 
-تمثل تعداد PlatformSpecificId لمنصة مايكروسوفت.
+يمثل تعداد PlatformSpecificId لمنصة Microsoft.
 
 ```cpp
 enum class MSPlatformSpecificId

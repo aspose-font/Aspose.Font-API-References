@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_LingerState طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::get_LingerState"
 linktitle: "get_LingerState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::get_LingerState طريقة. يحصل على قيمة تشير إلى ما إذا كان المقبس سيؤخر الإغلاق في محاولة لإرسال جميع البيانات المعلقة في C++."
+description: "طريقة System::Net::Sockets::TcpClient::get_LingerState. يحصل على قيمة تشير إلى ما إذا كان المقبس سيؤخر الإغلاق في محاولة لإرسال جميع البيانات المعلقة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.sockets/tcpclient/get_lingerstate/

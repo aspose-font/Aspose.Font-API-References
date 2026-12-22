@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::ToString"
+title: "System::DateTime::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::ToString. تُرجع تمثيل النص للقيمة التاريخية والوقتية التي يمثلها الكائن الحالي باستخدام قواعد التنسيق المحددة من قبل الثقافة الحالية في C++."
+description: "System::DateTime::ToString طريقة. يُرجِع تمثيل السلسلة لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام قواعد التنسيق المحددة من قبل الثقافة الحالية في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system/datetime/tostring/
@@ -19,7 +19,7 @@ String System::DateTime::ToString() const
 
 ### ReturnValue
 
-تمثيل النص للقيمة التي يمثلها الكائن الحالي
+تمثيل السلسلة للقيمة التي يمثلها الكائن الحالي
 
 ## انظر أيضًا
 
@@ -64,7 +64,7 @@ String System::DateTime::ToString(const SharedPtr<Globalization::DateTimeFormatI
 ## DateTime::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام معلومات التنسيق المحددة.
+يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام معلومات الصيغة المحددة.
 
 ```cpp
 String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -77,7 +77,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 
 ### ReturnValue
 
-تمثيل النص للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا لمعلومات التنسيق المقدمة من **formatProvider**.
+تمثيل السلسلة للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا لمعلومات التنسيق المقدمة من **formatProvider**.
 
 ## انظر أيضًا
 
@@ -90,7 +90,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 ## DateTime::ToString(const String\&) const method
 
 
-يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام التنسيق المحدد وقواعد التنسيق المحددة من قبل الثقافة الحالية.
+يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام الصيغة المحددة وقواعد التنسيق المحددة من قبل الثقافة الحالية.
 
 ```cpp
 String System::DateTime::ToString(const String &format) const
@@ -103,7 +103,7 @@ String System::DateTime::ToString(const String &format) const
 
 ### ReturnValue
 
-تمثيل النص للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا للتنسيق المحدد بواسطة **format** والثقافة الحالية.
+تمثيل السلسلة للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا للتنسيق المحدد بواسطة **format** والثقافة الحالية.
 
 ## انظر أيضًا
 
@@ -148,7 +148,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<Globaliz
 ## DateTime::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام معلومات التنسيق المحددة.
+يرجع تمثيلًا نصيًا لقيمة التاريخ والوقت التي يمثلها الكائن الحالي باستخدام معلومات الصيغة المحددة.
 
 ```cpp
 String System::DateTime::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -162,7 +162,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 
 ### ReturnValue
 
-تمثيل النص للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا لمعلومات التنسيق المقدمة من **provider** وسلسلة التنسيق **format**.
+تمثيل السلسلة للقيمة التي يمثلها الكائن الحالي مُنسق وفقًا لمعلومات التنسيق المقدمة من **provider** وسلسلة التنسيق **format**.
 
 ## انظر أيضًا
 

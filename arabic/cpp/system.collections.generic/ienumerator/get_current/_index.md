@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerator::get_Current"
+title: "System::Collections::Generic::IEnumerator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerator::get_Current. يحصل على العنصر الحالي في C++."
+description: "طريقة System::Collections::Generic::IEnumerator::get_Current. تحصل على العنصر الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/ienumerator/get_current/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UnicodeEncoding::GetMaxCharCount"
+title: "System::Text::UnicodeEncoding::GetMaxCharCount طريقة"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UnicodeEncoding::GetMaxCharCount. تحصل على الحد الأقصى لعدد الأحرف المطلوبة لفك ترميز عدد محدد من البايتات في C++."
+description: "System::Text::UnicodeEncoding::GetMaxCharCount طريقة. احصل على الحد الأقصى لعدد الأحرف المطلوبة لفك ترميز عدد محدد من البايتات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text/unicodeencoding/getmaxcharcount/
@@ -19,11 +19,11 @@ int System::Text::UnicodeEncoding::GetMaxCharCount(int byte_count) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| byte_count | int | عدد البايتات المطلوب فك تشفيرها. |
+| byte_count | int | عدد البايتات للفك. |
 
 ### ReturnValue
 
-عدد البايتات الكافي لفك تشفير أي سلسلة بطول حرفي معين.
+عدد البايتات الكافية لفك تشفير أي سلسلة بطول حرف معين.
 
 ## انظر أيضًا
 

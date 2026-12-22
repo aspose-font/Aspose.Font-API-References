@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::CloneNode طريقة"
+title: "طريقة System::Xml::XmlElement::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::CloneNode. تُنشئ نسخة مكررة من هذه العقدة في C++."
+description: "طريقة System::Xml::XmlElement::CloneNode. تنشئ نسخة مكررة من هذه العقدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlelement/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlElement::CloneNode(bool deep) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| deep | bool | **true** لاستنساخ الشجرة الفرعية بشكل متكرر تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط (ومع خصائصها إذا كانت العقدة [XmlElement](../)). |
+| deep | bool | **true** لاستنساخ الشجرة الفرعية بشكل متكرر تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط (وبعض السمات إذا كانت العقدة [XmlElement](../)). |
 
 ### ReturnValue
 

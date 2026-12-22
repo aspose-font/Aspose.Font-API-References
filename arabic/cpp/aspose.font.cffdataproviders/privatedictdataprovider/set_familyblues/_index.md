@@ -10,10 +10,10 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyblue
 ## PrivateDictDataProvider::set_FamilyBlues method
 
 
-الحصول على/تعيين FamilyBlues.
+الحصول/التعيين FamilyBlues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## انظر أيضًا

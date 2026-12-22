@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Cookie::get_CommentUri"
+title: "System::Net::Cookie::get_CommentUri طريقة"
 linktitle: "get_CommentUri"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Cookie::get_CommentUri. يحصل على قيمة السمة ''CommentURL'' في C++."

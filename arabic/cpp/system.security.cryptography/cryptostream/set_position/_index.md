@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/set_position/
 ## CryptoStream::set_Position method
 
 
-يتم التمرير إلى موضع في الدفق. غير مدعوم.
+يتم تموضع الموضع في التدفق. غير مدعوم.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::set_Position(int64_t value) override

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/regiondata/get_data/
 ## RegionData::get_Data method
 
 
-يعيد مصفوفة بايت تحتوي على بيانات تُعرّف منطقة.
+يرجع مصفوفة بايت تحتوي على بيانات تُعرّف منطقة.
 
 ```cpp
 ArrayPtr<uint8_t> System::Drawing::Drawing2D::RegionData::get_Data()

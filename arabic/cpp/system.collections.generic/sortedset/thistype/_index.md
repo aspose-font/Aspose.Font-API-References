@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedSet::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedSet::ThisType typedef. النوع الذاتي في C++."
+description: "System::Collections::Generic::SortedSet::ThisType typedef. نوع الذات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/sortedset/thistype/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/sortedset/thistype/
 النوع الذاتي.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisType =  System::Collections::Generic::SortedSet<T>
+using System::Collections::Generic::SortedSet< T >::ThisType = System::Collections::Generic::SortedSet<T>
 ```
 
 ## انظر أيضًا

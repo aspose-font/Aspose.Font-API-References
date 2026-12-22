@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::IsLeapYear طريقة"
+title: "طريقة System::Globalization::JulianCalendar::IsLeapYear"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JulianCalendar::IsLeapYear طريقة. يتحقق مما إذا كانت السنة كبيسة في C++."
+description: "طريقة System::Globalization::JulianCalendar::IsLeapYear. يتحقق مما إذا كان العام كبيسًا في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/juliancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ bool System::Globalization::JulianCalendar::IsLeapYear(int year, int era) const 
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 

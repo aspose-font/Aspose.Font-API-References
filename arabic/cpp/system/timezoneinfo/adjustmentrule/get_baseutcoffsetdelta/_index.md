@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_baseutcoffsetdelta/
 ## AdjustmentRule::get_BaseUtcOffsetDelta method
 
 
-تُرجع فرقاً (delta) عن إزاحة UTC الافتراضية.
+تُرجع فرقًا (دلتا) عن إزاحة UTC الافتراضية.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::AdjustmentRule::get_BaseUtcOffsetDelta() const

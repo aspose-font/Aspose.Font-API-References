@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::BitArray::Enumerator::Enumerator constructor"
-linktitle: "المُعدِّد"
+title: "منشئ System::Collections::BitArray::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::BitArray::Enumerator::Enumerator constructor. ينشئ عدّاد التعداد في C++."
+description: "منشئ System::Collections::BitArray::Enumerator::Enumerator. ينشئ المُعدِّد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/bitarray/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ مُعدِّد.
+ينشئ المُعدِّد.
 
 ```cpp
 System::Collections::BitArray::Enumerator::Enumerator(const SharedPtr<BitArray> &parent)
@@ -24,7 +24,6 @@ System::Collections::BitArray::Enumerator::Enumerator(const SharedPtr<BitArray> 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [BitArray](../../)
 * Class [Enumerator](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

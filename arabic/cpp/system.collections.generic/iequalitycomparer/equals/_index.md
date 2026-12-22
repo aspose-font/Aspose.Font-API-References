@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEqualityComparer::Equals طريقة"
+title: "طريقة System::Collections::Generic::IEqualityComparer::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEqualityComparer::Equals طريقة. معلومات RTTI في C++."
+description: "طريقة System::Collections::Generic::IEqualityComparer::Equals. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/iequalitycomparer/equals/
@@ -20,15 +20,15 @@ virtual bool System::Collections::Generic::IEqualityComparer<T>::Equals(T x, T y
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | x | T | كائن الجانب الأيسر. |
-| y | T | كائن RHS. |
+| y | T | كائن الجانب الأيمن. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
 ## ملاحظات
 
 
-يتحقق مما إذا كان كائنان متساويان.
+يتحقق مما إذا كان الكائنان متساويين.
 ## انظر أيضًا
 
 * Class [IEqualityComparer](../)

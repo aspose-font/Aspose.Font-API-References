@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType طريقة"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType method"
 linktitle: "get_BaseType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType طريقة. تُرجع معلومات حول النوع الأساسي في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType method. يرجع معلومات عن النوع الأساسي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetype/
 ## XmlSchemaSimpleTypeRestriction::get_BaseType method
 
 
-يعيد معلومات حول النوع الأساسي.
+يعيد معلومات عن النوع الأساسي.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseType()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeRestricti
 
 ### ReturnValue
 
-النوع الأساسي للعنصر **simpleType**.
+النوع الأساسي لعنصر **simpleType**.
 
 ## انظر أيضًا
 

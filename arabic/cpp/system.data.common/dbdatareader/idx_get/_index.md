@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbDataReader::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::Common::DbDataReader::idx_get طريقة. يحصل على العنصر حسب الفهرس في C++."
+description: "طريقة System::Data::Common::DbDataReader::idx_get. يحصل على العنصر حسب الفهرس في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data.common/dbdatareader/idx_get/
@@ -23,12 +23,11 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(int ordina
 
 ### ReturnValue
 
-قيمة العنصر المغلفة.
+قيمة العنصر المعبأة.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,16 +43,15 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(String nam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم العنصر. |
+| name | سلسلة | اسم العنصر. |
 
 ### ReturnValue
 
-قيمة العنصر المغلفة.
+قيمة العنصر المعبأة.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

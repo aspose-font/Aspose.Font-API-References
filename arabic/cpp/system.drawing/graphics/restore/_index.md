@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Graphics::Restore"
-linktitle: "استعادة"
+linktitle: "Restore"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Graphics::Restore. تستعيد حالة هذا الكائن من الحالة المحفوظة في C++."
 type: docs

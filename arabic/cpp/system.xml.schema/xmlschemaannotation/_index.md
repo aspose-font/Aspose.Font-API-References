@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Xml::Schema::XmlSchemaAnnotation"
+title: "System::Xml::Schema::XmlSchemaAnnotation class"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Schema::XmlSchemaAnnotation. تمثّل عنصر التعليق (annotation) الخاص باتحاد شبكة الويب العالمية (W3C) في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation class. يمثل عنصر annotation الخاص بـ World Wide Web Consortium (W3C) في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaannotation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotation/
 ## XmlSchemaAnnotation class
 
 
-يمثّل عنصر **annotation** الخاص باتحاد شبكة الويب العالمية (W3C) [Web](../../system.web/).
+يمثل عنصر **annotation** الخاص بـ World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
@@ -20,22 +20,22 @@ class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Id](./get_id/)() | إرجاع معرف السلسلة. |
-| [get_Items](./get_items/)() | يعيد مجموعة **Items** التي تُستخدم لتخزين العناصر الفرعية **appinfo** و **documentation**. |
+| [get_Id](./get_id/)() | يعيد معرف السلسلة. |
+| [get_Items](./get_items/)() | يعيد مجموعة **Items** المستخدمة لتخزين العناصر الفرعية **appinfo** و **documentation**. |
 | [get_UnhandledAttributes](./get_unhandledattributes/)() | يعيد السمات المؤهلة التي لا تنتمي إلى مساحة الاسم المستهدفة للمخطط. |
 | [set_Id](./set_id/)(const String\&) | يضبط معرف السلسلة. |
 | [set_UnhandledAttributes](./set_unhandledattributes/)(const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\&) | يضبط السمات المؤهلة التي لا تنتمي إلى مساحة الاسم المستهدفة للمخطط. |
-| [XmlSchemaAnnotation](./xmlschemaannotation/)() | يُنشئ مثيلاً جديدًا من الفئة [XmlSchemaAnnotation](./). |
+| [XmlSchemaAnnotation](./xmlschemaannotation/)() | يُنشئ مثيلًا جديدًا من الفئة [XmlSchemaAnnotation](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

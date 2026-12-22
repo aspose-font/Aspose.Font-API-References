@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_MaxCharactersInDocument طريقة"
 linktitle: "set_MaxCharactersInDocument"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::set_MaxCharactersInDocument. تحدد قيمة تشير إلى الحد الأقصى المسموح لعدد الأحرف في مستند XML. القيمة صفر (0) تعني عدم وجود حدود لحجم مستند XML. القيمة غير الصفرية تحدد الحد الأقصى للحجم، بالأحرف في C++."
+description: "System::Xml::XmlReaderSettings::set_MaxCharactersInDocument طريقة. يحدد قيمة تشير إلى الحد الأقصى المسموح به لعدد الأحرف في مستند XML. القيمة صفر (0) تعني عدم وجود حدود لحجم مستند XML. القيمة غير الصفرية تحدد الحد الأقصى للحجم، بالأحرف في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.xml/xmlreadersettings/set_maxcharactersindocument/
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_MaxCharactersInDocument(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة التي سيتم تعيينها. |
+| القيمة | int64_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

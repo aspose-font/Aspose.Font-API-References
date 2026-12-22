@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_contentmd5/
 ## HttpContentHeaders::get_ContentMD5 method
 
 
-يسترجع قيمة من رأس 'Content-MD5'.
+يحصل على قيمة رأس 'Content-MD5'.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5()

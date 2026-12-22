@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetCreationTime طريقة"
+title: "طريقة System::IO::Directory::GetCreationTime"
 linktitle: "GetCreationTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::GetCreationTime طريقة. تُرجع وقت الإنشاء للكيان المحدد كوقت محلي في C++."
+description: "طريقة System::IO::Directory::GetCreationTime. تُرجع وقت الإنشاء للكيان المحدد كوقت محلي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/directory/getcreationtime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directory/getcreationtime/
 ## Directory::GetCreationTime method
 
 
-يعيد وقت الإنشاء للكيان المحدد بالتوقيت المحلي.
+يعيد وقت إنشاء الكيان المحدد بالتوقيت المحلي.
 
 ```cpp
 static DateTime System::IO::Directory::GetCreationTime(const String &path)

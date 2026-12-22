@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/set_dualmode/
 ## Socket::set_DualMode method
 
 
-يضبط قيمة تشير إلى ما إذا كان المقبس في وضع dual-mode.
+يضبط قيمة تشير إلى ما إذا كان المقبس في الوضع المزدوج.
 
 ```cpp
 void System::Net::Sockets::Socket::set_DualMode(bool value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_DualMode(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

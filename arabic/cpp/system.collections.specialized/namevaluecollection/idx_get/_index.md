@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::NameValueCollection::idx_get"
+title: "System::Collections::Specialized::NameValueCollection::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::idx_get. تحصل على القيمة عند الفهرس المحدد في C++."
+description: "System::Collections::Specialized::NameValueCollection::idx_get طريقة. يجلب القيمة عند الفهرس المحدد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.specialized/namevaluecollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/namevaluecollection/idx_get/
 ## NameValueCollection::idx_get method
 
 
-يحصل على القيمة في الفهرس المحدد.
+يحصل على القيمة عند الفهرس المحدد.
 
 ```cpp
 String System::Collections::Specialized::NameValueCollection::idx_get(const String &name)

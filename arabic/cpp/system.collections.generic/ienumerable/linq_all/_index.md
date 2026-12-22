@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ienumerable/linq_all/
 ## IEnumerable::LINQ_All method
 
 
-يحدد ما إذا كانت جميع عناصر التسلسل تفي بشرط.
+يحدد ما إذا كانت جميع عناصر التسلسل تحقق شرطًا.
 
 ```cpp
 bool System::Collections::Generic::IEnumerable<T>::LINQ_All(std::function<bool(T)> predicate)
@@ -19,11 +19,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_All(std::function<bool(T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | std::function\<bool(T)> | دالة لاختبار كل عنصر وفق شرط. |
+| دالة شرطية | std::function\<bool(T)> | دالة لاختبار كل عنصر وفق شرط. |
 
 ### ReturnValue
 
-true إذا مر كل عنصر من تسلسل المصدر بالاختبار في الدالة المحددة، أو إذا كان التسلسل فارغًا؛ وإلا، false.
+صحيح إذا كان كل عنصر من تسلسل المصدر يمر بالاختبار في الدالة المحددة، أو إذا كان التسلسل فارغًا؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

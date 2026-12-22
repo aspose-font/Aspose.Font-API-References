@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Match::get_Groups"
+title: "System::Text::RegularExpressions::Match::get_Groups طريقة"
 linktitle: "get_Groups"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Match::get_Groups. يحصل على قائمة المجموعات في C++."
+description: "System::Text::RegularExpressions::Match::get_Groups طريقة. يحصل على قائمة المجموعات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text.regularexpressions/match/get_groups/

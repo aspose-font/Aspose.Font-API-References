@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_ChainPolicy في System::Security::Cryptography::X509Certificates::X509Chain"
+title: "System::Security::Cryptography::X509Certificates::X509Chain::get_ChainPolicy method"
 linktitle: "get_ChainPolicy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_ChainPolicy في System::Security::Cryptography::X509Certificates::X509Chain. غير مُنفَّذة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Chain::get_ChainPolicy method. غير مُنفَّذ في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509chain/get_chainpolicy/

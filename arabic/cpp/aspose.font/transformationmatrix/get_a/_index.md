@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/get_a/
 ## TransformationMatrix::get_A method
 
 
-يحصل على قيمة A في مصفوفة التحويل.
+يحصل على قيمة مصفوفة التحويل A.
 
 ```cpp
 double Aspose::Font::TransformationMatrix::get_A() const

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlWhitespace::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWhitespace::set_Value. تقوم بتعيين قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlWhitespace::set_Value. تُعيّن قيمة العقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlwhitespace/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlWhitespace::set_Value(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

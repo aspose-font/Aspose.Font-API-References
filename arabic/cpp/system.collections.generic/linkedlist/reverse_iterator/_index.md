@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/reverse_iterator/
 ## reverse_iterator typedef
 
 
-نوع المكرر العكسي.
+نوع المكرِّر العكسي.
 
 ```cpp
 typedef list_t::reverse_iterator System::Collections::Generic::LinkedList< T >::reverse_iterator

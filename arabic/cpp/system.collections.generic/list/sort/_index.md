@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Sort طريقة"
-linktitle: "فرز"
+title: "طريقة System::Collections::Generic::List::Sort"
+linktitle: "ترتيب"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::Sort طريقة. يقوم بفرز العناصر في القائمة باستخدام المقارن الافتراضي في C++."
+description: "طريقة System::Collections::Generic::List::Sort. تقوم بترتيب العناصر في القائمة باستخدام المقارن الافتراضي في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.collections.generic/list/sort/
@@ -33,7 +33,7 @@ void System::Collections::Generic::List<T>::Sort(Comparison<T> comparison, bool)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) للاستخدام |
+| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) للاستخدام. |
 
 ## انظر أيضًا
 
@@ -53,7 +53,7 @@ void System::Collections::Generic::List<T>::Sort(const SharedPtr<System::Collect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مقارن | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | المقارن للاستخدام |
+| مقارن | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | المقارن للاستخدام. |
 
 ## انظر أيضًا
 
@@ -74,9 +74,9 @@ void System::Collections::Generic::List<T>::Sort(int index, int count, SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس بداية الجزء. |
-| count | int | حجم القطعة. |
-| مقارن | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | المقارن للاستخدام |
+| المؤشر | int | فهرس بداية الجزء. |
+| عدد | int | حجم الجزء. |
+| مقارن | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | المقارن للاستخدام. |
 
 ## انظر أيضًا
 

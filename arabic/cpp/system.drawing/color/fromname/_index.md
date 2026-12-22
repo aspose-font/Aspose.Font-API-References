@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::FromName"
+title: "System::Drawing::Color::FromName طريقة"
 linktitle: "FromName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::FromName. تنشئ مثيلاً لفئة Color تمثل لونًا بالاسم المحدد في C++."
+description: "System::Drawing::Color::FromName طريقة. تُنشئ مثيلًا من فئة Color يمثل لونًا بالاسم المحدد في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing/color/fromname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/fromname/
 ## Color::FromName method
 
 
-تنشئ مثيلاً لفئة [Color](../) تمثل لونًا بالاسم المحدد.
+ينشئ نسخة من فئة [Color](../) التي تمثل لونًا بالاسم المحدد.
 
 ```cpp
 static Color System::Drawing::Color::FromName(const String &name)
@@ -23,11 +23,10 @@ static Color System::Drawing::Color::FromName(const String &name)
 
 ### ReturnValue
 
-مثيل لفئة [Color](../) تمثل لونًا مسمى **name**
+نسخة من فئة [Color](../) التي تمثل لونًا باسم **name**
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Class [String](../../../system/string/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

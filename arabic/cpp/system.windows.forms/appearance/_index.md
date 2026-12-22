@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Appearance تعداد"
+title: "التعداد System::Windows::Forms::Appearance"
 linktitle: "Appearance"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Appearance تعداد. يحدد مظهر التحكم في C++."
+description: "التعداد System::Windows::Forms::Appearance. يحدد مظهر التحكم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.windows.forms/appearance/
@@ -20,7 +20,7 @@ enum class Appearance
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Normal | 0 | المظهر الافتراضي المحدد بواسطة فئة التحكم. |
+| عادي | 0 | المظهر الافتراضي المحدد بواسطة فئة التحكم. |
 | Button | 1 | مظهر زر [Windows](../../system.windows/). |
 
 ## انظر أيضًا

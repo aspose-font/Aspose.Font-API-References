@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_CheckCharacters"
+title: "System::Xml::XmlReaderSettings::get_CheckCharacters طريقة"
 linktitle: "get_CheckCharacters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_CheckCharacters. تُرجع قيمة تُشير إلى ما إذا كان يجب إجراء فحص الأحرف في C++."
+description: "System::Xml::XmlReaderSettings::get_CheckCharacters طريقة. يرجع قيمة تشير إلى ما إذا كان يجب إجراء فحص الأحرف في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlreadersettings/get_checkcharacters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_checkcharacters/
 ## XmlReaderSettings::get_CheckCharacters method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب إجراء فحص الأحرف.
+يرجع قيمة تشير إلى ما إذا كان يجب إجراء فحص الأحرف.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_CheckCharacters()

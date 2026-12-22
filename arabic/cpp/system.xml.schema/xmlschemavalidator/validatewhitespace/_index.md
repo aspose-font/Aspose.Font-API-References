@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace method"
 linktitle: "ValidateWhitespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace. تتحقق مما إذا كانت المسافة البيضاء في السلسلة المحددة مسموحًا بها في سياق العنصر الحالي، وتجمع المسافة البيضاء للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace. تتحقق مما إذا كانت المسافة البيضاء في السلسلة المحددة مسموح بها في سياق العنصر الحالي، وتجمع المسافة البيضاء للتحقق إذا كان العنصر الحالي يحتوي على محتوى بسيط في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elementValue | const String\& | سلسلة **string** للمسافة البيضاء للتحقق في سياق العنصر الحالي. |
+| elementValue | const String\& | سلسلة **string** مسافة بيضاء للتحقق في سياق العنصر الحالي. |
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | استدعاء رد نداء [XmlValueGetter](../../xmlvaluegetter/) يُستخدم لتمرير قيمة المسافة البيضاء كنوع متوافق مع نوع تعريف لغة تعريف XML [Schema](../../) (XSD) للخاصية. |
+| elementValue | XmlValueGetter | استدعاء رد نداء [XmlValueGetter](../../xmlvaluegetter/) يُستخدم لتمرير قيمة المسافة البيضاء كنوع متوافق مع نوع لغة تعريف XML [Schema](../../) (XSD) للخاصية. |
 
 ## انظر أيضًا
 

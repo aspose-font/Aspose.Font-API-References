@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/match/match/
 ## Match::Match constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Match::Match(const UStringPtr &source, int index, int length)

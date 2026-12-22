@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo مُنشئ"
+title: "منشئ System::Diagnostics::ProcessStartInfo::ProcessStartInfo"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo مُنشئ. ينشئ كائن معلومات بدء فارغ في C++."
+description: "منشئ System::Diagnostics::ProcessStartInfo::ProcessStartInfo. ينشئ كائن معلومات بدء فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.diagnostics/processstartinfo/processstartinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/processstartinfo/processstartinfo/
 ## ProcessStartInfo::ProcessStartInfo() constructor
 
 
-ينشئ كائن معلومات بدء فارغ.
+ينشئ كائن start info فارغ.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
@@ -24,7 +24,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
 ## ProcessStartInfo::ProcessStartInfo(const String\&) constructor
 
 
-ينشئ كائن معلومات بدء.
+ينشئ كائن start info.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
@@ -44,7 +44,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
 ## ProcessStartInfo::ProcessStartInfo(const String\&, const String\&) constructor
 
 
-ينشئ كائن معلومات بدء.
+ينشئ كائن start info.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, const String &arguments)
@@ -54,7 +54,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fileName | const String\& | اسم الملف أو المسار. |
-| arguments | const String\& | وسائط [Process](../../process/). |
+| arguments | const String\& | [Process](../../process/) وسائط. |
 
 ## انظر أيضًا
 

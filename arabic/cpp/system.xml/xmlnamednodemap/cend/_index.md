@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNamedNodeMap::cend"
 linktitle: "cend"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamedNodeMap::cend. تحصل على مكرّر لعنصر غير موجود خلف العنصر الأخير في المجموعة في C++."
+description: "طريقة System::Xml::XmlNamedNodeMap::cend. تحصل على مُكرِّر لعنصر غير موجود خلف العنصر الأخير في المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlnamednodemap/cend/
@@ -19,7 +19,7 @@ iterator System::Xml::XmlNamedNodeMap::cend() const noexcept
 
 ### ReturnValue
 
-مكرّر يشير إلى العنصر خلف العنصر الأخير في المجموعة.
+مُكرِّر يشير إلى العنصر خلف العنصر الأخير في المجموعة.
 
 ## انظر أيضًا
 

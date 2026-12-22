@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_Data طريقة"
+title: "طريقة System::Xml::XmlProcessingInstruction::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::set_Data طريقة. يضبط محتوى تعليمات المعالجة، مستثنياً الهدف في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::set_Data. تُحدد محتوى تعليمات المعالجة، مستثنية الهدف في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlprocessinginstruction/set_data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlprocessinginstruction/set_data/
 ## XmlProcessingInstruction::set_Data method
 
 
-يضبط محتوى التعليمة المعالجة، مستثنياً الهدف.
+يضبط محتوى تعليمة المعالجة، مستثنياً الهدف.
 
 ```cpp
 void System::Xml::XmlProcessingInstruction::set_Data(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::set_Data(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

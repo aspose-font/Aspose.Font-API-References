@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_StatusCode(HttpStatusCode value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | HttpStatusCode | القيمة التي سيتم تعيينها. |
+| القيمة | HttpStatusCode | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

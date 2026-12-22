@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/operator!=/
 ## Rectangle::operator!= method
 
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ```cpp
 bool System::Drawing::Rectangle::operator!=(std::nullptr_t) const

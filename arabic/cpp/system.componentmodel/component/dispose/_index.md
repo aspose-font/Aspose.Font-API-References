@@ -2,7 +2,7 @@
 title: "طريقة System::ComponentModel::Component::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::Component::Dispose. دعم نمط القابل للتصرف؛ لا تقوم بأي شيء في C++."
+description: "طريقة System::ComponentModel::Component::Dispose. دعم نمط القابل للتصرف؛ لا يفعل شيئًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.componentmodel/component/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/component/dispose/
 ## Component::Dispose method
 
 
-دعم نمط القابل للتصرف؛ لا يفعل شيئًا.
+دعم نمط القابل للتصرف؛ لا يفعل شيئاً.
 
 ```cpp
 void System::ComponentModel::Component::Dispose(bool disposing=false)
@@ -19,7 +19,7 @@ void System::ComponentModel::Component::Dispose(bool disposing=false)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| disposing | bool | يشير إلى ما إذا كانت طريقة [Dispose()](./) قد تم استدعاؤها من طريقة [Dispose()](./) بدلاً من المُنهي؛ يتم تجاهلها. |
+| disposing | bool | يشير إلى ما إذا كانت طريقة [Dispose()](./) تُستدعى من طريقة [Dispose()](./) بدلاً من المُنهي؛ تم التجاهل. |
 
 ## انظر أيضًا
 

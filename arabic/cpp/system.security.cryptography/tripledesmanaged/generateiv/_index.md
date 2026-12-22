@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::TripleDESManaged::GenerateIV"
+title: "System::Security::Cryptography::TripleDESManaged::GenerateIV method. طريقة System::Security::Cryptography::TripleDESManaged::GenerateIV"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::TripleDESManaged::GenerateIV. ينشئ قيمة أولية عشوائية ويخزنها في داخل الخوارزمية في C++."
+description: "System::Security::Cryptography::TripleDESManaged::GenerateIV method. تنشئ قيمة أولية عشوائية وتخزنها في البنية الداخلية للخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/tripledesmanaged/generateiv/

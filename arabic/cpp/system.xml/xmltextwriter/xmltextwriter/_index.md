@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::XmlTextWriter::XmlTextWriter"
+title: "System::Xml::XmlTextWriter::XmlTextWriter مُنشئ"
 linktitle: "XmlTextWriter"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlTextWriter::XmlTextWriter. ينشئ مثيلًا من فئة XmlTextWriter باستخدام الدفق المحدد والترميز في C++."
+description: "System::Xml::XmlTextWriter::XmlTextWriter مُنشئ. ينشئ مثيلًا من فئة XmlTextWriter باستخدام الدفق المحدد والترميز في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmltextwriter/xmltextwriter/
@@ -20,7 +20,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::Stream> &w, const 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | w | const SharedPtr\<IO::Stream\>\& | الدفق الذي تريد الكتابة إليه. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز المراد إنشاؤه. إذا كان الترميز هو **nullptr** فإنه يكتب الدفق كـ UTF-8 ويُهمل سمة الترميز من **ProcessingInstruction**. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز لإنشائه. إذا كان الترميز هو **nullptr** فإنه يكتب الدفق كـ UTF-8 ويُهمل سمة الترميز من **ProcessingInstruction**. |
 
 ## انظر أيضًا
 
@@ -42,7 +42,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const SharedPtr<IO::TextWriter> &w)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| w | const SharedPtr\<IO::TextWriter\>\& | كاتب النص للكتابة إليه. يُفترض أن كاتب النص مضبوط مسبقًا على الترميز الصحيح. |
+| w | const SharedPtr\<IO::TextWriter\>\& | كاتب النص للكتابة إليه. يُفترض أن كاتب النص مضبوط بالفعل على الترميز الصحيح. |
 
 ## انظر أيضًا
 
@@ -64,7 +64,7 @@ System::Xml::XmlTextWriter::XmlTextWriter(const String &filename, const SharedPt
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم الملف للكتابة إليه. إذا كان الملف موجودًا، يتم تقصيره وإعادة كتابة المحتوى الجديد. |
-| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز المراد إنشاؤه. إذا كان الترميز هو **nullptr** فإنه يكتب الملف كـ UTF-8 ويُهمل سمة الترميز من **ProcessingInstruction**. |
+| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز الذي سيتم إنشاؤه. إذا كان الترميز **nullptr** فإنه يكتب الملف كـ UTF-8 ويتجاهل سمة الترميز من **ProcessingInstruction**. |
 
 ## انظر أيضًا
 

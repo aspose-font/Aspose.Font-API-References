@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::Finalize طريقة"
+title: "طريقة System::IO::FileSystemInfo::Finalize"
 linktitle: "Finalize"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::Finalize طريقة. لا يفعل شيئًا في C++."
+description: "طريقة System::IO::FileSystemInfo::Finalize. لا تقوم بأي شيء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/filesysteminfo/finalize/

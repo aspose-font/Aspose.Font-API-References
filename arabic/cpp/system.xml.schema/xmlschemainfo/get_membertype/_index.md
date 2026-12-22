@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaInfo::get_MemberType"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaInfo::get_MemberType. تُرجع نوع المخطط الديناميكي لهذه العقدة XML التي تم التحقق منها في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaInfo::get_MemberType. يعيد نوع المخطط الديناميكي لعقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemainfo/get_membertype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/get_membertype/
 ## XmlSchemaInfo::get_MemberType method
 
 
-يعيد نوع المخطط الديناميكي لهذه العقدة XML التي تم التحقق منها.
+يرجع نوع المخطط الديناميكي لهذه العقدة XML التي تم التحقق منها.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaInfo::get_MemberType() override
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaInfo::get_MemberTyp
 
 ### ReturnValue
 
-كائن [XmlSchemaSimpleType](../../xmlschemasimpletype/).
+كائن من [XmlSchemaSimpleType](../../xmlschemasimpletype/).
 
 ## انظر أيضًا
 

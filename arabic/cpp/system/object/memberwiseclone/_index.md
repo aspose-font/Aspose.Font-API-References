@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Object::MemberwiseClone"
-linktitle: "MemberwiseClone"
+title: "System::Object::MemberwiseClone method"
+linktitle: "نسخ عضوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::MemberwiseClone. مشابه لطريقة C# Object.MemberwiseClone(). يتيح استنساخ الأنواع المخصصة في C++."
+description: "System::Object::MemberwiseClone method. مماثل لطريقة C# Object.MemberwiseClone(). يتيح استنساخ الأنواع المخصصة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/object/memberwiseclone/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/memberwiseclone/
 ## Object::MemberwiseClone method
 
 
-مشابه لطريقة C# [Object.MemberwiseClone()](./). يتيح استنساخ الأنواع المخصصة.
+مماثل لطريقة C# [Object.MemberwiseClone()](./). يتيح استنساخ الأنواع المخصصة.
 
 ```cpp
 virtual ptr System::Object::MemberwiseClone() const

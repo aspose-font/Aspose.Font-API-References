@@ -4,7 +4,7 @@ linktitle: "tuple"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة tuple لفئة System::ValueTuple في C++."
 type: docs
-weight: 900
+weight: 1300
 url: /ar/cpp/system/valuetuple/tuple/
 ---
 ## ValueTuple::tuple() method

@@ -2,7 +2,7 @@
 title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect_all_slots"
 linktitle: "disconnect_all_slots"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect_all_slots. يزيل جميع المفوضين من مجموعة المفوضين في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect_all_slots. تُزيل جميع المفوضين من مجموعة المفوضين في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/disconnect_all_slots/

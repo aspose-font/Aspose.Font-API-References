@@ -4,7 +4,7 @@ linktitle: "System::Xml::Xsl::Runtime"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام نطاق System::Xml::Xsl::Runtime في C++."
 type: docs
-weight: 8400
+weight: 9600
 url: /ar/cpp/system.xml.xsl.runtime/
 ---
 
@@ -14,4 +14,4 @@ url: /ar/cpp/system.xml.xsl.runtime/
 
 | الفئة | الوصف |
 | --- | --- |
-| [StringConcat](./stringconcat/) | يقوم بدمج السلاسل عندما لا يكون عدد السلاسل معروفًا مسبقًا. |
+| [StringConcat](./stringconcat/) | يقوم بدمج السلاسل عندما لا يُعرف عدد السلاسل مسبقًا. |

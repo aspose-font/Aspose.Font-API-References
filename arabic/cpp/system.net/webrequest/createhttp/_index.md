@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebRequest::CreateHttp"
+title: "System::Net::WebRequest::CreateHttp طريقة"
 linktitle: "CreateHttp"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::CreateHttp. تنشئ نسخة جديدة من فئة WebRequest باستخدام عنوان URI المحدد في C++."
+description: "System::Net::WebRequest::CreateHttp طريقة. ينشئ نسخة جديدة من الفئة WebRequest باستخدام الـ URI المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webrequest/createhttp/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/createhttp/
 ## WebRequest::CreateHttp(String) method
 
 
-ينشئ مثيلاً جديداً من الفئة [WebRequest](../) باستخدام عنوان URI المحدد.
+ينشئ نسخة جديدة من الفئة [WebRequest](../) باستخدام URI المحدد.
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(String requestUriString)
@@ -23,12 +23,12 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 ### ReturnValue
 
-مثال جديد من فئة WebRequest.
+مثال جديد من فئة WebRequest-class.
 ## ملاحظات
 
 
 
-سيتم إلقاء استثناء NotSupportedException عندما يبدأ عنوان URI المحدد بأي مخطط غير [http://](http://) أو [https://](https://).
+سيتم إلقاء استثناء NotSupportedException عندما يبدأ الـ URI المحدد بأي مخطط باستثناء [http://](http://) أو [https://](https://).
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 ## WebRequest::CreateHttp(System::SharedPtr\<Uri\>) method
 
 
-ينشئ مثيلاً جديداً من الفئة [WebRequest](../) باستخدام عنوان URI المحدد.
+ينشئ نسخة جديدة من الفئة [WebRequest](../) باستخدام URI المحدد.
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(System::SharedPtr<Uri> requestUri)
@@ -54,12 +54,12 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 ### ReturnValue
 
-مثال جديد من فئة WebRequest.
+مثال جديد من فئة WebRequest-class.
 ## ملاحظات
 
 
 
-سيتم إلقاء استثناء NotSupportedException عندما يبدأ عنوان URI المحدد بأي مخطط غير [http://](http://) أو [https://](https://).
+سيتم إلقاء استثناء NotSupportedException عندما يبدأ الـ URI المحدد بأي مخطط باستثناء [http://](http://) أو [https://](https://).
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DefaultBoxedValue::is"
+title: "System::DefaultBoxedValue::is طريقة"
 linktitle: "هو"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DefaultBoxedValue::is. تحدد ما إذا كان نوع القيمة المعبأة التي يمثلها الكائن الحالي هو V في C++."
+description: "System::DefaultBoxedValue::is طريقة. يحدد ما إذا كان نوع القيمة المعبأة التي يمثلها الكائن الحالي هو V في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/defaultboxedvalue/is/

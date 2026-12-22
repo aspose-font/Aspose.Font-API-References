@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Minute طريقة"
+title: "طريقة System::DateTimeOffset::get_Minute"
 linktitle: "get_Minute"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Minute طريقة. يحصل على جزء الدقيقة من الكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Minute. يحصل على مكوّن الدقيقة للكائن الحالي في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/datetimeoffset/get_minute/

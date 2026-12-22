@@ -2,7 +2,7 @@
 title: "فئة Aspose::Font::IStreamFontParser"
 linktitle: "IStreamFontParser"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IStreamFontParser فئة. مصمم لتحليل الخطوط استنادًا إلى بايتات الدفق التي يوفرها كائن Stream في C++."
+description: "فئة Aspose::Font::IStreamFontParser. صممت لتحليل الخطوط بناءً على بايتات الدفق، التي يتم توفيرها بواسطة كائن Stream في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/aspose.font/istreamfontparser/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/istreamfontparser/
 ## IStreamFontParser class
 
 
-مصمم لتحليل الخطوط استنادًا إلى بايتات الدفق التي يوفرها كائن Stream.
+مصمم لتحليل الخطوط بناءً على بايتات الدفق التي يوفرها كائن Stream.
 
 ```cpp
 class IStreamFontParser : public System::Object

@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/textinfo/tostring/
 ## TextInfo::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Globalization::TextInfo::ToString() const override

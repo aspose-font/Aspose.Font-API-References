@@ -2,7 +2,7 @@
 title: "طريقة System::Version::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Version::ToString. تُرجع تمثيل السلسلة لرقم الإصدار الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Version::ToString. تُرجع تمثيل السلسلة لرقم الإصدار الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/version/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/version/tostring/
 ## Version::ToString() const method
 
 
-يعيد تمثيل النص لرقم الإصدار الممثل بواسطة الكائن الحالي.
+يعيد تمثيل السلسلة لرقم الإصدار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 String System::Version::ToString() const
@@ -25,7 +25,7 @@ String System::Version::ToString() const
 ## Version::ToString(int) const method
 
 
-يعيد تمثيل النص للعدد المحدد من أقسام رقم الإصدار الممثل بواسطة الكائن الحالي.
+يعيد تمثيل السلسلة للعدد المحدد من أقسام رقم الإصدار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 String System::Version::ToString(int fieldCount) const
@@ -38,7 +38,7 @@ String System::Version::ToString(int fieldCount) const
 
 ### ReturnValue
 
-تمثيل السلسلة لرقم الإصدار الممثل بواسطة الكائن الحالي
+تمثيل السلسلة لرقم الإصدار الذي يمثله الكائن الحالي
 
 ## انظر أيضًا
 

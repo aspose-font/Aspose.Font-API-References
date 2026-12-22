@@ -4,13 +4,13 @@ linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TypeInfo::IsInstanceOfType. تحدد ما إذا كان الكائن المحدد نسخة من النوع الحالي في C++."
 type: docs
-weight: 4500
+weight: 4800
 url: /ar/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
 
 
-يحدد ما إذا كان الكائن المحدد نسخة من النوع الحالي.
+يحدد ما إذا كان الكائن المحدد مثيلًا للنوع الحالي.
 
 ```cpp
 bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const

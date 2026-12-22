@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingInfo::get_Name طريقة"
+title: "طريقة System::Text::EncodingInfo::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncodingInfo::get_Name طريقة. يحصل على الاسم المختصر للترميز في C++."
+description: "طريقة System::Text::EncodingInfo::get_Name. يحصل على الاسم المختصر للترميز في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/encodinginfo/get_name/

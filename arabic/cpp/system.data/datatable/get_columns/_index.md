@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_Columns طريقة"
+title: "طريقة System::Data::DataTable::get_Columns"
 linktitle: "get_Columns"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataTable::get_Columns طريقة. يحصل على الأعمدة الموجودة في الجدول في C++."
+description: "طريقة System::Data::DataTable::get_Columns. يحصل على الأعمدة الموجودة في الجدول في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datatable/get_columns/

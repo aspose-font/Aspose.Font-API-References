@@ -2,7 +2,7 @@
 title: "System::IO::Directory::Exists طريقة"
 linktitle: "Exists"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::Exists طريقة. تحدد ما إذا كان المسار المحدد يشير إلى دليل موجود في C++."
+description: "System::IO::Directory::Exists طريقة. يحدد ما إذا كان المسار المحدد يشير إلى دليل موجود في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/directory/exists/

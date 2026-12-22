@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::SharedPtr"
+title: "System::SharedPtr تعريف نوع"
 linktitle: "SharedPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::SharedPtr. اسم مستعار للمؤشر الذكي المستخدم على نطاق واسع في المكتبة في C++."
+description: "System::SharedPtr تعريف نوع. اسم مستعار لمؤشر ذكي يُستخدم على نطاق واسع في المكتبة في C++."
 type: docs
-weight: 12800
+weight: 14100
 url: /ar/cpp/system/sharedptr/
 ---
 ## SharedPtr typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/sharedptr/
 اسم مستعار لمؤشر ذكي يُستخدم على نطاق واسع في المكتبة.
 
 ```cpp
-using System::SharedPtr =  System::SmartPtr<T0>
+using System::SharedPtr = System::SmartPtr<T0>
 ```
 
 

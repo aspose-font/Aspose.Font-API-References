@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetDayOfWeek في System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::GetDayOfWeek طريقة"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetDayOfWeek في System::Globalization::PersianCalendar. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::PersianCalendar::GetDayOfWeek طريقة. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/persiancalendar/getdayofweek/
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::PersianCalendar::GetDayOfWeek(DateTime time) co
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

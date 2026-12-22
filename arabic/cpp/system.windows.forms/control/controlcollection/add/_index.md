@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::Add طريقة"
-linktitle: "Add"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::Add طريقة. يضيف التحكم إلى المجموعة في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::Add. يضيف التحكم إلى المجموعة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.windows.forms/control/controlcollection/add/

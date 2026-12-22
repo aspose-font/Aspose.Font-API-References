@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::set_Use method"
+title: "System::Xml::Schema::XmlSchemaAttribute::set_Use طريقة"
 linktitle: "set_Use"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_Use method. يحدد معلومات حول كيفية استخدام السمة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAttribute::set_Use. يحدد معلومات حول كيفية استخدام السمة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/set_use/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_Use(XmlSchemaUse value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaUse | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaUse | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

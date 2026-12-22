@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_From طريقة"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_From"
 linktitle: "get_From"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_From طريقة. الحصول على قيمة رأس ''From'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_From. تحصل على قيمة رأس ''From'' في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_from/

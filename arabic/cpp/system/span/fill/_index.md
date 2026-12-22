@@ -1,8 +1,8 @@
 ---
-title: "System::Span::Fill طريقة"
+title: "System::Span::Fill method"
 linktitle: "ملء"
 second_title: "Aspose.Font لـ C++"
-description: "System::Span::Fill طريقة. يملأ النطاق بالقيمة المحددة في C++."
+description: "System::Span::Fill method. يملأ الـ span بالقيمة المحددة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/span/fill/
@@ -19,7 +19,7 @@ void System::Span<T>::Fill(const T &value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة التي تُعيّن لكل عنصر من النطاق. |
+| القيمة | const T\& | القيمة التي تُعيّن لكل عنصر من الـ span. |
 
 ## انظر أيضًا
 

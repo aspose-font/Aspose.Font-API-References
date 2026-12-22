@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator method"
+title: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator method. يحصل على تنفيذ مكرّر النهاية الثابت للحاوية الحالية في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator. يحصل على تنفيذ نهاية المكرِّر الثابت للحاوية الحالية في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/virtualizeendconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

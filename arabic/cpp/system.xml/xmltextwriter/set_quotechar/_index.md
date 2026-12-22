@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/set_quotechar/
 ## XmlTextWriter::set_QuoteChar method
 
 
-يضبط أي حرف يُستخدم لتحديد قيم السمات.
+يحدد أي حرف يُستخدم لتحديد قيم السمات.
 
 ```cpp
 void System::Xml::XmlTextWriter::set_QuoteChar(char16_t value)
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_QuoteChar(char16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char16_t | القيمة التي سيتم تعيينها. |
+| القيمة | char16_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

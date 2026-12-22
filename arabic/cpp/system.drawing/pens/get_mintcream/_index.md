@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_MintCream"
+title: "System::Drawing::Pens::get_MintCream طريقة"
 linktitle: "get_MintCream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_MintCream. تُرجع كائن Pen بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FFF5FFFA في C++."
+description: "System::Drawing::Pens::get_MintCream طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له قيمة #FFF5FFFA في C++."
 type: docs
 weight: 9200
 url: /ar/cpp/system.drawing/pens/get_mintcream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_mintcream/
 ## Pens::get_MintCream method
 
 
-تُرجع كائنًا من [Pen](../../pen/) بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FFF5FFFA.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له قيمة #FFF5FFFA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MintCream()

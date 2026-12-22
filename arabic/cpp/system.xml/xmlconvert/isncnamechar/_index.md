@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::IsNCNameChar"
 linktitle: "IsNCNameChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::IsNCNameChar. تتحقق مما إذا كان الحرف المُمرَّر نوعًا صالحًا من الأحرف غير المتضمنة للنقطتين في C++."
+description: "طريقة System::Xml::XmlConvert::IsNCNameChar. تتحقق مما إذا كان الحرف المُمرَّر نوعًا صالحًا من الأحرف غير المحتوية على نقطتين في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlconvert/isncnamechar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/isncnamechar/
 ## XmlConvert::IsNCNameChar method
 
 
-يفحص ما إذا كان الحرف المُمرَّ هو نوع حرف غير نقطتين صالح.
+يتحقق مما إذا كان الحرف الممرّر هو نوع حرف صالح غير نقطتين.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
@@ -19,7 +19,7 @@ static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ch | char16_t | الحرف للتحقق منه كحرف غير نقطتين. |
+| ch | char16_t | الحرف للتحقق منه كحرف غير محتوي على نقطتين. |
 
 ### ReturnValue
 

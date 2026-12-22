@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::SignData"
+title: "System::Security::Cryptography::DSA::SignData طريقة"
 linktitle: "SignData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::SignData. تحسب قيمة التجزئة لمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة، وتوقع النتيجة في C++."
+description: "System::Security::Cryptography::DSA::SignData طريقة. تحسب قيمة التجزئة لمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة، وتوقع النتيجة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/dsa/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع [DSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا
@@ -40,9 +40,9 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لاستخدامها كبيانات إدخال. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لاستخدامها كبيانات مدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع [DSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا
@@ -54,7 +54,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const StreamPtr\&, const HashAlgorithmName\&) method
 
 
-يحسب قيمة التجزئة لتدفق البيانات الثنائية المحدد باستخدام خوارزمية التجزئة المحددة، ويوقع النتيجة.
+يحسب قيمة التجزئة لتدفق الباينري المحدد باستخدام خوارزمية التجزئة المحددة، ويوقع النتيجة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
@@ -63,7 +63,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | تيار ثنائي. |
+| دفق | const StreamPtr\& | دفق ثنائي. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع [DSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا

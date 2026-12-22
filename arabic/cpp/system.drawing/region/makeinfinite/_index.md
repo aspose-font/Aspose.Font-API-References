@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/region/makeinfinite/
 ## Region::MakeInfinite method
 
 
-يُهيئ كائن المنطقة هذا ليكون ذا داخلية لا نهائية.
+يُهيئ كائن المنطقة هذا ليصبح داخله لا نهائيًا.
 
 ```cpp
 void System::Drawing::Region::MakeInfinite()

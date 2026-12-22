@@ -20,14 +20,14 @@ class StringIndexDataProvider : public Aspose::Font::CffDataProviders::ICffIndex
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [AddString](./addstring/)(System::String) | يضيف سلسلة إلى بنية CFF String INDEX. |
+| virtual [AddString](./addstring/)(const System::String\&) | يضيف سلسلة إلى بنية CFF String INDEX. |
 | virtual [get_Count](./get_count/)() | عدد الكائنات في بنية CFF INDEX. |
-| virtual [GetRawBytes](./getrawbytes/)() | يحصل على جميع بايتات بنية CFF INDEX. |
-| virtual [GetString](./getstring/)(int32_t) | يحصل على السلسلة في الفهرس المحدد من بنية CFF String INDEX. |
-| virtual [idx_get](./idx_get/)(int32_t) | يحصل/يضبط السلسلة في الفهرس المحدد. |
-| virtual [idx_set](./idx_set/)(int32_t, System::String) | يحصل/يضبط السلسلة في الفهرس المحدد. |
-| virtual [RemoveString](./removestring/)(int32_t) | يزيل السلسلة من بنية CFF String Index في الفهرس المحدد. |
-| virtual [SetString](./setstring/)(System::String, int32_t) | يضبط السلسلة في بنية CFF String Index في الفهرس المحدد. |
+| virtual [GetRawBytes](./getrawbytes/)() | يحصل على جميع البايتات في بنية CFF INDEX. |
+| virtual [GetString](./getstring/)(int32_t) | يحصل على سلسلة في الفهرس المحدد من بنية CFF String INDEX. |
+| virtual [idx_get](./idx_get/)(int32_t) | يحصل/يضبط سلسلة في الفهرس المحدد. |
+| virtual [idx_set](./idx_set/)(int32_t, System::String) | يحصل/يضبط سلسلة في الفهرس المحدد. |
+| virtual [RemoveString](./removestring/)(int32_t) | يزيل سلسلة من بنية CFF String Index في الفهرس المحدد. |
+| virtual [SetString](./setstring/)(const System::String\&, int32_t) | يضبط سلسلة في بنية CFF String Index في الفهرس المحدد. |
 ## انظر أيضًا
 
 * Class [ICffIndexDataProvider](../icffindexdataprovider/)

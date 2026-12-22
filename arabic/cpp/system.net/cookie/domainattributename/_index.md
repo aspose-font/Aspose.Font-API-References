@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::Cookie::DomainAttributeName"
+title: "System::Net::Cookie::DomainAttributeName حقل"
 linktitle: "DomainAttributeName"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::Cookie::DomainAttributeName. اسم السمة ''Domain'' في C++."
+description: "System::Net::Cookie::DomainAttributeName حقل. اسم سمة ''Domain'' في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.net/cookie/domainattributename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/domainattributename/
 ## DomainAttributeName field
 
 
-اسم سمة 'Domain'.
+اسم السمة 'Domain'.
 
 ```cpp
 static const String System::Net::Cookie::DomainAttributeName

@@ -2,15 +2,15 @@
 title: "طريقة System::TypeInfo::Hash"
 linktitle: "تجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::Hash. تُرجع قيمة تجزئة مرتبطة بالنوع الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::TypeInfo::Hash. تُرجِع قيمة تجزئة مرتبطة بالنوع الذي يمثله الكائن الحالي في C++."
 type: docs
-weight: 4200
+weight: 4500
 url: /ar/cpp/system/typeinfo/hash/
 ---
 ## TypeInfo::Hash method
 
 
-يرجع قيمة تجزئة مرتبطة بالنوع الممثل بواسطة الكائن الحالي.
+يعيد قيمة تجزئة مرتبطة بالنوع الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 uint32_t System::TypeInfo::Hash() const

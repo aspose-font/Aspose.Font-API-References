@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::RSAKeyValue::get_Key"
 linktitle: "get_Key"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Key في فئة System::Security::Cryptography::Xml::RSAKeyValue بلغة C++."
+description: "كيفية استخدام طريقة get_Key من الفئة System::Security::Cryptography::Xml::RSAKeyValue في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.xml/rsakeyvalue/get_key/

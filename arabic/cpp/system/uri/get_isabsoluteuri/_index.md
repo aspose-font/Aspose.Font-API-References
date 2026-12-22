@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::get_IsAbsoluteUri"
+title: "System::Uri::get_IsAbsoluteUri طريقة"
 linktitle: "get_IsAbsoluteUri"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::get_IsAbsoluteUri. تحدد ما إذا كان الـ URI الذي يمثله الكائن الحالي مطلقًا في C++."
+description: "System::Uri::get_IsAbsoluteUri طريقة. تحدد ما إذا كان الـ URI الممثَّل بواسطة الكائن الحالي مطلقًا في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/uri/get_isabsoluteuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_isabsoluteuri/
 ## Uri::get_IsAbsoluteUri method
 
 
-يحدد ما إذا كان URI الممثَّل بواسطة الكائن الحالي مطلقًا.
+يحدد ما إذا كان URI الممثل بواسطة الكائن الحالي مطلقًا.
 
 ```cpp
 bool System::Uri::get_IsAbsoluteUri() const

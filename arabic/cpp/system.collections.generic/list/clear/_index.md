@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Clear طريقة"
-linktitle: "Clear"
+title: "طريقة System::Collections::Generic::List::Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::Clear طريقة. يحذف جميع العناصر في C++."
+description: "طريقة System::Collections::Generic::List::Clear. تحذف جميع العناصر في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.generic/list/clear/

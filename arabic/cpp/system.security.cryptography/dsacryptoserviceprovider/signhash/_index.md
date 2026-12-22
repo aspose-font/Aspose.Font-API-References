@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash طريقة"
 linktitle: "SignHash"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method. يحسب التوقيع للقيمة المدخلة المحددة في C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash طريقة. يحسب توقيع القيمة المدخلة المحددة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/signhash/
@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignHash(
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | قيمة التجزئة للبيانات التي سيتم توقيعها. |
-| str | const String\& | معرف خوارزمية التجزئة المستخدمة لإنشاء التجزئة. |
+| str | const String\& | معرّف خوارزمية التجزئة المستخدمة لإنشاء التجزئة. |
 
 ### ReturnValue
 

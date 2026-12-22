@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor طريقة. ينشئ مفكك تشفير مع المعلمات المرتبطة بكائن الخوارزمية في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor. ينشئ مفكك تشفير مع المعلمات المرتبطة بكائن الخوارزمية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/createdecryptor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/createdecryptor/
 ## SymmetricAlgorithm::CreateDecryptor() method
 
 
-ينشئ مُفك تشفير مع المعلمات المرتبطة بكائن الخوارزمية.
+ينشئ مُفكّ تشفير مع المعلمات المرتبطة بكائن الخوارزمية.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
@@ -31,7 +31,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## SymmetricAlgorithm::CreateDecryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-ينشئ مُفك تشفير مع معلمات صريحة.
+ينشئ مُفكّ تشفير مع معلمات صريحة.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV)=0

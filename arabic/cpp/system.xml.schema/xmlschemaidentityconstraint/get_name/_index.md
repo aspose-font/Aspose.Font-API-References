@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name طريقة. تُرجع اسم قيد الهوية في C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name طريقة. يرجع اسم القيد الهوية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaidentityconstraint/get_name/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name()
 
 ### ReturnValue
 
-اسم قيد الهوية.
+اسم القيد الهوية.
 
 ## انظر أيضًا
 

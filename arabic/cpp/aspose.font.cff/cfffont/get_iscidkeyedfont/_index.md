@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_IsCidKeyedFont طريقة"
 linktitle: "get_IsCidKeyedFont"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_IsCidKeyedFont طريقة. يحصل على قيمة تشير إلى أن الخط مُعَرَّف بـ cid في C++."
+description: "Aspose::Font::Cff::CffFont::get_IsCidKeyedFont طريقة. يحصل على قيمة تشير إلى أن الخط cid-keyed في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font.cff/cfffont/get_iscidkeyedfont/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffont/get_iscidkeyedfont/
 ## CffFont::get_IsCidKeyedFont method
 
 
-يحصل على قيمة تشير إلى أن [Font](../../../aspose.font/font/) مُعَرَّف بـ cid.
+يحصل على قيمة تشير إلى أن [Font](../../../aspose.font/font/) cid-keyed.
 
 ```cpp
 bool Aspose::Font::Cff::CffFont::get_IsCidKeyedFont()

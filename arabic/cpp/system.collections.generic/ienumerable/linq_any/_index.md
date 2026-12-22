@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Any"
+title: "System::Collections::Generic::IEnumerable::LINQ_Any method"
 linktitle: "LINQ_Any"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Any. تحدد ما إذا كانت السلسلة تحتوي على أي عناصر في C++."
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
 
 ### ReturnValue
 
-true إذا كانت السلسلة المصدر تحتوي على أي عناصر؛ وإلا false.
+صحيح إذا كانت السلسلة المصدر تحتوي على أي عناصر؛ وإلا، خطأ.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ true إذا كانت السلسلة المصدر تحتوي على أي عناص
 ## IEnumerable::LINQ_Any(std::function\<bool(T)>) method
 
 
-يحدد ما إذا كان هناك أي عنصر في التسلسل موجود أو يفي بشرط.
+يحدد ما إذا كان هناك أي عنصر في التسلسل موجود أو يحقق شرطًا.
 
 ```cpp
 bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T)> predicate)
@@ -38,11 +38,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | std::function\<bool(T)> | دالة لاختبار كل عنصر وفق شرط. |
+| دالة شرطية | std::function\<bool(T)> | دالة لاختبار كل عنصر وفق شرط. |
 
 ### ReturnValue
 
-true إذا كانت السلسلة المصدر تحتوي على أي عناصر؛ وإلا false.
+صحيح إذا كانت السلسلة المصدر تحتوي على أي عناصر؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

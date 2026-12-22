@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::List::_add_range"
 linktitle: "_add_range"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::_add_range. مخصص لـ C++ في C++."
+description: "طريقة System::Collections::Generic::List::_add_range. خاص بـ C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/list/_add_range/
@@ -13,13 +13,13 @@ url: /ar/cpp/system.collections.generic/list/_add_range/
 خاص بـ C++.
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قائمة | std::initializer_list\<T\> | النطاق لإدراجه في الحاوية. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) للإدراج في الحاوية. |
 
 ## انظر أيضًا
 

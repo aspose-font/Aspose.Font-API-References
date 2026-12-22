@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/textinfo/get_isrighttoleft/
 ## TextInfo::get_IsRightToLeft method
 
 
-يفحص ما إذا كان النص مكتوبًا من اليسار إلى اليمين.
+يتحقق مما إذا كان النص مكتوبًا من اليسار إلى اليمين.
 
 ```cpp
 bool System::Globalization::TextInfo::get_IsRightToLeft() const

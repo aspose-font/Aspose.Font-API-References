@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::ExecuteNonQuery طريقة"
+title: "طريقة System::Data::Common::DbCommand::ExecuteNonQuery"
 linktitle: "ExecuteNonQuery"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::Common::DbCommand::ExecuteNonQuery طريقة. ينفّذ أمر غير استعلام في C++."
+description: "طريقة System::Data::Common::DbCommand::ExecuteNonQuery. تنفذ أمر غير استعلام في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data.common/dbcommand/executenonquery/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.common/dbcommand/executenonquery/
 ## DbCommand::ExecuteNonQuery method
 
 
-ينفّذ أمر غير استعلام.
+ينفذ أمر غير استعلام.
 
 ```cpp
 virtual int System::Data::Common::DbCommand::ExecuteNonQuery()=0

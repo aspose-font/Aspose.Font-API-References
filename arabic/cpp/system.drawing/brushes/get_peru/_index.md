@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Peru طريقة"
 linktitle: "get_Peru"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Peru طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFCD853F في C++."
+description: "System::Drawing::Brushes::get_Peru طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFCD853F في C++."
 type: docs
 weight: 10900
 url: /ar/cpp/system.drawing/brushes/get_peru/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_peru/
 ## Brushes::get_Peru method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFCD853F.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFCD853F.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Peru()

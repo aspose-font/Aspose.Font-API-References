@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::get_Version طريقة"
+title: "طريقة System::Net::Http::HttpResponseMessage::get_Version"
 linktitle: "get_Version"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpResponseMessage::get_Version طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::get_Version. معلومات RTTI في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http/httpresponsemessage/get_version/

@@ -19,11 +19,11 @@ bool System::Net::ServicePoint::CloseConnectionGroup(String connectionGroupName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| connectionGroupName | String | اسم مجموعة الاتصال. |
+| connectionGroupName | سلسلة | اسم مجموعة الاتصال. |
 
 ### ReturnValue
 
-صحيح عندما تُغلق الاتصالات بنجاح، وإلا يكون خطأ.
+صحيح عندما تُغلق الاتصالات بنجاح، وإلا خطأ.
 
 ## انظر أيضًا
 

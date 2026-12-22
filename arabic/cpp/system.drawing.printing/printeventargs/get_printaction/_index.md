@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PrintEventArgs::get_PrintAction طريقة"
 linktitle: "get_PrintAction"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Printing::PrintEventArgs::get_PrintAction طريقة. تُرجع قيمة تحدد إجراء طباعة ممثلًا بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Printing::PrintEventArgs::get_PrintAction طريقة. تُرجِع قيمة تحدد إجراء الطباعة الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.printing/printeventargs/get_printaction/

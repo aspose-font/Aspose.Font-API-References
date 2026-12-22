@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::set_MaxCookieSize"
+title: "System::Net::CookieContainer::set_MaxCookieSize الطريقة"
 linktitle: "set_MaxCookieSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::set_MaxCookieSize. تعيين الحد الأقصى لحجم ملف تعريف الارتباط في C++."
+description: "System::Net::CookieContainer::set_MaxCookieSize الطريقة. يحدد الحد الأقصى لحجم ملف تعريف الارتباط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/cookiecontainer/set_maxcookiesize/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::set_MaxCookieSize(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 ## ملاحظات
 
 

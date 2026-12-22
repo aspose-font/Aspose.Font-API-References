@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() طريقة"
+title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font لـ C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() طريقة. يستدعي جميع المفوضين الموجودين حاليًا في مجموعة المفوضين. يتم استدعاء المفوضين بنفس الترتيب الذي أضيفوا به إلى المجموعة. العملية تحجب التنفيذ بينما يتم تنفيذ المفوضين في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() . تستدعي جميع المفوضين الموجودين حاليًا في مجموعة المفوضين. يتم استدعاء المفوضين بنفس الترتيب الذي أضيفوا به إلى المجموعة. يقوم المشغل بالحجب أثناء تنفيذ المفوضين في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-ينفذ جميع المفوضين الموجودين حاليًا في مجموعة المفوضين. يتم تنفيذ المفوضين بنفس الترتيب الذي أضيفوا به إلى المجموعة. يمنع المشغل التنفيذ أثناء تنفيذ المفوضين.
+يقوم باستدعاء جميع المفوضين الموجودين حالياً في مجموعة المفوضين. يتم استدعاء المفوضين بنفس الترتيب الذي أضيفوا به إلى المجموعة. يقوم المشغل بالحجب أثناء تنفيذ المفوضين.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const
@@ -19,11 +19,11 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(A
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | ArgumentTypes... | الوسائط لتمريرها إلى المفوضين الذين سيتم استدعاؤهم |
+| args | ArgumentTypes... | الوسائط التي يجب تمريرها إلى المفوضين الذين سيتم استدعاؤهم |
 
 ### ReturnValue
 
-قيمة الإرجاع للمفوض الأخير المستدعى
+قيمة الإرجاع للمفوض الأخير الذي تم استدعاؤه
 
 ## انظر أيضًا
 

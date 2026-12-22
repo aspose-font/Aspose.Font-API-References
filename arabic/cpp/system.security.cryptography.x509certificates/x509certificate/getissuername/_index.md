@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName طريقة"
 linktitle: "GetIssuerName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName. يحصل على اسم سلطة التصديق التي أصدرت الشهادة الحالية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName طريقة. يحصل على اسم سلطة الشهادة التي أصدرت الشهادة الحالية في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getissuername/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getis
 ## X509Certificate::GetIssuerName method
 
 
-يحصل على اسم سلطة التصديق التي أصدرت الشهادة الحالية.
+يسترجع اسم سلطة التصديق التي أصدرّت الشهادة الحالية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName() const
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 ### ReturnValue
 
-اسم سلطة التصديق.
+اسم سلطة الشهادة.
 
 ## انظر أيضًا
 

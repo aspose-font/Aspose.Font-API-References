@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::KoreanCalendar::GetDaysInMonth"
+title: "System::Globalization::KoreanCalendar::GetDaysInMonth طريقة"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::KoreanCalendar::GetDaysInMonth. تحصل على عدد الأيام في شهر معين في C++."
+description: "System::Globalization::KoreanCalendar::GetDaysInMonth طريقة. يسترجع عدد الأيام في شهر محدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/koreancalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/koreancalendar/getdaysinmonth/
 ## KoreanCalendar::GetDaysInMonth(int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## KoreanCalendar::GetDaysInMonth(int, int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::KoreanCalendar::GetDaysInMonth(int year, int month, i
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة للحقبة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة من الفترة المحددة.
 
 ## انظر أيضًا
 

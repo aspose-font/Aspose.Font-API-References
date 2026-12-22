@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetLeapMonth"
+title: "System::Globalization::GregorianCalendar::GetLeapMonth طريقة"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetLeapMonth. يحصل على الشهر الكبيس للسنة المحددة في C++."
+description: "System::Globalization::GregorianCalendar::GetLeapMonth طريقة. يحصل على الشهر الكبيس للسنة المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/gregoriancalendar/getleapmonth/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ int System::Globalization::GregorianCalendar::GetLeapMonth(int year, int era) co
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

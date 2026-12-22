@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::operator= طريقة"
+title: "طريقة System::Globalization::IdnMapping::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator= في فئة System::Globalization::IdnMapping في C++."
+description: "كيفية استخدام طريقة operator= لفئة System::Globalization::IdnMapping في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/idnmapping/operator=/
@@ -18,7 +18,6 @@ IdnMapping & System::Globalization::IdnMapping::operator=(const IdnMapping &)=de
 
 ## انظر أيضًا
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

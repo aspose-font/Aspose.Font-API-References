@@ -44,7 +44,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name)
 ## XmlQualifiedName::XmlQualifiedName(const String\&, const String\&) constructor
 
 
-يهيئ نسخة جديدة من فئة [XmlQualifiedName](../) بالاسم ومساحة الاسم المحددين.
+يهيئ نسخة جديدة من فئة [XmlQualifiedName](../) بالاسم والمساحة الاسمية المحددين.
 
 ```cpp
 System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String &ns)
@@ -54,7 +54,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | الاسم المحلي لاستخدامه كاسم لكائن [XmlQualifiedName](../). |
-| ns | const String\& | مساحة الاسم لكائن [XmlQualifiedName](../). |
+| ns | const String\& | المساحة الاسمية لكائن [XmlQualifiedName](../). |
 
 ## انظر أيضًا
 

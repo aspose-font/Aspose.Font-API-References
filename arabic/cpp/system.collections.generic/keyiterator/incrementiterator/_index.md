@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::KeyIterator::IncrementIterator"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyIterator::IncrementIterator. تحرك المؤشر خطوة إلى الأمام في C++."
+description: "طريقة System::Collections::Generic::KeyIterator::IncrementIterator. يحرك المؤشر خطوة إلى الأمام في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/keyiterator/incrementiterator/

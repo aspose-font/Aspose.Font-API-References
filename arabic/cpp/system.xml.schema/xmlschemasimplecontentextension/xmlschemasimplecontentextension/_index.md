@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructor"
+title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension منشئ"
 linktitle: "XmlSchemaSimpleContentExtension"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructor. يُهيئ مثيلاً جديداً من الفئة XmlSchemaSimpleContentExtension في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension منشئ. يُنشئ مثيلًا جديدًا من فئة XmlSchemaSimpleContentExtension في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentextension/xmlschemasimplecontentextension/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentextension/xmlschemasimpleco
 ## XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructor
 
 
-يُهيئ مثيلاً جديداً من الفئة [XmlSchemaSimpleContentExtension](../).
+يُنشئ مثيلًا جديدًا من فئة [XmlSchemaSimpleContentExtension](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension()

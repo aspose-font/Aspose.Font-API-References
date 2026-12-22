@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::IsName"
+title: "System::Xml::XmlReader::IsName طريقة"
 linktitle: "IsName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::IsName. تُعيد قيمة تُشير إلى ما إذا كان معامل السلسلة هو اسم XML صالح في C++."
+description: "System::Xml::XmlReader::IsName طريقة. تُرجع قيمة تُشير إلى ما إذا كان معامل السلسلة هو اسم XML صالح في C++."
 type: docs
 weight: 7800
 url: /ar/cpp/system.xml/xmlreader/isname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/isname/
 ## XmlReader::IsName method
 
 
-يعيد قيمة تشير إلى ما إذا كان معامل السلسلة نصًا صالحًا كاسم XML.
+يعيد قيمة تشير إلى ما إذا كان معامل السلسلة هو اسم XML صالح.
 
 ```cpp
 static bool System::Xml::XmlReader::IsName(const String &str)

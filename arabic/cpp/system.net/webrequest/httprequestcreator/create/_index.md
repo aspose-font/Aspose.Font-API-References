@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::HttpRequestCreator::Create طريقة"
+title: "طريقة System::Net::WebRequest::HttpRequestCreator::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequest::HttpRequestCreator::Create طريقة. ينشئ كائنًا جديدًا من فئة WebRequest باستخدام الـ URI المحدد في C++."
+description: "طريقة Create في System::Net::WebRequest::HttpRequestCreator. ينشئ مثيلاً جديدًا من فئة WebRequest باستخدام URI المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webrequest/httprequestcreator/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequest/httprequestcreator/create/
 ## HttpRequestCreator::Create method
 
 
-ينشئ مثيلًا جديدًا من فئة WebRequest باستخدام عنوان URI المحدد.
+ينشئ مثيلاً جديداً من فئة WebRequest باستخدام عنوان URI المحدد.
 
 ```cpp
 System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Create(System::SharedPtr<Uri> Uri)
@@ -19,16 +19,15 @@ System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Creat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| Uri | System::SharedPtr\<Uri\> | الـ URI الذي يُستخدم لإنشاء كائن جديد. / |
+| Uri | System::SharedPtr\<Uri\> | URI الذي يُستخدم لإنشاء مثيل جديد. / |
 
 ### ReturnValue
 
-مثال جديد من فئة WebRequest.
+مثال جديد من فئة WebRequest-class.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::ContainsParsedValue"
+title: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue طريقة"
 linktitle: "ContainsParsedValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::ContainsParsedValue. تتحقق مما إذا كان الرأس يحتوي على القيمة المحددة في C++."
+description: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue طريقة. يتحقق مما إذا كان الرأس يحتوي على القيمة المحددة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/httpheaders/containsparsedvalue/
@@ -19,18 +19,17 @@ bool System::Net::Http::Headers::HttpHeaders::ContainsParsedValue(String name, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | System::SharedPtr\<Object\> | قيمة الرأس. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | System::SharedPtr\<Object\> | قيمة الرأس. |
 
 ### ReturnValue
 
-صحيح إذا كان الرأس يحتوي على القيمة المحددة، وإلا يكون خطأ.
+صحيح إذا كان الرأس يحتوي على القيمة المحددة، وإلا خاطئ.
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::SetResolution طريقة"
 linktitle: "SetResolution"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::SetResolution طريقة. يضبط دقة الصورة في C++."
+description: "System::Drawing::Bitmap::SetResolution طريقة. يحدد دقة الصورة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/bitmap/setresolution/

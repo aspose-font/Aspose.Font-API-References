@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::String::Trim"
-linktitle: "تقليم"
+linktitle: "Trim"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Trim. تُزيل جميع أحرف المسافة من بداية ونهاية السلسلة في C++."
+description: "طريقة System::String::Trim. يزيل جميع أحرف المسافة من بداية ونهاية السلسلة في C++."
 type: docs
-weight: 5800
+weight: 5900
 url: /ar/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -23,7 +23,6 @@ String System::String::Trim() const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ String System::String::Trim(char_t ch) const
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -88,7 +85,7 @@ String System::String::Trim(const String &anyOf) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| anyOf | const String\& | [String](../) من الأحرف للإزالة. |
+| anyOf | const String\& | [String](../) من الأحرف لإزالتها. |
 
 ### ReturnValue
 
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

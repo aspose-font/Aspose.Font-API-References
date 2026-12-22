@@ -2,7 +2,7 @@
 title: "طريقة System::Text::RegularExpressions::Regex::Unescape"
 linktitle: "إلغاء الترميز"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Regex::Unescape. يلغي ترميز الأحرف الخاصة في السلسلة المستخدمة كجزء من النمط في C++."
+description: "طريقة System::Text::RegularExpressions::Regex::Unescape. تقوم بإلغاء ترميز الأحرف الخاصة في السلسلة المستخدمة كجزء من النمط في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.text.regularexpressions/regex/unescape/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/regex/unescape/
 ## Regex::Unescape method
 
 
-يفكّ تشفير الأحرف الخاصة في السلسلة المستخدمة كجزء من النمط.
+يفك تشفير الأحرف الخاصة في السلسلة المستخدمة كجزء من النمط.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Unescape(const String &str)
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Unescape(const String &st
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) لإلغاء ترميز الأحرف الخاصة فيها. |
+| str | const String\& | [String](../../../system/string/) لإلغاء ترميز الأحرف الخاصة في. |
 
 ### ReturnValue
 

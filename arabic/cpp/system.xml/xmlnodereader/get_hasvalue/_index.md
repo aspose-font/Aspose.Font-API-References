@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNodeReader::get_HasValue"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeReader::get_HasValue. تُعيد قيمة تُشير إلى ما إذا كانت العقدة الحالية يمكن أن تحتوي على قيمة XmlNodeReader::get_Value في C++."
+description: "طريقة System::Xml::XmlNodeReader::get_HasValue. تُرجع قيمة تُشير إلى ما إذا كان بإمكان العقدة الحالية أن تحتوي على قيمة XmlNodeReader::get_Value في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlnodereader/get_hasvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodereader/get_hasvalue/
 ## XmlNodeReader::get_HasValue method
 
 
-تُعيد قيمة تُشير إلى ما إذا كانت العقدة الحالية يمكن أن تحتوي على قيمة [XmlNodeReader::get_Value](../get_value/).
+تُرجع قيمة تُشير إلى ما إذا كان بإمكان العقدة الحالية أن تحتوي على قيمة [XmlNodeReader::get_Value](../get_value/).
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_HasValue() override

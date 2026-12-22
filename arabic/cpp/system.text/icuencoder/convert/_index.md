@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoder::Convert طريقة"
-linktitle: "Convert"
+title: "طريقة System::Text::ICUEncoder::Convert"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::ICUEncoder::Convert طريقة. يحوّل الأحرف إلى بايتات في C++."
+description: "طريقة System::Text::ICUEncoder::Convert. تحول الأحرف إلى بايتات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/icuencoder/convert/
@@ -19,16 +19,16 @@ virtual void System::Text::ICUEncoder::Convert(ArrayPtr<char_t> chars, int charI
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | الأحرف المراد ترميزها. |
+| chars | ArrayPtr\<char_t\> | الأحرف لتشفيرها. |
 | charIndex | int | إزاحة مخزن الإدخال. |
-| charCount | int | حجم المخزن المؤقت للإدخال. |
+| charCount | int | حجم مخزن الإدخال. |
 | بايتات | ArrayPtr\<uint8_t\> | مخزن البايتات الوجهة. |
 | byteIndex | int | إزاحة مصفوفة الوجهة. |
 | byteCount | int | حجم مصفوفة الوجهة. |
-| flush | bool | إذا كان true، ينظف حالة المشفر الداخلية بعد الحساب. |
-| charsUsed | int\& | مرجع إلى المتغيّر لتخزين عدد الأحرف المقروءة. |
-| bytesUsed | int\& | مرجع إلى المتغيّر لتخزين عدد البايتات المكتوبة. |
-| completed | bool\& | مرجع إلى المتغيّر لتعيينه إلى true إذا استُهلك مخزن الإدخال وإلى false غير ذلك. |
+| flush | bool | إذا كان صحيحًا، ينظف حالة المشفر الداخلية بعد الحساب. |
+| charsUsed | int\& | إشارة إلى المتغير لتخزين عدد الأحرف المقروءة. |
+| bytesUsed | int\& | إشارة إلى المتغير لتخزين عدد البايتات المكتوبة. |
+| completed | bool\& | إشارة إلى المتغير لتعيينه إلى true إذا استُنفد مخزن الإدخال وإلى false غير ذلك. |
 
 ## انظر أيضًا
 
@@ -48,14 +48,14 @@ virtual void System::Text::ICUEncoder::Convert(const char_t *chars, int charCoun
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | const char_t * | الأحرف المراد ترميزها. |
-| charCount | int | حجم المخزن المؤقت للإدخال. |
+| chars | const char_t * | الأحرف لتشفيرها. |
+| charCount | int | حجم مخزن الإدخال. |
 | بايتات | uint8_t * | مخزن البايتات الوجهة. |
 | byteCount | int | حجم مصفوفة الوجهة. |
-| flush | bool | إذا كان true، ينظف حالة المشفر الداخلية بعد الحساب. |
-| charsUsed | int\& | مرجع إلى المتغيّر لتخزين عدد الأحرف المقروءة. |
-| bytesUsed | int\& | مرجع إلى المتغيّر لتخزين عدد البايتات المكتوبة. |
-| completed | bool\& | مرجع إلى المتغيّر لتعيينه إلى true إذا استُهلك مخزن الإدخال وإلى false غير ذلك. |
+| flush | bool | إذا كان صحيحًا، ينظف حالة المشفر الداخلية بعد الحساب. |
+| charsUsed | int\& | إشارة إلى المتغير لتخزين عدد الأحرف المقروءة. |
+| bytesUsed | int\& | إشارة إلى المتغير لتخزين عدد البايتات المكتوبة. |
+| completed | bool\& | إشارة إلى المتغير لتعيينه إلى true إذا استُنفد مخزن الإدخال وإلى false غير ذلك. |
 
 ## انظر أيضًا
 

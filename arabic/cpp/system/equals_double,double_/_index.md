@@ -1,16 +1,16 @@
 ---
-title: "System::Equals< double, double > method"
+title: "طريقة System::Equals< double, double >"
 linktitle: "يساوي< double, double >"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Equals< double, double >. تخصيص لقيم النقطة العائمة ذات الدقة المزدوجة في C++."
+description: "طريقة System::Equals< double, double >. تخصيص لقيم الفاصلة العائمة ذات الدقة المزدوجة في C++."
 type: docs
-weight: 18400
+weight: 19900
 url: /ar/cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method
 
 
-تخصيص لقيم النقطة العائمة ذات الدقة المزدوجة.
+تخصيص لقيم الفاصلة العائمة ذات الدقة المزدوجة.
 
 ```cpp
 bool System::Equals<double, double>(const double &a, const double &b)
@@ -19,12 +19,12 @@ bool System::Equals<double, double>(const double &a, const double &b)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | const double\& | المقارن الأول |
+| a | const double\& | المقارن الأول |
 | b | const double\& | المقارن الثاني |
 
 ### ReturnValue
 
-True إذا كانت القيمتين NaN أو متساويتين، وإلا - false
+True إذا كانت القيمتان NaN أو متساويتين، وإلا - false
 
 ## انظر أيضًا
 

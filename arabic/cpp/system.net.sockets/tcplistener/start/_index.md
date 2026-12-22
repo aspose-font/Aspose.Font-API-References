@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Net::Sockets::TcpListener::Start"
-linktitle: "ابدأ"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::TcpListener::Start. يبدأ الاستماع للاتصالات الواردة في C++."
+description: "طريقة System::Net::Sockets::TcpListener::Start. تبدأ الاستماع للاتصالات الواردة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.sockets/tcplistener/start/

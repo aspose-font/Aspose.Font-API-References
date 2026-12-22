@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::const_pointer_cast"
-linktitle: "const_pointer_cast"
+linktitle: "تحويل_مؤشر_ثابت"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::const_pointer_cast. تقوم بتحويل المؤشرات الذكية باستخدام const_cast في C++."
 type: docs
-weight: 16100
+weight: 17500
 url: /ar/cpp/system/const_pointer_cast/
 ---
 ## System::const_pointer_cast method
 
 
-تحول المؤشرات الذكية باستخدام const_cast.
+يحوّل المؤشرات الذكية باستخدام const_cast.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> const &x)
@@ -19,8 +19,8 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع العنصر المشار إليه من مؤشر المصدر. |
-| Y | نوع العنصر المشار إليه من مؤشر الهدف. |
+| X | نوع العنصر المشار إليه بواسطة المؤشر المصدر. |
+| Y | نوع العنصر المشار إليه بواسطة المؤشر الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |

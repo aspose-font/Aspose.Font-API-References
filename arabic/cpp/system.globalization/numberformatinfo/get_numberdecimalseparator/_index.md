@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator"
 linktitle: "get_NumberDecimalSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator طريقة. يحصل على الفاصل العشري في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator. تحصل على فاصل العشري في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.globalization/numberformatinfo/get_numberdecimalseparator/

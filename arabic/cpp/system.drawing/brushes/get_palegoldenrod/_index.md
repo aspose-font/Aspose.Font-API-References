@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_PaleGoldenrod طريقة"
 linktitle: "get_PaleGoldenrod"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_PaleGoldenrod طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFEEE8AA في C++."
+description: "System::Drawing::Brushes::get_PaleGoldenrod طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFEEE8AA في C++."
 type: docs
 weight: 10300
 url: /ar/cpp/system.drawing/brushes/get_palegoldenrod/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_palegoldenrod/
 ## Brushes::get_PaleGoldenrod method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFEEE8AA.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFEEE8AA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PaleGoldenrod()

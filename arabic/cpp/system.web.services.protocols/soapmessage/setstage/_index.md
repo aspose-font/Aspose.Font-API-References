@@ -2,7 +2,7 @@
 title: "طريقة System::Web::Services::Protocols::SoapMessage::SetStage"
 linktitle: "SetStage"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::SetStage. تعيين مرحلة معالجة رسالة SOAP في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::SetStage. يحدد مرحلة معالجة رسالة SOAP في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.web.services.protocols/soapmessage/setstage/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetStage(SoapMessageStage st
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stage | SoapMessageStage | المرحلة التي يجب تعيينها. |
+| stage | SoapMessageStage | المرحلة التي يجب تحديدها. |
 
 ## انظر أيضًا
 

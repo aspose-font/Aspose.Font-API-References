@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedListNode::get_List"
 linktitle: "get_List"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedListNode::get_List. يحصل على القائمة المحتوية في C++."
+description: "طريقة System::Collections::Generic::LinkedListNode::get_List. تحصل على القائمة المحتوية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/linkedlistnode/get_list/

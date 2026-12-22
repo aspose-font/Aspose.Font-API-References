@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator"
+title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator طريقة. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography.xml/keyinfo/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezone/getutcoffset/
 ## TimeZone::GetUtcOffset method
 
 
-يرجع إزاحة UTC للوقت المحلي المحدد.
+يعيد إزاحة UTC للوقت المحلي المحدد.
 
 ```cpp
 virtual TimeSpan System::TimeZone::GetUtcOffset(DateTime time)=0

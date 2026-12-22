@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::TypeInfo::GetMember"
+title: "System::TypeInfo::GetMember طريقة"
 linktitle: "GetMember"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::GetMember. يحصل على قائمة بالأعضاء ذات الاسم المحدد في C++."
+description: "System::TypeInfo::GetMember method. يحصل على قائمة بالأعضاء ذات الاسم المحدد في C++."
 type: docs
-weight: 3800
+weight: 4000
 url: /ar/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method
 
 
-يحصل على قائمة الأعضاء الذين يحملون الاسم المحدد.
+يحصل على قائمة بالأعضاء ذات الاسم المحدد.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::GetMember(const String &name) const

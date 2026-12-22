@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::MultiLanguageString::get_IsEmpty"
+title: "Aspose::Font::MultiLanguageString::get_IsEmpty طريقة"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MultiLanguageString::get_IsEmpty. صحيح إذا لم يكن لدى MultiLanguageString سلاسل للغات في C++."
+description: "Aspose::Font::MultiLanguageString::get_IsEmpty طريقة. صحيح إذا لم يكن لدى MultiLanguageString سلاسل للغات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/multilanguagestring/get_isempty/

@@ -2,7 +2,7 @@
 title: "منشئ System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable::ConfiguredResultTaskAwaitable"
 linktitle: "ConfiguredResultTaskAwaitable"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ ConfiguredResultTaskAwaitable للفئة System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable في C++."
+description: "كيفية استخدام منشئ ConfiguredResultTaskAwaitable لفئة System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/configuredresulttaskawaitable/configuredresulttaskawaitable/

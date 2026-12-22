@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Flags"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags طريقة"
 linktitle: "get_Flags"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Flags. يحصل على uint16 flags في C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags طريقة. يحصل على uint16 flags في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_flags/

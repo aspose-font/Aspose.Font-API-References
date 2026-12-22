@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/basedictionary/operator[]/
 ## BaseDictionary::operator[] method
 
 
-دالة وصول.
+دالة الوصول.
 
 ```cpp
 virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[](const key_t &key)
@@ -19,11 +19,11 @@ virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[]
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| key | const key_t\& | [Dictionary](../../dictionary/) مفتاح للوصول. |
+| key | const key_t\& | [Dictionary](../../dictionary/) المفتاح للوصول إليه. |
 
 ### ReturnValue
 
-إشارة إلى القيمة الموجودة (أو المُنشأة) المرتبطة بـ **key**.
+إشارة إلى قيمة موجودة (أو مُنشأة) مُعلمة بـ **key**.
 
 ## انظر أيضًا
 

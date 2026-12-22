@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Bind طريقة"
-linktitle: "ربط"
+title: "طريقة System::Net::Sockets::Socket::Bind"
+linktitle: "Bind"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::Bind طريقة. يربط المقبس بالنقطة النهائية المحلية المحددة في C++."
+description: "طريقة System::Net::Sockets::Socket::Bind. تربط المقبس بالنقطة النهائية المحلية المحددة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.sockets/socket/bind/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Bind(System::SharedPtr<EndPoint> localEP)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localEP | System::SharedPtr\<EndPoint\> | النقطة النهائية المحلية التي تم ربط المقبس بها. |
+| localEP | System::SharedPtr\<EndPoint\> | النقطة النهائية المحلية التي يرتبط بها المقبس. |
 
 ## انظر أيضًا
 

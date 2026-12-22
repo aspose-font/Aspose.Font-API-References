@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::ICollection::get_IsReadOnly. تتحقق مما إذا كانت المجموعة للقراءة فقط في C++."
+description: "طريقة System::Collections::Generic::ICollection::get_IsReadOnly. يتحقق مما إذا كانت المجموعة للقراءة فقط في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/icollection/get_isreadonly/

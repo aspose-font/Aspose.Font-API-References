@@ -26,7 +26,7 @@ bool System::TimeZoneInfo::Equals(SharedPtr<Object> obj) override
 ## TimeZoneInfo::Equals(TimeZoneInfoPtr) method
 
 
-يحدد ما إذا كانت الكائنات الحالية والمحددة متساوية.
+يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين.
 
 ```cpp
 bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override
@@ -35,7 +35,7 @@ bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | TimeZoneInfoPtr | الكائن الذي يُقارن به الكائن الحالي |
+| أخرى | TimeZoneInfoPtr | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 

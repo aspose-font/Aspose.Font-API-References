@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ParallelOptions::set_CancellationToken"
+title: "System::Threading::Tasks::ParallelOptions::set_CancellationToken طريقة"
 linktitle: "set_CancellationToken"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ParallelOptions::set_CancellationToken. تُعيّن CancellationToken المرتبط بهذا الكائن ParallelOptions في C++."
+description: "System::Threading::Tasks::ParallelOptions::set_CancellationToken طريقة. يضبط CancellationToken المرتبط بهذا المثيل ParallelOptions في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading.tasks/paralleloptions/set_cancellationtoken/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/paralleloptions/set_cancellationtoken/
 ## ParallelOptions::set_CancellationToken method
 
 
-تُعيّن [CancellationToken](../../../system.threading/cancellationtoken/) المرتبط بهذا الكائن [ParallelOptions](../).
+يضبط [CancellationToken](../../../system.threading/cancellationtoken/) المرتبط بهذا المثيل [ParallelOptions](../).
 
 ```cpp
 void System::Threading::Tasks::ParallelOptions::set_CancellationToken(const CancellationToken &value)

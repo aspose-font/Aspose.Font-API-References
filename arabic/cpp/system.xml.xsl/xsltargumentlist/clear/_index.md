@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltArgumentList::Clear"
-linktitle: "Clear"
+title: "System::Xml::Xsl::XsltArgumentList::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltArgumentList::Clear. يزيل جميع المعاملات والكائنات الامتدادية من XsltArgumentList في C++."
+description: "System::Xml::Xsl::XsltArgumentList::Clear طريقة. يزيل جميع المعلمات والكائنات الإضافية من XsltArgumentList في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/clear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltargumentlist/clear/
 ## XsltArgumentList::Clear method
 
 
-يزيل جميع المعاملات والكائنات الامتدادية من [XsltArgumentList](../).
+يزيل جميع المعلمات والكائنات الإضافية من [XsltArgumentList](../).
 
 ```cpp
 void System::Xml::Xsl::XsltArgumentList::Clear()

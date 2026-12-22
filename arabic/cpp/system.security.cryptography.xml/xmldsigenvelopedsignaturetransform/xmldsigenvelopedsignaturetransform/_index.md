@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform"
 linktitle: "XmlDsigEnvelopedSignatureTransform"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ XmlDsigEnvelopedSignatureTransform لفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
+description: "كيفية استخدام منشئ XmlDsigEnvelopedSignatureTransform للفئة System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/xmldsigenvelopedsignaturetransform/

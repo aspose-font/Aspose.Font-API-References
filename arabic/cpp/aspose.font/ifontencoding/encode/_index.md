@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::IFontEncoding::Encode"
 linktitle: "Encode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontEncoding::Encode. تقوم بترميز الحرف. بالنسبة لخطوط TTF يكون charCode هو Unicode في C++."
+description: "طريقة Aspose::Font::IFontEncoding::Encode. تقوم بترميز الحرف. بالنسبة لخطوط TTF يكون charCode يونيكود في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/ifontencoding/encode/
@@ -19,7 +19,7 @@ virtual void Aspose::Font::IFontEncoding::Encode(uint32_t gid, uint32_t charCode
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | uint32_t | معرّف الشكل. |
+| gid | uint32_t | معرف الحرف. |
 | charCode | uint32_t | رمز الحرف المرتبط بمعرف الشكل. |
 
 ## انظر أيضًا

@@ -4,7 +4,7 @@ linktitle: "مقارنة"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Comparison. تمثل مؤشرًا إلى الطريقة التي تقارن كائنين من نفس النوع. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبدًا فئة System::SmartPtr لإدارة كائنات هذا النوع في C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /ar/cpp/system/comparison/
 ---
 ## Comparison class
@@ -24,8 +24,7 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | طريقة | الوصف |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | ينشئ نسخة من المفوضية [Comparison](./) التي تمثل المؤشر إلى الكيان القابل للاستدعاء المحدد. |
-| [operator()](./operator()/)(T, T) | ينفذ الكائن القابل للاستدعاء الذي يشير إليه الكائن الحالي. |
+| [operator()](./operator()/)(T, T) | ينفّذ الكائن القابل للاستدعاء الذي يشير إليه الكائن الحالي. |
 ## ملاحظات
 
 
@@ -41,7 +40,7 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 using namespace System;
 
-// الفئة القالب التي تمثل مصفوفة ديناميكية.
+// فئة القالب التي تمثل مصفوفة ديناميكية.
 template <typename T>
 class MyArray
 {
@@ -49,10 +48,10 @@ class MyArray
   std::vector<T> m_data;
 
 public:
-  // ينشئ نسخة جديدة من مصفوفةنا الديناميكية.
+  // ينشئ نسخة جديدة من مصفوفتنا الديناميكية.
   MyArray(const std::initializer_list<T>& source) : m_data(source) {};
 
-  // تُستخدم لفرز بيانات المصفوفة. تقبل هذه الطريقة نسخة من
+  // تُستخدم لفرز بيانات المصفوفة. هذه الطريقة تقبل نسخة من الـ
   // فئة القالب 'System::Comparison'.
   void Sort(Comparison<T> comparison)
   {
@@ -63,13 +62,13 @@ public:
     std::sort(m_data.begin(), m_data.end(), comparison);
   }
 
-  // تُرجع عدد العناصر التي تخزنها مصفوفةنا الديناميكية.
+  // يرجع عدد العناصر التي تخزنها مصفوفتنا الديناميكية.
   size_t get_Size()
   {
     return m_data.size();
   }
 
-  // يُستخدم للحصول على عنصر في الفهرس المحدد.
+  // تُستخدم للحصول على عنصر في الفهرس المحدد.
   T& operator[](int index)
   {
     if (index < 0 || index >= m_data.size())
@@ -81,16 +80,16 @@ public:
 };
 
 int main() {
-  // إنشاء نسخة من الفئة MyArray مع العناصر المحددة.
+  // أنشئ نسخة من فئة MyArray بالعناصر المحددة.
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
-  // فرز العناصر بترتيب تصاعدي للمصفوفة الديناميكية.
+  // رتّب العناصر تصاعديًا في المصفوفة الديناميكية.
   arr.Sort([](const String &a, const String &b) -> int
   {
     return String::Compare(a, b);
   });
 
-  // طباعة عناصر المصفوفة الديناميكية.
+  // اطبع عناصر المصفوفة الديناميكية.
   for (auto i = 0; i < arr.get_Size(); ++i)
   {
     Console::WriteLine(arr[i]);

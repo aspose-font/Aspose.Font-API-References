@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Metered فئة"
+title: "فئة Aspose::Font::Metered"
 linktitle: "مقاس"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Metered فئة. يوفر طرقًا لتعيين المفتاح المقاس في C++."
+description: "فئة Aspose::Font::Metered. توفر طرقًا لتعيين المفتاح المقاس في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/aspose.font/metered/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/metered/
 ## Metered class
 
 
-يوفر طرقًا لتعيين المفتاح القابل للقياس.
+يوفر طرقًا لتعيين المفتاح المقيس.
 
 ```cpp
 class Metered : public System::Object
@@ -22,8 +22,8 @@ class Metered : public System::Object
 | --- | --- |
 | static [GetConsumptionCredit](./getconsumptioncredit/)() | يحصل على رصيد الاستهلاك. |
 | static [GetConsumptionQuantity](./getconsumptionquantity/)() | يحصل على حجم ملف الاستهلاك. |
-| [Metered](./metered/)() | ينشئ نسخة جديدة من هذه الفئة. |
-| [SetMeteredKey](./setmeteredkey/)(System::String, System::String) | يضبط المفتاح العام والخاص المقاس. |
+| [Metered](./metered/)() | ينشئ مثيلًا جديدًا لهذه الفئة. |
+| [SetMeteredKey](./setmeteredkey/)(const System::String\&, const System::String\&) | يضبط المفتاح العام والخاص المقاس. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd"
+title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd method"
 linktitle: "get_DaylightTransitionEnd"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd. تُرجع المعلومات حول الانتقال من الوقت القياسي إلى التوقيت الصيفي في C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd method. يُرجع المعلومات حول الانتقال من التوقيت القياسي إلى التوقيت الصيفي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_daylighttransitionend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_daylighttransitionend/
 ## AdjustmentRule::get_DaylightTransitionEnd method
 
 
-تُرجع معلومات حول الانتقال من الوقت القياسي إلى التوقيت الصيفي.
+يعيد المعلومات حول الانتقال من التوقيت القياسي إلى التوقيت الصيفي.
 
 ```cpp
 TransitionTime System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd() const

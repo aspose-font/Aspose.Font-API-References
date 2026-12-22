@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved طريقة. إرجاع القيمة بعد أن تم تجميع النوع إلى مجموعة معلومات ما بعد التحقق من صحة المخطط (infoset). تشير هذه القيمة إلى كيفية تطبيق النوع عندما يُستخدم xsi:type في مستند الحالة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved. تُرجع القيمة بعد أن يتم تجميع النوع إلى مجموعة معلومات ما بعد التحقق من صحة المخطط (infoset). تشير هذه القيمة إلى كيفية تطبيق النوع عندما يُستخدم xsi:type في مستند الحالة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_blockresolved/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_blockresolved/
 ## XmlSchemaComplexType::get_BlockResolved method
 
 
-يعيد القيمة بعد أن تم تجميع النوع إلى مجموعة معلومات ما بعد التحقق من صحة المخطط (infoset). تشير هذه القيمة إلى كيفية تطبيق النوع عندما يتم استخدام **xsi:type** في مستند الحالة.
+يرجع القيمة بعد أن يتم تجميع النوع إلى مجموعة معلومات ما بعد التحقق من المخطط (infoset). هذه القيمة تشير إلى كيفية تطبيق النوع عندما يُستخدم **xsi:type** في مستند الحالة.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved()

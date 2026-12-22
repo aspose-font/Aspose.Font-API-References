@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollectionptr/operator[]/
 ## StringCollectionPtr::operator[] method
 
 
-دالة وصول.
+دالة الوصول.
 
 ```cpp
 System::String & System::Collections::Specialized::StringCollectionPtr::operator[](int idx) const
@@ -19,11 +19,11 @@ System::String & System::Collections::Specialized::StringCollectionPtr::operator
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int | الفهرس للحصول على العنصر. |
+| idx | int | [الفهرس](../../../system/index/) للحصول على العنصر عند. |
 
 ### ReturnValue
 
-إشارة إلى سلسلة في الموضع المحدد، إما موجودة أو تم إنشاؤها حديثًا.
+إشارة إلى سلسلة في الموضع المحدد، سواء كانت موجودة أو تم إنشاؤها حديثًا.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::get_GlyphAccessor"
+title: "Aspose::Font::IFont::get_GlyphAccessor method"
 linktitle: "get_GlyphAccessor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::get_GlyphAccessor. يحصل على موصل رموز الخط. يسترجع الرموز ومعرفات الرموز في C++."
+description: "Aspose::Font::IFont::get_GlyphAccessor method. يحصل على موصل رموز الخط. يسترجع الرموز ومعرفات الرموز في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font/ifont/get_glyphaccessor/

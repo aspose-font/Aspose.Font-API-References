@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/resolveentity/
 ## XmlReader::ResolveEntity method
 
 
-عند تجاوزها في فئة مشتقة، تحل مرجع الكيان لعقد **EntityReference**.
+عند تجاوزها في فئة مشتقة، تحل إشارة الكيان لعقد **EntityReference**.
 
 ```cpp
 virtual void System::Xml::XmlReader::ResolveEntity()=0

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::get_BaseURI"
+title: "System::Xml::XmlValidatingReader::get_BaseURI طريقة"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::get_BaseURI. تُرجع عنوان URI الأساسي للعقدة الحالية في C++."
+description: "System::Xml::XmlValidatingReader::get_BaseURI طريقة. تُرجِع عنوان URI الأساسي للعقدة الحالية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_baseuri/

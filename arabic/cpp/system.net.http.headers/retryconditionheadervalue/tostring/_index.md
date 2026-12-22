@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::ToString طريقة. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::ToString طريقة. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/retryconditionheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/retryconditionheadervalue/tostring/
 ## RetryConditionHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::RetryConditionHeaderValue::ToString() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::ProxyConnection حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::ProxyConnection"
 linktitle: "ProxyConnection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyConnection حقل. اسم الترويسة ''Proxy-Connection'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::ProxyConnection. اسم الرأس ''Proxy-Connection'' في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.net/httpknownheadernames/proxyconnection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/proxyconnection/
 ## ProxyConnection field
 
 
-اسم الرأس 'Proxy-Connection'.
+اسم رأس 'Proxy-Connection'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyConnection

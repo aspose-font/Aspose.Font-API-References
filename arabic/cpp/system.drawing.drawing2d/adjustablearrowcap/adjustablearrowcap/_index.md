@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap منشئ"
 linktitle: "AdjustableArrowCap"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap منشئ. ينشئ نسخة جديدة من AdjustableArrowCap بالعرض والارتفاع المحددين في C++."
+description: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap منشئ. يُنشئ نسخة جديدة من AdjustableArrowCap بالعرض والارتفاع المحددين في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
 ## AdjustableArrowCap::AdjustableArrowCap constructor
 
 
-ينشئ نسخة جديدة من [AdjustableArrowCap](../) بالعرض والارتفاع المحددين.
+يُنشئ نسخة جديدة من [AdjustableArrowCap](../) بالعرض والارتفاع المحددين.
 
 ```cpp
 System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap(float width, float height, bool is_filled=true)
@@ -21,7 +21,7 @@ System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap(float width, 
 | --- | --- | --- |
 | العرض | float | عرض السهم |
 | الارتفاع | float | ارتفاع السهم |
-| is_filled | bool | يحدد ما إذا كان يجب ملء السهم (true) أو لا (false) |
+| is_filled | bool | يحدد ما إذا كان يجب ملء السهم (true) أم لا (false) |
 
 ## انظر أيضًا
 

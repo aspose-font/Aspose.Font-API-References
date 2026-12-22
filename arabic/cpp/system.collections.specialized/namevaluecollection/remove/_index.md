@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::NameValueCollection::Remove"
-linktitle: "Remove"
+title: "System::Collections::Specialized::NameValueCollection::Remove طريقة"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::Remove. يزيل العنصر المحدد في C++."
+description: "System::Collections::Specialized::NameValueCollection::Remove طريقة. يزيل العنصر المحدد في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.specialized/namevaluecollection/remove/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Specialized::NameValueCollection::Remove(const
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر وإزالته، وإلا خاطئ.
+صحيح إذا تم العثور على العنصر وإزالته، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

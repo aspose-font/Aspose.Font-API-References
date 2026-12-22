@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_ReceiveTimeout طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::set_ReceiveTimeout"
 linktitle: "set_ReceiveTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::set_ReceiveTimeout طريقة. يحدد قيمة تشير إلى مقدار الوقت الذي بعده سينتهي استلام البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpClient::set_ReceiveTimeout. تعيين قيمة تشير إلى مقدار الوقت الذي بعده سينتهي مهلة استقبال البيانات في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.net.sockets/tcpclient/set_receivetimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/tcpclient/set_receivetimeout/
 ## TcpClient::set_ReceiveTimeout method
 
 
-يضبط قيمة تشير إلى مقدار الوقت الذي ينتهي بعده استقبال البيانات.
+يضبط قيمة تشير إلى مقدار الوقت الذي ينتهي بعده استلام البيانات.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_ReceiveTimeout(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_ReceiveTimeout(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

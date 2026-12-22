@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_Id method"
+title: "طريقة System::TimeZoneInfo::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfo::get_Id method. يُرجع المعرف للمنطقة الزمنية التي يمثلها الكائن الحالي في C++."
+description: "طريقة System::TimeZoneInfo::get_Id. تُرجع معرف المنطقة الزمنية التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/timezoneinfo/get_id/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/get_id/
 ## TimeZoneInfo::get_Id method
 
 
-يعيد المعرف الخاص بالمنطقة الزمنية التي يمثلها الكائن الحالي.
+يعيد معرف المنطقة الزمنية التي يمثلها الكائن الحالي.
 
 ```cpp
 String System::TimeZoneInfo::get_Id() const

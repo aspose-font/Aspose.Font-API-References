@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/keyiterator/keyiterator/
 ## KeyIterator::KeyIterator(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict::map_t::const_iterator &iterator, const typename Dict::map_t::const_iterator &end)
@@ -19,7 +19,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ به. |
+| مكرر | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ. |
 | end | const typename Dict::map_t::const_iterator\& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا
@@ -39,18 +39,17 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | KeyIterator\&& | المؤشر لنقل البيانات منه. |
+| أخرى | KeyIterator\&& | المؤشر لنقل البيانات من. |
 
 ## انظر أيضًا
 
-* Class [KeyIterator](../)
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## KeyIterator::KeyIterator(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::KeyIterator<Dict>::KeyIterator(typename Dict::map_t::const_iterator &&iterator, typename Dict::map_t::const_iterator &&end) noexcept
@@ -59,7 +58,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(typename Dict::map_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ به. |
+| مكرر | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ. |
 | end | typename Dict::map_t::const_iterator\&& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا

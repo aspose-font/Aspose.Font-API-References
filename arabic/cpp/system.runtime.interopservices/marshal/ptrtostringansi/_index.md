@@ -2,15 +2,15 @@
 title: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringAnsi"
 linktitle: "PtrToStringAnsi"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringAnsi. ينشئ String مُدارًا من سلسلة UTF8 غير مُدارة منتهية بصفر في C++."
+description: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringAnsi. تنشئ سلسلة مُدارة من سلسلة UTF8 غير مُدارة منتهية بصفر في C++."
 type: docs
-weight: 500
+weight: 600
 url: /ar/cpp/system.runtime.interopservices/marshal/ptrtostringansi/
 ---
 ## Marshal::PtrToStringAnsi(IntPtr) method
 
 
-يُنشئ [String](../../../system/string/) مُدارًا من سلسلة UTF8 غير مُدارة منتهية بصفر.
+ينشئ [String](../../../system/string/) مُدارًا من سلسلة UTF8 منتهية بصفر غير مُدارة.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr ptr)
@@ -34,7 +34,7 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr 
 ## Marshal::PtrToStringAnsi(IntPtr, int) method
 
 
-يُنشئ [String](../../../system/string/) مُدارًا من سلسلة UTF8 غير مُدارة.
+ينشئ [String](../../../system/string/) مُدارًا من سلسلة UTF8 غير مُدارة.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr ptr, int length)

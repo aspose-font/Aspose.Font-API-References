@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::get_Y"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::get_Y. تُعيد إحداثي Y للزاوية العلوية اليسرى للمستطيل الممثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_Y. تُرجع الإحداثي Y للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing/rectanglef/get_y/

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Net::Sockets::NetworkStream::Write"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::NetworkStream::Write. تكتب النطاق الفرعي المحدد من البايتات من المصفوفة البايتية المحددة إلى التدفق في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::Write. يكتب النطاق الفرعي المحدد من البايتات من المصفوفة البايتية المحددة إلى التدفق في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net.sockets/networkstream/write/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/write/
 ## NetworkStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يكتب النطاق الفرعي المحدد من البايتات من مصفوفة البايتات المحددة إلى التدفق.
+يكتب النطاق الفرعي المحدد من البايتات من مصفوفة البايتات المحددة إلى الدفق.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t size) override
@@ -19,9 +19,9 @@ void System::Net::Sockets::NetworkStream::Write(const ArrayPtr<uint8_t> &buffer,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | المصفوفة التي تحتوي على البايتات للكتابة. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد العناصر في النطاق الفرعي للكتابة. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Net::Sockets::NetworkStream::Write(const ArrayPtr<uint8_t> &buffer,
 ## NetworkStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-يكتب النطاق الفرعي المحدد من البايتات من مصفوفة البايتات المحددة إلى التدفق.
+يكتب النطاق الفرعي المحدد من البايتات من مصفوفة البايتات المحددة إلى الدفق.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t size) override
@@ -41,9 +41,9 @@ void System::Net::Sockets::NetworkStream::Write(const System::Details::ArrayView
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | عرض المصفوفة الذي يحتوي على البايتات للكتابة |
-| إزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
-| size | int32_t | عدد العناصر في النطاق الفرعي للكتابة |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | عرض المصفوفة الذي يحتوي على البايتات للكتابة |
+| الإزاحة | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ عنده النطاق الفرعي للكتابة |
+| الحجم | int32_t | عدد العناصر في النطاق الفرعي للكتابة |
 
 ## انظر أيضًا
 

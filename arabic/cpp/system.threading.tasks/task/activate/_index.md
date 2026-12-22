@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::Activate"
-linktitle: "تنشيط"
+title: "System::Threading::Tasks::Task::Activate method"
+linktitle: "تفعيل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::Activate. تُفَعِّل المهمة للتنفيذ على المجدول في C++."
+description: "System::Threading::Tasks::Task::Activate method. يقوم بتنشيط المهمة للتنفيذ على المجدول في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/task/activate/

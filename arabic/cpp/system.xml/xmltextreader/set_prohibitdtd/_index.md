@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_ProhibitDtd method"
+title: "طريقة System::Xml::XmlTextReader::set_ProhibitDtd"
 linktitle: "set_ProhibitDtd"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::set_ProhibitDtd method. يضبط قيمة تشير إلى ما إذا كان سيسمح بمعالجة DTD في C++."
+description: "طريقة System::Xml::XmlTextReader::set_ProhibitDtd. تُعيّن قيمة تُشير إلى ما إذا كان يُسمح بمعالجة DTD في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system.xml/xmltextreader/set_prohibitdtd/
@@ -19,10 +19,10 @@ void System::Xml::XmlTextReader::set_ProhibitDtd(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## Deprecated
-هذه الطريقة مهجورة. استخدم XmlTextReader::set_DtdProcessing بدلاً من ذلك.
+هذه الطريقة قديمة. استخدم XmlTextReader::set_DtdProcessing بدلاً من ذلك.
 
 ## انظر أيضًا
 

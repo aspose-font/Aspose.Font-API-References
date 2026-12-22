@@ -38,7 +38,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
@@ -53,7 +53,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 ## XmlNodeReader::MoveToAttribute(String, String) method
 
 
-ينتقل إلى السمة ذات الاسم المحلي المحدد ومسار URI مساحة الاسم.
+ينتقل إلى السمة ذات الاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceURI) override
@@ -62,8 +62,8 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceUR
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| name | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: "System::Xml::Resolvers"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام مساحة الأسماء System::Xml::Resolvers في C++."
 type: docs
-weight: 7900
+weight: 9100
 url: /ar/cpp/system.xml.resolvers/
 ---
 
@@ -14,9 +14,9 @@ url: /ar/cpp/system.xml.resolvers/
 
 | الفئة | الوصف |
 | --- | --- |
-| [XmlPreloadedResolver](./xmlpreloadedresolver/) | يمثّل فئة تُستخدم لملء الذاكرة المؤقتة مسبقًا بـ DTDs أو تدفقات XML. |
+| [XmlPreloadedResolver](./xmlpreloadedresolver/) | يمثل فئة تُستخدم لملء الذاكرة المؤقتة مسبقًا بـ DTDs أو تدفقات XML. |
 ## Enums
 
 | تعداد | الوصف |
 | --- | --- |
-| [XmlKnownDtds](./xmlknowndtds/) | تُستخدم تعداد [Resolvers::XmlKnownDtds](./xmlknowndtds/) بواسطة [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) وتحدد أي ملفات DTD المعروفة التي يتعرف عليها [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/). |
+| [XmlKnownDtds](./xmlknowndtds/) | التعداد [Resolvers::XmlKnownDtds](./xmlknowndtds/) يُستخدم بواسطة [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) ويحدد أي DTDs المعروفة التي يتعرف عليها [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/). |

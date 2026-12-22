@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_nameid/
 ## NameRecord::get_NameId method
 
 
-معرّف الاسم.
+معرف الاسم.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_NameId() const

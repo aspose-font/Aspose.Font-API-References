@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IComparer::Compare"
-linktitle: "Compare"
+title: "System::Collections::Generic::IComparer::Compare طريقة"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IComparer::Compare. دالة المقارنة في C++."
+description: "System::Collections::Generic::IComparer::Compare طريقة. دالة المقارنة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/icomparer/compare/
@@ -24,7 +24,7 @@ virtual int System::Collections::Generic::IComparer<T>::Compare(args_type x, arg
 
 ### ReturnValue
 
-قيمة سلبية إذا كان **x** أقل من **y**؛ صفر إذا كانا متساويين؛ قيمة إيجابية إذا كان **x** أكبر من **y**.
+قيمة سالبة إذا كان **x** أقل من **y**؛ صفر إذا كانا متساويين؛ قيمة موجبة إذا كان **x** أكبر من **y**.
 
 ## انظر أيضًا
 

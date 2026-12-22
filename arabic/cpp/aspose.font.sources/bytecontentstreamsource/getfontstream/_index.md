@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream method"
+title: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream طريقة"
 linktitle: "GetFontStream"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream method. يعيد تدفق ملف الخط. لا تنس إغلاق الدفق بعد الاستخدام في C++."
+description: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream طريقة. يرجع تدفق ملف الخط. لا تنس إغلاق الدفق بعد الاستخدام في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.sources/bytecontentstreamsource/getfontstream/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.sources/bytecontentstreamsource/getfontstream/
 ## ByteContentStreamSource::GetFontStream method
 
 
-يرجع تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
+يعيد تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام.
 
 ```cpp
 System::SharedPtr<System::IO::Stream> Aspose::Font::Sources::ByteContentStreamSource::GetFontStream() override

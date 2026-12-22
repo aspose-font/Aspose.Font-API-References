@@ -32,7 +32,6 @@ template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &o
 ## انظر أيضًا
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator==(const T1\&) const method
@@ -65,7 +64,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 ## Nullable::operator==(std::nullptr_t) const method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي فارغة.
+يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي هي null.
 
 ```cpp
 bool System::Nullable<T>::operator==(std::nullptr_t) const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris طريقة"
 linktitle: "get_PreloadedUris"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris method. تُرجع مجموعة من عناوين URI المُحمَّلة مسبقًا في C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris طريقة. تُرجع مجموعة من عناوين الـ URI المحملة مسبقًا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
 ## XmlPreloadedResolver::get_PreloadedUris method
 
 
-يرجع مجموعة من عناوين URI المحمّلة مسبقًا.
+يعيد مجموعة من عناوين URI المحملة مسبقًا.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris()
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolv
 
 ### ReturnValue
 
-مجموعة عناوين URI المُحمَّلة مسبقًا.
+المجموعة من عناوين الـ URI المحملة مسبقًا.
 
 ## انظر أيضًا
 

@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_CompletedTask طريقة"
 linktitle: "get_CompletedTask"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::get_CompletedTask method. يحصل على مهمة مكتملة (فردية) في C++."
+description: "System::Threading::Tasks::Task::get_CompletedTask طريقة. يحصل على مهمة مكتملة (فردية) في C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /ar/cpp/system.threading.tasks/task/get_completedtask/
 ---
 ## Task::get_CompletedTask method

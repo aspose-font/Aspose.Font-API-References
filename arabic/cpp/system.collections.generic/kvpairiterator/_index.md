@@ -2,15 +2,15 @@
 title: "فئة System::Collections::Generic::KVPairIterator"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::KVPairIterator. تعديل المُكرّر، يلف std::pair إلى KVPair المتوقعة من Dictionary في C++."
+description: "فئة System::Collections::Generic::KVPairIterator. مكرِّر مُتكيف، يلف std::pair إلى KVPair المتوقعة من Dictionary في C++."
 type: docs
-weight: 3000
+weight: 3400
 url: /ar/cpp/system.collections.generic/kvpairiterator/
 ---
 ## KVPairIterator class
 
 
-تعديل المُكرّر، يلف std::pair إلى KVPair المتوقعة من [Dictionary](../dictionary/).
+مكرِّر مُتكافئ، يلف std::pair إلى KVPair المتوقعة من [Dictionary](../dictionary/).
 
 ```cpp
 template<typename KVPair,typename Container>class KVPairIterator

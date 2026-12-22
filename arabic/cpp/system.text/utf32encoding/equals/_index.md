@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF32Encoding::Equals"
+title: "System::Text::UTF32Encoding::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF32Encoding::Equals. تقارن مع كائن في C++."
+description: "System::Text::UTF32Encoding::Equals طريقة. يقارن مع كائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/utf32encoding/equals/
@@ -19,16 +19,15 @@ bool System::Text::UTF32Encoding::Equals(SharedPtr<Object> obj) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة معه. |
+| obj | SharedPtr\<Object\> | [كائن](../../../system/object/) للمقارنة معه. |
 
 ### ReturnValue
 
-صحيح إذا كان **obj** هو [UTF32Encoding](../) بنفس المعلمات، وإلا غير صحيح.
+صحيح إذا كان **obj** هو [UTF32Encoding](../) بنفس المعلمات، وإلا خطأ.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF32Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

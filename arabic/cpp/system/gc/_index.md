@@ -1,16 +1,16 @@
 ---
-title: "فئة System::GC"
+title: "System::GC فئة"
 linktitle: "GC"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::GC. تمثّل جمع نفايات محاكى يعمل كقالب لا يقوم بأي شيء فعليًا. هذا نوع ثابت لا يحتوي على خدمات كائنات. يجب ألا تنشئ أي مثيلات له بأي وسيلة في C++."
+description: "System::GC فئة. تمثل جمع القمامة المحاكى والذي يعمل أكثر كقالب لا يقوم بأي شيء فعليًا. هذا نوع ثابت بدون خدمات مثيل. يجب ألا تقوم بإنشاء مثيلات منه بأي وسيلة في C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /ar/cpp/system/gc/
 ---
 ## GC class
 
 
-يمثل جمع نفايات محاكى يعمل كقالب لا يقوم بأي شيء فعليًا. هذا نوع ثابت بدون خدمات مثيل. يجب ألا تنشئ أمثلة له بأي وسيلة.
+يمثل جمع نفايات محاكى يعمل كدالة تجريبية لا تقوم بأي شيء فعليًا. هذا نوع ثابت بدون خدمات مثيل. يجب ألا تنشئ أبدًا مثيلات منه بأي وسيلة.
 
 ```cpp
 class GC : public System::Object
@@ -20,8 +20,8 @@ class GC : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| static [GetTotalAllocatedBytes](./gettotalallocatedbytes/)(bool) | يعيد إجمالي البايتات المخصّصة. |
-| static [GetTotalMemory](./gettotalmemory/)(bool) | يعيد عدد البايتات من الذاكرة الخاصة التي تم تخصيصها حاليًا بواسطة العملية الحالية. |
+| static [GetTotalAllocatedBytes](./gettotalallocatedbytes/)(bool) | يرجع إجمالي البايتات المخصصة. |
+| static [GetTotalMemory](./gettotalmemory/)(bool) | يرجع عدد البايتات من الذاكرة الخاصة المخصصة حاليًا من قبل العملية الحالية. |
 ## انظر أيضًا
 
 * Class [Object](../object/)

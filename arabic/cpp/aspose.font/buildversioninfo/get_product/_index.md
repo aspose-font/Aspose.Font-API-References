@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::BuildVersionInfo::get_Product method"
+title: "طريقة Aspose::Font::BuildVersionInfo::get_Product"
 linktitle: "get_Product"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::BuildVersionInfo::get_Product method. تحصل على الاسم الكامل للمنتج في C++."
+description: "طريقة Aspose::Font::BuildVersionInfo::get_Product. يحصل على الاسم الكامل للمنتج في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/buildversioninfo/get_product/

@@ -2,7 +2,7 @@
 title: "منشئ System::Drawing::Drawing2D::Matrix::Matrix"
 linktitle: "Matrix"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Drawing2D::Matrix::Matrix. يُنشئ مثيلًا جديدًا من فئة Matrix تمثل مصفوفة هوية في C++."
+description: "منشئ System::Drawing::Drawing2D::Matrix::Matrix. يُنشئ نسخة جديدة من فئة Matrix تمثل مصفوفة هوية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/matrix/matrix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/matrix/
 ## Matrix::Matrix() constructor
 
 
-يُنشئ مثيلًا جديدًا من فئة [Matrix](../) التي تمثل مصفوفة هوية.
+يُنشئ نسخة جديدة من فئة [Matrix](../) التي تمثل مصفوفة هوية.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix()
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::Matrix::Matrix()
 ## Matrix::Matrix(const Rectangle\&, const ArrayPtr\<Point\>\&) constructor
 
 
-يُنشئ مثيلًا جديدًا من فئة [Matrix](../) للتحويل الهندسي المحدد بالمستطيل المحدد ومصفوفة النقاط.
+ينشئ نسخة جديدة من فئة [Matrix](../) للتحويل الهندسي المحدد بواسطة المستطيل المحدد ومصفوفة النقاط.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr<Point> &plgpts)
@@ -41,7 +41,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr
 ## Matrix::Matrix(const RectangleF\&, const ArrayPtr\<PointF\>\&) constructor
 
 
-يُنشئ مثيلًا جديدًا من فئة [Matrix](../) للتحويل الهندسي المحدد بالمستطيل المحدد ومصفوفة النقاط.
+ينشئ نسخة جديدة من فئة [Matrix](../) للتحويل الهندسي المحدد بواسطة المستطيل المحدد ومصفوفة النقاط.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPtr<PointF> &plgpts)
@@ -58,7 +58,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPt
 ## Matrix::Matrix(float, float, float, float, float, float) constructor
 
 
-يُنشئ مثيلًا جديدًا من فئة [Matrix](../) ويُهيئه بالقيم المحددة.
+ينشئ نسخة جديدة من فئة [Matrix](../) ويُهيئها بالقيم المحددة.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(float m11, float m12, float m21, float m22, float dx, float dy)

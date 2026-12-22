@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_RawFormat طريقة"
 linktitle: "get_RawFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Image::get_RawFormat طريقة. يعيد تنسيق الملف للصورة الممثلة بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Image::get_RawFormat طريقة. تُرجع تنسيق الملف للصورة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/image/get_rawformat/

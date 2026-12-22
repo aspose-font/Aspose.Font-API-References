@@ -1,16 +1,16 @@
 ---
-title: "System::MakeSharedPtr method"
-linktitle: "MakeSharedPtr"
+title: "طريقة System::MakeSharedPtr"
+linktitle: "إنشاء مؤشر مشترك"
 second_title: "Aspose.Font لـ C++"
-description: "System::MakeSharedPtr method. يحول المؤشر الخام إلى مؤشر ذكي. نسخة زائدة للمؤشرات const. مفيد مثلاً عند استخدام المتغيّر ''this'' في طرق C# المترجمة كـ const في C++."
+description: "طريقة System::MakeSharedPtr. تحوّل المؤشر الخام إلى مؤشر ذكي. تحميل زائد للمؤشرات الثابتة. مفيد، على سبيل المثال، عند استخدام المتغيّر ''this'' في طرق C# التي تُترجم إلى const في C++."
 type: docs
-weight: 24900
+weight: 26700
 url: /ar/cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method
 
 
-يحويل المؤشر الخام إلى مؤشر ذكي. نسخة زائدة للمؤشرات const. مفيد مثلاً عند استخدام المتغيّر 'this' في طرق C# المترجمة كـ const.
+يحوّل المؤشر الخام إلى مؤشر ذكي. تحميل زائد للمؤشرات الثابتة. مفيد، على سبيل المثال، عند استخدام المتغيّر 'this' في طرق C# التي تُترجم إلى const.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
@@ -19,7 +19,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع المؤشر إليه. |
+| X | نوع العنصر المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع المؤشر إليه. |
+| X | نوع العنصر المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |

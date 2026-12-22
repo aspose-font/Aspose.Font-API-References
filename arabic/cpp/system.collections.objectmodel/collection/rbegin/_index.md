@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::rbegin طريقة"
 linktitle: "rbegin"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::Collection::rbegin طريقة. يحصل على مكرر عكسي إلى العنصر الأخير في المجموعة المؤهلة بالثابت (الأول في العكس) في C++."
+description: "System::Collections::ObjectModel::Collection::rbegin طريقة. يحصل على مكرر عكسي إلى العنصر الأخير من المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي) في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.objectmodel/collection/rbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/rbegin/
 ## Collection::rbegin() const method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin()
 
 ### ReturnValue
 
-مكرر عكسي يشير إلى العنصر الأخير في القائمة المؤهلة بالثابت (الأول في العكس).
+مكرر عكسي يشير إلى العنصر الأخير في القائمة المؤهلة كـ const (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin()
 ## Collection::rbegin() method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() noexc
 
 ### ReturnValue
 
-مكرر عكسي يشير إلى العنصر الأخير في القائمة (الأول في العكس).
+مكرر عكسي يشير إلى العنصر الأخير في القائمة (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 

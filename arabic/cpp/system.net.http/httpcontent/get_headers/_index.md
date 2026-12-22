@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::get_Headers طريقة"
+title: "طريقة System::Net::Http::HttpContent::get_Headers"
 linktitle: "get_Headers"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpContent::get_Headers طريقة. يرجع رؤوس محتوى HTTP في C++."
+description: "طريقة System::Net::Http::HttpContent::get_Headers. تُرجع رؤوس محتوى HTTP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http/httpcontent/get_headers/

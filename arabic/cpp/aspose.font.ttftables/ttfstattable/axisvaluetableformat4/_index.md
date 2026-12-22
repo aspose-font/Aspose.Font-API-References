@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4 فئة"
+title: "فئة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4"
 linktitle: "AxisValueTableFormat4"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4 فئة. يمثل تنسيق جدول قيمة المحور 4 في C++."
+description: "فئة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4. تمثل تنسيق جدول قيم المحور 4 في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/
 ## AxisValueTableFormat4 class
 
 
-يمثل تنسيق جدول قيم المحور 4.
+تمثل تنسيق جدول قيم المحور 4.
 
 ```cpp
 class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase
@@ -20,8 +20,8 @@ class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 
 | طريقة | الوصف |
 | --- | --- |
-| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>) | المُنشئ. |
-| [get_AxisValues](./get_axisvalues/)() | مصفوفة من سجلات [AxisValue](../axisvalue/) التي توفر مجموعة قيم المحور، واحدة لكل محور مساهم. |
+| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\&) | منشئ. |
+| [get_AxisValues](./get_axisvalues/)() | مصفوفة من سجلات [AxisValue](../axisvalue/) التي توفر تركيبة قيم المحاور، واحدة لكل محور مساهم. |
 ## انظر أيضًا
 
 * Class [AxisValueTableBase](../axisvaluetablebase/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_Wheat"
+title: "System::Drawing::Pens::get_Wheat طريقة"
 linktitle: "get_Wheat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_Wheat. إرجاع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFF5DEB3 في C++."
+description: "System::Drawing::Pens::get_Wheat طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFF5DEB3 في C++."
 type: docs
 weight: 13700
 url: /ar/cpp/system.drawing/pens/get_wheat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_wheat/
 ## Pens::get_Wheat method
 
 
-إرجاع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFF5DEB3.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFF5DEB3.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Wheat()

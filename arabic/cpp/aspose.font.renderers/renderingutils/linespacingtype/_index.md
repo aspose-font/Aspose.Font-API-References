@@ -1,8 +1,8 @@
 ---
-title: "تعداد Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum"
+title: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum"
 linktitle: "LineSpacingType"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum. نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط في C++."
+description: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum. نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.renderers/renderingutils/linespacingtype/
@@ -20,8 +20,8 @@ enum class LineSpacingType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| بكسلات | 0 | قيمة تباعد الأسطر محددة بالبكسلات. |
-| PercentOfFontHeight | 1 | قيمة تباعد الأسطر محددة بنسبة من ارتفاع الخط. |
+| بكسلات | 0 | قيمة تباعد السطر محددة بالبكسلات. |
+| PercentOfFontHeight | 1 | قيمة تباعد السطر محددة بنسبة من ارتفاع الخط. |
 
 ## انظر أيضًا
 

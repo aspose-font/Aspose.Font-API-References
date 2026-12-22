@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/progresschangedeventargs/progresschangedevent
 ## ProgressChangedEventArgs::ProgressChangedEventArgs constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs(int progressPercentage, System::SharedPtr<System::Object> userState)
@@ -19,7 +19,7 @@ System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs(int p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| progressPercentage | int | النسبة المئوية للمهمة غير المتزامنة التي تم إكمالها. |
+| progressPercentage | int | النسبة المئوية لمهمة غير متزامنة التي تم إكمالها. |
 | userState | System::SharedPtr\<System::Object\> | حالة مستخدم فريدة. |
 
 ## انظر أيضًا

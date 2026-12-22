@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::FlushIntention enum"
 linktitle: "FlushIntention"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::FlushIntention enum. يحدد ما إذا كانت الأوامر في مكدس الرسومات تُنهي فورًا أو تُنفّذ بأسرع ما يمكن في C++."
+description: "System::Drawing::Drawing2D::FlushIntention enum. يحدد ما إذا كانت الأوامر في مكدس الرسومات تُنهي فورًا أو تُنفذ بأسرع ما يمكن في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing.drawing2d/flushintention/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/flushintention/
 ## FlushIntention enum
 
 
-يحدد ما إذا كانت الأوامر في مكدس الرسومات تُنهي فورًا أو تُنفّذ بأسرع ما يمكن.
+يحدد ما إذا كانت أوامر مكدس الرسومات تُنهي فورًا أو تُنفذ بأسرع ما يمكن.
 
 ```cpp
 enum class FlushIntention
@@ -21,7 +21,7 @@ enum class FlushIntention
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Flush | 0 | إنهاء فورًا. |
-| مزامنة | 1 | نفّذ بأسرع ما يمكن. |
+| مزامنة | 1 | نفّذ في أقرب وقت ممكن. |
 
 ## انظر أيضًا
 

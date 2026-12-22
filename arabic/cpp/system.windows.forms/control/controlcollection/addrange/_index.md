@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Windows::Forms::Control::ControlCollection::AddRange"
+title: "System::Windows::Forms::Control::ControlCollection::AddRange طريقة"
 linktitle: "AddRange"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Windows::Forms::Control::ControlCollection::AddRange. يضيف عدة عناصر تحكم إلى المجموعة في C++."
+description: "System::Windows::Forms::Control::ControlCollection::AddRange طريقة. يضيف عدة عناصر تحكم إلى المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.windows.forms/control/controlcollection/addrange/

@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-صحيح إذا كان المؤشر يشير إلى nullptr وخطأ غير ذلك.
+صحيح إذا كان المؤشر يشير إلى nullptr وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise method"
 linktitle: "get_CaretSlopeRise"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise. يحصل على ارتفاع انحدار المؤشر في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise. تسترجع ارتفاع ميل المؤشر في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperise/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperise/
 ## TtfHheaTable::get_CaretSlopeRise method
 
 
-يحصل على ارتفاع انحدار المؤشر.
+يحصل على caret slop rise.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise() const
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise() const
 ## ملاحظات
 
 
-ارتفاع انحدار المؤشر.
+ارتفاع ميل المؤشر.
 ## انظر أيضًا
 
 * Class [TtfHheaTable](../)

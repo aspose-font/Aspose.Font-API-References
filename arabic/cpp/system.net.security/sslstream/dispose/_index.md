@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::Dispose طريقة. تُطلق جميع الموارد المستخدمة بواسطة الكائن الحالي وتغلق التدفق في C++."
+description: "System::Net::Security::SslStream::Dispose طريقة. يحرّر جميع الموارد المستخدمة بواسطة الكائن الحالي ويغلق التدفق في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.security/sslstream/dispose/

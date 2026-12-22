@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::BoxValue طريقة"
+title: "طريقة System::Collections::IListImplRefType::BoxValue"
 linktitle: "BoxValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::IListImplRefType::BoxValue. تحويل مرجع النوع إلى قيمة كائن في C++."
+description: "طريقة System::Collections::IListImplRefType::BoxValue. تحويل مرجع النوع إلى قيمة كائن داخل كائن في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections/ilistimplreftype/boxvalue/

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallbackBuffer::GetNextChar طريقة"
+title: "طريقة System::Text::EncoderReplacementFallbackBuffer::GetNextChar"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::GetNextChar طريقة. يحصل على الحرف التالي المتاح في C++."
+description: "طريقة System::Text::EncoderReplacementFallbackBuffer::GetNextChar. تحصل على الحرف المتاح التالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/getnextchar/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes"
+title: "System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes method"
 linktitle: "GetUnspecifiedDefaultAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes. تتحقق من قيود الهوية على السمات الافتراضية وتملأ القائمة المحددة بكائنات XmlSchemaAttribute لأي سمات ذات قيم افتراضية لم يتم التحقق منها مسبقًا باستخدام طريقة XmlSchemaValidator::ValidateAttribute في سياق العنصر في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes method. يتحقق من قيود الهوية على السمات الافتراضية ويملأ القائمة المحددة بكائنات XmlSchemaAttribute لأي سمات ذات قيم افتراضية لم يتم التحقق منها مسبقًا باستخدام طريقة XmlSchemaValidator::ValidateAttribute في سياق العنصر في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/getunspecifieddefaultattributes/
@@ -19,13 +19,12 @@ void System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| defaultAttributes | const SharedPtr\<Collections::Generic::List\<SharedPtr\<Object\>\>\>\& | قائمة لتملأ بكائنات [XmlSchemaAttribute](../../xmlschemaattribute/) لأي سمات لم يتم مواجهتها بعد أثناء التحقق في سياق العنصر. |
+| defaultAttributes | const SharedPtr\<Collections::Generic::List\<SharedPtr\<Object\>\>\>\& | قائمة لتعبئتها بكائنات [XmlSchemaAttribute](../../xmlschemaattribute/) لأي سمات لم يتم مواجهتها بعد أثناء التحقق في سياق العنصر. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

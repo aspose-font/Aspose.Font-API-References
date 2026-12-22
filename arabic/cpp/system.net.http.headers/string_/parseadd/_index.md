@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ParseAdd طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::ParseAdd"
 linktitle: "ParseAdd"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة ParseAdd في فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
+description: "كيفية استخدام طريقة ParseAdd لفئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http.headers/string_/parseadd/

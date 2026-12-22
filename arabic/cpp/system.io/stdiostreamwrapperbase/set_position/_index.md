@@ -19,7 +19,7 @@ virtual void System::IO::STDIOStreamWrapperBase<T, typename>::set_Position(int64
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة لتعيين موضع الدفق |
+| القيمة | int64_t | القيمة لتعيين موضع الدفق |
 
 ## انظر أيضًا
 

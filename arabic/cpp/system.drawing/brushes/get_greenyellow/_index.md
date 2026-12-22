@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_GreenYellow طريقة"
 linktitle: "get_GreenYellow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_GreenYellow طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFADFF2F في C++."
+description: "System::Drawing::Brushes::get_GreenYellow طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية #FFADFF2F في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.drawing/brushes/get_greenyellow/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_greenyellow/
 ## Brushes::get_GreenYellow method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFADFF2F.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFADFF2F.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_GreenYellow()

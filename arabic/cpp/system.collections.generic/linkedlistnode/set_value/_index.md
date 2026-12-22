@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::LinkedListNode::set_Value"
+title: "System::Collections::Generic::LinkedListNode::set_Value method"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedListNode::set_Value. تعيين القيمة المخزنة في C++."
+description: "طريقة System::Collections::Generic::LinkedListNode::set_Value. تقوم بتعيين القيمة المخزنة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/linkedlistnode/set_value/
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedListNode<T>::set_Value(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة لتخزينها. |
+| القيمة | const T\& | القيمة التي سيتم تخزينها. |
 
 ## انظر أيضًا
 

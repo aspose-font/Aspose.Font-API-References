@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::StringComparer::args_type"
+title: "System::StringComparer::args_type تعريف نوع"
 linktitle: "args_type"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::StringComparer::args_type. معلومات RTTI في C++."
+description: "System::StringComparer::args_type تعريف نوع. معلومات RTTI في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/stringcomparer/args_type/

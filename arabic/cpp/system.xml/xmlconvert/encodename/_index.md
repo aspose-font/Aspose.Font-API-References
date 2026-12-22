@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/encodename/
 ## XmlConvert::EncodeName method
 
 
-يحوّل الاسم إلى اسم XML صالح.
+يحول الاسم إلى اسم XML صالح.
 
 ```cpp
 static String System::Xml::XmlConvert::EncodeName(const String &name)
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeName(const String &name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم للترجمة. |
+| name | const String\& | اسم ليتم ترجمته. |
 
 ### ReturnValue
 

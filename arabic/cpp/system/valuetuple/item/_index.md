@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::ValueTuple::Item"
-linktitle: "العنصر"
+linktitle: "عنصر"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ValueTuple::Item. تحصل على المرجع إلى قيمة مكوّن كائن ValueTuple'' في C++."
+description: "طريقة System::ValueTuple::Item. يحصل على المرجع إلى قيمة مكوّن كائن ValueTuple في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/valuetuple/item/
@@ -19,10 +19,11 @@ template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<
 
 | معامل | الوصف |
 | --- | --- |
-| الفهرس | عدد العنصر الذي يجب أن تُعيده الفئة. |
+| Index | عدد العناصر التي يجب أن تُرجعها الفئة. |
 
 ## انظر أيضًا
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,10 +39,11 @@ template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::Value
 
 | معامل | الوصف |
 | --- | --- |
-| الفهرس | عدد العنصر الذي يجب أن تُعيده الفئة. |
+| Index | عدد العناصر التي يجب أن تُرجعها الفئة. |
 
 ## انظر أيضًا
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

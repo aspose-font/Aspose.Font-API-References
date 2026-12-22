@@ -2,9 +2,9 @@
 title: "فئة System::Threading::CancellationTokenSource"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::CancellationTokenSource. مصدر رمز إلغاء يمكن استخدامه لتفعيل إشعارات الإلغاء في C++."
+description: "فئة System::Threading::CancellationTokenSource. مصدر رمز إلغاء يمكن استخدامه لإطلاق إشعارات الإلغاء في C++."
 type: docs
-weight: 400
+weight: 500
 url: /ar/cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class
@@ -21,9 +21,9 @@ class CancellationTokenSource : public System::IDisposable
 | طريقة | الوصف |
 | --- | --- |
 | [Cancel](./cancel/)() | ينقل طلب إلغاء. |
-| [CancellationTokenSource](./cancellationtokensource/)() | ينشئ [CancellationTokenSource](./) جديدًا. |
-| static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | ينشئ مصدر رمز مرتبط يُلغي عندما يُلغى أي من الرموز المقدمة. |
-| [Dispose](./dispose/)() override | يطلق جميع الموارد المستخدمة بواسطة [CancellationTokenSource](./). |
+| [CancellationTokenSource](./cancellationtokensource/)() | ينشئ كائنًا جديدًا من [CancellationTokenSource](./). |
+| static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | ينشئ مصدر رمز مرتبط يُلغى عندما يُلغى أي من الرموز المقدمة. |
+| [Dispose](./dispose/)() override | يطلق جميع الموارد المستخدمة من قبل [CancellationTokenSource](./). |
 | [get_IsCancellationRequested](./get_iscancellationrequested/)() const | يحصل على ما إذا تم طلب الإلغاء. |
 | [get_Token](./get_token/)() const | يحصل على رمز الإلغاء المرتبط بهذا المصدر. |
 ## ملاحظات

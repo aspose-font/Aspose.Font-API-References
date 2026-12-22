@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYOffset طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYOffset"
 linktitle: "get_YSuperscriptYOffset"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYOffset طريقة. يحصل على قيمة YSuperscriptYOffset في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYOffset. يحصل على قيمة YSuperscriptYOffset في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_ysuperscriptyoffset/

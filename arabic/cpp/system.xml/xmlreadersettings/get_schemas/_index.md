@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReaderSettings::get_Schemas"
 linktitle: "get_Schemas"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_Schemas. تُرجع XmlSchemaSet لاستخدامه عند إجراء التحقق من المخطط في C++."
+description: "طريقة System::Xml::XmlReaderSettings::get_Schemas. تُرجِع XmlSchemaSet لاستخدامه عند إجراء التحقق من المخطط في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmlreadersettings/get_schemas/
@@ -19,7 +19,7 @@ SharedPtr<Schema::XmlSchemaSet> System::Xml::XmlReaderSettings::get_Schemas()
 
 ### ReturnValue
 
-XmlSchemaSet لاستخدامه عند إجراء التحقق من المخطط. القيمة الافتراضية هي كائن XmlSchemaSet فارغ.
+XmlSchemaSet لاستخدامه عند إجراء التحقق من المخطط. الافتراضي هو كائن XmlSchemaSet فارغ.
 
 ## انظر أيضًا
 

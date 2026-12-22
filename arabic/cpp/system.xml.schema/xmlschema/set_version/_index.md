@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/set_version/
 ## XmlSchema::set_Version method
 
 
-يضبط نسخة المخطط.
+يضبط إصدار المخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_Version(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_Version(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

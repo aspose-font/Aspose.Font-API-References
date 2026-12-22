@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject"
+title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject طريقة"
 linktitle: "RemoveExtensionObject"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject. يزيل الكائن مع معرف مساحة الاسم URI من XsltArgumentList في C++."
+description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject طريقة. يزيل الكائن الذي يحمل عنوان مساحة الاسم من XsltArgumentList في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/removeextensionobject/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltargumentlist/removeextensionobject/
 ## XsltArgumentList::RemoveExtensionObject method
 
 
-يزيل الكائن مع معرف مساحة الاسم URI من [XsltArgumentList](../).
+يزيل الكائن الذي يحمل عنوان مساحة الاسم من [XsltArgumentList](../).
 
 ```cpp
 SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(const String &namespaceUri)
@@ -19,16 +19,15 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceUri | const String\& | معرف مساحة الاسم URI المرتبط بالكائن المراد إزالته. |
+| namespaceUri | const String\& | عنوان مساحة الاسم المرتبط بالكائن المراد إزالته. |
 
 ### ReturnValue
 
-الكائن مع معرف مساحة الاسم URI أو **nullptr** إذا لم يتم العثور عليه.
+الكائن الذي يحمل عنوان مساحة الاسم أو **nullptr** إذا لم يتم العثور عليه.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

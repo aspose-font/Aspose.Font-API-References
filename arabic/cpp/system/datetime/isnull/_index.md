@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::IsNull"
+title: "System::DateTime::IsNull طريقة"
 linktitle: "IsNull"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة IsNull من الفئة System::DateTime في C++."
+description: "كيفية استخدام طريقة IsNull لفئة System::DateTime في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/datetime/isnull/

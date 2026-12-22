@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::InvalidatableTracker::InvalidatableTracker منشئ"
+title: "منشئ System::Collections::InvalidatableTracker::InvalidatableTracker"
 linktitle: "InvalidatableTracker"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::InvalidatableTracker::InvalidatableTracker منشئ. ينشئ كائن متتبع في C++."
+description: "منشئ System::Collections::InvalidatableTracker::InvalidatableTracker. ينشئ كائن تتبع في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/invalidatabletracker/invalidatabletracker/
@@ -19,7 +19,7 @@ System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| invalidator | Invalidatable * | كائن [Invalidatable](../../invalidatable/) ، الذي يحتاج إلى تتبعه |
+| invalidator | Invalidatable * | كائن [Invalidatable](../../invalidatable/) يحتاج إلى تتبعه |
 
 ## انظر أيضًا
 

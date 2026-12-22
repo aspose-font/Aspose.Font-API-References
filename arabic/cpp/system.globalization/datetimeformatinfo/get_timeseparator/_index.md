@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::get_TimeSeparator"
 linktitle: "get_TimeSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator طريقة. يحصل على فاصل الوقت في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::get_TimeSeparator. يسترجع فاصل الوقت في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_timeseparator/

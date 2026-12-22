@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::IEnumeratorPtr تعريف نوع"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::IEnumeratorPtr تعريف نوع. نوع المُعدِّد في C++."
+description: "System::Collections::Generic::SortedList::IEnumeratorPtr تعريف نوع. نوع المُعدِّد في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections.generic/sortedlist/ienumeratorptr/

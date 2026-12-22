@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue method"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue طريقة"
 linktitle: "get_DefaultValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue method. يرجع القيمة الافتراضية للخاصية في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue. تُرجع القيمة الافتراضية للسمة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_defaultvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_defaultvalue/
 ## XmlSchemaAttribute::get_DefaultValue method
 
 
-يعيد القيمة الافتراضية للسمة.
+يرجع القيمة الافتراضية للسمة.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue()
 
 ### ReturnValue
 
-القيمة الافتراضية للخاصية. القيمة الافتراضية هي **nullptr**. Optional.
+القيمة الافتراضية للسمة. القيمة الافتراضية هي **nullptr**. اختياري.
 
 ## انظر أيضًا
 

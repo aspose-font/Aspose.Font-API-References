@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message method"
 linktitle: "get_Message"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message. تُرجع محتوى العنصر xsl:message في C++."
+description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message method. يُعيد محتويات العنصر xsl:message في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xsl/xsltmessageencounteredeventargs/get_message/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltmessageencounteredeventargs/get_message/
 ## XsltMessageEncounteredEventArgs::get_Message method
 
 
-يعيد محتويات العنصر **xsl:message**.
+يرجع محتويات العنصر **xsl:message**.
 
 ```cpp
 virtual String System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message()=
 
 ### ReturnValue
 
-محتوى العنصر **xsl:message**.
+محتويات العنصر **xsl:message**.
 
 ## انظر أيضًا
 

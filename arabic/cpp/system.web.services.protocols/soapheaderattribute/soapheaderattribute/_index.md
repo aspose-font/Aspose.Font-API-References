@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute منشئ"
 linktitle: "SoapHeaderAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute منشئ. ينشئ نسخة جديدة في C++."
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute منشئ. ينشئ كائنًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services.protocols/soapheaderattribute/soapheaderattribute/
@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| memberName | String | اسم متغير عضو في خدمة XML SOAP التي تُستخدم لاستلام محتويات رأس SOAP. |
+| memberName | سلسلة | اسم المتغيّر العضوي لخدمة XML SOAP الذي يُستخدم لاستلام محتويات رأس SOAP. |
 
 ## انظر أيضًا
 

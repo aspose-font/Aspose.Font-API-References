@@ -2,7 +2,7 @@
 title: "System::Decimal::MinusOne حقل"
 linktitle: "MinusOne"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Decimal::MinusOne. يمثل العدد -1 في C++."
+description: "System::Decimal::MinusOne حقل. يمثل العدد -1 في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system/decimal/minusone/

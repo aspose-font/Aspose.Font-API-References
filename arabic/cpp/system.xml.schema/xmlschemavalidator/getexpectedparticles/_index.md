@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles"
+title: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles method"
 linktitle: "GetExpectedParticles"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles. تُعيد الجسيمات المتوقعة في سياق العنصر الحالي في C++."

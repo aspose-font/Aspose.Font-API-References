@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlResolver::ResolveUri"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlResolver::ResolveUri. عندما يتم تجاوزها في فئة مشتقة، تقوم بحل عنوان URI المطلق من عناوين URI الأساسية والنسبيّة في C++."
+description: "طريقة System::Xml::XmlResolver::ResolveUri. عند تجاوزها في فئة مشتقة، تقوم بحل URI المطلق من URI الأساسي والنسبي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlresolver/resolveuri/
@@ -19,12 +19,12 @@ virtual SharedPtr<Uri> System::Xml::XmlResolver::ResolveUri(SharedPtr<Uri> baseU
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseUri | SharedPtr\<Uri\> | URI الأساسي المستخدم لحل URI النسبي. |
-| relativeUri | String | URI المراد حله. يمكن أن يكون URI مطلقًا أو نسبيًا. إذا كان مطلقًا، فإن هذه القيمة تستبدل قيمة **baseUri** فعليًا. إذا كان نسبيًا، فإنه يُدمج مع **baseUri** لتكوين URI مطلق. |
+| baseUri | SharedPtr\<Uri\> | عنوان URI الأساسي المستخدم لحل عنوان URI النسبي. |
+| relativeUri | سلسلة | عنوان URI المراد حله. يمكن أن يكون عنوان URI مطلقًا أو نسبيًا. إذا كان مطلقًا، فإن هذه القيمة تستبدل قيمة **baseUri** فعليًا. إذا كان نسبيًا، فإنه يُدمج مع **baseUri** لتكوين عنوان URI مطلق. |
 
 ### ReturnValue
 
-عنوان URI المطلق أو **nullptr** إذا تعذر حل عنوان URI النسبي.
+معرف URI المطلق أو **nullptr** إذا تعذر حل URI النسبي.
 
 ## انظر أيضًا
 

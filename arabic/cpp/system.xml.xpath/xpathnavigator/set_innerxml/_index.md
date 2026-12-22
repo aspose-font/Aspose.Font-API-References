@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::set_InnerXml(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

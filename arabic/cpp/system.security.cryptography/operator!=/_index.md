@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::operator!= طريقة"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator!= للصف في C++."
+description: "كيفية استخدام طريقة operator!= للفئة في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.security.cryptography/operator!=/

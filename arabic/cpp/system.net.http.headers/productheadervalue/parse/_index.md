@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::Parse method"
+title: "طريقة System::Net::Http::Headers::ProductHeaderValue::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::ProductHeaderValue::Parse. تقوم بتحويل سلسلة مُمرَّرة إلى نسخة من فئة ProductHeaderValue في C++."
+description: "طريقة System::Net::Http::Headers::ProductHeaderValue::Parse. يحول سلسلة مُمرَّرة إلى نسخة من فئة ProductHeaderValue في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http.headers/productheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/productheadervalue/parse/
 ## ProductHeaderValue::Parse method
 
 
-يقوم بتحويل سلسلة مُمرَّرة إلى نسخة من الفئة [ProductHeaderValue](../).
+يحوِّل سلسلة مُمرَّرة إلى نسخة من فئة [ProductHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::ProductHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::Product
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-نسخة من الفئة [ProductHeaderValue](../).
+نسخة من فئة [ProductHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

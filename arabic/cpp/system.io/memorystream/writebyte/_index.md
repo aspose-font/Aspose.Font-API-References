@@ -2,7 +2,7 @@
 title: "طريقة System::IO::MemoryStream::WriteByte"
 linktitle: "WriteByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::MemoryStream::WriteByte. تكتب القيمة الصحيحة غير الموقعة ذات 8 بت المحددة إلى التدفق في C++."
+description: "طريقة System::IO::MemoryStream::WriteByte. يكتب القيمة المحددة للعدد الصحيح غير الموقع 8-بت إلى التدفق في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.io/memorystream/writebyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/memorystream/writebyte/
 ## MemoryStream::WriteByte method
 
 
-يكتب القيمة المحددة من عدد صحيح غير موقع 8-بت إلى الدفق.
+يكتب القيمة غير الموقعة 8‑بت المحددة إلى الدفق.
 
 ```cpp
 void System::IO::MemoryStream::WriteByte(uint8_t value) override
@@ -19,7 +19,7 @@ void System::IO::MemoryStream::WriteByte(uint8_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint8_t | القيمة المراد كتابتها |
+| القيمة | uint8_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 

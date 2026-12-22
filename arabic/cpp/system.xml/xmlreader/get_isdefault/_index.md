@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_isdefault/
 ## XmlReader::get_IsDefault method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كانت العقدة الحالية سمة تم إنشاؤها من القيمة الافتراضية المعرفة في DTD أو المخطط.
+عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كانت العقدة الحالية سمة تم توليدها من القيمة الافتراضية المعرفة في DTD أو المخطط.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_IsDefault()

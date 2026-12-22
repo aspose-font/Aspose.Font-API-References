@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::HttpUtility::HtmlEncode"
+title: "System::Web::HttpUtility::HtmlEncode طريقة"
 linktitle: "HtmlEncode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::HttpUtility::HtmlEncode. تقوم بترميز جزء HTML في C++."
+description: "System::Web::HttpUtility::HtmlEncode طريقة. يقوم بترميز جزء Html في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web/httputility/htmlencode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web/httputility/htmlencode/
 ## HttpUtility::HtmlEncode(const SharedPtr\<Object\>\&) method
 
 
-يقوم بترميز مقطع Html.
+يقوم بترميز جزء Html.
 
 ```cpp
 static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &value)
@@ -19,24 +19,23 @@ static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Object\>\& | جزء HTML للترميز. |
+| القيمة | const SharedPtr\<Object\>\& | جزء Html للترميز. |
 
 ### ReturnValue
 
-جزء HTML مُرمّز.
+جزء Html المُرمّز.
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpUtility::HtmlEncode(const String\&) method
 
 
-يقوم بترميز مقطع Html.
+يقوم بترميز جزء Html.
 
 ```cpp
 static String System::Web::HttpUtility::HtmlEncode(const String &str)
@@ -45,11 +44,11 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | جزء HTML للترميز. |
+| str | const String\& | جزء Html للترميز. |
 
 ### ReturnValue
 
-جزء HTML مُرمّز.
+جزء Html المُرمّز.
 
 ## انظر أيضًا
 
@@ -60,7 +59,7 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 ## HttpUtility::HtmlEncode(const String\&, const SharedPtr\<IO::TextWriter\>\&) method
 
 
-يقوم بترميز مقطع Html.
+يقوم بترميز جزء Html.
 
 ```cpp
 static void System::Web::HttpUtility::HtmlEncode(const String &str, const SharedPtr<IO::TextWriter> &output)
@@ -69,7 +68,7 @@ static void System::Web::HttpUtility::HtmlEncode(const String &str, const Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | جزء HTML للترميز. |
+| str | const String\& | جزء Html للترميز. |
 | الإخراج | const SharedPtr\<IO::TextWriter\>\& | كائن TextWriter للإخراج. |
 
 ## انظر أيضًا

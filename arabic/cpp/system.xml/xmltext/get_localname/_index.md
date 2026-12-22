@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::get_LocalName طريقة"
+title: "طريقة System::Xml::XmlText::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlText::get_LocalName طريقة. تُرجع الاسم المحلي للعقدة في C++."
+description: "طريقة System::Xml::XmlText::get_LocalName. تُرجع الاسم المحلي للعقدة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmltext/get_localname/

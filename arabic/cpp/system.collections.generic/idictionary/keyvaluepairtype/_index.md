@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Collections::Generic::IDictionary::KeyValuePairType typedef"
+title: "System::Collections::Generic::IDictionary::KeyValuePairType typedef"
 linktitle: "KeyValuePairType"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Collections::Generic::IDictionary::KeyValuePairType. نوع زوج المفتاح والقيمة في C++."
+description: "System::Collections::Generic::IDictionary::KeyValuePairType typedef. نوع زوج المفتاح والقيمة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.generic/idictionary/keyvaluepairtype/

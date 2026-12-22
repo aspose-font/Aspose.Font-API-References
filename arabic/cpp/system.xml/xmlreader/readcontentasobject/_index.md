@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAsObject()
 
 ### ReturnValue
 
-محتوى النص كنوع الكائن الأنسب.
+محتوى النص كأكثر نوع كائن ملاءمة.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

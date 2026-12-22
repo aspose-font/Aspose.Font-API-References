@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Name طريقة"
+title: "طريقة System::Xml::XmlProcessingInstruction::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::get_Name طريقة. تُرجع الاسم المؤهل للعقدة في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::get_Name. تُعيد الاسم المؤهل للعقدة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlprocessinginstruction/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Name() override
 
 ### ReturnValue
 
-بالنسبة لعقد تعليمات المعالجة، تُرجع هذه الطريقة هدف تعليمات المعالجة.
+بالنسبة لعقد تعليمات المعالجة، تُعيد هذه الطريقة الهدف من تعليمات المعالجة.
 
 ## انظر أيضًا
 

@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::CopyTo(Arr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | ArrayPtr\<KeyValuePair\<TKey, TValue\>\> | مصفوفة الوجهة. |
-| الفهرس | int | فهرس بدء مصفوفة الوجهة. |
+| arr | ArrayPtr\<KeyValuePair\<TKey, TValue\>\> | المصفوفة الوجهة. |
+| المؤشر | int | فهرس بدء المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

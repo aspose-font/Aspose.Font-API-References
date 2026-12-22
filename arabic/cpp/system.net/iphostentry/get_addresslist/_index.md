@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IPHostEntry::get_AddressList"
+title: "System::Net::IPHostEntry::get_AddressList طريقة"
 linktitle: "get_AddressList"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPHostEntry::get_AddressList. يحصل على مجموعة عناوين IP للمضيف في C++."
+description: "System::Net::IPHostEntry::get_AddressList طريقة. يحصل على مجموعة عناوين IP للمضيف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/iphostentry/get_addresslist/

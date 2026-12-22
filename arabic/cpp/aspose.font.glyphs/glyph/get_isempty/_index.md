@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_IsEmpty"
+title: "Aspose::Font::Glyphs::Glyph::get_IsEmpty method"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_IsEmpty. صحيح إذا لم يحتوي الشكل على تعليمات الرسم في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_IsEmpty method. صحيح إذا لم يحتوي glyph على تعليمات رسم في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.glyphs/glyph/get_isempty/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/get_isempty/
 ## Glyph::get_IsEmpty method
 
 
-صحيح إذا كان الرمز لا يحتوي على تعليمات رسم.
+صحيح إذا كان الشكل لا يحتوي على تعليمات رسم.
 
 ```cpp
 bool Aspose::Font::Glyphs::Glyph::get_IsEmpty()

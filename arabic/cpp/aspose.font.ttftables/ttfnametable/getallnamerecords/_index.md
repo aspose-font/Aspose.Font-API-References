@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords method"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords طريقة"
 linktitle: "GetAllNameRecords"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords method. يرجع جميع هياكل NameRecord من الجدول في C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords طريقة. تُرجع جميع هياكل NameRecord من الجدول في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/getallnamerecords/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/getallnamerecords/
 ## TtfNameTable::GetAllNameRecords method
 
 
-يرجع جميع هياكل [NameRecord](../namerecord/) من الجدول.
+تُرجع جميع هياكل [NameRecord](../namerecord/) من الجدول.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfNameTable::NameRecord>> Aspose::Font::TtfTables::TtfNameTable::GetAllNameRecords()

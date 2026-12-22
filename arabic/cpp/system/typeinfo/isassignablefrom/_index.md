@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::TypeInfo::IsAssignableFrom"
+title: "System::TypeInfo::IsAssignableFrom طريقة"
 linktitle: "IsAssignableFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::IsAssignableFrom. تحدد ما إذا كان يمكن تعيين نسخة من نوع محدد إلى متغير من النوع الحالي في C++."
+description: "System::TypeInfo::IsAssignableFrom طريقة. تحدد ما إذا كان يمكن تعيين نسخة من نوع محدد إلى متغير من النوع الحالي في C++."
 type: docs
-weight: 4300
+weight: 4600
 url: /ar/cpp/system/typeinfo/isassignablefrom/
 ---
 ## TypeInfo::IsAssignableFrom method
 
 
-يحدد ما إذا كان يمكن تعيين نسخة من نوع محدد إلى متغير من النوع الحالي.
+يحدد ما إذا كان يمكن تعيين مثيل لنوع محدد إلى متغيّر من النوع الحالي.
 
 ```cpp
 bool System::TypeInfo::IsAssignableFrom(const TypeInfo &type) const
@@ -23,7 +23,6 @@ bool System::TypeInfo::IsAssignableFrom(const TypeInfo &type) const
 
 ## انظر أيضًا
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Name طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlSchemaElement::get_Name. تُرجع اسم العنصر في C++."

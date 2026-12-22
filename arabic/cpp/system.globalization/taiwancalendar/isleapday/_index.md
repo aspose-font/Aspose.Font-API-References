@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/taiwancalendar/isleapday/
 ## TaiwanCalendar::IsLeapDay(int, int, int) const method
 
 
-يتحقق مما إذا كان اليوم كبيسًا.
+يتحقق مما إذا كان اليوم كبيساً.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -21,11 +21,11 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 | --- | --- | --- |
 | السنة | int | السنة. |
 | الشهر | int | الشهر. |
-| اليوم | int | يوم. |
+| اليوم | int | اليوم. |
 
 ### ReturnValue
 
-صحيح إذا كان التاريخ المحدد سنة كبيسة، خطأ خلاف ذلك.
+صحيح إذا كان التاريخ المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 ## TaiwanCalendar::IsLeapDay(int, int, int, int) const method
 
 
-يتحقق مما إذا كان اليوم كبيسًا.
+يتحقق مما إذا كان اليوم كبيساً.
 
 ```cpp
 bool System::Globalization::TaiwanCalendar::IsLeapDay(int year, int month, int day, int era) const override
@@ -46,12 +46,12 @@ bool System::Globalization::TaiwanCalendar::IsLeapDay(int year, int month, int d
 | --- | --- | --- |
 | السنة | int | السنة. |
 | الشهر | int | الشهر. |
-| اليوم | int | يوم. |
+| اليوم | int | اليوم. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-صحيح إذا كان التاريخ المحدد سنة كبيسة، خطأ خلاف ذلك.
+صحيح إذا كان التاريخ المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 

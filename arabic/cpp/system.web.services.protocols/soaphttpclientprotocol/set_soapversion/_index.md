@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion طريقة"
 linktitle: "set_SoapVersion"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion. يحدد إصدار SOAP في C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion طريقة. يضبط إصدار SOAP في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services.protocols/soaphttpclientprotocol/set_soapversion/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SoapProtocolVersion | القيمة التي يجب تعيينها. |
+| القيمة | SoapProtocolVersion | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

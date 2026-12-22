@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructor"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue منشئ"
 linktitle: "ContentDispositionHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructor. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue منشئ. ينشئ مثلاً جديداً في C++"
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispositionheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dispositionType | String | نوع إسناد. |
+| dispositionType | سلسلة | نوع إسناد. |
 
 ## انظر أيضًا
 

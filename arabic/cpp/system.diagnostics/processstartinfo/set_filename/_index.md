@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::set_FileName طريقة"
 linktitle: "set_FileName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::ProcessStartInfo::set_FileName طريقة. يضبط اسم ملف العملية في C++."
+description: "System::Diagnostics::ProcessStartInfo::set_FileName طريقة. يحدد اسم ملف العملية في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.diagnostics/processstartinfo/set_filename/

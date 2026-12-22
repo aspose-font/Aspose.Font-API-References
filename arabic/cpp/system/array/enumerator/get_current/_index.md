@@ -2,7 +2,7 @@
 title: "System::Array::Enumerator::get_Current طريقة"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Enumerator::get_Current طريقة. تُرجع نسخة من العنصر الحالي في C++."
+description: "System::Array::Enumerator::get_Current طريقة. يعيد نسخة من العنصر الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/array/enumerator/get_current/

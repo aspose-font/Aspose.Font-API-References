@@ -20,7 +20,7 @@ class IMorseDecoder : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, MorseAlphabets, char16_t, char16_t) | يفك شفرة مورس. |
+| virtual [Decode](./decode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | يفك شفرة مورس. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

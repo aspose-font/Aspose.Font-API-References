@@ -19,13 +19,12 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const 
 ## انظر أيضًا
 
 * Class [BasicSTDIOStreamWrapper](../)
-* Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) constructor
 
 
-ينشئ نسخة جديدة من [BasicSTDIOStreamWrapper](../).
+ينشئ مثيلاً جديدًا لـ [BasicSTDIOStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::basic_iostream<char_type, traits_type> &str, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary, STDIOStreamPositionPreference pref_pos=STDIOStreamPositionPreference::Zero)
@@ -34,9 +33,9 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | std::basic_iostream\<char_type, traits_type\>\& | المرجع إلى التدفق |
+| str | std::basic_iostream\<char_type, traits_type\>\& | المرجع إلى الدفق |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
-| pref_pos | STDIOStreamPositionPreference | الموضع الذي سيُفضَّل كموقع قراءة وكتابة إذا كانا مختلفين |
+| pref_pos | STDIOStreamPositionPreference | الموضع الذي يُفضَّل كموضع قراءة وكتابة إذا كانا مختلفين |
 
 ## انظر أيضًا
 

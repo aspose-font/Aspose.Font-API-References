@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::EventWaitHandle::Reset"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::EventWaitHandle::Reset. يضبط الحدث إلى حالة غير إشارية في C++."
+description: "طريقة System::Threading::EventWaitHandle::Reset. تُعيّن الحدث إلى حالة غير إشارة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading/eventwaithandle/reset/

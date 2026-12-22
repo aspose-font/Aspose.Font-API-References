@@ -24,7 +24,6 @@ virtual SharedPtr<ICollection<TValue>> System::Collections::Generic::IDictionary
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

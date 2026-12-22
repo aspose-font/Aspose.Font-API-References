@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollectionPtr typedef"
+title: "تعريف النوع System::Text::RegularExpressions::CaptureCollectionPtr"
 linktitle: "CaptureCollectionPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollectionPtr typedef. مؤشر إلى مجموعة الالتقاط في C++."
+description: "تعريف النوع System::Text::RegularExpressions::CaptureCollectionPtr. مؤشر إلى مجموعة الالتقاط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.text.regularexpressions/capturecollectionptr/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages"
+title: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages طريقة"
 linktitle: "get_KeyUsages"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages. يحصل على استخدامات المفتاح في C++."
+description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages طريقة. يحصل على استخدامات المفتاح في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509keyusageextension/get_keyusages/

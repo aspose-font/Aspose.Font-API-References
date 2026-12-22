@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_Position طريقة"
+title: "طريقة System::Net::Sockets::NetworkStream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::NetworkStream::get_Position طريقة. يرجع الموقع الحالي للتدفق في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::get_Position. تُرجع الموضع الحالي للتدفق في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.sockets/networkstream/get_position/
@@ -19,7 +19,7 @@ int64_t System::Net::Sockets::NetworkStream::get_Position() const override
 
 ### ReturnValue
 
-الموقع الحالي للتدفق.
+الموضع الحالي للتدفق.
 
 ## انظر أيضًا
 

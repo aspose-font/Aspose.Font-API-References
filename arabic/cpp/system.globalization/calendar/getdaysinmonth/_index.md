@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetDaysInMonth طريقة"
+title: "System::Globalization::Calendar::GetDaysInMonth method"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::GetDaysInMonth طريقة. يحصل على عدد الأيام في شهر محدد في C++."
+description: "System::Globalization::Calendar::GetDaysInMonth method. يحصل على عدد الأيام في شهر معين في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.globalization/calendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/getdaysinmonth/
 ## Calendar::GetDaysInMonth(int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## Calendar::GetDaysInMonth(int, int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month, int era) const
@@ -49,7 +49,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month,
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة للحقبة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة من الفترة المحددة.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DefaultComparer::Compare method"
-linktitle: "Compare"
+title: "System::Collections::Generic::DefaultComparer::Compare طريقة"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::DefaultComparer::Compare method. معلومات RTTI في C++."
+description: "System::Collections::Generic::DefaultComparer::Compare طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/defaultcomparer/compare/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/defaultcomparer/compare/
 معلومات RTTI.
 
 ```cpp
-virtual int System::Collections::Generic::DefaultComparer<T>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
+virtual int System::Collections::Generic::DefaultComparer<T, typename>::Compare(typename ThisType::args_type x, typename ThisType::args_type y) const override
 ```
 
 
@@ -24,7 +24,7 @@ virtual int System::Collections::Generic::DefaultComparer<T>::Compare(typename T
 
 ### ReturnValue
 
-قيمة سلبية إذا كان **x** أقل من **y**، 0 إذا كانت المعاملات متساوية وقيمة موجبة خلاف ذلك.
+قيمة سلبية إذا كان **x** أقل من **y**، 0 إذا كانت القيم متساوية وقيمة إيجابية خلاف ذلك.
 ## ملاحظات
 
 

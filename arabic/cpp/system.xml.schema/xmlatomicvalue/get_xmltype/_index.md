@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_XmlType طريقة"
+title: "System::Xml::Schema::XmlAtomicValue::get_XmlType method"
 linktitle: "get_XmlType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_XmlType طريقة. تُرجع XmlSchemaType للعنصر أو السمة XML المُتحققة في C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_XmlType method. يُرجِع XmlSchemaType للعنصر أو السمة XML المُتحقق منها في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_xmltype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_xmltype/
 ## XmlAtomicValue::get_XmlType method
 
 
-تُرجع [XmlSchemaType](../../xmlschematype/) للعنصر أو السمة XML المُتحققة.
+يُرجِع [XmlSchemaType](../../xmlschematype/) للعنصر أو السمة XML المُتحقق منها.
 
 ```cpp
 SharedPtr<XmlSchemaType> System::Xml::Schema::XmlAtomicValue::get_XmlType() override
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaType> System::Xml::Schema::XmlAtomicValue::get_XmlType() over
 
 ### ReturnValue
 
-الـ[XmlSchemaType](../../xmlschematype/) للعنصر أو السمة XML المُتحققة.
+[XmlSchemaType](../../xmlschematype/) للعنصر أو السمة XML المُتحقق منها.
 
 ## انظر أيضًا
 

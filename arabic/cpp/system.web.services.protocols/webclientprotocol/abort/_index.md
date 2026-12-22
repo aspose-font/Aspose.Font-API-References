@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::WebClientProtocol::Abort طريقة"
-linktitle: "Abort"
+linktitle: "إلغاء"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Protocols::WebClientProtocol::Abort طريقة. يلغي الطلب في C++."
 type: docs

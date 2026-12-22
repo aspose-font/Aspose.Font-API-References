@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::GetCurrentThreadId طريقة"
+title: "طريقة System::Threading::Thread::GetCurrentThreadId"
 linktitle: "GetCurrentThreadId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::GetCurrentThreadId طريقة. يحصل على معرف الخيط الحالي في C++."
+description: "طريقة System::Threading::Thread::GetCurrentThreadId. يحصل على معرف الخيط الحالي في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.threading/thread/getcurrentthreadid/

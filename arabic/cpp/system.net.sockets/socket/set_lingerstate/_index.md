@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_LingerState طريقة"
+title: "طريقة System::Net::Sockets::Socket::set_LingerState"
 linktitle: "set_LingerState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::set_LingerState طريقة. يحدد قيمة تشير إلى ما إذا كان المقبس سيؤخر الإغلاق في محاولة لإرسال جميع البيانات المعلقة في C++."
+description: "طريقة System::Net::Sockets::Socket::set_LingerState. يحدد قيمة تشير إلى ما إذا كان المقبس سيؤخر الإغلاق في محاولة لإرسال جميع البيانات المعلقة في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.net.sockets/socket/set_lingerstate/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_LingerState(System::SharedPtr<LingerOptio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<LingerOption\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<LingerOption\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform طريقة. يضرب مصفوفة التحويل للكيان الحالي بالمصفوفة المحددة في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform. تضرب مصفوفة التحويل الخاصة بالكائن الحالي بالمصفوفة المحددة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/multiplytransform/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform(const Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const SharedPtr\<Matrix\>\& | المصفوفة التي تُضرب بها مصفوفة تحويل الكائن الحالي |
-| ترتيب | MatrixOrder | يحدد ترتيب العملية |
+| المصفوفة | const SharedPtr\<Matrix\>\& | المصفوفة التي يتم ضرب مصفوفة تحويل الكائن الحالي بها |
+| الترتيب | MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

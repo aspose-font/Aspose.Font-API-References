@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::IXmlSerializable::WriteXml طريقة"
+title: "طريقة System::Xml::Serialization::IXmlSerializable::WriteXml"
 linktitle: "WriteXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::IXmlSerializable::WriteXml طريقة. تقوم بتسلسل الكائن الحالي إلى تمثيل XML في C++."
+description: "طريقة System::Xml::Serialization::IXmlSerializable::WriteXml. تقوم بتسلسل الكائن الحالي إلى تمثيل XML في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.serialization/ixmlserializable/writexml/
@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كاتب | System::SharedPtr\<System::Xml::XmlWriter\> | المجرى الذي يُكتب إليه تمثيل XML للكائن الحالي |
+| writer | System::SharedPtr\<System::Xml::XmlWriter\> | الدفق الذي يُكتب فيه تمثيل XML للكائن الحالي |
 
 ## انظر أيضًا
 

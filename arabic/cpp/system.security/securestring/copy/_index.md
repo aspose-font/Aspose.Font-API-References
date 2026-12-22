@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecureString::Copy"
+title: "طريقة Copy في System::Security::SecureString"
 linktitle: "Copy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecureString::Copy. ينشئ نسخة مكررة من هذه السلسلة الآمنة في C++."
+description: "طريقة Copy في System::Security::SecureString. تنشئ نسخة مكررة من هذه السلسلة الآمنة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security/securestring/copy/

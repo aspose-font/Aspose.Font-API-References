@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::ComponentModel::BackgroundWorker::RunWorkerAsync"
+title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync method"
 linktitle: "RunWorkerAsync"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ComponentModel::BackgroundWorker::RunWorkerAsync. يبدأ تنفيذ عملية خلفية في C++."
@@ -33,7 +33,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| وسيط | const System::SharedPtr\<System::Object\>\& | معامل للاستخدام من قبل العملية الخلفية التي سيتم تنفيذها في معالج الحدث **System::ComponentModel::BackgroundWorker::DoWork**. |
+| argument | const System::SharedPtr\<System::Object\>\& | معامل للاستخدام من قبل العملية الخلفية ليتم تنفيذه في معالج الحدث [System::ComponentModel::BackgroundWorker::DoWork](../dowork/). |
 
 ## انظر أيضًا
 

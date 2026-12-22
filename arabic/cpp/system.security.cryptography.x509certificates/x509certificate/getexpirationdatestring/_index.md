@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getex
 ## X509Certificate::GetExpirationDateString method
 
 
-يحصل على تاريخ انتهاء الصلاحية للشهادة الحالية.
+يسترجع تاريخ الانتهاء لـ sertificate الحالي.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetExpirationDateString() const

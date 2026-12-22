@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::SortedList::Enumerator فئة"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::Enumerator فئة. فئة المُعدِّد للتنقل عبر القائمة. يجب تخصيص كائنات هذه الفئة باستخدام الدالة System::MakeObject() فقط. لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Collections::Generic::SortedList::Enumerator فئة. فئة المُعدِّد للتنقل عبر القائمة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. يجب دائماً تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.collections.generic/sortedlist/enumerator/
@@ -20,12 +20,12 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const Ptr\&) | ينشئ مُعدِّداً يتنقل عبر القاموس المحدد. |
+| [Enumerator](./enumerator/)(const Ptr\&) | ينشئ مُعدِّد يتنقل عبر قاموس محدد. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [EnumeratorType](./enumeratortype/) | [Enumerator](./) اسم مستعار للنوع. |
+| [EnumeratorType](./enumeratortype/) | [العداد](./) اسم نوع. |
 ## انظر أيضًا
 
 * Class [SimpleEnumerator](../../simpleenumerator/)

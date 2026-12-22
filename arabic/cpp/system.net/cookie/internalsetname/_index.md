@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::InternalSetName طريقة"
 linktitle: "InternalSetName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::InternalSetName طريقة. تُستدعى هذه الطريقة من قبل طرق أخرى لتعيين اسم طريقة في C++."
+description: "System::Net::Cookie::InternalSetName طريقة. يتم استدعاء هذه الطريقة من قبل طرق أخرى لتعيين اسم طريقة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.net/cookie/internalsetname/
@@ -19,11 +19,11 @@ bool System::Net::Cookie::InternalSetName(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ### ReturnValue
 
-صحيح عندما تكون القيمة المحددة فارغة أو خاصة، وإلا خاطئ.
+صحيح عندما تكون القيمة المحددة فارغة أو خاصة، وإلا خطأ.
 
 ## انظر أيضًا
 

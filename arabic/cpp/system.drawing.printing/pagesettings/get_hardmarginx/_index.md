@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PageSettings::get_HardMarginX"
+title: "System::Drawing::Printing::PageSettings::get_HardMarginX طريقة"
 linktitle: "get_HardMarginX"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PageSettings::get_HardMarginX. غير مُنفَّذة في C++."
+description: "System::Drawing::Printing::PageSettings::get_HardMarginX طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.printing/pagesettings/get_hardmarginx/

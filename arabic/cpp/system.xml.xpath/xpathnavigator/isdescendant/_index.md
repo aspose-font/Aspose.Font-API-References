@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::IsDescendant"
 linktitle: "IsDescendant"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::IsDescendant. تحدد ما إذا كان الـ XPathNavigator المحدد تابعًا للـ XPathNavigator الحالي في C++."
+description: "System::Xml::XPath::XPathNavigator::IsDescendant طريقة. يحدد ما إذا كان الـ XPathNavigator المحدد هو سليل الـ XPathNavigator الحالي في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.xml.xpath/xpathnavigator/isdescendant/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/isdescendant/
 ## XPathNavigator::IsDescendant method
 
 
-تحدد ما إذا كان الـ [XPathNavigator](../) المحدد تابعًا للـ [XPathNavigator](../) الحالي.
+يحدد ما إذا كان الـ [XPathNavigator](../) المحدد هو سليل الـ [XPathNavigator](../) الحالي.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::IsDescendant(SharedPtr<XPathNavigator> nav)

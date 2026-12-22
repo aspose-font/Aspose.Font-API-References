@@ -2,7 +2,7 @@
 title: "طريقة System::Net::NetworkCredential::get_Domain"
 linktitle: "get_Domain"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::NetworkCredential::get_Domain. يحصل على النطاق الذي يتحقق من بيانات الاعتماد في C++."
+description: "طريقة System::Net::NetworkCredential::get_Domain. تحصل على النطاق الذي يتحقق من بيانات الاعتماد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/networkcredential/get_domain/

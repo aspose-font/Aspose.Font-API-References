@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_Encoding طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_Encoding طريقة. يسترجع ترميز الخط في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::get_Encoding. تحصل على ترميز الخط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.cff/cfffont/get_encoding/

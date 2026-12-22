@@ -28,7 +28,6 @@ bool System::DateTimeOffset::Equals(const DateTimeOffset &other) const
 ## انظر أيضًا
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::Equals(const SharedPtr\<Object\>\&) const method
@@ -59,7 +58,7 @@ bool System::DateTimeOffset::Equals(const SharedPtr<Object> &obj) const
 ## DateTimeOffset::Equals(const DateTimeOffset\&, const DateTimeOffset\&) method
 
 
-يتحقق مما إذا كان كائنان [DateTimeOffset](../) يمثلان نفس نقطة الزمن.
+يتحقق مما إذا كان كائنان من [DateTimeOffset](../) يمثلان نفس نقطة الزمن.
 
 ```cpp
 static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -69,7 +68,7 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأول | const DateTimeOffset\& | الكائن الأول للمقارنة. |
-| ثانية | const DateTimeOffset\& | الكائن الثاني للمقارنة. |
+| الثانية | const DateTimeOffset\& | الكائن الثاني للمقارنة. |
 
 ### ReturnValue
 
@@ -77,7 +76,6 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::get_Attributes"
+title: "System::Security::SecurityElement::get_Attributes طريقة"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::get_Attributes. يحصل على سمات العلامة في C++."
+description: "System::Security::SecurityElement::get_Attributes طريقة. يحصل على سمات العلامة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security/securityelement/get_attributes/
@@ -19,7 +19,7 @@ System::Collections::Generic::Dictionary<String, String> System::Security::Secur
 
 ### ReturnValue
 
-مجموعة مفاتيح القيم للخصائص.
+مجموعة مفاتيح القيم للسمات.
 
 ## انظر أيضًا
 

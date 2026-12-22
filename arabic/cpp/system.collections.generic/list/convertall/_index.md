@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ConvertAll طريقة"
+title: "طريقة System::Collections::Generic::List::ConvertAll"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::ConvertAll طريقة. ينشئ قائمة من العناصر المحوَّلة إلى نوع مختلف في C++."
+description: "طريقة System::Collections::Generic::List::ConvertAll. تنشئ قائمة من العناصر المحوّلة إلى نوع مختلف في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.generic/list/convertall/
@@ -27,12 +27,11 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 ### ReturnValue
 
-قائمة جديدة تم إنشاؤها من العناصر المحوَّلة.
+قائمة جديدة تم إنشاؤها من العناصر المحوّلة.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

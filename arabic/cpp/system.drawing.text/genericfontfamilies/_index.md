@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::GenericFontFamilies عدد"
+title: "System::Drawing::Text::GenericFontFamilies تعداد"
 linktitle: "GenericFontFamilies"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Text::GenericFontFamilies enum. يمثل عائلة خطوط عامة في C++."
+description: "System::Drawing::Text::GenericFontFamilies تعداد. يمثل عائلة خطوط عامة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.text/genericfontfamilies/

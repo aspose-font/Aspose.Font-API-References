@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Threading::Tasks::ParallelLoopResult"
+title: "فئة System::Threading::Tasks::ParallelLoopResult"
 linktitle: "ParallelLoopResult"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Threading::Tasks::ParallelLoopResult. توفر حالة الانتهاء من حلقة Parallel في C++."
+description: "فئة System::Threading::Tasks::ParallelLoopResult. توفر حالة إكمال حلقة Parallel في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading.tasks/parallelloopresult/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/parallelloopresult/
 ## ParallelLoopResult class
 
 
-توفر حالة الانتهاء من حلقة [Parallel](../parallel/).
+توفر حالة إكمال حلقة [Parallel](../parallel/).
 
 ```cpp
 class ParallelLoopResult : public System::Object,
@@ -21,13 +21,13 @@ class ParallelLoopResult : public System::Object,
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_IsCompleted](./get_iscompleted/)() | يحصل على ما إذا كانت الحلقة قد انتهت إلى النهاية. |
-| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | يحصل على أصغر فهرس للتكرار حدث عنده كسر. |
+| [get_IsCompleted](./get_iscompleted/)() | يحصل على ما إذا كانت الحلقة قد انتهت بنجاح. |
+| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | يحصل على أصغر فهرس تكرار حدث عنده كسر. |
 | [ParallelLoopResult](./parallelloopresult/)() | ينشئ كائنًا من نوع [ParallelLoopResult](./). |
 ## ملاحظات
 
 
-يمثل نتيجة عملية حلقة موازية، بما في ذلك ما إذا كانت قد اكتملت ومعلومات عن عمليات الكسر.
+يمثل نتيجة عملية حلقة موازية، بما في ذلك ما إذا كانت قد اكتملت ومعلومات حول الانقطاعات.
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

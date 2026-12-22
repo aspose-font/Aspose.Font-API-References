@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::Process::get_EnableRaisingEvents"
+title: "System::Diagnostics::Process::get_EnableRaisingEvents طريقة"
 linktitle: "get_EnableRaisingEvents"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Process::get_EnableRaisingEvents. يحدد ما إذا كان يجب رفع حدث Exited عندما تنتهي العملية في C++."
+description: "System::Diagnostics::Process::get_EnableRaisingEvents طريقة. يحدد ما إذا كان يجب رفع حدث Exited عند انتهاء العملية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/process/get_enableraisingevents/

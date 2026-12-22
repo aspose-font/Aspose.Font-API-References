@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpMethod::Equals طريقة. تحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين في C++."
+description: "System::Net::Http::HttpMethod::Equals طريقة. يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.http/httpmethod/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpmethod/equals/
 ## HttpMethod::Equals(System::SharedPtr\<HttpMethod\>) method
 
 
-يحدد ما إذا كانت الكائنات الحالية والمحددة متساوية.
+يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين.
 
 ```cpp
 bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) override
@@ -19,7 +19,7 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | System::SharedPtr\<HttpMethod\> | الكائن الذي يُقارن به الكائن الحالي |
+| أخرى | System::SharedPtr\<HttpMethod\> | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,16 +43,15 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) overri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة مع الكائن الحالي. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة بالكيان الحالي. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبر الكائنان متساويين وخطأ إذا لم يكن كذلك.
+صحيح إذا اعتُبر الكائنان متساويين وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::FileVersionInfo::GetVersionInfo طريقة"
+title: "طريقة System::Diagnostics::FileVersionInfo::GetVersionInfo"
 linktitle: "GetVersionInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::FileVersionInfo::GetVersionInfo طريقة. يحصل على معلومات إصدار الملف؛ غير مُنفّذة في C++."
+description: "طريقة System::Diagnostics::FileVersionInfo::GetVersionInfo. يحصل على معلومات إصدار الملف؛ غير مُنفّذة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.diagnostics/fileversioninfo/getversioninfo/
@@ -19,7 +19,7 @@ static SharedPtr<System::Diagnostics::FileVersionInfo> System::Diagnostics::File
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | const String\& | المسار إلى الملف للحصول على معلومات عنه. |
+| fileName | const String\& | المسار إلى الملف للحصول على معلوماته. |
 
 ## انظر أيضًا
 

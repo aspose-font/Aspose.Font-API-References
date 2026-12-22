@@ -2,7 +2,7 @@
 title: "فئة Aspose::Font::Glyphs::CompositeGlyphComponentList"
 linktitle: "CompositeGlyphComponentList"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Glyphs::CompositeGlyphComponentList. تمثل قائمة مكوّنات الحرف المركبة في C++."
+description: "فئة Aspose::Font::Glyphs::CompositeGlyphComponentList. تمثّل قائمة مكوّنات الحرف المركبة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.glyphs/compositeglyphcomponentlist/
@@ -20,7 +20,7 @@ class CompositeGlyphComponentList : public System::Collections::Generic::List<Sy
 
 | طريقة | الوصف |
 | --- | --- |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
 ## انظر أيضًا
 
 * Class [List](../../system.collections.generic/list/)

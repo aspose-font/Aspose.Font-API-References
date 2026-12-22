@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::DynamicCast"
-linktitle: "تحويل ديناميكي"
+linktitle: "تحويل_ديناميكي"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::DynamicCast. تُجري تحويلًا ديناميكيًا على كائنات Exception في C++."
 type: docs
-weight: 17000
+weight: 18500
 url: /ar/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
@@ -28,10 +28,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا.
+إرجاع النتيجة إذا كان التحويل مسموحًا.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -49,7 +49,7 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -58,41 +58,10 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا.
+إرجاع النتيجة إذا كان التحويل مسموحًا.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
-
-## انظر أيضًا
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-يفك تغليف تعداد مُغَلَّف عبر التحويل.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| معامل | الوصف |
-| --- | --- |
-| TTo | نوع التعداد الهدف. |
-| TFrom | نوع العنصر المصدر. |
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | مؤشر إلى الكائن الذي يتم استخراج البيانات منه. |
-
-### ReturnValue
-
-قيمة التعداد غير المستخرجة.
-
-## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -120,10 +89,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا.
+إرجاع النتيجة إذا كان التحويل مسموحًا.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -131,10 +100,41 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+تفكّ التغليف للعدد التعدادي المُغلف عبر التحويل.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| معامل | الوصف |
+| --- | --- |
+| TTo | نوع العدد التعدادي الهدف. |
+| TFrom | نوع العنصر المصدر. |
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | مؤشر إلى الكائن الذي يُفكّ منه البيانات. |
+
+### ReturnValue
+
+قيمة العدد التعدادي المفكوك.
+
+## Deprecated
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+
+## انظر أيضًا
+
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-يقوم بإجراء تحويل ديناميكي للكائنات الفارغة.
+تُجري تحويلًا ديناميكيًا لكائنات null.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -143,14 +143,14 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 
 ### ReturnValue
 
 nullptr.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -159,7 +159,7 @@ nullptr.
 ## System::DynamicCast(TFrom\&) method
 
 
-يقوم بإجراء تحويل ديناميكي للكائنات غير المؤشرة.
+تُجري تحويلًا ديناميكيًا على كائنات غير مؤشرات.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>::value &&!IsSmartPtr<TFrom>::value &&std::is_convertible<TTo, TFrom>::value, TTo>::type System::DynamicCast(TFrom &obj)
@@ -168,7 +168,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | النوع الهدف. |
+| TTo | نوع الهدف. |
 | TFrom | نوع المصدر. |
 
 | معامل | نوع | الوصف |
@@ -180,7 +180,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 نتيجة التحويل.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -189,7 +189,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 ## System::DynamicCast(TFrom) method
 
 
-يقوم بإجراء تحويل ديناميكي من IntPtr إلى مؤشر.
+تُجري تحويلًا ديناميكيًا من IntPtr إلى مؤشر.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value &&std::is_same<IntPtr, TFrom>::value, TTo>::type System::DynamicCast(TFrom value) noexcept
@@ -198,19 +198,19 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | النوع الهدف. |
+| TTo | نوع الهدف. |
 | TFrom | نوع المصدر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | TFrom | قيمة IntPtr المصدر. |
+| القيمة | TFrom | قيمة IntPtr المصدر. |
 
 ### ReturnValue
 
 نتيجة التحويل.
 
 ## Deprecated
-متروك للتوافقية مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+متروكة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 

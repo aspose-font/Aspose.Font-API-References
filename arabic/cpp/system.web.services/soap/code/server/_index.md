@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Code::Server حقل"
 linktitle: "Server"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::Code::Server field. تمثيل النص لسلسلة ''Server'' في SOAP بلغة C++."
+description: "System::Web::Services::Soap::Code::Server حقل. تمثيل السلسلة لرمز SOAP ''Server'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services/soap/code/server/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/code/server/
 ## Server field
 
 
-تمثيل النص لرمز SOAP 'Server'.
+تمثيل النص لسلسلة رمز SOAP 'Server'.
 
 ```cpp
 static const String System::Web::Services::Soap::Code::Server

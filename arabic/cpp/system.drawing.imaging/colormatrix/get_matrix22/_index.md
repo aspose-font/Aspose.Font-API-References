@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix22/
 ## ColorMatrix::get_Matrix22 method
 
 
-إرجاع قيمة في الصف الثاني والعمود الثاني.
+يعيد قيمة في الصف 2 والعمود 2.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix22() const

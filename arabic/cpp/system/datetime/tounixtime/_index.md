@@ -2,7 +2,7 @@
 title: "طريقة System::DateTime::ToUnixTime"
 linktitle: "ToUnixTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::ToUnixTime. تُرجع قيمة تمثّل تاريخ ووقت الكائن الحالي كوقت يونكس. للاستخدام الداخلي في C++."
+description: "طريقة System::DateTime::ToUnixTime. تُرجع قيمة تمثل تاريخ ووقت الكائن الحالي كوقت Unix. للاستخدام الداخلي في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system/datetime/tounixtime/

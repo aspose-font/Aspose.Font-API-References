@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlValidatingReader::get_LineNumber"
+title: "System::Xml::XmlValidatingReader::get_LineNumber طريقة"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlValidatingReader::get_LineNumber. تُرجع رقم السطر الحالي في C++."
+description: "System::Xml::XmlValidatingReader::get_LineNumber طريقة. تُرجِع رقم السطر الحالي في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_linenumber/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlvalidatingreader/get_linenumber/
 ## XmlValidatingReader::get_LineNumber method
 
 
-يعيد رقم السطر الحالي.
+يرجع رقم السطر الحالي.
 
 ```cpp
 int32_t System::Xml::XmlValidatingReader::get_LineNumber() override

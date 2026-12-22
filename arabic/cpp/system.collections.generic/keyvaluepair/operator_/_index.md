@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::KeyValuePair::operator<"
+title: "System::Collections::Generic::KeyValuePair::operator< طريقة"
 linktitle: "operator<"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyValuePair::operator<. تصحيح للفئات الموروثة من IComparer<KeyValuePair<TKey, TValue>>، لا تقارن أي شيء في C++."
+description: "System::Collections::Generic::KeyValuePair::operator< طريقة. تصحيح للفئات الموروثة من IComparer<KeyValuePair<TKey, TValue>>، doesn''t compare anything في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/keyvaluepair/operator_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/keyvaluepair/operator_/
 ## KeyValuePair::operator< method
 
 
-تصحيح للفئات الموروثة من [IComparer<KeyValuePair<TKey, TValue>>](../../icomparer/)، لا تقارن أي شيء.
+تصحيح للفئات الموروثة من [IComparer<KeyValuePair<TKey, TValue>>](../../icomparer/)، لا يقارن شيئًا.
 
 ```cpp
 bool System::Collections::Generic::KeyValuePair<TKey, TValue>::operator<(const KeyValuePair &kvp) const
@@ -23,11 +23,10 @@ bool System::Collections::Generic::KeyValuePair<TKey, TValue>::operator<(const K
 
 ### ReturnValue
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ## انظر أيضًا
 
-* Class [KeyValuePair](../)
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

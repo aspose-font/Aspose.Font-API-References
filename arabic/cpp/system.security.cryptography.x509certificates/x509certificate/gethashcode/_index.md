@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode method"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode method. يحصل على رمز تجزئة الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode طريقة. يحصل على رمز تجزئة الشهادة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getha
 ## X509Certificate::GetHashCode method
 
 
-يحصل على رمز تجزئة الشهادة.
+يسترجع رمز تجزئة الشهادة.
 
 ```cpp
 int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHa
 
 ### ReturnValue
 
-قيمة التجزئة كعدد صحيح.
+رمز التجزئة كعدد صحيح.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::get_CultureTypes"
+title: "System::Globalization::CultureInfo::get_CultureTypes طريقة"
 linktitle: "get_CultureTypes"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::CultureInfo::get_CultureTypes. يحصل على الجمع الثنائي لأنواع الثقافة التي تصف الثقافة الحالية في C++."

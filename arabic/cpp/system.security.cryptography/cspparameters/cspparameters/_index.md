@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::CspParameters::CspParameters"
 linktitle: "CspParameters"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::CspParameters::CspParameters. المنشئ في C++."
+description: "منشئ System::Security::Cryptography::CspParameters::CspParameters. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/cspparameters/cspparameters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cspparameters/cspparameters/
 ## CspParameters::CspParameters() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::CspParameters::CspParameters()
@@ -24,7 +24,7 @@ System::Security::Cryptography::CspParameters::CspParameters()
 ## CspParameters::CspParameters(int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn)
@@ -33,7 +33,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dwTypeIn | int | رمز نوع الموفر؛ تم التجاهل. |
+| dwTypeIn | int | رمز نوع الموفر؛ تم تجاهله. |
 
 ## انظر أيضًا
 
@@ -43,7 +43,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn)
 ## CspParameters::CspParameters(int, const System::String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const System::String &strProviderNameIn)
@@ -52,8 +52,8 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dwTypeIn | int | رمز نوع الموفر؛ تم التجاهل. |
-| strProviderNameIn | const System::String\& | اسم الموفر؛ تم التجاهل. |
+| dwTypeIn | int | رمز نوع الموفر؛ تم تجاهله. |
+| strProviderNameIn | const System::String\& | اسم الموفر؛ تم تجاهله. |
 
 ## انظر أيضًا
 
@@ -64,7 +64,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 ## CspParameters::CspParameters(int, const System::String\&, const System::String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const System::String &strProviderNameIn, const System::String &strContainerNameIn)
@@ -73,9 +73,9 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dwTypeIn | int | رمز نوع الموفر؛ تم التجاهل. |
-| strProviderNameIn | const System::String\& | اسم الموفر؛ تم التجاهل. |
-| strContainerNameIn | const System::String\& | اسم الحاوية؛ تم التجاهل. |
+| dwTypeIn | int | رمز نوع الموفر؛ تم تجاهله. |
+| strProviderNameIn | const System::String\& | اسم الموفر؛ تم تجاهله. |
+| strContainerNameIn | const System::String\& | اسم الحاوية؛ تم تجاهله. |
 
 ## انظر أيضًا
 

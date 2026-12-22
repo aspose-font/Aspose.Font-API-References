@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::Close طريقة. تُغلق الدفق في C++."
+description: "System::IO::MemoryStream::Close طريقة. يغلق الدفق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/memorystream/close/

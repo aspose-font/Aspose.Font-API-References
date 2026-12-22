@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf method"
+title: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::IndexOf"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf method. يبحث عن عنصر محدد في المجموعة في C++."
+description: "طريقة System::Collections::ObjectModel::ReadOnlyCollection::IndexOf. يبحث عن عنصر محدد في المجموعة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/indexof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/readonlycollection/indexof/
 ## ReadOnlyCollection::IndexOf method
 
 
-يبحث عن عنصر محدد في المجموعة.
+يبحث عن العنصر المحدد في المجموعة.
 
 ```cpp
 virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(const T &item) const override
@@ -23,7 +23,7 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 ### ReturnValue
 
-مؤشر أول ظهور للعنصر المحدد أو قيمة سالبة إذا لم يُعثر عليه.
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
 ## انظر أيضًا
 

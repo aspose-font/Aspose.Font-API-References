@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_Encoding طريقة"
+title: "System::Xml::XmlParserContext::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_Encoding طريقة. تُرجع نوع الترميز في C++."
+description: "System::Xml::XmlParserContext::get_Encoding method. يرجع نوع الترميز في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlparsercontext/get_encoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_encoding/
 ## XmlParserContext::get_Encoding method
 
 
-يعيد نوع الترميز.
+يرجع نوع الترميز.
 
 ```cpp
 SharedPtr<System::Text::Encoding> System::Xml::XmlParserContext::get_Encoding()
@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlParserContext::get_Encoding()
 
 ### ReturnValue
 
-كائن Encoding يوضح نوع الترميز.
+كائن Encoding يحدد نوع الترميز.
 
 ## انظر أيضًا
 

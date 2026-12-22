@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::ObjectPtr تعريف نوع"
+title: "System::Reflection::MemberInfo::ObjectPtr typedef"
 linktitle: "ObjectPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberInfo::ObjectPtr تعريف نوع. اسم مستعار لمؤشر مشترك إلى Object في C++."
+description: "System::Reflection::MemberInfo::ObjectPtr typedef. اسم مستعار لمؤشر مشترك إلى Object في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.reflection/memberinfo/objectptr/

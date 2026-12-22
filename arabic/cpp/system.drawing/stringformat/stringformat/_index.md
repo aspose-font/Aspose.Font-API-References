@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::StringFormat منشئ"
+title: "System::Drawing::StringFormat::StringFormat مُنشئ"
 linktitle: "StringFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::StringFormat منشئ. يُنشئ مثيلاً جديداً لفئة StringFormat في C++."
+description: "System::Drawing::StringFormat::StringFormat مُنشئ. يُنشئ نسخة جديدة من فئة StringFormat في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/stringformat/stringformat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/stringformat/
 ## StringFormat::StringFormat() constructor
 
 
-يُنشئ مثيلاً جديداً للفئة [StringFormat](../) class.
+يُنشئ نسخة جديدة من فئة [StringFormat](../).
 
 ```cpp
 System::Drawing::StringFormat::StringFormat()
@@ -39,13 +39,12 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
 
 
-يُنشئ مثيلاً جديداً للفئة [StringFormat](../) مع أعلام التنسيق المحددة واللغة.
+يُنشئ نسخة جديدة من فئة [StringFormat](../) مع أعلام التنسيق المحددة واللغة.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t language=0)
@@ -54,7 +53,7 @@ System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t l
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | StringFormatFlags | تركيبة بتية من قيمة تعداد [StringFormatFlags](../../stringformatflags/) التي تحدد تنسيق السلسلة الذي سيمثله الكائن الذي يتم إنشاؤه |
+| options | StringFormatFlags | تركيبة بتية من قيم تعداد [StringFormatFlags](../../stringformatflags/) التي تحدد تنسيق السلسلة الذي سيمثله الكائن الذي يتم إنشاؤه |
 | اللغة | int32_t | لغة النص |
 
 ## انظر أيضًا

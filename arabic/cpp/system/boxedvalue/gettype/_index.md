@@ -2,7 +2,7 @@
 title: "طريقة System::BoxedValue::GetType"
 linktitle: "GetType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BoxedValue::GetType. تُحصل على النوع الفعلي للكائن في C++."
+description: "System::BoxedValue::GetType طريقة. يحصل على النوع الفعلي للكائن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/boxedvalue/gettype/

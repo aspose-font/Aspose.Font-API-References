@@ -19,11 +19,10 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) لتنقُل |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,7 +37,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(c
 
 ## انظر أيضًا
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

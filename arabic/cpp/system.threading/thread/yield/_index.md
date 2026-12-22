@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Yield طريقة"
+title: "طريقة System::Threading::Thread::Yield"
 linktitle: "Yield"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::Yield طريقة. يَمنح الخيط فرصة في C++."
+description: "طريقة System::Threading::Thread::Yield. يتيح الخيط في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.threading/thread/yield/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/yield/
 ## Thread::Yield method
 
 
-يُنتج خيطًا.
+يُفرغ الخيط.
 
 ```cpp
 static bool System::Threading::Thread::Yield()

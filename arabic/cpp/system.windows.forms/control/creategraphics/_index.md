@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::CreateGraphics method"
+title: "طريقة System::Windows::Forms::Control::CreateGraphics"
 linktitle: "CreateGraphics"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::CreateGraphics طريقة. معلومات RTTI في C++."
+description: "طريقة System::Windows::Forms::Control::CreateGraphics. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.windows.forms/control/creategraphics/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Drawing::Graphics> System::Windows::Forms::Control::Cr
 ## ملاحظات
 
 
-ينشئ رسومات مرتبطة بالتحكم.
+ينشئ رسومات مرتبطة بعنصر التحكم.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

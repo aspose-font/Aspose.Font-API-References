@@ -20,19 +20,18 @@ virtual bool System::Collections::IEqualityComparer::Equals(const SharedPtr<Obje
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | x | const SharedPtr\<Object\>\& | كائن الجانب الأيسر. |
-| y | const SharedPtr\<Object\>\& | كائن RHS. |
+| y | const SharedPtr\<Object\>\& | كائن الجانب الأيمن. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
 ## ملاحظات
 
 
-يتحقق مما إذا كان كائنان متساويان.
+يتحقق مما إذا كان الكائنان متساويين.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsPreviewAndPrintEmbedding method"
+title: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsPreviewAndPrintEmbedding"
 linktitle: "get_IsPreviewAndPrintEmbedding"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsPreviewAndPrintEmbedding. يكتشف ما إذا كان fsType يسمح بتضمين المعاينة والطباعة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/licenseflags/get_ispreviewandprintembedding/
 ## LicenseFlags::get_IsPreviewAndPrintEmbedding method
 
 
-يكشف عما إذا كان fsType يسمح بالتضمين للمعاينة والطباعة.
+يكشف ما إذا كان fsType يسمح بتضمين Preview و Print.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsPreviewAndPrintEmbedding()

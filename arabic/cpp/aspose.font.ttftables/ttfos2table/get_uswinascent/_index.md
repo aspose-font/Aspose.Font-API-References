@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent طريقة"
 linktitle: "get_USWinAscent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent. يحصل على قيمة USWinAscent في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent طريقة. يحصل على قيمة USWinAscent في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_uswinascent/

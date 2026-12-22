@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector"
+title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector طريقة"
 linktitle: "set_Selector"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector. تضبط عنصر محدد تعبير XPath في C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector طريقة. يحدد عنصر محدد تعبير XPath في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaidentityconstraint/set_selector/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaidentityconstraint/set_selector/
 ## XmlSchemaIdentityConstraint::set_Selector method
 
 
-يضبط عنصر **selector** لتعبير [XPath](../../../system.xml.xpath/).
+يحدد عنصر **selector** لتعبير [XPath](../../../system.xml.xpath/).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector(const SharedPtr<XmlSchemaXPath> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector(const Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaXPath\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaXPath\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

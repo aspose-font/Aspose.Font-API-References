@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::HijriCalendar::set_HijriAdjustment"
 linktitle: "set_HijriAdjustment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::HijriCalendar::set_HijriAdjustment. يضبط تعديل هجري في C++."
+description: "طريقة System::Globalization::HijriCalendar::set_HijriAdjustment. تعيين تعديل هجري في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/hijricalendar/set_hijriadjustment/
@@ -19,7 +19,7 @@ void System::Globalization::HijriCalendar::set_HijriAdjustment(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | عدد صحيح من -2 إلى 2. |
+| القيمة | int | عدد صحيح من -2 إلى 2. |
 
 ## انظر أيضًا
 

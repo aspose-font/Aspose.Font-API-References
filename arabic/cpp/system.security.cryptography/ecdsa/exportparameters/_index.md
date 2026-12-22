@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::ExportParameters"
+title: "System::Security::Cryptography::ECDsa::ExportParameters طريقة"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::ExportParameters. يصدر المعلمات المسماة أو الصريحة في C++."
+description: "System::Security::Cryptography::ECDsa::ExportParameters طريقة. يصدر المعلمات المسماة أو الصريحة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/ecdsa/exportparameters/

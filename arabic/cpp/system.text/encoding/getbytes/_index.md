@@ -2,7 +2,7 @@
 title: "طريقة System::Text::Encoding::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::GetBytes. احصل على البايتات الناتجة عن ترميز مخزن مؤقت من الأحرف في C++."
+description: "طريقة System::Text::Encoding::GetBytes. تحصل على البايتات الناتجة عن ترميز مخزن مؤقت من الأحرف في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.text/encoding/getbytes/
@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | الأحرف المراد ترميزها. |
+| chars | ArrayPtr\<char_t\> | الأحرف لتشفيرها. |
 
 ### ReturnValue
 
@@ -43,11 +43,11 @@ virtual int System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int char_in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | الأحرف المراد ترميزها. |
-| char_index | int | بداية مقطع الحرف. |
+| chars | ArrayPtr\<char_t\> | الأحرف لتشفيرها. |
+| char_index | int | بداية شريحة الأحرف. |
 | char_count | int | عدد الأحرف المراد تحويلها. |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
-| byte_index | int | إزاحة المخزن المؤقت للإخراج. |
+| byte_index | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 
@@ -71,9 +71,9 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | الأحرف المراد ترميزها. |
-| الفهرس | int | بداية مقطع الحرف. |
-| count | int | عدد الأحرف المراد تحويلها. |
+| chars | ArrayPtr\<char_t\> | الأحرف لتشفيرها. |
+| المؤشر | int | بداية شريحة الأحرف. |
+| عدد | int | عدد الأحرف المراد تحويلها. |
 
 ### ReturnValue
 
@@ -97,7 +97,7 @@ virtual int System::Text::Encoding::GetBytes(const char_t *chars, int char_count
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | const char_t * | الأحرف المراد ترميزها. |
+| chars | const char_t * | الأحرف لتشفيرها. |
 | char_count | int | عدد الأحرف المراد تحويلها. |
 | bytes | uint8_t * | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
 | byte_count | int | حجم مخزن الإخراج. |
@@ -149,10 +149,10 @@ virtual int System::Text::Encoding::GetBytes(const String &s, int char_index, in
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | [String](../../../system/string/) للترميز. |
-| char_index | int | بداية مقطع الحرف. |
+| char_index | int | بداية شريحة الأحرف. |
 | char_count | int | عدد الأحرف المراد تحويلها. |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
-| byte_index | int | إزاحة المخزن المؤقت للإخراج. |
+| byte_index | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 
@@ -177,9 +177,9 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | const System::Details::ArrayView\<char_t\>\& | الأحرف المراد ترميزها. |
-| الفهرس | int | بداية مقطع الحرف. |
-| count | int | عدد الأحرف المراد تحويلها. |
+| chars | const System::Details::ArrayView\<char_t\>\& | الأحرف لتشفيرها. |
+| المؤشر | int | بداية شريحة الأحرف. |
+| عدد | int | عدد الأحرف المراد تحويلها. |
 
 ### ReturnValue
 
@@ -203,9 +203,9 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | const System::Details::StackArray\<char_t, N\>\& | الأحرف المراد ترميزها. |
-| الفهرس | int | بداية مقطع الحرف. |
-| count | int | عدد الأحرف المراد تحويلها. |
+| chars | const System::Details::StackArray\<char_t, N\>\& | الأحرف لتشفيرها. |
+| المؤشر | int | بداية شريحة الأحرف. |
+| عدد | int | عدد الأحرف المراد تحويلها. |
 
 ### ReturnValue
 
@@ -229,11 +229,11 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | System::Details::ArrayView\<char_t\> | الأحرف المراد ترميزها. |
-| char_index | int | بداية مقطع الحرف. |
+| chars | System::Details::ArrayView\<char_t\> | الأحرف لتشفيرها. |
+| char_index | int | بداية شريحة الأحرف. |
 | char_count | int | عدد الأحرف المراد تحويلها. |
 | bytes | System::Details::ArrayView\<uint8_t\> | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
-| byte_index | int | إزاحة المخزن المؤقت للإخراج. |
+| byte_index | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 
@@ -256,11 +256,11 @@ template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::D
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| chars | System::Details::StackArray\<char_t, SC\>\& | الأحرف المراد ترميزها. |
-| char_index | int | بداية مقطع الحرف. |
+| chars | System::Details::StackArray\<char_t, SC\>\& | الأحرف لتشفيرها. |
+| char_index | int | بداية شريحة الأحرف. |
 | char_count | int | عدد الأحرف المراد تحويلها. |
 | bytes | System::Details::StackArray\<uint8_t, SB\>\& | [Buffer](../../../system/buffer/) لوضع الأحرف فيه. |
-| byte_index | int | إزاحة المخزن المؤقت للإخراج. |
+| byte_index | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/get_allowreadstreambuffering/
 ## HttpWebRequest::get_AllowReadStreamBuffering method
 
 
-يحصل على قيمة تشير إلى ما إذا كان يجب تخزين البيانات المستلمة من المورد في الذاكرة المؤقتة.
+يحصل على قيمة تشير إلى ما إذا كان يجب تخزين البيانات المستلمة من المورد في مخزن مؤقت.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowReadStreamBuffering()

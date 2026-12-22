@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/idx_set/
 ## BitArray::idx_set method
 
 
-دالة ضبط.
+دالة مُعيّن.
 
 ```cpp
 void System::Collections::BitArray::idx_set(int index, bool value)
@@ -19,8 +19,8 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس البت لتعيينه. |
-| قيمة | bool | قيمة البت الجديدة. |
+| index | int | [Index](../../../system/index/) للبت لتعيينه. |
+| القيمة | bool | قيمة بت جديدة. |
 
 ## انظر أيضًا
 

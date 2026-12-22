@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType تعريف نوع"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType تعريف نوع. نوع القيمة في C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ValueType typedef. نوع القيمة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.objectmodel/readonlycollection/valuetype/

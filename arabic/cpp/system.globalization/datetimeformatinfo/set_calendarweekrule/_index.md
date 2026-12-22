@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule طريقة"
 linktitle: "set_CalendarWeekRule"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule طريقة. يضبط قاعدة أسبوع التقويم المرتبطة بالمنسق في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule طريقة. يحدد قاعدة أسبوع التقويم المرتبطة بالمُنسق في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_calendarweekrule/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule(CalendarWee
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | CalendarWeekRule | قاعدة الأسبوع. |
+| القيمة | CalendarWeekRule | قاعدة الأسبوع. |
 
 ## انظر أيضًا
 

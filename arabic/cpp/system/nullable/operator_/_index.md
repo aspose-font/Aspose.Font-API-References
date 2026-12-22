@@ -2,7 +2,7 @@
 title: "System::Nullable::operator< method"
 linktitle: "operator<"
 second_title: "Aspose.Font لـ C++"
-description: "System::Nullable::operator< method. يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها كائن Nullable المحدد عن طريق تطبيق operator<() على هاتين القيمتين في C++."
+description: "System::Nullable::operator< method. يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن Nullable المحدد عن طريق تطبيق operator<() على هاتين القيمتين في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/nullable/operator_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/operator_/
 ## Nullable::operator<(const Nullable\<T1\>\&) const method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها كائن [Nullable](../) المحدد عن طريق تطبيق [operator<()](./) على هاتين القيمتين.
+يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن [Nullable](../) المحدد عن طريق تطبيق [operator<()](./) على هذه القيم.
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator<(const Nullable<T1> &other) const
@@ -27,18 +27,17 @@ template<typename T1> bool System::Nullable<T>::operator<(const Nullable<T1> &ot
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها كائن [Nullable](../) المحدد، وإلا - false
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن [Nullable](../) المحدد، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator<(const T1\&) const method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة المحددة عن طريق تطبيق [operator<()](./) على هاتين القيمتين.
+يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة المحددة عن طريق تطبيق [operator<()](./) على هذه القيم.
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator<(const T1 &other) const
@@ -55,7 +54,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة المحددة، وإلا - false
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة المحددة، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -65,7 +64,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 ## Nullable::operator<(std::nullptr_t) const method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Nullable<T>::operator<(std::nullptr_t) const
@@ -78,9 +77,9 @@ bool System::Nullable<T>::operator<(std::nullptr_t) const
 * Library [Aspose.Font for C++](../../../)
 ---
 العنوان: System::Nullable::operator> method
-عنوان_الرابط: operator>
-العنوان_الثاني: Aspose.Font for C++
-description: 'System::Nullable::operator> method. يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أكبر من القيمة التي يمثلها كائن Nullable المحدد عن طريق تطبيق operator>() على هذه القيم في C++.'
+linktitle: operator>
+العنوان الثانوي: Aspose.Font for C++
+الوصف: 'System::Nullable::operator> method. يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أكبر من القيمة التي يمثلها الكائن Nullable المحدد عن طريق تطبيق operator>() على هذه القيم في C++.'
 النوع: docs
 الوزن: 2000
 الرابط: /cpp/system/nullable/operator_/
@@ -109,7 +108,6 @@ template<typename T1> bool System::Nullable<T>::operator>(const Nullable<T1> &ot
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -143,7 +141,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 ## Nullable::operator>(std::nullptr_t) const method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Nullable<T>::operator>(std::nullptr_t) const

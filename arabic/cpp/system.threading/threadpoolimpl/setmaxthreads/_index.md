@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::SetMaxThreads طريقة"
+title: "طريقة System::Threading::ThreadPoolImpl::SetMaxThreads"
 linktitle: "SetMaxThreads"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::ThreadPoolImpl::SetMaxThreads. يحدد عدد الخيوط التي يملكها التجمع في C++."
+description: "طريقة System::Threading::ThreadPoolImpl::SetMaxThreads. يحدد عدد الخيوط التي يمتلكها التجمع في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading/threadpoolimpl/setmaxthreads/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/threadpoolimpl/setmaxthreads/
 ## ThreadPoolImpl::SetMaxThreads method
 
 
-يضبط عدد الخيوط المملوكة للمجمع.
+يضبط عدد الخيوط المملوكة من قبل التجمع.
 
 ```cpp
 bool System::Threading::ThreadPoolImpl::SetMaxThreads(int wt, int cpt)
@@ -24,7 +24,7 @@ bool System::Threading::ThreadPoolImpl::SetMaxThreads(int wt, int cpt)
 
 ### ReturnValue
 
-True إذا تم قبول المعلمات، false خلاف ذلك.
+True إذا تم قبول المعاملات، false خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Region::Exclude"
-linktitle: "استبعاد"
+linktitle: "Exclude"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Region::Exclude. تستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة استبعاد المنطقة المعرفة بالمستطيل المحدد منها في C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Drawing::Region::Exclude(const Rectangle &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | مستطيل يحدد منطقة للاستبعاد |
+| rect | const Rectangle\& | مستطيل يحدد منطقة لاستبعادها |
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ void System::Drawing::Region::Exclude(const RectangleF &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const RectangleF\& | مستطيل يحدد منطقة للاستبعاد |
+| rect | const RectangleF\& | مستطيل يحدد منطقة لاستبعادها |
 
 ## انظر أيضًا
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Exclude(const SharedPtr<Drawing2D::GraphicsPath> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const SharedPtr\<Drawing2D::GraphicsPath\>\& | مسار يحدد منطقة للاستبعاد |
+| مسار | const SharedPtr\<Drawing2D::GraphicsPath\>\& | مسار يحدد منطقة لاستبعادها |
 
 ## انظر أيضًا
 
@@ -80,12 +80,11 @@ void System::Drawing::Region::Exclude(const SharedPtr<Region> &region)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منطقة | const SharedPtr\<Region\>\& | منطقة للاستبعاد |
+| منطقة | const SharedPtr\<Region\>\& | منطقة لاستبعادها |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

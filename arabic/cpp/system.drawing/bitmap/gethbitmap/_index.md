@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::GetHbitmap طريقة"
 linktitle: "GetHbitmap"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::GetHbitmap طريقة. ينشئ كائن bitmap من نوع GDI من الـ bitmap الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Bitmap::GetHbitmap طريقة. ينشئ كائن GDI bitmap من bitmap الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/bitmap/gethbitmap/
@@ -19,7 +19,7 @@ IntPtr System::Drawing::Bitmap::GetHbitmap()
 
 ### ReturnValue
 
-مقبض لكائن bitmap من نوع GDI الذي تم إنشاؤه.
+مقبض لكائن GDI bitmap الذي تم إنشاؤه.
 
 ## انظر أيضًا
 

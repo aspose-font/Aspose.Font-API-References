@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::Parse طريقة"
+title: "طريقة System::BoxedValueBase::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::BoxedValueBase::Parse طريقة. تُعبئ قيمة ثابت التعداد المحدد بالاسم المحدد في C++."
+description: "طريقة System::BoxedValueBase::Parse. تقوم بتعبئة قيمة ثابت التعداد للتعداد المحدد بالاسم المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/boxedvaluebase/parse/
@@ -20,7 +20,7 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | نوع | const TypeInfo\& | يحدد نوع التعداد |
-| str | const String\& | اسم ثابت التعداد الذي سيتم تعبئته |
+| str | const String\& | اسم ثابت التعداد، القيمة التي يجب تعبئتها |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)
@@ -38,7 +37,7 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 ## BoxedValueBase::Parse(const TypeInfo\&, const String\&, bool) method
 
 
-يُغَلِّف قيمة ثابت التعداد المحدد بالاسم المحدد. تُحدِّد معلمة ما إذا كان يجب تجاهل حالة الأحرف عند تفسير السلسلة التي تحدد اسم ثابت التعداد.
+يُغَلِّف قيمة ثابت التعداد المحدد بالاسم المحدد. تُحدد إحدى المعلمات ما إذا كان يجب تجاهل حالة الأحرف عند تفسير السلسلة التي تحدد اسم ثابت التعداد.
 
 ```cpp
 static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, const String &str, bool ignoreCase)
@@ -48,7 +47,7 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | نوع | const TypeInfo\& | يحدد نوع التعداد |
-| str | const String\& | اسم ثابت التعداد الذي سيتم تعبئته |
+| str | const String\& | اسم ثابت التعداد، القيمة التي يجب تعبئتها |
 | ignoreCase | bool | يحدد ما إذا كان يجب تجاهل حالة الأحرف عند تفسير السلسلة التي تمثل اسم ثابت التعداد |
 
 ### ReturnValue
@@ -58,7 +57,6 @@ static SharedPtr<Object> System::BoxedValueBase::Parse(const TypeInfo &type, con
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)

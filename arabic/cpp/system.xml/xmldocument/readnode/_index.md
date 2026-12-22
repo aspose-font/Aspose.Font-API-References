@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::ReadNode"
+title: "System::Xml::XmlDocument::ReadNode طريقة"
 linktitle: "ReadNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::ReadNode. تُنشئ كائن XmlNode بناءً على المعلومات الموجودة في XmlReader. يجب أن يكون القارئ موجهًا إلى عقدة أو سمة في C++."
+description: "System::Xml::XmlDocument::ReadNode طريقة. ينشئ كائن XmlNode بناءً على المعلومات الموجودة في XmlReader. يجب أن يكون القارئ متموضعًا على عقدة أو سمة في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.xml/xmldocument/readnode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/readnode/
 ## XmlDocument::ReadNode method
 
 
-ينشئ كائنًا من نوع [XmlNode](../../xmlnode/) بناءً على المعلومات الموجودة في [XmlReader](../../xmlreader/). يجب أن يكون القارئ موجهًا إلى عقدة أو سمة.
+ينشئ كائنًا من [XmlNode](../../xmlnode/) بناءً على المعلومات الموجودة في [XmlReader](../../xmlreader/). يجب أن يكون القارئ متموضعًا على عقدة أو سمة.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ReadNode(SharedPtr<XmlReader> reader)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ReadNode(SharedPtr<XmlReade
 
 ### ReturnValue
 
-العقدة الجديدة [XmlNode](../../xmlnode/) أو **nullptr** إذا لم يتبق أي عقد أخرى.
+الجديد [XmlNode](../../xmlnode/) أو **nullptr** إذا لم يتبق أي عقد أخرى.
 
 ## انظر أيضًا
 

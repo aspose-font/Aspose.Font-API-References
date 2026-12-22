@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::TransformFinalBlock method"
+title: "System::Security::Cryptography::FromBase64Transform::TransformFinalBlock طريقة"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة TransformFinalBlock من فئة System::Security::Cryptography::FromBase64Transform في C++."

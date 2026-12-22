@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::TypeInfo::get_AssemblyQualifiedName"
+title: "System::TypeInfo::get_AssemblyQualifiedName طريقة"
 linktitle: "get_AssemblyQualifiedName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::get_AssemblyQualifiedName. غير مُنفَّذ. تُرجع الاسم المؤهل بالكامل بما في ذلك اسم التجميع للنوع المُمَثَّل بواسطة الكائن الحالي في C++."
+description: "System::TypeInfo::get_AssemblyQualifiedName طريقة. غير مُنفَّذ. يرجع الاسم المؤهل بالكامل بما في ذلك اسم التجميع للنوع الممثل بواسطة الكائن الحالي في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system/typeinfo/get_assemblyqualifiedname/
 ---
 ## TypeInfo::get_AssemblyQualifiedName method
 
 
-غير مُنفّذ. يُرجع الاسم المؤهل بالكامل بما في ذلك اسم التجميع للنّوع الممثَّل بواسطة الكائن الحالي.
+غير مُنفَّذ. يُرجع الاسم المؤهل بالكامل بما في ذلك اسم التجميع للنوع الممثَّل بواسطة الكائن الحالي.
 
 ```cpp
 String System::TypeInfo::get_AssemblyQualifiedName() const

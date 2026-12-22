@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Text::UTF32Encoding::BIG_UTF32_CODE_PAGE"
+title: "System::Text::UTF32Encoding::BIG_UTF32_CODE_PAGE حقل"
 linktitle: "BIG_UTF32_CODE_PAGE"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Text::UTF32Encoding::BIG_UTF32_CODE_PAGE. الرقم السحري المستخدم بواسطة Windows لمعرفة صفحة الترميز UTF-32 ذات النهاية الكبيرة في C++."
+description: "System::Text::UTF32Encoding::BIG_UTF32_CODE_PAGE حقل. الرقم السحري المستخدم من قبل Windows لمعرف صفحة الترميز UTF-32 big endian في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/utf32encoding/big_utf32_code_page/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf32encoding/big_utf32_code_page/
 ## BIG_UTF32_CODE_PAGE field
 
 
-الرقم السحري المستخدم بواسطة [Windows](../../../system.windows/) لمعرفة صفحة الترميز UTF-32 ذات النهاية الكبيرة.
+الرقم السحري المستخدم من قبل [Windows](../../../system.windows/) لمعرف صفحة الترميز UTF-32 big endian.
 
 ```cpp
 static int System::Text::UTF32Encoding::BIG_UTF32_CODE_PAGE

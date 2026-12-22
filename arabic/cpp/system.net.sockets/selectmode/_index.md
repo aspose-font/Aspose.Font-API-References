@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SelectMode تعداد"
+title: "System::Net::Sockets::SelectMode enum"
 linktitle: "SelectMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::SelectMode تعداد. يحدد الوضع لاستطلاع حالة المقبس في C++."
+description: "System::Net::Sockets::SelectMode enum. يحدد الوضع لاستطلاع حالة المقبس في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.sockets/selectmode/

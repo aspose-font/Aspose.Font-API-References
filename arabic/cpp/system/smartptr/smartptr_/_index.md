@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::SmartPtr::SmartPtr_ typedef"
+title: "تعريف نوع System::SmartPtr::SmartPtr_"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::SmartPtr::SmartPtr_ typedef. نوع مؤشر ذكي متخصص في C++."
+description: "تعريف نوع System::SmartPtr::SmartPtr_. نوع مؤشر ذكي متخصص في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system/smartptr/smartptr_/

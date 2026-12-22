@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides منشئ"
+title: "منشئ System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides"
 linktitle: "XmlAttributeOverrides"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides منشئ. المنشئ في C++."
+description: "منشئ System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlattributeoverrides/xmlattributeoverrides/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlattributeoverrides/xmlattributeoverride
 ## XmlAttributeOverrides::XmlAttributeOverrides constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides()

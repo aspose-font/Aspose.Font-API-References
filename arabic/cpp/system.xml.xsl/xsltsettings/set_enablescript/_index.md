@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltSettings::set_EnableScript"
+title: "System::Xml::Xsl::XsltSettings::set_EnableScript method"
 linktitle: "set_EnableScript"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XsltSettings::set_EnableScript method. تحدد قيمة تشير إلى ما إذا كان يجب تمكين الدعم لكتل السكريبت المدمجة في C++."
+description: "System::Xml::Xsl::XsltSettings::set_EnableScript method. يضبط قيمة تشير إلى ما إذا كان يجب تمكين دعم الكتل البرمجية المدمجة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.xsl/xsltsettings/set_enablescript/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XsltSettings::set_EnableScript(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId طريقة"
 linktitle: "get_ValueNameId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId. يحصل على معرّف الاسم للمدخلات في جدول ''name'' التي توفر سلسلة عرض لهذه القيمة السمة في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId طريقة. يحصل على معرف الاسم للمدخلات في جدول ''name'' الذي يوفر سلسلة عرض لهذه القيمة السمة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuenameid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuename
 ## AxisValueTableBase::get_ValueNameId method
 
 
-يحصل على معرف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة.
+يحصل على معرّف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة operator-> في System::ExceptionWrapper"
+title: "طريقة System::ExceptionWrapper::operator->"
 linktitle: "operator->"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة operator-> في System::ExceptionWrapper. تسمح بالوصول إلى أعضاء كائن Exception في C++."
+description: "طريقة System::ExceptionWrapper::operator->. تسمح بالوصول إلى أعضاء كائن Exception في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/exceptionwrapper/operator-_/

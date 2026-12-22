@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::operator== طريقة"
+title: "System::WeakPtr::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "System::WeakPtr::operator== طريقة. يتحقق مما إذا كان المؤشر الضعيف فارغًا في C++."
+description: "System::WeakPtr::operator== method. يتحقق مما إذا كان المؤشر الضعيف فارغًا في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/weakptr/operator==/

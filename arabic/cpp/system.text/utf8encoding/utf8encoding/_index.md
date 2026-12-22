@@ -2,7 +2,7 @@
 title: "منشئ System::Text::UTF8Encoding::UTF8Encoding"
 linktitle: "UTF8Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::UTF8Encoding::UTF8Encoding. منشئ في C++."
+description: "منشئ System::Text::UTF8Encoding::UTF8Encoding. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/utf8encoding/utf8encoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf8encoding/utf8encoding/
 ## UTF8Encoding::UTF8Encoding() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF8Encoding::UTF8Encoding()
@@ -24,7 +24,7 @@ System::Text::UTF8Encoding::UTF8Encoding()
 ## UTF8Encoding::UTF8Encoding(bool, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_identifier, bool throw_on_invalid_bytes)
@@ -44,7 +44,7 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_identifie
 ## UTF8Encoding::UTF8Encoding(bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_idetifier)

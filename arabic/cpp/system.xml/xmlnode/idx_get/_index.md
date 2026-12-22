@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::idx_get"
+title: "System::Xml::XmlNode::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::idx_get. تُرجع العنصر الفرعي الأول الذي يملك القيم المحددة لـ XmlNode::get_LocalName و XmlNode::get_NamespaceURI في C++."
+description: "System::Xml::XmlNode::idx_get طريقة. تُرجع العنصر الفرعي الأول الذي له القيم المحددة XmlNode::get_LocalName و XmlNode::get_NamespaceURI في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.xml/xmlnode/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/idx_get/
 ## XmlNode::idx_get(String, String) method
 
 
-تُرجع العنصر الفرعي الأول الذي يملك القيم المحددة لـ [XmlNode::get_LocalName](../get_localname/) و [XmlNode::get_NamespaceURI](../get_namespaceuri/).
+تُرجع العنصر الفرعي الأول الذي له القيم المحددة [XmlNode::get_LocalName](../get_localname/) و [XmlNode::get_NamespaceURI](../get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String localname, String ns)
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String localname, St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم المحلي | String | الاسم المحلي للعنصر. |
-| ns | String | معرف مساحة الاسم (URI) للعنصر. |
+| الاسم المحلي | سلسلة | الاسم المحلي للعنصر. |
+| ns | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String localname, St
 ## XmlNode::idx_get(String) method
 
 
-تُرجع العنصر الفرعي الأول الذي يملك القيمة المحددة لـ [XmlNode::get_Name](../get_name/).
+تُرجع العنصر الفرعي الأول الذي له القيمة المحددة [XmlNode::get_Name](../get_name/).
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String name)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للعنصر المراد استرجاعه. |
+| name | سلسلة | الاسم المؤهل للعنصر المراد استرجاعه. |
 
 ### ReturnValue
 

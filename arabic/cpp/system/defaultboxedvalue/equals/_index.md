@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DefaultBoxedValue::Equals"
+title: "System::DefaultBoxedValue::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DefaultBoxedValue::Equals. تحدد مساواة القيم المعبأة التي يمثلها الكائن الحالي والكائن المحدد في C++."
+description: "System::DefaultBoxedValue::Equals طريقة. يحدد مساواة القيم المعبأة التي يمثلها الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/defaultboxedvalue/equals/
@@ -23,7 +23,7 @@ bool System::DefaultBoxedValue<T>::Equals(ptr obj) override
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة المعبأة التي يمثلها الكائن الحالي و **obj** متساويتين، وإلا - خطأ
+صحيح إذا كانت القيمة المعبأة التي يمثلها الكائن الحالي و **obj** متساويتان، وإلا - خطأ
 
 ## انظر أيضًا
 

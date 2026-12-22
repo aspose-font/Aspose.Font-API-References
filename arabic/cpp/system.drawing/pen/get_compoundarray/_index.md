@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_CompoundArray طريقة"
+title: "طريقة System::Drawing::Pen::get_CompoundArray"
 linktitle: "get_CompoundArray"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pen::get_CompoundArray طريقة. تُرجِع مصفوفة من القيم التي تحدد قلم مركب في C++."
+description: "طريقة System::Drawing::Pen::get_CompoundArray. يرجع مصفوفة من القيم التي تحدد قلم مركب في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/pen/get_compoundarray/

@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::Type1::Type1FontMetrics"
+title: "Aspose::Font::Type1::Type1FontMetrics class"
 linktitle: "Type1FontMetrics"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Type1::Type1FontMetrics. تمثّل مقاييس Type1Font في C++."
+description: "Aspose::Font::Type1::Type1FontMetrics class. يمثل مقاييس Type1Font في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1fontmetrics/
 ## Type1FontMetrics class
 
 
-يمثّل مقاييس [Type1](../)[Font](../../aspose.font/font/).
+يمثل مقاييس [Type1](../)[Font](../../aspose.font/font/).
 
 ```cpp
 class Type1FontMetrics : public Aspose::Font::FontMetrics
@@ -20,12 +20,12 @@ class Type1FontMetrics : public Aspose::Font::FontMetrics
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Ascender](./get_ascender/)() override | يحصل على قيمة الصاعد. |
-| [get_CapHeight](./get_capheight/)() const | يحصل على قيمة ارتفاع الحرف الرأسي. |
-| [get_Descender](./get_descender/)() override | يحصل على قيمة النازل. |
+| [get_Ascender](./get_ascender/)() override | يحصل على قيمة الصعود. |
+| [get_CapHeight](./get_capheight/)() const | يحصل على قيمة ارتفاع الحرف الكبير. |
+| [get_Descender](./get_descender/)() override | يحصل على قيمة النزول. |
 | [get_FontBBox](./get_fontbbox/)() override | يحصل على قيمة [FontBBox](../../aspose.font/fontbbox/). |
 | [get_FontMatrix](./get_fontmatrix/)() override | يحصل على مصفوفة التحويل الخاصة بـ [Font](../../aspose.font/font/). |
-| [get_ItalicAngle](./get_italicangle/)() const | يحصل على قيمة زاوية الخط المائل. |
+| [get_ItalicAngle](./get_italicangle/)() const | يحصل على قيمة زاوية المائل. |
 | [get_StdHW](./get_stdhw/)() const | يحصل على قيمة StdHW. |
 | [get_StdVW](./get_stdvw/)() const | يحصل على قيمة StdVW. |
 | [get_UnderlinePosition](./get_underlineposition/)() const | يحصل على قيمة موضع الخط السفلي. |
@@ -33,10 +33,10 @@ class Type1FontMetrics : public Aspose::Font::FontMetrics
 | [get_UnitsPerEM](./get_unitsperem/)() override | يحصل على قيمة UnitsPerEM للخط السفلي. |
 | [get_Weight](./get_weight/)() const | يحصل على الوزن. |
 | [get_XHeight](./get_xheight/)() const | يحصل على قيمة XHeight. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | يعيد عرض الرمز. قد يتم تجاوزها بواسطة وراثة ترميز الخط المحدد. |
-| [MeasureString](./measurestring/)(System::String, double) override | يقيس السلسلة ويعيد عرض السلسلة. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | يرجع عرض الحرف. قد يتم تجاوزه بواسطة الموروثين من ترميزات الخط المحددة. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | يقيس السلسلة ويعيد عرض السلسلة. |
 | [set_UnitsPerEM](./set_unitsperem/)(uint32_t) override | يحصل على قيمة UnitsPerEM للخط السفلي. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | يضبط عرض الشكل. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | يضبط عرض الحرف. غير مدعوم حاليًا. |
 ## انظر أيضًا
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet مُنشئ"
+title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet منشئ"
 linktitle: "XmlSchemaFractionDigitsFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet مُنشئ. يهيئ مثيلًا جديدًا من الفئة XmlSchemaFractionDigitsFacet في C++."
+description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet منشئ. يهيئ مثيلًا جديدًا من الفئة XmlSchemaFractionDigitsFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemafractiondigitsfacet/xmlschemafractiondigitsfacet/

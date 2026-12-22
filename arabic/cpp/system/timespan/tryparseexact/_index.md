@@ -24,7 +24,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -42,7 +41,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +61,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -82,13 +79,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة ومزود الصيغ والأنماط، ويُعيد نتيجة التحويل.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة ومزود الصيغ والأنماط، ويُرجع نتيجة التحويل.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles, TimeSpan &result)
@@ -97,10 +93,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الصيغ. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
-| الأنماط | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
+| styles | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
 | result | TimeSpan\& | الفاصل الزمني الذي يتطابق مع السلسلة. |
 
 ### ReturnValue
@@ -115,13 +111,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة ومزود الصيغ، ويُعيد نتيجة التحويل.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة ومزود الصيغ، ويُرجع نتيجة التحويل.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, TimeSpan &result)
@@ -130,7 +125,7 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الصيغ. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 | result | TimeSpan\& | الفاصل الزمني الذي يتطابق مع السلسلة. |
@@ -145,7 +140,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -164,7 +158,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) method
@@ -180,7 +173,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -200,7 +192,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -217,7 +208,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -237,7 +227,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -255,13 +244,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة ومزود الصيغ والأنماط، ويُعيد نتيجة التحويل.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة ومزود الصيغ والأنماط، ويُرجع نتيجة التحويل.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles, TimeSpan &result)
@@ -270,10 +258,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | صيغة | const String\& | سلسلة صيغة قياسية أو مخصصة. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
-| الأنماط | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
+| styles | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
 | result | TimeSpan\& | الفاصل الزمني الذي يتطابق مع السلسلة. |
 
 ### ReturnValue
@@ -287,13 +275,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة ومزود الصيغ، ويُعيد نتيجة التحويل.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة ومزود الصيغ، ويُرجع نتيجة التحويل.
 
 ```cpp
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, TimeSpan &result)
@@ -302,7 +289,7 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | صيغة | const String\& | سلسلة صيغة قياسية أو مخصصة. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 | result | TimeSpan\& | الفاصل الزمني الذي يتطابق مع السلسلة. |
@@ -316,7 +303,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -334,7 +320,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, std::nullptr_t, TimeSpan\&) method
@@ -349,7 +334,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 ## انظر أيضًا
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

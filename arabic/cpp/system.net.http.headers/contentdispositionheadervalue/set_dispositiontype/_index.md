@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType طريقة"
 linktitle: "set_DispositionType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType طريقة. يضبط نوع التوزيع في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionType طريقة. يحدد نوع التوزيع في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_dispositiontype/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_DispositionT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

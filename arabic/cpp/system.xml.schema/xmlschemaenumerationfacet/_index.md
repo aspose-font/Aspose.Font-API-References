@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Xml::Schema::XmlSchemaEnumerationFacet"
+title: "فئة System::Xml::Schema::XmlSchemaEnumerationFacet"
 linktitle: "XmlSchemaEnumerationFacet"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::Schema::XmlSchemaEnumerationFacet. تمثل الخاصية enumeration من مخطط XML كما حددتها مجموعة الويب العالمية (W3C). تحدد هذه الفئة قائمة القيم الصالحة لعنصر simpleType. يتم تضمين التصريح داخل تصريح restriction في C++."
+description: "فئة System::Xml::Schema::XmlSchemaEnumerationFacet. تمثل جانب التعداد من مخطط XML كما حددته مجموعة الويب العالمية (W3C). تحدد هذه الفئة قائمة بالقيم الصالحة لعنصر simpleType. يتم تضمين الإعلان داخل إعلان restriction في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml.schema/xmlschemaenumerationfacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaenumerationfacet/
 ## XmlSchemaEnumerationFacet class
 
 
-يمثل الخاصية **enumeration** من XML [Schema](../) كما حددتها مجموعة الويب العالمية [Web](../../system.web/). تحدد هذه الفئة قائمة القيم الصالحة لعنصر **simpleType**. يتم تضمين التصريح داخل تصريح **restriction**.
+تمثل جانب **enumeration** من XML [Schema](../) كما حددته مجموعة الويب العالمية [Web](../../system.web/) (W3C). تحدد هذه الفئة قائمة بالقيم الصالحة لعنصر simpleType. يتم تضمين الإعلان داخل إعلان **restriction**.
 
 ```cpp
 class XmlSchemaEnumerationFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -20,17 +20,17 @@ class XmlSchemaEnumerationFacet : public System::Xml::Schema::XmlSchemaFacet
 
 | طريقة | الوصف |
 | --- | --- |
-| [XmlSchemaEnumerationFacet](./xmlschemaenumerationfacet/)() | ينشئ مثيلاً جديداً للفئة [XmlSchemaEnumerationFacet](./). |
+| [XmlSchemaEnumerationFacet](./xmlschemaenumerationfacet/)() | ينشئ مثيلاً جديداً من الفئة [XmlSchemaEnumerationFacet](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

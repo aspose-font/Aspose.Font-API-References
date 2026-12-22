@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_encoding/
 ## XmlTextReader::get_Encoding method
 
 
-يعيد ترميز المستند.
+يرجع ترميز المستند.
 
 ```cpp
 SharedPtr<System::Text::Encoding> System::Xml::XmlTextReader::get_Encoding()

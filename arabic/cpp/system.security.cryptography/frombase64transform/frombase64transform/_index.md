@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor"
+title: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform مُنشئ"
 linktitle: "FromBase64Transform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform constructor. المُنشئ في C++."
+description: "System::Security::Cryptography::FromBase64Transform::FromBase64Transform مُنشئ. مُنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/frombase64transform/frombase64transform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/frombase64transform/frombase64transfor
 ## FromBase64Transform::FromBase64Transform() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::FromBase64Transform::FromBase64Transform()
@@ -24,7 +24,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform()
 ## FromBase64Transform::FromBase64Transform(FromBase64TransformMode) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBase64TransformMode whitespaces)
@@ -33,7 +33,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBas
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسافات بيضاء | FromBase64TransformMode | يحدد ما إذا كان وضع معالجة المسافات البيضاء |
+| المسافات البيضاء | FromBase64TransformMode | يحدد ما إذا كان وضع معالجة المسافات البيضاء |
 
 ## انظر أيضًا
 

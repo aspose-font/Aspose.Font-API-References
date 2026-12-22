@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::FlushFinalBlock method"
+title: "الطريقة System::Security::Cryptography::CryptoStream::FlushFinalBlock"
 linktitle: "FlushFinalBlock"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::FlushFinalBlock method. يكتب البيانات التي لا تزال في المخزن المؤقت إلى التدفق في C++."
+description: "الطريقة System::Security::Cryptography::CryptoStream::FlushFinalBlock. يكتب البيانات المتبقية في المخزن إلى التدفق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/cryptostream/flushfinalblock/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/flushfinalblock/
 ## CryptoStream::FlushFinalBlock method
 
 
-يكتب البيانات التي لا تزال في المخزن المؤقت إلى الدفق.
+يكتب البيانات المتبقية في المخزن المؤقت إلى التدفق.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::FlushFinalBlock()

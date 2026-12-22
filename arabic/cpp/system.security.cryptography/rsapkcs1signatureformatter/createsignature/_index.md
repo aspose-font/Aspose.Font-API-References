@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::RSAPKCS1Signat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | تجزئة للبيانات التي سيتم توقيعها. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | تجزئة للبيانات لتوقيعها. |
 
 ### ReturnValue
 

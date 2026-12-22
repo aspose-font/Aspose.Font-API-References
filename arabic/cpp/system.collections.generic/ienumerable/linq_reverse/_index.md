@@ -4,13 +4,13 @@ linktitle: "LINQ_Reverse"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Reverse. تعكس ترتيب العناصر في تسلسل في C++."
 type: docs
-weight: 2500
+weight: 2700
 url: /ar/cpp/system.collections.generic/ienumerable/linq_reverse/
 ---
 ## IEnumerable::LINQ_Reverse method
 
 
-يعكس ترتيب عناصر التسلسل.
+يعكس ترتيب العناصر في التسلسل.
 
 ```cpp
 SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>::LINQ_Reverse()
@@ -19,7 +19,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-تسلسل تكون عناصره مطابقة لتلك الخاصة بالتسلسل المدخل بترتيب عكسي.
+تسلسل تكون عناصره مطابقة لتلك الخاصة بالتسلسل الإدخالي بترتيب عكسي.
 
 ## انظر أيضًا
 

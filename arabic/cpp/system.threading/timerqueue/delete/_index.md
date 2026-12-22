@@ -19,11 +19,11 @@ bool System::Threading::TimerQueue::Delete(Timer *timer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| timer | Timer * | [مؤقت](../../timer/) للحذف. |
+| timer | Timer * | [Timer](../../timer/) للحذف. |
 
 ### ReturnValue
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ## انظر أيضًا
 

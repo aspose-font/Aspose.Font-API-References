@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::ReplaceChild method"
+title: "طريقة System::Xml::XmlNode::ReplaceChild"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::ReplaceChild method. يستبدل العقدة الفرعية oldChild بالعقدة newChild في C++."
+description: "طريقة System::Xml::XmlNode::ReplaceChild. تستبدل العقدة الفرعية oldChild بالعقدة newChild في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml/xmlnode/replacechild/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/replacechild/
 ## XmlNode::ReplaceChild method
 
 
-يستبدل العقدة الفرعية **oldChild** بعقدة **newChild**.
+يستبدل العقدة الفرعية **oldChild** بـ عقدة **newChild**.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::ReplaceChild(SharedPtr<XmlNode> newChild, SharedPtr<XmlNode> oldChild)

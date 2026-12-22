@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat method"
 linktitle: "get_MetricDataFormat"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat طريقة. يحصل على MetricDataFormat في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat. تسترجع MetricDataFormat في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_metricdataformat/

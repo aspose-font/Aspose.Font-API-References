@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::HebrewCalendar::GetMonth"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::HebrewCalendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::HebrewCalendar::GetMonth. تحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.globalization/hebrewcalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::HebrewCalendar::GetMonth(DateTime time) const overrid
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

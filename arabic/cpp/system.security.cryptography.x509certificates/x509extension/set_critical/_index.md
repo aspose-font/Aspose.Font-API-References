@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::set_Critical"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical طريقة"
 linktitle: "set_Critical"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::set_Critical. تحدد ما إذا كان الامتداد حرجًا في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical طريقة. يحدد ما إذا كان الامتداد حرجًا في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extension/set_critical/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Extension::set_Critic
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | صحيح لجعل الامتداد حرجًا، خطأ خلاف ذلك. |
+| القيمة | bool | True لجعل الامتداد حرجًا، false خلاف ذلك. |
 
 ## انظر أيضًا
 

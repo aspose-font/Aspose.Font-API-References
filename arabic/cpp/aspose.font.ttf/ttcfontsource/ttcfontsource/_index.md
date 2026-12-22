@@ -1,25 +1,25 @@
 ---
-title: "منشئ Aspose::Font::Ttf::TtcFontSource::TtcFontSource"
+title: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource منشئ"
 linktitle: "TtcFontSource"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::Ttf::TtcFontSource::TtcFontSource. ينشئ مصدر خط TTC بناءً على كائن تدفق IStreamSource المقدم في C++."
+description: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource منشئ. ينشئ مصدر TTC Font بناءً على تدفق IStreamSource الذي يوفر الكائن في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttf/ttcfontsource/ttcfontsource/
 ---
-## TtcFontSource::TtcFontSource(System::SharedPtr\<Sources::StreamSource\>) constructor
+## TtcFontSource::TtcFontSource(const System::SharedPtr\<Sources::StreamSource\>\&) constructor
 
 
-ينشئ مصدر [Font](../../../aspose.font/font/) TTC بناءً على كائن تدفق IStreamSource المقدم.
+ينشئ مصدر TTC [Font](../../../aspose.font/font/) بناءً على تدفق IStreamSource الذي يوفر الكائن.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::StreamSource> source)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::SharedPtr<Sources::StreamSource> &source)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| source | System::SharedPtr\<Sources::StreamSource\> | تدفق المصدر لاستخراج بيانات مجموعة [Font](../../../aspose.font/font/) TTC منها. |
+| source | const System::SharedPtr\<Sources::StreamSource\>\& | تدفق المصدر لاستخراج بيانات مجموعة TTC [Font](../../../aspose.font/font/) من. |
 
 ## انظر أيضًا
 
@@ -28,19 +28,19 @@ Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::Strea
 * Class [TtcFontSource](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtcFontSource::TtcFontSource(System::String) constructor
+## TtcFontSource::TtcFontSource(const System::String\&) constructor
 
 
-ينشئ مصدر [Font](../../../aspose.font/font/) TTC بناءً على مسار ملف مجموعة خطوط ttc.
+ينشئ مصدر TTC [Font](../../../aspose.font/font/) بناءً على مسار ملف مجموعة خطوط ttc.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::String filePath)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::String &filePath)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| filePath | System::String | ملف مجموعة [Font](../../../aspose.font/font/). |
+| filePath | const System::String\& | [Font](../../../aspose.font/font/) ملف مجموعة. |
 
 ## انظر أيضًا
 

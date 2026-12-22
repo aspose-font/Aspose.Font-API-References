@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_DarkTurquoise"
+title: "System::Drawing::Pens::get_DarkTurquoise طريقة"
 linktitle: "get_DarkTurquoise"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_DarkTurquoise. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF00CED1 في C++."
+description: "System::Drawing::Pens::get_DarkTurquoise طريقة. يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FF00CED1 في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.drawing/pens/get_darkturquoise/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_darkturquoise/
 ## Pens::get_DarkTurquoise method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF00CED1.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FF00CED1.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkTurquoise()

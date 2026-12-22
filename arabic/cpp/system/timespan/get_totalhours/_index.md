@@ -2,7 +2,7 @@
 title: "System::TimeSpan::get_TotalHours طريقة"
 linktitle: "get_TotalHours"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeSpan::get_TotalHours طريقة. تُرجع قيمة كائن TimeSpan الحالي معبرًا عنها بساعات كاملة وكسرية في C++."
+description: "System::TimeSpan::get_TotalHours طريقة. تُرجع قيمة كائن TimeSpan الحالي معبّرة بالساعات الكاملة والجزئية في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/timespan/get_totalhours/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/get_totalhours/
 ## TimeSpan::get_TotalHours method
 
 
-تُرجع قيمة كائن [TimeSpan](../) الحالي معبرًا عنها بساعات كاملة وكسرية.
+تُرجع قيمة كائن [TimeSpan](../) الحالي معبّرة بالساعات الكاملة والجزئية.
 
 ```cpp
 double System::TimeSpan::get_TotalHours() const

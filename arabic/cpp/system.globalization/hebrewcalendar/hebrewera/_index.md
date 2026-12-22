@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::HebrewEra حقل"
 linktitle: "HebrewEra"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HebrewCalendar::HebrewEra حقل. الفترة العبرية الحالية في C++."
+description: "System::Globalization::HebrewCalendar::HebrewEra حقل. العصر العبري الحالي في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.globalization/hebrewcalendar/hebrewera/

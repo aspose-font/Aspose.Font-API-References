@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr تعريف نوع"
+title: "تعريف النوع System::Xml::Schema::XmlSchemaCompilationSettings::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "تعريف النوع System::Xml::Schema::XmlSchemaCompilationSettings::Ptr. اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr =  SharedPtr<XmlSchemaCompilationSettings>
+using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr = SharedPtr<XmlSchemaCompilationSettings>
 ```
 
 ## انظر أيضًا

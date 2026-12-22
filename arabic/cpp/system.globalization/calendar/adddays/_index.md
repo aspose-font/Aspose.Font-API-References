@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::Calendar::AddDays"
+title: "System::Globalization::Calendar::AddDays طريقة"
 linktitle: "AddDays"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::AddDays. يضيف أيامًا إلى النقطة الزمنية في C++."
+description: "System::Globalization::Calendar::AddDays طريقة. يضيف أيامًا إلى النقطة الزمنية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/calendar/adddays/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/adddays/
 ## Calendar::AddDays method
 
 
-يضيف أيامًا إلى نقطة الزمن.
+يضيف أيامًا إلى نقطة زمنية.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddDays(DateTime time, int days) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddDays(DateTime time, int day
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
 | أيام | int | عدد الأيام التي سيتم إضافتها. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltArgumentList::GetParam"
+title: "System::Xml::Xsl::XsltArgumentList::GetParam method"
 linktitle: "GetParam"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XsltArgumentList::GetParam. تُرجع المعامل المرتبط بالاسم المؤهل للمساحة الاسمية في C++."
+description: "System::Xml::Xsl::XsltArgumentList::GetParam method. يُرجِع المعامل المرتبط بالاسم المؤهل بالمساحة الاسمية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/getparam/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltargumentlist/getparam/
 ## XsltArgumentList::GetParam method
 
 
-يعيد المعلمة المرتبطة بالاسم المؤهل للمساحة الاسمية.
+يعيد المعلمة المرتبطة بالاسم المؤهل لمساحة الاسم.
 
 ```cpp
 SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetParam(const String &name, const String &namespaceUri)
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetParam(const String &nam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم المعامل. لا يتحقق [XsltArgumentList](../) من صحة أن الاسم الممرَّر هو اسم محلي صالح؛ ومع ذلك، لا يمكن أن يكون الاسم **nullptr**. |
+| name | const String\& | اسم المعامل. لا يتحقق [XsltArgumentList](../) من صحة الاسم الممرَّر كاسم محلي صالح؛ ومع ذلك، لا يمكن أن يكون الاسم **nullptr**. |
 | namespaceUri | const String\& | معرف URI للمساحة الاسمية المرتبط بالمعامل. |
 
 ### ReturnValue
@@ -29,7 +29,6 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetParam(const String &nam
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

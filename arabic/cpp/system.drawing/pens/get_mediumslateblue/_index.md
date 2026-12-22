@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumSlateBlue طريقة"
+title: "طريقة System::Drawing::Pens::get_MediumSlateBlue"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_MediumSlateBlue طريقة. تُرجِع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF7B68EE في C++."
+description: "طريقة System::Drawing::Pens::get_MediumSlateBlue. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FF7B68EE في C++."
 type: docs
 weight: 8700
 url: /ar/cpp/system.drawing/pens/get_mediumslateblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_mediumslateblue/
 ## Pens::get_MediumSlateBlue method
 
 
-تُرجِع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF7B68EE.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FF7B68EE.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumSlateBlue()

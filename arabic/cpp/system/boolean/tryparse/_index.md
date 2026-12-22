@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Boolean::TryParse"
+title: "System::Boolean::TryParse طريقة"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Boolean::TryParse. تقوم بتحويل السلسلة المحددة إلى قيمة من نوع bool في C++."
+description: "System::Boolean::TryParse طريقة. يحول السلسلة المحددة إلى قيمة من نوع bool في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/boolean/tryparse/
@@ -19,8 +19,8 @@ static bool System::Boolean::TryParse(const String &value, bool &result)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| result | bool\& | المرجع إلى متغيّر bool الذي تُوضع فيه نتيجة التحويل؛ تكون النتيجة true إذا كانت السلسلة المحددة مساوية لـ "True" وfalse إذا كانت السلسلة المحددة مساوية لـ "False". |
+| القيمة | const String\& | السلسلة للتحويل. |
+| result | bool\& | المرجع إلى متغيّر bool حيث يتم وضع نتيجة التحويل؛ النتيجة تكون true إذا كانت السلسلة المحددة مساوية لـ "True" و false إذا كانت السلسلة المحددة مساوية لـ "False". |
 
 ### ReturnValue
 

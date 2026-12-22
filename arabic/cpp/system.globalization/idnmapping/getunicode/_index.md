@@ -44,7 +44,7 @@ String System::Globalization::IdnMapping::GetUnicode(const String &ascii, int in
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | ascii | const String\& | [String](../../../system/string/) للتحويل. |
-| الفهرس | int | الفهرس الابتدائي للجزء الفرعي المراد تحويله |
+| المؤشر | int | فهرس البداية للجزء الفرعي المراد تحويله |
 
 ### ReturnValue
 
@@ -69,8 +69,8 @@ String System::Globalization::IdnMapping::GetUnicode(const String &ascii, int in
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | ascii | const String\& | [String](../../../system/string/) للتحويل. |
-| الفهرس | int | الفهرس الابتدائي للجزء الفرعي المراد تحويله |
-| count | int | عدد الأحرف المراد تحويلها. |
+| المؤشر | int | فهرس البداية للجزء الفرعي المراد تحويله |
+| عدد | int | عدد الأحرف المراد تحويلها. |
 
 ### ReturnValue
 

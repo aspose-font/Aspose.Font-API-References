@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::CurveTo::CompareTo طريقة"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CompareTo من فئة Aspose::Font::RenderingPath::CurveTo في C++."
+description: "كيفية استخدام طريقة CompareTo لفئة Aspose::Font::RenderingPath::CurveTo في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.renderingpath/curveto/compareto/

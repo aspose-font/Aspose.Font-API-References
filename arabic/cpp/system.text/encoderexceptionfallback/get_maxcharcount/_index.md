@@ -19,7 +19,7 @@ virtual int System::Text::EncoderExceptionFallback::get_MaxCharCount() const ove
 
 ### ReturnValue
 
-دائمًا يُعيد 0.
+دائمًا يُرجع 0.
 
 ## انظر أيضًا
 

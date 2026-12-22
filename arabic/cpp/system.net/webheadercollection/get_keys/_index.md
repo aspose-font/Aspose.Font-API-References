@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::get_Keys طريقة"
+title: "طريقة System::Net::WebHeaderCollection::get_Keys"
 linktitle: "get_Keys"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::get_Keys طريقة. تُرجع مجموعة من أسماء الرؤوس المخزنة في المجموعة في C++."
+description: "طريقة System::Net::WebHeaderCollection::get_Keys. تُرجع مجموعة من أسماء الرؤوس المخزنة في المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webheadercollection/get_keys/

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::TextureBrush::get_Transform"
 linktitle: "get_Transform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::TextureBrush::get_Transform. تُرجع نسخة من كائن Matrix الذي يحدد التحويلات الهندسية للفرشاة الممثلة بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::TextureBrush::get_Transform. تُعيد نسخة من كائن Matrix يحدد التحويلات الهندسية للفرشاة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/texturebrush/get_transform/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::set_Accept"
+title: "System::Net::HttpWebRequest::set_Accept طريقة"
 linktitle: "set_Accept"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::set_Accept. تحدد قيمة رأس HTTP ''Accept'' في C++."
+description: "System::Net::HttpWebRequest::set_Accept طريقة. يضبط قيمة رأس ''Accept'' HTTP في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.net/httpwebrequest/set_accept/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Accept(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

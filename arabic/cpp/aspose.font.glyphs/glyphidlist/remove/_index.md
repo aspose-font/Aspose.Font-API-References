@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Remove طريقة"
-linktitle: "Remove"
+title: "طريقة Aspose::Font::Glyphs::GlyphIdList::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Remove طريقة. يزيل معرف glyph من القائمة في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphIdList::Remove. تُزيل معرف glyph من القائمة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.glyphs/glyphidlist/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphidlist/remove/
 ## GlyphIdList::Remove method
 
 
-يزيل معرف الرمز من القائمة.
+يزيل معرف الحرف من القائمة.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphIdList::Remove(const System::SharedPtr<GlyphId> &glyphId) override
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphIdList::Remove(const System::SharedPtr<GlyphId> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف glyph |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | معرف الشكل |
 
 ### ReturnValue
 
-true إذا تم إزالة العنصر بنجاح؛ وإلا false
+صحيح إذا تم إزالة العنصر بنجاح؛ وإلا، خطأ
 
 ## انظر أيضًا
 

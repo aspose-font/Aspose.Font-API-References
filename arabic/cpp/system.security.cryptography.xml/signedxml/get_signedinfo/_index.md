@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::get_SignedInfo طريقة"
+title: "طريقة System::Security::Cryptography::Xml::SignedXml::get_SignedInfo"
 linktitle: "get_SignedInfo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_SignedInfo لفئة System::Security::Cryptography::Xml::SignedXml في C++."
+description: "كيفية استخدام طريقة get_SignedInfo من الفئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography.xml/signedxml/get_signedinfo/

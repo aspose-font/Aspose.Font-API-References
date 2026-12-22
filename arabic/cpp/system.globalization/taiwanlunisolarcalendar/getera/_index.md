@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::GetEra طريقة"
 linktitle: "GetEra"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetEra طريقة. يحصل على العصر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetEra طريقة. يحصل على الفترة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/getera/

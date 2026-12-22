@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue"
+title: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue method"
 linktitle: "TryParseAndAddValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue. تحاول تحليل القيمة المحددة وإضافتها إلى قيم الرأس في C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue method. يحاول تحليل القيمة المحددة وإضافتها إلى قيم الرأس في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net.http.headers/httpheaders/tryparseandaddvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheaders/tryparseandaddvalue/
 ## HttpHeaders::TryParseAndAddValue method
 
 
-يحاول تحليل القيمة المحددة وإضافتها إلى قيم الرأس.
+يحاول تحليل القيمة المحددة وإضافتها إلى قيم الترويسة.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue(String name, String value)
@@ -19,12 +19,12 @@ bool System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue(String name, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | القيمة التي يجب تحليلها وإضافتها. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | القيمة التي يجب تحليلها وإضافتها. |
 
 ### ReturnValue
 
-صحيح عندما يتم تحليل القيمة وإضافتها بنجاح، وإلا يكون خطأ.
+صحيح عندما يتم تحليل القيمة وإضافتها بنجاح، وإلا خاطئ.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pens::get_MediumOrchid"
 linktitle: "get_MediumOrchid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_MediumOrchid. يرجع كائن Pen بعرض 1 والذي لون ARGB الخاص به بصيغة سداسية عشرية له القيمة #FFBA55D3 في C++."
+description: "طريقة System::Drawing::Pens::get_MediumOrchid. يرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية العشرية له القيمة #FFBA55D3 في C++."
 type: docs
 weight: 8400
 url: /ar/cpp/system.drawing/pens/get_mediumorchid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_mediumorchid/
 ## Pens::get_MediumOrchid method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 والذي لون ARGB الخاص به بصيغة سداسية عشرية له القيمة #FFBA55D3.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية العشرية له القيمة #FFBA55D3.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumOrchid()

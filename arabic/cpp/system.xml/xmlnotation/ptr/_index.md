@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNotation::Ptr تعريف النوع"
+title: "System::Xml::XmlNotation::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlNotation::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlnotation/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlNotation::Ptr =  SharedPtr<XmlNotation>
+using System::Xml::XmlNotation::Ptr = SharedPtr<XmlNotation>
 ```
 
 ## انظر أيضًا

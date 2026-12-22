@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Net::WebRequestMethods::File"
-linktitle: "ملف"
+title: "فئة System::Net::WebRequestMethods::File"
+linktitle: "File"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Net::WebRequestMethods::File. تمثل الثوابت النصية لتنزيل ورفع ملف في C++."
+description: "فئة System::Net::WebRequestMethods::File. تمثل الثوابت النصية لتنزيل ورفع ملف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webrequestmethods/file/
@@ -20,7 +20,7 @@ class File
 
 | طريقة | الوصف |
 | --- | --- |
-| [File](./file/)() | المنشئ الافتراضي المحذوف. |
+| [File](./file/)() | البناء الافتراضي المحذوف. |
 ## الحقول
 
 | حقل | الوصف |

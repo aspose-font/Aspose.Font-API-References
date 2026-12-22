@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Collections::Generic::SortedDictionary::ValueCollection"
-linktitle: "ValueCollection"
+title: "System::Collections::Generic::SortedDictionary::ValueCollection تعريف نوع"
+linktitle: "مجموعة القيم"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Collections::Generic::SortedDictionary::ValueCollection. نوع مجموعة القيم في C++."
+description: "System::Collections::Generic::SortedDictionary::ValueCollection تعريف نوع. نوع مجموعة القيم في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.collections.generic/sorteddictionary/valuecollection/

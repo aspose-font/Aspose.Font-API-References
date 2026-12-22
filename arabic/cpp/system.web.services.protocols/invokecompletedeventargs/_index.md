@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Web::Services::Protocols::InvokeCompletedEventArgs"
+title: "System::Web::Services::Protocols::InvokeCompletedEventArgs فئة"
 linktitle: "InvokeCompletedEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Web::Services::Protocols::InvokeCompletedEventArgs. يتم تمرير نسخة من هذه الفئة كمعامل إلى المفوض InvokeCompletedEventHandler. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs فئة. يتم تمرير مثال من هذه الفئة كمعامل إلى التفويض InvokeCompletedEventHandler. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services.protocols/invokecompletedeventargs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/invokecompletedeventargs/
 ## InvokeCompletedEventArgs class
 
 
-يتم تمرير نسخة من هذه الفئة كمعامل إلى المفوض InvokeCompletedEventHandler. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء تأكيد. دائمًا قم بلف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يتم تمرير مثال من هذه الفئة كمعامل إلى التفويض InvokeCompletedEventHandler. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. دائمًا قم بلف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEventArgs
@@ -26,7 +26,7 @@ class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEv
 
 | حقل | الوصف |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغ" [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
+| static [Empty](../../system/eventargs/empty/) | عضو ثابت يمثل مؤشرًا مشتركًا "فارغًا" لـ [EventArgs](../../system/eventargs/) (مؤشر فارغ). |
 ## انظر أيضًا
 
 * Class [AsyncCompletedEventArgs](../../system.componentmodel/asynccompletedeventargs/)

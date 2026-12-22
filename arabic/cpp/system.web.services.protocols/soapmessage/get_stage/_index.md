@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapMessage::get_Stage"
+title: "System::Web::Services::Protocols::SoapMessage::get_Stage method"
 linktitle: "get_Stage"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::get_Stage. تقوم بالحصول على مرحلة معالجة رسالة SOAP في C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Stage method. يسترجع مرحلة معالجة رسالة SOAP في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_stage/

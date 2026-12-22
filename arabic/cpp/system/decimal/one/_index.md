@@ -1,8 +1,8 @@
 ---
 title: "حقل System::Decimal::One"
-linktitle: "واحد"
+linktitle: "One"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Decimal::One. يمثل الرقم 1 في C++."
+description: "حقل System::Decimal::One. يمثل العدد 1 في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system/decimal/one/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/dns/dns/
 ## Dns::Dns constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::Dns::Dns()=delete

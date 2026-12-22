@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SystemFonts::get_StatusFont"
+title: "System::Drawing::SystemFonts::get_StatusFont طريقة"
 linktitle: "get_StatusFont"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemFonts::get_StatusFont. غير مُنفَّذة في C++."
+description: "System::Drawing::SystemFonts::get_StatusFont طريقة. غير مُنفّذة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/systemfonts/get_statusfont/

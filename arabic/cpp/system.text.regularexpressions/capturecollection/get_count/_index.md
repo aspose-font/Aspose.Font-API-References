@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::get_Count طريقة"
+title: "System::Text::RegularExpressions::CaptureCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_Count طريقة. يحصل على عدد الالتقاطات في C++."
+description: "System::Text::RegularExpressions::CaptureCollection::get_Count method. يحصل على عدد الالتقاطات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text.regularexpressions/capturecollection/get_count/
@@ -19,7 +19,7 @@ int System::Text::RegularExpressions::CaptureCollection::get_Count() const overr
 
 ### ReturnValue
 
-عدد الالتقاطات المتضمنة.
+عدد الالتقاطات المحتواة.
 
 ## انظر أيضًا
 

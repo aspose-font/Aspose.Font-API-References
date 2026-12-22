@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Created"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_Created طريقة"
 linktitle: "get_Created"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_Created. يحصل على longDateTime created التاريخ الدولي في C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_Created طريقة. يحصل على longDateTime created تاريخ دولي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_created/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::ReadAsByteArray طريقة"
+title: "طريقة System::Net::Http::HttpContent::ReadAsByteArray"
 linktitle: "ReadAsByteArray"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpContent::ReadAsByteArray طريقة. يسلسل المحتوى ويعيد مصفوفة بايت في C++."
+description: "طريقة System::Net::Http::HttpContent::ReadAsByteArray. تسلسل المحتوى وتُرجع مصفوفة بايت في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http/httpcontent/readasbytearray/

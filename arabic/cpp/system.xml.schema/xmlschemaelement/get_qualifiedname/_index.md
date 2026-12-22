@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_QualifiedName"
+title: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName طريقة"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlSchemaElement::get_QualifiedName. تُرجع الاسم المؤهل الفعلي للعنصر المحدد في C++."

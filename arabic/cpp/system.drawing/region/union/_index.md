@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Union طريقة"
+title: "طريقة System::Drawing::Region::Union"
 linktitle: "Union"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Region::Union طريقة. يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة اتحاد هذه المنطقة ومنطقة معرفة بالمستطيل المحدد في C++."
+description: "طريقة System::Drawing::Region::Union. تستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة اتحاد هذه المنطقة ومنطقة محددة بالمستطيل المحدد في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/region/union/
@@ -80,12 +80,11 @@ void System::Drawing::Region::Union(const SharedPtr<Region> &region)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منطقة | const SharedPtr\<Region\>\& | منطقة لتوحيد هذه المنطقة معها |
+| منطقة | const SharedPtr\<Region\>\& | منطقة لدمج هذه المنطقة معها |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

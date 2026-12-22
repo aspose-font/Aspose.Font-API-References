@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::EnumConverter::EnumConverter"
+title: "System::ComponentModel::EnumConverter::EnumConverter منشئ"
 linktitle: "EnumConverter"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::EnumConverter::EnumConverter. معلومات RTTI في C++."
+description: "System::ComponentModel::EnumConverter::EnumConverter منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/enumconverter/enumconverter/
@@ -19,7 +19,7 @@ System::ComponentModel::EnumConverter::EnumConverter(const System::TypeInfo &typ
 ## ملاحظات
 
 
-يُهيئ كائن [EnumConverter](../)؛ غير مُنفَّذ.
+يقوم بتهيئة كائن [EnumConverter](../)؛ غير مُنفّذ.
 ## انظر أيضًا
 
 * Class [TypeInfo](../../../system/typeinfo/)

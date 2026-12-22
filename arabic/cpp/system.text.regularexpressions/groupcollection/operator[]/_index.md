@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::operator[] طريقة"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::operator[] طريقة. مُستخرج المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::operator[]. مُدخل المجموعة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text.regularexpressions/groupcollection/operator[]/
@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::operator[](const Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | [Group](../../group/) الاسم. |
+| name | const String\& | اسم [Group](../../group/). |
 
 ### ReturnValue
 

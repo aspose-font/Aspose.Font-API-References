@@ -2,15 +2,15 @@
 title: "System::EncodingInfoPtr typedef"
 linktitle: "EncodingInfoPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::EncodingInfoPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::Text::EncodingInfo في C++."
+description: "System::EncodingInfoPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::EncodingInfo في C++."
 type: docs
-weight: 11100
+weight: 12300
 url: /ar/cpp/system/encodinginfoptr/
 ---
 ## EncodingInfoPtr typedef
 
 
-اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة [System::Text::EncodingInfo](../../system.text/encodinginfo/).
+اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة [System::Text::EncodingInfo](../../system.text/encodinginfo/) .
 
 ```cpp
 typedef System::SmartPtr<System::Text::EncodingInfo> System::EncodingInfoPtr

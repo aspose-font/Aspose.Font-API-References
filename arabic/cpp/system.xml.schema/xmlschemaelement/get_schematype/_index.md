@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_SchemaType طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::get_SchemaType"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_SchemaType طريقة. تُرجع نوع العنصر. يمكن أن يكون إما نوعًا مركبًا أو نوعًا بسيطًا في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::get_SchemaType. تُرجع نوع العنصر. يمكن أن يكون إما نوعًا مركبًا أو نوعًا بسيطًا في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_schematype/

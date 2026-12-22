@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_Private طريقة"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_Private method"
 linktitle: "set_Private"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_Private طريقة. يضبط القيمة التي تحدد ما إذا كانت رسالة استجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها في ذاكرة مؤقتة مشتركة في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_Private method. يضبط القيمة التي تحدد ما إذا كانت رسالة استجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها في ذاكرة مؤقتة مشتركة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_private/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_Private(bool value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

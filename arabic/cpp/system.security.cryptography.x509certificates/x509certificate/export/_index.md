@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method"
-linktitle: "Export"
+linktitle: "تصدير"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method. يصدر الكائن الحالي إلى مصفوفة بايت باستخدام التنسيق المحدد. غير مُنفَّذ في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method. يصدر الكائن الحالي إلى مصفوفة بايت باستخدام التنسيق المحدد. غير مُطبق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/export/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/expor
 ## X509Certificate::Export(X509ContentType) const method
 
 
-يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام التنسيق المحدد. غير مُنفّذ.
+يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام الصيغة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type) const
@@ -35,7 +35,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 ## X509Certificate::Export(X509ContentType, const SecureStringPtr\&) const method
 
 
-يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام التنسيق المحدد. غير مُنفّذ.
+يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام الصيغة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const SecureStringPtr &password) const
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | content_type | X509ContentType | يحدد كيفية تنسيق بيانات الإخراج. |
-| password | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 ## X509Certificate::Export(X509ContentType, const String\&) const method
 
 
-يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام التنسيق المحدد. غير مُنفّذ.
+يصدّر الكائن الحالي إلى مصفوفة بايت باستخدام الصيغة المحددة. غير مُنفَّذ.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const String &password) const
@@ -72,7 +72,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | content_type | X509ContentType | يحدد كيفية تنسيق بيانات الإخراج. |
-| password | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 
 ### ReturnValue
 

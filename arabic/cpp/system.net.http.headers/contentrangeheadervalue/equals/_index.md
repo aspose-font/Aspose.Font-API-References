@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::ContentRangeHeaderValue::Equals(System::SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة مع الكائن الحالي. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة بالكيان الحالي. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبر الكائنان متساويين وخطأ إذا لم يكن كذلك.
+صحيح إذا اعتُبر الكائنان متساويين وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

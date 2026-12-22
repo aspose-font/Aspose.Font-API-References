@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebClient::DownloadString"
 linktitle: "DownloadString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebClient::DownloadString. يقوم بتنزيل المورد المحدد كسلسلة في C++."
+description: "طريقة System::Net::WebClient::DownloadString. يقوم بتنزيل المورد المحدد كسلسلة نصية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webclient/downloadstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webclient/downloadstring/
 ## WebClient::DownloadString(const SharedPtr\<Uri\>\&) const method
 
 
-يقوم بتنزيل المورد المحدد كسلسلة نصية.
+يقوم بتنزيل المورد المحدد كسلسلة.
 
 ```cpp
 String System::Net::WebClient::DownloadString(const SharedPtr<Uri> &address) const
@@ -19,7 +19,7 @@ String System::Net::WebClient::DownloadString(const SharedPtr<Uri> &address) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | const SharedPtr\<Uri\>\& | URI الخاص بالمورد. |
+| address | const SharedPtr\<Uri\>\& | معرف URI للمورد. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ String System::Net::WebClient::DownloadString(const SharedPtr<Uri> &address) con
 ## WebClient::DownloadString(const String\&) const method
 
 
-يقوم بتنزيل المورد المحدد كسلسلة نصية.
+يقوم بتنزيل المورد المحدد كسلسلة.
 
 ```cpp
 String System::Net::WebClient::DownloadString(const String &address) const
@@ -45,7 +45,7 @@ String System::Net::WebClient::DownloadString(const String &address) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | const String\& | URI الخاص بالمورد. |
+| address | const String\& | معرف URI للمورد. |
 
 ### ReturnValue
 

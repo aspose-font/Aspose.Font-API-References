@@ -4,7 +4,7 @@ linktitle: "DefaultConstructor"
 second_title: "Aspose.Font لـ C++"
 description: "System::TypeInfo::DefaultConstructor typedef. مؤشر دالة لإنشاء النوع في C++."
 type: docs
-weight: 5600
+weight: 6000
 url: /ar/cpp/system/typeinfo/defaultconstructor/
 ---
 ## DefaultConstructor typedef

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::set_ShortTimePattern"
 linktitle: "set_ShortTimePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern طريقة. يضبط نمط الوقت القصير في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_ShortTimePattern. تعيين نمط الوقت القصير في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
 ## DateTimeFormatInfo::set_ShortTimePattern method
 
 
-يضبط نمط الوقت القصير.
+يضبط نمط الوقت المختصر.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة التنسيق. |
+| القيمة | const String\& | سلسلة التنسيق. |
 
 ## انظر أيضًا
 

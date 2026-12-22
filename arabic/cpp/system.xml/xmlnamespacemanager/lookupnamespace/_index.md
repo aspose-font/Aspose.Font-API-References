@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNamespaceManager::LookupNamespace"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNamespaceManager::LookupNamespace method. تُرجع معرف مساحة الاسم (URI) للبادئة المحددة في C++."
+description: "طريقة System::Xml::XmlNamespaceManager::LookupNamespace. تُرجع معرف URI لمساحة الاسم للبادئة المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlnamespacemanager/lookupnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/lookupnamespace/
 ## XmlNamespaceManager::LookupNamespace method
 
 
-يعيد URI مساحة الاسم للبادئة المحددة.
+يعيد عنوان URI لمساحة الاسم للبادئة المحددة.
 
 ```cpp
 String System::Xml::XmlNamespaceManager::LookupNamespace(const String &prefix) override
@@ -19,11 +19,11 @@ String System::Xml::XmlNamespaceManager::LookupNamespace(const String &prefix) o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| prefix | const String\& | البادئة التي تريد حل معرف مساحة الاسم لها. لمطابقة مساحة الاسم الافتراضية، مرّر [String::Empty](../../../system/string/empty/). |
+| prefix | const String\& | البادئة التي تريد حل معرف URI لمساحة اسمها. لمطابقة مساحة الاسم الافتراضية، مرّر [String::Empty](../../../system/string/empty/). |
 
 ### ReturnValue
 
-معرف مساحة الاسم للـ **prefix** أو **nullptr** إذا لم تكن هناك مساحة اسم مُعينة. السلسلة المرتجعة مُذرة. لمزيد من المعلومات حول السلاسل المُذرة، راجع فئة [XmlNameTable](../../xmlnametable/) class.
+معرف URI لمساحة الاسم لـ **prefix** أو **nullptr** إذا لم توجد مساحة اسم مُربطة. السلسلة المُرجعة مُذرة. لمزيد من المعلومات حول السلاسل المُذرة، راجع فئة [XmlNameTable](../../xmlnametable/).
 
 ## انظر أيضًا
 

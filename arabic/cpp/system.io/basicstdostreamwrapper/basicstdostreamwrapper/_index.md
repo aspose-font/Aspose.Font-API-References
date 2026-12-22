@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper منشئ"
+title: "منشئ System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper"
 linktitle: "BasicSTDOStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper منشئ. منشئ نسخة. محذوف في C++."
+description: "منشئ System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper. منشئ نسخة. محذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
@@ -19,13 +19,12 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const Ba
 ## انظر أيضًا
 
 * Class [BasicSTDOStreamWrapper](../)
-* Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDOStreamWrapper::BasicSTDOStreamWrapper(std::basic_ostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
 
 
-ينشئ مثيلاً جديداً من [BasicSTDOStreamWrapper](../).
+ينشئ نسخة جديدة من [BasicSTDOStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(std::basic_ostream<char_type, traits_type> &str, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary)
@@ -34,7 +33,7 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(std::bas
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | std::basic_ostream\<char_type, traits_type\>\& | المرجع إلى التدفق |
+| str | std::basic_ostream\<char_type, traits_type\>\& | المرجع إلى الدفق |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
 
 ## انظر أيضًا

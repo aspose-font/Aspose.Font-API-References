@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddPolygon"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon طريقة"
 linktitle: "AddPolygon"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddPolygon. تُضيف المضلع المحدد إلى المسار الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddPolygon طريقة. تُضيف المضلع المحدد إلى المسار الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addpolygon/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<Point> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على نقاط تحدد المضلع المراد إضافته |
+| points | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على نقاط تُحدِّد المضلع المراد إضافته |
 
 ## انظر أيضًا
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<PointF>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<PointF\>\& | مصفوفة تحتوي على نقاط تحدد المضلع المراد إضافته |
+| points | const ArrayPtr\\<PointF\\>\\& | مصفوفة تحتوي على نقاط تُحدِّد المضلع المراد إضافته |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::IfRange الحقل"
+title: "System::Net::HttpKnownHeaderNames::IfRange حقل"
 linktitle: "IfRange"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::IfRange الحقل. اسم الرأس ''If-Range'' في C++."
+description: "System::Net::HttpKnownHeaderNames::IfRange حقل. اسم الترويسة ''If-Range'' في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.net/httpknownheadernames/ifrange/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/ifrange/
 ## IfRange field
 
 
-اسم الرأس 'If-Range'.
+اسم رأس 'If-Range'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfRange

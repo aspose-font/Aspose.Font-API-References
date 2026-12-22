@@ -1,10 +1,10 @@
 ---
-title: "System::Diagnostics::ProcessWindowStyle تعداد"
+title: "System::Diagnostics::ProcessWindowStyle enum"
 linktitle: "ProcessWindowStyle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::ProcessWindowStyle تعداد. نمط نافذة العملية في C++."
+description: "System::Diagnostics::ProcessWindowStyle enum. نمط نافذة العملية في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum
@@ -20,10 +20,10 @@ enum class ProcessWindowStyle
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Normal | 0 | نافذة عادية. |
+| عادي | 0 | نافذة عادية. |
 | مخفي | 1 | نافذة مخفية. |
 | مصغرة | 2 | نافذة مصغرة. |
-| مكبرة | 3 | نافذة مكبرة. |
+| موسعة | 3 | نافذة موسعة. |
 
 ## انظر أيضًا
 

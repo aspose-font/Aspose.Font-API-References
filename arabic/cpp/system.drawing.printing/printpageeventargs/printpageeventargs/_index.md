@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs"
+title: "System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs منشئ"
 linktitle: "PrintPageEventArgs"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs. ينشئ مثيلاً جديداً من فئة PrintPageEventArgs في C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs منشئ. ينشئ نسخة جديدة من فئة PrintPageEventArgs في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.printing/printpageeventargs/printpageeventargs/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/printpageeventargs/printpageeventargs/
 ## PrintPageEventArgs::PrintPageEventArgs constructor
 
 
-ينشئ مثيلاً جديداً من الفئة [PrintPageEventArgs](../).
+ينشئ نسخة جديدة من الفئة [PrintPageEventArgs](../).
 
 ```cpp
 System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs(const SharedPtr<Graphics> &, const SharedPtr<Rectangle> &, const SharedPtr<Rectangle> &, const SharedPtr<PageSettings> &)

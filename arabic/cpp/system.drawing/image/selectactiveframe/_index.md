@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::SelectActiveFrame طريقة"
 linktitle: "SelectActiveFrame"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Image::SelectActiveFrame طريقة. يحدد الإطار المحدد في C++."
+description: "System::Drawing::Image::SelectActiveFrame طريقة. تُحدد الإطار المحدد في C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /ar/cpp/system.drawing/image/selectactiveframe/
 ---
 ## Image::SelectActiveFrame method
@@ -20,7 +20,7 @@ int System::Drawing::Image::SelectActiveFrame(const Imaging::FrameDimensionPtr &
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | البُعد | const Imaging::FrameDimensionPtr\& | البُعد للإطار الذي سيتم تحديده |
-| frameIndex | int | فهرس الإطار الذي سيتم تحديده يُعيد دائمًا 0 |
+| frameIndex | int | فهرس الإطار لتحديده يُعيد دائمًا 0 |
 
 ## انظر أيضًا
 

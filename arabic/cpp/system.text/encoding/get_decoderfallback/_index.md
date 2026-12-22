@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_DecoderFallback"
+title: "System::Text::Encoding::get_DecoderFallback طريقة"
 linktitle: "get_DecoderFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_DecoderFallback. يحصل على بديل فك الترميز في C++."
+description: "System::Text::Encoding::get_DecoderFallback طريقة. يحصل على decoder fallback في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text/encoding/get_decoderfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/get_decoderfallback/
 ## Encoding::get_DecoderFallback method
 
 
-يحصل على إرجاع احتياطي للمُفكك.
+يحصل على بديل فك الترميز.
 
 ```cpp
 DecoderFallbackPtr System::Text::Encoding::get_DecoderFallback() const

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::CookieContainer::DefaultCookieLengthLimit"
+title: "System::Net::CookieContainer::DefaultCookieLengthLimit الحقل"
 linktitle: "DefaultCookieLengthLimit"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::CookieContainer::DefaultCookieLengthLimit. الحد الأقصى لحجم ملف تعريف الارتباط في C++."
+description: "System::Net::CookieContainer::DefaultCookieLengthLimit الحقل. الحد الأقصى لحجم ملف تعريف الارتباط في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net/cookiecontainer/defaultcookielengthlimit/

@@ -2,7 +2,7 @@
 title: "طريقة System::Uri::HexEscape"
 linktitle: "HexEscape"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::HexEscape. تُرجع ما يعادل الحرف المحدد في نظام سداسي عشري في C++."
+description: "طريقة System::Uri::HexEscape. تُرجع ما يعادل الحرف المحدد بصيغة سداسية عشرية في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system/uri/hexescape/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/hexescape/
 ## Uri::HexEscape method
 
 
-يعيد ما يعادل الحرف المحدد بالنظام السداسي عشري.
+يرجع ما يعادل سداسي عشري للحرف المحدد.
 
 ```cpp
 static String System::Uri::HexEscape(char16_t character)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr"
+title: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr طريقة"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr. اضبط الوسيط القالب رقم n كإشارة ضعيفة (بدلاً من مشتركة). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
+description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr طريقة. يضبط الوسيط القالب n''th إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
 ## PathSegmentCollection::SetTemplateWeakPtr method
 
 
-عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
+تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف.
 
 ```cpp
 void Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr(uint32_t argument) override

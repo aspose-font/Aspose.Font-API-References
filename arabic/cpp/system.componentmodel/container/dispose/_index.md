@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::Container::Dispose"
+title: "System::ComponentModel::Container::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::Container::Dispose. معلومات RTTI في C++."
+description: "System::ComponentModel::Container::Dispose طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/container/dispose/
@@ -19,7 +19,7 @@ void System::ComponentModel::Container::Dispose()
 ## ملاحظات
 
 
-دعم نمط القابل للتصرف؛ لا يفعل شيئًا.
+دعم نمط القابل للتصرف؛ لا يفعل شيئاً.
 ## انظر أيضًا
 
 * Class [Container](../)
@@ -28,7 +28,7 @@ void System::ComponentModel::Container::Dispose()
 ## Container::Dispose(bool) method
 
 
-دعم نمط القابل للتصرف؛ لا يفعل شيئًا.
+دعم نمط القابل للتصرف؛ لا يفعل شيئاً.
 
 ```cpp
 void System::ComponentModel::Container::Dispose(bool disposing)
@@ -37,7 +37,7 @@ void System::ComponentModel::Container::Dispose(bool disposing)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| disposing | bool | يشير إلى ما إذا كانت طريقة [Dispose()](./) قد تم استدعاؤها من طريقة [Dispose()](./) بدلاً من المُنهي؛ يتم تجاهلها. |
+| disposing | bool | يشير إلى ما إذا كانت طريقة [Dispose()](./) تُستدعى من طريقة [Dispose()](./) بدلاً من المُنهي؛ تم التجاهل. |
 
 ## انظر أيضًا
 

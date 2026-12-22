@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::XmlNamespaceManager constructor"
+title: "منشئ System::Xml::XmlNamespaceManager::XmlNamespaceManager"
 linktitle: "XmlNamespaceManager"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNamespaceManager::XmlNamespaceManager constructor. يهيئ مثيلاً جديداً من فئة XmlNamespaceManager مع XmlNameTable المحدد في C++."
+description: "منشئ System::Xml::XmlNamespaceManager::XmlNamespaceManager. يهيئ نسخة جديدة من فئة XmlNamespaceManager باستخدام XmlNameTable المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlnamespacemanager/xmlnamespacemanager/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/xmlnamespacemanager/
 ## XmlNamespaceManager::XmlNamespaceManager constructor
 
 
-يهيئ مثيلاً جديداً من فئة [XmlNamespaceManager](../) مع [XmlNameTable](../../xmlnametable/) المحدد.
+يهيئ نسخة جديدة من فئة [XmlNamespaceManager](../) باستخدام [XmlNameTable](../../xmlnametable/) المحدد.
 
 ```cpp
 System::Xml::XmlNamespaceManager::XmlNamespaceManager(const SharedPtr<XmlNameTable> &nameTable)
@@ -19,7 +19,7 @@ System::Xml::XmlNamespaceManager::XmlNamespaceManager(const SharedPtr<XmlNameTab
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nameTable | const SharedPtr\<XmlNameTable\>\& | الـ[XmlNameTable](../../xmlnametable/) للاستخدام. |
+| nameTable | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) للاستخدام. |
 
 ## انظر أيضًا
 

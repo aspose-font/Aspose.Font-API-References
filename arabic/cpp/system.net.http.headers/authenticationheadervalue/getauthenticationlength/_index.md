@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/authenticationheadervalue/getauthentication
 ## AuthenticationHeaderValue::GetAuthenticationLength method
 
 
-يقوم بتحليل السلسلة المحددة ويعيد الفهرس الأخير لتمثيل السلسلة.
+يقوم بتحليل السلسلة المحددة ويعيد الفهرس الأخير للتمثيل النصي.
 
 ```cpp
 static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -19,19 +19,18 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | السلسلة التي يجب تحليلها. |
+| الإدخال | سلسلة | السلسلة التي يجب تحليلها. |
 | startIndex | int32_t | موضع بدء للتحليل. |
 | parsedValue | System::SharedPtr\<Object\>\& | معامل الإخراج حيث سيتم تعيين القيمة التي تم تحليلها. |
 
 ### ReturnValue
 
-طول الجزء الفرعي المُحلَّل، وإلا 0.
+طول الجزء الفرعي الذي تم تحليله، وإلا 0.
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

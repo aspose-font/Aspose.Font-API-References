@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::MatchCollection::IsReadOnly method"
+title: "طريقة System::Text::RegularExpressions::MatchCollection::IsReadOnly"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::MatchCollection::IsReadOnly method. يعلّم المجموعة على أنها للقراءة فقط في C++."
+description: "طريقة System::Text::RegularExpressions::MatchCollection::IsReadOnly. تُعلِم المجموعة بأنها غير قابلة للتعديل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/matchcollection/isreadonly/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/matchcollection/isreadonly/
 ## MatchCollection::IsReadOnly method
 
 
-يُعلِّم المجموعة كقراءة فقط.
+يعلّم المجموعة كقراءة فقط.
 
 ```cpp
 bool System::Text::RegularExpressions::MatchCollection::IsReadOnly() const
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::MatchCollection::IsReadOnly() const
 
 ### ReturnValue
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/endpoint/getimpl/
 ## EndPoint::GetImpl method
 
 
-يرجع مؤشرًا إلى التنفيذ.
+يعيد مؤشرًا إلى التنفيذ.
 
 ```cpp
 virtual ImplPtr System::Net::EndPoint::GetImpl() const =0

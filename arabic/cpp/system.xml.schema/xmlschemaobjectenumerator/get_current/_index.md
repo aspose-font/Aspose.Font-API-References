@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current طريقة"
+title: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current method"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current طريقة. تُرجع XmlSchemaObject الحالي في المجموعة في C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current method. يُرجِع XmlSchemaObject الحالي في المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaobjectenumerator/get_current/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjectenumerator/get_current/
 ## XmlSchemaObjectEnumerator::get_Current method
 
 
-تُرجع [XmlSchemaObject](../../xmlschemaobject/) الحالي في المجموعة.
+يُرجِع [XmlSchemaObject](../../xmlschemaobject/) الحالي في المجموعة.
 
 ```cpp
 const SharedPtr<XmlSchemaObject> & System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current() const override
@@ -19,7 +19,7 @@ const SharedPtr<XmlSchemaObject> & System::Xml::Schema::XmlSchemaObjectEnumerato
 
 ### ReturnValue
 
-الـ[XmlSchemaObject](../../xmlschemaobject/) الحالي.
+[XmlSchemaObject](../../xmlschemaobject/) الحالي.
 
 ## انظر أيضًا
 

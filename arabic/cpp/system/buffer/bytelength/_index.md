@@ -1,5 +1,5 @@
 ---
-title: "System::Buffer::ByteLength طريقة"
+title: "System::Buffer::ByteLength method"
 linktitle: "ByteLength"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Buffer::ByteLength. تحدد عدد البايتات التي يشغلها جميع عناصر المصفوفة المحددة في C++."
@@ -52,11 +52,11 @@ template<class T> static int System::Buffer::ByteLength(const System::Details::A
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const System::Details::ArrayView\<T\>\& | عرض مصفوفة |
+| مصفوفة | const System::Details::ArrayView\<T\>\& | عرض المصفوفة |
 
 ### ReturnValue
 
-عدد البايتات التي يشغلها جميع عناصر عرض المصفوفة المحددة
+عدد البايتات التي يشغلها جميع عناصر عرض المصفوفة المحدد
 
 ## انظر أيضًا
 

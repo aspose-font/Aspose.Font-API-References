@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionaryPtr::operator[] طريقة"
+title: "طريقة System::Collections::Generic::SortedDictionaryPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionaryPtr::operator[] طريقة. دالة وصول في C++."
+description: "طريقة System::Collections::Generic::SortedDictionaryPtr::operator[] . دالة وصول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/sorteddictionaryptr/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionaryptr/operator[]/
 ## SortedDictionaryPtr::operator[] method
 
 
-دالة وصول.
+دالة الوصول.
 
 ```cpp
 V & System::Collections::Generic::SortedDictionaryPtr<T, V>::operator[](const T &key) const
@@ -19,11 +19,11 @@ V & System::Collections::Generic::SortedDictionaryPtr<T, V>::operator[](const T 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const T\& | المفتاح للوصول إلى العنصر عند. |
+| key | const T\& | المفتاح للوصول إلى العنصر في |
 
 ### ReturnValue
 
-مرجع إلى العنصر عند المفتاح المحدد.
+مرجع إلى العنصر بالمفتاح المحدد.
 
 ## انظر أيضًا
 

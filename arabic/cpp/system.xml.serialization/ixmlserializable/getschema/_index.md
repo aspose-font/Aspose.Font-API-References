@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::IXmlSerializable::GetSchema طريقة"
+title: "طريقة System::Xml::Serialization::IXmlSerializable::GetSchema"
 linktitle: "GetSchema"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::IXmlSerializable::GetSchema طريقة. كائن XmlSchema يصف تمثيل XML للكائن الذي تُرجعه طريقة WriteXml() وتقبله طريقة ReadXml() في C++."
+description: "طريقة System::Xml::Serialization::IXmlSerializable::GetSchema. كائن XmlSchema يصف تمثيل XML للكائن الذي تُعيده طريقة WriteXml() وتقبله طريقة ReadXml() في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.serialization/ixmlserializable/getschema/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/ixmlserializable/getschema/
 ## IXmlSerializable::GetSchema method
 
 
-كائن XmlSchema يصف تمثيل XML للكائن الذي تُرجعه طريقة [WriteXml()](../writexml/) وتقبله طريقة [ReadXml()](../readxml/).
+كائن XmlSchema يصف تمثيل XML للكائن الذي تُعيده طريقة [WriteXml()](../writexml/) وتقبله طريقة [ReadXml()](../readxml/).
 
 ```cpp
 virtual System::SharedPtr<System::Xml::Schema::XmlSchema> System::Xml::Serialization::IXmlSerializable::GetSchema()=0

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::Process::Start"
-linktitle: "ابدأ"
+title: "System::Diagnostics::Process::Start طريقة"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Process::Start. يبدأ العملية بمعلمات مسبقة التعريف في C++."
+description: "System::Diagnostics::Process::Start طريقة. يبدأ العملية بمعلمات محددة مسبقًا في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.diagnostics/process/start/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/process/start/
 ## Process::Start() method
 
 
-يبدأ العملية بمعلمات مُحددة مسبقًا.
+يبدأ العملية بمعلمات محددة مسبقًا.
 
 ```cpp
 bool System::Diagnostics::Process::Start()
@@ -24,7 +24,7 @@ bool System::Diagnostics::Process::Start()
 ## Process::Start(const SharedPtr\<ProcessStartInfo\>\&) method
 
 
-يبدأ العملية بالمسار المحدد والوسائط.
+يبدأ العملية بمسار ومعاملات محددة.
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::Start(const SharedPtr<ProcessStartInfo> &start_info)
@@ -50,7 +50,7 @@ static SharedPtr<Process> System::Diagnostics::Process::Start(const SharedPtr<Pr
 ## Process::Start(const String\&, const String\&) method
 
 
-يبدأ العملية بالمسار المحدد والوسائط.
+يبدأ العملية بمسار ومعاملات محددة.
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::Start(const String &filename, const String &arguments=String::Empty)

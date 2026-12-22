@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::PropertyInfo::get_MemberType method"
+title: "System::Reflection::PropertyInfo::get_MemberType طريقة"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::PropertyInfo::get_MemberType method. يحصل على قيمة MemberTypes تشير إلى أن هذا العضو خاصية في C++."
+description: "System::Reflection::PropertyInfo::get_MemberType طريقة. يحصل على قيمة MemberTypes تشير إلى أن هذا العضو خاصية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.reflection/propertyinfo/get_membertype/

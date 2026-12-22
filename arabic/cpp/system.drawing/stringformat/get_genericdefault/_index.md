@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_GenericDefault طريقة"
+title: "طريقة System::Drawing::StringFormat::get_GenericDefault"
 linktitle: "get_GenericDefault"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::get_GenericDefault طريقة. تُرجِع كائن StringFormat الذي يمثل تنسيقًا افتراضيًا عام في C++."
+description: "طريقة System::Drawing::StringFormat::get_GenericDefault. تُرجع كائن StringFormat يمثل تنسيقًا افتراضيًا عامًا في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing/stringformat/get_genericdefault/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/get_genericdefault/
 ## StringFormat::get_GenericDefault method
 
 
-تُرجِع كائنًا من [StringFormat](../) يمثل تنسيقًا افتراضيًا عام.
+تُرجع كائنًا من نوع [StringFormat](../) يمثل تنسيقًا افتراضيًا عامًا.
 
 ```cpp
 static SharedPtr<StringFormat> System::Drawing::StringFormat::get_GenericDefault()
@@ -19,7 +19,6 @@ static SharedPtr<StringFormat> System::Drawing::StringFormat::get_GenericDefault
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

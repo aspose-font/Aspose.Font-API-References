@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::set_Oid method"
+title: "System::Security::Cryptography::AsnEncodedData::set_Oid طريقة"
 linktitle: "set_Oid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::AsnEncodedData::set_Oid. تعيين معرف الكائن للبيانات المشفرة في C++."
+description: "System::Security::Cryptography::AsnEncodedData::set_Oid طريقة. يضبط معرف الكائن للبيانات المشفرة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/asnencodeddata/set_oid/

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::IPHostEntry::IPHostEntry"
+title: "System::Net::IPHostEntry::IPHostEntry مُنشئ"
 linktitle: "IPHostEntry"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::IPHostEntry::IPHostEntry. يُنشئ مثيلًا جديدًا في C++."
+description: "System::Net::IPHostEntry::IPHostEntry مُنشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/iphostentry/iphostentry/

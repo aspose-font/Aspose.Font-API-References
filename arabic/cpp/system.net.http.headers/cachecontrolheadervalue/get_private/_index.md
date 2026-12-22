@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_Private"
 linktitle: "get_Private"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Private method. يحصل على القيمة التي تحدد ما إذا كانت رسالة الاستجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها في ذاكرة تخزين مؤقت مشتركة في C++."
+description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_Private. يحصل على القيمة التي تحدد ما إذا كانت رسالة استجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها في ذاكرة مؤقتة مشتركة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_private/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_Private()
 
 ### ReturnValue
 
-القيمة التي تحدد ما إذا كانت رسالة الاستجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها في ذاكرة تخزين مؤقت مشتركة.
+القيمة التي تحدد ما إذا كانت رسالة استجابة HTTP أو جزء منها موجهة لمستخدم واحد ولا يجب تخزينها مؤقتًا في ذاكرة تخزين مشتركة.
 
 ## انظر أيضًا
 

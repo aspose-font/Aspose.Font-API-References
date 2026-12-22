@@ -29,6 +29,5 @@ static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
 ## انظر أيضًا
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::GetGlyphBBox"
+title: "Aspose::Font::IFontMetrics::GetGlyphBBox method"
 linktitle: "GetGlyphBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::GetGlyphBBox. تُرجع صندوق حدود الحرف في C++."
+description: "Aspose::Font::IFontMetrics::GetGlyphBBox method. يُرجِع صندوق حدود الحرف (BBox) في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font/ifontmetrics/getglyphbbox/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font/ifontmetrics/getglyphbbox/
 ## IFontMetrics::GetGlyphBBox method
 
 
-يعيد صندوق حدود الحرف (glyph BBox).
+يعيد صندوق حد الحرف.
 
 ```cpp
-virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف glyph |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الشكل |
 
 ### ReturnValue
 

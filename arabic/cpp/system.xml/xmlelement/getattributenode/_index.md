@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::GetAttributeNode طريقة"
 linktitle: "GetAttributeNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlElement::GetAttributeNode طريقة. تُرجع XmlAttribute بالاسم المحلي المحدد ومسار مساحة الاسم في C++."
+description: "System::Xml::XmlElement::GetAttributeNode طريقة. يرجع XmlAttribute بالاسم المحلي المحدد ومسار مساحة الاسم في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlelement/getattributenode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/getattributenode/
 ## XmlElement::GetAttributeNode(String, String) method
 
 
-تُرجع [XmlAttribute](../../xmlattribute/) بالاسم المحلي المحدد ومسار مساحة الاسم.
+يرجع [XmlAttribute](../../xmlattribute/) بالاسم المحلي المحدد ومسار مساحة الاسم.
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 ## XmlElement::GetAttributeNode(String) method
 
 
-تُرجع [XmlAttribute](../../xmlattribute/) بالاسم المحدد.
+يرجع [XmlAttribute](../../xmlattribute/) بالاسم المحدد.
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String name)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية المراد استرجاعها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعقدة المطابقة. |
+| name | سلسلة | اسم الصفة المراد استرجاعها. هذا اسم مؤهل. يتم مطابقته مع قيمة **get_Name** للعنصر المطابق. |
 
 ### ReturnValue
 

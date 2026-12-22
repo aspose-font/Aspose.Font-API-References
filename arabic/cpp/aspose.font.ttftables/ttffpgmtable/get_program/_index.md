@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfFpgmTable::get_Program"
+title: "Aspose::Font::TtfTables::TtfFpgmTable::get_Program طريقة"
 linktitle: "get_Program"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfFpgmTable::get_Program. يحصل على برنامج fpgm في C++."
+description: "Aspose::Font::TtfTables::TtfFpgmTable::get_Program طريقة. يحصل على برنامج fpgm في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttffpgmtable/get_program/

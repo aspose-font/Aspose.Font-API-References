@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Net::IWebProxy\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<Net::IWebProxy\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

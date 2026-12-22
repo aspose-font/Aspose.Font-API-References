@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::operator==. تُعيد دائمًا false في C++."
+description: "طريقة System::Drawing::RectangleF::operator==. دائمًا تُعيد false في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing/rectanglef/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/operator==/
 ## RectangleF::operator== method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Drawing::RectangleF::operator==(std::nullptr_t) const

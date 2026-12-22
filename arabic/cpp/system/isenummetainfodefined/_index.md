@@ -1,10 +1,10 @@
 ---
-title: "System::IsEnumMetaInfoDefined طريقة"
-linktitle: "هل تم تعريف معلومات التعداد"
+title: "طريقة System::IsEnumMetaInfoDefined"
+linktitle: "هل تم تعريف معلومات ميتا للعددية"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة IsEnumMetaInfoDefined للفئة في C++."
 type: docs
-weight: 22500
+weight: 24200
 url: /ar/cpp/system/isenummetainfodefined/
 ---
 ## System::IsEnumMetaInfoDefined(T) method

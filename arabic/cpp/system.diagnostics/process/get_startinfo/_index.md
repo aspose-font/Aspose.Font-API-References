@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_StartInfo طريقة"
+title: "طريقة System::Diagnostics::Process::get_StartInfo"
 linktitle: "get_StartInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::Process::get_StartInfo طريقة. يحصل على معلومات بدء العملية في C++."
+description: "طريقة System::Diagnostics::Process::get_StartInfo. يحصل على معلومات بدء العملية في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.diagnostics/process/get_startinfo/

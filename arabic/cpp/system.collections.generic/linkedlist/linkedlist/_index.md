@@ -2,7 +2,7 @@
 title: "منشئ System::Collections::Generic::LinkedList::LinkedList"
 linktitle: "LinkedList"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::LinkedList::LinkedList. يُنشئ LinkedList فارغًا في C++."
+description: "منشئ System::Collections::Generic::LinkedList::LinkedList. ينشئ قائمة مرتبطة فارغة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/linkedlist/linkedlist/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/linkedlist/
 ## LinkedList::LinkedList() constructor
 
 
-يُنشئ LinkedList فارغًا [LinkedList](../).
+ينشئ [LinkedList](../) فارغ.
 
 ```cpp
 System::Collections::Generic::LinkedList<T>::LinkedList()
@@ -33,7 +33,7 @@ System::Collections::Generic::LinkedList<T>::LinkedList(const SharedPtr<IEnumera
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | const SharedPtr\<IEnumerable\<T\>\>\& | المجموعة التي تُنسخ البيانات منها. |
+| collection | const SharedPtr\<IEnumerable\<T\>\>\& | المجموعة التي يُنسخ منها البيانات. |
 
 ## انظر أيضًا
 

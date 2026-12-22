@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString method"
 linktitle: "GetSerialNumberString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString طريقة. يحصل على الرقم التسلسلي من الشهادة كسلسلة سداسية عشرية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString method. يحصل على رقم التسلسل من الشهادة كسلسلة سداسية عشرية في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getserialnumberstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getse
 ## X509Certificate::GetSerialNumberString method
 
 
-يحصل على الرقم التسلسلي من الشهادة كسلسلة سداسية عشرية.
+يسترجع الرقم التسلسلي من الشهادة كسلسلة ست عشرية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString() const
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 ### ReturnValue
 
-الرقم التسلسلي للشهادة هو سلسلة سداسية عشرية.
+رقم تسلسل الشهادة سلسلة سداسية عشرية.
 
 ## انظر أيضًا
 

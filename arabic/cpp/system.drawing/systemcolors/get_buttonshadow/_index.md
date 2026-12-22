@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::SystemColors::get_ButtonShadow"
 linktitle: "get_ButtonShadow"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemColors::get_ButtonShadow. تُرجِع كائن Color يمثل لون ظل عنصر ثلاثي الأبعاد في C++."
+description: "طريقة System::Drawing::SystemColors::get_ButtonShadow. تُرجع كائن Color يمثل لون ظل عنصر ثلاثي الأبعاد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/systemcolors/get_buttonshadow/

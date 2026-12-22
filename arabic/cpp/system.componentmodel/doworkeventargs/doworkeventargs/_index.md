@@ -19,7 +19,7 @@ System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs(const SharedPtr<System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| وسيط | const SharedPtr\<System::Object\>\& | مُهيئ خاصية Argument. |
+| وسيط | const SharedPtr\<System::Object\>\& | مبادئ تهيئة خاصية Argument. |
 ## ملاحظات
 
 

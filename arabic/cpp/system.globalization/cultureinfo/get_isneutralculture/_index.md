@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::get_IsNeutralCulture"
+title: "System::Globalization::CultureInfo::get_IsNeutralCulture طريقة"
 linktitle: "get_IsNeutralCulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_IsNeutralCulture. يتحقق مما إذا كانت الثقافة محايدة في C++."
+description: "System::Globalization::CultureInfo::get_IsNeutralCulture طريقة. يتحقق مما إذا كانت الثقافة محايدة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.globalization/cultureinfo/get_isneutralculture/
@@ -19,7 +19,7 @@ virtual bool System::Globalization::CultureInfo::get_IsNeutralCulture() const
 
 ### ReturnValue
 
-خطأ إذا كانت الثقافة مرتبطة بلغة ولكن ليس ببلد أو إقليم، وإلا خطأ.
+خطأ إذا كانت الثقافة مرتبطة بلغة ولكن ليس ببلد أو إقليم، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

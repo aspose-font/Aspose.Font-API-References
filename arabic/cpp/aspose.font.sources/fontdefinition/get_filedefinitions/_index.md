@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_FileDefinitions طريقة"
+title: "طريقة Aspose::Font::Sources::FontDefinition::get_FileDefinitions"
 linktitle: "get_FileDefinitions"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FileDefinitions طريقة. يحصل على مجموعة تعريفات الملفات في C++."
+description: "طريقة Aspose::Font::Sources::FontDefinition::get_FileDefinitions. يحصل على مجموعة تعريفات الملفات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.sources/fontdefinition/get_filedefinitions/

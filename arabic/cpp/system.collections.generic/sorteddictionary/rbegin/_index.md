@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/rbegin/
 ## SortedDictionary::rbegin() const method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة المؤهلة كـ const (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rbegin() const noexcept
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 ## SortedDictionary::rbegin() method
 
 
-يحصل على مكرر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rbegin() noexcept

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::set_PixelOffsetMode طريقة"
+title: "طريقة System::Drawing::Graphics::set_PixelOffsetMode"
 linktitle: "set_PixelOffsetMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::set_PixelOffsetMode طريقة. تُعيّن قيمة تحدد كيفية إزاحة البكسلات أثناء العرض على السطح الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Graphics::set_PixelOffsetMode method. تعيين قيمة تحدد كيفية إزاحة البكسلات أثناء العرض على السطح الممثل بالكائن الحالي في C++."
 type: docs
 weight: 8000
 url: /ar/cpp/system.drawing/graphics/set_pixeloffsetmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/set_pixeloffsetmode/
 ## Graphics::set_PixelOffsetMode method
 
 
-يضبط قيمة تحدد كيفية إزاحة البكسلات أثناء التصيير على السطح الممثَّل بواسطة الكائن الحالي.
+يضبط قيمة تحدد كيفية إزاحة البكسلات أثناء التصيير على السطح الممثّل بالكائن الحالي.
 
 ```cpp
 void System::Drawing::Graphics::set_PixelOffsetMode(Drawing2D::PixelOffsetMode mode)

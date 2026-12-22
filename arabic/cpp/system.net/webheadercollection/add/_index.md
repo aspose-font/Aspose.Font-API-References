@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::WebHeaderCollection::Add"
-linktitle: "Add"
+title: "System::Net::WebHeaderCollection::Add طريقة"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebHeaderCollection::Add. تُضيف الزوج المحدد من الرأس وقيمة الرأس إلى المجموعة في C++."
+description: "System::Net::WebHeaderCollection::Add طريقة. يضيف الزوج المحدد من الرأس وقيمة الرأس إلى المجموعة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webheadercollection/add/
@@ -19,8 +19,8 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpRequestHeader | الرأس. |
-| قيمة | String | قيمة الرأس. |
+| الرأس | HttpRequestHeader | الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 
@@ -41,8 +41,8 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpResponseHeader | الرأس. |
-| قيمة | String | قيمة الرأس. |
+| الرأس | HttpResponseHeader | الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::Add(String header, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس. |
+| الرأس | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 

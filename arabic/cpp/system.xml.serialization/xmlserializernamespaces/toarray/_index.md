@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::ToArray"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray طريقة"
 linktitle: "ToArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::ToArray. تُرجع مصفوفة أزواج البادئة والمساحة الاسمية في كائن Serialization::XmlSerializerNamespaces في C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray طريقة. تُرجع مصفوفة أزواج البادئة والمساحة الاسمية في كائن Serialization::XmlSerializerNamespaces في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/toarray/

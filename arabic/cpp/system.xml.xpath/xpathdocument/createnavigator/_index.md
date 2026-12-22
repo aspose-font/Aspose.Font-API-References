@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathDocument::CreateNavigator method"
+title: "System::Xml::XPath::XPathDocument::CreateNavigator طريقة"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathDocument::CreateNavigator method. يُنشئ كائن XPathNavigator للقراءة فقط للتنقل عبر العقد في هذا XPathDocument في C++."
+description: "System::Xml::XPath::XPathDocument::CreateNavigator طريقة. يهيئ كائن XPathNavigator للقراءة فقط للتنقل عبر العقد في هذا XPathDocument في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xpath/xpathdocument/createnavigator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathdocument/createnavigator/
 ## XPathDocument::CreateNavigator method
 
 
-يُنشئ كائنًا للقراءة فقط من نوع [XPathNavigator](../../xpathnavigator/) للتنقل عبر العقد في هذا [XPathDocument](../).
+يهيئ كائن [XPathNavigator](../../xpathnavigator/) للقراءة فقط للتنقل عبر العقد في هذا [XPathDocument](../).
 
 ```cpp
 SharedPtr<XPathNavigator> System::Xml::XPath::XPathDocument::CreateNavigator() override

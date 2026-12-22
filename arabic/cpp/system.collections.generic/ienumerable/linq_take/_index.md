@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Take طريقة"
 linktitle: "LINQ_Take"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Take طريقة. تُرجع عددًا محددًا من العناصر المتتالية من بداية التسلسل في C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Take طريقة. تُرجع عددًا محددًا من العناصر المتتالية من بداية تسلسل في C++."
 type: docs
-weight: 2800
+weight: 3500
 url: /ar/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int32_t | عدد العناصر المراد إرجاعها. |
+| عدد | int32_t | عدد العناصر المراد إرجاعها. |
 
 ### ReturnValue
 
-مجموعة [System.Collections.Generic.IEnumerable](../) التي تحتوي على العدد المحدد من العناصر من بداية تسلسل الإدخال.
+مجموعة [System.Collections.Generic.IEnumerable](../) تحتوي على العدد المحدد من العناصر من بداية تسلسل الإدخال.
 
 ## انظر أيضًا
 

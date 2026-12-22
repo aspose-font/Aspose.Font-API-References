@@ -2,7 +2,7 @@
 title: "طريقة System::Web::Services::Protocols::SoapMessage::SetStream"
 linktitle: "SetStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::SetStream. تعيين الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::SetStream. يحدد الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.web.services.protocols/soapmessage/setstream/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetStream(System::SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | System::SharedPtr\<System::IO::Stream\> | الدفق الذي يجب تعيينه. |
+| دفق | System::SharedPtr\<System::IO::Stream\> | الدفق الذي يجب تحديده. |
 
 ## انظر أيضًا
 

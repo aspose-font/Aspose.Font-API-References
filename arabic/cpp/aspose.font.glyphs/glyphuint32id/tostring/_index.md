@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::ToString"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::ToString. يحصل على أو يعيّن تمثيل السلسلة للقيمة الصحيحة في C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::ToString طريقة. يحصل أو يعيّن تمثيل النص للقيمة العددية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.glyphs/glyphuint32id/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphuint32id/tostring/
 ## GlyphUInt32Id::ToString method
 
 
-يحصل أو يعيّن تمثيل السلسلة للقيمة الرقمية.
+يحصل أو يضبط التمثيل النصي للقيمة الصحيحة.
 
 ```cpp
 System::String Aspose::Font::Glyphs::GlyphUInt32Id::ToString() const override
@@ -19,7 +19,7 @@ System::String Aspose::Font::Glyphs::GlyphUInt32Id::ToString() const override
 
 ### ReturnValue
 
-معرف glyph
+معرف الشكل
 
 ## انظر أيضًا
 

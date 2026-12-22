@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint طريقة"
+title: "طريقة System::Drawing::Drawing2D::GraphicsPath::GetLastPoint"
 linktitle: "GetLastPoint"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GetLastPoint طريقة. تُرجع كائن PointF يُمثِّل النقطة الأخيرة في المسار في C++."
+description: "طريقة System::Drawing::Drawing2D::GraphicsPath::GetLastPoint. تُرجع كائن PointF يمثل النقطة الأخيرة في المسار في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/getlastpoint/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/getlastpoint/
 ## GraphicsPath::GetLastPoint method
 
 
-تُرجع كائن [PointF](../../../system.drawing/pointf/) يُمثِّل النقطة الأخيرة في المسار.
+تُرجع كائنًا [PointF](../../../system.drawing/pointf/) يمثل النقطة الأخيرة في المسار.
 
 ```cpp
 PointF System::Drawing::Drawing2D::GraphicsPath::GetLastPoint() const

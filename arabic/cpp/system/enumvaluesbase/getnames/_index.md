@@ -2,7 +2,7 @@
 title: "طريقة System::EnumValuesBase::GetNames"
 linktitle: "GetNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValuesBase::GetNames. تسترجع مصفوفة من أسماء الثوابت في تعداد محدد في C++."
+description: "طريقة System::EnumValuesBase::GetNames. تسترجع مصفوفةً بأسماء الثوابت في تعداد محدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/enumvaluesbase/getnames/
@@ -23,7 +23,7 @@ static ArrayPtr<String> System::EnumValuesBase::GetNames(const TypeInfo &type)
 
 ### ReturnValue
 
-مصفوفة سلاسل نصية لأسماء الثوابت في enumType.
+مصفوفة سلاسل نصية بأسماء الثوابت في enumType.
 
 ## انظر أيضًا
 

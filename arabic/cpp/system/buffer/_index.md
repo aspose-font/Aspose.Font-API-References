@@ -1,16 +1,16 @@
 ---
 title: "فئة System::Buffer"
-linktitle: "Buffer"
+linktitle: "المخزن"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Buffer. تحتوي على طرق تُعامل مصفوفات البايت الخام. هذا نوع ثابت لا يحتوي على خدمات مثيلات. لا يجب عليك أبدًا إنشاء مثيلات منها بأي وسيلة في C++."
+description: "فئة System::Buffer. تحتوي على طرق تُعالج مصفوفات البايت الخام. هذا نوع ثابت لا يقدم خدمات مثيل. يجب ألا تقوم بإنشاء أي مثيلات له بأي وسيلة في C++."
 type: docs
-weight: 1000
+weight: 1200
 url: /ar/cpp/system/buffer/
 ---
 ## Buffer class
 
 
-يحتوي على طرق تُعالج مصفوفات البايت الخام. هذا نوع ثابت لا يقدم خدمات مثيلات. يجب ألا تنشئ أي مثيلات له بأي وسيلة.
+يحتوي على طرق تتعامل مع مصفوفات البايت الخام. هذا نوع ثابت لا يقدم خدمات مثيلات. يجب ألا تنشئ مثيلات له بأي وسيلة.
 
 ```cpp
 class Buffer
@@ -20,8 +20,9 @@ class Buffer
 
 | طريقة | الوصف |
 | --- | --- |
-| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | ينسخ عددًا محددًا من البايتات من مخزن المصدر إلى مخزن الوجهة. |
+| static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | ينسخ عددًا محددًا من البايتات من المخزن المؤقت المصدر إلى المخزن المؤقت الوجهة. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | يفسر مصفوفتين محددتين ذات نوع كمصوفات بايت خام وينسخ البيانات من إحداهما إلى الأخرى. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) | يفسر مصفوفتين محددتين كمصوفات بايت خام وينسخ البيانات من إحداهما إلى الأخرى. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | يفسر مصفوفتين محددتين ذات نوع كمصوفات بايت خام وينسخ البيانات من إحداهما إلى الأخرى. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | يفسر مصفوفتين محددتين ذات نوع كمصوفات بايت خام وينسخ البيانات من إحداهما إلى الأخرى. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | يفسر مصفوفتين محددتين ذات نوع كمصوفات بايت خام وينسخ البيانات من إحداهما إلى الأخرى. |
@@ -31,12 +32,12 @@ class Buffer
 | static [ByteLength](./bytelength/)(const SharedPtr\<Array\<T\>\>\&) | يحدد عدد البايتات التي تشغلها جميع عناصر المصفوفة المحددة. |
 | static [ByteLength](./bytelength/)(const System::Details::ArrayView\<T\>\&) | يحدد عدد البايتات التي تشغلها جميع عناصر المصفوفة المحددة. |
 | static [ByteLength](./bytelength/)(const System::Details::StackArray\<T, N\>\&) | يحدد عدد البايتات التي تشغلها جميع عناصر المصفوفة المحددة. |
-| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة. |
-| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة. |
-| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصفوفة بايت خام ويسترجع قيمة البايت عند الإزاحة البايتية المحددة. |
-| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة. |
-| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة. |
-| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة. |
+| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة. |
+| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة. |
+| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويسترجع قيمة البايت عند الإزاحة المحددة. |
+| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة. |
+| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة. |
+| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة. |
 ## ملاحظات
 
 
@@ -57,7 +58,7 @@ void Print(const SmartPtr<Array<uint8_t>> &source, int size)
 
 int main()
 {
-  // إنشاء وملء المصفوفة.
+  // إنشاء وتعبئة المصفوفة.
   const int SIZE = 16;
   auto first = MakeObject<Array<uint8_t>>(SIZE);
   for (auto i = 0; i < SIZE; ++i)
@@ -75,7 +76,7 @@ int main()
   // طباعة عناصر المصفوفة الثانية.
   Print(second, SIZE / 2);
 
-  // ضبط قيمة العنصر عند الفهرس 0 وطباعة عناصر المصفوفة.
+  // قم بتعيين قيمة العنصر في الفهرس 0 واطبع عناصر المصفوفة.
   Buffer::SetByte(second, 0, 128);
   Print(second, SIZE / 2);
 

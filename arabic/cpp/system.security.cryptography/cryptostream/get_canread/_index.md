@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/get_canread/
 ## CryptoStream::get_CanRead method
 
 
-يتحقق مما إذا كان الدفق قابلًا للقراءة.
+يتحقق مما إذا كان التدفق قابلًا للقراءة.
 
 ```cpp
 bool System::Security::Cryptography::CryptoStream::get_CanRead() const override

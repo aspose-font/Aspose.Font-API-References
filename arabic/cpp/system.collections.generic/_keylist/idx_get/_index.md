@@ -19,7 +19,7 @@ virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على المفتاح منه. |
+| index | int | [Index](../../../system/index/) للحصول على المفتاح من. |
 
 ### ReturnValue
 

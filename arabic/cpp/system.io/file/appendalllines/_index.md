@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::AppendAllLines"
+title: "System::IO::File::AppendAllLines method"
 linktitle: "AppendAllLines"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::AppendAllLines. تُضيف السلاسل من مجموعة السلاسل المحددة إلى الملف المحدد باستخدام الترميز المحدد عن طريق كتابة كل سلسلة في سطر جديد. إذا لم يكن الملف المحدد موجودًا، يتم إنشاؤه. يُغلق الملف بعد كتابة جميع السلاسل في C++."
+description: "System::IO::File::AppendAllLines method. يضيف السلاسل من مجموعة السلاسل المحددة إلى الملف المحدد باستخدام الترميز المحدد عن طريق كتابة كل سلسلة في سطر جديد. إذا لم يكن الملف المحدد موجودًا، يتم إنشاؤه. يتم إغلاق الملف بعد كتابة جميع السلاسل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/file/appendalllines/
@@ -19,9 +19,9 @@ static void System::IO::File::AppendAllLines(const String &path, const SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي ستُضاف إليه السلاسل |
-| المحتويات | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | السلاسل التي ستُكتب إلى الملف |
-| encoding | const EncodingPtr\& | ترميز الأحرف الذي سيُستخدم |
+| مسار | const String\& | مسار الملف لإضافة السلاسل إليه |
+| المحتويات | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | السلاسل التي سيتم كتابتها إلى الملف |
+| encoding | const EncodingPtr\& | ترميز الأحرف المستخدم |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Region::GetRegionScans"
+title: "System::Drawing::Region::GetRegionScans طريقة"
 linktitle: "GetRegionScans"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::GetRegionScans. تُرجِع مصفوفة من بنى RectangleF التي تقرب هذه Region بعد تطبيق تحويل المصفوفة المحدد في C++."
+description: "System::Drawing::Region::GetRegionScans طريقة. تُرجع مصفوفة من بنى RectangleF التي تقرب هذه Region بعد تطبيق التحويل المصفوفي المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/region/getregionscans/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/region/getregionscans/
 ## Region::GetRegionScans method
 
 
-تُرجِع مصفوفة من بنى [RectangleF](../../rectanglef/) التي تقرب هذه [Region](../) بعد تطبيق تحويل المصفوفة المحدد.
+تُرجع مصفوفة من بنى [RectangleF](../../rectanglef/) التي تقرب هذه [Region](../) بعد تطبيق التحويل المصفوفي المحدد.
 
 ```cpp
 ArrayPtr<RectangleF> System::Drawing::Region::GetRegionScans(const SharedPtr<Drawing2D::Matrix> &matrix) const
@@ -19,7 +19,7 @@ ArrayPtr<RectangleF> System::Drawing::Region::GetRegionScans(const SharedPtr<Dra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | مصفوفة تمثل تحويلًا هندسيًا لتطبيقه على المنطقة. |
+| المصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | مصفوفة تمثل تحويلًا هندسيًا لتطبيقه على المنطقة. |
 
 ## انظر أيضًا
 

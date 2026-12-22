@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::IO::BufferedStream::BufferedStream"
+title: "System::IO::BufferedStream::BufferedStream منشئ"
 linktitle: "BufferedStream"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::IO::BufferedStream::BufferedStream. يُنشئ كائن BufferedStream يلتف حول الدفق المحدد ويستخدم مخزنًا بطول 4096 بايت في C++."
+description: "System::IO::BufferedStream::BufferedStream منشئ. ينشئ كائن BufferedStream يلفّ الدفق المحدد ويستخدم مخزنًا بطول 4096 بايت في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/bufferedstream/bufferedstream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/bufferedstream/bufferedstream/
 ## BufferedStream::BufferedStream(const SharedPtr\<Stream\>\&) constructor
 
 
-يُنشئ كائنًا من نوع [BufferedStream](../) يلتف حول الدفق المحدد ويستخدم مخزنًا بطول 4096 بايت.
+ينشئ كائنًا من [BufferedStream](../) يلفّ الدفق المحدد ويستخدم مخزنًا بطول 4096 بايت.
 
 ```cpp
 System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)
@@ -31,7 +31,7 @@ System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)
 ## BufferedStream::BufferedStream(const SharedPtr\<Stream\>\&, int) constructor
 
 
-يُنشئ كائنًا من نوع [BufferedStream](../) يلتف حول الدفق المحدد ويستخدم مخزنًا بالحجم المحدد.
+ينشئ كائنًا من [BufferedStream](../) يلفّ الدفق المحدد ويستخدم مخزنًا بالحجم المحدد.
 
 ```cpp
 System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream, int bufferSize)

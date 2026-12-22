@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_activecaptiontext/
 ## SystemColors::get_ActiveCaptionText method
 
 
-تُرجع كائن [Color](../../color/) يمثل لون النص في شريط عنوان النافذة النشطة.
+تُرجع كائنًا من [Color](../../color/) يمثل لون النص في شريط عنوان النافذة النشطة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ActiveCaptionText()

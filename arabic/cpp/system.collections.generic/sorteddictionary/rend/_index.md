@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::rend طريقة"
 linktitle: "rend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionary::rend طريقة. يحصل على مكرّر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهَّلة بالثابت في C++."
+description: "System::Collections::Generic::SortedDictionary::rend طريقة. يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة بالثابت في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/sorteddictionary/rend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/rend/
 ## SortedDictionary::rend() const method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة كـ const.
+يحصل على مكرّر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة كـ const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-مكرّر عكسي يشير إلى العنصر النظري الذي يسبق العنصر الأول في الخريطة المؤهَّلة بالثابت (الأخير في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر النظري الذي يسبق العنصر الأول في الخريطة المؤهلة بالثابت (الأخير في الاتجاه العكسي).
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 ## SortedDictionary::rend() method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة.
+يحصل على مكرّر عكسي لعنصر غير موجود قبل بداية المجموعة.
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::r
 
 ### ReturnValue
 
-مكرّر عكسي يشير إلى العنصر النظري الذي يسبق العنصر الأول في الخريطة (الأخير في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر النظري الذي يسبق العنصر الأول في الخريطة (الأخير في الاتجاه العكسي).
 
 ## انظر أيضًا
 

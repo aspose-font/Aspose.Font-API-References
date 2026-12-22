@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::ByteArrayContent::ByteArrayContent"
+title: "System::Net::Http::ByteArrayContent::ByteArrayContent مُنشئ"
 linktitle: "ByteArrayContent"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::ByteArrayContent::ByteArrayContent. معلومات RTTI في C++."
+description: "System::Net::Http::ByteArrayContent::ByteArrayContent مُنشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/bytearraycontent/bytearraycontent/
@@ -19,7 +19,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المحتوى | System::ArrayPtr\<uint8_t\> | المحتوى الذي يُستخدم لتهيئة نسخة جديدة. |
+| content | System::ArrayPtr\<uint8_t\> | المحتوى الذي يُستخدم لتهيئة نسخة جديدة. |
 ## ملاحظات
 
 
@@ -42,9 +42,9 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المحتوى | System::ArrayPtr\<uint8_t\> | المحتوى الذي يُستخدم لتهيئة نسخة جديدة. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| count | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| content | System::ArrayPtr\<uint8_t\> | المحتوى الذي يُستخدم لتهيئة نسخة جديدة. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| عدد | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 
 ## انظر أيضًا
 

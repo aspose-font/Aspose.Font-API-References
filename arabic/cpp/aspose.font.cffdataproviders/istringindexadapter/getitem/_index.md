@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::IStringIndexAdapter::GetItem"
+title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::GetItem طريقة"
 linktitle: "GetItem"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetItem من فئة Aspose::Font::CffDataProviders::IStringIndexAdapter في C++."
+description: "كيفية استخدام طريقة GetItem لفئة Aspose::Font::CffDataProviders::IStringIndexAdapter في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.cffdataproviders/istringindexadapter/getitem/

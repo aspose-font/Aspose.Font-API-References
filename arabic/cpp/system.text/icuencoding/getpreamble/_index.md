@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::ICUEncoding::GetPreamble"
+title: "System::Text::ICUEncoding::GetPreamble طريقة"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::ICUEncoding::GetPreamble. إرجاع تسلسل من البايتات يحدد الترميز (مثل BOM) في C++."
+description: "System::Text::ICUEncoding::GetPreamble طريقة. يُرجِع تسلسلًا من البايتات يحدد الترميز (مثل BOM) في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.text/icuencoding/getpreamble/

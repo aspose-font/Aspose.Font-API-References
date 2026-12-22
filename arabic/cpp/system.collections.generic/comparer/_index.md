@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Comparer class"
-linktitle: "المقارن"
+title: "فئة System::Collections::Generic::Comparer"
+linktitle: "مقارن"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Comparer class. يوفر فئة أساسية لتطبيقات الواجهة العامة System.Collections.Generic.IComparer في C++."
+description: "فئة System::Collections::Generic::Comparer. توفر فئة أساسية لتطبيقات الواجهة العامة System.Collections.Generic.IComparer في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/comparer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/comparer/
 ## Comparer class
 
 
-يوفر فئة أساسية لتطبيقات الواجهة العامة [System.Collections.Generic.IComparer](../icomparer/).
+توفر فئة أساسية لتطبيقات الواجهة العامة [System.Collections.Generic.IComparer](../icomparer/).
 
 ```cpp
 template<class T>class Comparer : public System::Collections::Generic::IComparer<T>
@@ -24,7 +24,7 @@ template<class T>class Comparer : public System::Collections::Generic::IComparer
 
 | طريقة | الوصف |
 | --- | --- |
-| static [get_Default](./get_default/)() | يرجع مقارن ترتيب فرز افتراضي للنوع المحدد بواسطة الوسيط العام. |
+| static [get_Default](./get_default/)() | يرجع مقارن ترتيب فرز افتراضي للنوع المحدد بواسطة المعامل العام. |
 ## Typedefs
 
 | تعريف نوع | الوصف |

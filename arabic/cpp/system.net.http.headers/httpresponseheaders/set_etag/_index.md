@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/set_etag/
 ## HttpResponseHeaders::set_ETag method
 
 
-يضبط قيمة رأس 'ETag'.
+تعيين قيمة لرأس 'ETag'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_ETag(System::SharedPtr<EntityTagHeaderValue> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_ETag(System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<EntityTagHeaderValue\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<EntityTagHeaderValue\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

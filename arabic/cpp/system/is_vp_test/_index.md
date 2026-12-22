@@ -4,7 +4,7 @@ linktitle: "اختبار vp"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة is_vp_test من الفئة في C++."
 type: docs
-weight: 22400
+weight: 24100
 url: /ar/cpp/system/is_vp_test/
 ---
 ## System::is_vp_test method

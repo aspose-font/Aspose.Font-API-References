@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_NodeType"
+title: "System::Xml::XmlAttribute::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_NodeType. تُرجع نوع العقدة الحالية في C++."
+description: "System::Xml::XmlAttribute::get_NodeType طريقة. تُرجع نوع العقدة الحالية في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlattribute/get_nodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_nodetype/
 ## XmlAttribute::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlAttribute::get_NodeType() override
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlAttribute::get_NodeType() override
 
 ### ReturnValue
 
-نوع العقدة لـ [XmlAttribute](../) هو [XmlNodeType::Attribute](../../xmlnodetype/).
+نوع العقدة لعقد [XmlAttribute](../) هو [XmlNodeType::Attribute](../../xmlnodetype/).
 
 ## انظر أيضًا
 

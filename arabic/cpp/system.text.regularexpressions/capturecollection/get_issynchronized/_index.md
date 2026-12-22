@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized طريقة"
+title: "طريقة System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized"
 linktitle: "get_IsSynchronized"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized طريقة. يحدد المجموعة كغير متزامنة في C++."
+description: "طريقة System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized. تُعلِم المجموعة بأنها غير متزامنة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text.regularexpressions/capturecollection/get_issynchronized/
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized() c
 
 ### ReturnValue
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ## انظر أيضًا
 

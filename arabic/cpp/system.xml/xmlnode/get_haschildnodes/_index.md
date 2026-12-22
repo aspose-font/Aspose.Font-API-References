@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNode::get_HasChildNodes"
 linktitle: "get_HasChildNodes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::get_HasChildNodes. تُرجع قيمة تشير إلى ما إذا كانت هذه العقدة تحتوي على أي عقد فرعية في C++."
+description: "طريقة System::Xml::XmlNode::get_HasChildNodes. تُعيد قيمة تشير إلى ما إذا كانت هذه العقدة تحتوي على أي عقد فرعية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlnode/get_haschildnodes/

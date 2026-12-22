@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar مُنشئ"
 linktitle: "ThaiBuddhistCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar. منشئ في C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar مُنشئ. المُنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistcalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistcalendar/
 ## ThaiBuddhistCalendar::ThaiBuddhistCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar()

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::PointF::PointF"
+title: "System::Drawing::PointF::PointF منشئ"
 linktitle: "PointF"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::PointF::PointF. يُنشئ كائنًا جديدًا من PointF ويُهيئ قيم إحداثيات X و Y إلى 0 في C++."
+description: "System::Drawing::PointF::PointF منشئ. يُنشئ كائن PointF جديد ويُهيئ قيم إحداثيات X و Y الخاصة به إلى 0 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/pointf/pointf/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/pointf/
 ## PointF::PointF() constructor
 
 
-ينشئ كائنًا جديدًا من [PointF](../) ويُهيئ قيم إحداثيات X و Y إلى 0.
+ينشئ كائن [PointF](../) جديد ويُهيئ قيم إحداثيات X و Y الخاصة به إلى 0.
 
 ```cpp
 System::Drawing::PointF::PointF()
@@ -24,7 +24,7 @@ System::Drawing::PointF::PointF()
 ## PointF::PointF(const SizeF\&) constructor
 
 
-ينشئ كائنًا جديدًا من [PointF](../) ويُهيئ قيم إحداثيات X و Y بالقيم الخاصة بالعرض والارتفاع لكائن [SizeF](../../sizef/) المحدد على التوالي.
+ينشئ كائن [PointF](../) جديد ويُهيئ قيم إحداثيات X و Y الخاصة به بقيم العرض والارتفاع لكائن [SizeF](../../sizef/) المحدد على التوالي.
 
 ```cpp
 System::Drawing::PointF::PointF(const SizeF &size)
@@ -33,7 +33,7 @@ System::Drawing::PointF::PointF(const SizeF &size)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| size | const SizeF\& | كائن [SizeF](../../sizef/) تكون قيم العرض والارتفاع الخاصة به مستخدمة لتهيئة قيم إحداثيات X و Y لكائن [PointF](../) الجاري إنشاؤه |
+| size | const SizeF\& | كائن [SizeF](../../sizef/) الذي تُستخدم قيم العرض والارتفاع الخاصة به لتهيئة قيم إحداثيات X و Y لكائن [PointF](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Drawing::PointF::PointF(const SizeF &size)
 ## PointF::PointF(float, float) constructor
 
 
-ينشئ كائنًا جديدًا من [PointF](../) ويُهيئه بالقيم المحددة.
+ينشئ كائن [PointF](../) جديد ويُهيئه بالقيم المحددة.
 
 ```cpp
 System::Drawing::PointF::PointF(float x, float y)

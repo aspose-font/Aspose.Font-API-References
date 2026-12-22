@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::TryParseAdd طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::TryParseAdd"
 linktitle: "TryParseAdd"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة TryParseAdd في فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
+description: "كيفية استخدام طريقة TryParseAdd لفئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.http.headers/string_/tryparseadd/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale طريقة"
 linktitle: "get_MaxStale"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale method. يحصل على القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية الصلاحية في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale طريقة. يحصل على القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية الصلاحية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstale/

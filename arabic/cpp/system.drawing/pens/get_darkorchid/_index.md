@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pens::get_DarkOrchid"
 linktitle: "get_DarkOrchid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_DarkOrchid. إرجاع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9932CC في C++."
+description: "طريقة System::Drawing::Pens::get_DarkOrchid. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9932CC في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.drawing/pens/get_darkorchid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_darkorchid/
 ## Pens::get_DarkOrchid method
 
 
-إرجاع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9932CC.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9932CC.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkOrchid()

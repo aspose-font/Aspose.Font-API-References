@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::set_NoDelay"
+title: "System::Net::Sockets::Socket::set_NoDelay طريقة"
 linktitle: "set_NoDelay"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::set_NoDelay. تعيين قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية Nagle في C++."
+description: "System::Net::Sockets::Socket::set_NoDelay طريقة. يضبط قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية Nagle في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.net.sockets/socket/set_nodelay/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/set_nodelay/
 ## Socket::set_NoDelay method
 
 
-يضبط قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية Nagle.
+يضبط قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية ناغل.
 
 ```cpp
 void System::Net::Sockets::Socket::set_NoDelay(bool value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_NoDelay(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

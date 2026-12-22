@@ -19,7 +19,7 @@ SharedPtr<X509Certificate> & System::Security::Cryptography::X509Certificates::X
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int | فهرس الشهادة المطلوب الحصول عليها. |
+| idx | int | [Index](../../../system/index/) للحصول على الشهادة. |
 
 ### ReturnValue
 

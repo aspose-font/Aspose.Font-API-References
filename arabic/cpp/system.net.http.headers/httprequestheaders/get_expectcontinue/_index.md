@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue طريقة"
 linktitle: "get_ExpectContinue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue. يحصل على قيمة تشير إلى ما إذا كان قيمة رأس ''Expect'' تحتوي على ''Continue'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue طريقة. يحصل على قيمة تشير إلى ما إذا كانت قيمة رأس ''Expect'' تحتوي على ''Continue'' في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/

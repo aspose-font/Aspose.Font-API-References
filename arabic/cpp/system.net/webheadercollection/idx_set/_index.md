@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_set طريقة"
+title: "System::Net::WebHeaderCollection::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::idx_set طريقة. يحدد قيمة الرأس للعنوان المحدد في C++."
+description: "System::Net::WebHeaderCollection::idx_set method. يضبط قيمة الرأس للرأس المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/webheadercollection/idx_set/
@@ -19,8 +19,8 @@ void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpRequestHeader | الرأس. |
-| قيمة | String | قيمة الرأس المراد تعيينها. |
+| الرأس | HttpRequestHeader | الرأس. |
+| القيمة | سلسلة | قيمة الرأس التي سيتم ضبطها. |
 
 ## انظر أيضًا
 
@@ -41,8 +41,8 @@ void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رأس | HttpResponseHeader | الرأس. |
-| قيمة | String | قيمة الرأس المراد تعيينها. |
+| الرأس | HttpResponseHeader | الرأس. |
+| القيمة | سلسلة | قيمة الرأس التي سيتم ضبطها. |
 
 ## انظر أيضًا
 
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::idx_set(String name, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس المراد تعيينها. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس التي سيتم ضبطها. |
 
 ## انظر أيضًا
 

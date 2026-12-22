@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KVPairIterator::KVPairIterator منشئ"
+title: "System::Collections::Generic::KVPairIterator::KVPairIterator constructor"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ KVPairIterator لفئة System::Collections::Generic::KVPairIterator في C++."
+description: "كيفية استخدام مُنشئ KVPairIterator لفئة System::Collections::Generic::KVPairIterator في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/kvpairiterator/kvpairiterator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::VersionAttributeName field"
+title: "System::Net::Cookie::VersionAttributeName حقل"
 linktitle: "VersionAttributeName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::VersionAttributeName field. اسم السمة ''Version'' في C++."
+description: "System::Net::Cookie::VersionAttributeName حقل. اسم السمة ''Version'' في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.net/cookie/versionattributename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/versionattributename/
 ## VersionAttributeName field
 
 
-اسم السمة '[Version](../../../system/version/)' .
+اسم السمة '[Version](../../../system/version/)'
 
 ```cpp
 static const String System::Net::Cookie::VersionAttributeName

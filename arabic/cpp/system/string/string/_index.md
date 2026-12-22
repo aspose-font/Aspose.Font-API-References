@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::String::String"
-linktitle: "String"
+linktitle: "سلسلة"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::String::String. منشئ افتراضي. ينشئ كائن سلسلة يُعتبر null في C++."
+description: "منشئ System::String::String. منشئ افتراضي. ينشئ كائن سلسلة يُعتبر فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/string/string/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/string/
 ## String::String() constructor
 
 
-منشئ افتراضي. ينشئ كائن سلسلة يُعتبر فارغًا.
+منشئ افتراضي. ينشئ كائن سلسلة يُعتبر null.
 
 ```cpp
 System::String::String()
@@ -33,7 +33,7 @@ System::String::String(codeporting_icu::UnicodeString &&str) noexcept
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | codeporting_icu::UnicodeString\&& | UnicodeString للتغليف في [String](../). |
+| str | codeporting_icu::UnicodeString\&& | UnicodeString لتغليفه في [String](../). |
 
 ## انظر أيضًا
 
@@ -73,8 +73,8 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | const ArrayPtr\<char16_t\>\& | مصفوفة أحرف. |
-| إزاحة | int | فهرس بدء الجزء الفرعي. |
-| len | int | طول الجزء الفرعي. |
+| الإزاحة | int | فهرس بدء المصفوفة الفرعية. |
+| len | int | طول المصفوفة الفرعية. |
 
 ## انظر أيضًا
 
@@ -85,7 +85,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 ## String::String(const char *, int) constructor
 
 
-يبني سلسلة من مؤشر سلسلة أحرف وطول صريح.
+ينشئ سلسلة من مؤشر سلسلة أحرف وطول صريح.
 
 ```cpp
 System::String::String(const char *str, int length)
@@ -94,8 +94,8 @@ System::String::String(const char *str, int length)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const char * | مؤشر [String](../) إلى بيانات UTF8، قد يكون حرفيًا أو مصفوفة. |
-| الطول | int | طول السلسلة الصريح |
+| str | const char * | [String](../) مؤشر إلى بيانات UTF8، قد يكون حرفيًا أو مصفوفة. |
+| الطول | int | الطول الصريح للسلسلة |
 
 ## انظر أيضًا
 
@@ -105,7 +105,7 @@ System::String::String(const char *str, int length)
 ## String::String(const char16_t *, int) constructor
 
 
-يبني سلسلة من مؤشر سلسلة أحرف وطول صريح.
+ينشئ سلسلة من مؤشر سلسلة أحرف وطول صريح.
 
 ```cpp
 System::String::String(const char16_t *str, int length)
@@ -115,7 +115,7 @@ System::String::String(const char16_t *str, int length)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const char16_t * | مؤشر [String](../)، قد يكون حرفيًا أو مصفوفة. |
-| الطول | int | طول السلسلة الصريح |
+| الطول | int | الطول الصريح للسلسلة |
 
 ## انظر أيضًا
 
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-يبني سلسلة من مؤشر سلسلة أحرف بدءًا من موضع معين باستخدام الطول.
+ينشئ سلسلة من مؤشر سلسلة أحرف من الموضع الابتدائي باستخدام الطول.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -135,7 +135,7 @@ System::String::String(const char16_t *str, int start, int length)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const char16_t * | مؤشر [String](../)، قد يكون حرفيًا أو مصفوفة. |
-| start | int | الموضع الابتدائي. |
+| start | int | موضع البداية. |
 | length | int | طول [String](../). |
 
 ## انظر أيضًا
@@ -156,7 +156,7 @@ System::String::String(const char16_t ch, int count)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | ch | const char16_t | حرف التعبئة. |
-| count | int | الطول المستهدف. |
+| عدد | int | الطول المستهدف. |
 
 ## انظر أيضًا
 
@@ -175,10 +175,30 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const codeporting_icu::UnicodeString\& | UnicodeString للتغليف في [String](../). |
+| str | const codeporting_icu::UnicodeString\& | UnicodeString لتغليفه في [String](../). |
 
 ## انظر أيضًا
 
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+يُنشئ مثيلًا جديدًا من الفئة [System.String](../) إلى الأحرف Unicode المشار إليها في المدى القابل للقراءة فقط المحدد.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | const ReadOnlySpan\<char16_t\>\& | نطاق قراءة فقط من أحرف Unicode. |
+
+## انظر أيضًا
+
+* Class [ReadOnlySpan](../../readonlyspan/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -251,7 +271,7 @@ System::String::String(const std::wstring &str)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const std::wstring\& | Widestring للتحويل إلى [String](../). |
+| str | const std::wstring\& | widestring للتحويل إلى [String](../). |
 
 ## انظر أيضًا
 
@@ -275,13 +295,12 @@ System::String::String(const String &str)
 ## انظر أيضًا
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على مؤشر سلسلة أحرف. يتعامل مع السلسلة المشار إليها كمنتهية بـ null بتشفير UTF8، ويحسب طول السلسلة الهدف بناءً على حرف null.
+يبني سلسلة استنادًا إلى مؤشر سلسلة أحرف. يتعامل مع السلسلة المشار إليها كمنتهية بـ null في UTF8، ويحسب طول السلسلة الهدف بناءً على حرف null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -290,7 +309,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | مؤشر سلسلة الأحرف. |
+| القيمة | const T\& | مؤشر سلسلة الأحرف. |
 
 ## انظر أيضًا
 
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على مؤشر سلسلة أحرف. يتعامل مع السلسلة المشار إليها كمنتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حرف null.
+يبني سلسلة استنادًا إلى مؤشر سلسلة أحرف. يتعامل مع السلسلة المشار إليها كمنتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حرف null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -309,7 +328,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | مؤشر سلسلة الأحرف. |
+| القيمة | const T\& | مؤشر سلسلة الأحرف. |
 
 ## انظر أيضًا
 
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على مؤشر سلسلة أحرف واسعة. يتعامل مع السلسلة المشار إليها كمنتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حرف null. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
+ينشئ سلسلة بناءً على مؤشر سلسلة أحرف عريضة. يتعامل مع السلسلة المشار إليها كمنتهية بـ null، يحسب طول السلسلة الهدف بناءً على حرف null. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -328,7 +347,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | مؤشر سلسلة الأحرف. |
+| القيمة | const T\& | مؤشر سلسلة الأحرف. |
 
 ## انظر أيضًا
 
@@ -351,7 +370,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | nullptr |
+| القيمة | const T\& | nullptr |
 
 ## انظر أيضًا
 
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-يبني سلسلة من مؤشر سلسلة أحرف واسعة وطول صريح. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
+ينشئ سلسلة من مؤشر سلسلة أحرف عريضة وطول صريح. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -371,7 +390,7 @@ System::String::String(const wchar_t *str, int length)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const wchar_t * | مؤشر [String](../)، قد يكون حرفيًا أو مصفوفة. |
-| الطول | int | طول السلسلة الصريح |
+| الطول | int | الطول الصريح للسلسلة |
 
 ## انظر أيضًا
 
@@ -391,7 +410,7 @@ System::String::String(const wchar_t ch, int count=1)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | ch | const wchar_t | حرف التعبئة. |
-| count | int | الطول المستهدف. |
+| عدد | int | الطول المستهدف. |
 
 ## انظر أيضًا
 
@@ -410,18 +429,17 @@ System::String::String(String &&str) noexcept
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String\&& | [String](../) لنقل البيانات منه. |
+| str | String\&& | [String](../) لنقل البيانات من. |
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على ثابت نصي. يعتبر الثابت سلسلة منتهية بـ null بتشفير UTF8، ويحسب طول السلسلة الهدف بناءً على حجم الثابت.
+يبني سلسلة استنادًا إلى النص الحرفي. يعتبر النص الحرفي سلسلة منتهية بـ null في UTF8، ويحسب طول السلسلة الهدف بناءً على حجم النص الحرفي.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char>::value>::type *=nullptr)
@@ -440,7 +458,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char16_t\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على ثابت نصي. يعتبر الثابت سلسلة منتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حجم الثابت.
+يبني سلسلة استنادًا إلى النص الحرفي. يعتبر النص الحرفي سلسلة منتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حجم النص الحرفي.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char16_t>::value>::type *=nullptr)
@@ -459,7 +477,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) constructor
 
 
-يبني سلسلة بناءً على ثابت نص واسع. يعتبر الثابت سلسلة منتهية بـ null، ويحسب طول السلسلة الهدف بناءً على حجم الثابت. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
+ينشئ سلسلة بناءً على ثابت widestring. يعتبر الثابت سلسلة منتهية بـ null، يحسب طول السلسلة الهدف بناءً على حجم الثابت. التحويل من wchar_t يستغرق وقتًا على بعض المنصات، لذا لا يُسمح بالتحويلات الضمنية.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, wchar_t>::value>::type *=nullptr)

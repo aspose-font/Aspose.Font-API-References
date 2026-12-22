@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[]"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة operator[] في System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr. مُستَخدِم في C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] method. دالة وصول في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/operator[]/
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> & System::Security::Cryptography::X509Certificates::X50
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int32_t | فهرس الشهادة المطلوب الحصول عليها. |
+| idx | int32_t | [Index](../../../system/index/) للحصول على الشهادة. |
 
 ### ReturnValue
 

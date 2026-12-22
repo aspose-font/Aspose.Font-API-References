@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName طريقة"
 linktitle: "GetAbbreviatedEraName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName طريقة. يحصل على اسم العصر المختصر في C++."
+description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName طريقة. يسترجع اسم العصر المختصر في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.globalization/datetimeformatinfo/getabbreviatederaname/

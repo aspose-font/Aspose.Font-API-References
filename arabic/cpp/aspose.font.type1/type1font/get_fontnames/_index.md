@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/get_fontnames/
 ## Type1Font::get_FontNames method
 
 
-يحصل على أسماء [Font](../../../aspose.font/font/).
+يحصل على أسماء [Font](../../../aspose.font/font/) .
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Type1::Type1Font::get_FontNames() override

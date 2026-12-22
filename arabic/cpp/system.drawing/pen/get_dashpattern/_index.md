@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pen::get_DashPattern"
+title: "System::Drawing::Pen::get_DashPattern طريقة"
 linktitle: "get_DashPattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::get_DashPattern. إرجاع مصفوفة تشير إلى نمط الشرط المخصص في خط متقطع في C++."
+description: "System::Drawing::Pen::get_DashPattern طريقة. إرجاع مصفوفة تشير إلى نمط الشرط المخصص في خط متقطع في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/pen/get_dashpattern/

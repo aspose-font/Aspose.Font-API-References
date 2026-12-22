@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Tasks::ValueTask::GetAwaiter"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ValueTask::GetAwaiter. يحصل على Awaiter لهذه المهمة لدعم تعبيرات await في C++."
+description: "طريقة System::Threading::Tasks::ValueTask::GetAwaiter. يحصل على مُنتظر لهذه المهمة لدعم تعبيرات await في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.threading.tasks/valuetask/getawaiter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/valuetask/getawaiter/
 ## ValueTask::GetAwaiter method
 
 
-يحصل على awaiter لهذه المهمة لدعم تعبيرات await.
+يحصل على مُنتظر (awaiter) لهذه المهمة لدعم تعبيرات await.
 
 ```cpp
 Runtime::CompilerServices::ValueTaskAwaiter System::Threading::Tasks::ValueTask::GetAwaiter() const
@@ -19,12 +19,12 @@ Runtime::CompilerServices::ValueTaskAwaiter System::Threading::Tasks::ValueTask:
 
 ### ReturnValue
 
-ValueTaskAwaiter مثيل awaiter لهذا المهمة.
+ValueTaskAwaiter مثيل مُنتظر لهذه المهمة.
 ## ملاحظات
 
 
 
-هذه الطريقة تمكّن من استخدام طريقة Await مع [ValueTask](../).
+تمكن هذه الطريقة من استخدام طريقة Await مع [ValueTask](../).
 
 ## انظر أيضًا
 

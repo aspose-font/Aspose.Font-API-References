@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/addgroup/
 ## GroupCollection::AddGroup method
 
 
-يضيف مجموعة إلى التجميع.
+يضيف مجموعة إلى المجموعة.
 
 ```cpp
 void System::Text::RegularExpressions::GroupCollection::AddGroup(const GroupPtr &item)

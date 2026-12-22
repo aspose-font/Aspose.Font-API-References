@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_blanchedalmond/
 ## Brushes::get_BlanchedAlmond method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FFFFEBCD.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FFFFEBCD.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_BlanchedAlmond()

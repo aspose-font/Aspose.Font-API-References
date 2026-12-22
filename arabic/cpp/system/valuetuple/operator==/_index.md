@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator== لفئة System::ValueTuple في C++."
 type: docs
-weight: 700
+weight: 900
 url: /ar/cpp/system/valuetuple/operator==/
 ---
 ## ValueTuple::operator== method
@@ -13,12 +13,11 @@ url: /ar/cpp/system/valuetuple/operator==/
 
 
 ```cpp
-bool System::ValueTuple<Args>::operator==(const ValueTuple &other) const
+template<typename ...> bool System::ValueTuple<Args>::operator==(const ValueTuple<OtherArgs...> &other) const
 ```
 
 ## انظر أيضًا
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

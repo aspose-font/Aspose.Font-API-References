@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/get_fontname/
 ## Type1Font::get_FontName method
 
 
-يحصل على اسم واجهة [Font](../../../aspose.font/font/). لم يتم تنفيذ مُعيّن اسم واجهة [Font](../../../aspose.font/font/) بعد.
+يحصل على اسم واجهة [Font](../../../aspose.font/font/) . لم يتم تنفيذ مُعيّن اسم واجهة [Font](../../../aspose.font/font/) بعد.
 
 ```cpp
 System::String Aspose::Font::Type1::Type1Font::get_FontName() override

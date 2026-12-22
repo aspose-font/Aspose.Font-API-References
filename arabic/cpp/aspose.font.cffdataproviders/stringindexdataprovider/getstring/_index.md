@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString طريقة"
 linktitle: "GetString"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method. يحصل على السلسلة عند الفهرس المحدد من بنية CFF String INDEX في C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString طريقة. يحصل على السلسلة عند الفهرس المحدد من بنية فهرس السلسلة CFF في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
 ## StringIndexDataProvider::GetString method
 
 
-يحصل على السلسلة في الفهرس المحدد من بنية CFF String INDEX.
+يحصل على سلسلة في الفهرس المحدد من بنية CFF String INDEX.
 
 ```cpp
 virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString(int32_t index)=0
@@ -19,11 +19,11 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | فهرس السلسلة، الفهرس يعني رقمًا ترتيبيًا في بنية CFF INDEX، وليس SID |
+| المؤشر | int32_t | فهرس السلسلة، الفهرس يعني الرقم الترتيبي في بنية CFF INDEX، وليس SID |
 
 ### ReturnValue
 
-String
+سلسلة
 
 ## انظر أيضًا
 

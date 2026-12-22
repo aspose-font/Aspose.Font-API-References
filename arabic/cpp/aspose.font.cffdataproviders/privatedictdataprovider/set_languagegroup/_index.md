@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup طريقة"
 linktitle: "set_LanguageGroup"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup. يحصل/يضبط LanguageGroup في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup طريقة. يحصل/يضبط LanguageGroup في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_languagegroup/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_languagegr
 ## PrivateDictDataProvider::set_LanguageGroup method
 
 
-الحصول على/تعيين LanguageGroup.
+الحصول/التعيين LanguageGroup.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup(int32_t value)

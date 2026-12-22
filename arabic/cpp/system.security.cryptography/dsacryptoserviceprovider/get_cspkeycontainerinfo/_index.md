@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo طريقة"
+title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo"
 linktitle: "get_CspKeyContainerInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo طريقة. يحصل على كائن CspKeyContainerInfo في C++."
+description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo. يحصل على كائن CspKeyContainerInfo في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/get_cspkeycontainerinfo/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::KVPair تعريف نوع"
+title: "System::Collections::Generic::SortedList::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::KVPair تعريف نوع. نوع زوج المفتاح والقيمة في C++."
+description: "System::Collections::Generic::SortedList::KVPair typedef. نوع زوج المفتاح والقيمة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.collections.generic/sortedlist/kvpair/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName طريقة"
+title: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName"
 linktitle: "get_UniqueKeyContainerName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName طريقة. يحصل على اسم حاوية فريد في C++."
+description: "طريقة System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName. يحصل على اسم حاوية فريد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_uniquekeycontainername/

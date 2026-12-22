@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Path::GetFileNameWithoutExtension"
 linktitle: "GetFileNameWithoutExtension"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::GetFileNameWithoutExtension. تُعيد الاسم بدون امتداد للملف المشار إليه بالمسار المحدد في C++."
+description: "System::IO::Path::GetFileNameWithoutExtension method. يعيد الاسم بدون امتداد للملف المشار إليه بالمسار المحدد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/path/getfilenamewithoutextension/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::EnumValues::GetValueOf"
+title: "System::EnumValues::GetValueOf طريقة"
 linktitle: "GetValueOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValues::GetValueOf. تُرجع القيمة المعبأة للثابت التعدادي بالاسم المحدد في C++."
+description: "System::EnumValues::GetValueOf طريقة. يُرجع القيمة المعبأة للثابت التعدادي بالاسم المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/enumvalues/getvalueof/
@@ -20,11 +20,11 @@ virtual SharedPtr<Object> System::EnumValues<E, Guard>::GetValueOf(const String 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const String\& | اسم الثابت التعدادي |
-| ignoreCase | bool | يحدد ما إذا كان يجب تجاهل حالة الأحرف عند تفسير اسم الثابت التعدادي. |
+| ignoreCase | bool | يحدد ما إذا كان يجب تجاهل حالة الأحرف عند تفسير اسم الثابت التعدادي |
 
 ### ReturnValue
 
-قيمة مُغَلَّفة للثابت التعدادي الذي تم تحديد اسمه في **str**.
+قيمة معبأة للثابت التعدادي الذي تم تحديد اسمه في **str**.
 
 ## انظر أيضًا
 
@@ -50,7 +50,7 @@ virtual SharedPtr<Object> System::EnumValues<E, Guard>::GetValueOf(long val) con
 
 ### ReturnValue
 
-قيمة مُغَلَّفة للثابت التعدادي الذي تم تحديد **vakye** في **str**.
+قيمة مُغلفة للثابت التعددي الذي تم تحديد قيمته في **str**.
 
 ## انظر أيضًا
 

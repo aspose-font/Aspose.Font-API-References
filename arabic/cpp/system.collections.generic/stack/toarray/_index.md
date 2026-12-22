@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::Stack::ToArray"
+title: "System::Collections::Generic::Stack::ToArray طريقة"
 linktitle: "ToArray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Stack::ToArray. يحول المكدس إلى مصفوفة في C++."
+description: "System::Collections::Generic::Stack::ToArray طريقة. يحول المكدس إلى مصفوفة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.generic/stack/toarray/

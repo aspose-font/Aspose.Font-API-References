@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::operator== طريقة"
+title: "طريقة System::Text::UTF8Encoding::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::UTF8Encoding::operator== طريقة. يقارن معلمات الترميزات في C++."
+description: "طريقة System::Text::UTF8Encoding::operator==. تقارن معلمات الترميزات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text/utf8encoding/operator==/
@@ -19,7 +19,7 @@ bool System::Text::UTF8Encoding::operator==(const UTF8Encoding &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const UTF8Encoding\& | [Encoding](../../encoding/) للمقارنة معه. |
+| other | const UTF8Encoding\& | [الترميز](../../encoding/) للمقارنة معه. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Text::UTF8Encoding::operator==(const UTF8Encoding &other) const
 
 ## انظر أيضًا
 
-* Class [UTF8Encoding](../)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

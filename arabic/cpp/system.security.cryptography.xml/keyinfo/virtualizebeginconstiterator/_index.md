@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator طريقة"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator طريقة. يحصل على تنفيذ بداية المؤشر الثابت للحاوية الحالية في C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator طريقة. يحصل على تنفيذ مؤشر البداية الثابت للحاوية الحالية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

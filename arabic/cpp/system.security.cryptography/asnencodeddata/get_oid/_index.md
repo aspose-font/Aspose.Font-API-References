@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::AsnEncodedData::get_Oid"
+title: "System::Security::Cryptography::AsnEncodedData::get_Oid طريقة"
 linktitle: "get_Oid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::AsnEncodedData::get_Oid. الحصول على معرف الكائن للبيانات المشفرة في C++."
+description: "System::Security::Cryptography::AsnEncodedData::get_Oid طريقة. يحصل على معرف الكائن للبيانات المشفرة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/asnencodeddata/get_oid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/asnencodeddata/get_oid/
 ## AsnEncodedData::get_Oid method
 
 
-يحصل على معرف الكائن للبيانات المشفرة.
+يحصل على معرف الكائن للبيانات المشفّرة.
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::AsnEncodedData::get_Oid() const

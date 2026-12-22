@@ -20,10 +20,10 @@ enum class FontSavingFormats
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| TTF | 0 | TTF (TrueType) تنسيق [Font](../font/). |
-| WOFF | 1 | [WOFF(تنسيق الخط المفتوح على الويب)](./). |
+| TTF | 0 | TTF (TrueType) [Font](../font/) تنسيق. |
+| WOFF | 1 | WOFF(Web Open Font Format). |
 | WOFF2 | 2 | تنسيق ملف WOFF 2.0. |
-| SVG | 3 | [SVG(رسومات متجهية قابلة للتوسيع)](./)[Font](../font/) تنسيق. |
+| SVG | 3 | SVG (Scalable Vector Graphics) [Font](../font/) تنسيق. |
 | OTF | 4 | OpenType [Font](../font/). تنسيق OpenType [Font](../font/) هو امتداد لتنسيق TrueType [Font](../font/)، يضيف دعمًا لبيانات PostScript [Font](../font/). |
 
 ## انظر أيضًا

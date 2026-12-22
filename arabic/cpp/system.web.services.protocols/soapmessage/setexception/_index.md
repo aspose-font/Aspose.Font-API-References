@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetException method"
+title: "System::Web::Services::Protocols::SoapMessage::SetException طريقة"
 linktitle: "SetException"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetException method. يضبط الاستثناء الذي يتم إلقاؤه من قبل طريقة خدمة XML Web في C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetException طريقة. يحدد الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة الويب XML في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.web.services.protocols/soapmessage/setexception/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapmessage/setexception/
 ## SoapMessage::SetException method
 
 
-يضبط الاستثناء الذي يتم إلقاؤه من قبل طريقة خدمة XML [Web](../../../system.web/)
+يحدد الاستثناء الذي يتم إلقاؤه بواسطة طريقة خدمة الويب XML [Web](../../../system.web/).
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::SetException(SoapException ex)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetException(SoapException e
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ex | SoapException | الاستثناء الذي يجب ضبطه. |
+| ex | SoapException | الاستثناء الذي يجب تحديده. |
 
 ## انظر أيضًا
 

@@ -2,15 +2,15 @@
 title: "طريقة System::String::rend"
 linktitle: "rend"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::rend. تُعيد مكرّرًا عكسيًا إلى ما قبل أول حرف (إن وجد) في مخزن السلسلة الفعلي في C++."
+description: "طريقة System::String::rend. تُرجع مكرّرًا عكسيًا إلى ما قبل أول حرف (إن وجد) في مخزن السلسلة الفعلي في C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /ar/cpp/system/string/rend/
 ---
 ## String::rend method
 
 
-يرجع مكرّرًا عكسيًا إلى ما قبل أول حرف (إن وجد) في مخزن السلسلة الفعلي.
+يعيد مكررًا عكسيًا إلى ما قبل أول حرف (إن وجد) في مخزن السلسلة الفعلي.
 
 ```cpp
 reverse_iterator System::String::rend() const
@@ -19,7 +19,7 @@ reverse_iterator System::String::rend() const
 
 ### ReturnValue
 
-مكرّر عكسي إلى العنصر الذي يسبق أول حرف في مخزن السلسلة الفعلي (إن وجد) أو إلى العنصر قبل المخزن المخصص.
+مكرّر عكسي إلى العنصر الذي يسبق أول حرف في مخزن السلسلة الفعلي (إن وجد) أو إلى العنصر قبل المخزن المخصص مباشرةً.
 
 ## انظر أيضًا
 

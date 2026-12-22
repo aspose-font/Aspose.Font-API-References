@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::BitmapData::get_Scan0"
+title: "System::Drawing::Imaging::BitmapData::get_Scan0 طريقة"
 linktitle: "get_Scan0"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::BitmapData::get_Scan0. تُرجع عنوان بيانات البكسل الأول في الـ bitmap في C++."
+description: "System::Drawing::Imaging::BitmapData::get_Scan0 طريقة. تُرجع عنوان أول بيانات بكسل في الصورة النقطية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/bitmapdata/get_scan0/

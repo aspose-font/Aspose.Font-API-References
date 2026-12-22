@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::get_AllowUnassigned طريقة"
+title: "طريقة System::Globalization::IdnMapping::get_AllowUnassigned"
 linktitle: "get_AllowUnassigned"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::IdnMapping::get_AllowUnassigned طريقة. يحصل على علم يشير إلى ما إذا كانت نقاط الشيفرة غير المخصصة مستخدمة في العمليات في C++."
+description: "طريقة System::Globalization::IdnMapping::get_AllowUnassigned. يحصل على العلامة التي تشير إلى ما إذا كانت نقاط الشيفرة غير المعينة تُستخدم في العمليات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/idnmapping/get_allowunassigned/

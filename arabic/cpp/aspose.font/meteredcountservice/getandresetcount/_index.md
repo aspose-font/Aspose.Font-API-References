@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::MeteredCountService::GetAndResetCount"
 linktitle: "GetAndResetCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MeteredCountService::GetAndResetCount. يحصل على حجم ملف استهلاك العميل ويعيد ضبطه في C++."
+description: "طريقة Aspose::Font::MeteredCountService::GetAndResetCount. الحصول على حجم ملف استهلاك العميل وإعادة ضبطه في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/meteredcountservice/getandresetcount/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/meteredcountservice/getandresetcount/
 ## MeteredCountService::GetAndResetCount method
 
 
-يحصل على حجم ملف استهلاك العميل ويعيد تعيينه.
+يحصل على حجم ملف استهلاك العميل ويعيد ضبطه.
 
 ```cpp
 System::Decimal Aspose::Font::MeteredCountService::GetAndResetCount()

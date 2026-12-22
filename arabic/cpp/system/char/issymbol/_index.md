@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsSymbol"
+title: "System::Char::IsSymbol method"
 linktitle: "IsSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsSymbol. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف رمز في C++."
+description: "System::Char::IsSymbol method. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف رمز في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system/char/issymbol/
@@ -33,7 +33,7 @@ static bool System::Char::IsSymbol(char_t c)
 ## Char::IsSymbol(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف الموجود في الفهرس المحدد في المخزن المؤقت للحروف المحدد مصنّفًا كحرف رمزي.
+يحدد ما إذا كان الحرف الموجود في الفهرس المحدد داخل المخزن المؤقت المحدد مصنّفًا كحرف رمزي.
 
 ```cpp
 static bool System::Char::IsSymbol(const char_t *str, int idx)

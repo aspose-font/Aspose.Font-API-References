@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter method"
 linktitle: "get_Delimiter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter method. يرجع السلسلة التي تحدد حدود السلاسل المُلصقة في C++."
+description: "System::Xml::Xsl::Runtime::StringConcat::get_Delimiter method. يُرجِع السلسلة التي تفصل السلاسل المدمجة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.xsl.runtime/stringconcat/get_delimiter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl.runtime/stringconcat/get_delimiter/
 ## StringConcat::get_Delimiter method
 
 
-يرجع السلسلة التي تحدد حدود السلاسل المُلصقة.
+يعيد السلسلة التي تحدد حدود السلاسل المدمجة.
 
 ```cpp
 String System::Xml::Xsl::Runtime::StringConcat::get_Delimiter()
@@ -19,7 +19,7 @@ String System::Xml::Xsl::Runtime::StringConcat::get_Delimiter()
 
 ### ReturnValue
 
-فاصل السلسلة.
+The string delimiter.
 
 ## انظر أيضًا
 

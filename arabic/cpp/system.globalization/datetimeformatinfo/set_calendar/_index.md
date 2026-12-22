@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_Calendar طريقة"
 linktitle: "set_Calendar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_Calendar طريقة. يحدد التقويم المرتبط بالمُنسق في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_Calendar. تعيين التقويم المرتبط بالمُنسق في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_calendar/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible method"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible طريقة"
 linktitle: "get_Accessible"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible method. يحصل على علم يوضح ما إذا كان المفتاح في الحاوية قابلًا للوصول في C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible طريقة. يحصل على علم يشير إلى ما إذا كان المفتاح في الحاوية قابلًا للوصول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_accessible/

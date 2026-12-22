@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::SignedXml منشئ"
+title: "منشئ System::Security::Cryptography::Xml::SignedXml::SignedXml"
 linktitle: "SignedXml"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ SignedXml لفئة System::Security::Cryptography::Xml::SignedXml في C++."
+description: "كيفية استخدام منشئ SignedXml من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/signedxml/signedxml/

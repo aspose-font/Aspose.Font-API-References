@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_MinBottomSideBearing"
+title: "Aspose::Font::TtfTables::TtfVheaTable::get_MinBottomSideBearing طريقة"
 linktitle: "get_MinBottomSideBearing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_MinBottomSideBearing. يحصل على MinBottomSideBearing. الحد الأدنى لقياس الجانب السفلي الموجود في الخط، بوحدات FUnits في C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_MinBottomSideBearing طريقة. يحصل على MinBottomSideBearing. الحد الأدنى لقياس الجانب السفلي للخط الموجود في الخط، بوحدات FUnits في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_minbottomsidebearing/

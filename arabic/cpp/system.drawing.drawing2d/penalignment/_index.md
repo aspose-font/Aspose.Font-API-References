@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PenAlignment enum"
+title: "System::Drawing::Drawing2D::PenAlignment تعداد"
 linktitle: "PenAlignment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PenAlignment enum. يحدد محاذاة كائن Pen بالنسبة إلى خط مرجعي مجرد بعرض صفر في C++."
+description: "System::Drawing::Drawing2D::PenAlignment تعداد. يحدد محاذاة كائن Pen بالنسبة إلى خط مرجعي تجريدي بعرض صفر في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.drawing.drawing2d/penalignment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/penalignment/
 ## PenAlignment enum
 
 
-يحدد محاذاة كائن [Pen](../../system.drawing/pen/) بالنسبة إلى خط مرجعي مجرد بعرض صفر.
+يحدد محاذاة كائن [Pen](../../system.drawing/pen/) بالنسبة إلى خط مرجعي تجريدي بعرض صفر.
 
 ```cpp
 enum class PenAlignment

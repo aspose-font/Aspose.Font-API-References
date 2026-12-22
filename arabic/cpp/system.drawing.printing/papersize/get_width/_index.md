@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/get_width/
 ## PaperSize::get_Width method
 
 
-يحصل على عرض الورق، بوحدات مئة من البوصة.
+يحصل على عرض الورق، بوحدات مئوية من البوصة.
 
 ```cpp
 int32_t System::Drawing::Printing::PaperSize::get_Width() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UnicodeEncoding::operator=="
+title: "System::Text::UnicodeEncoding::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UnicodeEncoding::operator==. تقارن الترميزات حسب صفحات الشيفرة والعلامات في C++."
+description: "System::Text::UnicodeEncoding::operator== طريقة. تقارن الترميزات حسب صفحات الترميز والعلامات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text/unicodeencoding/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/unicodeencoding/operator==/
 ## UnicodeEncoding::operator== method
 
 
-يقارن الترميزات حسب صفحات الرموز والعلامات.
+يقارن الترميزات حسب صفحات الشيفرة والعلامات.
 
 ```cpp
 bool System::Text::UnicodeEncoding::operator==(const UnicodeEncoding &) const
@@ -19,11 +19,10 @@ bool System::Text::UnicodeEncoding::operator==(const UnicodeEncoding &) const
 
 ### ReturnValue
 
-صحيح إذا كانت صفحات الشيفرة والعلامات متطابقة، خطأ إذا لم تتطابق.
+صحيح إذا تطابقت صفحات الترميز والعلامات، وإلا خطأ.
 
 ## انظر أيضًا
 
-* Class [UnicodeEncoding](../)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

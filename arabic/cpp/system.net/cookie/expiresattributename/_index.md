@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/expiresattributename/
 ## ExpiresAttributeName field
 
 
-اسم سمة 'Expires'.
+اسم السمة 'Expires'.
 
 ```cpp
 static const String System::Net::Cookie::ExpiresAttributeName

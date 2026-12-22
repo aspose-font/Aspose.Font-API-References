@@ -19,11 +19,11 @@ virtual int System::Collections::IListImplRefType<T>::IndexOf(System::SharedPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::Object\> | العنصر المراد البحث عنه. |
+| القيمة | System::SharedPtr\<System::Object\> | العنصر المراد البحث عنه. |
 
 ### ReturnValue
 
-فهرس الظهور الأول للعنصر في الحاوية أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## انظر أيضًا
 

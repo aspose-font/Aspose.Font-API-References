@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_Form"
+title: "System::Xml::Schema::XmlSchemaElement::get_Form طريقة"
 linktitle: "get_Form"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_Form. تُرجع الشكل للعنصر في C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_Form طريقة. يرجع الشكل للعنصر في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_form/

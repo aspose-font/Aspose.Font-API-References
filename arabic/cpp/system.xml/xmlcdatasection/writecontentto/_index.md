@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::WriteContentTo طريقة"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCDataSection::WriteContentTo طريقة. يحفظ أبناء العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlCDataSection::WriteContentTo. يحفظ أبناء العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlcdatasection/writecontentto/

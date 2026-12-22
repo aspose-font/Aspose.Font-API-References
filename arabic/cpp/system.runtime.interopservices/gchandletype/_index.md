@@ -4,13 +4,13 @@ linktitle: "GCHandleType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Runtime::InteropServices::GCHandleType تعداد. يحدد كيفية معالجة المقابض بواسطة جامع القمامة في C++."
 type: docs
-weight: 200
+weight: 500
 url: /ar/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
 
 
-يحدد كيفية معالجة المقبض بواسطة جامع القمامة.
+يحدد كيفية معالجة المقابض بواسطة جامع القمامة.
 
 ```cpp
 enum class GCHandleType
@@ -20,10 +20,10 @@ enum class GCHandleType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Weak | 0 | مؤشر Weak. |
-| WeakTrackResurrection | 1 | مؤشر Weak مع إحياء متتبع. |
-| Normal | 2 | مؤشر Strong. |
-| Pinned | 3 | مؤشر Pinned (غير قابل للحذف). |
+| ضعيف | 0 | مؤشر ضعيف. |
+| WeakTrackResurrection | 1 | مؤشر ضعيف مع إحياء متتبع. |
+| عادي | 2 | مؤشر قوي. |
+| مثبت | 3 | مؤشر مثبت (غير قابل للحذف). |
 
 ## انظر أيضًا
 

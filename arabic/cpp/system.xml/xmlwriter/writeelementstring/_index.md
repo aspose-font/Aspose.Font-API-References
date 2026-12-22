@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::WriteElementString"
+title: "System::Xml::XmlWriter::WriteElementString طريقة"
 linktitle: "WriteElementString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::WriteElementString. تكتب عنصرًا بالاسم المحلي المحدد، ومعرف مساحة الاسم، والقيمة في C++."
+description: "System::Xml::XmlWriter::WriteElementString طريقة. يكتب عنصرًا بالاسم المحلي المحدد، ومعرف مساحة الاسم، والقيمة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml/xmlwriter/writeelementstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/writeelementstring/
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&) method
 
 
-يكتب عنصرًا بالاسم المحلي، وعنوان URI للمساحة الاسمية، والقيمة المحددين.
+يكتب عنصرًا بالاسم المحلي المحدد، وعنوان URI لمساحة الأسماء، والقيمة.
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &localName, const String &ns, const String &value)
@@ -21,7 +21,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | --- | --- | --- |
 | localName | const String\& | الاسم المحلي للعنصر. |
 | ns | const String\& | معرف URI للمساحة الاسمية لربطه بالعنصر. |
-| قيمة | const String\& | قيمة العنصر. |
+| القيمة | const String\& | قيمة العنصر. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 ## XmlWriter::WriteElementString(const String\&, const String\&) method
 
 
-يكتب عنصرًا بالاسم المحلي والقيمة المحددين.
+يكتب عنصرًا بالاسم المحلي المحدد والقيمة.
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &localName, const String &value)
@@ -42,7 +42,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | localName | const String\& | الاسم المحلي للعنصر. |
-| قيمة | const String\& | قيمة العنصر. |
+| القيمة | const String\& | قيمة العنصر. |
 
 ## انظر أيضًا
 
@@ -53,7 +53,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&, const String\&) method
 
 
-يكتب عنصرًا بالبادئة، والاسم المحلي، وعنوان URI للمساحة الاسمية، والقيمة المحددين.
+يكتب عنصرًا بالبادئة المحددة، والاسم المحلي، وعنوان URI لمساحة الأسماء، والقيمة.
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &prefix, const String &localName, const String &ns, const String &value)
@@ -64,8 +64,8 @@ void System::Xml::XmlWriter::WriteElementString(const String &prefix, const Stri
 | --- | --- | --- |
 | البادئة | const String\& | بادئة العنصر. |
 | localName | const String\& | الاسم المحلي للعنصر. |
-| ns | const String\& | معرف مساحة الاسم (URI) للعنصر. |
-| قيمة | const String\& | قيمة العنصر. |
+| ns | const String\& | معرف URI للمساحة الاسمية للعنصر. |
+| القيمة | const String\& | قيمة العنصر. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_NameTable طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::get_NameTable طريقة. عند تجاوزها في فئة مشتقة، يحصل على XmlNameTable الخاص بـ XPathNavigator في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::get_NameTable. عند تجاوزها في فئة مشتقة، تحصل على XmlNameTable الخاص بـ XPathNavigator في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_nametable/
 ## XPathNavigator::get_NameTable method
 
 
-عند تجاوزها في فئة مشتقة، يحصل على الـ [XmlNameTable](../../../system.xml/xmlnametable/) الخاص بـ [XPathNavigator](../).
+عند تجاوزها في فئة مشتقة، تحصل على [XmlNameTable](../../../system.xml/xmlnametable/) الخاص بـ [XPathNavigator](../).
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XPath::XPathNavigator::get_NameTable()=0

@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Security::SslStream::get_KeyExchangeStrength"
+title: "System::Net::Security::SslStream::get_KeyExchangeStrength method"
 linktitle: "get_KeyExchangeStrength"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Security::SslStream::get_KeyExchangeStrength. تُرجع قوة خوارزمية تبادل المفاتيح المستخدمة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_keyexchangestrength/
 ## SslStream::get_KeyExchangeStrength method
 
 
-يعيد قوة خوارزمية تبادل المفاتيح المستخدمة.
+يرجع قوة خوارزمية تبادل المفاتيح المستخدمة.
 
 ```cpp
 virtual int32_t System::Net::Security::SslStream::get_KeyExchangeStrength()

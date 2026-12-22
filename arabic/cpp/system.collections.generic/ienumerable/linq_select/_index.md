@@ -4,7 +4,7 @@ linktitle: "LINQ_Select"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة LINQ_Select من فئة System::Collections::Generic::IEnumerable في C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /ar/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method
@@ -44,7 +44,7 @@ template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Ge
 ## IEnumerable::LINQ_Select(const Func\<T, int32_t, ResultType\>\&) method
 
 
-يحوّل كل عنصر من التسلسل إلى شكل جديد باستخدام فهرس العنصر.
+يحوّل كل عنصر من التسلسل إلى شكل جديد من خلال دمج فهرس العنصر.
 
 ```cpp
 template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collections::Generic::IEnumerable<T>::LINQ_Select(const Func<T, int32_t, ResultType> &selector)
@@ -61,7 +61,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-مجموعة [IEnumerable](../) التي تحتوي على العناصر التي تُرجعها الدالة **selector**.
+[IEnumerable](../) يحتوي على العناصر التي تُرجعها الدالة **selector**.
 
 ## انظر أيضًا
 
@@ -91,7 +91,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-مجموعة [IEnumerable](../) التي تحتوي على العناصر التي تُرجعها الدالة **selector**.
+[IEnumerable](../) يحتوي على العناصر التي تُرجعها الدالة **selector**.
 
 ## انظر أيضًا
 

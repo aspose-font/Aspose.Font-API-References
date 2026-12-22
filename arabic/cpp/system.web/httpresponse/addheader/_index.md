@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Web::HttpResponse::AddHeader"
+title: "System::Web::HttpResponse::AddHeader طريقة"
 linktitle: "AddHeader"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Web::HttpResponse::AddHeader. غير مُنفّذة في C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::get_TypeCode طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_TypeCode"
 linktitle: "get_TypeCode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_TypeCode طريقة. تُرجع قيمة XmlTypeCode للنوع البسيط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_TypeCode. تُرجع قيمة XmlTypeCode للنّوع البسيط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_typecode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_typecode/
 ## XmlSchemaDatatype::get_TypeCode method
 
 
-يعيد قيمة [XmlTypeCode](../../xmltypecode/) للنوع البسيط.
+تُرجع قيمة [XmlTypeCode](../../xmltypecode/) للنّوع البسيط.
 
 ```cpp
 virtual XmlTypeCode System::Xml::Schema::XmlSchemaDatatype::get_TypeCode()
@@ -19,7 +19,7 @@ virtual XmlTypeCode System::Xml::Schema::XmlSchemaDatatype::get_TypeCode()
 
 ### ReturnValue
 
-قيمة [XmlTypeCode](../../xmltypecode/) للنوع البسيط.
+قيمة [XmlTypeCode](../../xmltypecode/) للنّوع البسيط.
 
 ## انظر أيضًا
 

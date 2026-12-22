@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaCollection::get_Count. تُعيد عدد المساحات الاسمية المعرفة في هذه المجموعة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaCollection::get_Count. تُرجع عدد المساحات الاسمية المعرفة في هذه المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemacollection/get_count/

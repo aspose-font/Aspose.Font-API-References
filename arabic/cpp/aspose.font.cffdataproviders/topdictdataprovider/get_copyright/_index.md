@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright طريقة"
 linktitle: "get_Copyright"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright طريقة. يحصل/يضبط Copyright في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright طريقة. يحصل على/يضبط Copyright في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_copyright/

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::get_FieldCount طريقة"
+title: "طريقة System::Data::IDataRecord::get_FieldCount"
 linktitle: "get_FieldCount"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::IDataRecord::get_FieldCount طريقة. معلومات RTTI في C++."
+description: "طريقة System::Data::IDataRecord::get_FieldCount. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/idatarecord/get_fieldcount/

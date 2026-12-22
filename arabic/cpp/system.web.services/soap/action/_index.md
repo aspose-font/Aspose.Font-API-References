@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::Action"
+title: "System::Web::Services::Soap::Action حقل"
 linktitle: "Action"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap::Action. تمثيل النص لسمة ''SOAPAction'' في C++."
+description: "System::Web::Services::Soap::Action حقل. تمثيل السلسلة لاسم السمة ''SOAPAction'' في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services/soap/action/

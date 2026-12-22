@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_DigitSubstitution طريقة"
+title: "طريقة get_DigitSubstitution في System::Globalization::NumberFormatInfo"
 linktitle: "get_DigitSubstitution"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_DigitSubstitution طريقة. يحصل على قيمة تحدد كيفية عرض شكل الرقم في C++."
+description: "طريقة get_DigitSubstitution في System::Globalization::NumberFormatInfo. يحصل على قيمة تحدد كيفية عرض شكل الرقم في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/numberformatinfo/get_digitsubstitution/

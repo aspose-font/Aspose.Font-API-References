@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Globalization::PersianCalendar::PersianEra"
+title: "System::Globalization::PersianCalendar::PersianEra حقل"
 linktitle: "PersianEra"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Globalization::PersianCalendar::PersianEra. العصر الفارسي الحالي في C++."
+description: "System::Globalization::PersianCalendar::PersianEra حقل. العصر الفارسي الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.globalization/persiancalendar/persianera/

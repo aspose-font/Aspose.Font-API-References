@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Type1::Type1Font::Convert طريقة"
-linktitle: "Convert"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
 description: "Aspose::Font::Type1::Type1Font::Convert طريقة. يحول الخط إلى تنسيق آخر في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/convert/
 ## Type1Font::Convert method
 
 
-يحول [Font](../../../aspose.font/font/) إلى تنسيق آخر.
+يقوم بتحويل [Font](../../../aspose.font/font/) إلى تنسيق آخر.
 
 ```cpp
 System::SharedPtr<Font> Aspose::Font::Type1::Type1Font::Convert(Aspose::Font::FontType fontType) override
@@ -32,7 +32,6 @@ System::SharedPtr<Font> Aspose::Font::Type1::Type1Font::Convert(Aspose::Font::Fo
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)

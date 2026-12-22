@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextInfo::get_LCID"
+title: "System::Globalization::TextInfo::get_LCID طريقة"
 linktitle: "get_LCID"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextInfo::get_LCID. يحصل على معرف اللغة في C++."
+description: "طريقة System::Globalization::TextInfo::get_LCID. يحصل على معرف المنطقة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/textinfo/get_lcid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/textinfo/get_lcid/
 ## TextInfo::get_LCID method
 
 
-يحصل على معرف المنطقة.
+يحصل على معرف الإعداد الإقليمي.
 
 ```cpp
 int System::Globalization::TextInfo::get_LCID() const
@@ -19,7 +19,7 @@ int System::Globalization::TextInfo::get_LCID() const
 
 ### ReturnValue
 
-معرف اللغة.
+معرف المنطقة.
 
 ## انظر أيضًا
 

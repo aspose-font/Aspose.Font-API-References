@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove طريقة"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection::Remove طريقة. يحذف العنصر من المجموعة في C++."
 type: docs

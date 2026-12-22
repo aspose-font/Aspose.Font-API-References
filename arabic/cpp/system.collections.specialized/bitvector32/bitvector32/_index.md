@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/bitvector32/bitvector32/
 ## BitVector32::BitVector32() constructor
 
 
-يُنشئ مثيلًا جديدًا فارغًا من [BitVector32](../).
+يُنشئ مثيلاً فارغًا جديدًا من [BitVector32](../).
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32()
@@ -24,7 +24,7 @@ System::Collections::Specialized::BitVector32::BitVector32()
 ## BitVector32::BitVector32(const BitVector32\&) constructor
 
 
-يُنشئ مثيلًا جديدًا من بنية [BitVector32](../) باستخدام المعلومات الموجودة في القيمة المحددة.
+يُنشئ نسخة جديدة من بنية [BitVector32](../) باستخدام المعلومات الموجودة في القيمة المحددة.
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &value)
@@ -38,13 +38,12 @@ System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &va
 ## انظر أيضًا
 
 * Class [BitVector32](../)
-* Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitVector32::BitVector32(int32_t) constructor
 
 
-يُنشئ مثيلًا جديدًا من بنية [BitVector32](../) باستخدام البيانات الداخلية المحددة.
+يُنشئ نسخة جديدة من بنية [BitVector32](../) باستخدام البيانات الداخلية المحددة.
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(int32_t data)
@@ -53,7 +52,7 @@ System::Collections::Specialized::BitVector32::BitVector32(int32_t data)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | int32_t | البيانات الداخلية |
+| بيانات | int32_t | بيانات داخلية |
 
 ## انظر أيضًا
 

@@ -2,15 +2,15 @@
 title: "فئة System::Threading::Monitor"
 linktitle: "Monitor"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::Monitor. توفر فئة Monitor آلية تُزامن الوصول إلى الكائنات في C++."
+description: "فئة System::Threading::Monitor. توفر فئة Monitor آلية تُزامِن الوصول إلى الكائنات في C++."
 type: docs
-weight: 800
+weight: 1100
 url: /ar/cpp/system.threading/monitor/
 ---
 ## Monitor class
 
 
-الفئة [Monitor](./) توفر آلية تُزامن الوصول إلى الكائنات.
+الفئة [Monitor](./) توفر آلية تُزامِن الوصول إلى الكائنات.
 
 ```cpp
 class Monitor : public System::Object
@@ -20,23 +20,23 @@ class Monitor : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| static [Enter](./enter/)(const SharedPtr\<Object\>\&) | يحصل على قفل حصري على كائن محدد. |
-| static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | يحصل على قفل حصري على الكائن المحدد، ويضبط قيمة ذرية تشير إلى ما إذا تم أخذ القفل. |
+| static [Enter](./enter/)(const SharedPtr\<Object\>\&) | يستحوذ على قفل حصري على كائن محدد. |
+| static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | يستحوذ على قفل حصري على الكائن المحدد، ويضبط قيمةً بشكل ذري تُظهر ما إذا تم أخذ القفل. |
 | static [Exit](./exit/)(const SharedPtr\<Object\>\&) | يفرج القفل الحصري عن الكائن المحدد. |
-| static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | يحدد ما إذا كان الخيط الحالي يحمل القفل على الكائن المحدد. |
-| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | يُخطر خيطًا في قائمة الانتظار بتغيير في حالة الكائن المقفل غير مُنفّذ. |
-| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | يُخطر جميع الخيوط المنتظرة بتغيير في حالة الكائن غير مُنفّذ. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | يحاول الحصول على قفل حصري على الكائن المحدد غير مُنفّذ. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | يحاول الحصول على قفل حصري على الكائن المحدد، ويضبط قيمة ذرية تشير إلى ما إذا تم أخذ القفل. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | يحاول، للعدد المحدد من المللي ثانية، الحصول على قفل حصري على الكائن المحدد غير مُنفّذ. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | يحاول، للمدة المحددة، الحصول على قفل حصري على الكائن المحدد غير مُنفّذ. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | يحاول، للمدة المحددة، الحصول على قفل حصري على الكائن المحدد، ويضبط قيمة ذرية تشير إلى ما إذا تم أخذ القفل. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | يحاول، للمدة المحددة، الحصول على قفل حصري على الكائن المحدد، ويضبط قيمة ذرية تشير إلى ما إذا تم أخذ القفل. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط إلى طابور الجاهزية. يمكن اختياريًا الخروج من نطاق المزامنة للسياق المتزامن قبل الانتظار وإعادة اكتساب النطاق بعد ذلك. غير مُنفّذ. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط إلى طابور الجاهزية. يمكن اختياريًا الخروج من نطاق المزامنة للسياق المتزامن قبل الانتظار وإعادة اكتساب النطاق بعد ذلك. غير مُنفّذ. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط إلى طابور الجاهزية. غير مُنفّذ. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط إلى طابور الجاهزية. غير مُنفّذ. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل غير مُنفّذ. |
+| static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | يحدد ما إذا كان الخيط الحالي يمتلك القفل على الكائن المحدد. |
+| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | يُخطر خيطًا في طابور الانتظار بتغيّر حالة الكائن المقفل غير مُنفَّذ. |
+| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | يُخطر جميع الخيوط المنتظرة بتغيّر حالة الكائن غير مُنفَّذ. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | يحاول الحصول على قفل حصري على الكائن المحدد غير مُنفَّذ. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | يحاول الحصول على قفل حصري على الكائن المحدد، ويضبط قيمةً بشكل ذري تُظهر ما إذا تم أخذ القفل. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | يحاول، للعدد المحدد من المللي ثانية، الحصول على قفل حصري على الكائن المحدد غير مُنفَّذ. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | يحاول، للمدة الزمنية المحددة، الحصول على قفل حصري على الكائن المحدد غير مُنفَّذ. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | يحاول، للمدة الزمنية المحددة، الحصول على قفل حصري على الكائن المحدد، ويضبط قيمةً بشكل ذري تُظهر ما إذا تم أخذ القفل. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | يحاول، للمدة الزمنية المحددة، الحصول على قفل حصري على الكائن المحدد، ويضبط قيمةً بشكل ذري تُظهر ما إذا تم أخذ القفل. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط طابور الجاهزية. يمكن اختياريًا الخروج من نطاق المزامنة للسياق المتزامن قبل الانتظار وإعادة الحصول على النطاق بعد ذلك. غير مُنفَّذ. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط طابور الجاهزية. يمكن اختياريًا الخروج من نطاق المزامنة للسياق المتزامن قبل الانتظار وإعادة الحصول على النطاق بعد ذلك. غير مُنفَّذ. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط طابور الجاهزية. غير مُنفَّذ. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل. إذا انقضت فترة المهلة المحددة، يدخل الخيط طابور الجاهزية. غير مُنفَّذ. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | يفرج القفل عن كائن ويُحجب الخيط الحالي حتى يستعيد القفل غير مُنفَّذ. |
 ## ملاحظات
 
 

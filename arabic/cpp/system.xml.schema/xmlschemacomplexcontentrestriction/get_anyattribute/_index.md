@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_AnyAttribute method"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_AnyAttribute"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_AnyAttribute method. تُرجِع مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المركب في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::get_AnyAttribute. تُرجِع مكوّن XmlSchemaAnyAttribute لنموذج المحتوى المركب في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_anyattribute/

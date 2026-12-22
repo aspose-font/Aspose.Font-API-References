@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::set_InnerXml طريقة"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocumentFragment::set_InnerXml طريقة. يحدد الترميز الذي يمثل أطفال هذه العقدة في C++."
+description: "System::Xml::XmlDocumentFragment::set_InnerXml طريقة. يحدد الترميز الذي يمثل أبناء هذه العقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmldocumentfragment/set_innerxml/
@@ -19,7 +19,7 @@ void System::Xml::XmlDocumentFragment::set_InnerXml(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

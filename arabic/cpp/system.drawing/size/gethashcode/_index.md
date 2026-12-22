@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::Size::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Size::GetHashCode. تُرجع رمز تجزئة (hash code) للكائن الحالي في C++."
 type: docs

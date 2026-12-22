@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::TtfTables::TtfLocaTable::OffsetsList"
+title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList فئة"
 linktitle: "OffsetsList"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::TtfTables::TtfLocaTable::OffsetsList. تمثل قائمة إزاحات الحروف في C++."
+description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList فئة. تمثل قائمة إزاحات الرموز في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttflocatable/offsetslist/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttflocatable/offsetslist/
 ## OffsetsList class
 
 
-تمثل قائمة إزاحات الحروف.
+تمثل قائمة إزاحات الرموز.
 
 ```cpp
 class OffsetsList : public System::Object
@@ -20,7 +20,7 @@ class OffsetsList : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Count](./get_count/)() | يحصل على عدد إزاحات الحروف. |
+| [get_Count](./get_count/)() | يحصل على عدد إزاحات الرموز. |
 | [idx_get](./idx_get/)(int32_t) | يحصل على الإزاحة حسب الفهرس. |
 ## انظر أيضًا
 

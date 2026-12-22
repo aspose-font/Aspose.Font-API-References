@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::IsLeapMonth طريقة"
+title: "طريقة System::Globalization::JapaneseCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapMonth طريقة. يتحقق مما إذا كان الشهر كبيس في C++."
+description: "طريقة System::Globalization::JapaneseCalendar::IsLeapMonth. يتحقق مما إذا كان الشهر كبيسًا في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.globalization/japanesecalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/japanesecalendar/isleapmonth/
 ## JapaneseCalendar::IsLeapMonth(int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 ## JapaneseCalendar::IsLeapMonth(int, int, int) const method
 
 
-يتحقق مما إذا كان الشهر كبيسًا.
+يتحقق مما إذا كان الشهر كبيساً.
 
 ```cpp
 bool System::Globalization::JapaneseCalendar::IsLeapMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ bool System::Globalization::JapaneseCalendar::IsLeapMonth(int year, int month, i
 
 ### ReturnValue
 
-صحيح إذا كان الشهر المحدد كبيس، وإلا خطأ.
+صحيح إذا كان الشهر المحدد كبيسًا، وإلا خاطئ.
 
 ## انظر أيضًا
 

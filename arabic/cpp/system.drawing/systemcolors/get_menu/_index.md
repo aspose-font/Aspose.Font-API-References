@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_menu/
 ## SystemColors::get_Menu method
 
 
-تُرجع كائن [Color](../../color/) يمثل لون خلفية القائمة.
+تُرجع كائنًا من [Color](../../color/) يمثل لون خلفية القائمة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Menu()

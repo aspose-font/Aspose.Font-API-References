@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_CurrencyEnglishName طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_CurrencyEnglishName"
 linktitle: "get_CurrencyEnglishName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfo::get_CurrencyEnglishName طريقة. يحصل على الاسم الإنجليزي للعملة في C++."
+description: "طريقة System::Globalization::RegionInfo::get_CurrencyEnglishName. يحصل على الاسم الإنجليزي للعملة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/regioninfo/get_currencyenglishname/

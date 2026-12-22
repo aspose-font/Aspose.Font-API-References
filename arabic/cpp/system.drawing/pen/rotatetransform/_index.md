@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pen::RotateTransform"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::RotateTransform. تقوم بتدوير التحويل الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد في C++."
+description: "طريقة System::Drawing::Pen::RotateTransform. يدور التحويل الهندسي المحلي بالزاوية المحددة بالترتيب المحدد في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing/pen/rotatetransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/rotatetransform/
 ## Pen::RotateTransform method
 
 
-يدور التحويل الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد.
+يدور التحول الهندسي المحلي بالزاوية المحددة وفق الترتيب المحدد.
 
 ```cpp
 void System::Drawing::Pen::RotateTransform(float angle, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -20,7 +20,7 @@ void System::Drawing::Pen::RotateTransform(float angle, Drawing2D::MatrixOrder o
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | زاوية | float | زاوية الدوران |
-| ترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
+| الترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

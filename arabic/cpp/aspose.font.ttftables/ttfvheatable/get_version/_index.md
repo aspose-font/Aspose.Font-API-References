@@ -1,5 +1,5 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_Version"
+title: "Aspose::Font::TtfTables::TtfVheaTable::get_Version طريقة"
 linktitle: "get_Version"
 second_title: "Aspose.Font لـ C++"
 description: "Aspose::Font::TtfTables::TtfVheaTable::get_Version طريقة. يحصل على رقم الإصدار لجدول الرأس العمودي في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_version/
 ## TtfVheaTable::get_Version method
 
 
-يحصل على رقم الإصدار لجدول الرأس العمودي.
+يحصل على رقم Version لجدول الرأس العمودي.
 
 ```cpp
 System::SharedPtr<TtfCommon::Version16Dot16> Aspose::Font::TtfTables::TtfVheaTable::get_Version()

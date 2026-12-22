@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear"
+title: "System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear طريقة"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear. معلومات RTTI في C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear طريقة. معلومات RTTI في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/getmonthsinyear/
@@ -33,12 +33,12 @@ int System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear(int year, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأشهر فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأشهر فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue
 
-عدد الأشهر في السنة المحددة للحقبة المحددة.
+عدد الأشهر في السنة المحددة من العصر المحدد.
 
 ## انظر أيضًا
 

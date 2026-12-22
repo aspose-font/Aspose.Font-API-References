@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::EscapeUriString"
+title: "System::Uri::EscapeUriString طريقة"
 linktitle: "EscapeUriString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::EscapeUriString. تُحوِّل سلسلة URI إلى تمثيلها المُهَرَّب في C++."
+description: "System::Uri::EscapeUriString طريقة. يحول سلسلة URI إلى تمثيلها المُهَرَّب في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system/uri/escapeuristring/
@@ -23,7 +23,7 @@ static String System::Uri::EscapeUriString(const String &stringToEscape)
 
 ### ReturnValue
 
-سلسلة [String](../../string/) تحتوي على التمثيل المُهَرَّب لـ **stringToEscape**
+[String](../../string/) يحتوي على التمثيل المُهَرَّب للـ **stringToEscape**
 
 ## انظر أيضًا
 

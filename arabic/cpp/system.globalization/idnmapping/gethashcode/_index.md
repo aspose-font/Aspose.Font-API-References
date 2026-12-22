@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Globalization::IdnMapping::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::IdnMapping::GetHashCode. تحصل على قيمة التجزئة للكائن IdnMapping الحالي في C++."
+description: "طريقة System::Globalization::IdnMapping::GetHashCode. يحصل على قيمة التجزئة لكائن IdnMapping الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/idnmapping/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/idnmapping/gethashcode/
 ## IdnMapping::GetHashCode method
 
 
-تحصل على قيمة التجزئة للكائن [IdnMapping](../) الحالي.
+يحصل على قيمة التجزئة لكائن [IdnMapping](../) الحالي.
 
 ```cpp
 int System::Globalization::IdnMapping::GetHashCode() const override

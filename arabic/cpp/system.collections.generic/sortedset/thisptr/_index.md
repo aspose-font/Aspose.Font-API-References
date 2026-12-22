@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/sortedset/thisptr/
 نوع المؤشر.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::SortedSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## انظر أيضًا

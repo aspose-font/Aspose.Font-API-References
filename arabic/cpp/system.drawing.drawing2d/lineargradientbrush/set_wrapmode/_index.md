@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode. تحدد وضع الالتفاف في C++."
+description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode. تُعيّن وضع الالتفاف في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/set_wrapmode/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode(WrapMode valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | WrapMode | القيمة المراد تعيينها |
+| القيمة | WrapMode | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

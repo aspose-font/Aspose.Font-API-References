@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::WriteTo طريقة"
+title: "طريقة System::Xml::XmlDeclaration::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDeclaration::WriteTo طريقة. يحفظ العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlDeclaration::WriteTo. تقوم بحفظ العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml/xmldeclaration/writeto/

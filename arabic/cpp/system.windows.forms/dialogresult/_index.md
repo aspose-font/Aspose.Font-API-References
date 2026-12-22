@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::DialogResult enum"
+title: "System::Windows::Forms::DialogResult تعداد"
 linktitle: "DialogResult"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::DialogResult enum. نتيجة تفاعل الحوار مع المستخدم في C++."
+description: "System::Windows::Forms::DialogResult تعداد. نتيجة تفاعل الحوار مع المستخدم في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.windows.forms/dialogresult/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/dialogresult/
 ## DialogResult enum
 
 
-نتيجة التفاعل مع المستخدم في الحوار.
+نتيجة التفاعل مع المستخدم عبر الحوار.
 
 ```cpp
 enum class DialogResult
@@ -20,10 +20,10 @@ enum class DialogResult
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | ما زال يعمل. |
+| بدون | 0 | ما زال يعمل. |
 | OK | 1 | تم الضغط على زر OK. |
 | إلغاء | 2 | تم الضغط على زر Cancel. |
-| Abort | 3 | تم الضغط على زر Abort. |
+| إلغاء | 3 | تم الضغط على زر Abort. |
 | إعادة المحاولة | 4 | تم الضغط على زر Retry. |
 | تجاهل | 5 | تم الضغط على زر Ignore. |
 | نعم | 6 | تم الضغط على زر Yes. |

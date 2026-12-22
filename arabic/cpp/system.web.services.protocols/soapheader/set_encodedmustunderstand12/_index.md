@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 طريقة"
 linktitle: "set_EncodedMustUnderstand12"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 طريقة. يحدد قيمة الخاصية ''mustUnderstand'' عندما يتم استخدام نسخة SOAP 1.2 في C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12 طريقة. يحدد قيمة السمة ''mustUnderstand'' عندما يتم استخدام نسخة SOAP 1.2 في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.web.services.protocols/soapheader/set_encodedmustunderstand12/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapheader/set_encodedmustunderstand1
 ## SoapHeader::set_EncodedMustUnderstand12 method
 
 
-يضبط قيمة السمة 'mustUnderstand' عند استخدام نسخة SOAP 1.2.
+يضبط قيمة سمة 'mustUnderstand' عندما يتم استخدام نسخة SOAP 1.2.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

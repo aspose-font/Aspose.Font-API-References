@@ -19,8 +19,8 @@ virtual void System::Array<T>::CopyTo(ArrayPtr<T> arr, int arrayIndex) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | ArrayPtr\<T\> | المصفوفة الوجهة |
-| arrayIndex | int | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
+| arr | ArrayPtr\<T\> | مصفوفة الوجهة |
+| arrayIndex | int | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
 
 ## انظر أيضًا
 
@@ -44,8 +44,8 @@ template<typename DstType> void System::Array<T>::CopyTo(const ArrayPtr<DstType>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| dstIndex | int64_t | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
 
 ## انظر أيضًا
 
@@ -69,10 +69,10 @@ template<typename DstType> void System::Array<T>::CopyTo(const ArrayPtr<DstType>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dstArray | const ArrayPtr\<DstType\>\& | المصفوفة الوجهة |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدر لبدء نسخ العناصر |
-| dstIndex | int64_t | الفهرس في المصفوفة الوجهة لبدء إدراج العناصر المنسوخة |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| dstArray | const ArrayPtr\<DstType\>\& | مصفوفة الوجهة |
+| srcIndex | int64_t | [Index](../../index/) في مصفوفة المصدر لبدء نسخ العناصر عند |
+| dstIndex | int64_t | [Index](../../index/) في مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 
@@ -97,7 +97,7 @@ template<typename DstType> void System::Array<T>::CopyTo(const System::Details::
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | dstArray | const System::Details::ArrayView\<DstType\>\& | عرض مصفوفة الوجهة |
-| dstIndex | int64_t | الفهرس في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عنده |
+| dstIndex | int64_t | [Index](../../index/) في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
 
 ## انظر أيضًا
 
@@ -107,7 +107,7 @@ template<typename DstType> void System::Array<T>::CopyTo(const System::Details::
 ## Array::CopyTo(const System::Details::ArrayView\<DstType\>\&, int64_t, int64_t, int64_t) const method
 
 
-ينسخ عددًا محددًا من العناصر من المصفوفة الحالية بدءًا من الموضع المحدد إلى عرض مصفوفة الوجهة المحدد. يتم إدراج العناصر في عرض مصفوفة الوجهة بدءًا من الفهرس المحدد بواسطة معامل dstIndex.
+ينسخ عددًا محددًا من العناصر من المصفوفة الحالية بدءًا من الموضع المحدد إلى عرض مصفوفة الوجهة المحدد. تُدرج العناصر في عرض مصفوفة الوجهة بدءًا من الفهرس المحدد بواسطة معامل dstIndex.
 
 ```cpp
 template<typename DstType> void System::Array<T>::CopyTo(const System::Details::ArrayView<DstType> &dstArray, int64_t srcIndex, int64_t dstIndex, int64_t count) const
@@ -121,9 +121,9 @@ template<typename DstType> void System::Array<T>::CopyTo(const System::Details::
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | dstArray | const System::Details::ArrayView\<DstType\>\& | عرض مصفوفة الوجهة |
-| srcIndex | int64_t | الفهرس في المصفوفة المصدر لبدء نسخ العناصر |
-| dstIndex | int64_t | الفهرس في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عنده |
-| count | int64_t | عدد العناصر التي سيتم نسخها |
+| srcIndex | int64_t | [Index](../../index/) في مصفوفة المصدر لبدء نسخ العناصر عند |
+| dstIndex | int64_t | [Index](../../index/) في عرض مصفوفة الوجهة لبدء إدراج العناصر المنسوخة عند |
+| عدد | int64_t | عدد العناصر التي سيتم نسخها |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/get_managedthreadid/
 ## Thread::get_ManagedThreadId method
 
 
-يحصل على معرف الخيط. يمكن الحصول عليه من نظام التشغيل، ولكن إذا تجاوز معرف خيط نظام التشغيل حدود int، قد تتقاطع معرفات الخيوط.
+يحصل على معرف الخيط. يمكن الحصول عليه من نظام التشغيل، ولكن إذا تجاوز معرف خيط نظام التشغيل حدود النوع int، قد تتقاطع معرّفات الخيوط.
 
 ```cpp
 int System::Threading::Thread::get_ManagedThreadId() const

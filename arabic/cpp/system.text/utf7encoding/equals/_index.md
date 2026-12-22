@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF7Encoding::Equals"
+title: "System::Text::UTF7Encoding::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF7Encoding::Equals. تقارن مع الكائن في C++."
+description: "System::Text::UTF7Encoding::Equals طريقة. يقارن مع الكائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/utf7encoding/equals/
@@ -19,16 +19,15 @@ bool System::Text::UTF7Encoding::Equals(SharedPtr<Object> obj) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة معه. |
+| obj | SharedPtr\<Object\> | [كائن](../../../system/object/) للمقارنة معه. |
 
 ### ReturnValue
 
-صحيح إذا كان **obj** هو [UTF7Encoding](../) بنفس المعلمات، خطأ وإلا.
+صحيح إذا كان **obj** هو [UTF7Encoding](../) بنفس المعلمات، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

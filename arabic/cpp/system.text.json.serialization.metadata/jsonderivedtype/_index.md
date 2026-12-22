@@ -1,0 +1,35 @@
+---
+title: "الفئة System::Text::Json::Serialization::Metadata::JsonDerivedType"
+linktitle: "JsonDerivedType"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام الفئة System::Text::Json::Serialization::Metadata::JsonDerivedType في C++."
+type: docs
+weight: 500
+url: /ar/cpp/system.text.json.serialization.metadata/jsonderivedtype/
+---
+## JsonDerivedType class
+
+
+
+
+```cpp
+class JsonDerivedType : public System::Object,
+                        public System::Details::BoxableObjectBase
+```
+
+## الطرق
+
+| طريقة | الوصف |
+| --- | --- |
+| [Equals](./equals/)(const JsonDerivedType\&) const |  |
+| [get_DerivedType](./get_derivedtype/)() |  |
+| [get_TypeDiscriminator](./get_typediscriminator/)() |  |
+| [JsonDerivedType](./jsonderivedtype/)(const TypeInfo\&) |  |
+| [JsonDerivedType](./jsonderivedtype/)(const TypeInfo\&, int32_t) |  |
+| [JsonDerivedType](./jsonderivedtype/)(const TypeInfo\&, String) |  |
+| [JsonDerivedType](./jsonderivedtype/)() |  |
+## انظر أيضًا
+
+* Class [Object](../../system/object/)
+* Namespace [System::Text::Json::Serialization::Metadata](../)
+* Library [Aspose.Font for C++](../../)

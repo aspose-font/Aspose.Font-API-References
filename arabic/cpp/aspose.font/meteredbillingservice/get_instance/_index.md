@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredBillingService::get_Instance طريقة"
 linktitle: "get_Instance"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Instance في فئة Aspose::Font::MeteredBillingService بلغة C++."
+description: "كيفية استخدام طريقة get_Instance لفئة Aspose::Font::MeteredBillingService في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/meteredbillingservice/get_instance/
@@ -19,7 +19,6 @@ static System::SharedPtr<MeteredBillingService> Aspose::Font::MeteredBillingServ
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MeteredBillingService](../)
 * Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

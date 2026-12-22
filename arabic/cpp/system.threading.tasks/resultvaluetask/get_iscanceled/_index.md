@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::get_IsCanceled طريقة"
 linktitle: "get_IsCanceled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ResultValueTask::get_IsCanceled method. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بسبب الإلغاء في C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsCanceled طريقة. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بسبب إلغائها في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading.tasks/resultvaluetask/get_iscanceled/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCanceled() const
 
 ### ReturnValue
 
-`bool` True إذا تم إلغاء المهمة؛ وإلا false.
+bool صحيح إذا تم إلغاء المهمة؛ وإلا، خطأ.
 ## ملاحظات
 
 

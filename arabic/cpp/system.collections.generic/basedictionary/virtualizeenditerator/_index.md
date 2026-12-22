@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::virtualizeEndIterator طريقة"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::virtualizeEndIterator. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
+description: "System::Collections::Generic::BaseDictionary::virtualizeEndIterator طريقة. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.collections.generic/basedictionary/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<KVPair> * System::Collections::Generic:
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Data::Common::DbConnectionStringBuilder::set_ConnectionString"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::Common::DbConnectionStringBuilder::set_ConnectionString. يضبط سلسلة الاتصال الكاملة في C++."
+description: "طريقة System::Data::Common::DbConnectionStringBuilder::set_ConnectionString. تقوم بتعيين سلسلة الاتصال الكاملة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.data.common/dbconnectionstringbuilder/set_connectionstring/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbConnectionStringBuilder::set_ConnectionStri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | سلسلة الاتصال. |
+| القيمة | سلسلة | سلسلة الاتصال. |
 
 ## انظر أيضًا
 

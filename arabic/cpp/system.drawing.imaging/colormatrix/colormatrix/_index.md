@@ -2,7 +2,7 @@
 title: "منشئ System::Drawing::Imaging::ColorMatrix::ColorMatrix"
 linktitle: "ColorMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Imaging::ColorMatrix::ColorMatrix. يُنشئ مثيلاً جديداً من فئة ColorMatrix ويُهيئه بقيم مصفوفة الهوية في C++."
+description: "منشئ System::Drawing::Imaging::ColorMatrix::ColorMatrix. ينشئ نسخة جديدة من فئة ColorMatrix ويهيئها بقيم مصفوفة الهوية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/colormatrix/colormatrix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/colormatrix/
 ## ColorMatrix::ColorMatrix() constructor
 
 
-يُنشئ مثيلاً جديداً من الفئة [ColorMatrix](../) ويُهيئه بقيم مصفوفة الهوية.
+ينشئ نسخة جديدة من الفئة [ColorMatrix](../) ويهيئها بقيم مصفوفة الهوية.
 
 ```cpp
 System::Drawing::Imaging::ColorMatrix::ColorMatrix()
@@ -24,7 +24,7 @@ System::Drawing::Imaging::ColorMatrix::ColorMatrix()
 ## ColorMatrix::ColorMatrix(const System::ArrayPtr\<System::ArrayPtr\<float\>\>\&) constructor
 
 
-يُنشئ مثيلاً جديداً من الفئة [ColorMatrix](../) ويُهيئه بالقيم المحددة.
+ينشئ نسخة جديدة من الفئة [ColorMatrix](../) ويهيئها بالقيم المحددة.
 
 ```cpp
 System::Drawing::Imaging::ColorMatrix::ColorMatrix(const System::ArrayPtr<System::ArrayPtr<float>> &matrix)
@@ -33,7 +33,7 @@ System::Drawing::Imaging::ColorMatrix::ColorMatrix(const System::ArrayPtr<System
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | مصفوفة ثنائية الأبعاد تحتوي على القيمة التي تُستخدم لتهيئة المصفوفة. |
+| المصفوفة | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | مصفوفة ثنائية الأبعاد تحتوي على القيم لتهيئة المصفوفة. |
 
 ## انظر أيضًا
 

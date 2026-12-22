@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IList::ThisType typedef"
+title: "System::Collections::Generic::IList::ThisType تعريف نوع"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IList::ThisType typedef. هذا النوع في C++."
+description: "System::Collections::Generic::IList::ThisType تعريف نوع. هذا النوع في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system.collections.generic/ilist/thistype/
 ---
 ## ThisType typedef

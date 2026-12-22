@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::set_TargetNamespace"
+title: "System::Xml::Schema::XmlSchema::set_TargetNamespace طريقة"
 linktitle: "set_TargetNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchema::set_TargetNamespace. يحدد معرف المورد الموحد (URI) لنطاق الاسم الهدف للمخطط في C++."
+description: "System::Xml::Schema::XmlSchema::set_TargetNamespace طريقة. يضبط معرف المورد الموحد (URI) لمساحة اسم هدف المخطط في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.xml.schema/xmlschema/set_targetnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/set_targetnamespace/
 ## XmlSchema::set_TargetNamespace method
 
 
-يضبط معرف الموارد الموحد (URI) لمساحة الاسم الهدف للمخطط.
+يضبط معرف المورد الموحد (URI) لمجال اسم هدف المخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_TargetNamespace(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

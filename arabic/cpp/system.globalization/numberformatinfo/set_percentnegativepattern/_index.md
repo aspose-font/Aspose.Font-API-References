@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::set_PercentNegativePattern"
+title: "System::Globalization::NumberFormatInfo::set_PercentNegativePattern طريقة"
 linktitle: "set_PercentNegativePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_PercentNegativePattern. يضبط نمط النسبة المئوية السالب في C++."
+description: "System::Globalization::NumberFormatInfo::set_PercentNegativePattern طريقة. يضبط نمط النسبة المئوية السالبة في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.globalization/numberformatinfo/set_percentnegativepattern/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_percentnegativepattern/
 ## NumberFormatInfo::set_PercentNegativePattern method
 
 
-يضبط نمط النسبة السالبة.
+يضبط نمط السالب للنسبة المئوية.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentNegativePattern(int value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentNegativePattern(int val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | فهرس النمط في المصفوفة {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}، حيث "n" هو الرقم، و"%" هو علامة النسبة المئوية، و"-" هو علامة الطرح. |
+| value | int | [الفهرس](../../../system/index/) للنمط في المصفوفة {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, حيث "n" هو الرقم, "%" هو علامة النسبة المئوية و "-" هو علامة الطرح. |
 
 ## انظر أيضًا
 

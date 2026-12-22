@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::RemoveChild"
 linktitle: "RemoveChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::RemoveChild. تُزيل العقدة الفرعية المحددة في C++."
+description: "طريقة System::Xml::XmlAttribute::RemoveChild. يزيل عقدة الطفل المحددة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmlattribute/removechild/
@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::RemoveChild(SharedPtr<XmlNode> old
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| oldChild | SharedPtr\<XmlNode\> | الـ[XmlNode](../../xmlnode/) المراد إزالته. |
+| oldChild | SharedPtr\<XmlNode\> | [XmlNode](../../xmlnode/) المراد إزالتها. |
 
 ### ReturnValue
 
-الـ[XmlNode](../../xmlnode/) الذي تم إزالته.
+[XmlNode](../../xmlnode/) التي تم إزالتها.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebRequest::get_ConnectionGroupName"
 linktitle: "get_ConnectionGroupName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::get_ConnectionGroupName. تحصل على اسم مجموعة الاتصال في C++."
+description: "طريقة System::Net::WebRequest::get_ConnectionGroupName. يحصل على اسم مجموعة الاتصال في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/webrequest/get_connectiongroupname/

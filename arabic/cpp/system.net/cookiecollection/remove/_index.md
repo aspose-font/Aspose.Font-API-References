@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::Remove طريقة"
-linktitle: "Remove"
+title: "طريقة System::Net::CookieCollection::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::CookieCollection::Remove طريقة. يزيل الكوكي المحدد من المجموعة في C++."
+description: "طريقة System::Net::CookieCollection::Remove. يزيل ملف تعريف الارتباط المحدد من المجموعة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/cookiecollection/remove/
@@ -19,11 +19,11 @@ bool System::Net::CookieCollection::Remove(const System::SharedPtr<Cookie> &cook
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ملف تعريف الارتباط | const System::SharedPtr\<Cookie\>\& | الكوكي المراد إزالته. |
+| ملف تعريف ارتباط | const System::SharedPtr\<Cookie\>\& | ملف تعريف الارتباط المراد إزالته. |
 
 ### ReturnValue
 
-True عندما يتم إزالة الكوكي المحدد بنجاح، وإلا false.
+صحيح عندما يتم إزالة ملف تعريف الارتباط المحدد بنجاح، وإلا خطأ.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs method"
+title: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs طريقة"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs method. عدد الرموز (من “numGlyphs” في جدول ''maxp'') في C++."
+description: "Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs طريقة. عدد الرموز (من “numGlyphs” في جدول ''maxp'') في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfltshtable/get_numglyphs/
 ## TtfLtshTable::get_NumGlyphs method
 
 
-عدد الرموز (من “numGlyphs” في جدول 'maxp')
+عدد الرموز (من “numGlyphs” في جدول 'maxp').
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfLtshTable::get_NumGlyphs()

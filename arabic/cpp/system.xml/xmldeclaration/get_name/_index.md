@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_Name() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlDeclaration](../)، يكون الاسم هو **xml**.
+بالنسبة لعقد [XmlDeclaration](../)، الاسم هو **xml**.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::GetInvalidFileNameChars"
+title: "System::IO::Path::GetInvalidFileNameChars طريقة"
 linktitle: "GetInvalidFileNameChars"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::GetInvalidFileNameChars . تُرجع مصفوفة تحتوي على الأحرف غير المسموح بها في أسماء الملفات في C++."
+description: "System::IO::Path::GetInvalidFileNameChars طريقة. تُرجِع مصفوفة تحتوي على أحرف غير مسموح بها في أسماء الملفات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/path/getinvalidfilenamechars/

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog طريقة"
 linktitle: "set_InitialCatalog"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog method. يضبط اسم قاعدة البيانات المرتبطة بالاتصال في C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog طريقة. يحدد اسم قاعدة البيانات المرتبطة بالاتصال في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_initialcatalog/
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | اسم قاعدة البيانات. |
+| القيمة | const String\& | اسم قاعدة البيانات. |
 
 ## انظر أيضًا
 

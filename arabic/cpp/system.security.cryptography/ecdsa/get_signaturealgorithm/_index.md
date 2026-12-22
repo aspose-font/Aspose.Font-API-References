@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::ECDsa::get_SignatureAlgorithm method"
+title: "طريقة System::Security::Cryptography::ECDsa::get_SignatureAlgorithm"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Security::Cryptography::ECDsa::get_SignatureAlgorithm. يحصل على خوارزمية التوقيع للاستخدام في C++."
@@ -19,7 +19,7 @@ String System::Security::Cryptography::ECDsa::get_SignatureAlgorithm() override
 
 ### ReturnValue
 
-Algorithm name.
+اسم الخوارزمية.
 
 ## انظر أيضًا
 

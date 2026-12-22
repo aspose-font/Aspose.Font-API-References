@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Drawing::SystemFonts::get_SmallCaptionFont"
+title: "System::Drawing::SystemFonts::get_SmallCaptionFont طريقة"
 linktitle: "get_SmallCaptionFont"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::SystemFonts::get_SmallCaptionFont. غير مُنفَّذة في C++."

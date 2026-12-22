@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Credentials(System::SharedPtr<ICredent
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ICredentials\> | معلومات المصادقة لتحديدها. |
+| القيمة | System::SharedPtr\<ICredentials\> | معلومات المصادقة لتحديدها. |
 
 ## انظر أيضًا
 

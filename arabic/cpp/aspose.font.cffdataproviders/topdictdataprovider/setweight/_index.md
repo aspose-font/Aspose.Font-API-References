@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight"
 linktitle: "SetWeight"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight. يضبط قيمة سلسلة لحقل Weight ويعيد SID المرتبط بالقيمة الجديدة في C++."
+description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight. تعيين قيمة سلسلة لحقل Weight وإرجاع SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا في C++."
 type: docs
 weight: 7000
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
@@ -10,20 +10,20 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 ## TopDictDataProvider::SetWeight method
 
 
-يضبط قيمة النص لحقل الوزن ويعيد SID المرتبط بقيمة النص التي تم ضبطها حديثًا.
+يضبط قيمة سلسلة لحقل Weight ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(const System::String &value)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | قيمة لحقل Weight |
+| القيمة | const System::String\& | قيمة حقل Weight |
 
 ### ReturnValue
 
-Weight SID(معرف السلسلة)
+Weight SID(string identifier)
 
 ## انظر أيضًا
 

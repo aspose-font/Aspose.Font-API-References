@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::Remove طريقة"
-linktitle: "Remove"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::Remove طريقة. يمنع إزالة عنصر من المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::Remove. يمنع إزالة العنصر من المجموعة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.text.regularexpressions/groupcollection/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/groupcollection/remove/
 ## GroupCollection::Remove method
 
 
-يعطل إزالة عنصر من التجميع.
+يعطل إزالة عنصر من المجموعة.
 
 ```cpp
 bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &item) override
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const GroupPtr\& | عنصر للإزالة؛ تم تجاهله. |
+| item | const GroupPtr\& | العنصر للإزالة؛ تم تجاهله. |
 
 ## انظر أيضًا
 

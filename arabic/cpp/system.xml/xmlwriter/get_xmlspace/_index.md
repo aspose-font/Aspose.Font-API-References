@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/get_xmlspace/
 ## XmlWriter::get_XmlSpace method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على [XmlSpace](../../xmlspace/) التي تمثل نطاق **xml:space** الحالي.
+عند تجاوزها في فئة مشتقة، يحصل على [XmlSpace](../../xmlspace/) الذي يمثل نطاق **xml:space** الحالي.
 
 ```cpp
 virtual System::Xml::XmlSpace System::Xml::XmlWriter::get_XmlSpace()
@@ -24,9 +24,9 @@ virtual System::Xml::XmlSpace System::Xml::XmlWriter::get_XmlSpace()
 |||
 |-|-|
 | القيمة | المعنى |
-| None | هذا هو الإعداد الافتراضي إذا لم يكن هناك نطاق xml:space. |
-| الافتراضي | النطاق الحالي هو xml:space=\"default\". |
-| حفظ | النطاق الحالي هو xml:space=\"preserve\". |
+| بدون | هذا هو الإعداد الافتراضي إذا لم يكن هناك نطاق xml:space. |
+| افتراضي | النطاق الحالي هو xml:space=\"default\". |
+| Preserve | النطاق الحالي هو xml:space=\"preserve\". |
 
 ## انظر أيضًا
 

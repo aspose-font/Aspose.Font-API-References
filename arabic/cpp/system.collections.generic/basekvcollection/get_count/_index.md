@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseKVCollection::get_Count"
+title: "System::Collections::Generic::BaseKVCollection::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseKVCollection::get_Count. يحصل على عدد العناصر في C++."
+description: "System::Collections::Generic::BaseKVCollection::get_Count طريقة. يحصل على عدد العناصر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/basekvcollection/get_count/

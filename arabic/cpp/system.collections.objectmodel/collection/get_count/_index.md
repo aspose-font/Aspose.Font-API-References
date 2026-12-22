@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::ObjectModel::Collection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::get_Count. تحصل على عدد العناصر في C++."
+description: "طريقة System::Collections::ObjectModel::Collection::get_Count. يحصل على عدد العناصر في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.objectmodel/collection/get_count/

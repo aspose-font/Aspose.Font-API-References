@@ -2,7 +2,7 @@
 title: "طريقة System::Reflection::MethodBase::get_MemberType"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::MethodBase::get_MemberType. تشير إلى نوع العضو - طريقة، مُنشئ، حدث، وما إلى ذلك في C++."
+description: "طريقة System::Reflection::MethodBase::get_MemberType. تشير إلى نوع العضو - طريقة، منشئ، حدث، وما إلى ذلك في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.reflection/methodbase/get_membertype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/methodbase/get_membertype/
 ## MethodBase::get_MemberType method
 
 
-الإشارة إلى نوع العضو - طريقة، مُنشئ، حدث، وما إلى ذلك.
+تشير إلى نوع العضو - طريقة، مُنشئ، حدث، وما إلى ذلك.
 
 ```cpp
 virtual MemberTypes System::Reflection::MethodBase::get_MemberType() const override

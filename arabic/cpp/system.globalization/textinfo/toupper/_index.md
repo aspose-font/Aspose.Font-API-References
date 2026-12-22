@@ -19,7 +19,7 @@ virtual char_t System::Globalization::TextInfo::ToUpper(char_t c) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف المراد تحويله. |
+| c | char_t | حرف للتحويل. |
 
 ### ReturnValue
 

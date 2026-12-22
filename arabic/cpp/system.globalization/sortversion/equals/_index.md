@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::SortVersion::Equals"
+title: "System::Globalization::SortVersion::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortVersion::Equals. تتحقق مما إذا كانت نسخة SortVersion الحالية مساوية لكائن SortVersion المحدد في C++."
+description: "System::Globalization::SortVersion::Equals طريقة. يتحقق مما إذا كانت نسخة SortVersion الحالية مساوية لكائن SortVersion المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/sortversion/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/sortversion/equals/
 ## SortVersion::Equals(SharedPtr\<Object\>) method
 
 
-يتحقق مما إذا كانت نسخة [SortVersion](../) الحالية مساوية لكائن [SortVersion](../) محدد.
+يتحقق مما إذا كانت نسخة [SortVersion](../) الحالية مساوية لكائن [SortVersion](../) المحدد.
 
 ```cpp
 bool System::Globalization::SortVersion::Equals(SharedPtr<Object> other) override
@@ -23,19 +23,18 @@ bool System::Globalization::SortVersion::Equals(SharedPtr<Object> other) overrid
 
 ### ReturnValue
 
-صحيح إذا كانت الكائنات تمثل نفس الإصدار، وإلا - خطأ.
+صحيح إذا كان الكائنان يمثلان نفس الإصدار، وإلا - خطأ.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SortVersion::Equals(SharedPtr\<SortVersion\>) method
 
 
-يتحقق مما إذا كانت نسخة [SortVersion](../) الحالية مساوية لكائن [SortVersion](../) محدد.
+يتحقق مما إذا كانت نسخة [SortVersion](../) الحالية مساوية لكائن [SortVersion](../) المحدد.
 
 ```cpp
 bool System::Globalization::SortVersion::Equals(SharedPtr<SortVersion> other) override
@@ -48,12 +47,11 @@ bool System::Globalization::SortVersion::Equals(SharedPtr<SortVersion> other) ov
 
 ### ReturnValue
 
-صحيح إذا كانت الكائنات تمثل نفس الإصدار، وإلا - خطأ.
+صحيح إذا كان الكائنان يمثلان نفس الإصدار، وإلا - خطأ.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

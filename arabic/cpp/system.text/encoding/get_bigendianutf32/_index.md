@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/get_bigendianutf32/
 ## Encoding::get_BigEndianUTF32 method
 
 
-يحصل على كائن ترميز UTF-32 القياسي بنظام البايتات الكبير.
+يحصل على كائن الترميز القياسي ذو الترتيب الكبير UTF-32.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUTF32()
@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::get_BigEndianUTF32()
 
 ### ReturnValue
 
-ترميز UTF-32 كبير النهاية.
+ترميز UTF-32 بنظام Big-endian.
 
 ## انظر أيضًا
 

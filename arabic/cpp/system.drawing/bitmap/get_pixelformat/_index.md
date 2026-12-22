@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Bitmap::get_PixelFormat"
+title: "System::Drawing::Bitmap::get_PixelFormat طريقة"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Bitmap::get_PixelFormat. تُرجع تنسيق البكسل للصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Bitmap::get_PixelFormat طريقة. يرجع تنسيق البكسل للصورة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/bitmap/get_pixelformat/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicsystemistreamwrapper/swap/
 ## BasicSystemIStreamWrapper::swap method
 
 
-استدعاء لتبديل *this و **right** إذا لم يكونا متساويين.
+استدعاء swap *this و **right** إذا لم يكونا متساويين.
 
 ```cpp
 void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStreamWrapper &right)
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStrea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يمين | BasicSystemIStreamWrapper\& | مرجع قيمة مضافة إلى الكائن ليتم تبديله |
+| يمين | BasicSystemIStreamWrapper\& | مرجع قيمة منقولة إلى الكائن لتبديله |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

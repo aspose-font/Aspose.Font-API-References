@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_Capacity طريقة"
+title: "طريقة System::IO::UnmanagedMemoryStream::get_Capacity"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::UnmanagedMemoryStream::get_Capacity طريقة. تُرجع السعة الحالية للذاكرة المؤقتة الأساسية في C++."
+description: "طريقة System::IO::UnmanagedMemoryStream::get_Capacity. تُرجع السعة الحالية لمخزن الذاكرة الأساسي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/unmanagedmemorystream/get_capacity/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/unmanagedmemorystream/get_capacity/
 ## UnmanagedMemoryStream::get_Capacity method
 
 
-يعيد السعة الحالية لمخزن الذاكرة الأساسي.
+يرجع السعة الحالية للمخزن المؤقت للذاكرة الأساسي.
 
 ```cpp
 virtual int64_t System::IO::UnmanagedMemoryStream::get_Capacity() const

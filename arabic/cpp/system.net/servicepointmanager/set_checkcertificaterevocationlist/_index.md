@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_CheckCertificateRevocationList طريقة"
+title: "طريقة System::Net::ServicePointManager::set_CheckCertificateRevocationList"
 linktitle: "set_CheckCertificateRevocationList"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::set_CheckCertificateRevocationList طريقة. يضبط قيمة تشير إلى ما إذا كان يجب فحص الشهادة مقابل قائمة إبطال سلطة الشهادات في C++."
+description: "طريقة System::Net::ServicePointManager::set_CheckCertificateRevocationList. تُعيّن قيمة تُشير إلى ما إذا كان يجب فحص الشهادة مقابل قائمة إبطال الشهادات للسلطة المصدرة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/servicepointmanager/set_checkcertificaterevocationlist/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/set_checkcertificaterevocationlist/
 ## ServicePointManager::set_CheckCertificateRevocationList method
 
 
-يضبط قيمة تشير إلى ما إذا كان يجب فحص الشهادة مقابل قائمة إبطال سلطة الشهادة.
+يضبط قيمة تشير إلى ما إذا كان يجب فحص الشهادة مقابل قائمة إبطال سلطة الشهادات.
 
 ```cpp
 static void System::Net::ServicePointManager::set_CheckCertificateRevocationList(bool value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_CheckCertificateRevocationList
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

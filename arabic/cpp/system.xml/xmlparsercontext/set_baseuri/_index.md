@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_BaseURI طريقة"
+title: "System::Xml::XmlParserContext::set_BaseURI method"
 linktitle: "set_BaseURI"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_BaseURI طريقة. يقوم بتعيين URI الأساسي في C++."
+description: "System::Xml::XmlParserContext::set_BaseURI method. يضبط عنوان URI الأساسي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlparsercontext/set_baseuri/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_BaseURI(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::TypeInfo::AddDefaultConstructor"
 linktitle: "AddDefaultConstructor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::AddDefaultConstructor. يضبط المُنشئ الافتراضي للنوع T في C++."
+description: "طريقة System::TypeInfo::AddDefaultConstructor. تعيين المُنشئ الافتراضي للنوع T في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/typeinfo/adddefaultconstructor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/typeinfo/adddefaultconstructor/
 ## TypeInfo::AddDefaultConstructor() method
 
 
-يضبط المُنشئ الافتراضي للنوع T.
+يضبط المنشئ الافتراضي للنوع T.
 
 ```cpp
 template<class T> void System::TypeInfo::AddDefaultConstructor()
@@ -24,7 +24,7 @@ template<class T> void System::TypeInfo::AddDefaultConstructor()
 ## TypeInfo::AddDefaultConstructor(DefaultConstructor) method
 
 
-يضبط المُنشئ الافتراضي بواسطة الـ functor الذي ينشئ نسخة من الفئة.
+يضبط المنشئ الافتراضي بواسطة الدالة الكائنية التي تنشئ نسخة من الفئة.
 
 ```cpp
 void System::TypeInfo::AddDefaultConstructor(DefaultConstructor method)
@@ -33,7 +33,7 @@ void System::TypeInfo::AddDefaultConstructor(DefaultConstructor method)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| طريقة | DefaultConstructor | functor التي تنشئ نسخة من الفئة |
+| طريقة | DefaultConstructor | functor الذي ينشئ نسخة من الفئة |
 
 ## انظر أيضًا
 

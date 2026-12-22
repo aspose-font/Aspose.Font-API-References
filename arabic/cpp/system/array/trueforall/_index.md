@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Array::TrueForAll"
+title: "System::Array::TrueForAll method"
 linktitle: "TrueForAll"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::TrueForAll. تحدد ما إذا كانت جميع العناصر في المصفوفة المحددة تحقق الشروط المحددة بواسطة الدالة الشرطية المحددة في C++."
+description: "System::Array::TrueForAll method. يحدد ما إذا كانت جميع العناصر في المصفوفة المحددة تفي بالشروط المحددة بواسطة الدالة الشرطية المحددة في C++."
 type: docs
-weight: 5900
+weight: 6100
 url: /ar/cpp/system/array/trueforall/
 ---
 ## Array::TrueForAll method
@@ -19,12 +19,12 @@ static bool System::Array<T>::TrueForAll(System::ArrayPtr<T> arr, System::Predic
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | عناصر [Array](../) التي يجب مطابقتها مع الشروط |
-| مطابقة | System::Predicate\<T\> | دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة |
+| arr | System::ArrayPtr\<T\> | [Array](../) العناصر التي يجب مطابقتها مع الشروط |
+| دالة شرطية تحدد الشروط لمطابقة عناصر المصفوفة ضدها | نسخة من العنصر الأول في المصفوفة الذي يحقق الشروط المحددة بواسطة الدالة الشرطية، وإلا القيمة الافتراضية من النوع T | طريقة System::Array::GetUpperBound |
 
 ### ReturnValue
 
-true إذا كانت جميع عناصر المصفوفة arr تحقق الشروط المحددة بواسطة الدالة الشرطية match، وإلا false
+true إذا كانت جميع عناصر المصفوفة arr تفي بالشروط المحددة بواسطة الدالة الشرطية match، وإلا false
 
 ## انظر أيضًا
 

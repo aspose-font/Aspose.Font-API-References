@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_publicid/
 ## XmlEntity::get_PublicId method
 
 
-يرجع قيمة المعرف العام في إعلان الكيان.
+يرجع قيمة المعرف العام في تعريف الكيان.
 
 ```cpp
 String System::Xml::XmlEntity::get_PublicId()
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_PublicId()
 
 ### ReturnValue
 
-المعرف العام في الكيان. إذا لم يكن هناك معرف عام، **nullptr** تُرجع.
+المعرف العام على الكيان. إذا لم يكن هناك معرف عام، يتم إرجاع **nullptr**.
 
 ## انظر أيضًا
 

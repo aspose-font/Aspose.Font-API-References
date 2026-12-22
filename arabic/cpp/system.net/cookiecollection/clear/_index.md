@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieCollection::Clear"
-linktitle: "Clear"
+title: "System::Net::CookieCollection::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::Clear. تُزيل جميع ملفات تعريف الارتباط من المجموعة في C++."
+description: "System::Net::CookieCollection::Clear طريقة. يزيل جميع ملفات تعريف الارتباط من المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/cookiecollection/clear/

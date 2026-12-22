@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace"
 linktitle: "set_RequestNamespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace طريقة. يحدد مساحة الاسم المرتبطة بطلب SOAP في C++."
+description: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace. تعيين مساحة الاسم المرتبطة بطلب SOAP في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_requestnamespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_reque
 ## SoapDocumentMethodAttribute::set_RequestNamespace method
 
 
-يضبط مساحة الاسم المرتبطة بطلب SOAP.
+يضبط النطاق (namespace) المرتبط بطلب SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestN
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

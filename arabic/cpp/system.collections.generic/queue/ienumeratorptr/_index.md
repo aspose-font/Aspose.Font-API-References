@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::IEnumeratorPtr تعريف نوع"
+title: "تعريف نوع System::Collections::Generic::Queue::IEnumeratorPtr"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::IEnumeratorPtr تعريف نوع. نوع المُعدِّد في C++."
+description: "تعريف نوع System::Collections::Generic::Queue::IEnumeratorPtr. نوع العداد في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.generic/queue/ienumeratorptr/

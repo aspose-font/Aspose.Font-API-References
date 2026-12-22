@@ -2,7 +2,7 @@
 title: "System::DateTime::get_Minute طريقة"
 linktitle: "get_Minute"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::get_Minute طريقة. تُرجع مكوّن الدقيقة من قيمة التاريخ والوقت التي يمثلها الكائن الحالي في C++."
+description: "System::DateTime::get_Minute طريقة. إرجاع مكوّن الدقائق لقيمة التاريخ والوقت التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system/datetime/get_minute/

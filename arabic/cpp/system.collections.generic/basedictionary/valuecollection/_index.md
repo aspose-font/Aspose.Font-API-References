@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::ValueCollection تعريف نوع"
-linktitle: "ValueCollection"
+title: "System::Collections::Generic::BaseDictionary::ValueCollection typedef"
+linktitle: "مجموعة القيم"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseDictionary::ValueCollection تعريف نوع. مجموعة القيم في C++."
+description: "System::Collections::Generic::BaseDictionary::ValueCollection typedef. مجموعة من القيم في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.collections.generic/basedictionary/valuecollection/

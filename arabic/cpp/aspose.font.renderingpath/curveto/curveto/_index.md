@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::RenderingPath::CurveTo::CurveTo"
+title: "Aspose::Font::RenderingPath::CurveTo::CurveTo منشئ"
 linktitle: "CurveTo"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::RenderingPath::CurveTo::CurveTo. ينشئ كائن CurveTo جديد في C++."
+description: "Aspose::Font::RenderingPath::CurveTo::CurveTo منشئ. يهيئ كائن CurveTo جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/curveto/curveto/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/curveto/curveto/
 ## CurveTo::CurveTo constructor
 
 
-ينشئ كائنًا جديدًا من نوع [CurveTo](../).
+يهيئ كائن [CurveTo](../) جديد.
 
 ```cpp
 Aspose::Font::RenderingPath::CurveTo::CurveTo(double x1, double y1, double x2, double y2, double x3, double y3)

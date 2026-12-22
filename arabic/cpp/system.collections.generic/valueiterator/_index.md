@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::ValueIterator فئة"
+title: "System::Collections::Generic::ValueIterator class"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ValueIterator فئة. مكرّر القاموس الذي يوفر الوصول إلى القيم في C++."
+description: "System::Collections::Generic::ValueIterator class. مكرّر القاموس الذي يوفر وصول القيم في C++."
 type: docs
-weight: 4800
+weight: 5300
 url: /ar/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class
@@ -20,17 +20,17 @@ template<typename Dict>class ValueIterator : public System::Details::NativeItera
 
 | معامل | الوصف |
 | --- | --- |
-| Dict | فئة [Dictionary](../dictionary/). |
+| Dict | [Dictionary](../dictionary/) فئة. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [CloneIterator](./cloneiterator/)() const override | ينسخ المكرِّر الحالي. |
+| [CloneIterator](./cloneiterator/)() const override | ينسخ المُكرِّر الحالي. |
 | [DecrementIterator](./decrementiterator/)() override | يحرك المكرّر خطوة إلى الخلف. |
 | [IncrementIterator](./incrementiterator/)() override | يحرك المكرّر خطوة إلى الأمام. |
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | يحرك المكرّر بعدد الخطوات المحدد. |
-| [ValueIterator](./valueiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | المُنشئ. |
-| [ValueIterator](./valueiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | المُنشئ. |
+| [ValueIterator](./valueiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | منشئ. |
+| [ValueIterator](./valueiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | منشئ. |
 | [ValueIterator](./valueiterator/)(ValueIterator\&&) | منشئ نقل. |
 | virtual [~ValueIterator](./~valueiterator/)() | المدمر. |
 

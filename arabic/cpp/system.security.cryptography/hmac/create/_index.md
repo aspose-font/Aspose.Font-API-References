@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::HMAC::Create"
+title: "System::Security::Cryptography::HMAC::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::HMAC::Create. غير مُنفَّذ في C++."
+description: "System::Security::Cryptography::HMAC::Create طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/hmac/create/

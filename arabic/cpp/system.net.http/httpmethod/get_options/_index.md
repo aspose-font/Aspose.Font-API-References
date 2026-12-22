@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpMethod::get_Options"
+title: "System::Net::Http::HttpMethod::get_Options طريقة"
 linktitle: "get_Options"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpMethod::get_Options. تُرجع طريقة HTTP ''OPTIONS'' في C++."
+description: "System::Net::Http::HttpMethod::get_Options طريقة. يرجع طريقة HTTP ''OPTIONS'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http/httpmethod/get_options/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpmethod/get_options/
 ## HttpMethod::get_Options method
 
 
-يرجع طريقة HTTP 'OPTIONS'.
+يعيد طريقة HTTP 'OPTIONS'.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Options()
@@ -24,7 +24,6 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Options(
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

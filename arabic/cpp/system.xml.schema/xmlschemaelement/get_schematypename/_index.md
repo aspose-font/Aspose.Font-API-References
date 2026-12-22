@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName"
 linktitle: "get_SchemaTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName. تُرجع اسم نوع البيانات المدمج المُعرّف في هذا المخطط أو مخطط آخر يُحدده الفضاء الاسمي المحدد في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName. تُرجع اسم نوع البيانات المدمج المُعرّف في هذا المخطط أو مخطط آخر مُشار إليه بواسطة مساحة الاسم المحددة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
 ## XmlSchemaElement::get_SchemaTypeName method
 
 
-يعيد اسم نوع بيانات مدمج معرف في هذا المخطط أو مخطط آخر يُحدده الفضاء الاسمي المحدد.
+يعيد اسم نوع بيانات مدمج معرف في هذا المخطط أو مخطط آخر يشير إليه الفضاء الاسمي المحدد.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName()

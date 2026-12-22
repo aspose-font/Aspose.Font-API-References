@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Web::Services::Soap"
+title: "System::Web::Services::Soap فئة"
 linktitle: "Soap"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Web::Services::Soap. تحتوي على الثوابت النصية لـ SOAP في C++."
+description: "System::Web::Services::Soap فئة. يحتوي على الثوابت النصية لـ SOAP في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services/soap/
@@ -25,7 +25,7 @@ class Soap
 
 | طريقة | الوصف |
 | --- | --- |
-| [Soap](./soap/)() | المنشئ الافتراضي محذوف. |
+| [Soap](./soap/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |

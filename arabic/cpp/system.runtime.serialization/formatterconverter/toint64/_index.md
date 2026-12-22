@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt64"
 linktitle: "ToInt64"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt64. يقوم بتحويل قيمة إلى int64_t في C++."
+description: "طريقة System::Runtime::Serialization::FormatterConverter::ToInt64. يحول قيمة إلى int64_t في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.runtime.serialization/formatterconverter/toint64/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/formatterconverter/toint64/
 ## FormatterConverter::ToInt64 method
 
 
-يقوم بتحويل قيمة إلى int64_t.
+يحوّل قيمة إلى int64_t.
 
 ```cpp
 int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::Shar
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream"
+title: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream طريقة"
 linktitle: "GetApplicationResourceStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream. تُرجع تدفق مورد تطبيق من URI المحدد في C++."
+description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream طريقة. تُرجِع تدفق مورد تطبيق من URI المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourcestream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourc
 ## IApplicationResourceStreamResolver::GetApplicationResourceStream method
 
 
-يعيد تدفق مورد التطبيق من عنوان URI المحدد.
+يرجع تدفق موارد التطبيق من عنوان URI المحدد.
 
 ```cpp
 virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream(SharedPtr<Uri> relativeUri)=0
@@ -19,7 +19,7 @@ virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::G
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| relativeUri | SharedPtr\<Uri\> | مسار URI النسبي. |
+| relativeUri | SharedPtr\<Uri\> | URI النسبي. |
 
 ### ReturnValue
 

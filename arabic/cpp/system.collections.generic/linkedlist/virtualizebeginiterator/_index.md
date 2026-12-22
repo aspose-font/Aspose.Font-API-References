@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method"
+title: "طريقة System::Collections::Generic::LinkedList::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method. يحصل على تنفيذ مؤشر البداية للحاوية الحالية في C++."
+description: "طريقة System::Collections::Generic::LinkedList::virtualizeBeginIterator. يحصل على تنفيذ مكرر البداية للحاوية الحالية في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.collections.generic/linkedlist/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Link
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

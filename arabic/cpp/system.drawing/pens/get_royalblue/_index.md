@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_RoyalBlue طريقة"
 linktitle: "get_RoyalBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_RoyalBlue طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية عشرية له قيمة #FF4169E1 في C++."
+description: "System::Drawing::Pens::get_RoyalBlue طريقة. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF4169E1 في C++."
 type: docs
 weight: 11600
 url: /ar/cpp/system.drawing/pens/get_royalblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_royalblue/
 ## Pens::get_RoyalBlue method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية عشرية له قيمة #FF4169E1.
+تُرجع كائنًا من [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FF4169E1.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_RoyalBlue()

@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_HashAlgorithm طريقة"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::get_HashAlgorithm طريقة. تُرجع خوارزمية التجزئة في C++."
+description: "System::Net::Security::SslStream::get_HashAlgorithm طريقة. تُرجِع خوارزمية التجزئة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.security/sslstream/get_hashalgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_hashalgorithm/
 ## SslStream::get_HashAlgorithm method
 
 
-يعيد خوارزمية التجزئة.
+يرجع خوارزمية التجزئة.
 
 ```cpp
 virtual System::Security::Authentication::HashAlgorithmType System::Net::Security::SslStream::get_HashAlgorithm()

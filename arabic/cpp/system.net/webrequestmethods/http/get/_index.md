@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Get حقل"
-linktitle: "احصل على"
+linktitle: "احصل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::Get حقل. تمثيل السلسلة للطريقة ''GET'' لبروتوكول HTTP في C++."
+description: "System::Net::WebRequestMethods::Http::Get حقل. تمثيل السلسلة للطريقة ''GET'' في HTTP بلغة C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webrequestmethods/http/get/

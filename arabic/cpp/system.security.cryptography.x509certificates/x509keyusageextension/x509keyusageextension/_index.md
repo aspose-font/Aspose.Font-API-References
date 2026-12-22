@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension"
+title: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension منشئ"
 linktitle: "X509KeyUsageExtension"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension. معلومات RTTI في C++."
+description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509keyusageextension/x509keyusageextension/
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 ## ملاحظات
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 ## انظر أيضًا
 
 * Class [X509KeyUsageExtension](../)
@@ -28,7 +28,7 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 ## X509KeyUsageExtension::X509KeyUsageExtension(const SharedPtr\<AsnEncodedData\>\&, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension(const SharedPtr<AsnEncodedData> &encoded_key_usage, bool critical)
@@ -38,19 +38,18 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | encoded_key_usage | const SharedPtr\<AsnEncodedData\>\& | البيانات المشفرة لاستخدامات المفتاح. |
-| حرجة | bool | إشارة الحرجية. |
+| حاسم | bool | علامة الحسم. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509KeyUsageExtension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X509KeyUsageExtension::X509KeyUsageExtension(X509KeyUsageFlags, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509KeyUsageExtension(X509KeyUsageFlags key_usages, bool critical)
@@ -60,7 +59,7 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | key_usages | X509KeyUsageFlags | استخدامات المفتاح. |
-| حرجة | bool | إشارة الحرجية. |
+| حاسم | bool | علامة الحسم. |
 
 ## انظر أيضًا
 

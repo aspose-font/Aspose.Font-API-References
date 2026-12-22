@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_From method"
+title: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_From"
 linktitle: "get_From"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_From method. يحصل على موضع يجب أن يبدأ منه إرسال البيانات في C++."
+description: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_From. تحصّل على موضع يجب أن يبدأ منه إرسال البيانات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_from/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_from/
 ## ContentRangeHeaderValue::get_From method
 
 
-يحصل على الموضع الذي يجب أن يبدأ منه إرسال البيانات.
+يحصل على الموضع الذي يجب أن يبدأ عنده إرسال البيانات.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_From()

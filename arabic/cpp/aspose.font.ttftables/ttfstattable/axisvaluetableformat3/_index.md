@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 class"
 linktitle: "AxisValueTableFormat3"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3. تمثل تنسيق جدول قيم المحور 3 في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 class. يمثل تنسيق جدول قيم المحور 3 في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/
@@ -20,9 +20,9 @@ class AxisValueTableFormat3 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 
 | طريقة | الوصف |
 | --- | --- |
-| [AxisValueTableFormat3](./axisvaluetableformat3/)(uint16_t, uint16_t, uint16_t, float, float) | المُنشئ. |
-| [get_AxisIndex](./get_axisindex/)() const | يحصل على الفهرس الصفري القاعدي في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. |
-| [get_LinkedValue](./get_linkedvalue/)() const | القيمة الرقمية لتعيين مرتبط بالنمط من هذه القيمة. |
+| [AxisValueTableFormat3](./axisvaluetableformat3/)(uint16_t, uint16_t, uint16_t, float, float) | منشئ. |
+| [get_AxisIndex](./get_axisindex/)() const | يحصل على الفهرس الصفري في مصفوفة سجلات المحور التي تحدد محور التغيير التصميمي الذي ينطبق عليه جدول قيم المحور. |
+| [get_LinkedValue](./get_linkedvalue/)() const | القيمة الرقمية لتخطيط مرتبط بالنمط من هذه القيمة. |
 | [get_Value](./get_value/)() const | القيمة الرقمية لهذه القيمة السمة. |
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMap::get_NewColor"
+title: "System::Drawing::Imaging::ColorMap::get_NewColor طريقة"
 linktitle: "get_NewColor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMap::get_NewColor. تُرجِع كائن Color الجديد الذي يمثل اللون الذي سيتم التحويل إليه في C++."
+description: "System::Drawing::Imaging::ColorMap::get_NewColor طريقة. تُرجِع كائن Color الجديد الذي يمثل اللون الذي سيتم التحويل إليه في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/colormap/get_newcolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormap/get_newcolor/
 ## ColorMap::get_NewColor method
 
 
-تُرجِع كائن [Color](../../../system.drawing/color/) الجديد الذي يمثل اللون الذي سيتم التحويل إليه.
+يُرجِع كائن [Color](../../../system.drawing/color/) الجديد الذي يمثل اللون الذي سيتم التحويل إليه.
 
 ```cpp
 Color System::Drawing::Imaging::ColorMap::get_NewColor() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Accept"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept method"
 linktitle: "get_Accept"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Accept. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept method. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_accept/
@@ -19,11 +19,11 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<MediaTypeWithQuali
 
 ### ReturnValue
 
-قيمة من رأس 'Accept'.
+قيمة رأس 'Accept'.
 ## ملاحظات
 
 
-يعيد قيمة من رأس 'Accept'.
+يعيد قيمة رأس 'Accept'.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::SetMinThreads طريقة"
+title: "طريقة System::Threading::ThreadPool::SetMinThreads"
 linktitle: "SetMinThreads"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::SetMinThreads طريقة. يحدد الحد الأدنى لعدد الخيوط المملوكة للتجمع في C++."
+description: "طريقة System::Threading::ThreadPool::SetMinThreads. يحدد الحد الأدنى لعدد الخيوط التي يمتلكها التجمع في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading/threadpool/setminthreads/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/threadpool/setminthreads/
 ## ThreadPool::SetMinThreads method
 
 
-يضبط الحد الأدنى لعدد الخيوط المملوكة للمجمع.
+يضبط الحد الأدنى لعدد الخيوط المملوكة من قبل التجمع.
 
 ```cpp
 static bool System::Threading::ThreadPool::SetMinThreads(int wt, int cpt)
@@ -24,7 +24,7 @@ static bool System::Threading::ThreadPool::SetMinThreads(int wt, int cpt)
 
 ### ReturnValue
 
-True إذا تم قبول المعلمات، false خلاف ذلك.
+True إذا تم قبول المعاملات، false خلاف ذلك.
 
 ## انظر أيضًا
 

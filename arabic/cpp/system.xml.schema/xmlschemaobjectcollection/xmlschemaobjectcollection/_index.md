@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection()
 ## XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr\<XmlSchemaObject\>\&) constructor
 
 
-يهيئ نسخة جديدة من الفئة [XmlSchemaObjectCollection](../) التي تستقبل [XmlSchemaObject](../../xmlschemaobject/).
+يهيئ نسخة جديدة من الفئة [XmlSchemaObjectCollection](../) التي تأخذ [XmlSchemaObject](../../xmlschemaobject/).
 
 ```cpp
 System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr<XmlSchemaObject> &parent)
@@ -33,7 +33,7 @@ System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| parent | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/). |
+| parent | const SharedPtr\<XmlSchemaObject\>\& | الـ [XmlSchemaObject](../../xmlschemaobject/). |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Encrypt"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt طريقة"
 linktitle: "تشفير"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::Encrypt. تقوم بتشفير البيانات المدخلة باستخدام وضع الحشو المحدد في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Encrypt طريقة. يشفر البيانات المدخلة باستخدام وضع الحشو المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/encrypt/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/encrypt/
 ## RSACryptoServiceProvider::Encrypt(ByteArrayPtr, SharedPtr\<RSAEncryptionPadding\>) method
 
 
-يشفر البيانات المدخلة باستخدام وضع الحشو المحدد.
+تشفير البيانات المدخلة باستخدام وضع الحشو المحدد.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding) override
@@ -19,12 +19,12 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) مصفوفة لتشفيرها. |
+| data | ByteArrayPtr | مصفوفة [Byte](../../../system/byte/) للتشفير. |
 | حشو | SharedPtr\<RSAEncryptionPadding\> | وضع الحشو. |
 
 ### ReturnValue
 
-بيانات مشفّرة بصيغة مصفوفة بايت.
+البيانات المشفرة في صيغة مصفوفة بايت.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Encrypt(c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rgb | const ByteArrayPtr\& | [Data](../../../system.data/) للتشفير. |
-| use_oaep | bool | True لاستخدام حشو OAEP، false لاستخدام حشو PKCS#1 v1.5. |
+| use_oaep | bool | صحيح لاستخدام حشو OAEP، خطأ لاستخدام حشو PKCS#1 v1.5. |
 
 ### ReturnValue
 

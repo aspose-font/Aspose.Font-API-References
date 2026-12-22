@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Concurrent::ConcurrentDictionary::Add"
-linktitle: "Add"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Add طريقة"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Concurrent::ConcurrentDictionary::Add. يضيف قيمة إلى القاموس في C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Add طريقة. يضيف القيمة إلى القاموس في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.concurrent/concurrentdictionary/add/
@@ -19,8 +19,8 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح للإضافة. |
-| قيمة | const TValue\& | القيمة للإضافة. |
+| key | const TKey\& | المفتاح للإضافة. |
+| القيمة | const TValue\& | القيمة للإضافة. |
 
 ## انظر أيضًا
 

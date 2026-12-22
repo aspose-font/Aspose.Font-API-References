@@ -2,7 +2,7 @@
 title: "منشئ Aspose::Font::TtfTables::TtfNameTable::NameRecord::NameRecord"
 linktitle: "NameRecord"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ NameRecord الخاص بفئة Aspose::Font::TtfTables::TtfNameTable::NameRecord في C++."
+description: "كيفية استخدام منشئ NameRecord لفئة Aspose::Font::TtfTables::TtfNameTable::NameRecord في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/namerecord/namerecord/

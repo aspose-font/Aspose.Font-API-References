@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::Title حقل"
+title: "حقل Aspose::Font::AssemblyConstants::Title"
 linktitle: "العنوان"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل العنوان في فئة Aspose::Font::AssemblyConstants في C++."
+description: "كيفية استخدام حقل Title من الفئة Aspose::Font::AssemblyConstants في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font/assemblyconstants/title/

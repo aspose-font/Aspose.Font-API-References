@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorPalettePtr typedef"
 linktitle: "ColorPalettePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorPalettePtr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من الفئة ColorPalette في C++."
+description: "System::Drawing::Imaging::ColorPalettePtr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من فئة ColorPalette في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.drawing.imaging/colorpaletteptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colorpaletteptr/
 ## ColorPalettePtr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من الفئة [ColorPalette](../colorpalette/).
+اسم مستعار لمؤشر مشترك إلى نسخة من فئة [ColorPalette](../colorpalette/).
 
 ```cpp
 typedef SharedPtr<ColorPalette> System::Drawing::Imaging::ColorPalettePtr

@@ -2,9 +2,9 @@
 title: "فئة System::Collections::Generic::ReverseEnumerator"
 linktitle: "ReverseEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::ReverseEnumerator. مكرّر يعيد التكرار عكسيًا عبر الحاوية. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Collections::Generic::ReverseEnumerator. مكرّر يتنقل عكسيًا عبر الحاوية. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التأكيد. دائمًا غلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 3800
+weight: 4300
 url: /ar/cpp/system.collections.generic/reverseenumerator/
 ---
 ## ReverseEnumerator class
@@ -19,7 +19,7 @@ template<typename Container,typename Element>class ReverseEnumerator : public Sy
 
 | معامل | الوصف |
 | --- | --- |
-| حاوية | حاوية للتكرار عبرها. |
+| حاوية | حاوية للتنقل عبرها. |
 | Element | نوع العنصر. |
 ## الطرق
 
@@ -29,7 +29,7 @@ template<typename Container,typename Element>class ReverseEnumerator : public Sy
 | [IsValid](./isvalid/)() const | يتحقق مما إذا تم استدعاء [MoveNext()](./movenext/) ولم يتم الوصول إلى النهاية. |
 | [MoveNext](./movenext/)() override | زيادة على نمط المكرّر. |
 | [Reset](./reset/)() override | يعيد ضبط المكرّر للسماح بإعادة تعداد العناصر. |
-| [ReverseEnumerator](./reverseenumerator/)(const Object::ptr\&, Container\&) | يُهيّئ المكرّر. |
+| [ReverseEnumerator](./reverseenumerator/)(const Object::ptr\&, Container\&) | يُهيئ المكرّر. |
 | virtual [~ReverseEnumerator](./~reverseenumerator/)() | المدمر. |
 
 ## انظر أيضًا

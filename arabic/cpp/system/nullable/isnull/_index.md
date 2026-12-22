@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Nullable::IsNull "
+title: "طريقة System::Nullable::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::IsNull method. تحدد ما إذا كان الكائن الحالي يمثل قيمة فارغة في C++."
+description: "طريقة System::Nullable::IsNull. تحدد ما إذا كان الكائن الحالي يمثل قيمة فارغة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/nullable/isnull/

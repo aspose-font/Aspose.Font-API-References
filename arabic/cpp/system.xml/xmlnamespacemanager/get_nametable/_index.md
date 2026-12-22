@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/get_nametable/
 ## XmlNamespaceManager::get_NameTable method
 
 
-تُرجع الـ [XmlNameTable](../../xmlnametable/) المرتبط بهذا الكائن.
+تُرجع الـ[XmlNameTable](../../xmlnametable/) المرتبط بهذا الكائن.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlNamespaceManager::get_NameTable()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlNamespaceManager::get_NameTable(
 
 ### ReturnValue
 
-الـ [XmlNameTable](../../xmlnametable/) المستخدم من قبل هذا الكائن.
+الـ[XmlNameTable](../../xmlnametable/) المستخدم بواسطة هذا الكائن.
 
 ## انظر أيضًا
 

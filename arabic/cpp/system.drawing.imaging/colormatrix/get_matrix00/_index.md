@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix00 طريقة"
 linktitle: "get_Matrix00"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix00 طريقة. يرجع قيمة في الصف 0 والعمود 0 في C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix00 طريقة. تُرجع قيمة في الصف صفر والعمود صفر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix00/

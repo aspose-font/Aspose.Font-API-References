@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::Compile"
+title: "System::Xml::XPath::XPathNavigator::Compile طريقة"
 linktitle: "Compile"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::Compile. تُجمع سلسلة تمثل تعبير XPath وتُرجع كائن XPathExpression في C++."
+description: "System::Xml::XPath::XPathNavigator::Compile طريقة. يَجمع سلسلة تمثل تعبير XPath ويُرجع كائن XPathExpression في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.xpath/xpathnavigator/compile/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/compile/
 ## XPathNavigator::Compile method
 
 
-تُجمع سلسلة تمثل تعبير [XPath](../../) وتُرجع كائن [XPathExpression](../../xpathexpression/).
+يَجمع سلسلة تمثل تعبير [XPath](../../) ويُرجع كائن [XPathExpression](../../xpathexpression/).
 
 ```cpp
 virtual SharedPtr<XPathExpression> System::Xml::XPath::XPathNavigator::Compile(String xpath)

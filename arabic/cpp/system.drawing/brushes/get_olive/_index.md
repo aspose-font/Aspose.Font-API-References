@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Olive طريقة"
+title: "طريقة System::Drawing::Brushes::get_Olive"
 linktitle: "get_Olive"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Olive طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FF808000 في C++."
+description: "طريقة System::Drawing::Brushes::get_Olive. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF808000 في C++."
 type: docs
 weight: 9800
 url: /ar/cpp/system.drawing/brushes/get_olive/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_olive/
 ## Brushes::get_Olive method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF808000.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF808000.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Olive()

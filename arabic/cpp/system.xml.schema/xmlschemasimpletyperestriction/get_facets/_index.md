@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets طريقة"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets method"
 linktitle: "get_Facets"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets طريقة. تُرجع Facet من XmlSchema في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets method. يرجع Facet من XmlSchema في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_facets/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_facets/
 ## XmlSchemaSimpleTypeRestriction::get_Facets method
 
 
-يعيد [Xml](../../../system.xml/)[Schema](../../) facet.
+تُرجع جزءًا من [Xml](../../../system.xml/)[Schema](../../).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeRes
 
 ### ReturnValue
 
-إحدى فئات facet التالية: [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
+إحدى فئات الجزء التالية: [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
 
 ## انظر أيضًا
 

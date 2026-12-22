@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_TimeOfDay طريقة"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_TimeOfDay طريقة. يحصل على وقت اليوم من الكائن الحالي في C++."
+description: "System::DateTimeOffset::get_TimeOfDay طريقة. يحصل على وقت اليوم للكائن الحالي في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system/datetimeoffset/get_timeofday/

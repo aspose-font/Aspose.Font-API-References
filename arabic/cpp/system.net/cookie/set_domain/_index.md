@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Domain method"
+title: "System::Net::Cookie::set_Domain طريقة"
 linktitle: "set_Domain"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::set_Domain method. يحدد قيمة السمة ''Domain'' في C++."
+description: "System::Net::Cookie::set_Domain طريقة. يحدد قيمة السمة ''Domain'' في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net/cookie/set_domain/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_domain/
 ## Cookie::set_Domain method
 
 
-يضبط قيمة سمة 'Domain'.
+يضبط قيمة الخاصية 'Domain'.
 
 ```cpp
 void System::Net::Cookie::set_Domain(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Domain(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::IO::File::GetCreationTimeUtc"
 linktitle: "GetCreationTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::File::GetCreationTimeUtc method. تُرجع وقت إنشاء الكيان المحدد كوقت UTC في C++."
+description: "طريقة System::IO::File::GetCreationTimeUtc. تُرجع وقت الإنشاء للكيان المحدد كوقت UTC في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/file/getcreationtimeutc/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/getcreationtimeutc/
 ## File::GetCreationTimeUtc method
 
 
-يعيد وقت الإنشاء للكيان المحدد بتوقيت UTC.
+يعيد وقت إنشاء الكيان المحدد بتوقيت UTC.
 
 ```cpp
 static DateTime System::IO::File::GetCreationTimeUtc(const String &path)

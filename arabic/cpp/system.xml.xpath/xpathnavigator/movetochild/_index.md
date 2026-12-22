@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::MoveToChild"
 linktitle: "MoveToChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToChild. تنقل XPathNavigator إلى العقدة الفرعية التي لها الاسم المحلي ومعرف مساحة الاسم المحدد في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToChild. تنقل XPathNavigator إلى العقدة الفرعية التي لها الاسم المحلي ومعرّف مساحة الاسم المحدد في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetochild/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetochild/
 ## XPathNavigator::MoveToChild(String, String) method
 
 
-ينقل الـ [XPathNavigator](../) إلى العقدة الفرعية التي لها الاسم المحلي ومعرف مساحة الاسم المحدد.
+ينقل [XPathNavigator](../) إلى العقدة الفرعية التي لها الاسم المحلي ومعرّف مساحة الاسم المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعقدة الفرعية التي سيتم الانتقال إليها. |
-| namespaceURI | String | معرف مساحة الاسم للعقدة الفرعية التي سيتم الانتقال إليها. |
+| localName | سلسلة | الاسم المحلي للعقدة الفرعية التي سيتم الانتقال إليها. |
+| namespaceURI | سلسلة | معرّف مساحة الاسم للعقدة الفرعية التي سيتم الانتقال إليها. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, S
 ## XPathNavigator::MoveToChild(XPathNodeType) method
 
 
-ينقل الـ [XPathNavigator](../) إلى العقدة الفرعية من نوع [XPathNodeType](../../xpathnodetype/) المحدد.
+ينقل [XPathNavigator](../) إلى العقدة الفرعية من نوع [XPathNodeType](../../xpathnodetype/) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(XPathNodeType type)

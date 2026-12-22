@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendarPtr تعريف نوع"
+title: "System::Globalization::HebrewCalendarPtr typedef"
 linktitle: "HebrewCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HebrewCalendarPtr تعريف نوع. نوع مؤشر HebrewCalendar في C++."
+description: "System::Globalization::HebrewCalendarPtr typedef. نوع مؤشر HebrewCalendar في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.globalization/hebrewcalendarptr/

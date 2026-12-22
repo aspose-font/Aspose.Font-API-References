@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Remove طريقة"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::Schema::XmlSchemaObjectCollection::Remove طريقة. يزيل XmlSchemaObject من XmlSchemaObjectCollection في C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::Remove(const SharedPtr<XmlS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/) المراد إزالته. |
+| item | const SharedPtr\<XmlSchemaObject\>\& | الـ [XmlSchemaObject](../../xmlschemaobject/) للإزالة. |
 
 ## انظر أيضًا
 

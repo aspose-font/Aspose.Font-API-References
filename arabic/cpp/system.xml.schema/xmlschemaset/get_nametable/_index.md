@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_NameTable method. يُرجِع جدول XmlNameTable الافتراضي المستخدم من قبل XmlSchemaSet عند تحميل مخططات تعريف لغة XML Schema (XSD) الجديدة في C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_NameTable method. يعيد جدول XmlNameTable الافتراضي المستخدم من قبل XmlSchemaSet عند تحميل مخططات تعريف لغة XML (XSD) الجديدة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.schema/xmlschemaset/get_nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/get_nametable/
 ## XmlSchemaSet::get_NameTable method
 
 
-يُرجِع جدول [XmlNameTable](../../../system.xml/xmlnametable/) الافتراضي المستخدم من قبل [XmlSchemaSet](../) عند تحميل مخططات تعريف لغة XML [Schema](../../) (XSD) الجديدة.
+يعيد جدول [XmlNameTable](../../../system.xml/xmlnametable/) الافتراضي المستخدم من قبل [XmlSchemaSet](../) عند تحميل مخططات تعريف لغة XML (XSD) الجديدة.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
 
 ### ReturnValue
 
-جدول كائنات السلاسل الذرية.
+جدول لكائنات السلاسل الذرية.
 
 ## انظر أيضًا
 

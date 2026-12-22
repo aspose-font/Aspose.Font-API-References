@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/pointee_/
 ## Pointee_ typedef
 
 
-نوع المؤشر إليه.
+النوع المشار إليه.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PositiveSign طريقة"
+title: "System::Globalization::NumberFormatInfo::set_PositiveSign method"
 linktitle: "set_PositiveSign"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PositiveSign طريقة. يحدد الإشارة الإيجابية في C++."
+description: "System::Globalization::NumberFormatInfo::set_PositiveSign method. يحدد العلامة الإيجابية في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.globalization/numberformatinfo/set_positivesign/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_positivesign/
 ## NumberFormatInfo::set_PositiveSign method
 
 
-يضبط العلامة الموجبة.
+يضبط العلامة الإيجابية.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PositiveSign(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveSign(const String &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | الإشارة الإيجابية. |
+| القيمة | const String\& | العلامة الإيجابية. |
 
 ## انظر أيضًا
 

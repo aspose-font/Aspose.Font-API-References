@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::ToXmlString"
+title: "System::Security::Cryptography::RSA::ToXmlString طريقة"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::ToXmlString. تصدّر جميع المعلمات بصيغة XML في C++."
+description: "System::Security::Cryptography::RSA::ToXmlString طريقة. يصدر جميع المعلمات بتنسيق XML في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography/rsa/toxmlstring/
@@ -23,7 +23,7 @@ String System::Security::Cryptography::RSA::ToXmlString(bool include_private_par
 
 ### ReturnValue
 
-معلمات مُشفّرة بصيغة XML.
+معلمات مشفرة بصيغة XML.
 
 ## انظر أيضًا
 

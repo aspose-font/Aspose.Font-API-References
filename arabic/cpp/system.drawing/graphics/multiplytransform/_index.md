@@ -19,8 +19,8 @@ void System::Drawing::Graphics::MultiplyTransform(const SharedPtr<Drawing2D::Mat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | المصفوفة التي ستُضرب بها مصفوفة التحويل العالمية لكائن [Graphics](../) الحالي |
-| ترتيب | Drawing2D::MatrixOrder | ترتيب الضرب |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | المصفوفة التي تُضرب بها مصفوفة التحويل العالمية لكائن [Graphics](../) الحالي |
+| الترتيب | Drawing2D::MatrixOrder | ترتيب الضرب |
 
 ## انظر أيضًا
 

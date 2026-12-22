@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_IsMetric طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_IsMetric"
 linktitle: "get_IsMetric"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfo::get_IsMetric طريقة. يتحقق مما إذا كانت المنطقة تستخدم النظام المتري في C++."
+description: "طريقة System::Globalization::RegionInfo::get_IsMetric. يتحقق مما إذا كانت المنطقة تستخدم النظام المتري في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/regioninfo/get_ismetric/
@@ -19,7 +19,7 @@ virtual bool System::Globalization::RegionInfo::get_IsMetric() const
 
 ### ReturnValue
 
-صحيح إذا كانت المنطقة تستخدم النظام المتري، خطأ خلاف ذلك.
+صحيح إذا كانت المنطقة تستخدم النظام المتري، وإلا خطأ.
 
 ## انظر أيضًا
 

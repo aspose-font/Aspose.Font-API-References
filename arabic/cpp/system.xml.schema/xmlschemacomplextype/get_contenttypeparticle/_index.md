@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle طريقة"
 linktitle: "get_ContentTypeParticle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle طريقة. تُرجِع الجسيم الذي يحمل قيمة ما بعد التجميع لجزء XmlSchemaComplexType::get_ContentType في C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle طريقة. يرجع الجسيم الذي يحمل قيمة ما بعد التجميع للجزء XmlSchemaComplexType::get_ContentType في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contenttypeparticle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contenttypeparticle/
 ## XmlSchemaComplexType::get_ContentTypeParticle method
 
 
-تُرجِع الجسيم الذي يحمل قيمة ما بعد التجميع لجزء [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
+يرجع الجسيم الذي يحمل قيمة ما بعد التجميع للجزء [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Cont
 
 ### ReturnValue
 
-الجسيم لنوع المحتوى. قيمة ما بعد التجميع لجزء [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
+الجسيم لنوع المحتوى. قيمة ما بعد التجميع للجزء [XmlSchemaComplexType::get_ContentType](../get_contenttype/).
 
 ## انظر أيضًا
 

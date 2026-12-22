@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IPHostEntry::get_Aliases"
+title: "System::Net::IPHostEntry::get_Aliases طريقة"
 linktitle: "get_Aliases"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPHostEntry::get_Aliases. يحصل على مجموعة الأسماء المستعارة للمضيف في C++."
+description: "System::Net::IPHostEntry::get_Aliases طريقة. يحصل على مجموعة الأسماء المستعارة للمضيف في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/iphostentry/get_aliases/

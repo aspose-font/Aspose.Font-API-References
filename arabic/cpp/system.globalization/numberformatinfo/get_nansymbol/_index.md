@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::get_NaNSymbol"
+title: "System::Globalization::NumberFormatInfo::get_NaNSymbol طريقة"
 linktitle: "get_NaNSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_NaNSymbol طريقة. يحصل على رمز Not-a-Number في C++."
+description: "System::Globalization::NumberFormatInfo::get_NaNSymbol طريقة. يحصل على رمز غير عدد (Not-a-Number) في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.globalization/numberformatinfo/get_nansymbol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/get_nansymbol/
 ## NumberFormatInfo::get_NaNSymbol method
 
 
-يحصل على رمز غير رقم.
+يحصل على رمز غير عدد.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NaNSymbol() const
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_NaNSymbol() const
 
 ### ReturnValue
 
-رمز Not-a-Number.
+رمز غير عدد.
 
 ## انظر أيضًا
 

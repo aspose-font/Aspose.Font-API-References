@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_CurrencySymbol طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_CurrencySymbol"
 linktitle: "set_CurrencySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencySymbol طريقة. يحدد رمز العملة في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_CurrencySymbol. تقوم بتعيين رمز العملة في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencysymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencySymbol(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | رمز العملة. |
+| القيمة | const String\& | رمز العملة. |
 
 ## انظر أيضًا
 

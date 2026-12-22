@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString method"
 linktitle: "AddString"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString method. يضيف السلسلة إلى بنية CFF String INDEX في C++."
+description: "طريقة Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString. يضيف السلسلة إلى بنية فهرس السلاسل CFF في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
 يضيف سلسلة إلى بنية CFF String INDEX.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(System::String value)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(const System::String &value)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | قيمة السلسلة |
+| القيمة | const System::String\& | قيمة السلسلة |
 
 ## انظر أيضًا
 

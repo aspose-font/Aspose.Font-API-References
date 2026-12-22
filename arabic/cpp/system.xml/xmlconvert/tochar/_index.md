@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::ToChar"
+title: "System::Xml::XmlConvert::ToChar method"
 linktitle: "ToChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToChar. تقوم بتحويل String إلى ما يعادل Char في C++."
+description: "System::Xml::XmlConvert::ToChar method. يحول الـString إلى مكافئ Char في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlconvert/tochar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/tochar/
 ## XmlConvert::ToChar method
 
 
-يقوم بتحويل [String](../../../system/string/) إلى ما يعادل [Char](../../../system/char/).
+يحول الـ[String](../../../system/string/) إلى مكافئ [Char](../../../system/char/).
 
 ```cpp
 static char16_t System::Xml::XmlConvert::ToChar(const String &s)
@@ -23,7 +23,7 @@ static char16_t System::Xml::XmlConvert::ToChar(const String &s)
 
 ### ReturnValue
 
-‏**[Char](../../../system/char/)** تمثّل الحرف الواحد.
+ـ **[Char](../../../system/char/)** تمثّل الحرف الواحد.
 
 ## انظر أيضًا
 

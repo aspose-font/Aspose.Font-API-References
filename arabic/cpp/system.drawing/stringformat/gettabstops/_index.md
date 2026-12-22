@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::GetTabStops طريقة"
+title: "طريقة System::Drawing::StringFormat::GetTabStops"
 linktitle: "GetTabStops"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::StringFormat::GetTabStops. تُرجع مواضع التبويب للكائن StringFormat الحالي في C++."
+description: "طريقة System::Drawing::StringFormat::GetTabStops. تُرجع مواضع التبويب لكائن StringFormat الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/stringformat/gettabstops/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/gettabstops/
 ## StringFormat::GetTabStops method
 
 
-تُرجع مواضع التبويب للكائن [StringFormat](../) الحالي.
+تُرجع مواضع التبويب لكائن [StringFormat](../) الحالي.
 
 ```cpp
 ArrayPtr<float> System::Drawing::StringFormat::GetTabStops(float &first_tab_offset) const
@@ -19,11 +19,11 @@ ArrayPtr<float> System::Drawing::StringFormat::GetTabStops(float &first_tab_offs
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| first_tab_offset | float\& | Output argumnt; يحتوي على عدد المسافات بين بداية سطر النص وأول موضع تبويب. |
+| first_tab_offset | float\& | Output argumnt; يحتوي على عدد المسافات بين بداية سطر النص وأول موضع تبويب |
 
 ### ReturnValue
 
-مصفوفة تحتوي على قيم تمثل عدد المسافات بين مواضع التبويب.
+مصفوفة تحتوي على قيم تمثل عدد المسافات بين مواضع التبويب
 
 ## انظر أيضًا
 

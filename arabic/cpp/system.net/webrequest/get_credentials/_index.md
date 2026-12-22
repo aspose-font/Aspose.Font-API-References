@@ -2,7 +2,7 @@
 title: "طريقة System::Net::WebRequest::get_Credentials"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::get_Credentials. يحصل على معلومات المصادقة المرتبطة بالطلب الحالي في C++."
+description: "طريقة System::Net::WebRequest::get_Credentials. تحصل على معلومات المصادقة المرتبطة بالطلب الحالي في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net/webrequest/get_credentials/

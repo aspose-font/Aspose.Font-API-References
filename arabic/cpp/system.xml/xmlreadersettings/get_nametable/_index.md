@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReaderSettings::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_NameTable. تُرجع XmlNameTable المستخدم للمقارنات السلسلية المتجذرة في C++."
+description: "طريقة System::Xml::XmlReaderSettings::get_NameTable. تُرجِع XmlNameTable المستخدمة لمقارنات السلاسل الذرية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml/xmlreadersettings/get_nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_nametable/
 ## XmlReaderSettings::get_NameTable method
 
 
-تُرجع الـ [XmlNameTable](../../xmlnametable/) المستخدم للمقارنات السلسلية المتجذرة.
+تُرجِع [XmlNameTable](../../xmlnametable/) المستخدمة لمقارنات السلاسل الذرية.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlReaderSettings::get_NameTable()
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlReaderSettings::get_NameTable()
 
 ### ReturnValue
 
-الـ [XmlNameTable](../../xmlnametable/) الذي يخزن جميع السلاسل المتجذرة المستخدمة من قبل جميع كائنات [XmlReader](../../xmlreader/) التي تم إنشاؤها باستخدام كائن [XmlReaderSettings](../) هذا. القيمة الافتراضية هي **nullptr**. سيستخدم كائن [XmlReader](../../xmlreader/) المُنشأ جدول أسماء جديد فارغ [NameTable](../../nametable/) إذا كانت هذه القيمة **nullptr**.
+‏[XmlNameTable](../../xmlnametable/) الذي يخزن جميع السلاسل الذرية المستخدمة من قبل جميع كائنات [XmlReader](../../xmlreader/) التي تم إنشاؤها باستخدام كائن [XmlReaderSettings](../) هذا. الافتراضي هو **nullptr**. ستستخدم كائن [XmlReader](../../xmlreader/) المُنشأ [NameTable](../../nametable/) جديد فارغ إذا كانت هذه القيمة **nullptr**.
 
 ## انظر أيضًا
 

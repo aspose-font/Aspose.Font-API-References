@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/bufferedstream/get_length/
 ## BufferedStream::get_Length method
 
 
-يرجع طول التدفق.
+يعيد طول التدفق.
 
 ```cpp
 virtual int64_t System::IO::BufferedStream::get_Length() const override

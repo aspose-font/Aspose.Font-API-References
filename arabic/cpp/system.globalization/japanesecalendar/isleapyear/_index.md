@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::IsLeapYear طريقة"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapYear طريقة. يتحقق مما إذا كانت السنة كبيسة في C++."
+description: "System::Globalization::JapaneseCalendar::IsLeapYear طريقة. يتحقق مما إذا كان العام سنة كبيسة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.globalization/japanesecalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ bool System::Globalization::JapaneseCalendar::IsLeapYear(int year, int era) cons
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 

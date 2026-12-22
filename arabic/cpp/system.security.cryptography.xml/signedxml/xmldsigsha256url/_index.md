@@ -1,8 +1,8 @@
 ---
-title: "الحقل System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA256Url"
+title: "حقل System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA256Url"
 linktitle: "XmlDsigSHA256Url"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام الحقل XmlDsigSHA256Url في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام حقل XmlDsigSHA256Url من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.security.cryptography.xml/signedxml/xmldsigsha256url/

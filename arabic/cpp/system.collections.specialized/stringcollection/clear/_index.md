@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Clear طريقة"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Specialized::StringCollection::Clear طريقة. يحذف جميع العناصر في C++."
 type: docs

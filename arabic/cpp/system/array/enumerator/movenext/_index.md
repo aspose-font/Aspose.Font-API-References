@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::MoveNext طريقة"
+title: "طريقة System::Array::Enumerator::Reset"
 linktitle: "MoveNext"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Enumerator::MoveNext طريقة. يتحقق مما إذا كان فهرس العنصر الحالي لا يشير إلى العنصر الأخير في المصفوفة ويقدمه إذا لم يكن كذلك في C++."
+description: "طريقة System::Array::Enumerator::Reset. تعيد تعيين فهرس العنصر الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/array/enumerator/movenext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/array/enumerator/movenext/
 ## Enumerator::MoveNext method
 
 
-يتحقق مما إذا كان فهرس العنصر الحالي لا يشير إلى العنصر الأخير في المصفوفة ويتقدمه إذا لم يكن كذلك.
+يتحقق مما إذا كان فهرس العنصر الحالي لا يشير إلى العنصر الأخير في المصفوفة ويتقدم إذا لم يكن كذلك.
 
 ```cpp
 virtual bool System::Array<T>::Enumerator::MoveNext() override
@@ -19,7 +19,7 @@ virtual bool System::Array<T>::Enumerator::MoveNext() override
 
 ### ReturnValue
 
-صحيح إذا لم يكن فهرس العنصر الحالي يشير إلى العنصر الأخير في المصفوفة قبل أن يتم تقديمه، وإلا - خطأ
+منشئ System::Array::Enumerator::Enumerator
 
 ## انظر أيضًا
 

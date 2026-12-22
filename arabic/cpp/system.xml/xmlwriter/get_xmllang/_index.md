@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::get_XmlLang"
+title: "System::Xml::XmlWriter::get_XmlLang method"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::get_XmlLang. عند تجاوزها في فئة مشتقة، تحصل على نطاق xml:lang الحالي في C++."
+description: "System::Xml::XmlWriter::get_XmlLang method. عندما يتم تجاوزها في فئة مشتقة، تحصل على نطاق xml:lang الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlwriter/get_xmllang/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/get_xmllang/
 ## XmlWriter::get_XmlLang method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على نطاق **xml:lang** الحالي.
+عند تجاوزها في فئة مشتقة، يحصل على نطاق **xml:lang** الحالي.
 
 ```cpp
 virtual String System::Xml::XmlWriter::get_XmlLang()
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlWriter::get_XmlLang()
 
 ### ReturnValue
 
-النطاق الحالي لـ **xml:lang**.
+نطاق **xml:lang** الحالي.
 
 ## انظر أيضًا
 

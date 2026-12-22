@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::ReadAllLines"
+title: "System::IO::File::ReadAllLines طريقة"
 linktitle: "ReadAllLines"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::ReadAllLines. تقرأ محتوى ملف النص المحدد سطرًا بسطر إلى مصفوفة من السلاسل باستخدام ترميز الأحرف المحدد في C++."
+description: "System::IO::File::ReadAllLines طريقة. يقرأ محتوى ملف النص المحدد سطرًا بسطر إلى مصفوفة من السلاسل باستخدام ترميز الأحرف المحدد في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.io/file/readalllines/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/readalllines/
 ## File::ReadAllLines method
 
 
-يقرأ محتوى ملف النص المحدد سطرًا بسطر إلى مصفوفة من السلاسل باستخدام الترميز الأحرف المحدد.
+يقرأ محتوى الملف النصي المحدد سطرًا بسطر إلى مصفوفة من السلاسل باستخدام ترميز الأحرف المحدد.
 
 ```cpp
 static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -19,12 +19,12 @@ static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم قراءته |
-| encoding | const EncodingPtr\& | ترميز الأحرف الذي سيُستخدم |
+| مسار | const String\& | مسار الملف للقراءة |
+| encoding | const EncodingPtr\& | ترميز الأحرف المستخدم |
 
 ### ReturnValue
 
-مصفوفة سلاسل، كل عنصر فيها يمثل سطرًا واحدًا من الملف المحدد
+مصفوفة سلاسل حيث يمثل كل عنصر سطرًا واحدًا من الملف المحدد
 
 ## انظر أيضًا
 

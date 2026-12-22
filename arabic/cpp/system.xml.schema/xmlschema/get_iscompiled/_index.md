@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_IsCompiled طريقة"
 linktitle: "get_IsCompiled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_IsCompiled طريقة. يشير إلى ما إذا تم تجميع المخطط في C++."
+description: "System::Xml::Schema::XmlSchema::get_IsCompiled طريقة. تشير إلى ما إذا تم تجميع المخطط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml.schema/xmlschema/get_iscompiled/

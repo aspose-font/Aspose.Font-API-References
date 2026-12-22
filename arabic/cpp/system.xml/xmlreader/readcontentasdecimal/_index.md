@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsDecimal method"
+title: "طريقة System::Xml::XmlReader::ReadContentAsDecimal"
 linktitle: "ReadContentAsDecimal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadContentAsDecimal method. يقرأ محتوى النص في الموضع الحالي ككائن Decimal في C++."
+description: "طريقة System::Xml::XmlReader::ReadContentAsDecimal. تقرأ محتوى النص في الموضع الحالي ككائن Decimal في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.xml/xmlreader/readcontentasdecimal/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readcontentasdecimal/
 ## XmlReader::ReadContentAsDecimal method
 
 
-يقرأ محتوى النص في الموضع الحالي ككائن [Decimal](../../../system/decimal/).
+تقرأ محتوى النص في الموضع الحالي ككائن [Decimal](../../../system/decimal/).
 
 ```cpp
 virtual Decimal System::Xml::XmlReader::ReadContentAsDecimal()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::LuminanceTable حقل"
+title: "حقل System::Drawing::Imaging::Encoder::LuminanceTable"
 linktitle: "LuminanceTable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::Encoder::LuminanceTable حقل. مثال على فئة Encoder التي تمثل فئة معلمة جدول الإضاءة في C++."
+description: "حقل System::Drawing::Imaging::Encoder::LuminanceTable. نسخة من فئة Encoder تمثل فئة معلمة جدول الإضاءة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.imaging/encoder/luminancetable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoder/luminancetable/
 ## LuminanceTable field
 
 
-مثال على فئة [Encoder](../) التي تمثل فئة معلمة جدول الإضاءة.
+نسخة من فئة [Encoder](../) تمثل فئة معلمة جدول الإضاءة.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::LuminanceTable

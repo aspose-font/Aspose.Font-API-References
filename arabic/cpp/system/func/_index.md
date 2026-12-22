@@ -4,7 +4,7 @@ linktitle: "Func"
 second_title: "Aspose.Font لـ C++"
 description: "System::Func class. تفويض دالة. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم فئة System::SmartPtr لإدارة كائنات هذا النوع في C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /ar/cpp/system/func/
 ---
 ## Func class
@@ -19,13 +19,13 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | معاملات الاستدعاء، ثم نوع الإرجاع الإلزامي. |
+| Args | معاملات الاستدعاء، ثم نوع الإرجاع الإلزامي. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [Func](./func/)() | منشئ افتراضي ينشئ null-Func. |
-| [Func](./func/)(T\&&) | منشئ يقوم بإنشاء كائن [Func](./) ويعيّن له قيمة (إما استدعاء فعلي أو nullptr). |
+| [Func](./func/)(T\&&) | منشئ يُنشئ كائن [Func](./) ويُعيّن له قيمة (إما استدعاء فعلي أو nullptr). |
 | [Func](./func/)(const Func\&) | منشئ النسخ. |
 | [Func](./func/)(Func\&&) | منشئ نقل. |
 | [operator=](./operator=/)(const Func\&) | إسناد نسخة. |
@@ -39,7 +39,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 #include "system/func.h"
 #include <iostream>
 
-// تقبل هذه الدالة نسخة من المفوض System::Func كمعامل.
+// تقبل هذه الدالة مثيلًا من تفويض System::Func كمعامل.
 void Print(int x, const System::Func<int, int> &func)
 {
   std::cout << func(x) << std::endl;
@@ -47,13 +47,13 @@ void Print(int x, const System::Func<int, int> &func)
 
 int main()
 {
-  // أنشئ نسخة من المفوض System::Func.
+  // أنشئ مثيلًا من تفويض System::Func.
   auto func = static_cast<System::Func<int, int>>([](int x) -> int
   {
     return x * x;
   });
 
-  // مرّر النسخة التي تم إنشاؤها كمعامل للدالة.
+  // مرّر المثيل المُنشأ كمعامل للدالة.
   Print(1, func);
   Print(2, func);
   Print(3, func);

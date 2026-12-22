@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Khaki طريقة"
 linktitle: "get_Khaki"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Khaki طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFF0E68C في C++."
+description: "System::Drawing::Brushes::get_Khaki طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية #FFF0E68C في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.drawing/brushes/get_khaki/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_khaki/
 ## Brushes::get_Khaki method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFF0E68C.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFF0E68C.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Khaki()

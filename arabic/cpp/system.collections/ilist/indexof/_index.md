@@ -23,7 +23,7 @@ virtual int System::Collections::IList::IndexOf(SharedPtr<System::Object> item) 
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد، وإلا -1.
+فهرس الظهور الأول للعنصر المحدد، وإلا -1.
 
 ## انظر أيضًا
 

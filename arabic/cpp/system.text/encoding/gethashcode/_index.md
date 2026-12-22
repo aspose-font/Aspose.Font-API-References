@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Text::Encoding::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::GetHashCode. ينتج تجزئة للترميز في C++."
+description: "طريقة System::Text::Encoding::GetHashCode. تُنشئ تجزئة للترميز في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.text/encoding/gethashcode/

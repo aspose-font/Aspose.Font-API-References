@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Rectangle::Offset"
-linktitle: "إزاحة"
+title: "System::Drawing::Rectangle::Offset طريقة"
+linktitle: "Offset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::Offset. تُغيّر موضع المستطيل الممثَّل بالكائن الحالي بالمقادير المحددة في C++."
+description: "System::Drawing::Rectangle::Offset طريقة. يغيّر موضع المستطيل الممثل بالكائن الحالي بالمقادير المحددة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/rectangle/offset/
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::Offset(const Point &pos)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pos | const Point\& | الكائن [Point](../../point/) الذي يحدد المقدار الذي يُزاح المستطيل به؛ قيمة إحداثي X للنقطة تحدد المقدار الذي يُضاف إلى إحداثي X للزاوية العليا اليسرى للمستطيل وقيمة إحداثي Y تحدد المقدار الذي يُضاف إلى إحداثي Y للزاوية العليا اليسرى للمستطيل |
+| pos | const Point\& | كائن [Point](../../point/) الذي يحدد مقدار إزاحة المستطيل؛ قيمة إحداثي X للنقطة تحدد المقدار الذي يُضاف إلى إحداثي X للزاوية العلوية اليسرى للمستطيل وقيمة إحداثي Y للنقطة تحدد المقدار الذي يُضاف إلى إحداثي Y للزاوية العلوية اليسرى للمستطيل |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ void System::Drawing::Rectangle::Offset(int x, int y)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | int | القيمة التي تُضاف إلى إحداثي X الحالي للمستطيل |
-| y | int | القيمة التي تُضاف إلى إحداثي Y الحالي للمستطيل |
+| x | int | القيمة التي تُضاف إلى الإحداثي X الحالي للمستطيل |
+| y | int | القيمة التي تُضاف إلى الإحداثي Y الحالي للمستطيل |
 
 ## انظر أيضًا
 

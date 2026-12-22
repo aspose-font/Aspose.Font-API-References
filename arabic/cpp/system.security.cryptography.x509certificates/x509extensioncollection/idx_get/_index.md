@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get method"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get method. الوصول. غير مُنفّذ في C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get طريقة. مُستخرج. غير مُنفّذ في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 ## X509ExtensionCollection::idx_get(const String\&) const method
 
 
-مُدخل. غير مُنفَّذ.
+المُستخرج. غير مُنفّذ.
 
 ```cpp
 SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get(const String &key) const
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509E
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const String\& | المفتاح للحصول على الامتداد عند. |
+| key | const String\& | المفتاح للحصول على الامتداد عند. |
 
 ### ReturnValue
 

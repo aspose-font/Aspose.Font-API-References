@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SizeF::get_Height"
+title: "System::Drawing::SizeF::get_Height طريقة"
 linktitle: "get_Height"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SizeF::get_Height. تُرجع قيمة الارتفاع التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::SizeF::get_Height طريقة. يرجع قيمة الارتفاع الممثلة بواسطة الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/sizef/get_height/

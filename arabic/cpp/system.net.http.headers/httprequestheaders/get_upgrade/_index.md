@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Upgrade method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Upgrade طريقة"
 linktitle: "get_Upgrade"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Upgrade method. يُرجِع قيمة رأس ''Upgrade'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Upgrade طريقة. إرجاع قيمة من رأس ''Upgrade'' في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_upgrade/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_upgrade/
 ## HttpRequestHeaders::get_Upgrade method
 
 
-يعيد قيمة رأس 'Upgrade'.
+يرجع قيمة من رأس 'Upgrade'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ProductHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_Upgrade()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ProductHeaderValue
 
 ### ReturnValue
 
-قيمة رأس 'Upgrade'.
+قيمة من رأس 'Upgrade'.
 
 ## انظر أيضًا
 

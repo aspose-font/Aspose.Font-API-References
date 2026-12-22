@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::AddRange"
+title: "System::Collections::Generic::List::AddRange طريقة"
 linktitle: "AddRange"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::AddRange. تُضيف جميع العناصر من المجموعة (أو نفسها) إلى نهاية القائمة الحالية في C++."
+description: "System::Collections::Generic::List::AddRange طريقة. يضيف جميع العناصر من المجموعة (أو نفسها) إلى نهاية القائمة الحالية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/list/addrange/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::AddRange(IEnumerablePtr collection)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | IEnumerablePtr | المجموعة التي سيتم نسخ العناصر منها. |
+| collection | IEnumerablePtr | المجموعة لنسخ العناصر منها. |
 
 ## انظر أيضًا
 

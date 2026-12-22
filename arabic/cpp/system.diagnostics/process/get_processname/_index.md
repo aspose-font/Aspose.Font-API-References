@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_ProcessName طريقة"
+title: "طريقة System::Diagnostics::Process::get_ProcessName"
 linktitle: "get_ProcessName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Diagnostics::Process::get_ProcessName طريقة. يحصل على اسم العملية في C++."
+description: "طريقة System::Diagnostics::Process::get_ProcessName. يحصل على اسم العملية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.diagnostics/process/get_processname/

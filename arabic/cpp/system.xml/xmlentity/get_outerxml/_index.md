@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlEntity::get_OuterXml"
+title: "System::Xml::XmlEntity::get_OuterXml طريقة"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntity::get_OuterXml طريقة. تُرجع الترميز الذي يمثل هذه العقدة وجميع أبنائها في C++."
+description: "System::Xml::XmlEntity::get_OuterXml طريقة. تُرجع العلامة التي تمثل هذه العقدة وجميع أبنائها في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlentity/get_outerxml/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_OuterXml() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlEntity](../)، يتم إرجاع [String::Empty](../../../system/string/empty/).
+بالنسبة لعقد [XmlEntity](../)، تُرجع [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

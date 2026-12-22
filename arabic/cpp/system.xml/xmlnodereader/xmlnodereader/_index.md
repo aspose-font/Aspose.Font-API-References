@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::Xml::XmlNodeReader::XmlNodeReader"
-linktitle: "XmlNodeReader"
+linktitle: "فئة System::Xml::XmlNodeReader. تمثل قارئًا يوفر وصولًا سريعًا غير مخزن مؤقتًا إلى بيانات XML في XmlNode في C++."
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlNodeReader::XmlNodeReader. يُنشئ مثلاً من فئة XmlNodeReader باستخدام XmlNode المحدد في C++."
+description: "منشئ System::Xml::XmlNodeReader::XmlNodeReader. ينشئ مثيلاً لفئة XmlNodeReader باستخدام XmlNode المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlnodereader/xmlnodereader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodereader/xmlnodereader/
 ## XmlNodeReader::XmlNodeReader constructor
 
 
-يُنشئ مثلاً من فئة [XmlNodeReader](../) باستخدام [XmlNode](../../xmlnode/) المحدد.
+ينشئ مثيلاً لفئة [XmlNodeReader](../) باستخدام [XmlNode](../../xmlnode/) المحدد.
 
 ```cpp
 System::Xml::XmlNodeReader::XmlNodeReader(const SharedPtr<XmlNode> &node)

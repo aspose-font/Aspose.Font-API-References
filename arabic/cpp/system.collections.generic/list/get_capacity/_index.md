@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::get_Capacity طريقة"
+title: "طريقة System::Collections::Generic::List::get_Capacity"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::get_Capacity طريقة. يحصل على سعة القائمة الحالية في C++."
+description: "طريقة System::Collections::Generic::List::get_Capacity. يحصل على سعة القائمة الحالية في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.collections.generic/list/get_capacity/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNodeList::get_Count"
+title: "System::Xml::XmlNodeList::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeList::get_Count. تُرجع عدد العقد في XmlNodeList في C++."
+description: "System::Xml::XmlNodeList::get_Count طريقة. تُرجِع عدد العقد في XmlNodeList في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlnodelist/get_count/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodelist/get_count/
 ## XmlNodeList::get_Count method
 
 
-تُرجع عدد العقد في [XmlNodeList](../).
+تُرجِع عدد العقد في [XmlNodeList](../).
 
 ```cpp
 virtual int32_t System::Xml::XmlNodeList::get_Count()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::BinaryReader مُنشئ"
+title: "منشئ System::IO::BinaryReader::BinaryReader"
 linktitle: "BinaryReader"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryReader::BinaryReader مُنشئ. ينشئ مثيلاً لفئة BinaryReader التي تقرأ البيانات من التدفق المحدد باستخدام ترميز UTF-8 في C++."
+description: "منشئ System::IO::BinaryReader::BinaryReader. ينشئ نسخة من فئة BinaryReader التي تقرأ البيانات من التدفق المحدد باستخدام ترميز UTF-8 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/binaryreader/binaryreader/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/binaryreader/binaryreader/
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&) constructor
 
 
-ينشئ مثيلاً لفئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام ترميز UTF-8.
+ينشئ نسخة من فئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام ترميز UTF-8.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
@@ -31,7 +31,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-ينشئ مثيلاً لفئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام الترميز المحدد.
+ينشئ نسخة من فئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام الترميز المحدد.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding)
@@ -41,7 +41,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الإدخال | const SharedPtr\<Stream\>\& | تدفق الإدخال |
-| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز المراد استخدامه |
+| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز للاستخدام |
 
 ## انظر أيضًا
 
@@ -54,7 +54,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&, bool) constructor
 
 
-ينشئ مثيلاً لفئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام الترميز المحدد.
+ينشئ نسخة من فئة [BinaryReader](../) التي تقرأ البيانات من التدفق المحدد باستخدام الترميز المحدد.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding, bool leaveOpen)
@@ -64,7 +64,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الإدخال | const SharedPtr\<Stream\>\& | تدفق الإدخال |
-| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز المراد استخدامه |
+| encoding | const SharedPtr\<Text::Encoding\>\& | الترميز للاستخدام |
 | leaveOpen | bool | يحدد ما إذا كان يجب ترك تدفق **input** مفتوحًا (true) بعد التخلص من الكائن الحالي أم لا (false) |
 
 ## انظر أيضًا

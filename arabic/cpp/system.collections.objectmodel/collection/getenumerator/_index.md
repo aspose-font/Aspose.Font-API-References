@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::ObjectModel::Collection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::GetEnumerator. تحصل على المكرّر للتنقل عبر المجموعة في C++."
+description: "طريقة System::Collections::ObjectModel::Collection::GetEnumerator. يحصل على المكرّر للتنقل عبر المجموعة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.objectmodel/collection/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<Generic::IEnumerator<T>> System::Collections::ObjectModel::Collection<
 
 ### ReturnValue
 
-تم إنشاء مكرّر يتنقل عبر المجموعة الحالية.
+تم إنشاء المُعدِّد الذي يتنقل عبر المجموعة الحالية.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathItem::ValueAs طريقة"
 linktitle: "ValueAs"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::ValueAs طريقة. تُرجع قيمة العنصر كـ النوع المحدد في C++."
+description: "System::Xml::XPath::XPathItem::ValueAs طريقة. يعيد قيمة العنصر كنوع محدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.xpath/xpathitem/valueas/
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | النوع لإرجاع قيمة العنصر كـ. |
+| returnType | const TypeInfo\& | النوع لإرجاع قيمة العنصر كنوع. |
 
 ### ReturnValue
 
-قيمة العنصر كـ النوع المطلوب.
+قيمة العنصر كالنوع المطلوب.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 ## XPathItem::ValueAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-عند تجاوزها في فئة مشتقة، تُرجع قيمة العنصر كـ النوع المحدد باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات النطاق.
+عند تجاوزها في فئة مشتقة، تعيد قيمة العنصر كالنوع المحدد باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات المساحات الاسمية.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -45,17 +44,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | النوع لإرجاع قيمة العنصر كـ. |
+| returnType | const TypeInfo\& | النوع لإرجاع قيمة العنصر كنوع. |
 | nsResolver | SharedPtr\<IXmlNamespaceResolver\> | كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المستخدم لحل بادئات النطاق. |
 
 ### ReturnValue
 
-قيمة العنصر كـ النوع المطلوب.
+قيمة العنصر كالنوع المطلوب.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathItem](../)

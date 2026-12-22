@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTimeOffset::ToString"
+title: "System::DateTimeOffset::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::ToString. تحول الكائن الحالي إلى سلسلة في C++."
+description: "System::DateTimeOffset::ToString طريقة. يحول الكائن الحالي إلى سلسلة في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system/datetimeoffset/tostring/
@@ -39,7 +39,7 @@ String System::DateTimeOffset::ToString(const SharedPtr<IFormatProvider> &provid
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
 
 ### ReturnValue
 
@@ -90,7 +90,7 @@ String System::DateTimeOffset::ToString(const String &format, const SharedPtr<IF
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | const String\& | سلسلة التنسيق. |
-| المزود | const SharedPtr\<IFormatProvider\>\& | مزوّد الصيغة. |
+| المزود | const SharedPtr\<IFormatProvider\>\& | مقدم التنسيق. |
 
 ### ReturnValue
 

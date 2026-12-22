@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteEndDocument method"
+title: "System::Xml::XmlTextWriter::WriteEndDocument طريقة"
 linktitle: "WriteEndDocument"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteEndDocument. تُغلق أي عناصر أو سمات مفتوحة وتعيد الكاتب إلى حالة البداية في C++."
+description: "System::Xml::XmlTextWriter::WriteEndDocument طريقة. يغلق أي عناصر أو سمات مفتوحة ويعيد الكاتب إلى حالة البداية في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml/xmltextwriter/writeenddocument/

@@ -19,13 +19,13 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentialsByHost::Ge
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | المضيف الذي يصادق العميل. |
-| منفذ | int32_t | رقم منفذ المضيف. |
-| authenticationType | String | نوع المصادقة. |
+| host | سلسلة | المضيف الذي يصادق العميل. |
+| المنفذ | int32_t | رقم منفذ المضيف. |
+| authenticationType | سلسلة | نوع المصادقة. |
 ## ملاحظات
 
 
-يرجع بيانات الاعتماد للمضيف المحدد ونوع المصادقة.
+إرجاع بيانات الاعتماد للمضيف المحدد ونوع المصادقة.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

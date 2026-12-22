@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Net::Sockets::UdpClient::Connect"
-linktitle: "Connect"
+linktitle: "الاتصال"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::UdpClient::Connect. تُنشئ اتصالاً بالمنفذ المحدد على المضيف المحدد في C++."
+description: "طريقة System::Net::Sockets::UdpClient::Connect. تُنشئ اتصالًا إلى المنفذ المحدد على المضيف المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.sockets/udpclient/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::UdpClient::Connect(String hostname, int32_t port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| اسم المضيف | String | اسم مضيف DNS البعيد الذي تنوي الاتصال به. |
-| منفذ | int32_t | رقم المنفذ المحلي الذي تنوي التواصل من خلاله. |
+| اسم المضيف | سلسلة | اسم مضيف DNS البعيد الذي تنوي الاتصال به. |
+| المنفذ | int32_t | رقم المنفذ المحلي الذي تنوي التواصل من خلاله. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPAddress> addr,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| addr | System::SharedPtr\<IPAddress\> | [IPAddress](../../../system.net/ipaddress/) للمضيف البعيد الذي تُرسل إليه البيانات. |
-| منفذ | int32_t | رقم المنفذ المحلي الذي تنوي التواصل من خلاله. |
+| addr | System::SharedPtr\<IPAddress\> | عنوان [IPAddress](../../../system.net/ipaddress/) للمضيف البعيد الذي تُرسل إليه البيانات. |
+| المنفذ | int32_t | رقم المنفذ المحلي الذي تنوي التواصل من خلاله. |
 
 ## انظر أيضًا
 
@@ -53,7 +53,7 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPAddress> addr,
 ## UdpClient::Connect(System::SharedPtr\<IPEndPoint\>) method
 
 
-يقوم بإنشاء اتصال بنقطة النهاية البعيدة.
+يقوم بإنشاء اتصال بنقطة نهاية عن بُعد.
 
 ```cpp
 void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPEndPoint> endPoint)
@@ -62,7 +62,7 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPEndPoint> endP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة النهاية | System::SharedPtr\<IPEndPoint\> | نقطة النهاية التي تربط بها اتصال UDP. |
+| endPoint | System::SharedPtr\<IPEndPoint\> | نقطة النهاية التي تقوم بربط اتصال UDP بها. |
 
 ## انظر أيضًا
 

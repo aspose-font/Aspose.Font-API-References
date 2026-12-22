@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::UriScheme::Http"
+title: "System::Net::UriScheme::Http حقل"
 linktitle: "Http"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::UriScheme::Http. معلومات RTTI في C++."
+description: "System::Net::UriScheme::Http حقل. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/urischeme/http/

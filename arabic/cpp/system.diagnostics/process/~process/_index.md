@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Diagnostics::Process::~Process"
+title: "System::Diagnostics::Process::~Process طريقة"
 linktitle: "~Process"
 second_title: "Aspose.Font لـ C++"
 description: "System::Diagnostics::Process::~Process طريقة. المُدمّر في C++."

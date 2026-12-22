@@ -1,10 +1,10 @@
 ---
-title: "الفئة System::Collections::Generic::QueuePtr"
+title: "فئة System::Collections::Generic::QueuePtr"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Collections::Generic::QueuePtr. مؤشر طابور. هذا النوع هو مؤشر لإدارة حذف الكائنات الأخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "فئة System::Collections::Generic::QueuePtr. مؤشر طابور. هذا النوع هو مؤشر لإدارة حذف كائنات أخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
-weight: 3700
+weight: 4200
 url: /ar/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class
@@ -21,7 +21,7 @@ template<typename T>class QueuePtr : public System::SmartPtr<T0>
 | طريقة | الوصف |
 | --- | --- |
 | [QueuePtr](./queueptr/)() | ينشئ مؤشرًا فارغًا. |
-| [QueuePtr](./queueptr/)(const SharedPtr\<Queue\<T\>\>\&) | يبني مؤشرًا إلى طابور محدد. |
+| [QueuePtr](./queueptr/)(const SharedPtr\<Queue\<T\>\>\&) | ينشئ مؤشرًا إلى طابور محدد. |
 
 ## انظر أيضًا
 

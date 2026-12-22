@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Threading::Tasks::TaskScheduler"
+title: "الفئة System::Threading::Tasks::TaskScheduler"
 linktitle: "TaskScheduler"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::Tasks::TaskScheduler. تمثل كائنًا يتعامل مع العمل منخفض المستوى لجدولة المهام على الخيوط في C++."
+description: "الفئة System::Threading::Tasks::TaskScheduler. تمثل كائنًا يتعامل مع العمل منخفض المستوى لجدولة المهام على الخيوط في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.threading.tasks/taskscheduler/
@@ -24,7 +24,7 @@ class TaskScheduler : public System::Object
 | static [get_Current](./get_current/)() | يحصل على [TaskScheduler](./) المرتبط بالمهمة التي يتم تنفيذها حاليًا. |
 | static [get_Default](./get_default/)() | يحصل على نسخة [TaskScheduler](./) الافتراضية التي يوفرها الإطار. |
 | [get_Id](./get_id/)() const | يحصل على المعرف الفريد لهذا [TaskScheduler](./). |
-| virtual [get_MaximumConcurrencyLevel](./get_maximumconcurrencylevel/)() const | يشير إلى أقصى مستوى توازي يمكن أن يدعمه هذا [TaskScheduler](./). |
+| virtual [get_MaximumConcurrencyLevel](./get_maximumconcurrencylevel/)() const | يشير إلى أقصى مستوى للتزامن يمكن أن يدعمه هذا [TaskScheduler](./). |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

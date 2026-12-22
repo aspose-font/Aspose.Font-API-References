@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Namespace method"
+title: "System::Web::Services::WebServiceBindingAttribute::set_Namespace طريقة"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Namespace method. يحدد مساحة الاسم المرتبطة بالربط في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Namespace طريقة. يحدد مساحة الاسم المرتبطة بالربط في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.web.services/webservicebindingattribute/set_namespace/
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_Namespace(String val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

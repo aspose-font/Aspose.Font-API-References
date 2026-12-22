@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_innertext/
 ## XmlEntity::get_InnerText method
 
 
-يرجع القيم المدمجة لعقدة الكيان وجميع أبنائها.
+يرجع القيم المتسلسلة لعقدة الكيان وجميع أبنائها.
 
 ```cpp
 String System::Xml::XmlEntity::get_InnerText() override
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_InnerText() override
 
 ### ReturnValue
 
-القيم المدمجة للعقدة وجميع أبنائها.
+القيم المتصلة للعقدة وجميع أطفالها.
 
 ## انظر أيضًا
 

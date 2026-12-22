@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ValueTask فئة"
+title: "فئة System::Threading::Tasks::ValueTask"
 linktitle: "ValueTask"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ValueTask فئة. توفر نتيجة يمكن انتظارها لعملية غير متزامنة في C++."
+description: "فئة System::Threading::Tasks::ValueTask. توفر نتيجة يمكن انتظارها لعملية غير متزامنة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading.tasks/valuetask/
@@ -22,14 +22,14 @@ class ValueTask : public System::IEquatable<ValueTask>,
 | طريقة | الوصف |
 | --- | --- |
 | [AsTask](./astask/)() const | يحوّل هذا [ValueTask](./) إلى مؤشر مشترك إلى [Task](../task/). |
-| [ConfigureAwait](./configureawait/)(bool) const | يضبط مُنتظر لهذه المهمة. |
-| [Equals](./equals/)(ValueTask) override | يحدد ما إذا كانت هذه المثيل مساوية لمثيل آخر من [ValueTask](./). |
-| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | يحدد ما إذا كانت هذه المثيل مساوية لكائن آخر. |
+| [ConfigureAwait](./configureawait/)(bool) const | يضبط مُنتظر (awaiter) لهذه المهمة. |
+| [Equals](./equals/)(ValueTask) override | يحدد ما إذا كانت هذه الحالة تساوي حالة [ValueTask](./) أخرى. |
+| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | يحدد ما إذا كانت هذه الحالة تساوي كائنًا آخر. |
 | [get_IsCanceled](./get_iscanceled/)() const | يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بسبب الإلغاء. |
 | [get_IsCompleted](./get_iscompleted/)() const | يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت. |
 | [get_IsCompletedSuccessfully](./get_iscompletedsuccessfully/)() const | يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بنجاح. |
 | [get_IsFaulted](./get_isfaulted/)() const | يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بسبب استثناء غير معالج. |
-| [GetAwaiter](./getawaiter/)() const | يحصل على awaiter لهذه المهمة لدعم تعبيرات await. |
+| [GetAwaiter](./getawaiter/)() const | يحصل على مُنتظر (awaiter) لهذه المهمة لدعم تعبيرات await. |
 | [operator!=](./operator!=/)(const ValueTask\&) const | عامل عدم المساواة لـ [ValueTask](./). |
 | [operator==](./operator==/)(const ValueTask\&) const | عامل المساواة لـ [ValueTask](./). |
 | [ValueTask](./valuetask/)() | ينشئ [ValueTask](./) فارغًا غير مهيأ. |

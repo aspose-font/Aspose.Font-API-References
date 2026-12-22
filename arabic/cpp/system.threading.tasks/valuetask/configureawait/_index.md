@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ValueTask::ConfigureAwait"
+title: "System::Threading::Tasks::ValueTask::ConfigureAwait طريقة"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ValueTask::ConfigureAwait. تُكوّن مُنتظرًا (awaiter) لهذه المهمة في C++."
+description: "System::Threading::Tasks::ValueTask::ConfigureAwait طريقة. يقوم بتكوين مُنتظر لهذه المهمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/valuetask/configureawait/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/valuetask/configureawait/
 ## ValueTask::ConfigureAwait method
 
 
-يضبط مُنتظر لهذه المهمة.
+يضبط مُنتظر (awaiter) لهذه المهمة.
 
 ```cpp
 Runtime::CompilerServices::ConfiguredValueTaskAwaitable System::Threading::Tasks::ValueTask::ConfigureAwait(bool continueOnCapturedContext) const
@@ -19,11 +19,11 @@ Runtime::CompilerServices::ConfiguredValueTaskAwaitable System::Threading::Tasks
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true لمحاولة نقل الاستمرار مرة أخرى إلى السياق الأصلي المُلتقط؛ وإلا، false. |
+| continueOnCapturedContext | bool | صحيح لمحاولة نقل الاستمرار إلى السياق الأصلي المُلتقط؛ وإلا، خاطئ. |
 
 ### ReturnValue
 
-ConfiguredValueTaskAwaitable كائن يُكوّن طريقة سلوك المُنتظرين (awaiters) لهذه المهمة.
+ConfiguredValueTaskAwaitable كائن يضبط كيفية تصرف المُنتظرين لهذه المهمة.
 
 ## انظر أيضًا
 

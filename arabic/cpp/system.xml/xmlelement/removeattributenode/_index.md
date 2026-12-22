@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::RemoveAttributeNode"
 linktitle: "RemoveAttributeNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::RemoveAttributeNode. تُزيل الـ XmlAttribute المحدد في C++."
+description: "طريقة System::Xml::XmlElement::RemoveAttributeNode. يزيل XmlAttribute المحدد في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlelement/removeattributenode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/removeattributenode/
 ## XmlElement::RemoveAttributeNode(SharedPtr\<XmlAttribute\>) method
 
 
-تُزيل الـ [XmlAttribute](../../xmlattribute/) المحدد.
+يزيل [XmlAttribute](../../xmlattribute/) المحدد.
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(SharedPtr<XmlAttribute> oldAttr)
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| oldAttr | SharedPtr\<XmlAttribute\> | عقدة [XmlAttribute](../../xmlattribute/) التي سيتم إزالتها. إذا كان للخاصية المُزالة قيمة افتراضية، يتم استبدالها فورًا. |
+| oldAttr | SharedPtr\<XmlAttribute\> | العقدة [XmlAttribute](../../xmlattribute/) التي سيتم إزالتها. إذا كان للخاصية التي أزيلت قيمة افتراضية، فسيتم استبدالها فورًا. |
 
 ### ReturnValue
 
-[XmlAttribute](../../xmlattribute/) المُزالة أو **nullptr** إذا كان **oldAttr** ليس عقدة خاصية من [XmlElement](../).
+العنصر المُزال [XmlAttribute](../../xmlattribute/) أو **nullptr** إذا لم يكن **oldAttr** عقدة صفة من [XmlElement](../).
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 ## XmlElement::RemoveAttributeNode(String, String) method
 
 
-تُزيل الـ [XmlAttribute](../../xmlattribute/) المحدد بالاسم المحلي ومسار URI للمساحة الاسمية. (إذا كان للخاصية المُزالة قيمة افتراضية، يتم استبدالها فورًا).
+يزيل [XmlAttribute](../../xmlattribute/) المحدد بالاسم المحلي ومعرف مساحة الاسم. (إذا كان للصفة المُزالة قيمة افتراضية، يتم استبدالها فورًا).
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(String localName, String namespaceURI)
@@ -44,12 +44,12 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
-العنصر [XmlAttribute](../../xmlattribute/) المُزال أو **nullptr** إذا لم يكن لدى [XmlElement](../) عقدة سمة مطابقة.
+العنصر المُزال [XmlAttribute](../../xmlattribute/) أو **nullptr** إذا لم يكن لدى [XmlElement](../) عقدة صفة مطابقة.
 
 ## انظر أيضًا
 

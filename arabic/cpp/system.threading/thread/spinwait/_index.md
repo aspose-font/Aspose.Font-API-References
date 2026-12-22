@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::SpinWait method"
+title: "طريقة System::Threading::Thread::SpinWait"
 linktitle: "SpinWait"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::SpinWait method. ينتظر عددًا محددًا من تكرارات الحلقة في C++."
+description: "طريقة System::Threading::Thread::SpinWait. تنتظر عددًا محددًا من تكرارات الحلقة في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.threading/thread/spinwait/
@@ -19,7 +19,7 @@ static void System::Threading::Thread::SpinWait(int iterations)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التكرارات | int | كم عدد الحلقات التي يجب الانتظار لها. |
+| التكرارات | int | عدد الحلقات التي يجب الانتظار لها. |
 
 ## انظر أيضًا
 

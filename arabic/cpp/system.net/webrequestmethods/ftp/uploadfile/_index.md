@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp::UploadFile حقل"
+title: "حقل UploadFile في System::Net::WebRequestMethods::Ftp"
 linktitle: "UploadFile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::UploadFile حقل. تمثيل النص لسلسلة الطريقة ''STOR'' لبروتوكول FTP في C++."
+description: "حقل UploadFile في System::Net::WebRequestMethods::Ftp. تمثيل السلسلة للطريقة ''STOR'' الخاصة بـ FTP في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/webrequestmethods/ftp/uploadfile/

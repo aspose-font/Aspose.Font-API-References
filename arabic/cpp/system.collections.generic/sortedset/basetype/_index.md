@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/sortedset/basetype/
 نوع Vase.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::BaseType =  BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::SortedSet< T >::BaseType = BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
 ## انظر أيضًا

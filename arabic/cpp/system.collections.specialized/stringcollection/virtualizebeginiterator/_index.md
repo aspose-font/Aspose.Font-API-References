@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator method"
+title: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator طريقة"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator method. يحصل على تنفيذ مكرر البداية للحاوية الحالية في C++."
+description: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator طريقة. يحصل على تنفيذ المكرر البداية للحاوية الحالية في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.collections.specialized/stringcollection/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

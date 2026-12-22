@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::HttpResponseMessage::set_RequestMessage"
 linktitle: "set_RequestMessage"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpResponseMessage::set_RequestMessage. يحدد رسالة طلب HTTP في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::set_RequestMessage. تقوم بتعيين رسالة طلب HTTP في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.http/httpresponsemessage/set_requestmessage/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_RequestMessage(System::SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<HttpRequestMessage\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<HttpRequestMessage\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

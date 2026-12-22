@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::Equals طريقة"
+title: "طريقة Aspose::Font::Glyphs::GlyphId::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphId::Equals طريقة. تُرجع true إذا كان معرفي glyph غير متساويين في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphId::Equals. تُرجع true إذا كان معرفي glyph غير متساويين في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/glyphid/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphid/equals/
 ## GlyphId::Equals method
 
 
-تُعيد true إذا لم تكن هويات glyph اثنين متساوية.
+تُعيد true إذا لم تكن معرفات glyph الاثنين متساوية.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj) override
@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | معرف [Glyph](../../glyph/) للمقارنة معه. |
+| obj | System::SharedPtr\<System::Object\> | [Glyph](../../glyph/) معرف للمقارنة معه. |
 
 ### ReturnValue
 

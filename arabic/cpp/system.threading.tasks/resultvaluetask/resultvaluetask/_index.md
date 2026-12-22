@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Threading::Tasks::ResultValueTask::ResultValueTask"
+title: "System::Threading::Tasks::ResultValueTask::ResultValueTask مُنشئ"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::Tasks::ResultValueTask::ResultValueTask. يُنشئ ResultValueTask فارغًا غير مهيأ في C++."
+description: "System::Threading::Tasks::ResultValueTask::ResultValueTask مُنشئ. ينشئ ResultValueTask فارغًا غير مهيأ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
 ## ResultValueTask::ResultValueTask() constructor
 
 
-ينشئ [ResultValueTask](../) فارغًا غير مهيأ.
+ينشئ ResultValueTask فارغًا غير مهيأ [ResultValueTask](../).
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
@@ -20,7 +20,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
 
 
 
-المهمة غير مكتملة ولا تحتوي على نتيجة. محاولة الحصول على النتيجة ستؤدي إلى استثناء.
+المهمة غير مكتملة ولا تحتوي على نتيجة. محاولة الحصول على النتيجة ستؤدي إلى رمي استثناء.
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
 ## ResultValueTask::ResultValueTask(const RTaskPtr\<T\>\&) constructor
 
 
-ينشئ [ResultValueTask](../) من مؤشر مشترك إلى [ResultTask<T>](../../resulttask/).
+يبني [ResultValueTask](../) من مؤشر مشترك إلى [ResultTask<T>](../../resulttask/).
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> &task)
@@ -39,12 +39,12 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المهمة | const RTaskPtr\<T\>\& | المهمة التي سيتم تغليفها. يمكن أن تكون فارغة لمهمة فارغة. |
+| مهمة | const RTaskPtr\<T\>\& | المهمة التي سيتم تغليفها. يمكن أن تكون فارغة لمهمة خالية. |
 ## ملاحظات
 
 
 
-ستُمثل [ResultValueTask](../) الحالة والنتيجة للمهمة المقدمة.
+ستُمثل [ResultValueTask](../) الحالة والنتيجة للمهمة المقدَّمة.
 
 ## انظر أيضًا
 
@@ -55,7 +55,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 ## ResultValueTask::ResultValueTask(const T\&) constructor
 
 
-ينشئ [ResultValueTask](../) مكتملًا مع النتيجة المحددة.
+يبني [ResultValueTask](../) مكتملًا بالنتيجة المحددة.
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)
@@ -69,7 +69,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)
 
 
 
-هذا ينشئ مهمة مكتملة بنجاح تُعيد القيمة على الفور.
+هذا ينشئ مهمة مكتملة بنجاح تُعيد القيمة فورًا.
 
 ## انظر أيضًا
 

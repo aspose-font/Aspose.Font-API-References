@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::get_MaxCharCount method"
+title: "طريقة System::Text::DecoderReplacementFallback::get_MaxCharCount"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderReplacementFallback::get_MaxCharCount method. يحصل على الحد الأقصى لعدد الأحرف التي يمكن للنسخة إرجاعها في C++."
+description: "طريقة System::Text::DecoderReplacementFallback::get_MaxCharCount. يحصل على الحد الأقصى لعدد الأحرف التي يمكن للنسخة إرجاعها في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/decoderreplacementfallback/get_maxcharcount/

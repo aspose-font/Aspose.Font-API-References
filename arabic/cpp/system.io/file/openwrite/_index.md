@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::OpenWrite"
+title: "System::IO::File::OpenWrite طريقة"
 linktitle: "OpenWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::OpenWrite. تفتح الملف المحدد للكتابة فقط، في وضع ''OpenOrCreate'' دون مشاركة في C++."
+description: "System::IO::File::OpenWrite طريقة. يفتح الملف المحدد للكتابة فقط، في وضع ''OpenOrCreate'' دون مشاركة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.io/file/openwrite/
@@ -19,11 +19,11 @@ static FileStreamPtr System::IO::File::OpenWrite(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم فتحه |
+| مسار | const String\& | مسار الملف لفتحه |
 
 ### ReturnValue
 
-كائن [FileStream](../../filestream/) مرتبط بالملف المفتوح
+كائن [FileStream](../../filestream/) المرتبط بالملف المفتوح
 
 ## انظر أيضًا
 

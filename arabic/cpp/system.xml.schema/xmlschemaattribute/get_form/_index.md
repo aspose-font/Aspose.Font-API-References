@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_Form method"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_Form طريقة"
 linktitle: "get_Form"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_Form method. يُرجع الشكل للسمة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_Form. تُرجع الصيغة الخاصة بالسمة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_form/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_form/
 ## XmlSchemaAttribute::get_Form method
 
 
-يعيد الشكل للسمة.
+يرجع الشكل للسمة.
 
 ```cpp
 XmlSchemaForm System::Xml::Schema::XmlSchemaAttribute::get_Form()

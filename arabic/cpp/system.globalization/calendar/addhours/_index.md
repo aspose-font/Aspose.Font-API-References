@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddHours طريقة"
 linktitle: "AddHours"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::AddHours طريقة. يضيف ساعات إلى نقطة زمنية في C++."
+description: "System::Globalization::Calendar::AddHours طريقة. يضيف ساعات إلى النقطة الزمنية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/calendar/addhours/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/addhours/
 ## Calendar::AddHours method
 
 
-يضيف ساعات إلى نقطة الزمن.
+يضيف ساعات إلى نقطة الوقت.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddHours(DateTime time, int hours) const
@@ -19,12 +19,12 @@ virtual DateTime System::Globalization::Calendar::AddHours(DateTime time, int ho
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوقت | DateTime | قيمة النقطة الزمنية الأصلية. |
-| ساعات | int | عدد الساعات التي سيتم إضافتها. |
+| الوقت | DateTime | قيمة نقطة الوقت الأصلية. |
+| ساعات | int | عدد الساعات للإضافة. |
 
 ### ReturnValue
 
-النقطة الزمنية بعد إتمام الحساب.
+نقطة الوقت بعد إتمام الحساب.
 
 ## انظر أيضًا
 

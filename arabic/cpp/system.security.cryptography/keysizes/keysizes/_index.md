@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::KeySizes::KeySizes"
+title: "System::Security::Cryptography::KeySizes::KeySizes constructor. منشئ System::Security::Cryptography::KeySizes::KeySizes"
 linktitle: "KeySizes"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::KeySizes::KeySizes. معلومات RTTI في C++."
+description: "System::Security::Cryptography::KeySizes::KeySizes constructor. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/keysizes/keysizes/
@@ -19,13 +19,13 @@ System::Security::Cryptography::KeySizes::KeySizes(int min_size, int max_size, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| min_size | int | الحد الأدنى لحجم المفتاح الصالح، بالبتات. |
-| max_size | int | الحد الأقصى لحجم المفتاح الصالح، بالبتات. |
-| skip_size | int | خطوة حجم المفتاح الصالح، بالبتات. |
+| min_size | int | الحد الأدنى لحجم المفتاح الصالح، بالبت. |
+| max_size | int | الحد الأقصى لحجم المفتاح الصالح، بالبت. |
+| skip_size | int | خطوة حجم المفتاح الصالح، بالبت. |
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [KeySizes](../)

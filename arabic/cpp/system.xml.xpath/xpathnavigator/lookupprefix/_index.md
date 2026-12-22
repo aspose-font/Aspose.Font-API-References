@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::LookupPrefix"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::LookupPrefix. تُرجع البادئة المعلنة للمساحة الاسمية (URI) المحددة في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::LookupPrefix. تُرجع البادئة المُعلنة لمسار URI مساحة الاسم المحدد في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system.xml.xpath/xpathnavigator/lookupprefix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/lookupprefix/
 ## XPathNavigator::LookupPrefix method
 
 
-يعيد البادئة المعلنة لعنوان URI للنطاق المحدد.
+يعيد البادئة المعلنة لمعرف الفضاء الاسمي المحدد.
 
 ```cpp
 String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceURI) override
@@ -19,11 +19,11 @@ String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceU
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceURI | const String\& | مسار URI للمساحة الاسمية الذي يجب حله للبادئة. |
+| namespaceURI | const String\& | URI مساحة الاسم المراد حله للبادئة. |
 
 ### ReturnValue
 
-سلسلة [String](../../../system/string/) تحتوي على بادئة المساحة الاسمية المعينة لمسار URI المحدد؛ وإلا، تكون [String::Empty](../../../system/string/empty/) إذا لم تُعيّن أي بادئة لمسار URI المحدد. السلسلة [String](../../../system/string/) المُرجعة مُذابة.
+‏[String](../../../system/string/) يحتوي على بادئة مساحة الاسم المُعينة لمسار URI مساحة الاسم المحدد؛ وإلا، يكون [String::Empty](../../../system/string/empty/) إذا لم تُعطَ أي بادئة لمسار URI مساحة الاسم المحدد. الـ [String](../../../system/string/) المُرجع مُذَكَّر.
 
 ## انظر أيضًا
 

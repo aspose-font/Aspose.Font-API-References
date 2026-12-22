@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawEllipse طريقة"
+title: "System::Drawing::Graphics::DrawEllipse method"
 linktitle: "DrawEllipse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::DrawEllipse طريقة. يرسم القطع الناقص المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Graphics::DrawEllipse method. يرسم القطع الناقص المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing/graphics/drawellipse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/drawellipse/
 ## Graphics::DrawEllipse(const SharedPtr\<Pen\>\&, float, float, float, float) method
 
 
-يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي.
+يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, float x, float y, float width, float height)
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, float x, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم القطع الناقص |
-| x | float | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يحدد القطع الناقص |
-| y | float | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يحدد القطع الناقص |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم القطع الناقص |
+| x | float | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد القطع الناقص |
+| y | float | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد القطع الناقص |
 | العرض | float | عرض المستطيل الذي يحدد القطع الناقص |
 | الارتفاع | float | ارتفاع المستطيل الذي يحدد القطع الناقص |
 
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, float x, 
 ## Graphics::DrawEllipse(const SharedPtr\<Pen\>\&, int, int, int, int) method
 
 
-يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي.
+يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, int x, int y, int width, int height)
@@ -44,9 +44,9 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, int x, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم القطع الناقص |
-| x | int | الإحداثي X للزاوية العليا اليسرى للمستطيل الذي يحدد القطع الناقص |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للمستطيل الذي يحدد القطع الناقص |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم القطع الناقص |
+| x | int | الإحداثي X للزاوية العلوية اليسرى للمستطيل الذي يحدد القطع الناقص |
+| y | int | الإحداثي Y للزاوية العلوية اليسرى للمستطيل الذي يحدد القطع الناقص |
 | العرض | int | عرض المستطيل الذي يحدد القطع الناقص |
 | الارتفاع | int | ارتفاع المستطيل الذي يحدد القطع الناقص |
 
@@ -60,7 +60,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, int x, in
 ## Graphics::DrawEllipse(const SharedPtr\<Pen\>\&, Rectangle) method
 
 
-يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي.
+يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle rect)
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم القطع الناقص |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم القطع الناقص |
 | rect | مستطيل | المستطيل الذي يحدد القطع الناقص |
 
 ## انظر أيضًا
@@ -83,7 +83,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 ## Graphics::DrawEllipse(const SharedPtr\<Pen\>\&, RectangleF) method
 
 
-يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بالكائن الحالي.
+يرسم الإهليلج المحدد باستخدام القلم المحدد على السطح الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, RectangleF rect)
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم القطع الناقص |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم القطع الناقص |
 | rect | RectangleF | المستطيل الذي يحدد القطع الناقص |
 
 ## انظر أيضًا

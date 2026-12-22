@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::ThreadPoolImpl::~ThreadPoolImpl"
 linktitle: "~ThreadPoolImpl"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::ThreadPoolImpl::~ThreadPoolImpl. المُدمّر. ينضم إلى جميع الخيوط إذا لم يتم إنهاؤها بعد في C++."
+description: "طريقة System::Threading::ThreadPoolImpl::~ThreadPoolImpl. المدمر. ينضم إلى جميع الخيوط إذا لم يتم إنهاؤها بعد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/threadpoolimpl/~threadpoolimpl/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::get_Jpeg طريقة"
 linktitle: "get_Jpeg"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Jpeg طريقة. تُرجع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل تنسيق الصورة لمجموعة الخبراء المشتركة للتصوير الفوتوغرافي (JPEG) في C++."
+description: "طريقة System::Drawing::Imaging::ImageFormat::get_Jpeg. تُرجع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل تنسيق الصورة Joint Photographic Experts Group (JPEG) في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.imaging/imageformat/get_jpeg/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imageformat/get_jpeg/
 ## ImageFormat::get_Jpeg method
 
 
-تُرجع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل تنسيق الصورة لمجموعة الخبراء المشتركة للتصوير الفوتوغرافي (JPEG).
+تُرجع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل تنسيق الصورة Joint Photographic Experts Group (JPEG).
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Jpeg()

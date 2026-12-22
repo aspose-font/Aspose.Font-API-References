@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_ValueType طريقة"
+title: "طريقة System::Xml::XmlReader::get_ValueType"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::get_ValueType طريقة. تُرجع النوع للعنصر الحالي في C++."
+description: "طريقة System::Xml::XmlReader::get_ValueType. تُرجع النوع للعقدة الحالية في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.xml/xmlreader/get_valuetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_valuetype/
 ## XmlReader::get_ValueType method
 
 
-يرجع النوع للعقدة الحالية.
+يعيد النوع للعقدة الحالية.
 
 ```cpp
 virtual TypeInfo System::Xml::XmlReader::get_ValueType()
@@ -19,7 +19,7 @@ virtual TypeInfo System::Xml::XmlReader::get_ValueType()
 
 ### ReturnValue
 
-النوع الذي يتطابق مع القيمة المكتوبة للعنصر. القيمة الافتراضية هي [String](../../../system/string/).
+النوع الذي يتطابق مع القيمة المكتوبة للعقدة. الافتراضي هو [String](../../../system/string/).
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsInvalidTime طريقة"
+title: "طريقة System::TimeZoneInfo::IsInvalidTime"
 linktitle: "IsInvalidTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::IsInvalidTime. تتحقق مما إذا كان التاريخ والوقت المحددان غير صالحين في C++."
+description: "طريقة System::TimeZoneInfo::IsInvalidTime. يتحقق مما إذا كان التاريخ والوقت المحددان غير صالحين في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/timezoneinfo/isinvalidtime/

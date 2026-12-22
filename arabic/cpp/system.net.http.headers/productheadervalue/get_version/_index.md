@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::get_Version method"
+title: "طريقة System::Net::Http::Headers::ProductHeaderValue::get_Version"
 linktitle: "get_Version"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::ProductHeaderValue::get_Version. يعيد نسخة إصدار رمز المنتج في C++."
+description: "طريقة System::Net::Http::Headers::ProductHeaderValue::get_Version. يعيد نسخة رمز المنتج في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/productheadervalue/get_version/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/productheadervalue/get_version/
 ## ProductHeaderValue::get_Version method
 
 
-إرجاع إصدار رمز المنتج.
+يعيد إصدار رمز المنتج.
 
 ```cpp
 String System::Net::Http::Headers::ProductHeaderValue::get_Version()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ProductHeaderValue::get_Version()
 
 ### ReturnValue
 
-إصدار رمز المنتج
+نسخة رمز المنتج
 
 ## انظر أيضًا
 

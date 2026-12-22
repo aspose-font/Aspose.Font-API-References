@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ValueIterator::ValueIterator منشئ"
+title: "منشئ System::Collections::Generic::ValueIterator::ValueIterator"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Collections::Generic::ValueIterator::ValueIterator. المنشئ في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/valueiterator/valueiterator/
 ## ValueIterator::ValueIterator(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename Dict::map_t::const_iterator &iterator, const typename Dict::map_t::const_iterator &end)
@@ -19,7 +19,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ به. |
+| مكرر | const typename Dict::map_t::const_iterator\& | المؤشر للاحتفاظ. |
 | end | const typename Dict::map_t::const_iterator\& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا
@@ -30,7 +30,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 ## ValueIterator::ValueIterator(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::map_t::const_iterator &&iterator, typename Dict::map_t::const_iterator &&end) noexcept
@@ -39,7 +39,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ به. |
+| مكرر | typename Dict::map_t::const_iterator\&& | المؤشر للاحتفاظ. |
 | end | typename Dict::map_t::const_iterator\&& | المؤشر إلى نهاية الحاوية. |
 
 ## انظر أيضًا
@@ -63,7 +63,6 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 ## انظر أيضًا
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

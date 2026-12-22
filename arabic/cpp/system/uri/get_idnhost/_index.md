@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::get_IdnHost"
+title: "System::Uri::get_IdnHost طريقة"
 linktitle: "get_IdnHost"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::get_IdnHost. تُرجع اسم نطاق دولي للمضيف في C++."
+description: "System::Uri::get_IdnHost طريقة. تُرجع اسم نطاق دولي للمضيف في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/uri/get_idnhost/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_idnhost/
 ## Uri::get_IdnHost method
 
 
-يعيد اسم نطاق دولي للمضيف.
+يرجع اسم نطاق دولي للمضيف.
 
 ```cpp
 String System::Uri::get_IdnHost() const

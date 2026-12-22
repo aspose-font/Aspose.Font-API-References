@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Text::RegularExpressions::Match"
+title: "System::Text::RegularExpressions::Match فئة"
 linktitle: "Match"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Text::RegularExpressions::Match. مطابقة واحدة للتعبير النمطي على سلسلة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Text::RegularExpressions::Match فئة. مطابقة واحدة للتعبير النمطي على سلسلة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text.regularexpressions/match/
@@ -20,12 +20,12 @@ class Match : public System::Text::RegularExpressions::Group
 
 | طريقة | الوصف |
 | --- | --- |
-| [AddCapture](./addcapture/)(const CapturePtr\&) | يضيف التقاطًا إلى المطابقة. |
+| [AddCapture](./addcapture/)(const CapturePtr\&) | يضيف التقاطاً إلى المطابقة. |
 | [AddGroup](./addgroup/)(const GroupPtr\&) | يضيف مجموعة إلى المطابقة. |
 | static [get_Empty](./get_empty/)() | مستخرج المطابقة الفارغة. |
 | [get_Groups](./get_groups/)() | يحصل على قائمة المجموعات. |
-| [Match](./match/)(const UStringPtr\&, int, int) | المُنشئ. |
-| [NextMatch](./nextmatch/)() | التكرار عبر المطابقات. |
+| [Match](./match/)(const UStringPtr\&, int, int) | منشئ. |
+| [NextMatch](./nextmatch/)() | التكرار على المطابقات. |
 | virtual [Result](./result/)(const String\&) | يقوم بتنسيق السلسلة عن طريق استبدال مراجع المطابقة الفرعية بقيمها. |
 | [SetMappedIndexes](./setmappedindexes/)(const std::vector\<int\>\&) |  |
 ## انظر أيضًا

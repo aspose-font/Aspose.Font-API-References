@@ -38,7 +38,7 @@ int System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth(int year, int
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SystemColors::get_MenuText"
+title: "System::Drawing::SystemColors::get_MenuText طريقة"
 linktitle: "get_MenuText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemColors::get_MenuText. تُرجِع كائن Color يُمثِّل لون النص في القائمة في C++."
+description: "System::Drawing::SystemColors::get_MenuText طريقة. تُرجع كائن Color يمثل لون النص في قائمة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.drawing/systemcolors/get_menutext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_menutext/
 ## SystemColors::get_MenuText method
 
 
-تُرجِع كائن [Color](../../color/) يُمثِّل لون النص في القائمة.
+تُرجع كائن [Color](../../color/) يمثل لون النص في قائمة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_MenuText()

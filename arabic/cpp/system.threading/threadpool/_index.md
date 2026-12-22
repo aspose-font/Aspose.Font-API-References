@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ThreadPool فئة"
+title: "الفئة System::Threading::ThreadPool"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool فئة. واجهة برمجة تطبيقات مجموعة الخيوط تسمح بدفع الوظائف إلى الطابور لتُقرأ بواسطة مجموعة من خيوط العامل. هذا نوع ثابت لا يحتوي على خدمات مثيل. يجب ألا تقوم بإنشاء أي مثيلات له بأي وسيلة في C++."
+description: "الفئة System::Threading::ThreadPool. واجهة برمجة تطبيقات مجموعة الخيوط تسمح بدفع الوظائف إلى الطابور لتُقرأ بواسطة مجموعة من خيوط العامل. هذا نوع ثابت لا يقدم خدمات مثيل. يجب ألا تقوم بإنشاء مثيلات منه بأي وسيلة في C++."
 type: docs
-weight: 1300
+weight: 1600
 url: /ar/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -23,13 +23,13 @@ class ThreadPool : public System::Object
 | static [GetAvailableThreads](./getavailablethreads/)(int\&, int\&) | يحصل على عدد الخيوط المتاحة. |
 | static [GetInstance](./getinstance/)() | معلومات RTTI. |
 | static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | يحصل على الحد الأقصى لعدد الخيوط المتزامنة. |
-| static [GetMinThreads](./getminthreads/)(int\&, int\&) | يحصل على الحد الأدنى لعدد الخيوط التي يتم إنشاؤها بواسطة المجمع. |
+| static [GetMinThreads](./getminthreads/)(int\&, int\&) | يحصل على الحد الأدنى لعدد الخيوط التي يتم إنشاؤها بواسطة التجمع. |
 | static [JoinAllThreads](./joinallthreads/)() | ينضم إلى جميع الخيوط المملوكة. ينتظر إلى ما لا نهاية. |
 | [operator=](./operator=/)(const ThreadPool\&) | لا نسخ. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | يضع عنصر العمل في الطابور الموجود مع رد نداء بدون معلمات. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | يضع عنصر العمل في الطابور الموجود مع رد نداء بدون معلمات. |
-| static [SetMaxThreads](./setmaxthreads/)(int, int) | يضبط عدد الخيوط المملوكة للمجمع. |
-| static [SetMinThreads](./setminthreads/)(int, int) | يضبط الحد الأدنى لعدد الخيوط المملوكة للمجمع. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | يضع عنصر العمل في الطابور الموجود مع رد النداء بدون معلمات. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | يضع عنصر العمل في الطابور الموجود مع رد النداء بدون معلمات. |
+| static [SetMaxThreads](./setmaxthreads/)(int, int) | يضبط عدد الخيوط المملوكة من قبل التجمع. |
+| static [SetMinThreads](./setminthreads/)(int, int) | يضبط الحد الأدنى لعدد الخيوط المملوكة من قبل التجمع. |
 | [ThreadPool](./threadpool/)(const ThreadPool\&) | لا نسخ. |
 ## ملاحظات
 

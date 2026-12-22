@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/threadpoolimpl/threadpoolimpl/
 ## ThreadPoolImpl::ThreadPoolImpl constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::ThreadPoolImpl::ThreadPoolImpl()

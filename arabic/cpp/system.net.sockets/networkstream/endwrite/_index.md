@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::EndWrite طريقة"
+title: "طريقة System::Net::Sockets::NetworkStream::EndWrite"
 linktitle: "EndWrite"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::NetworkStream::EndWrite طريقة. ينهي عملية كتابة غير متزامنة. ينتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::EndWrite. تنهي عملية كتابة غير متزامنة. تنتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.sockets/networkstream/endwrite/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/endwrite/
 ## NetworkStream::EndWrite method
 
 
-ينهي عملية كتابة غير متزامنة. ينتظر حتى يكتمل عملية الكتابة غير المتزامنة المحددة.
+ينهي عملية كتابة غير متزامنة. ينتظر حتى تكتمل عملية الكتابة غير المتزامنة المحددة.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::EndWrite(System::SharedPtr<IAsyncResult> asyncResult) override
@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::EndWrite(System::SharedPtr<IAsyncResul
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل عملية كتابة غير متزامنة |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) الذي يمثل عملية كتابة غير متزامنة |
 
 ## انظر أيضًا
 

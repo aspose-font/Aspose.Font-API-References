@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW طريقة"
 linktitle: "get_StdVW"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW طريقة. يحصل/يضبط StdVW في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW طريقة. يحصل على/يضبط StdVW في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stdvw/

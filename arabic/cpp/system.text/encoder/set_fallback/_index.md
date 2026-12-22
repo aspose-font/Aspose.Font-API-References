@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::set_Fallback طريقة"
+title: "طريقة System::Text::Encoder::set_Fallback"
 linktitle: "set_Fallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::Encoder::set_Fallback طريقة. يضبط الاحتياطي لمعالجة الأخطاء في C++."
+description: "طريقة System::Text::Encoder::set_Fallback. يحدد الاحتياطي لمعالجة الأخطاء في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/encoder/set_fallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoder/set_fallback/
 ## Encoder::set_Fallback method
 
 
-يضبط الفشل الاحتياطي لمعالجة الأخطاء.
+يضبط آلية الاحتياطي لمعالجة الأخطاء.
 
 ```cpp
 void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
@@ -19,7 +19,7 @@ void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const EncoderFallbackPtr\& | كائن الاحتياطي. |
+| القيمة | const EncoderFallbackPtr\& | كائن العودة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntity::WriteTo طريقة"
+title: "طريقة System::Xml::XmlEntity::WriteTo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntity::WriteTo طريقة. يحفظ العقدة إلى XmlWriter المحدد. بالنسبة لعقد XmlEntity، لا يكون لهذه الطريقة أي تأثير في C++."
+description: "طريقة System::Xml::XmlEntity::WriteTo. تحفظ العقدة إلى XmlWriter المحدد. بالنسبة لعقد XmlEntity، لا يكون لهذه الطريقة أي تأثير في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml/xmlentity/writeto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/writeto/
 ## XmlEntity::WriteTo method
 
 
-يحفظ العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. بالنسبة لعقد [XmlEntity](../)، لا تكون لهذه الطريقة أي تأثير.
+تحفظ العقدة إلى [XmlWriter](../../xmlwriter/) المحدد. بالنسبة لعقد [XmlEntity](../)، لا يكون لهذه الطريقة أي تأثير.
 
 ```cpp
 void System::Xml::XmlEntity::WriteTo(const SharedPtr<XmlWriter> &w) override

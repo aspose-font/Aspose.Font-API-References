@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MethodInfo::MethodInfo constructor"
+title: "System::Reflection::MethodInfo::MethodInfo مُنشئ"
 linktitle: "MethodInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MethodInfo::MethodInfo constructor. يهيئ نسخة جديدة من فئة MethodInfo في C++."
+description: "System::Reflection::MethodInfo::MethodInfo مُنشئ. يهيئ نسخة جديدة من فئة MethodInfo في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/methodinfo/methodinfo/

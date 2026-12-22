@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfPrepTable::get_Program"
+title: "Aspose::Font::TtfTables::TtfPrepTable::get_Program method"
 linktitle: "get_Program"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfPrepTable::get_Program. مجموعة من التعليمات في C++."
+description: "Aspose::Font::TtfTables::TtfPrepTable::get_Program method. مجموعة من التعليمات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfpreptable/get_program/

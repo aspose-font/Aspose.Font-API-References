@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Type method"
+title: "طريقة System::Object::Type"
 linktitle: "نوع"
 second_title: "Aspose.Font لـ C++"
-description: "System::Object::Type method. ينفّذ بنية typeof(System.Object) الخاصة بـ C# في C++."
+description: "طريقة System::Object::Type. تنفذ بنية typeof(System.Object) في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/object/type/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/type/
 ## Object::Type method
 
 
-ينفّذ بنية typeof([System.Object](../)) الخاصة بـ C#.
+تنفذ بنية typeof([System.Object](../)) في C#.
 
 ```cpp
 static const TypeInfo & System::Object::Type()

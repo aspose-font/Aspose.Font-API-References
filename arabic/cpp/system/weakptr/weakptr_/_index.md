@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::WeakPtr_ تعريف نوع"
+title: "System::WeakPtr::WeakPtr_ typedef"
 linktitle: "WeakPtr_"
 second_title: "Aspose.Font لـ C++"
-description: "System::WeakPtr::WeakPtr_ تعريف نوع. اسم مستعار لنوع الذات في C++."
+description: "System::WeakPtr::WeakPtr_ typedef. اسم مستعار لنوع الذات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system/weakptr/weakptr_/

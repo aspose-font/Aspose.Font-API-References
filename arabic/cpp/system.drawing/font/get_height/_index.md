@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Height طريقة"
 linktitle: "get_Height"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Font::get_Height طريقة. تُرجع تباعد السطر للخط الممثل بواسطة الكائن الحالي بالبكسل في C++."
+description: "System::Drawing::Font::get_Height طريقة. تُرجِع تباعد السطر للخط الممثل بواسطة الكائن الحالي بالبكسل في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/font/get_height/

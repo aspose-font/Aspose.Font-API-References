@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::ToUInt32"
 linktitle: "ToUInt32"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToUInt32. يحول الـ String إلى ما يعادل UInt32 في C++."
+description: "طريقة System::Xml::XmlConvert::ToUInt32. تقوم بتحويل الـ String إلى ما يعادل UInt32 في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml/xmlconvert/touint32/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/touint32/
 ## XmlConvert::ToUInt32 method
 
 
-يحول الـ [String](../../../system/string/) إلى ما يعادل [UInt32](../../../system/uint32/).
+يقوم بتحويل الـ [String](../../../system/string/) إلى ما يعادل الـ [UInt32](../../../system/uint32/).
 
 ```cpp
 static uint32_t System::Xml::XmlConvert::ToUInt32(const String &s)
@@ -23,7 +23,7 @@ static uint32_t System::Xml::XmlConvert::ToUInt32(const String &s)
 
 ### ReturnValue
 
-ما يعادل [UInt32](../../../system/uint32/) للسلسلة.
+ما يعادل الـ [UInt32](../../../system/uint32/) للسلسلة.
 
 ## انظر أيضًا
 

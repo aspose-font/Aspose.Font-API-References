@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaXPath::get_XPath method"
+title: "System::Xml::Schema::XmlSchemaXPath::get_XPath طريقة"
 linktitle: "get_XPath"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaXPath::get_XPath. تُرجع السمة لتعبير XPath في C++."
+description: "System::Xml::Schema::XmlSchemaXPath::get_XPath طريقة. يعيد السمة لتعبير XPath في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaxpath/get_xpath/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaxpath/get_xpath/
 ## XmlSchemaXPath::get_XPath method
 
 
-تُرجع السمة لتعبير [XPath](../../../system.xml.xpath/).
+يعيد السمة لتعبير [XPath](../../../system.xml.xpath/).
 
 ```cpp
 String System::Xml::Schema::XmlSchemaXPath::get_XPath()

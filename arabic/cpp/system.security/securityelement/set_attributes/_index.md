@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::set_Attributes طريقة"
+title: "طريقة System::Security::SecurityElement::set_Attributes"
 linktitle: "set_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecurityElement::set_Attributes طريقة. يضبط خصائص العلامة في C++."
+description: "طريقة System::Security::SecurityElement::set_Attributes. تُعيّن سمات العلامة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security/securityelement/set_attributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/set_attributes/
 ## SecurityElement::set_Attributes method
 
 
-يضبط خصائص العلامة.
+يضبط سمات الوسم.
 
 ```cpp
 void System::Security::SecurityElement::set_Attributes(System::Collections::Generic::Dictionary<String, String> value)
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Attributes(System::Collections::Gene
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Collections::Generic::Dictionary\<String, String\> | مجموعة مفاتيح القيم للخصائص. |
+| القيمة | System::Collections::Generic::Dictionary\<String, String\> | مجموعة مفاتيح القيم للسمات. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securestringmarshal/
 ## SecureStringMarshal class
 
 
-مجموعة من الطرق لتخصيص ونسخ كتل الذاكرة غير المُدارة.
+مجموعة من الأساليب لتخصيص ونسخ كتل الذاكرة غير المُدارة.
 
 ```cpp
 class SecureStringMarshal

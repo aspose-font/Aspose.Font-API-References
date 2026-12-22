@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::UriBuilder::set_Scheme"
+title: "System::UriBuilder::set_Scheme method"
 linktitle: "set_Scheme"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::UriBuilder::set_Scheme . تعيين مخطط الـ URI الذي تم إنشاؤه بواسطة الكائن الحالي إلى القيمة المحددة في C++."
+description: "System::UriBuilder::set_Scheme method. يضبط مخطط الـ URI الذي تم إنشاؤه بواسطة الكائن الحالي إلى القيمة المحددة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/uribuilder/set_scheme/
@@ -19,7 +19,7 @@ void System::UriBuilder::set_Scheme(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | تمثيل السلسلة للمخطط المراد تعيينه |
+| القيمة | const String\& | التمثيل النصي للمخطط المراد ضبطه |
 
 ## انظر أيضًا
 

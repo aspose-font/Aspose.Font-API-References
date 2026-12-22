@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetDigitValue method"
+title: "طريقة System::Globalization::CharUnicodeInfo::GetDigitValue"
 linktitle: "GetDigitValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CharUnicodeInfo::GetDigitValue method. يحصل على قيمة الرقم للحرف المحدد في C++."
+description: "طريقة System::Globalization::CharUnicodeInfo::GetDigitValue. يحصل على قيمة الرقم للحرف المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.globalization/charunicodeinfo/getdigitvalue/
@@ -43,7 +43,7 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(const String &s
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const String\& | السلسلة التي تحتوي على حرف يونيكود. |
-| الفهرس | int | فهرس الحرف Unicode. |
+| المؤشر | int | فهرس حرف اليونيكود. |
 
 ### ReturnValue
 

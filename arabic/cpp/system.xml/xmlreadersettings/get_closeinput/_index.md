@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_CloseInput"
+title: "System::Xml::XmlReaderSettings::get_CloseInput طريقة"
 linktitle: "get_CloseInput"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_CloseInput. تُرجع قيمة تشير إلى ما إذا كان يجب إغلاق الدفق الأساسي أو TextReader عند إغلاق القارئ في C++."
+description: "System::Xml::XmlReaderSettings::get_CloseInput طريقة. تُرجع قيمة تشير إلى ما إذا كان يجب إغلاق الدفق الأساسي أو TextReader عندما يتم إغلاق القارئ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlreadersettings/get_closeinput/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_closeinput/
 ## XmlReaderSettings::get_CloseInput method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب إغلاق الدفق الأساسي أو TextReader عندما يتم إغلاق القارئ.
+يرجع قيمة تشير إلى ما إذا كان يجب إغلاق الدفق الأساسي أو TextReader عند إغلاق القارئ.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_CloseInput()

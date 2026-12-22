@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph طريقة"
 linktitle: "get_Glyph"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph. يحصل على الحرف المكوّن في C++."
+description: "طريقة Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph. يحصل على الشكل المكوّن في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/compositeglyphcomponent/get_glyph/

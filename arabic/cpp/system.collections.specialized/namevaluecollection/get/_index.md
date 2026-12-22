@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::NameValueCollection::Get"
-linktitle: "احصل على"
+title: "System::Collections::Specialized::NameValueCollection::Get طريقة"
+linktitle: "احصل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::Get. تحصل على القيم المرتبطة بالمفتاح المحدد في C++."
+description: "System::Collections::Specialized::NameValueCollection::Get طريقة. يجلب القيم المرتبطة بالمفتاح المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.specialized/namevaluecollection/get/

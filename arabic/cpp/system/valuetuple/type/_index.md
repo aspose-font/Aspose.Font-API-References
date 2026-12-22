@@ -4,7 +4,7 @@ linktitle: "نوع"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ValueTuple::Type. تُرجع مرجعًا إلى كائن TypeInfo الذي يمثل معلومات نوع فئة ValueTuple في C++."
 type: docs
-weight: 1000
+weight: 1400
 url: /ar/cpp/system/valuetuple/type/
 ---
 ## ValueTuple::Type method

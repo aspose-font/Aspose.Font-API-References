@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph::Clone طريقة"
-linktitle: "استنساخ"
+title: "طريقة Aspose::Font::Glyphs::CompositeGlyph::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::CompositeGlyph::Clone طريقة. تُرجع نسخة من glyph في C++."
+description: "طريقة Aspose::Font::Glyphs::CompositeGlyph::Clone. تُرجع نسخة من glyph في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/compositeglyph/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/compositeglyph/clone/
 ## CompositeGlyph::Clone method
 
 
-يرجع نسخة من الرمز.
+يعيد نسخة من الشكل.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::Glyphs::CompositeGlyph::Clone() override

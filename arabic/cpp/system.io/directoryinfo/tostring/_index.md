@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::ToString method"
+title: "System::IO::DirectoryInfo::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::DirectoryInfo::ToString method. يُرجِع سلسلة تحتوي على المسار الممثل بالكائن الحالي في C++."
+description: "System::IO::DirectoryInfo::ToString طريقة. تُرجع سلسلة تحتوي على المسار الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/directoryinfo/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directoryinfo/tostring/
 ## DirectoryInfo::ToString method
 
 
-يرجع سلسلة نصية تحتوي على المسار الممثل بالكائن الحالي.
+يعيد سلسلة نصية تحتوي على المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 String System::IO::DirectoryInfo::ToString() const override

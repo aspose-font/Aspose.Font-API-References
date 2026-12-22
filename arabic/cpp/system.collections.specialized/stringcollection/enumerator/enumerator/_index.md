@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor"
-linktitle: "المُعدِّد"
+title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator منشئ"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor. ينشئ عدّادًا يتنقل عبر المجموعة المحددة في C++."
+description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator منشئ. ينشئ عدّادًا يتنقل عبر المجموعة المحددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.specialized/stringcollection/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/enumerator/enumerat
 ## Enumerator::Enumerator constructor
 
 
-ينشئ المُعدِّد الذي يتنقل عبر المجموعة المحددة.
+ينشئ المُعدِّد الذي يتنقل عبر المجموعة المحددة.
 
 ```cpp
 System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const SharedPtr<StringCollection> &data)
@@ -19,12 +19,11 @@ System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const SharedPtr\<StringCollection\>\& | المجموعة التي يتم التكرار عبرها. |
+| بيانات | const SharedPtr\<StringCollection\>\& | مجموعة للتكرار عبرها. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [StringCollection](../../)
 * Class [Enumerator](../)
 * Class [StringCollection](../../)
 * Namespace [System::Collections::Specialized](../../../)

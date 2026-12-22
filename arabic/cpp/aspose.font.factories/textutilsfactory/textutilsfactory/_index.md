@@ -1,5 +1,5 @@
 ---
-title: "منشئ Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory"
+title: "Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory منشئ"
 linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام منشئ TextUtilsFactory للفئة Aspose::Font::Factories::TextUtilsFactory في C++."

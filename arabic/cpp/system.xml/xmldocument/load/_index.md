@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::Load طريقة"
+title: "طريقة System::Xml::XmlDocument::Load"
 linktitle: "تحميل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDocument::Load طريقة. يقوم بتحميل مستند XML من الدفق المحدد في C++."
+description: "طريقة System::Xml::XmlDocument::Load. تقوم بتحميل مستند XML من الدفق المحدد في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.xml/xmldocument/load/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/load/
 ## XmlDocument::Load(SharedPtr\<IO::Stream\>) method
 
 
-يقوم بتحميل مستند XML من الدفق المحدد.
+يحمّل مستند XML من الدفق المحدد.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
 ## XmlDocument::Load(SharedPtr\<IO::TextReader\>) method
 
 
-يقوم بتحميل مستند XML من كائن TextReader المحدد.
+يحمّل مستند XML من القارئ النصي المحدد (TextReader).
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
@@ -73,7 +73,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 ## XmlDocument::Load(String) method
 
 
-يقوم بتحميل مستند XML من عنوان URL المحدد.
+يحمّل مستند XML من عنوان URL المحدد.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(String filename)

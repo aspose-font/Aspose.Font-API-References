@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Oid::set_FriendlyName"
+title: "System::Security::Cryptography::Oid::set_FriendlyName طريقة"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::Oid::set_FriendlyName. تعيين الاسم الودي للعنصر في C++."
+description: "System::Security::Cryptography::Oid::set_FriendlyName طريقة. يضبط الاسم الودي للمستخدم للكائن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/oid/set_friendlyname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/oid/set_friendlyname/
 ## Oid::set_FriendlyName method
 
 
-يضبط الاسم الودي للكائن.
+تعيين الاسم الودي للكائن.
 
 ```cpp
 void System::Security::Cryptography::Oid::set_FriendlyName(const String &value)
@@ -19,7 +19,7 @@ void System::Security::Cryptography::Oid::set_FriendlyName(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | اسم العنصر الودي. |
+| القيمة | const String\& | اسم كائن صديق للمستخدم. |
 
 ## انظر أيضًا
 

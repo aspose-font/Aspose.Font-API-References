@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::String::operator[]"
+title: "System::String::operator[] طريقة"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::operator[] . يحصل على الحرف في الموضع المحدد في C++."
+description: "System::String::operator[] طريقة. يحصل على الحرف في الموضع المحدد في C++."
 type: docs
-weight: 3400
+weight: 3500
 url: /ar/cpp/system/string/operator[]/
 ---
 ## String::operator[] method
@@ -19,7 +19,7 @@ char_t System::String::operator[](int index) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على الحرف منه. |
+| index | int | [Index](../../index/) للحصول على الحرف من. |
 
 ### ReturnValue
 

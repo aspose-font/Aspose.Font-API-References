@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::SystemColors::get_ControlLight"
 linktitle: "get_ControlLight"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemColors::get_ControlLight. يرجع كائن Color يمثل لون إضاءة عنصر ثلاثي الأبعاد في C++."
+description: "طريقة System::Drawing::SystemColors::get_ControlLight. يعيد كائن Color يمثل لون إضاءة عنصر ثلاثي الأبعاد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/systemcolors/get_controllight/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_controllight/
 ## SystemColors::get_ControlLight method
 
 
-يرجع كائن [Color](../../color/) يمثل لون إضاءة عنصر ثلاثي الأبعاد.
+يعيد كائن [Color](../../color/) يمثل لون إضاءة عنصر ثلاثي الأبعاد.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ControlLight()

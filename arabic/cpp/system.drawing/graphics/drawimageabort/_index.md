@@ -10,10 +10,10 @@ url: /ar/cpp/system.drawing/graphics/drawimageabort/
 ## DrawImageAbort typedef
 
 
-نوع كائن دالة رد الاتصال المستخدم كمعامل لطريقة DrawImage.
+نوع كائن دالة رد النداء المستخدم كمعامل لطريقة DrawImage.
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
 ## انظر أيضًا

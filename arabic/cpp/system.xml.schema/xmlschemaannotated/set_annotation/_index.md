@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAnnotated::set_Annotation"
+title: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation طريقة"
 linktitle: "set_Annotation"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAnnotated::set_Annotation. تُحدد خاصية annotation في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation طريقة. يحدد خاصية التعليق في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaannotated/set_annotation/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnnotated::set_Annotation(const SharedPtr<Xml
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\\<XmlSchemaAnnotation\\>\\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaAnnotation\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

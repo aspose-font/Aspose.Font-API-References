@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Add طريقة"
-linktitle: "Add"
+title: "طريقة System::Text::RegularExpressions::CaptureCollection::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Add طريقة. يعطل تعديل المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::CaptureCollection::Add. تُعطّل تعديل المجموعة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/capturecollection/add/
@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::CaptureCollection::Add(const CapturePtr &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const CapturePtr\& | العنصر للإضافة؛ تم تجاهله. |
+| item | const CapturePtr\& | العنصر للإضافة؛ يتم تجاهله. |
 
 ## انظر أيضًا
 

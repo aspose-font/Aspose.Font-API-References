@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::KVPairIterator::operator-- طريقة"
+title: "System::Collections::Generic::KVPairIterator::operator-- method"
 linktitle: "operator--"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator-- لفئة System::Collections::Generic::KVPairIterator في C++."
@@ -19,7 +19,6 @@ KVPairIterator & System::Collections::Generic::KVPairIterator<KVPair, Container>
 ## انظر أيضًا
 
 * Class [KVPairIterator](../)
-* Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## KVPairIterator::operator--(int) method
@@ -33,7 +32,6 @@ KVPairIterator System::Collections::Generic::KVPairIterator<KVPair, Container>::
 
 ## انظر أيضًا
 
-* Class [KVPairIterator](../)
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

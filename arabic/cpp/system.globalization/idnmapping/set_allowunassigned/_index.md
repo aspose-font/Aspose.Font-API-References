@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::set_AllowUnassigned طريقة"
+title: "طريقة System::Globalization::IdnMapping::set_AllowUnassigned"
 linktitle: "set_AllowUnassigned"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::IdnMapping::set_AllowUnassigned طريقة. يضبط علمًا يشير إلى ما إذا كانت نقاط الشيفرة غير المخصصة مستخدمة في العمليات في C++."
+description: "طريقة System::Globalization::IdnMapping::set_AllowUnassigned. تعيين العلامة التي تشير إلى ما إذا كانت نقاط الشيفرة غير المعينة تُستَخدم في العمليات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/idnmapping/set_allowunassigned/
@@ -19,7 +19,7 @@ void System::Globalization::IdnMapping::set_AllowUnassigned(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | علم يشير إلى ما إذا كانت نقاط الشيفرة غير المخصصة مستخدمة في العمليات. |
+| القيمة | bool | العلم الذي يشير إلى ما إذا كانت نقاط الشيفرة غير المعينة تُستَخدم في العمليات. |
 
 ## انظر أيضًا
 

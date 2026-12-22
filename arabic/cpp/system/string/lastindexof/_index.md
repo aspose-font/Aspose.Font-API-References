@@ -2,7 +2,7 @@
 title: "طريقة System::String::LastIndexOf"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::LastIndexOf. البحث العكسي عن حرف في C++."
+description: "طريقة System::String::LastIndexOf. بحث عكسي عن حرف في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system/string/lastindexof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/lastindexof/
 ## String::LastIndexOf(char_t) const method
 
 
-بحث خلفي عن الحرف.
+بحث عكسي في الحرف.
 
 ```cpp
 int System::String::LastIndexOf(char_t value) const
@@ -19,11 +19,11 @@ int System::String::LastIndexOf(char_t value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | الحرف المراد البحث عنه. |
+| القيمة | char_t | الحرف المراد البحث عنه. |
 
 ### ReturnValue
 
-فهرس آخر موضع للحرف أو -1 إذا لم يُعثر عليه.
+[Index](../../index/) of last character position or -1 if not found.
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ int System::String::LastIndexOf(char_t value) const
 ## String::LastIndexOf(char_t, int32_t) const method
 
 
-بحث خلفي عن الحرف.
+بحث عكسي في الحرف.
 
 ```cpp
 int System::String::LastIndexOf(char_t value, int32_t startIndex) const
@@ -42,12 +42,12 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | الحرف المراد البحث عنه. |
-| startIndex | int32_t | الفهرس للبدء بالبحث عنده. |
+| القيمة | char_t | الحرف المراد البحث عنه. |
+| startIndex | int32_t | [Index](../../index/) للبدء في البحث عند. |
 
 ### ReturnValue
 
-فهرس آخر موضع للحرف منذ startIndex أو -1 إذا لم يُعثر عليه.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## انظر أيضًا
 
@@ -57,7 +57,7 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex) const
 ## String::LastIndexOf(char_t, int32_t, int32_t) const method
 
 
-بحث خلفي عن الحرف.
+بحث عكسي في الحرف.
 
 ```cpp
 int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count) const
@@ -66,13 +66,13 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | الحرف المراد البحث عنه. |
-| startIndex | int32_t | الفهرس للبدء بالبحث عنده. |
-| count | int32_t | عدد الأحرف للبحث عبرها |
+| القيمة | char_t | الحرف المراد البحث عنه. |
+| startIndex | int32_t | [Index](../../index/) للبدء في البحث عند. |
+| عدد | int32_t | عدد الأحرف للبحث عبرها |
 
 ### ReturnValue
 
-فهرس آخر موضع للحرف منذ startIndex أو -1 إذا لم يُعثر عليه.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 ## String::LastIndexOf(const String\&, int, System::StringComparison) const method
 
 
-بحث خلفي عن الجزء الفرعي.
+بحث عكسي في الجزء الفرعي.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex, System::StringComparison comparison_type) const
@@ -91,17 +91,16 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس آخر جزء فرعي تم العثور عليه أو -1 إذا لم يُعثر عليه. بالنسبة لسلسلة بحث فارغة، دائمًا يُعيد طول السلسلة.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -109,7 +108,7 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 ## String::LastIndexOf(const String\&, int) const method
 
 
-بحث خلفي عن الجزء الفرعي.
+بحث عكسي في الجزء الفرعي.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) const
@@ -118,23 +117,22 @@ int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
 
 ### ReturnValue
 
-فهرس آخر جزء فرعي تم العثور عليه أو -1 إذا لم يُعثر عليه. بالنسبة لسلسلة بحث فارغة، دائمًا يُعيد طول السلسلة.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::LastIndexOf(const String\&, System::StringComparison) const method
 
 
-بحث خلفي عن الجزء الفرعي.
+بحث عكسي في الجزء الفرعي.
 
 ```cpp
 int System::String::LastIndexOf(const String &str, System::StringComparison comparison_type) const
@@ -143,16 +141,15 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | الجزء الفرعي المراد البحث عنه. |
-| comparison_type | System::StringComparison | وضع [Comparison](../../comparison/). |
+| str | const String\& | المقطع الفرعي المراد البحث عنه. |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس آخر جزء فرعي تم العثور عليه أو -1 إذا لم يُعثر عليه. بالنسبة لسلسلة بحث فارغة، دائمًا يُعيد طول السلسلة.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -160,7 +157,7 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 ## String::LastIndexOf(const String\&, int, int, StringComparison) const method
 
 
-بحث خلفي عن الجزء الفرعي.
+بحث عكسي في الجزء الفرعي.
 
 ```cpp
 int System::String::LastIndexOf(const String &value, int startIndex, int count, StringComparison comparisonType) const
@@ -169,18 +166,17 @@ int System::String::LastIndexOf(const String &value, int startIndex, int count, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | الجزء الفرعي المراد البحث عنه. |
-| startIndex | int | الموضع في سلسلة المصدر للبدء بالبحث عبره. |
-| count | int | عدد الأحرف للبحث عبرها. |
-| comparisonType | StringComparison | وضع [Comparison](../../comparison/). |
+| القيمة | const String\& | المقطع الفرعي المراد البحث عنه. |
+| startIndex | int | الموضع في السلسلة المصدر للبدء في البحث عبره. |
+| عدد | int | عدد الأحرف للبحث عبرها. |
+| comparisonType | StringComparison | [Comparison](../../comparison/) وضع. |
 
 ### ReturnValue
 
-فهرس آخر جزء فرعي تم العثور عليه أو -1 إذا لم يُعثر عليه. بالنسبة لسلسلة بحث فارغة، دائمًا يُعيد startIndex+count.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns startIndex+count.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

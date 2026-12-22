@@ -1,10 +1,10 @@
 ---
-title: "System::BuildObject method"
+title: "System::BuildObject طريقة"
 linktitle: "BuildObject"
 second_title: "Aspose.Font لـ C++"
-description: "System::BuildObject method. أنشئ كائنًا بملكية مشتركة في C++."
+description: "System::BuildObject طريقة. أنشئ كائنًا بملكية مشتركة في C++."
 type: docs
-weight: 15300
+weight: 16600
 url: /ar/cpp/system/buildobject/
 ---
 ## System::BuildObject method
@@ -19,12 +19,12 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع الكائن الذي سيتم إنشاؤه |
-| المعاملات | أنواع الوسائط لإنشاء الكائن |
+| T | نوع الكائن الذي سيتم بناؤه |
+| Args | أنواع الوسائط لإنشاء الكائن |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | Args\\&&... | الوسائط التي سيتم تمريرها إلى منشئ الكائن |
+| args | Args\&&... | الوسائط لتمريرها إلى مُنشئ الكائن |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean"
 linktitle: "get_ValueAsBoolean"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean. تُرجع قيمة العنصر أو السمة XML التي تم التحقق منها كقيمة منطقية Boolean في C++."
+description: "طريقة System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean. تُرجع قيمة العنصر أو السمة XML المُتحققة كـ Boolean في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_valueasboolean/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_valueasboolean/
 ## XmlAtomicValue::get_ValueAsBoolean method
 
 
-تُرجع قيمة العنصر أو السمة XML التي تم التحقق منها كـ [Boolean](../../../system/boolean/).
+تُرجع قيمة العنصر أو السمة XML المُتحققة كـ [Boolean](../../../system/boolean/).
 
 ```cpp
 bool System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean() override
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlAtomicValue::get_ValueAsBoolean() override
 
 ### ReturnValue
 
-قيمة العنصر أو السمة XML التي تم التحقق منها كـ [Boolean](../../../system/boolean/).
+قيمة العنصر أو السمة XML المُتحققة كـ [Boolean](../../../system/boolean/).
 
 ## انظر أيضًا
 

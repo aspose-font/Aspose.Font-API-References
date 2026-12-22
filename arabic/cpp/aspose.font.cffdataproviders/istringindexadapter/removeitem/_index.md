@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem"
+title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem طريقة"
 linktitle: "RemoveItem"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة RemoveItem من فئة Aspose::Font::CffDataProviders::IStringIndexAdapter في C++."
+description: "كيفية استخدام طريقة RemoveItem لفئة Aspose::Font::CffDataProviders::IStringIndexAdapter في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cffdataproviders/istringindexadapter/removeitem/

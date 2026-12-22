@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_clientcertificate/
 ## ServicePoint::get_ClientCertificate method
 
 
-يعيد شهادة العميل الأخيرة.
+يرجع آخر شهادة عميل.
 
 ```cpp
 System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate> System::Net::ServicePoint::get_ClientCertificate()

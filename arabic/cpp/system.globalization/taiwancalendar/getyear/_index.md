@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetYear method"
+title: "System::Globalization::TaiwanCalendar::GetYear طريقة"
 linktitle: "GetYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::GetYear method. يحصل على السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::TaiwanCalendar::GetYear طريقة. يحصل على السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.globalization/taiwancalendar/getyear/

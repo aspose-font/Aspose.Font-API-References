@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName"
+title: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName طريقة"
 linktitle: "GetLeapYearMonthName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName. يحصل على اسم شهر السنة الكبيسة في C++."
+description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName طريقة. يحصل على اسم شهر السنة الكبيسة في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.globalization/datetimeformatinfo/getleapyearmonthname/

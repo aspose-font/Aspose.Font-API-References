@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform طريقة"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform. تقوم بتدوير مصفوفة التحويل للكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform طريقة. يدور مصفوفة التحويل الخاصة بالكائن الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ## LinearGradientBrush::RotateTransform method
 
 
-يدور مصفوفة تحويل الكائن الحالي.
+يدور مصفوفة التحويل الخاصة بالكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angle, MatrixOrder order=MatrixOrder::Prepend)
@@ -20,7 +20,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angl
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | زاوية | float | الزاوية التي يتم تدوير المصفوفة بها |
-| ترتيب | MatrixOrder | يحدد ترتيب العملية |
+| الترتيب | MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

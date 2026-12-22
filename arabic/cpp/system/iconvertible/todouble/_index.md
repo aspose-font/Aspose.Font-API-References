@@ -2,7 +2,7 @@
 title: "طريقة System::IConvertible::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IConvertible::ToDouble. يحول قيمة هذا الكائن إلى عدد عشري مزدوج الدقة مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة في C++."
+description: "طريقة System::IConvertible::ToDouble. يحول قيمة هذا الكائن إلى عدد عائم بدقة مزدوجة مكافئ باستخدام معلومات التنسيق المحددة للثقافة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/iconvertible/todouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iconvertible/todouble/
 ## IConvertible::ToDouble method
 
 
-يحول قيمة هذا الكائن إلى عدد عائم بدقة مزدوجة مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
+يحوّل قيمة هذا المثيل إلى عدد عائم مزدوج الدقة مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة..
 
 ```cpp
 virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,11 +19,11 @@ virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ لواجهة [System::IFormatProvider](../../iformatprovider/) التي تزود بمعلومات التنسيق الخاصة بالثقافة. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ واجهة [System::IFormatProvider](../../iformatprovider/) الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
 
-عدد عشري مزدوج الدقة مكافئ لقيمة هذا الكائن.
+عدد عائم بدقة مزدوجة مكافئ لقيمة هذا الكائن.
 
 ## انظر أيضًا
 

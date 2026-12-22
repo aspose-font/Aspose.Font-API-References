@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Transform طريقة"
-linktitle: "تحويل"
+title: "طريقة System::Drawing::Drawing2D::GraphicsPath::Transform"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Transform طريقة. تُحوِّل المسار المُمثَّل بواسطة الكائن الحالي عن طريق تطبيق مصفوفة التحويل المحددة عليه في C++."
+description: "طريقة System::Drawing::Drawing2D::GraphicsPath::Transform. تقوم بتحويل المسار الممثل بالكائن الحالي عن طريق تطبيق مصفوفة التحويل المحددة عليه في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/transform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/transform/
 ## GraphicsPath::Transform(const MatrixPtr\&) method
 
 
-يحوّل المسار الذي تمثله الكائن الحالي بتطبيق مصفوفة التحويل المحددة عليه.
+يحوّل المسار الممثل بواسطة الكائن الحالي بتطبيق مصفوفة التحويل المحددة عليه.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const MatrixPtr\& | مصفوفة التحويل التي تحدد التحويل |
+| المصفوفة | const MatrixPtr\& | مصفوفة التحويل التي تحدد التحويل |
 
 ## انظر أيضًا
 

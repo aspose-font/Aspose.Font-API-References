@@ -2,7 +2,7 @@
 title: "منشئ System::Threading::Thread::Thread"
 linktitle: "Thread"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Threading::Thread::Thread. المنشئ في C++."
+description: "System::Threading::Thread::Thread منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/thread/thread/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/thread/thread/
 ## Thread::Thread() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Thread::Thread()
@@ -24,7 +24,7 @@ System::Threading::Thread::Thread()
 ## Thread::Thread(ParameterizedThreadStart) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Thread::Thread(ParameterizedThreadStart thread_function)
@@ -58,13 +58,12 @@ System::Threading::Thread::Thread(Thread &t)
 ## انظر أيضًا
 
 * Class [Thread](../)
-* Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Thread::Thread(ThreadStart) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Threading::Thread::Thread(ThreadStart thread_function)

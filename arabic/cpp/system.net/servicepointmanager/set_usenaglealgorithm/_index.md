@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_UseNagleAlgorithm method"
+title: "طريقة System::Net::ServicePointManager::set_UseNagleAlgorithm"
 linktitle: "set_UseNagleAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePointManager::set_UseNagleAlgorithm. تحدد قيمة تشير إلى ما إذا كانت كائنات ServicePoint-class تستخدم خوارزمية Nagle في C++."
+description: "طريقة System::Net::ServicePointManager::set_UseNagleAlgorithm. تحدد قيمة تشير إلى ما إذا كانت نسخ فئة ServicePoint تستخدم خوارزمية Nagle في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net/servicepointmanager/set_usenaglealgorithm/
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_UseNagleAlgorithm(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

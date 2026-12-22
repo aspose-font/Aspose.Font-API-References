@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted. يحصل على ما إذا كانت عملية الـ yield قد اكتملت في C++."
+description: "طريقة System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted. يحصل على ما إذا كانت عملية العطاء قد اكتملت في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/get_iscompleted/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/get_isc
 ## YieldAwaiter::get_IsCompleted method
 
 
-يحدد ما إذا كانت عملية الـ yield قد اكتملت.
+يُحدد ما إذا كانت عملية الإيقاف المؤقت قد اكتملت.
 
 ```cpp
 bool System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted() const

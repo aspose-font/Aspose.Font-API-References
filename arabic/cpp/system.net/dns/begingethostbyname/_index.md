@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::BeginGetHostByName طريقة"
+title: "طريقة System::Net::Dns::BeginGetHostByName"
 linktitle: "BeginGetHostByName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Dns::BeginGetHostByName طريقة. يبدأ عملية غير متزامنة لإنشاء كائن جديد من فئة IPHostEntry-class باستخدام اسم المضيف المحدد في C++."
+description: "طريقة System::Net::Dns::BeginGetHostByName. يبدأ عملية غير متزامنة لإنشاء نسخة جديدة من الفئة IPHostEntry باستخدام اسم المضيف المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/dns/begingethostbyname/
@@ -19,8 +19,8 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| hostName | String | اسم مضيف. |
-| requestCallback | AsyncCallback | دالة رد نداء تُستدعى عند إكمال العملية. |
+| hostName | سلسلة | اسم مضيف. |
+| requestCallback | AsyncCallback | دالة رد نداء تُستدعى عند اكتمال العملية. |
 | stateObject | System::SharedPtr\<Object\> | بيانات يقدمها المستخدم تُستخدم لتحديد كل عملية غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostByName(Stri
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

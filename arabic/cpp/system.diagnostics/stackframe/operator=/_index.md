@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::operator= . لا تغيير في C++."
+title: "System::Diagnostics::StackFrame::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::operator= . لا تغيير في C++."
+description: "System::Diagnostics::StackFrame::operator= طريقة. لا تغيير في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.diagnostics/stackframe/operator=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/stackframe/operator=/
 ## StackFrame::operator= method
 
 
-بدون تعديل.
+لا تغيير.
 
 ```cpp
 const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &) const =delete
@@ -18,7 +18,6 @@ const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &
 
 ## انظر أيضًا
 
-* Class [StackFrame](../)
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

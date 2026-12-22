@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::IPAddress منشئ"
-linktitle: "عنوان IP"
+title: "منشئ System::Net::IPAddress::IPAddress"
+linktitle: "IPAddress"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::IPAddress منشئ. ينشئ كائنًا جديدًا في C++."
+description: "منشئ System::Net::IPAddress::IPAddress. ينشئ كائنًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/ipaddress/ipaddress/
@@ -52,7 +52,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على عنوان IP. |
+| address | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على عنوان IP. |
 
 ## انظر أيضًا
 
@@ -72,7 +72,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address, int64_t sco
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على عنوان IP. |
+| address | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على عنوان IP. |
 | scopeid | int64_t | معرف النطاق. |
 
 ## انظر أيضًا

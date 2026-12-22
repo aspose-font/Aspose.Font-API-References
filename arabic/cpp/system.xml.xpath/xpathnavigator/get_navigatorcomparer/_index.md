@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::get_NavigatorComparer"
+title: "System::Xml::XPath::XPathNavigator::get_NavigatorComparer طريقة"
 linktitle: "get_NavigatorComparer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::get_NavigatorComparer. تُرجع كائن Collections::IEqualityComparer يُستخدم لمقارنة تساوي كائنات XPathNavigator في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::get_NavigatorComparer. تُرجع كائن Collections::IEqualityComparer يُستخدم للمقارنة المتساوية لكائنات XPathNavigator في C++."
 type: docs
 weight: 8300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_navigatorcomparer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_navigatorcomparer/
 ## XPathNavigator::get_NavigatorComparer method
 
 
-تُرجع [Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) يُستخدم لمقارنة تساوي كائنات [XPathNavigator](../).
+تُرجع [Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) يُستخدم للمقارنة المتساوية لكائنات [XPathNavigator](../).
 
 ```cpp
 static SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<XPathNavigator>>> System::Xml::XPath::XPathNavigator::get_NavigatorComparer()
@@ -19,7 +19,7 @@ static SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<XPathNavigato
 
 ### ReturnValue
 
-[Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) يُستخدم لمقارنة تساوي كائنات [XPathNavigator](../).
+[Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) يُستخدم للمقارنة المتساوية لكائنات [XPathNavigator](../).
 
 ## انظر أيضًا
 

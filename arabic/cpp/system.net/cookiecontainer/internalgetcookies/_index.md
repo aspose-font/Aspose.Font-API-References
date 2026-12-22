@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::InternalGetCookies method"
+title: "طريقة System::Net::CookieContainer::InternalGetCookies"
 linktitle: "InternalGetCookies"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::CookieContainer::InternalGetCookies method. يُرجِع مجموعة من ملفات تعريف الارتباط المرتبطة بعنوان URI المحدد في C++."
+description: "طريقة System::Net::CookieContainer::InternalGetCookies. تُرجع مجموعة من ملفات تعريف الارتباط المرتبطة بالعنوان (URI) المحدد في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/cookiecontainer/internalgetcookies/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecontainer/internalgetcookies/
 ## CookieContainer::InternalGetCookies method
 
 
-يعيد مجموعة من ملفات تعريف الارتباط المرتبطة بالـ URI المحدد.
+إرجاع مجموعة من ملفات تعريف الارتباط المرتبطة بعنوان URI المحدد.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::CookieContainer::InternalGetCookies(System::SharedPtr<Uri> uri)
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::CookieContainer::InternalGetCoo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | عنوان URI الذي سيتم البحث عن ملفات تعريف الارتباط فيه. |
+| uri | System::SharedPtr\<Uri\> | عنوان (URI) سيتم البحث عن ملفات تعريف الارتباط الخاصة به. |
 
 ### ReturnValue
 
-مجموعة من ملفات تعريف الارتباط المرتبطة بعنوان URI المحدد.
+مجموعة من ملفات تعريف الارتباط المرتبطة بالعنوان (URI) المحدد.
 
 ## انظر أيضًا
 

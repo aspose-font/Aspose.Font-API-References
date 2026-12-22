@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IKVCollection::idx_set"
+title: "System::Collections::Generic::IKVCollection::idx_set طريقة"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::idx_set. دالة تعيين في C++."
+description: "System::Collections::Generic::IKVCollection::idx_set طريقة. دالة الضبط في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/ikvcollection/idx_set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ikvcollection/idx_set/
 ## IKVCollection::idx_set method
 
 
-دالة ضبط.
+دالة مُعيّن.
 
 ```cpp
 virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, T value) override
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لتعيين العنصر فيه. |
-| قيمة | T | القيمة لتعيينها إلى العنصر المحدد. |
+| index | int | [Index](../../../system/index/) لتعيين العنصر في. |
+| القيمة | T | القيمة لتعيينها للعنصر المحدد. |
 
 ## انظر أيضًا
 

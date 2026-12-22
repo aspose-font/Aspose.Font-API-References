@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/cancellationtokenregistration/dispose/
 ## CancellationTokenRegistration::Dispose method
 
 
-تلغي التسجيل وتزيل رد النداء من [CancellationTokenSource](../../cancellationtokensource/). بعد استدعاء هذه الطريقة، لن يتم استدعاء رد النداء المسجل عندما يتم إلغاء [CancellationTokenSource](../../cancellationtokensource/) المرتبط.
+تُلغي التسجيل وتزيل رد النداء من [CancellationTokenSource](../../cancellationtokensource/). بعد استدعاء هذه الطريقة، لن يتم استدعاء رد النداء المسجل عندما يتم إلغاء [CancellationTokenSource](../../cancellationtokensource/).
 
 ```cpp
 void System::Threading::CancellationTokenRegistration::Dispose()

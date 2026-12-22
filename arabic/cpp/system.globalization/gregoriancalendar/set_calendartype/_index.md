@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::set_CalendarType"
+title: "System::Globalization::GregorianCalendar::set_CalendarType طريقة"
 linktitle: "set_CalendarType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::set_CalendarType. يضبط نوع التقويم الغريغوري في C++."
+description: "System::Globalization::GregorianCalendar::set_CalendarType طريقة. يحدد نوع التقويم الغريغوري في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/gregoriancalendar/set_calendartype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/gregoriancalendar/set_calendartype/
 ## GregorianCalendar::set_CalendarType method
 
 
-يضبط نوع التقويم الميلادي.
+يضبط نوع التقويم الغريغوري.
 
 ```cpp
 virtual void System::Globalization::GregorianCalendar::set_CalendarType(GregorianCalendarTypes value)
@@ -19,7 +19,7 @@ virtual void System::Globalization::GregorianCalendar::set_CalendarType(Gregoria
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | GregorianCalendarTypes | نوع [Calendar](../../calendar/). |
+| value | GregorianCalendarTypes | [Calendar](../../calendar/) نوع. |
 
 ## انظر أيضًا
 

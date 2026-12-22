@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::KeyInfoX509Data::get_Certificates"
 linktitle: "get_Certificates"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Certificates الخاصة بفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
+description: "كيفية استخدام طريقة get_Certificates في فئة System::Security::Cryptography::Xml::KeyInfoX509Data بلغة C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/get_certificates/

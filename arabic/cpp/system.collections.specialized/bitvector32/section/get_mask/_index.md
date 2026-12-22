@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::get_Mask طريقة"
+title: "طريقة System::Collections::Specialized::BitVector32::Section::get_Mask"
 linktitle: "get_Mask"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::BitVector32::Section::get_Mask طريقة. يحصل على قناع يعزل هذا القسم داخل BitVector32 في C++."
+description: "طريقة System::Collections::Specialized::BitVector32::Section::get_Mask. يحصل على قناع يعزل هذا القسم داخل BitVector32 في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.specialized/bitvector32/section/get_mask/

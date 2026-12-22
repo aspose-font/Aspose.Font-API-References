@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::BitArray::data"
-linktitle: "البيانات"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::BitArray::data. وصول إلى بنية البيانات الأساسية في C++."
 type: docs

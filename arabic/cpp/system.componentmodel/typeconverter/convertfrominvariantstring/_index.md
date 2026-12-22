@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::TypeConverter::ConvertFromInvariantString"
+title: "System::ComponentModel::TypeConverter::ConvertFromInvariantString طريقة"
 linktitle: "ConvertFromInvariantString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::TypeConverter::ConvertFromInvariantString. يحول السلسلة الثابتة إلى كائن في C++."
+description: "System::ComponentModel::TypeConverter::ConvertFromInvariantString طريقة. يحول السلسلة الثابتة إلى كائن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.componentmodel/typeconverter/convertfrominvariantstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/typeconverter/convertfrominvariantstring/
 ## TypeConverter::ConvertFromInvariantString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::String\&) method
 
 
-يحوّل السلسلة الثابتة إلى كائن.
+يقوم بتحويل سلسلة ثابتة إلى كائن.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFromInvariantString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::String &text)
@@ -20,11 +20,11 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
-| نص | const System::String\& | القيمة للتحويل. |
+| نص | const System::String\& | قيمة للتحويل. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 ## TypeConverter::ConvertFromInvariantString(const System::String\&) method
 
 
-يحوّل السلسلة الثابتة إلى كائن.
+يقوم بتحويل سلسلة ثابتة إلى كائن.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFromInvariantString(const System::String &text)
@@ -47,11 +47,11 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | const System::String\& | القيمة للتحويل. |
+| نص | const System::String\& | قيمة للتحويل. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

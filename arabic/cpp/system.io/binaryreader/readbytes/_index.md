@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadBytes طريقة"
+title: "طريقة System::IO::BinaryReader::ReadBytes"
 linktitle: "ReadBytes"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryReader::ReadBytes طريقة. يقرأ العدد المحدد من البايتات من تدفق الإدخال في C++."
+description: "طريقة System::IO::BinaryReader::ReadBytes. تقرأ عدد البايتات المحدد من تدفق الإدخال في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/binaryreader/readbytes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/binaryreader/readbytes/
 ## BinaryReader::ReadBytes method
 
 
-يقرأ عدد البايتات المحدد من تدفق الإدخال.
+يقرأ العدد المحدد من البايتات من تدفق الإدخال.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::IO::BinaryReader::ReadBytes(int count)
@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::IO::BinaryReader::ReadBytes(int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | عدد البايتات للقراءة |
+| عدد | int | عدد البايتات للقراءة |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaFacet::get_Value طريقة"
+title: "System::Xml::Schema::XmlSchemaFacet::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaFacet::get_Value طريقة. تُرجع خاصية القيمة للواجهة في C++."
+description: "System::Xml::Schema::XmlSchemaFacet::get_Value method. يرجع سمة القيمة للجانب في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemafacet/get_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemafacet/get_value/
 ## XmlSchemaFacet::get_Value method
 
 
-يرجع السمة **value** للوجه.
+يرجع السمة **value** للواجهة.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaFacet::get_Value()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaFacet::get_Value()
 
 ### ReturnValue
 
-خاصية القيمة.
+سمة القيمة.
 
 ## انظر أيضًا
 

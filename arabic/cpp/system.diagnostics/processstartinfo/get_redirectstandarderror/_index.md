@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::ProcessStartInfo::get_RedirectStandardError"
 linktitle: "get_RedirectStandardError"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::ProcessStartInfo::get_RedirectStandardError. تحصل على خاصية RedirectStandardError في C++."
+description: "طريقة System::Diagnostics::ProcessStartInfo::get_RedirectStandardError. يحصل على خاصية RedirectStandardError في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.diagnostics/processstartinfo/get_redirectstandarderror/
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardError() const
 
 ### ReturnValue
 
-إذا كان true، يتم إعادة توجيه مخرجات الخطأ، وإلا يكون false.
+إذا كان true، يتم إعادة توجيه مخرجات الخطأ، وإلا false.
 
 ## انظر أيضًا
 

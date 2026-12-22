@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::ExportParameters"
+title: "System::Security::Cryptography::DSA::ExportParameters طريقة"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::ExportParameters. تصدر جميع المعلمات في C++."
+description: "System::Security::Cryptography::DSA::ExportParameters طريقة. تصدر جميع المعلمات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/dsa/exportparameters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsa/exportparameters/
 ## DSA::ExportParameters method
 
 
-يصدّر جميع المعلمات.
+تصدير جميع المعلمات.
 
 ```cpp
 virtual DSAParameters System::Security::Cryptography::DSA::ExportParameters(bool include_private_parameters)=0

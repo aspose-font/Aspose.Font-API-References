@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Guid::~Guid"
+title: "System::Guid::~Guid طريقة"
 linktitle: "~Guid"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Guid::~Guid. المُدمّر في C++."

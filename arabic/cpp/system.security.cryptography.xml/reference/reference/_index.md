@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::Reference::Reference"
 linktitle: "Reference"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ Reference لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام منشئ Reference من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/reference/reference/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method. يُستخدم هذا التجميع لإضافة عناصر جديدة إلى المُركّب في C++."
+description: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method. يتم استخدام هذه المجموعة لإضافة عناصر جديدة إلى المُركّب في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemagroupbase/get_items/

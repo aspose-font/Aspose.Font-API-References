@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Boolean::FalseString"
+title: "System::Boolean::FalseString حقل"
 linktitle: "FalseString"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Boolean::FalseString. تمثيل نصي للقيمة المنطقية ''false'' في C++."
+description: "System::Boolean::FalseString حقل. تمثيل نصي للقيمة المنطقية ''false'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/boolean/falsestring/

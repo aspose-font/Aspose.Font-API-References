@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Printing::PaperSize::ToString طريقة. يوفر معلومات حول System::Drawing::Printing::PaperSize في شكل نصي في C++."
+description: "System::Drawing::Printing::PaperSize::ToString طريقة. يقدم معلومات حول System::Drawing::Printing::PaperSize في شكل سلسلة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing.printing/papersize/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/tostring/
 ## PaperSize::ToString method
 
 
-يوفر معلومات حول [System::Drawing::Printing::PaperSize](../) في شكل نصي.
+يقدم معلومات حول [System::Drawing::Printing::PaperSize](../) في شكل سلسلة.
 
 ```cpp
 System::String System::Drawing::Printing::PaperSize::ToString() const override

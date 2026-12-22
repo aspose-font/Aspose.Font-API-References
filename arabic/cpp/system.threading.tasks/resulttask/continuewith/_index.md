@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::ContinueWith طريقة"
+title: "طريقة System::Threading::Tasks::ResultTask::ContinueWith"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith طريقة. ينشئ متابعة يتم تنفيذها عندما تكتمل مهمة النتيجة في C++."
+description: "طريقة System::Threading::Tasks::ResultTask::ContinueWith. ينشئ استمرارية تُنفّذ عندما تكتمل مهمة النتيجة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading.tasks/resulttask/continuewith/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resulttask/continuewith/
 ## ResultTask::ContinueWith(const Action\<RTaskPtr\<T\>\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل مهمة النتيجة.
+ينشئ متابعة تُنفّذ عندما تكتمل مهمة النتيجة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTaskPtr<T>> &continuationAction)
@@ -28,7 +28,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 
 
-الإجراء المتابع يستقبل هذا [ResultTask](../) للوصول إلى قيمة النتيجة
+إجراء الاستمرارية يتلقى هذا [ResultTask](../) للوصول إلى قيمة النتيجة
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 ## ResultTask::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل المهمة.
+ينشئ متابعة تُنفّذ عندما تكتمل المهمة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -66,7 +66,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## ResultTask::ContinueWith(const Func\<RTaskPtr\<T\>, TNewResult\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل مهمة النتيجة.
+ينشئ متابعة تُنفّذ عندما تكتمل مهمة النتيجة.
 
 ```cpp
 template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::ResultTask<T>::ContinueWith(const Func<RTaskPtr<T>, TNewResult> &continuationFunction)
@@ -75,11 +75,11 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | معامل | الوصف |
 | --- | --- |
-| TNewResult | نوع النتيجة لاستمرار المهمة |
+| TNewResult | نوع النتيجة لاستمرارية المهمة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | دالة للحصول على نتيجة المتابعة عندما تكتمل هذه المهمة، مع استلام مهمة النتيجة هذه |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | دالة للحصول على نتيجة الاستمرارية عندما تكتمل هذه المهمة، مع استلام مهمة النتيجة هذه |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 
 
-تستقبل دالة المتابعة هذا [ResultTask](../) للوصول إلى قيمة النتيجة
+دالة الاستمرارية تتلقى هذا [ResultTask](../) للوصول إلى قيمة النتيجة
 
 ## انظر أيضًا
 
@@ -100,7 +100,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 ## ResultTask::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-ينشئ متابعة تُنفّذ عندما تُكمل المهمة.
+ينشئ متابعة تُنفّذ عندما تكتمل المهمة.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)

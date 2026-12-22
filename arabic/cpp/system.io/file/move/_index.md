@@ -1,6 +1,6 @@
 ---
-title: "System::IO::File::Move طريقة"
-linktitle: "نقل"
+title: "طريقة System::IO::File::Move"
+linktitle: "Move"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::File::Move. تنقل الملف المحدد إلى الموقع الجديد في C++."
 type: docs

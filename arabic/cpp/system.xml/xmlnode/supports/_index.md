@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/supports/
 ## XmlNode::Supports method
 
 
-يفحص ما إذا كان تنفيذ DOM يدعم ميزة معينة.
+يفحص ما إذا كان تنفيذ DOM يدعم ميزة محددة.
 
 ```cpp
 virtual bool System::Xml::XmlNode::Supports(String feature, String version)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlNode::Supports(String feature, String version)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ميزة | String | اسم الحزمة للميزة التي سيتم اختبارها. هذا الاسم غير حساس لحالة الأحرف. |
-| إصدار | String | رقم الإصدار لاسم الحزمة المراد اختباره. إذا لم يُحدد الإصدار (null)، فإن دعم أي إصدار من الميزة يجعل الطريقة تُرجع true. |
+| ميزة | سلسلة | اسم الحزمة للميزة التي سيتم اختبارها. هذا الاسم غير حساس لحالة الأحرف. |
+| إصدار | سلسلة | رقم الإصدار لاسم الحزمة المراد اختباره. إذا لم يتم تحديد الإصدار (null)، فإن دعم أي إصدار من الميزة يجعل الطريقة تُعيد true. |
 
 ### ReturnValue
 
@@ -31,7 +31,7 @@ virtual bool System::Xml::XmlNode::Supports(String feature, String version)
 
 الجدول التالي يصف التركيبات التي تُعيد **true**. |||
 |-|-|
-| ميزة | الإصدار |
+| ميزة | Version |
 | XML | 1.0 |
 | XML | 2.0 |
 

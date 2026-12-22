@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch method"
 linktitle: "get_IfMatch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch. يعيد قيمة رأس ''If-Match'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch method. يعيد قيمة رأس ''If-Match'' في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifmatch/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifmatch/
 ## HttpRequestHeaders::get_IfMatch method
 
 
-يعيد قيمة رأس 'If-Match'.
+يرجع قيمة من رأس 'If-Match'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<EntityTagHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<EntityTagHeaderVal
 
 ### ReturnValue
 
-قيمة من رأس 'If-Match'.
+قيمة رأس 'If-Match'.
 
 ## انظر أيضًا
 

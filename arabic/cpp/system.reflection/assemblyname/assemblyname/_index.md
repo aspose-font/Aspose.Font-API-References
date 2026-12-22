@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Reflection::AssemblyName::AssemblyName"
+title: "System::Reflection::AssemblyName::AssemblyName منشئ"
 linktitle: "AssemblyName"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Reflection::AssemblyName::AssemblyName. المنشئ في C++."
+description: "System::Reflection::AssemblyName::AssemblyName منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/assemblyname/assemblyname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/assemblyname/assemblyname/
 ## AssemblyName::AssemblyName() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Reflection::AssemblyName::AssemblyName()
@@ -24,7 +24,7 @@ System::Reflection::AssemblyName::AssemblyName()
 ## AssemblyName::AssemblyName(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Reflection::AssemblyName::AssemblyName(const String &name)
@@ -44,7 +44,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name)
 ## AssemblyName::AssemblyName(const String\&, const Version\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Reflection::AssemblyName::AssemblyName(const String &name, const Version &version)
@@ -54,7 +54,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name, const Version
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | اسم [Assembly](../../assembly/). |
-| version | const Version\& | نسخة [Assembly](../../assembly/). |
+| version | const Version\& | إصدار [Assembly](../../assembly/). |
 
 ## انظر أيضًا
 

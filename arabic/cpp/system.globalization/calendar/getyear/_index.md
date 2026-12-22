@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::Calendar::GetYear"
+title: "System::Globalization::Calendar::GetYear طريقة"
 linktitle: "GetYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::GetYear. يحصل على السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::Calendar::GetYear طريقة. يحصل على السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.globalization/calendar/getyear/

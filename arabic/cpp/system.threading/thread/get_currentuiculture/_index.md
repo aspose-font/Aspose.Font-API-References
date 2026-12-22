@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_CurrentUICulture method"
+title: "طريقة System::Threading::Thread::get_CurrentUICulture"
 linktitle: "get_CurrentUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::get_CurrentUICulture method. يحصل على ثقافة واجهة المستخدم المستخدمة من قبل الخيط في C++."
+description: "طريقة System::Threading::Thread::get_CurrentUICulture. تحصل على ثقافة واجهة المستخدم المستخدمة من قبل الخيط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/thread/get_currentuiculture/
@@ -19,7 +19,7 @@ SharedPtr<Globalization::CultureInfo> System::Threading::Thread::get_CurrentUICu
 
 ### ReturnValue
 
-الثقافة المستخدمة لواجهة المستخدم الخاصة بالخيط.
+الثقافة المستخدمة لواجهة المستخدم في الخيط.
 
 ## انظر أيضًا
 

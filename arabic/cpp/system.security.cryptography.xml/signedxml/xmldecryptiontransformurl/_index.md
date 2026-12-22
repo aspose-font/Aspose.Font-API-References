@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl"
+title: "الحقل System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl"
 linktitle: "XmlDecryptionTransformUrl"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام حقل XmlDecryptionTransformUrl في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الحقل XmlDecryptionTransformUrl في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.security.cryptography.xml/signedxml/xmldecryptiontransformurl/

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Match method"
+title: "طريقة System::Text::RegularExpressions::Regex::Match"
 linktitle: "Match"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::Regex::Match method. يطابق التعبير النمطي مع السلسلة في C++."
+description: "طريقة System::Text::RegularExpressions::Regex::Match. يطابق regex مع السلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text.regularexpressions/regex/match/
@@ -71,9 +71,9 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| pattern | const String\& | نمط التعبير النمطي. |
-| الخيارات | RegexOptions | خيارات المطابقة. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| نمط | const String\& | نمط Regexp. |
+| خيارات | RegexOptions | خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة. |
 | startat | int | [Match](../../match/) موضع البداية. |
 | الطول | int | عدد الأحرف للبحث عبرها (0 يعطل الحد). |

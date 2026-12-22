@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_Expires(Nullable<DateTi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
+| القيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

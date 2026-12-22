@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::Contains طريقة"
+title: "طريقة System::Collections::IList::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IList::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
+description: "طريقة System::Collections::IList::Contains. يتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/ilist/contains/
@@ -23,7 +23,7 @@ virtual bool System::Collections::IList::Contains(SharedPtr<System::Object> item
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

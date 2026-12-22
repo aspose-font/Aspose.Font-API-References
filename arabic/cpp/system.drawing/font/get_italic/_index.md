@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/font/get_italic/
 ## Font::get_Italic method
 
 
-يحدد ما إذا كان الخط الممثل بواسطة الكائن الحالي يحتوي على النمط المائل.
+يحدد ما إذا كان الخط الممثل بواسطة الكائن الحالي يحتوي على النمط المائل (Italic) مطبقًا.
 
 ```cpp
 bool System::Drawing::Font::get_Italic()

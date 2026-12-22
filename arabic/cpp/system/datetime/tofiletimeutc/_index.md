@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/tofiletimeutc/
 ## DateTime::ToFileTimeUtc method
 
 
-يحوّل قيمة التاريخ والوقت التي يمثلها الكائن الحالي إلى وقت ملف UTC.
+يقوم بتحويل قيمة التاريخ والوقت التي يمثلها الكائن الحالي إلى وقت ملف UTC.
 
 ```cpp
 int64_t System::DateTime::ToFileTimeUtc() const

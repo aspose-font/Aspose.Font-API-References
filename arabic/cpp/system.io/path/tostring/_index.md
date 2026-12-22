@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::ToString"
+title: "System::IO::Path::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::ToString . تُرجع تمثيلًا نصيًا لكائن المسار المحدد من Boost''s في C++."
+description: "System::IO::Path::ToString طريقة. تُرجِع تمثيلًا نصيًا لكائن المسار المحدد في Boost في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.io/path/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/path/tostring/
 ## Path::ToString method
 
 
-يعيد تمثيلًا نصيًا لكائن المسار الخاص بـ Boost المحدد.
+يعيد تمثيلًا نصيًا لكائن المسار المحدد في Boost.
 
 ```cpp
 static String System::IO::Path::ToString(const boost::filesystem::path &path)
@@ -19,11 +19,11 @@ static String System::IO::Path::ToString(const boost::filesystem::path &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const boost::filesystem::path\& | كائن boost::filesystem::path لتحويله إلى نص |
+| مسار | const boost::filesystem::path\& | كائن boost::filesystem::path للتحويل إلى سلسلة |
 
 ### ReturnValue
 
-تمثيل نصي لـ **path**
+تمثيل سلسلة نصية لـ **path**
 
 ## انظر أيضًا
 

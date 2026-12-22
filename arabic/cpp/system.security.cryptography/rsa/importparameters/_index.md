@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::ImportParameters"
+title: "System::Security::Cryptography::RSA::ImportParameters طريقة"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::ImportParameters. تستورد جميع المعلمات من بنية البيانات في C++."
+description: "System::Security::Cryptography::RSA::ImportParameters طريقة. يستورد جميع المعلمات من بنية البيانات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/rsa/importparameters/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSA::ImportParameters(RSAParameters
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | RSAParameters | الهيكل لاستيراد المعلمات منه. |
+| معلمات | RSAParameters | بنية لاستيراد المعلمات منها. |
 
 ## انظر أيضًا
 

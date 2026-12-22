@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::FindSystemTimeZoneById method"
 linktitle: "FindSystemTimeZoneById"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfo::FindSystemTimeZoneById method. يحصل على المنطقة الزمنية ذات المعرف المحدد في C++."
+description: "System::TimeZoneInfo::FindSystemTimeZoneById method. يحصل على المنطقة الزمنية بالمعرف المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system/timezoneinfo/findsystemtimezonebyid/
@@ -19,11 +19,11 @@ static TimeZoneInfoPtr System::TimeZoneInfo::FindSystemTimeZoneById(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | const String\& | معرّف المنطقة الزمنية. |
+| id | const String\& | معرف المنطقة الزمنية. |
 
 ### ReturnValue
 
-المنطقة الزمنية ذات المعرف المحدد.
+المنطقة الزمنية بالمعرف المحدد.
 
 ## انظر أيضًا
 

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Globalization::JulianCalendar::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::JulianCalendar::Clone. معلومات RTTI في C++."
 type: docs
@@ -23,7 +23,6 @@ SharedPtr<Object> System::Globalization::JulianCalendar::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [JulianCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

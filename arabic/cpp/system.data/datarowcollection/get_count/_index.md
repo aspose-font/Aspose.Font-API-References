@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Data::DataRowCollection::get_Count"
+title: "System::Data::DataRowCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::DataRowCollection::get_Count. يحصل على عدد الصفوف في المجموعة في C++."
+description: "System::Data::DataRowCollection::get_Count method. يحصل على عدد الصفوف في المجموعة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/datarowcollection/get_count/

@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::TcpListener::AcceptSocket"
 linktitle: "AcceptSocket"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::TcpListener::AcceptSocket. تقبل طلب الاتصال المعلق وتعيد المقبس المستخدم لإرسال واستقبال البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpListener::AcceptSocket. تقبل طلب الاتصال المعلق وتعيد المقبس الذي يُستخدم لإرسال واستقبال البيانات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.sockets/tcplistener/acceptsocket/
@@ -19,7 +19,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::AcceptSocket()
 
 ### ReturnValue
 
-المقبس المستخدم لإرسال واستقبال البيانات.
+المقبس الذي يُستخدم لإرسال واستقبال البيانات.
 
 ## انظر أيضًا
 

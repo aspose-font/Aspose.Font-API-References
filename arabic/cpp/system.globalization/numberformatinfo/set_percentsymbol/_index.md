@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_PercentSymbol طريقة"
 linktitle: "set_PercentSymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentSymbol طريقة. يضبط رمز النسبة المئوية في C++."
+description: "System::Globalization::NumberFormatInfo::set_PercentSymbol طريقة. يحدد رمز النسبة المئوية في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.globalization/numberformatinfo/set_percentsymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentSymbol(const String &va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | رمز النسبة المئوية. |
+| القيمة | const String\& | رمز النسبة المئوية. |
 
 ## انظر أيضًا
 

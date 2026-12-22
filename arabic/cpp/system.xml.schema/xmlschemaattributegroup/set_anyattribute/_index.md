@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute طريقة"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute. تضبط مكوّن XmlSchemaAnyAttribute لمجموعة السمات في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute طريقة. يضبط مكوّن XmlSchemaAnyAttribute لمجموعة السمات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/set_anyattribute/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute(const Shared
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

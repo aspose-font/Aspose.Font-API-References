@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue"
 linktitle: "TransferCodingHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue. ينشئ كائنًا جديدًا في C++."
+description: "منشئ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/transfercodingheadervalue/transfercodingheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة. |
+| القيمة | سلسلة | القيمة. |
 
 ## انظر أيضًا
 

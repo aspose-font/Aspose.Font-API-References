@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_AttributeGroups طريقة"
+title: "طريقة System::Xml::Schema::XmlSchema::get_AttributeGroups"
 linktitle: "get_AttributeGroups"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_AttributeGroups طريقة. تُرجع قيمة ما بعد تجميع المخطط لجميع مجموعات السمات العامة في المخطط في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::get_AttributeGroups. تُرجع القيمة بعد تجميع المخطط لجميع مجموعات السمات العامة في المخطط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschema/get_attributegroups/

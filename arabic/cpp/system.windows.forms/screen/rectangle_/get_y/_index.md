@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::get_Y طريقة"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_Y طريقة. يحصل على موضع الأعلى في C++."
+description: "System::Windows::Forms::Screen::Rectangle_::get_Y طريقة. يحصل على موضع القمة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.windows.forms/screen/rectangle_/get_y/
@@ -19,7 +19,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_Y() const
 
 ### ReturnValue
 
-الإحداثي Y.
+إحداثي Y.
 
 ## انظر أيضًا
 

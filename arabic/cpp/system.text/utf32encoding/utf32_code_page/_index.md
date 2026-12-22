@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Text::UTF32Encoding::UTF32_CODE_PAGE"
+title: "System::Text::UTF32Encoding::UTF32_CODE_PAGE حقل"
 linktitle: "UTF32_CODE_PAGE"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Text::UTF32Encoding::UTF32_CODE_PAGE. الرقم السحري المستخدم بواسطة Windows لمعرفة صفحة الترميز UTF-32 ذات النهاية الصغيرة في C++."
+description: "System::Text::UTF32Encoding::UTF32_CODE_PAGE حقل. الرقم السحري المستخدم من قبل Windows لمعرف صفحة الترميز UTF-32 little endian في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text/utf32encoding/utf32_code_page/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf32encoding/utf32_code_page/
 ## UTF32_CODE_PAGE field
 
 
-الرقم السحري المستخدم بواسطة [Windows](../../../system.windows/) لمعرفة صفحة الترميز UTF-32 ذات النهاية الصغيرة.
+الرقم السحري المستخدم من قبل [Windows](../../../system.windows/) لمعرف صفحة الترميز UTF-32 little endian.
 
 ```cpp
 static int System::Text::UTF32Encoding::UTF32_CODE_PAGE

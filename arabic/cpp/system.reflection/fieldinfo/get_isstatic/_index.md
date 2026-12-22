@@ -1,5 +1,5 @@
 ---
-title: "System::Reflection::FieldInfo::get_IsStatic method"
+title: "طريقة System::Reflection::FieldInfo::get_IsStatic"
 linktitle: "get_IsStatic"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Reflection::FieldInfo::get_IsStatic. تحصل على قيمة تشير إلى ما إذا كان الحقل ثابتًا في C++."
@@ -19,7 +19,7 @@ bool System::Reflection::FieldInfo::get_IsStatic()
 
 ### ReturnValue
 
-صحيح إذا كان هذا الحقل ثابتًا؛ وإلا، خطأ.
+صحيح إذا كان هذا الحقل ثابتًا؛ وإلا فإن القيمة خاطئة.
 
 ## انظر أيضًا
 

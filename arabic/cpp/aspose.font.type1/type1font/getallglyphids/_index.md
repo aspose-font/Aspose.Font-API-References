@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::GetAllGlyphIds طريقة"
+title: "طريقة Aspose::Font::Type1::Type1Font::GetAllGlyphIds"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1Font::GetAllGlyphIds طريقة. تُرجع مصفوفة من جميع معرّفات الحروف المتوفرة في الخط. معرّف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرّف حرف Type1Font مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
+description: "طريقة Aspose::Font::Type1::Type1Font::GetAllGlyphIds. تُرجع مصفوفة من جميع معرفات الرموز، المتوفرة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز Type1Font مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.type1/type1font/getallglyphids/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/getallglyphids/
 ## Type1Font::GetAllGlyphIds method
 
 
-تُرجع مصفوفة من جميع معرّفات الحروف المتوفرة في [Font](../../../aspose.font/font/). معرّف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. [Type1](../../)[Font](../../../aspose.font/font/) معرّف الحرف يمكن أن يكون مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
+تُرجع مصفوفة من جميع معرفات الرموز، المتوفرة في [الخط](../../../aspose.font/font/). معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. معرف رمز [Type1](../../)[Font](../../../aspose.font/font/) يمكن أن يكون مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1Font::GetAllGlyphIds() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1F
 
 ### ReturnValue
 
-جميع معرفات الرموز، المتوفرة في [Font](../../../aspose.font/font/).
+جميع معرفات الرموز المتاحة في [Font](../../../aspose.font/font/).
 
 ## انظر أيضًا
 

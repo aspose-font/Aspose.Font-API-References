@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet"
 linktitle: "set_CharSet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet طريقة. يضبط مجموعة أحرف في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet. تعيين مجموعة أحرف في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/mediatypeheadervalue/set_charset/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::MediaTypeHeaderValue::set_CharSet(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

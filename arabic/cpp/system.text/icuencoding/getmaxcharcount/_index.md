@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetMaxCharCount طريقة"
+title: "طريقة System::Text::ICUEncoding::GetMaxCharCount"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::ICUEncoding::GetMaxCharCount طريقة. احصل على الحد الأقصى لعدد الأحرف المطلوبة لفك تشفير عدد محدد من البايتات في C++."
+description: "طريقة System::Text::ICUEncoding::GetMaxCharCount. احصل على الحد الأقصى لعدد الأحرف المطلوبة لفك تشفير عدد محدد من البايتات في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.text/icuencoding/getmaxcharcount/
@@ -19,11 +19,11 @@ int System::Text::ICUEncoding::GetMaxCharCount(int byte_count) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| byte_count | int | عدد البايتات المطلوب فك تشفيرها. |
+| byte_count | int | عدد البايتات للفك. |
 
 ### ReturnValue
 
-عدد البايتات الكافي لفك تشفير أي سلسلة بطول حرفي معين.
+عدد البايتات الكافية لفك تشفير أي سلسلة بطول حرف معين.
 
 ## انظر أيضًا
 

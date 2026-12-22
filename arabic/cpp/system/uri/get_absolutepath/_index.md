@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_absolutepath/
 ## Uri::get_AbsolutePath method
 
 
-يعيد المسار المطلق للـ URI.
+يرجع المسار المطلق للـ URI.
 
 ```cpp
 String System::Uri::get_AbsolutePath() const

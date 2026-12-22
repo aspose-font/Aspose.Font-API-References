@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNamedNodeMap::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamedNodeMap::GetEnumerator. توفر دعمًا للتكرار على مجموعة العقد في XmlNamedNodeMap في C++."
+description: "طريقة System::Xml::XmlNamedNodeMap::GetEnumerator. تُوفر دعمًا للتكرار عبر مجموعة العقد في XmlNamedNodeMap في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlnamednodemap/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamednodemap/getenumerator/
 ## XmlNamedNodeMap::GetEnumerator method
 
 
-توفر دعمًا للتكرار على مجموعة العقد في [XmlNamedNodeMap](../).
+توفر دعمًا للتكرار عبر مجموعة العقد في الـ [XmlNamedNodeMap](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::XmlNamedNodeMap::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::Xm
 
 ### ReturnValue
 
-كائن عدّاد.
+كائن مُعدِّد.
 
 ## انظر أيضًا
 

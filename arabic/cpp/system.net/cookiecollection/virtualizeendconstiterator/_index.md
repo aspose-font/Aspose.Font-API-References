@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::virtualizeEndConstIterator طريقة"
+title: "طريقة System::Net::CookieCollection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::CookieCollection::virtualizeEndConstIterator طريقة. يحصل على تنفيذ iterator الثابت للنهاية للحاوية الحالية في C++."
+description: "طريقة System::Net::CookieCollection::virtualizeEndConstIterator. يحصل على تنفيذ نهاية المكرر الثابت للحاوية الحالية في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net/cookiecollection/virtualizeendconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Ne
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

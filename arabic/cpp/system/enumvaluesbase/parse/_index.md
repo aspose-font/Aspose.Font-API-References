@@ -2,7 +2,7 @@
 title: "طريقة System::EnumValuesBase::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValuesBase::Parse. تُرجِع كائنًا يمثل قيمة ثابت تعداد من نوع التعداد المحدد بالاسم المحدد في C++."
+description: "طريقة System::EnumValuesBase::Parse. تُرجع كائنًا يمثل قيمة ثابت تعداد من النوع المحدد للتعداد بالاسم المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/enumvaluesbase/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/enumvaluesbase/parse/
 ## EnumValuesBase::Parse method
 
 
-إرجاع كائن يمثل قيمة ثابت تعداد من النوع المحدد بالاسم المحدد.
+يعيد كائنًا يمثل قيمة ثابت التعداد لنوع التعداد المحدد بالاسم المحدد.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, const String &str, bool ignoreCase)
@@ -21,7 +21,7 @@ static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, con
 | --- | --- | --- |
 | type | const TypeInfo\& | الكائن [TypeInfo](../../typeinfo/) الذي يمثل نوع قيمة التعداد المراد إرجاعها |
 | str | const String\& | اسم الثابت التعدادي |
-| ignoreCase | bool | يحدد ما إذا كان يجب تجاهل حالة الأحرف عند تفسير اسم الثابت التعدادي. |
+| ignoreCase | bool | يحدد ما إذا كان يجب تجاهل حالة الأحرف عند تفسير اسم الثابت التعدادي |
 
 ### ReturnValue
 

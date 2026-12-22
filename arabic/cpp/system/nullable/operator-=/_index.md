@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Nullable::operator-= "
+title: "طريقة System::Nullable::operator-="
 linktitle: "operator-="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::operator-= method. تُطبق operator-=() على القيمة الممثلة بواسطة الكائن الحالي باستخدام القيمة الممثلة بواسطة كائن Nullable المحدد كمعامل جانبي أيمن في C++."
+description: "طريقة System::Nullable::operator-=. تُطبق operator-=() على القيمة التي يمثلها الكائن الحالي باستخدام القيمة التي يمثلها كائن Nullable المحدد كمعامل جانبي أيمن في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/nullable/operator-=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/operator-=/
 ## Nullable::operator-=(const Nullable\<T1\>\&) method
 
 
-تُطبق [operator-=()](./) على القيمة الممثلة بواسطة الكائن الحالي باستخدام القيمة الممثلة بواسطة كائن [Nullable](../) المحدد كمعامل جانبي أيمن.
+يطبق [operator-=()](./) على القيمة التي يمثلها الكائن الحالي باستخدام القيمة التي يمثلها كائن [Nullable](../) المحدد كمعامل على الجانب الأيمن.
 
 ```cpp
 template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable<T1> &other)
@@ -19,11 +19,11 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 | معامل | الوصف |
 | --- | --- |
-| T1 | النوع الأساسي لكائن [Nullable](../) الذي تُستخدم قيمته الممثلة كمعامل جانبي أيمن لـ [operator-=()](./) |
+| T1 | النوع الأساسي لكائن [Nullable](../) الذي تُستخدم قيمته كمعامل على الجانب الأيمن لـ [operator-=()](./) |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | مرجع ثابت إلى كائن [Nullable](../) تُستخدم قيمته الممثلة كمعامل جانبي أيمن لـ [operator-=()](./) المطبق على القيمة الممثلة بواسطة الكائن الحالي. |
+| other | const Nullable\<T1\>\& | مرجع ثابت إلى كائن [Nullable](../) تُستخدم قيمته كمعامل على الجانب الأيمن لـ [operator-=()](./) المطبق على القيمة التي يمثلها الكائن الحالي. |
 
 ### ReturnValue
 
@@ -32,13 +32,12 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 ## انظر أيضًا
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator-=(const T1\&) method
 
 
-تُطبق [operator-=()](./) على القيمة الممثلة بواسطة الكائن الحالي باستخدام القيمة المحددة كمعامل جانبي أيمن.
+يطبق [operator-=()](./) على القيمة التي يمثلها الكائن الحالي باستخدام القيمة المحددة كمعامل على الجانب الأيمن.
 
 ```cpp
 template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T>>::type System::Nullable<T>::operator-=(const T1 &other)
@@ -47,11 +46,11 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 | معامل | الوصف |
 | --- | --- |
-| T1 | نوع القيمة المستخدمة كقيمة جانبية أيمن لـ [operator-=()](./) |
+| T1 | نوع القيمة المستخدمة كقيمة على الجانب الأيمن لـ [operator-=()](./) |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const T1\& | مرجع ثابت إلى القيمة التي تُستخدم كقيمة جانبية أيمن لـ [operator-=()](./) المطبق على القيمة الممثلة بواسطة الكائن الحالي. |
+| other | const T1\& | مرجع ثابت إلى القيمة التي تُستخدم كقيمة على الجانب الأيمن لـ [operator-=()](./) المطبق على القيمة التي يمثلها الكائن الحالي. |
 
 ### ReturnValue
 
@@ -60,13 +59,12 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 ## انظر أيضًا
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator-=(T1) method
 
 
-تُرجع نسخة من فئة [Nullable](../) تمثل قيمة فارغة.
+يعيد مثيلاً من فئة [Nullable](../) التي تمثل قيمة فارغة.
 
 ```cpp
 template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
@@ -74,7 +72,6 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

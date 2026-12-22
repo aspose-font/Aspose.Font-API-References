@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::GetInstance"
+title: "System::Globalization::DateTimeFormatInfo::GetInstance طريقة"
 linktitle: "GetInstance"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::GetInstance. يحصل على المنسق المرتبط بمزود الصيغة في C++."
+description: "System::Globalization::DateTimeFormatInfo::GetInstance طريقة. يحصل على المنسق المرتبط بمزود التنسيق في C++."
 type: docs
 weight: 6600
 url: /ar/cpp/system.globalization/datetimeformatinfo/getinstance/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/getinstance/
 ## DateTimeFormatInfo::GetInstance method
 
 
-يحصل على المنسق المرتبط بمزود التنسيق.
+يحصل على المُنسق المرتبط بمزود الصيغة.
 
 ```cpp
 static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInstance(const IFormatProviderPtr &provider)
@@ -19,7 +19,7 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::GetInsta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المزود | const IFormatProviderPtr\& | المزود للحصول على التنسيق من أجله. |
+| المزود | const IFormatProviderPtr\& | المزود للحصول على التنسيق لـ. |
 
 ### ReturnValue
 

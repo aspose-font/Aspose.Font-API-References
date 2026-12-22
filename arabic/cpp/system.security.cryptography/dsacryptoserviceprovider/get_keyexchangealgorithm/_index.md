@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm طريقة"
+title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm طريقة. يتحقق من خوارزمية تبادل المفاتيح المرتبطة بالكائن في C++."
+description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm. يتحقق من خوارزمية تبادل المفاتيح المرتبطة بالكائن في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/get_keyexchangealgorithm/

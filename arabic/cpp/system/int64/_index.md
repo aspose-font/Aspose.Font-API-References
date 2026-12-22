@@ -1,10 +1,10 @@
 ---
-title: "System::Int64 فئة"
+title: "الفئة System::Int64"
 linktitle: "Int64"
 second_title: "Aspose.Font لـ C++"
-description: "System::Int64 فئة. تحتوي على طرق للعمل مع عدد صحيح 64‑بت في C++."
+description: "الفئة System::Int64. تحتوي على طرق للعمل مع عدد صحيح 64-بت في C++."
 type: docs
-weight: 4200
+weight: 4600
 url: /ar/cpp/system/int64/
 ---
 ## Int64 class
@@ -20,17 +20,17 @@ class Int64
 
 | طريقة | الوصف |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ. |
-| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ باستخدام معلومات التنسيق المقدمة. |
+| static [Parse](./parse/)(const String\&) | يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ. |
+| static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ باستخدام معلومات التنسيق المقدمة. |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, std::nullptr_t) |  |
-| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم. |
+| static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&) |  |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, std::nullptr_t) |  |
-| static [TryParse](./tryparse/)(const String\&, int64_t\&) | يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) | يقوم بتحويل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم. |
+| static [TryParse](./tryparse/)(const String\&, int64_t\&) | يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) | يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح موقع 64-بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم. |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::CultureInfo\>\&, int64_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<Globalization::NumberFormatInfo\>\&, int64_t\&) |  |
 | static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, std::nullptr_t, int64_t\&) |  |

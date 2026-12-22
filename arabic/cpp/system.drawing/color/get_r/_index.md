@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::get_R"
+title: "System::Drawing::Color::get_R طريقة"
 linktitle: "get_R"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Color::get_R طريقة. تُرجع قيمة المكوّن الأحمر للون الممثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Color::get_R. تُرجع قيمة المكوّن الأحمر للون الممثّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/color/get_r/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_r/
 ## Color::get_R method
 
 
-يعيد قيمة المكوّن الأحمر للون الممثَّل بواسطة الكائن الحالي.
+يرجع قيمة المكوّن الأحمر للون الممثَّل بواسطة الكائن الحالي.
 
 ```cpp
 int System::Drawing::Color::get_R() const

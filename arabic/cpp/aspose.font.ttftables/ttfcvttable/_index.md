@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCvtTable الصف"
+title: "الصف Aspose::Font::TtfTables::TtfCvtTable"
 linktitle: "TtfCvtTable"
 second_title: "Aspose.Font لـ C++"
-description: "الصف Aspose::Font::TtfTables::TtfCvtTable. يمثل جدول قيمة التحكم (CVT) لملف الخط TTF في C++."
+description: "الصف Aspose::Font::TtfTables::TtfCvtTable. يمثل جدول قيمة التحكم (CVT) لملف خط TTF في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfcvttable/
@@ -20,7 +20,7 @@ class TtfCvtTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_ControlValues](./get_controlvalues/)() | يحصل على قائمة القيم التي يمكن الإشارة إليها بواسطة التعليمات. |
+| [get_ControlValues](./get_controlvalues/)() | يحصل على قائمة القيم التي يمكن الإشارة إليها عبر التعليمات. |
 | static [get_Tag](./get_tag/)() | يحصل على علامة الجدول. |
 ## انظر أيضًا
 

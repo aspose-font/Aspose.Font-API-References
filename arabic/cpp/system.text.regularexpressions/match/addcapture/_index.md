@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/match/addcapture/
 ## Match::AddCapture method
 
 
-يضيف التقاطًا إلى المطابقة.
+يضيف التقاطاً إلى المطابقة.
 
 ```cpp
 void System::Text::RegularExpressions::Match::AddCapture(const CapturePtr &item)

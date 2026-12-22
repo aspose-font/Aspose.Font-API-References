@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight طريقة"
 linktitle: "set_Weight"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight. يحصل/يضبط Weight في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight طريقة. يحصل/يضبط Weight في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_weight/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_weight/
 يحصل/يضبط Weight.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(const System::String &value)
 ```
 
 ## انظر أيضًا

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue منشئ"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue منشئ. ينشئ مثيلاً جديدًا في C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue منشئ. ينشئ مثيلًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/retryconditionheadervalue/retryconditionheadervalue/

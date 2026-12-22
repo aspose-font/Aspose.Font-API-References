@@ -1,6 +1,6 @@
 ---
 title: "System::Security::SecurityElement::Escape طريقة"
-linktitle: "ترميز"
+linktitle: "Escape"
 second_title: "Aspose.Font لـ C++"
 description: "System::Security::SecurityElement::Escape طريقة. يهرب الأحرف في سلسلة XML في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/escape/
 ## SecurityElement::Escape method
 
 
-يُهرب الأحرف في سلسلة XML.
+يهرب الأحرف في سلسلة XML.
 
 ```cpp
 static String System::Security::SecurityElement::Escape(const String &str)

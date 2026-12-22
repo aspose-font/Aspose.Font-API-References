@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::get_Current method"
+title: "System::Threading::Tasks::TaskScheduler::get_Current طريقة"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::TaskScheduler::get_Current method. يحصل على الـ TaskScheduler المرتبط بالمهمة التي تُنفّذ حاليًا في C++."
+description: "System::Threading::Tasks::TaskScheduler::get_Current طريقة. يحصل على الـTaskScheduler المرتبط بالمهمة التي تُنفّذ حاليًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading.tasks/taskscheduler/get_current/
@@ -19,12 +19,11 @@ static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::get_Cur
 
 ### ReturnValue
 
-الـ [TaskScheduler](../) المرتبط بالمهمة التي تُنفّذ حاليًا.
+[TaskScheduler](../) المرتبط بالمهمة التي تُنفّذ حاليًا.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

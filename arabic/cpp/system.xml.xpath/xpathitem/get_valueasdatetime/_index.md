@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime طريقة"
+title: "طريقة System::Xml::XPath::XPathItem::get_ValueAsDateTime"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime طريقة. عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ DateTime في C++."
+description: "طريقة System::Xml::XPath::XPathItem::get_ValueAsDateTime. عند تجاوزها في فئة مشتقة، تحصل على قيمة العنصر كـ DateTime في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/

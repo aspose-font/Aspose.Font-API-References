@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders method"
+title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders طريقة"
 linktitle: "CollectHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders method. يضبط مجموعة الرؤوس الداخلية لـ SOAP في C++."
+description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders طريقة. يحدد المجموعة الداخلية لرؤوس SOAP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services.protocols/soapmessage/collectheaders/
@@ -20,13 +20,12 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | target | System::SharedPtr\<Object\> | الكائن للحصول على رؤوس SOAP منه. |
-| الرؤوس | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | مجموعة من الرؤوس التي سيتم ملء المجموعة الداخلية منها. |
-| الاتجاه | SoapHeaderDirection | اتجاه رأس SOAP. |
+| headers | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | مجموعة من الرؤوس التي سيتم ملء المجموعة الداخلية منها. |
+| direction | SoapHeaderDirection | اتجاه رأس SOAP. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

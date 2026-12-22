@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::get_Count method"
+title: "طريقة System::Collections::CollectionBase::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::CollectionBase::get_Count method. يعيد عدد العناصر الموجودة في نسخة المجموعة. لا يمكن تجاوز هذه الطريقة في C++."
+description: "طريقة System::Collections::CollectionBase::get_Count. تُرجع عدد العناصر الموجودة في نسخة المجموعة. لا يمكن تجاوز هذه الطريقة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/collectionbase/get_count/

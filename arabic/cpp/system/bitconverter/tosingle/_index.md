@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToSingle method"
+title: "System::BitConverter::ToSingle طريقة"
 linktitle: "ToSingle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BitConverter::ToSingle. تُحوِّل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة نقطة عائمة ذات دقة أحادية في C++."
+description: "System::BitConverter::ToSingle طريقة. يحول أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة نقطية ذات دقة مفردة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/bitconverter/tosingle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/bitconverter/tosingle/
 ## BitConverter::ToSingle(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم أحادي الدقة.
+يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عددية عائمة ذات دقة مفردة.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 
-قيمة نقطة عائمة ذات دقة أحادية ناتجة عن التحويل
+قيمة نقطية ذات دقة مفردة ناتجة عن التحويل
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 ## BitConverter::ToSingle(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد عائم أحادي الدقة.
+يقوم بتحويل أربعة بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عددية عائمة ذات دقة مفردة.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static float System::BitConverter::ToSingle(const System::Details::ArrayView<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| القيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 
-قيمة نقطة عائمة ذات دقة أحادية ناتجة عن التحويل
+قيمة نقطية ذات دقة مفردة ناتجة عن التحويل
 
 ## انظر أيضًا
 

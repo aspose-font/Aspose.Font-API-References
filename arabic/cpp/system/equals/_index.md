@@ -4,7 +4,7 @@ linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Equals. تحدد مساواة قيمتين بتطبيق operator==() عليهما في C++."
 type: docs
-weight: 18300
+weight: 19800
 url: /ar/cpp/system/equals/
 ---
 ## System::Equals method
@@ -19,12 +19,12 @@ template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)
 
 | معامل | الوصف |
 | --- | --- |
-| TA | نوع المتقارن الأول |
-| TB | نوع المتقارن الثاني |
+| TA | نوع المقارن الأول |
+| TB | نوع المقارن الثاني |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | const TA\& | المقارن الأول |
+| a | const TA\& | المقارن الأول |
 | b | const TB\& | المقارن الثاني |
 
 ### ReturnValue

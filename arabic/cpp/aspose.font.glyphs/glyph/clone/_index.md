@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::Clone"
-linktitle: "استنساخ"
+title: "Aspose::Font::Glyphs::Glyph::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::Clone. تُرجع نسخة من الشكل في C++."
+description: "Aspose::Font::Glyphs::Glyph::Clone طريقة. يُرجِع نسخة من الرمز في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/glyph/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/clone/
 ## Glyph::Clone method
 
 
-يرجع نسخة من الرمز.
+يعيد نسخة من الشكل.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::Glyphs::Glyph::Clone() override

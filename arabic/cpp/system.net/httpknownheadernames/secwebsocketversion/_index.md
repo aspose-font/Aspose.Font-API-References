@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::SecWebSocketVersion"
+title: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion حقل"
 linktitle: "SecWebSocketVersion"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::SecWebSocketVersion. اسم رأس ''Sec-WebSocket-Version'' في C++."
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion حقل. اسم الرأس ''Sec-WebSocket-Version'' في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.net/httpknownheadernames/secwebsocketversion/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/secwebsocketversion/
 ## SecWebSocketVersion field
 
 
-اسم الرأس 'Sec-WebSocket-Version'.
+اسم رأس 'Sec-WebSocket-Version'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketVersion

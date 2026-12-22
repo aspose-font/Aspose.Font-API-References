@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_DirectoryName طريقة"
+title: "طريقة System::IO::FileInfo::get_DirectoryName"
 linktitle: "get_DirectoryName"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::get_DirectoryName طريقة. تُرجع الاسم الكامل للدليل الذي يقع فيه الملف المُمَثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::IO::FileInfo::get_DirectoryName. تُرجع الاسم الكامل للدليل الذي يقع فيه الملف المُمَثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/fileinfo/get_directoryname/

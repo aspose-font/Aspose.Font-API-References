@@ -2,7 +2,7 @@
 title: "طريقة System::Text::Encoding::get_BigEndianUnicode"
 linktitle: "get_BigEndianUnicode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_BigEndianUnicode. يحصل على كائن الترميز Unicode ذو النهاية الكبيرة القياسي في C++."
+description: "طريقة System::Text::Encoding::get_BigEndianUnicode. يحصل على كائن ترميز Unicode ذو النهاية الكبيرة القياسي في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.text/encoding/get_bigendianunicode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/get_bigendianunicode/
 ## Encoding::get_BigEndianUnicode method
 
 
-يحصل على كائن ترميز Unicode القياسي بنظام البايتات الكبير.
+يحصل على كائن الترميز القياسي ذو النهاية الكبيرة لـ [Unicode](../../../system.text.unicode/).
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()

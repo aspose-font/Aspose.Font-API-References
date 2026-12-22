@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontStyle طريقة"
+title: "طريقة Aspose::Font::Cff::CffFont::get_FontStyle"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFont::get_FontStyle طريقة. يسترجع نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام في C++."
+description: "طريقة Aspose::Font::Cff::CffFont::get_FontStyle. تحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.cff/cfffont/get_fontstyle/

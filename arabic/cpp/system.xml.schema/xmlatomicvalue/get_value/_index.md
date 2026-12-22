@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlAtomicValue::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlAtomicValue::get_Value. تُرجع قيمة الـ String للعنصر أو السمة XML المُتحقق منها في C++."
+description: "طريقة System::Xml::Schema::XmlAtomicValue::get_Value. تُرجع قيمة String للعنصر أو السمة XML المُتحققة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/get_value/
 ## XmlAtomicValue::get_Value method
 
 
-تُرجع قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحقق منها.
+تُرجع قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحققة.
 
 ```cpp
 String System::Xml::Schema::XmlAtomicValue::get_Value() override
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlAtomicValue::get_Value() override
 
 ### ReturnValue
 
-قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحقق منها.
+قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحققة.
 
 ## انظر أيضًا
 

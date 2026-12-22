@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::MoveToParent"
 linktitle: "MoveToParent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToParent. عند تجاوزها في فئة مشتقة، تنقل الـ XPathNavigator إلى العقدة الأم للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToParent. عند تجاوزها في فئة مشتقة، تنقل الـ XPathNavigator إلى العقدة الأصلية للعقدة الحالية في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoparent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetoparent/
 ## XPathNavigator::MoveToParent method
 
 
-عند تجاوزها في فئة مشتقة، تنقل الـ [XPathNavigator](../) إلى العقدة الأم للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، تنقل الـ [XPathNavigator](../) إلى العقدة الأصلية للعقدة الحالية.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToParent()=0

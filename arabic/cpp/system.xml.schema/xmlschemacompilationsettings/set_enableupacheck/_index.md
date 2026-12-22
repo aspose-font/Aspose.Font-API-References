@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck"
 linktitle: "set_EnableUpaCheck"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck طريقة. تعيين قيمة تشير إلى ما إذا كان يجب على XmlSchemaSet التحقق من انتهاكات Unique Particle Attribution (UPA) في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck. تحدد قيمة تشير إلى ما إذا كان يجب على XmlSchemaSet التحقق من انتهاكات الإسناد الفريد للجسيمات (UPA) في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/set_enableupacheck/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacompilationsettings/set_enableupacheck/
 ## XmlSchemaCompilationSettings::set_EnableUpaCheck method
 
 
-تعيين قيمة تشير إلى ما إذا كان يجب على [XmlSchemaSet](../../xmlschemaset/) التحقق من انتهاكات Unique Particle Attribution (UPA).
+تحدد قيمة تشير إلى ما إذا كان يجب على [XmlSchemaSet](../../xmlschemaset/) التحقق من انتهاكات الإسناد الفريد للجسيمات (UPA).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck(bool value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck(bool 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

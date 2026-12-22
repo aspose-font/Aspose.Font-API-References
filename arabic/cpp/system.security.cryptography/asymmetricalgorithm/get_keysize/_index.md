@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize طريقة"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize method. معلومات RTTI في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize طريقة. معلومات RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/get_keysize/
@@ -19,7 +19,7 @@ virtual int32_t System::Security::Cryptography::AsymmetricAlgorithm::get_KeySize
 
 ### ReturnValue
 
-حجم المفتاح للاستخدام.
+حجم المفتاح المراد استخدامه.
 ## ملاحظات
 
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::get_Count طريقة"
+title: "طريقة System::Collections::Generic::List::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::List::get_Count. يحصل على عدد العناصر في القائمة الحالية في C++."

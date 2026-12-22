@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/crbegin/
 ## SortedDictionary::crbegin method
 
 
-يحصل على مكرر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::crbegin() const noexcept

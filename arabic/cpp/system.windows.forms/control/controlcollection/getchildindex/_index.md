@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::GetChildIndex طريقة"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::GetChildIndex"
 linktitle: "GetChildIndex"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::GetChildIndex طريقة. يبحث عن عنصر تحكم محدد في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::GetChildIndex. تبحث عن التحكم المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.windows.forms/control/controlcollection/getchildindex/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/getchildindex/
 ## ControlCollection::GetChildIndex(const System::SharedPtr\<Control\>\&) const method
 
 
-يبحث عن تحكم محدد.
+يبحث عن عنصر التحكم المحدد.
 
 ```cpp
 int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child) const
@@ -27,7 +27,7 @@ int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const Syst
 ## ControlCollection::GetChildIndex(const System::SharedPtr\<Control\>\&, bool) const method
 
 
-يبحث عن تحكم محدد.
+يبحث عن عنصر التحكم المحدد.
 
 ```cpp
 virtual int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child, bool throwException) const

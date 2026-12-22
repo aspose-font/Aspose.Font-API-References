@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::get_PointCount"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount طريقة"
 linktitle: "get_PointCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::get_PointCount. تُرجع عدد النقاط في المسار الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount طريقة. تُرجِع عدد النقاط في المسار الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
 ## GraphicsPath::get_PointCount method
 
 
-يعيد عدد النقاط في المسار الذي تمثله الكائن الحالي.
+يعيد عدد النقاط في المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 int System::Drawing::Drawing2D::GraphicsPath::get_PointCount() const

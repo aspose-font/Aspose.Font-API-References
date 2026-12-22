@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Text::DecoderReplacementFallbackBuffer::Fallback"
-linktitle: "Fallback"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::DecoderReplacementFallbackBuffer::Fallback. يتعامل مع فشل فك الترميز في C++."
 type: docs
@@ -19,8 +19,8 @@ virtual bool System::Text::DecoderReplacementFallbackBuffer::Fallback(ArrayPtr<u
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من بايتات غير معروفة؛ تم تجاهلها. |
-| الفهرس | int | إزاحة بايتات غير معروفة؛ تم تجاهلها. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) من بايتات غير معروفة؛ تم التجاهل. |
+| المؤشر | int | إزاحة بايتات غير معروفة؛ تم التجاهل. |
 
 ### ReturnValue
 

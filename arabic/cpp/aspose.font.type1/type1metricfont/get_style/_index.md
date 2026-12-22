@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_Style طريقة"
+title: "طريقة Aspose::Font::Type1::Type1MetricFont::get_Style"
 linktitle: "get_Style"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_Style طريقة. يحصل على نمط الخط في C++."
+description: "طريقة Aspose::Font::Type1::Type1MetricFont::get_Style. يحصل على نمط الخط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.type1/type1metricfont/get_style/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1metricfont/get_style/
 ## Type1MetricFont::get_Style method
 
 
-يحصل على نمط [Font](../../../aspose.font/font/)
+يحصل على نمط [Font](../../../aspose.font/font/).
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_Style() override

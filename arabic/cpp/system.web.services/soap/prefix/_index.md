@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::Prefix"
+title: "System::Web::Services::Soap::Prefix field"
 linktitle: "Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap::Prefix. بادئة SOAP في C++."
+description: "System::Web::Services::Soap::Prefix field. بادئة SOAP في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.web.services/soap/prefix/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::SetCreationTimeUtc طريقة"
+title: "طريقة System::IO::Directory::SetCreationTimeUtc"
 linktitle: "SetCreationTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::SetCreationTimeUtc طريقة. تعيين وقت الإنشاء للكيان المحدد كوقت UTC في C++."
+description: "طريقة System::IO::Directory::SetCreationTimeUtc. تُحدد وقت الإنشاء للكيان المحدد كوقت UTC في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.io/directory/setcreationtimeutc/
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCreationTimeUtc(const String &path, DateTi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي سيتم تعيين وقت إنشائه |
+| مسار | const String\& | الكيان الذي يُحدد وقت إنشائه |
 | date | DateTime | كائن [DateTime](../../../system/datetime/) يمثل الوقت الذي سيُحدد كوقت UTC |
 
 ## انظر أيضًا

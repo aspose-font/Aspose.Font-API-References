@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeHeaderValue::TryParse طريقة"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة RangeHeaderValue في C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة RangeHeaderValue في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/rangeheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/rangeheadervalue/tryparse/
 ## RangeHeaderValue::TryParse method
 
 
-يحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة [RangeHeaderValue](../).
+يحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة [RangeHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input, System::SharedPtr<RangeHeaderValue> &parsedValue)
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<RangeHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<RangeHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input,
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

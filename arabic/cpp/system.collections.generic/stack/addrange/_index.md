@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::Stack::AddRange"
+title: "System::Collections::Generic::Stack::AddRange طريقة"
 linktitle: "AddRange"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Stack::AddRange. يضع العناصر في المكدس في C++."
+description: "System::Collections::Generic::Stack::AddRange طريقة. يضع العناصر في المكدس في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/stack/addrange/
@@ -19,7 +19,7 @@ void System::Collections::Generic::Stack<T>::AddRange(IEnumerablePtr collection)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | IEnumerablePtr | حاوية العناصر التي سيتم دفعها إلى المكدس. |
+| collection | IEnumerablePtr | حاوية العناصر التي سيتم دفعها إلى المكدس. |
 
 ## انظر أيضًا
 

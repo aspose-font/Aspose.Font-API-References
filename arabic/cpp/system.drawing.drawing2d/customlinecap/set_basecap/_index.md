@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseCap"
 linktitle: "set_BaseCap"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseCap. تحدد قيمة قاعدة قمة الخط لهذه القمة المخصصة في C++."
+description: "طريقة System::Drawing::Drawing2D::CustomLineCap::set_BaseCap. يضبط قيمة قاعدة قبعة الخط لهذا القبعة المخصصة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.drawing2d/customlinecap/set_basecap/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::CustomLineCap::set_BaseCap(LineCap value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | LineCap | قيمة قاعدة قمة الخط الجديدة |
+| القيمة | LineCap | قيمة قاعدة قبعة الخط الجديدة |
 
 ## انظر أيضًا
 

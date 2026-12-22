@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Rectangle::Rectangle"
+title: "System::Drawing::Rectangle::Rectangle منشئ"
 linktitle: "مستطيل"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Rectangle::Rectangle. يُنشئ مثالًا جديدًا لكائن Rectangle يمثل مستطيلًا بإحداثيات X و Y وعرض وارتفاع مضبوطة على 0 في C++."
+description: "System::Drawing::Rectangle::Rectangle منشئ. يُنشئ نسخة جديدة من كائن Rectangle تمثل مستطيلًا بإحداثيات X و Y وعرض وارتفاع مُعيَّن إلى 0 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/rectangle/rectangle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/rectangle/
 ## Rectangle::Rectangle() constructor
 
 
-ينشئ نسخة جديدة من كائن [Rectangle](../) الذي يمثل مستطيلًا بإحداثيات X و Y وقيم العرض والارتفاع مضبوطة على 0.
+يُنشئ نسخة جديدة من كائن [Rectangle](../) يمثل مستطيلًا بإحداثيات X و Y وعرض وارتفاع مُعيَّن إلى 0.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle()
@@ -24,7 +24,7 @@ System::Drawing::Rectangle::Rectangle()
 ## Rectangle::Rectangle(const Point\&, const Size\&) constructor
 
 
-ينشئ نسخة جديدة من كائن [Rectangle](../) الذي يمثل مستطيلًا بإحداثيات الزاوية العلوية اليسرى المحددة ككائن من فئة [Point](../../point/) وعرضه وارتفاعه ككائن من فئة [Size](../../size/).
+يُنشئ نسخة جديدة من كائن [Rectangle](../) يمثل مستطيلًا بإحداثيات زاويته العلوية اليسرى مُحددة ككائن من فئة [Point](../../point/) وعرضه وارتفاعه مُحددان ككائن من فئة [Size](../../size/).
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
@@ -33,8 +33,8 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| location | const Point\& | يحدد موقع الزاوية العلوية اليسرى للمستطيل |
-| size | const Size\& | يحدد عرض وارتفاع المستطيل |
+| الموقع | const Point\& | يحدد موقع الزاوية العلوية اليسرى للمستطيل |
+| الحجم | const Size\& | يحدد عرض وارتفاع المستطيل |
 
 ## انظر أيضًا
 
@@ -46,7 +46,7 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 ## Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_\&) constructor
 
 
-ينشئ نسخة جديدة من كائن [Rectangle](../) الذي يمثل المستطيل المكافئ للمعطى.
+يُنشئ نسخة جديدة من كائن [Rectangle](../) يمثل المستطيل المكافئ للمستطيل المحدد.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_ &rect)
@@ -55,7 +55,7 @@ System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rect
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const System::Windows::Forms::Screen::Rectangle_\& | كائن من فئة [System::Windows::Forms::Screen::Rectangle_](../../../system.windows.forms/screen/rectangle_/) يحدد موضع وحجم المستطيل الذي سيمثله الكائن الجاري إنشاؤه. |
+| rect | const System::Windows::Forms::Screen::Rectangle_\& | كائن من فئة [System::Windows::Forms::Screen::Rectangle_](../../../system.windows.forms/screen/rectangle_/) يحدد موضع وحجم المستطيل الذي سيتم تمثيله بواسطة الكائن الجاري إنشاؤه. |
 
 ## انظر أيضًا
 
@@ -66,7 +66,7 @@ System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rect
 ## Rectangle::Rectangle(int, int, int, int) constructor
 
 
-ينشئ نسخة جديدة من كائن [Rectangle](../) الذي يمثل مستطيلًا بالإحداثيات المحددة للزاوية العلوية اليسرى وعرضه وارتفاعه.
+يُنشئ نسخة جديدة من كائن [Rectangle](../) يمثل مستطيلًا بالإحداثيات المحددة لزاويته العلوية اليسرى وعرضه وارتفاعه.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(int x, int y, int width, int height)

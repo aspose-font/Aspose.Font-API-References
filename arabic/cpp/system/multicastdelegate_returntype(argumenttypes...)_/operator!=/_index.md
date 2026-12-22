@@ -2,7 +2,7 @@
 title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=. تحدد ما إذا كان مثيلان من MulticastDelegate - الكائن الحالي والكائن المحدد - غير متساويين في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=. تحدد ما إذا كان هناك عدم مساواة بين مثالي MulticastDelegate - الكائن الحالي والكائن المحدد - في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate\&) const method
 
 
-يحدد ما إذا كان مثالي MulticastDelegate - الكائن الحالي والكائن المحدد - غير متساويين.
+يحدد ما إذا كان مثلي MulticastDelegate - الكائن الحالي والكائن المحدد - غير متساويين.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const MulticastDelegate &other) const
@@ -19,7 +19,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const M
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | const MulticastDelegate\& | كائن MulticastDelegate للمقارنة معه |
+| أخرى | const MulticastDelegate\\& | كائن MulticastDelegate للمقارنة معه |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::IO::StreamReader::ReadToEnd طريقة"
 linktitle: "ReadToEnd"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamReader::ReadToEnd طريقة. يقرأ الأحرف من التيار حتى نهاية التيار في C++."
+description: "System::IO::StreamReader::ReadToEnd method. يقرأ الأحرف من الدفق حتى نهاية الدفق في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/streamreader/readtoend/

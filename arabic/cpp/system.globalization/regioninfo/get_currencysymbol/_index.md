@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::get_CurrencySymbol طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_CurrencySymbol"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Globalization::RegionInfo::get_CurrencySymbol. يحصل على رمز العملة في C++."

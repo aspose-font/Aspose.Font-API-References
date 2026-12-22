@@ -4,7 +4,7 @@ linktitle: "ByteArrayPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::ByteArrayPtr typedef. اسم مستعار لكائن مؤشر ذكي يشير إلى مصفوفة من أعداد صحيحة غير موقعة 8‑بت في C++."
 type: docs
-weight: 9900
+weight: 11100
 url: /ar/cpp/system/bytearrayptr/
 ---
 ## ByteArrayPtr typedef

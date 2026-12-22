@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::Contains طريقة"
+title: "طريقة System::Collections::Generic::_ValueCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_ValueCollection::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في الحاوية في C++."
+description: "طريقة System::Collections::Generic::_ValueCollection::Contains. تتحقق مما إذا كان العنصر موجودًا في الحاوية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/_valuecollection/contains/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::_ValueCollection<Dict>::Contains(const TValue
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

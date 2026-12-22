@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::Console::Write"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Console::Write. تُخرج تمثيل السلسلة للقيمة المنطقية إلى تدفق الإخراج القياسي في C++."
+description: "طريقة System::Console::Write. تُخرج تمثيل النص للقيمة المنطقية إلى تدفق الإخراج القياسي في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
 
 
-يُخرج تمثيل السلسلة لقيمة bool إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة bool إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(bool value)
@@ -19,7 +19,7 @@ static void System::Console::Write(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد إخراجها |
+| القيمة | bool | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ static void System::Console::Write(char_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | القيمة المراد إخراجها |
+| القيمة | char_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -48,7 +48,7 @@ static void System::Console::Write(char_t value)
 ## Console::Write(const ArrayPtr\<char_t\>\&) method
 
 
-يُخرج التمثيل النصي للمصفوفة الحرفية المحددة إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لمصفوفة الأحرف المحددة إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer)
@@ -57,7 +57,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 ## Console::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-يُخرج التمثيل النصي للنطاق المحدد من المصفوفة الحرفية المحددة إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للنطاق المحدد من مصفوفة الأحرف المحددة إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -77,9 +77,9 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | مصفوفة الأحرف |
-| الفهرس | int32_t | الفهرس في المصفوفة الذي يبدأ منه النطاق المراد إخراجه |
-| count | int32_t | عدد العناصر في النطاق المراد إخراجه |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | مصفوفة الأحرف |
+| المؤشر | int32_t | الفهرس في المصفوفة حيث يبدأ النطاق المراد إخراجه |
+| عدد | int32_t | عدد العناصر في النطاق المراد إخراجه |
 
 ## انظر أيضًا
 
@@ -104,7 +104,7 @@ static void System::Console::Write(const char *)=delete
 ## Console::Write(const char_t *) method
 
 
-يُخرج السلسلة c المحددة إلى تدفق الإخراج القياسي.
+يُخرج c-string المحدد إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(const char_t *value)
@@ -113,7 +113,7 @@ static void System::Console::Write(const char_t *value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char_t * | سلسلة c-string المراد إخراجها |
+| القيمة | const char_t * | سلسلة c-string المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -123,7 +123,7 @@ static void System::Console::Write(const char_t *value)
 ## Console::Write(const Decimal\&) method
 
 
-تُخرج تمثيل السلسلة لقيمة [Decimal](../../decimal/) إلى تدفق الإخراج القياسي.
+تُخرج تمثيل النص لقيمة [Decimal](../../decimal/) إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(const Decimal &value)
@@ -132,7 +132,7 @@ static void System::Console::Write(const Decimal &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const Decimal\& | القيمة المراد إخراجها |
+| القيمة | const Decimal\& | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -143,7 +143,7 @@ static void System::Console::Write(const Decimal &value)
 ## Console::Write(const SharedPtr\<T\>\&) method
 
 
-يُخرج تمثيل السلسلة للكائن المحدد إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص للكائن المحدد إلى تدفق الإخراج القياسي.
 
 ```cpp
 template<class T> static void System::Console::Write(const SharedPtr<T> &object)
@@ -167,7 +167,7 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 ## Console::Write(const String\&, Args\&&...) method
 
 
-يُخرج التمثيل النصي للمعاملات المحددة المُنسقة وفقًا للتنسيق المحدد إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للمعاملات المحددة المُنسقة وفقًا للتنسيق المحدد إلى تدفق الإخراج القياسي.
 
 ```cpp
 template<class...> static void System::Console::Write(const String &format, Args &&... args)
@@ -181,7 +181,7 @@ template<class...> static void System::Console::Write(const String &format, Args
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | const String\& | تنسيق السلسلة |
-| args | Args\\&&... | القيم المراد إخراجها |
+| args | Args\&&... | القيم المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -201,7 +201,7 @@ static void System::Console::Write(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | كائن السلسلة المراد إخراجه |
+| القيمة | const String\& | كائن السلسلة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -212,7 +212,7 @@ static void System::Console::Write(const String &value)
 ## Console::Write(const TypeInfo\&) method
 
 
-تُخرج تمثيل السلسلة لقيمة [TypeInfo](../../typeinfo/) إلى تدفق الإخراج القياسي.
+تُخرج تمثيل النص لقيمة [TypeInfo](../../typeinfo/) إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(const TypeInfo &value)
@@ -221,7 +221,7 @@ static void System::Console::Write(const TypeInfo &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const TypeInfo\& | القيمة المراد إخراجها |
+| القيمة | const TypeInfo\& | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -232,7 +232,7 @@ static void System::Console::Write(const TypeInfo &value)
 ## Console::Write(double) method
 
 
-يُخرج التمثيل النصي لقيمة عدد عائم مزدوج الدقة إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة عدد عائم بدقة مزدوجة إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(double value)
@@ -241,7 +241,7 @@ static void System::Console::Write(double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد إخراجها |
+| القيمة | double | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -251,7 +251,7 @@ static void System::Console::Write(double value)
 ## Console::Write(float) method
 
 
-يُخرج التمثيل النصي لقيمة عدد عائم أحادي الدقة إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة عدد عائم بدقة مفردة إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(float value)
@@ -260,7 +260,7 @@ static void System::Console::Write(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد إخراجها |
+| القيمة | float | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -270,7 +270,7 @@ static void System::Console::Write(float value)
 ## Console::Write(int32_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح 32‑بت إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة عدد صحيح 32-بت إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(int32_t value)
@@ -279,7 +279,7 @@ static void System::Console::Write(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة المراد إخراجها |
+| القيمة | int32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -289,7 +289,7 @@ static void System::Console::Write(int32_t value)
 ## Console::Write(int64_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح 64‑بت إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة عدد صحيح 64-بت إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(int64_t value)
@@ -298,7 +298,7 @@ static void System::Console::Write(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد إخراجها |
+| القيمة | int64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -308,7 +308,7 @@ static void System::Console::Write(int64_t value)
 ## Console::Write(uint32_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح غير موقع 32‑بت إلى تدفق الإخراج القياسي.
+يُخرج تمثيل النص لقيمة عدد صحيح غير موقع 32-بت إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(uint32_t value)
@@ -317,7 +317,7 @@ static void System::Console::Write(uint32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد إخراجها |
+| القيمة | uint32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -327,7 +327,7 @@ static void System::Console::Write(uint32_t value)
 ## Console::Write(uint64_t) method
 
 
-يُخرج التمثيل النصي لقيمة عدد صحيح غير موقع 64‑بت إلى تدفق الإخراج القياسي.
+يُخرج تمثيل السلسلة للقيمة الصحيحة غير الموقعة ذات 64 بت إلى تدفق الإخراج القياسي.
 
 ```cpp
 static void System::Console::Write(uint64_t value)
@@ -336,7 +336,7 @@ static void System::Console::Write(uint64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد إخراجها |
+| القيمة | uint64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::MoveToNext"
 linktitle: "MoveToNext"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNext. عند تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى العقدة الشقيقة التالية للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::MoveToNext. عندما يتم تجاوزها في فئة مشتقة، تنقل XPathNavigator إلى العقدة الشقيقة التالية للعقدة الحالية في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetonext/
@@ -29,7 +29,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
 ## XPathNavigator::MoveToNext(String, String) method
 
 
-تنقل [XPathNavigator](../) إلى العقدة الشقيقة التالية بالاسم المحلي وURI مساحة الاسم المحددين.
+ينقل الـ [XPathNavigator](../) إلى العقدة الشقيقة التالية التي لها الاسم المحلي وURI مساحة الاسم المحددين.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعقدة الشقيقة التالية التي سيتم الانتقال إليها. |
-| namespaceURI | String | URI مساحة الاسم للعقدة الشقيقة التالية التي سيتم الانتقال إليها. |
+| localName | سلسلة | الاسم المحلي للعقدة الشقيقة التالية التي سيتم الانتقال إليها. |
+| namespaceURI | سلسلة | URI مساحة الاسم للعقدة الشقيقة التالية التي سيتم الانتقال إليها. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 ## XPathNavigator::MoveToNext(XPathNodeType) method
 
 
-تنقل [XPathNavigator](../) إلى العقدة الشقيقة التالية للعقدة الحالية التي تطابق [XPathNodeType](../../xpathnodetype/) المحدد.
+ينقل الـ [XPathNavigator](../) إلى العقدة الشقيقة التالية للعقدة الحالية التي تطابق الـ [XPathNodeType](../../xpathnodetype/) المحدد.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(XPathNodeType type)

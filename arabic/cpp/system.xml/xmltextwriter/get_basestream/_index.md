@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/get_basestream/
 ## XmlTextWriter::get_BaseStream method
 
 
-يعيد كائن التدفق الأساسي.
+يرجع كائن التدفق الأساسي.
 
 ```cpp
 SharedPtr<IO::Stream> System::Xml::XmlTextWriter::get_BaseStream()

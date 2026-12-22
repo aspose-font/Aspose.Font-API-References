@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XPath::XPathNavigator::SetTypedValue"
 linktitle: "SetTypedValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::SetTypedValue. تعيين القيمة المكتوبة للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::SetTypedValue. تُعيّن القيمة المكتوبة للعقدة الحالية في C++."
 type: docs
 weight: 7800
 url: /ar/cpp/system.xml.xpath/xpathnavigator/settypedvalue/
@@ -24,7 +24,6 @@ virtual void System::Xml::XPath::XPathNavigator::SetTypedValue(SharedPtr<Object>
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

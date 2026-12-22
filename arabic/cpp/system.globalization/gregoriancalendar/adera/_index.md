@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Globalization::GregorianCalendar::ADEra"
+title: "System::Globalization::GregorianCalendar::ADEra حقل"
 linktitle: "ADEra"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Globalization::GregorianCalendar::ADEra. العصر الحالي في C++."
+description: "System::Globalization::GregorianCalendar::ADEra حقل. العصر الحالي في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.globalization/gregoriancalendar/adera/

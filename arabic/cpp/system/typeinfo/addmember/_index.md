@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TypeInfo::AddMember"
+title: "System::TypeInfo::AddMember طريقة"
 linktitle: "AddMember"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::AddMember. يضيف العضو المحدد إلى قائمة أعضاء النوع في C++."
+description: "System::TypeInfo::AddMember طريقة. يضيف العضو المحدد إلى قائمة أعضاء النوع في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/typeinfo/addmember/
@@ -19,7 +19,7 @@ void System::TypeInfo::AddMember(const SharedPtr<System::Reflection::MemberInfo>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عضو | const SharedPtr\<System::Reflection::MemberInfo\>\& | العضو المراد إضافته. |
+| عضو | const SharedPtr\<System::Reflection::MemberInfo\>\& | العضو للإضافة. |
 
 ## انظر أيضًا
 

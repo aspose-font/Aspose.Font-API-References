@@ -2,7 +2,7 @@
 title: "طريقة System::Text::Encoding::GetEncoder"
 linktitle: "GetEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::GetEncoder. احصل على مُشفّر يوجه الطلبات إلى هذا الكائن في C++."
+description: "طريقة System::Text::Encoding::GetEncoder. تحصل على مُشفّر يوجه الطلبات إلى هذا الكائن في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.text/encoding/getencoder/

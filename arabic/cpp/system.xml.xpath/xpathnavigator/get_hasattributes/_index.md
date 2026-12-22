@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_hasattributes/
 ## XPathNavigator::get_HasAttributes method
 
 
-يعيد قيمة تشير إلى ما إذا كانت العقدة الحالية تحتوي على أي سمات.
+يرجع قيمة تشير إلى ما إذا كانت العقدة الحالية تحتوي على أي سمات.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::get_HasAttributes()

@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/referenceequals/
 ## Object::ReferenceEquals(String const\&, std::nullptr_t) method
 
 
-تخصيص لـ [Object::ReferenceEquals](./) لحالة السلسلة و nullptr.
+تخصيص [Object::ReferenceEquals](./) لحالة السلسلة و nullptr.
 
 ```cpp
 bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
@@ -23,7 +23,7 @@ bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة null، خطأ خلاف ذلك.
+true إذا كانت السلسلة null، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
 ## Object::ReferenceEquals(String const\&, String const\&) method
 
 
-تخصيص لـ [Object::ReferenceEquals](./) لحالة السلاسل.
+تخصيص [Object::ReferenceEquals](./) لحالة السلاسل.
 
 ```cpp
 bool System::Object::ReferenceEquals(String const &str1, String const &str2)
@@ -48,7 +48,7 @@ bool System::Object::ReferenceEquals(String const &str1, String const &str2)
 
 ### ReturnValue
 
-صحيح إذا تطابقت السلاسل، خطأ خلاف ذلك.
+true إذا تطابقت السلاسل، false خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -73,7 +73,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 
 ### ReturnValue
 
-صحيح إذا تطابقت المؤشرات وخطأ خلاف ذلك.
+صحيح إذا تطابقت المؤشرات وخطأ غير ذلك.
 
 ## انظر أيضًا
 
@@ -84,7 +84,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-يقارن مرجعيًا كائن النوع القيمي مع nullptr.
+يقارن بالمرجع كائن النوع القيمي مع nullptr.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -101,7 +101,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-دائمًا ما يُعيد خطأ لأن الأنواع القيمية لا يمكن أن تكون فارغة.
+دائمًا يُعيد false لأن الأنواع القيمية لا يمكن أن تكون فارغة.
 
 ## انظر أيضًا
 
@@ -129,7 +129,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-صحيح إذا تطابقت عناوين الكائن وخطأ خلاف ذلك.
+True إذا تطابقت عناوين الكائن و false خلاف ذلك.
 
 ## انظر أيضًا
 

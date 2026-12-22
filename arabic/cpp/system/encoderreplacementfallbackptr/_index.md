@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::EncoderReplacementFallbackPtr"
+title: "System::EncoderReplacementFallbackPtr تعريف نوع"
 linktitle: "EncoderReplacementFallbackPtr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::EncoderReplacementFallbackPtr. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::EncoderReplacementFallback في C++."
+description: "System::EncoderReplacementFallbackPtr تعريف نوع. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::EncoderReplacementFallback في C++."
 type: docs
-weight: 11000
+weight: 12200
 url: /ar/cpp/system/encoderreplacementfallbackptr/
 ---
 ## EncoderReplacementFallbackPtr typedef

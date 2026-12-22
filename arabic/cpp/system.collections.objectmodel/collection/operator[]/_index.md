@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::ObjectModel::Collection::operator[]"
+title: "System::Collections::ObjectModel::Collection::operator[] طريقة"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::operator[] . تحصل على القيمة في الفهرس المحدد في C++."
+description: "System::Collections::ObjectModel::Collection::operator[] طريقة. يحصل على القيمة عند الفهرس المحدد في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.objectmodel/collection/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/operator[]/
 ## Collection::operator[](int) method
 
 
-يحصل على القيمة في الفهرس المحدد.
+يحصل على القيمة عند الفهرس المحدد.
 
 ```cpp
 T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
@@ -19,11 +19,11 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على القيمة منه. |
+| index | int | [Index](../../../system/index/) للحصول على القيمة من. |
 
 ### ReturnValue
 
-إشارة إلى قيمة موجودة في الفهرس المحدد.
+مرجع إلى القيمة الموجودة عند الفهرس المحدد.
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 ## Collection::operator[](int) const method
 
 
-يحصل على القيمة في الفهرس المحدد.
+يحصل على القيمة عند الفهرس المحدد.
 
 ```cpp
 const T & System::Collections::ObjectModel::Collection<T>::operator[](int index) const
@@ -42,11 +42,11 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على القيمة منه. |
+| index | int | [Index](../../../system/index/) للحصول على القيمة من. |
 
 ### ReturnValue
 
-إشارة ثابتة إلى قيمة موجودة في الفهرس المحدد.
+مرجع const إلى القيمة الموجودة عند الفهرس المحدد.
 
 ## انظر أيضًا
 

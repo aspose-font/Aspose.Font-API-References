@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::Nullable constructor"
-linktitle: "Nullable"
+title: "منشئ System::Nullable::Nullable"
+linktitle: "قابل للفراغ"
 second_title: "Aspose.Font لـ C++"
-description: "System::Nullable::Nullable constructor. ينشئ مثيلاً يمثل قيمة فارغة (null) في C++."
+description: "منشئ System::Nullable::Nullable. ينشئ مثيلاً يمثل قيمة null في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/nullable/nullable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/nullable/nullable/
 ## Nullable::Nullable() constructor
 
 
-ينشئ مثيلاً يمثل قيمة فارغة.
+ينشئ مثيلًا يمثل قيمة فارغة.
 
 ```cpp
 System::Nullable<T>::Nullable()
@@ -24,7 +24,7 @@ System::Nullable<T>::Nullable()
 ## Nullable::Nullable(const Nullable\<T1\>\&) constructor
 
 
-ينشئ مثيلاً يمثل قيمة يتم تمثيلها بواسطة الكائن [Nullable](../) المحدد. قد يمثل الكائن Nullable المحدد قيمة من نوع مختلف عن النوع الأساسي للمثيل المُنشأ، وفي هذه الحالة يتم تحويل القيمة الممثلة إلى قيمة من النوع T.
+ينشئ مثيلاً يمثل قيمة يتم تمثيلها بواسطة الكائن [Nullable](../) المحدد. قد يمثل الكائن nullable المحدد قيمة من نوع مختلف عن النوع الأساسي للمثيل المنشأ، وفي هذه الحالة يتم تحويل القيمة الممثلة إلى قيمة من النوع T.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
@@ -37,7 +37,6 @@ template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
 
 ## انظر أيضًا
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -57,7 +56,7 @@ template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const T1\& | إشارة ثابتة إلى القيمة التي سيُمثَّلها الكائن [Nullable](../) المُنشأ حديثًا |
+| value | const T1\& | إشارة ثابتة إلى القيمة التي سيُمثَّلها الكائن [Nullable](../) الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -67,7 +66,7 @@ template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
 ## Nullable::Nullable(std::nullptr_t) constructor
 
 
-ينشئ مثيلاً يمثل فارغ.
+ينشئ مثيلًا يمثل null.
 
 ```cpp
 System::Nullable<T>::Nullable(std::nullptr_t)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::FillEllipse"
+title: "System::Drawing::Graphics::FillEllipse method"
 linktitle: "FillEllipse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::FillEllipse. يملأ داخل القطع الناقص المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة في C++."
+description: "System::Drawing::Graphics::FillEllipse method. يملأ داخل القطع الناقص المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.drawing/graphics/fillellipse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/fillellipse/
 ## Graphics::FillEllipse(const SharedPtr\<Brush\>\&, float, float, float, float) method
 
 
-يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة.
+يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة.
 
 ```cpp
 void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float x, float y, float width, float height)
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float
 ## Graphics::FillEllipse(const SharedPtr\<Brush\>\&, int, int, int, int) method
 
 
-يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة.
+يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة.
 
 ```cpp
 void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x, int y, int width, int height)
@@ -60,7 +60,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x
 ## Graphics::FillEllipse(const SharedPtr\<Brush\>\&, Rectangle) method
 
 
-يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة.
+يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة.
 
 ```cpp
 void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Rectangle rect)
@@ -70,7 +70,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| rect | مستطيل | المستطيل المحيط الذي يحدد القطع الناقص المراد تعبئته |
+| rect | مستطيل | المستطيل المحيط الذي يحدد القطع الناقص للتعبئة |
 
 ## انظر أيضًا
 
@@ -83,7 +83,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 ## Graphics::FillEllipse(const SharedPtr\<Brush\>\&, RectangleF) method
 
 
-يملأ داخل الإهليلج المحدد بالمستطيل المحيط باستخدام الفرشاة المحددة.
+يملأ داخل الإهليلج المحدد بواسطة المستطيل المحيط باستخدام الفرشاة المحددة.
 
 ```cpp
 void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, RectangleF rect)
@@ -93,7 +93,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | كائن [Brush](../../brush/) لاستخدامه في التعبئة |
-| rect | RectangleF | المستطيل المحيط الذي يحدد القطع الناقص المراد تعبئته |
+| rect | RectangleF | المستطيل المحيط الذي يحدد القطع الناقص للتعبئة |
 
 ## انظر أيضًا
 

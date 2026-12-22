@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::set_Offset method"
+title: "طريقة Aspose::Font::Sources::StreamSource::set_Offset"
 linktitle: "set_Offset"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::StreamSource::set_Offset method. يضبط الإزاحة داخل المصدر في C++."
+description: "طريقة Aspose::Font::Sources::StreamSource::set_Offset. تعيين الإزاحة داخل المصدر في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.sources/streamsource/set_offset/

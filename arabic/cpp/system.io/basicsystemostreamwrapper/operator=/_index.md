@@ -19,7 +19,7 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) لتنقُل |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 ## انظر أيضًا
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,7 +41,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 ## انظر أيضًا
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

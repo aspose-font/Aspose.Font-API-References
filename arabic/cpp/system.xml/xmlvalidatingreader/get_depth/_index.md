@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Depth طريقة"
+title: "System::Xml::XmlValidatingReader::get_Depth method"
 linktitle: "get_Depth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_Depth طريقة. تُرجع عمق العقدة الحالية في مستند XML في C++."
+description: "System::Xml::XmlValidatingReader::get_Depth method. يعيد عمق العقدة الحالية في مستند XML في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_depth/

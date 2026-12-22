@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::Transform::set_Algorithm"
+title: "طريقة set_Algorithm في فئة System::Security::Cryptography::Xml::Transform"
 linktitle: "set_Algorithm"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_Algorithm من الفئة System::Security::Cryptography::Xml::Transform في C++."
+description: "كيفية استخدام طريقة set_Algorithm في فئة System::Security::Cryptography::Xml::Transform بلغة C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography.xml/transform/set_algorithm/

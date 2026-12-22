@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::TypeInfo::GetGenericArguments"
+title: "System::TypeInfo::GetGenericArguments طريقة"
 linktitle: "GetGenericArguments"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::GetGenericArguments. يحصل على مصفوفة من معاملات النوع العامة لهذا النوع في C++."
+description: "System::TypeInfo::GetGenericArguments طريقة. يحصل على مصفوفة من معاملات النوع العامة لهذا النوع في C++."
 type: docs
-weight: 3500
+weight: 3700
 url: /ar/cpp/system/typeinfo/getgenericarguments/
 ---
 ## TypeInfo::GetGenericArguments method
@@ -19,7 +19,6 @@ ArrayPtr<TypeInfo> System::TypeInfo::GetGenericArguments() const
 ## انظر أيضًا
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

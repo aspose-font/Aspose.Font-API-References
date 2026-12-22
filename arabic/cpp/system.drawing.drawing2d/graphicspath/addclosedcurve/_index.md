@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve طريقة"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method"
 linktitle: "AddClosedCurve"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve طريقة. يضيف المنحنى المغلق المحدد إلى المسار الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method. يضيف المنحنى المغلق المحدد إلى المسار الممثل بالكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addclosedcurve/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| points | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 
@@ -41,8 +41,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<PointF\>\& | النقاط التي تحدد المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| points | const ArrayPtr\\<PointF\\>\\& | النقاط التي تحدد المنحنى |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 

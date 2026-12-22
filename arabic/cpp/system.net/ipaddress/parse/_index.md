@@ -2,7 +2,7 @@
 title: "طريقة System::Net::IPAddress::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPAddress::Parse. تُحوِّل سلسلة مُمرَّرة إلى نسخة من فئة IPAddress في C++."
+description: "طريقة System::Net::IPAddress::Parse. تقوم بتحويل سلسلة مُمرَّرة إلى نسخة من الفئة IPAddress في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.net/ipaddress/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/ipaddress/parse/
 ## IPAddress::Parse method
 
 
-تُحوِّل سلسلة مُمرَّرة إلى نسخة من فئة [IPAddress](../).
+تحويل سلسلة مُمرَّرة إلى نسخة من الفئة [IPAddress](../).
 
 ```cpp
 static System::SharedPtr<IPAddress> System::Net::IPAddress::Parse(String ipString)
@@ -19,16 +19,15 @@ static System::SharedPtr<IPAddress> System::Net::IPAddress::Parse(String ipStrin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ipString | String | سلسلة للتحليل. |
+| ipString | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-نسخة من فئة [IPAddress](../).
+نسخة من الفئة [IPAddress](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [String](../../../system/string/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

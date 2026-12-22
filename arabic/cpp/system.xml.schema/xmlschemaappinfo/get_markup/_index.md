@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup طريقة"
 linktitle: "get_Markup"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup طريقة. تُرجِع مصفوفة من كائنات XmlNode تمثِّل العقد الفرعية appinfo في C++."
+description: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup طريقة. يرجع مصفوفة من كائنات XmlNode تمثل عقد الأطفال appinfo في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
 ## XmlSchemaAppInfo::get_Markup method
 
 
-تُرجِع مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) تمثِّل العقد الفرعية **appinfo**.
+يرجع مصفوفة من [XmlNode](../../../system.xml/xmlnode/) تمثل عقد الأطفال **appinfo**.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
 
 ### ReturnValue
 
-مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) تمثِّل العقد الفرعية **appinfo**.
+مصفوفة من [XmlNode](../../../system.xml/xmlnode/) تمثل عقد الأطفال **appinfo**.
 
 ## انظر أيضًا
 

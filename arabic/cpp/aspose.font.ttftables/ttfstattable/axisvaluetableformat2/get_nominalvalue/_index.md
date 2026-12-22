@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_NominalValue method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_NominalValue طريقة"
 linktitle: "get_NominalValue"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_NominalValue method. قيمة رقمية اسمية في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_NominalValue طريقة. قيمة رقمية اسمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat2/get_nominalvalue/

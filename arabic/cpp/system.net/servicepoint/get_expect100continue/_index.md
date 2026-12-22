@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::ServicePoint::get_Expect100Continue"
+title: "System::Net::ServicePoint::get_Expect100Continue طريقة"
 linktitle: "get_Expect100Continue"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::ServicePoint::get_Expect100Continue. يحصل على قيمة تشير إلى ما إذا كان سلوك 100-Continue مستخدمًا في C++."

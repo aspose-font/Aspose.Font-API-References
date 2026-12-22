@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpListener::BeginAcceptSo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
+| دالة رد الاتصال | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية اتصال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -31,7 +31,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpListener::BeginAcceptSo
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

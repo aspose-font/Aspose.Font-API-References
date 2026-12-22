@@ -23,7 +23,7 @@ static DateTime System::TimeZoneInfo::ConvertTimeToUtc(DateTime date_time)
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 
@@ -44,11 +44,11 @@ static DateTime System::TimeZoneInfo::ConvertTimeToUtc(DateTime date_time, const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| source_time_zone | const TimeZoneInfoPtr\& | منطقة المصدر الزمنية. |
+| source_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية المصدر. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 

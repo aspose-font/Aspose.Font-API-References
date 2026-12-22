@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextElementEnumerator::operator="
+title: "System::Globalization::TextElementEnumerator::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator= لفئة System::Globalization::TextElementEnumerator في C++."
+description: "كيفية استخدام طريقة operator= من فئة System::Globalization::TextElementEnumerator في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/textelementenumerator/operator=/
@@ -18,7 +18,6 @@ TextElementEnumerator & System::Globalization::TextElementEnumerator::operator=(
 
 ## انظر أيضًا
 
-* Class [TextElementEnumerator](../)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

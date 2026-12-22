@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary method"
+title: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary طريقة"
 linktitle: "GetMorseDictionary"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary method. يوفر قاموس مورس للغة المحددة في C++."
+description: "Aspose::Font::TextUtils::IMorseDictionaryProvider::GetMorseDictionary طريقة. يوفر قاموس مورس للغة المختارة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.textutils/imorsedictionaryprovider/getmorsedictionary/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Utils::Morse::MorseTranslationDictionary> Aspose::Font
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أبجديات | MorseAlphabets | أبجدية شفرة مورس |
+| الأبجديات | MorseAlphabets | أبجدية شيفرة مورس |
 
 ### ReturnValue
 

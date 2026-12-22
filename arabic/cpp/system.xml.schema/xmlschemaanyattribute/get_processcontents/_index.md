@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents method"
 linktitle: "get_ProcessContents"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents. يعيد معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة عنصر anyAttribute في C++."
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents method. يعيد معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة عنصر anyAttribute في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaanyattribute/get_processcontents/
@@ -19,7 +19,7 @@ XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAnyAttribute::get_Proce
 
 ### ReturnValue
 
-إحدى قيم [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). إذا لم يتم تحديد صفة **processContents**، فإن القيمة الافتراضية هي **Strict**.
+واحدة من قيم [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). إذا لم يتم تحديد صفة **processContents**، فإن القيمة الافتراضية هي **Strict**.
 
 ## انظر أيضًا
 

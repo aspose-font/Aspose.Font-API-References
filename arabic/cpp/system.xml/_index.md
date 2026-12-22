@@ -4,7 +4,7 @@ linktitle: "System::Xml"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام مساحة الأسماء System::Xml في C++."
 type: docs
-weight: 7800
+weight: 9000
 url: /ar/cpp/system.xml/
 ---
 
@@ -15,9 +15,9 @@ url: /ar/cpp/system.xml/
 | الفئة | الوصف |
 | --- | --- |
 | [IApplicationResourceStreamResolver](./iapplicationresourcestreamresolver/) | يمثل محلل تدفق موارد التطبيق. |
-| [IHasXmlNode](./ihasxmlnode/) | يمكّن فئة من إرجاع [XmlNode](./xmlnode/) من السياق أو الموضع الحالي. |
-| [IXmlLineInfo](./ixmllineinfo/) | يوفر واجهة لتمكين فئة من إرجاع معلومات السطر والموضع. |
-| [IXmlNamespaceResolver](./ixmlnamespaceresolver/) | يوفر وصولًا للقراءة فقط إلى مجموعة من ربطات البادئات ومساحات الأسماء. |
+| [IHasXmlNode](./ihasxmlnode/) | يمكّن الفئة من إرجاع [XmlNode](./xmlnode/) من السياق أو الموقع الحالي. |
+| [IXmlLineInfo](./ixmllineinfo/) | يوفر واجهة لتمكين الفئة من إرجاع معلومات السطر والموقع. |
+| [IXmlNamespaceResolver](./ixmlnamespaceresolver/) | يوفر وصولًا للقراءة فقط إلى مجموعة من ربطات البادئة والمساحات الاسمية. |
 | [NameTable](./nametable/) | ينفّذ [XmlNameTable](./xmlnametable/) أحادي الخيط. |
 | [XmlAttribute](./xmlattribute/) | يمثل سمة. القيم الصالحة والافتراضية للسمة معرفة في تعريف نوع المستند (DTD) أو المخطط. |
 | [XmlAttributeCollection](./xmlattributecollection/) | يمثل مجموعة من السمات التي يمكن الوصول إليها بالاسم أو الفهرس. |
@@ -25,58 +25,58 @@ url: /ar/cpp/system.xml/
 | [XmlCharacterData](./xmlcharacterdata/) | يوفر طرق معالجة النص التي تستخدمها عدة فئات. |
 | [XmlCharType](./xmlchartype/) | لأغراض داخلية. لا تستخدم هذه الفئة مباشرة. |
 | [XmlComment](./xmlcomment/) | يمثل محتوى تعليق XML. |
-| [XmlConvert](./xmlconvert/) | يقوم بترميز وفك ترميز أسماء XML، ويوفر طرقًا لتحويل بين أنواع وقت التشغيل وأنواع تعريف لغة XML [Schema](../system.xml.schema/) (XSD). عند تحويل أنواع البيانات، تكون القيم المرجعة مستقلة عن اللغة. |
+| [XmlConvert](./xmlconvert/) | يقوم بترميز وفك ترميز أسماء XML، ويوفر طرقًا لتحويل بين أنواع وقت التشغيل وأنواع لغة تعريف مخطط XML [Schema](../system.xml.schema/) (XSD). عند تحويل أنواع البيانات، تكون القيم المرجعة مستقلة عن الإعدادات الإقليمية. |
 | [XmlDeclaration](./xmldeclaration/) | يمثل عقدة إعلان XML **<?xml version='1.0'...?>**. |
-| [XmlDocument](./xmldocument/) | يمثل مستند XML. يمكنك استخدام هذه الفئة لتحميل XML، والتحقق من صحته، وتحريره، وإضافته، وتحديد موضعه في المستند. |
+| [XmlDocument](./xmldocument/) | يمثل مستند XML. يمكنك استخدام هذه الفئة لتحميل، والتحقق، وتحرير، وإضافة، وتحديد موقع XML في المستند. |
 | [XmlDocumentFragment](./xmldocumentfragment/) | يمثل كائنًا خفيف الوزن مفيدًا لعمليات إدراج الشجرة. |
 | [XmlDocumentType](./xmldocumenttype/) | يمثل إعلان نوع المستند. |
 | [XmlElement](./xmlelement/) | يمثل عنصرًا. |
 | [XmlEntity](./xmlentity/) | يمثل إعلان كيان، مثل **<!ENTITY... >**. |
-| [XmlEntityReference](./xmlentityreference/) | يمثل عقدة إشارة كيان. |
+| [XmlEntityReference](./xmlentityreference/) | يمثل عقدة مرجع كيان. |
 | [XmlImplementation](./xmlimplementation/) | يحدد السياق لمجموعة من كائنات [XmlDocument](./xmldocument/). |
 | [XmlLinkedNode](./xmllinkednode/) | يرجع العقدة التي تسبق أو تلي هذه العقدة مباشرةً. |
 | [XmlNamedNodeMap](./xmlnamednodemap/) | يمثل مجموعة من العقد يمكن الوصول إليها بالاسم أو الفهرس. |
-| [XmlNamespaceManager](./xmlnamespacemanager/) | يحلّ، يضيف، ويزيل مساحات الأسماء إلى مجموعة ويوفر إدارة النطاق لهذه المساحات. |
+| [XmlNamespaceManager](./xmlnamespacemanager/) | يقوم بحل وإضافة وإزالة مساحات الأسماء إلى مجموعة ويوفر إدارة النطاق لهذه المساحات. |
 | [XmlNameTable](./xmlnametable/) | جدول كائنات السلاسل الذرية. |
 | [XmlNode](./xmlnode/) | يمثل عقدة واحدة في مستند XML. |
-| [XmlNodeChangedEventArgs](./xmlnodechangedeventargs/) | يوفر البيانات لأحداث **XmlDocument::NodeChanged**، **XmlDocument::NodeChanging**، **XmlDocument::NodeInserted**، **XmlDocument::NodeInserting**، **XmlDocument::NodeRemoved** و **XmlDocument::NodeRemoving**. |
+| [XmlNodeChangedEventArgs](./xmlnodechangedeventargs/) | يوفر بيانات لأحداث [XmlDocument::NodeChanged](./xmldocument/nodechanged/)، [XmlDocument::NodeChanging](./xmldocument/nodechanging/)، [XmlDocument::NodeInserted](./xmldocument/nodeinserted/)، [XmlDocument::NodeInserting](./xmldocument/nodeinserting/)، [XmlDocument::NodeRemoved](./xmldocument/noderemoved/) و[XmlDocument::NodeRemoving](./xmldocument/noderemoving/). |
 | [XmlNodeList](./xmlnodelist/) | يمثل مجموعة مرتبة من العقد. |
 | [XmlNodeReader](./xmlnodereader/) | يمثل قارئًا يوفر وصولًا سريعًا غير مخزن مؤقتًا إلى بيانات XML في [XmlNode](./xmlnode/) باتجاه أمامي فقط. |
 | [XmlNotation](./xmlnotation/) | يمثل إعلان تدوين، مثل **<!NOTATION... >**. |
 | [XmlParserContext](./xmlparsercontext/) | يوفر جميع معلومات السياق المطلوبة من قبل [XmlReader](./xmlreader/) لتحليل جزء XML. |
-| [XmlProcessingInstruction](./xmlprocessinginstruction/) | يمثل تعليمًا معالجة، حيث يحدد XML ذلك للحفاظ على معلومات خاصة بالمعالج في نص المستند. |
+| [XmlProcessingInstruction](./xmlprocessinginstruction/) | يمثل تعليمًا معالجة، حيث يحدد XML ذلك للاحتفاظ بمعلومات خاصة بالمعالج في نص المستند. |
 | [XmlQualifiedName](./xmlqualifiedname/) | يمثل اسمًا مؤهلاً في XML. |
 | [XmlReader](./xmlreader/) | يمثل قارئًا يوفر وصولًا سريعًا غير مخزن مؤقتًا إلى بيانات XML باتجاه أمامي فقط. |
 | [XmlReaderSettings](./xmlreadersettings/) | يحدد مجموعة من الميزات لدعمها على كائن [XmlReader](./xmlreader/) الذي تم إنشاؤه بواسطة طريقة [XmlReader::Create](./xmlreader/create/). |
-| [XmlResolver](./xmlresolver/) | يحلّ الموارد الخارجية لـ XML التي تم تسميتها بواسطة معرف الموارد الموحد (URI). |
-| [XmlSecureResolver](./xmlsecureresolver/) | يساعد في تأمين تنفيذ آخر لـ [XmlResolver](./xmlresolver/) عن طريق تغليف كائن [XmlResolver](./xmlresolver/) وتقييد الموارد التي يمكن لكائن [XmlResolver](./xmlresolver/) الأساسي الوصول إليها. |
-| [XmlSignificantWhitespace](./xmlsignificantwhitespace/) | يمثل مسافات بيضاء بين العلامات في عقدة محتوى مختلط أو مسافات بيضاء داخل نطاق **xml:space='preserve'**. يُشار إلى ذلك أيضًا على أنه مسافات بيضاء ذات دلالة. |
+| [XmlResolver](./xmlresolver/) | يقوم بحل موارد XML الخارجية المسماة بمعرف الموارد الموحد (URI). |
+| [XmlSecureResolver](./xmlsecureresolver/) | يساعد في تأمين تنفيذ آخر لـ [XmlResolver](./xmlresolver/) عن طريق تغليف كائن [XmlResolver](./xmlresolver/) وتقييد الموارد التي يمكن للـ [XmlResolver](./xmlresolver/) الأساسي الوصول إليها. |
+| [XmlSignificantWhitespace](./xmlsignificantwhitespace/) | يمثل مسافات بيضاء بين العلامات في عقدة محتوى مختلط أو مسافات بيضاء داخل نطاق **xml:space='preserve'**. يُشار إلى ذلك أيضًا بأنه مسافات بيضاء ذات دلالة. |
 | [XmlText](./xmltext/) | يمثل محتوى النص لعنصر أو سمة. |
-| [XmlTextReader](./xmltextreader/) | يمثل قارئًا يوفر وصولًا سريعًا غير مخزن مؤقتًا إلى بيانات XML باتجاه أمامي فقط. |
-| [XmlTextWriter](./xmltextwriter/) | يمثل كاتبًا يوفر طريقة سريعة غير مخزنة مؤقتًا لإنشاء تدفقات أو ملفات تحتوي على بيانات XML تتوافق مع لغة الترميز القابلة للتوسيع (XML) 1.0 الصادرة عن W3C وتوصيات مساحات الأسماء في XML. |
-| [XmlUrlResolver](./xmlurlresolver/) | يحلّ الموارد الخارجية لـ XML التي تم تسميتها بواسطة معرف الموارد الموحد (URI). |
-| [XmlValidatingReader](./xmlvalidatingreader/) | يمثل قارئًا يوفر تعريف نوع المستند (DTD)، مخطط XML-Data Reduced (XDR)، والتحقق من صحة لغة تعريف مخطط XML [Schema](../system.xml.schema/) (XSD). |
-| [XmlWhitespace](./xmlwhitespace/) | يمثل مساحة بيضاء في محتوى العنصر. |
+| [XmlTextReader](./xmltextreader/) | يمثل قارئًا يوفر وصولًا سريعًا، غير مخزن مؤقتًا، وموجهًا للأمام فقط إلى بيانات XML. |
+| [XmlTextWriter](./xmltextwriter/) | يمثل كاتبًا يوفر طريقة سريعة، غير مخزنة مؤقتًا، وموجهة للأمام لإنشاء تدفقات أو ملفات تحتوي على بيانات XML تتوافق مع لغة الترميز القابلة للامتداد (XML) 1.0 الصادرة عن W3C وتوصيات المساحات الاسمية في XML. |
+| [XmlUrlResolver](./xmlurlresolver/) | يقوم بحل موارد XML الخارجية المسماة بمعرف الموارد الموحد (URI). |
+| [XmlValidatingReader](./xmlvalidatingreader/) | يمثل قارئًا يوفر التحقق من تعريف نوع المستند (DTD) ومخطط XML-Data Reduced (XDR) ولغة تعريف مخطط XML [Schema](../system.xml.schema/) (XSD). |
+| [XmlWhitespace](./xmlwhitespace/) | يمثل مسافات بيضاء في محتوى العنصر. |
 | [XmlWriter](./xmlwriter/) | يمثل كاتبًا يوفر طريقة سريعة، غير مخزنة مؤقتًا، وموجهة للأمام لإنشاء تدفقات أو ملفات تحتوي على بيانات XML. |
 | [XmlWriterSettings](./xmlwritersettings/) | يحدد مجموعة من الميزات لدعمها على كائن [XmlWriter](./xmlwriter/) الذي تم إنشاؤه بواسطة طريقة [XmlWriter::Create](./xmlwriter/create/). |
 ## Enums
 
 | تعداد | الوصف |
 | --- | --- |
-| [ConformanceLevel](./conformancelevel/) | يحدد مقدار فحص الإدخال أو الإخراج الذي تقوم به كائنات [XmlReader](./xmlreader/) و[XmlWriter](./xmlwriter/). |
-| [DtdProcessing](./dtdprocessing/) | يحدد الخيارات لمعالجة DTDs. تُستخدم تعداد [DtdProcessing](./dtdprocessing/) بواسطة الفئة [XmlReaderSettings](./xmlreadersettings/). |
-| [EntityHandling](./entityhandling/) | يحدد كيفية تعامل [XmlTextReader](./xmltextreader/) أو [XmlValidatingReader](./xmlvalidatingreader/) مع الكيانات. |
+| [ConformanceLevel](./conformancelevel/) | يحدد مقدار الفحص للمدخلات أو المخرجات الذي تقوم به كائنات [XmlReader](./xmlreader/) و[XmlWriter](./xmlwriter/). |
+| [DtdProcessing](./dtdprocessing/) | يحدد الخيارات لمعالجة ملفات DTD. تُستخدم تعداد [DtdProcessing](./dtdprocessing/) بواسطة الفئة [XmlReaderSettings](./xmlreadersettings/). |
+| [EntityHandling](./entityhandling/) | يحدد كيفية معالجة الكيانات بواسطة [XmlTextReader](./xmltextreader/) أو [XmlValidatingReader](./xmlvalidatingreader/). |
 | [ExceptionType](./exceptiontype/) |  |
 | [Formatting](./formatting/) | يحدد خيارات التنسيق لـ [XmlTextWriter](./xmltextwriter/). |
-| [NamespaceHandling](./namespacehandling/) | يحدد ما إذا كان يجب إزالة إعلانات النطاق المتكررة في [XmlWriter](./xmlwriter/). |
-| [NewLineHandling](./newlinehandling/) | يحدد كيفية التعامل مع فواصل الأسطر. |
+| [NamespaceHandling](./namespacehandling/) | يحدد ما إذا كان سيتم إزالة إعلانات المساحات الاسمية المكررة في [XmlWriter](./xmlwriter/). |
+| [NewLineHandling](./newlinehandling/) | يحدد كيفية معالجة فواصل الأسطر. |
 | [ReadState](./readstate/) | يحدد حالة القارئ. |
 | [TriState](./tristate/) |  |
 | [ValidationType](./validationtype/) | يحدد نوع التحقق الذي سيتم إجراؤه. |
-| [WhitespaceHandling](./whitespacehandling/) | يحدد كيفية معالجة المسافة البيضاء. |
-| [WriteState](./writestate/) | يحدد حالة [XmlWriter](./xmlwriter/). |
+| [WhitespaceHandling](./whitespacehandling/) | يحدد كيفية معالجة المسافات البيضاء. |
+| [WriteState](./writestate/) | يحدد حالة الـ [XmlWriter](./xmlwriter/). |
 | [XmlDateTimeSerializationMode](./xmldatetimeserializationmode/) | يحدد كيفية معالجة قيمة الوقت عند التحويل بين النص و[DateTime](../system/datetime/). |
-| [XmlNamespaceScope](./xmlnamespacescope/) | يعرف نطاق الفضاء الاسمي. |
+| [XmlNamespaceScope](./xmlnamespacescope/) | يحدد نطاق المساحة الاسمية. |
 | [XmlNodeChangedAction](./xmlnodechangedaction/) | يحدد نوع تغيير العقدة. |
 | [XmlNodeOrder](./xmlnodeorder/) | يصف ترتيب المستند لعقدة مقارنةً بعقدة ثانية. |
 | [XmlNodeType](./xmlnodetype/) | يحدد نوع العقدة. |
@@ -89,7 +89,7 @@ url: /ar/cpp/system.xml/
 | تعريف نوع | الوصف |
 | --- | --- |
 | [XmlException](./xmlexception/) |  |
-| [XmlNodeChangedEventHandler](./xmlnodechangedeventhandler/) | يمثل الطريقة التي تتعامل مع أحداث **XmlDocument::NodeChanged**، **XmlDocument::NodeChanging**، **XmlDocument::NodeInserted**، **XmlDocument::NodeInserting**، **XmlDocument::NodeRemoved** و**XmlDocument::NodeRemoving**. |
+| [XmlNodeChangedEventHandler](./xmlnodechangedeventhandler/) | يمثل الطريقة التي تتعامل مع أحداث [XmlDocument::NodeChanged](./xmldocument/nodechanged/)، [XmlDocument::NodeChanging](./xmldocument/nodechanging/)، [XmlDocument::NodeInserted](./xmldocument/nodeinserted/)، [XmlDocument::NodeInserting](./xmldocument/nodeinserting/)، [XmlDocument::NodeRemoved](./xmldocument/noderemoved/) و[XmlDocument::NodeRemoving](./xmldocument/noderemoving/). |
 ## Functions
 
 | دالة | الوصف |

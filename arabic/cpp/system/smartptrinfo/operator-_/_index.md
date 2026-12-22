@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator-> method"
+title: "System::SmartPtrInfo::operator-> طريقة"
 linktitle: "operator->"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtrInfo::operator-> method. يسمح باستدعاء طرق Object المشار إليها بواسطة المؤشر المرجعي في C++."
+description: "طريقة System::SmartPtrInfo::operator->. يسمح باستدعاء أساليب Object المشار إليه بواسطة المؤشر المرجعي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/smartptrinfo/operator-_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptrinfo/operator-_/
 ## SmartPtrInfo::operator-> method
 
 
-يسمح باستدعاء طرق [Object](../../object/) المشار إليها بواسطة المؤشر المرجعي.
+يسمح باستدعاء أساليب [Object](../../object/) المشار إليه بواسطة المؤشر المرجعي.
 
 ```cpp
 Object * System::SmartPtrInfo::operator->() const
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::operator->() const
 
 ### ReturnValue
 
-كائن Poinee للمؤشر المرجعي.
+الكائن المستهدف للمؤشر المرجعي.
 
 ## انظر أيضًا
 

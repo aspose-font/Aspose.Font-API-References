@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase طريقة"
+title: "طريقة System::Net::Http::HttpResponseMessage::get_ReasonPhrase"
 linktitle: "get_ReasonPhrase"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase طريقة. يحصل على عبارة السبب التي يرسلها الخوادم مع رمز الحالة في C++."
+description: "طريقة System::Net::Http::HttpResponseMessage::get_ReasonPhrase. يحصل على عبارة السبب التي يرسلها الخوادم مع رمز الحالة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http/httpresponsemessage/get_reasonphrase/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpresponsemessage/get_reasonphrase/
 ## HttpResponseMessage::get_ReasonPhrase method
 
 
-يحصل على عبارة السبب (Reason-Phrase) التي يرسلها الخادم مع رمز الحالة.
+يحصل على عبارة السبب (Reason-Phrase) التي يرسلها الخوادم مع رمز الحالة.
 
 ```cpp
 String System::Net::Http::HttpResponseMessage::get_ReasonPhrase() const

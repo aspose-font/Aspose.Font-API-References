@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor طريقة. ينشئ مشفرًا بالمعلمات المرتبطة بكائن الخوارزمية في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor. ينشئ مشفر مع المعلمات المرتبطة بكائن الخوارزمية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/createencryptor/
@@ -19,7 +19,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-كائن المشفر الذي تم إنشاؤه حديثًا.
+كائن التشفير الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## SymmetricAlgorithm::CreateEncryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-ينشئ مشفرًا باستخدام معلمات صريحة.
+ينشئ مشفرًا بمعلمات صريحة.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV)=0
@@ -45,7 +45,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-كائن المشفر الذي تم إنشاؤه حديثًا.
+كائن التشفير الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

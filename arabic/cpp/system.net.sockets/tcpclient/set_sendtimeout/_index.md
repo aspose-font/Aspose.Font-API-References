@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_SendTimeout طريقة"
+title: "طريقة System::Net::Sockets::TcpClient::set_SendTimeout"
 linktitle: "set_SendTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::TcpClient::set_SendTimeout طريقة. يضبط قيمة تشير إلى مقدار الوقت الذي بعده ينتهي مهلة إرسال البيانات في C++."
+description: "طريقة System::Net::Sockets::TcpClient::set_SendTimeout. تحدد قيمة تشير إلى مقدار الوقت الذي بعده سينتهي إرسال البيانات في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net.sockets/tcpclient/set_sendtimeout/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_SendTimeout(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

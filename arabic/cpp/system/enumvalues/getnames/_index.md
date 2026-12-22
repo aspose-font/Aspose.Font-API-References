@@ -2,7 +2,7 @@
 title: "طريقة System::EnumValues::GetNames"
 linktitle: "GetNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValues::GetNames. تُرجِع مصفوفة تحتوي على جميع أسماء التعداد E في C++."
+description: "طريقة System::EnumValues::GetNames. تُرجع مصفوفة تحتوي على جميع أسماء التعداد E في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/enumvalues/getnames/

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::IO::StreamWriter::Write"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StreamWriter::Write. تكتب الحرف المحدد إلى الدفق في C++."
+description: "طريقة System::IO::StreamWriter::Write. تكتب الحرف المحدد إلى التيار في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.io/streamwriter/write/
@@ -19,7 +19,7 @@ void System::IO::StreamWriter::Write(char_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | الحرف المراد كتابته |
+| القيمة | char_t | الحرف المراد كتابته |
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -49,7 +49,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 ## StreamWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-يكتب النطاق الفرعي المحدد من أحرف UTF-16 من المصفوفة الحرفية المحددة إلى الدفق.
+يكتب النطاق الفرعي المحدد من أحرف UTF-16 من مصفوفة الأحرف المحددة إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -58,9 +58,9 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
-| الفهرس | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| المؤشر | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يعني أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
 
 ## انظر أيضًا
 
@@ -71,7 +71,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 ## StreamWriter::Write(const char_t *) method
 
 
-يكتب السلسلة c-string المحددة إلى الدفق.
+يكتب السلسلة c المحددة إلى الدفق.
 
 ```cpp
 void System::IO::StreamWriter::Write(const char_t *buffer) override
@@ -80,7 +80,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const char_t * | سلسلة c-string المراد كتابتها |
+| الذاكرة المؤقتة | const char_t * | سلسلة c-string للكتابة |
 
 ## انظر أيضًا
 
@@ -104,7 +104,6 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -120,7 +119,7 @@ void System::IO::StreamWriter::Write(const String &value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة المراد كتابتها |
+| القيمة | const String\& | السلسلة للكتابة |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Net::NetworkCredential::set_Password"
 linktitle: "set_Password"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::NetworkCredential::set_Password. يضبط كلمة المرور في C++."
+description: "طريقة System::Net::NetworkCredential::set_Password. تحدد كلمة المرور في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/networkcredential/set_password/
@@ -19,7 +19,7 @@ void System::Net::NetworkCredential::set_Password(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | كلمة المرور المراد تعيينها. |
+| القيمة | سلسلة | كلمة المرور المراد تعيينها. |
 
 ## انظر أيضًا
 

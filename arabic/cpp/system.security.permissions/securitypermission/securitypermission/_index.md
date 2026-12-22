@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Permissions::SecurityPermission::SecurityPermission"
+title: "System::Security::Permissions::SecurityPermission::SecurityPermission constructor"
 linktitle: "SecurityPermission"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Permissions::SecurityPermission::SecurityPermission. منشئ في C++."
+description: "System::Security::Permissions::SecurityPermission::SecurityPermission constructor. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.permissions/securitypermission/securitypermission/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.permissions/securitypermission/securitypermission/
 ## SecurityPermission::SecurityPermission(PermissionState) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Permissions::SecurityPermission::SecurityPermission(PermissionState state)
@@ -30,7 +30,7 @@ System::Security::Permissions::SecurityPermission::SecurityPermission(Permission
 ## SecurityPermission::SecurityPermission(SecurityPermissionFlag) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Permissions::SecurityPermission::SecurityPermission(SecurityPermissionFlag flag)

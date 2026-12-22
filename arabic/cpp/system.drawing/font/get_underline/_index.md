@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/font/get_underline/
 ## Font::get_Underline method
 
 
-يحدد ما إذا كان الخط الممثل بالكائن الحالي يحتوي على نمط التسطير المطبق.
+يحدد ما إذا كان الخط الممثل بواسطة الكائن الحالي يحتوي على نمط التسطير المطبق.
 
 ```cpp
 bool System::Drawing::Font::get_Underline()

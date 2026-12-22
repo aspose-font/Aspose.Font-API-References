@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method"
 linktitle: "get_CompilationSettings"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSet::get_CompilationSettings. تُرجع XmlSchemaCompilationSettings لمجموعة XmlSchemaSet في C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method. يعيد XmlSchemaCompilationSettings الخاص بـ XmlSchemaSet في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaset/get_compilationsettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/get_compilationsettings/
 ## XmlSchemaSet::get_CompilationSettings method
 
 
-تُرجع [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) لـ [XmlSchemaSet](../).
+يعيد [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) الخاص بـ [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_CompilationSettings()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_C
 
 ### ReturnValue
 
-الـ [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) لـ [XmlSchemaSet](../). القيمة الافتراضية هي مثيل من [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) مع تعيين قيمة [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) إلى **true**.
+الـ [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) الخاص بـ [XmlSchemaSet](../). الافتراضي هو نسخة من [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) مع قيمة [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) مضبوطة على **true**.
 
 ## انظر أيضًا
 

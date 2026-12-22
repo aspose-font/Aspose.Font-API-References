@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection::Add method"
-linktitle: "Add"
+title: "طريقة System::Collections::ObjectModel::KeyedCollection::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection::Add method. أضف العنصر إلى نهاية الحاوية في C++."
+description: "طريقة System::Collections::ObjectModel::KeyedCollection::Add. إضافة عنصر إلى نهاية الحاوية بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/add/

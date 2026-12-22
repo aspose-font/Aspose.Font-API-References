@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/transitiontime/get_day/
 ## TransitionTime::get_Day method
 
 
-يعيد الرقم الترتيبي ليوم الأسبوع الذي يحدث فيه تغيير الوقت.
+يرجع الرقم الترتيبي ليوم الأسبوع الذي يحدث فيه تغيير الوقت.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Day() const

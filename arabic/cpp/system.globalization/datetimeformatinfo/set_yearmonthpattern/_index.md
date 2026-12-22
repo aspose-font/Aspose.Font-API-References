@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_YearMonthPattern طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::set_YearMonthPattern"
 linktitle: "set_YearMonthPattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_YearMonthPattern طريقة. يضبط نمط السنة والشهر في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_YearMonthPattern. تقوم بتعيين نمط السنة والشهر في C++."
 type: docs
 weight: 6200
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_yearmonthpattern/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_YearMonthPattern(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة التنسيق. |
+| القيمة | const String\& | سلسلة التنسيق. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::operator= طريقة"
+title: "طريقة System::Globalization::CompareInfo::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator= لفئة System::Globalization::CompareInfo في C++."
+description: "كيفية استخدام طريقة operator= في فئة System::Globalization::CompareInfo في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/compareinfo/operator=/
@@ -18,7 +18,6 @@ CompareInfo & System::Globalization::CompareInfo::operator=(const CompareInfo &)
 
 ## انظر أيضًا
 
-* Class [CompareInfo](../)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

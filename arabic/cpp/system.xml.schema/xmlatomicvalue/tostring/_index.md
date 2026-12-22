@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlAtomicValue::ToString"
+title: "System::Xml::Schema::XmlAtomicValue::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlAtomicValue::ToString. تُرجع قيمة الـ String للعنصر أو السمة XML المُتحقق منها في C++."
+description: "طريقة System::Xml::Schema::XmlAtomicValue::ToString. تُرجع قيمة String للعنصر أو السمة XML المُتحققة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/tostring/
 ## XmlAtomicValue::ToString method
 
 
-تُرجع قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحقق منها.
+تُرجع قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحققة.
 
 ```cpp
 String System::Xml::Schema::XmlAtomicValue::ToString() const override
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlAtomicValue::ToString() const override
 
 ### ReturnValue
 
-قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحقق منها.
+قيمة [String](../../../system/string/) للعنصر أو السمة XML المُتحققة.
 
 ## انظر أيضًا
 

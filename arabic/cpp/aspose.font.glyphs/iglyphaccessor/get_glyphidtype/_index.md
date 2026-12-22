@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType method"
+title: "طريقة Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType"
 linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType method. تحديد نوع معرف الشكل في C++."
+description: "طريقة Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType. تحديد نوع معرّف الحرف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/iglyphaccessor/get_glyphidtype/

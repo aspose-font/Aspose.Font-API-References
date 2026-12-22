@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::Queue::Queue منشئ"
+title: "منشئ System::Collections::Generic::Queue::Queue"
 linktitle: "Queue"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Collections::Generic::Queue::Queue. ينشئ طابورًا فارغًا في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/queue/queue/
 ## Queue::Queue() constructor
 
 
-ينشئ طابورًا فارغًا.
+يبني طابورًا فارغًا.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue()
@@ -45,7 +45,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 ## Queue::Queue(int) constructor
 
 
-ينشئ طابورًا فارغًا.
+يبني طابورًا فارغًا.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue(int capacity)
@@ -54,7 +54,7 @@ System::Collections::Generic::Queue<T>::Queue(int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | عدد العناصر التي سيتم حجزها. |
+| السعة | int | عدد العناصر التي يجب حجزها. |
 
 ## انظر أيضًا
 

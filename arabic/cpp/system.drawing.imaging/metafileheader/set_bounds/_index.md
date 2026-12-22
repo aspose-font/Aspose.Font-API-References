@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::MetafileHeader::set_Bounds"
+title: "System::Drawing::Imaging::MetafileHeader::set_Bounds طريقة"
 linktitle: "set_Bounds"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::MetafileHeader::set_Bounds method. يحدد مستطيلًا محيطًا لملف ميتا مرتبط بالكائن الحالي في C++."
+description: "System::Drawing::Imaging::MetafileHeader::set_Bounds طريقة. يحدد مستطيلًا محيطًا لملف ميتافايل مرتبط بالكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.imaging/metafileheader/set_bounds/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::MetafileHeader::set_Bounds(const Rectangle &bound
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الحدود | const Rectangle\& | مستطيل محيط لتعيينه |
+| الحدود | const Rectangle\& | مستطيل حدود لتعيينه |
 
 ## انظر أيضًا
 

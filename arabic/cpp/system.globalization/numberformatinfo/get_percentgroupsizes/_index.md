@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::NumberFormatInfo::get_PercentGroupSizes"
 linktitle: "get_PercentGroupSizes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::get_PercentGroupSizes. يحصل على عدد الأرقام لكل مجموعة قيمة نسبة مئوية في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::get_PercentGroupSizes. تحصل على عدد الأرقام لكل مجموعة قيمة نسبة مئوية في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.globalization/numberformatinfo/get_percentgroupsizes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/get_percentgroupsizes/
 ## NumberFormatInfo::get_PercentGroupSizes method
 
 
-يحصل على عدد الأرقام لكل مجموعة قيم النسبة المئوية.
+يحصل على عدد الأرقام لكل مجموعة قيمة نسبة مئوية.
 
 ```cpp
 ArrayPtr<int> System::Globalization::NumberFormatInfo::get_PercentGroupSizes() const

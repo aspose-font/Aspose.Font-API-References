@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::Read طريقة"
-linktitle: "Read"
+title: "System::IO::StreamReader::Read method"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamReader::Read طريقة. يقرأ حرفًا واحدًا من التيار في C++."
+description: "System::IO::StreamReader::Read method. يقرأ حرفًا واحدًا من الدفق في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/streamreader/read/
@@ -19,7 +19,7 @@ virtual int System::IO::StreamReader::Read() override
 
 ### ReturnValue
 
-قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الجزء العالي فقط.
+قراءة حرف مشفر بترميز UTF-16؛ إذا كان الحرف المقروء ممثلاً بنقطتي شفرة في ترميز UTF-16 فسيتم إرجاع الـ high surragate فقط.
 
 ## انظر أيضًا
 
@@ -38,9 +38,9 @@ virtual int System::IO::StreamReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من الدفق إليها |
-| الفهرس | int | فهرس يبدأ من الصفر في **buffer** لبدء الكتابة عنده |
-| count | int | عدد الأحرف التي يجب قراءتها من التدفق |
+| الذاكرة المؤقتة | ArrayPtr\<char_t\> | مصفوفة الأحرف UTF-16 لكتابة الأحرف المقروءة من الدفق إليها |
+| المؤشر | int | فهرس يبدأ من الصفر في **buffer** لتحديد موقع بدء الكتابة |
+| عدد | int | عدد الأحرف التي يجب قراءتها من الدفق |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::get_Type"
 linktitle: "get_Type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Type لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة get_Type من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography.xml/reference/get_type/

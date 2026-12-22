@@ -1,6 +1,6 @@
 ---
 title: "طريقة Aspose::Font::MultiLanguageString::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::MultiLanguageString::GetHashCode. تنفيذ GetHashCode في C++."
 type: docs
@@ -19,7 +19,7 @@ int32_t Aspose::Font::MultiLanguageString::GetHashCode() const override
 
 ### ReturnValue
 
-رمز التجزئة للكائن
+قيمة التجزئة للكائن
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality طريقة"
+title: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality"
 linktitle: "get_Quality"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http.headers/mediatypewithqualityheadervalue/get_quality/

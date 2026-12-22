@@ -1,6 +1,6 @@
 ---
-title: "طريقة System::Text::EncodingDecoder::Convert"
-linktitle: "Convert"
+title: "System::Text::EncodingDecoder::Convert طريقة"
+linktitle: "تحويل"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::EncodingDecoder::Convert. تحول البايتات إلى أحرف في C++."
 type: docs
@@ -19,16 +19,16 @@ void System::Text::EncodingDecoder::Convert(ArrayPtr<uint8_t> bytes, int byteInd
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | ArrayPtr\<uint8_t\> | البايتات للفك. |
+| بايتات | ArrayPtr\<uint8_t\> | بايتات لفك الترميز. |
 | byteIndex | int | إزاحة مخزن الإدخال. |
-| byteCount | int | حجم المخزن المؤقت للإدخال. |
-| chars | ArrayPtr\<char_t\> | مخزن الأحرف الوجهة. |
+| byteCount | int | حجم مخزن الإدخال. |
+| chars | ArrayPtr\<char_t\> | مخزن الأحرف الهدف. |
 | charIndex | int | إزاحة مصفوفة الوجهة. |
 | charCount | int | حجم مصفوفة الوجهة. |
 | flush | bool | إذا كان صحيحًا، ينظف حالة المفكّك الداخلية بعد الحساب. |
 | bytesUsed | int\& | مرجع إلى المتغيّر لتخزين عدد البايتات المقروءة. |
 | charsUsed | int\& | مرجع إلى المتغيّر لتخزين عدد الأحرف المكتوبة. |
-| completed | bool\& | مرجع إلى المتغيّر لتعيينه إلى true إذا استُهلك مخزن الإدخال وإلى false غير ذلك. |
+| completed | bool\& | إشارة إلى المتغير لتعيينه إلى true إذا استُنفد مخزن الإدخال وإلى false غير ذلك. |
 
 ## انظر أيضًا
 
@@ -48,14 +48,14 @@ void System::Text::EncodingDecoder::Convert(const uint8_t *bytes, int byteCount,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بايتات | const uint8_t * | البايتات للفك. |
-| byteCount | int | حجم المخزن المؤقت للإدخال. |
-| chars | char_t * | مخزن الأحرف الوجهة. |
+| بايتات | const uint8_t * | بايتات لفك الترميز. |
+| byteCount | int | حجم مخزن الإدخال. |
+| chars | char_t * | مخزن الأحرف الهدف. |
 | charCount | int | حجم مصفوفة الوجهة. |
 | flush | bool | إذا كان صحيحًا، ينظف حالة المفكّك الداخلية بعد الحساب. |
 | bytesUsed | int\& | مرجع إلى المتغيّر لتخزين عدد البايتات المقروءة. |
 | charsUsed | int\& | مرجع إلى المتغيّر لتخزين عدد الأحرف المكتوبة. |
-| completed | bool\& | مرجع إلى المتغيّر لتعيينه إلى true إذا استُهلك مخزن الإدخال وإلى false غير ذلك. |
+| completed | bool\& | إشارة إلى المتغير لتعيينه إلى true إذا استُنفد مخزن الإدخال وإلى false غير ذلك. |
 
 ## انظر أيضًا
 

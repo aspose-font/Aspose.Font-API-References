@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumPurple طريقة"
+title: "طريقة System::Drawing::Pens::get_MediumPurple"
 linktitle: "get_MediumPurple"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_MediumPurple طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9370DB في C++."
+description: "طريقة System::Drawing::Pens::get_MediumPurple. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF9370DB في C++."
 type: docs
 weight: 8500
 url: /ar/cpp/system.drawing/pens/get_mediumpurple/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_mediumpurple/
 ## Pens::get_MediumPurple method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF9370DB.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF9370DB.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumPurple()

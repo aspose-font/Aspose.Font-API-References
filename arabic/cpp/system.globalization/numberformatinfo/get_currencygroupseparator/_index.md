@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator طريقة"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator method"
 linktitle: "get_CurrencyGroupSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator طريقة. يحصل على فاصل مجموعة العملة في C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator method. يحصل على فاصل مجموعة العملة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/numberformatinfo/get_currencygroupseparator/

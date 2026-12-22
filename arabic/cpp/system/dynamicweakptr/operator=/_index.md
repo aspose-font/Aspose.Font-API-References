@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DynamicWeakPtr::operator="
+title: "System::DynamicWeakPtr::operator= طريقة"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DynamicWeakPtr::operator=. تُعيّن نسخة من المؤشر الذكي في C++."
+description: "System::DynamicWeakPtr::operator= طريقة. ينسخ-يعين المؤشر الذكي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-ينفّذ إسنادًا نسخيًا للمؤشر الذكي.
+يعين المؤشر الذكي عبر النسخ.
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -23,7 +23,7 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | مؤشر إلى القيمة التي تُنسخ-تُعيّن منها. |
+| x | const SmartPtr\<Q\>\& | مؤشر إلى قيمة النسخ-التعيين من. |
 
 ### ReturnValue
 
@@ -32,14 +32,13 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 ## انظر أيضًا
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-ينفّذ إسنادًا نسخيًا للمؤشر الذكي.
+يعين المؤشر الذكي عبر النسخ.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | const SmartPtr_\& | مؤشر إلى القيمة التي تُنسخ-تُعيّن منها. |
+| x | const SmartPtr_\& | مؤشر إلى قيمة النسخ-التعيين من. |
 
 ### ReturnValue
 
@@ -64,7 +63,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 ## DynamicWeakPtr::operator=(SmartPtr_\&&) method
 
 
-ينفّذ إسنادًا نقليًا للمؤشر الذكي.
+يعين المؤشر الذكي عبر النقل.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(SmartPtr_ &&x)
@@ -73,7 +72,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | SmartPtr_\&& | مؤشر إلى القيمة التي تُنقل-تُعيّن منها. |
+| x | SmartPtr_\&& | مؤشر إلى قيمة النقل-التعيين من. |
 
 ### ReturnValue
 
@@ -89,7 +88,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 ## DynamicWeakPtr::operator=(std::nullptr_t) method
 
 
-يضبط المؤشر الذكي إلى قيمة فارغة.
+يضبط المؤشر الذكي إلى فارغ.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std::nullptr_t)
@@ -109,7 +108,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std
 ## DynamicWeakPtr::operator=(typename SmartPtr_::Pointee_ *) method
 
 
-يُسند المؤشر الذكي.
+يعين المؤشر الذكي.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typename SmartPtr_::Pointee_ *p)

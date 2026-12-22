@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset طريقة"
 linktitle: "get_MiddleInset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset طريقة. يحدد المسافة بين الخط والغطاء الممثّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset. تحدد المسافة بين الخط والغطاء الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/

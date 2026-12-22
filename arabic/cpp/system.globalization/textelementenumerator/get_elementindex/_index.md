@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextElementEnumerator::get_ElementIndex"
+title: "System::Globalization::TextElementEnumerator::get_ElementIndex طريقة"
 linktitle: "get_ElementIndex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextElementEnumerator::get_ElementIndex. يحصل على فهرس العنصر النصي الحالي في C++."
+description: "System::Globalization::TextElementEnumerator::get_ElementIndex طريقة. يحصل على فهرس العنصر النصي الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/textelementenumerator/get_elementindex/
@@ -19,7 +19,7 @@ int System::Globalization::TextElementEnumerator::get_ElementIndex() const
 
 ### ReturnValue
 
-فهرس العنصر النصي الحالي.
+[Index](../../../system/index/) of the current text element.
 
 ## انظر أيضًا
 

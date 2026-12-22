@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps طريقة"
+title: "طريقة System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps"
 linktitle: "SetStrokeCaps"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps طريقة. يحدد أغطية الخط البداية والنهاية للغطاء المخصص الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps طريقة. يحدد قبعات الخط البداية والنهاية للقبعة المخصصة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ## CustomLineCap::SetStrokeCaps method
 
 
-يضبط أغطية الخط البداية والنهاية للغطاء المخصص الذي يمثله الكائن الحالي.
+يضبط أغطية الخط البداية والنهاية للغطاء المخصص الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, LineCap endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| startCap | LineCap | غطاء البداية لتعيينه |
-| endCap | LineCap | غطاء النهاية لتعيينه |
+| startCap | LineCap | قبعة البداية لتعيينها |
+| endCap | LineCap | قبعة النهاية لتعيينها |
 
 ## انظر أيضًا
 

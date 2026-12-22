@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/set_shortdatepattern/
 ## DateTimeFormatInfo::set_ShortDatePattern method
 
 
-يضبط نمط التاريخ القصير.
+يضبط نمط التاريخ المختصر.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_ShortDatePattern(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_ShortDatePattern(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة التنسيق. |
+| القيمة | const String\& | سلسلة التنسيق. |
 
 ## انظر أيضًا
 

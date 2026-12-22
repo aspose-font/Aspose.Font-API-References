@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid طريقة"
 linktitle: "set_Xuid"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid طريقة. يحصل/يضبط XUID في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid طريقة. يحصل على/يضبط XUID في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
 يحصل/يضبط XUID.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(System::ArrayPtr<double> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(const System::ArrayPtr<double> &value)
 ```
 
 ## انظر أيضًا

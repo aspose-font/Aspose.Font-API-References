@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM طريقة"
 linktitle: "get_LowestRecPPEM"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM. يحصل على uint16 lowestRecPPEM أصغر حجم قابل للقراءة بالبكسل في C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM طريقة. يحصل على uint16 lowestRecPPEM أصغر حجم قابل للقراءة بالبكسل في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_lowestrecppem/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/juliancalendar/juliancalendar/
 ## JulianCalendar::JulianCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::JulianCalendar::JulianCalendar()

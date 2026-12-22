@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits"
+title: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits method"
 linktitle: "set_CurrencyDecimalDigits"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits. تحدد عدد الأرقام العشرية للعملة في C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits method. يحدد عدد الأرقام العشرية للعملة في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/
 ## NumberFormatInfo::set_CurrencyDecimalDigits method
 
 
-يضبط عدد أرقام الفاصلة العشرية للعملة.
+يضبط عدد الأرقام العشرية للعملة.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | عدد الأرقام العشرية للعملة. |
+| القيمة | int | عدد الأرقام العشرية للعملة. |
 
 ## انظر أيضًا
 

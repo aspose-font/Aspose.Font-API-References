@@ -1,10 +1,10 @@
 ---
-title: "System::Array::BinarySearch method"
+title: "System::Array::BinarySearch طريقة"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::BinarySearch method. يُجري بحثًا ثنائيًا في المصفوفة المرتبة في C++."
+description: "System::Array::BinarySearch طريقة. تُجري بحثًا ثنائيًا في المصفوفة المرتبة في C++."
 type: docs
-weight: 4600
+weight: 4800
 url: /ar/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -19,12 +19,12 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | المصفوفة المرتبة لإجراء البحث فيها |
+| arr | System::ArrayPtr\<T\> | المصفوفة المرتبة للبحث فيها |
 | item | const T\& | عنصر للبحث عنه |
 
 ### ReturnValue
 
-فهرس العنصر المُبحث عنه إذا تم العثور عليه، وإلا عدد صحيح سالب هو المكمل الثنائي للفهرس للعنصر التالي الأكبر من العنصر المُبحث عنه أو، إذا لم يكن هناك عنصر أكبر، المكمل الثنائي لعدد العناصر في المصفوفة.
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
 ## انظر أيضًا
 

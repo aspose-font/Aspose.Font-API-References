@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_DocTypeName طريقة"
+title: "طريقة System::Xml::XmlParserContext::set_DocTypeName"
 linktitle: "set_DocTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_DocTypeName طريقة. يحدد اسم إعلان نوع المستند في C++."
+description: "طريقة System::Xml::XmlParserContext::set_DocTypeName. تُعيّن اسم إعلان نوع المستند في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlparsercontext/set_doctypename/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_DocTypeName(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

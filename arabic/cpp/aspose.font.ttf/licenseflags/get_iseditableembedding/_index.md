@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding method"
+title: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding"
 linktitle: "get_IsEditableEmbedding"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding. يكتشف ما إذا كان fsType يسمح بتضمين Editable في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/licenseflags/get_iseditableembedding/
 ## LicenseFlags::get_IsEditableEmbedding method
 
 
-يكشف عما إذا كان fsType يسمح بالتضمين القابل للتحرير.
+يكشف ما إذا كان fsType يسمح بتضمين Editable.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding()

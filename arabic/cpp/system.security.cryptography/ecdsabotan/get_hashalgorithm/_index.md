@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm طريقة"
+title: "طريقة System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm طريقة. يحصل على خوارزمية التجزئة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm. تحصل على خوارزمية التجزئة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/ecdsabotan/get_hashalgorithm/

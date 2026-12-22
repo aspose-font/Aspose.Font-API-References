@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Padding method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Padding"
 linktitle: "get_Padding"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Padding method. يحصل على علم الحشو في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Padding. تحصل على علم الحشو في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/get_padding/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/get_padding/
 ## RijndaelCryptoProvider::get_Padding method
 
 
-يحصل على علم الحشو.
+يحصل على علامة الحشو.
 
 ```cpp
 bool Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Padding() const

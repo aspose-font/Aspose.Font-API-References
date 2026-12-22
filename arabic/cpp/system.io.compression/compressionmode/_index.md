@@ -13,7 +13,7 @@ url: /ar/cpp/system.io.compression/compressionmode/
 اسم مستعار لتعداد **Aspose::Zip::CompressionMode**.
 
 ```cpp
-using System::IO::Compression::CompressionMode =  Aspose::Zip::CompressionMode
+using System::IO::Compression::CompressionMode = Aspose::Zip::CompressionMode
 ```
 
 ## انظر أيضًا

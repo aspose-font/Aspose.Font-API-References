@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_FontName method"
+title: "طريقة Aspose::Font::Font::get_FontName"
 linktitle: "get_FontName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_FontName method. يحصل على أو يضبط اسم واجهة الخط في C++."
+description: "طريقة Aspose::Font::Font::get_FontName. يحصل على أو يحدد اسم واجهة Font في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/font/get_fontname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/font/get_fontname/
 ## Font::get_FontName method
 
 
-يحصل على أو يضبط اسم واجهة [Font](../).
+يحصل على أو يحدد اسم واجهة [Font](../).
 
 ```cpp
 System::String Aspose::Font::Font::get_FontName() override=0

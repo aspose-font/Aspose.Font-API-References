@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::JapaneseCalendar::GetDayOfYear"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseCalendar::GetDayOfYear. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::JapaneseCalendar::GetDayOfYear method. يحصل على اليوم من السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/japanesecalendar/getdayofyear/
@@ -23,7 +23,7 @@ int System::Globalization::JapaneseCalendar::GetDayOfYear(DateTime time) const o
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

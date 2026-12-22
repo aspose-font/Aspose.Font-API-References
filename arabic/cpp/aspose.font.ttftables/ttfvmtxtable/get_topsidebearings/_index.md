@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings"
+title: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings طريقة"
 linktitle: "get_TopSideBearings"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings. يحصل على الحواجز العلوية الجانبية. مصفوفة من الحواجز العلوية الجانبية للرمز في C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings طريقة. يحصل على القيم العلوية للجهة الجانبية. مصفوفة من القيم العلوية للجهة الجانبية للرمز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/get_topsidebearings/

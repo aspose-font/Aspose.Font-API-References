@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Ttf::TtfFontMetrics::set_Ascender"
+title: "Aspose::Font::Ttf::TtfFontMetrics::set_Ascender طريقة"
 linktitle: "set_Ascender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfFontMetrics::set_Ascender. يحصل على قيمة ascender في C++."
+description: "طريقة Aspose::Font::Ttf::TtfFontMetrics::set_Ascender. يحصل على قيمة الصاعد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.ttf/ttffontmetrics/set_ascender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/ttffontmetrics/set_ascender/
 ## TtfFontMetrics::set_Ascender method
 
 
-يحصل على قيمة الصاعد.
+يحصل على قيمة الصعود.
 
 ```cpp
 void Aspose::Font::Ttf::TtfFontMetrics::set_Ascender(double value) override

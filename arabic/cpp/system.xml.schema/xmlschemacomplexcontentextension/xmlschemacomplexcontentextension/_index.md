@@ -2,7 +2,7 @@
 title: "منشئ System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension"
 linktitle: "XmlSchemaComplexContentExtension"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension. يهيئ نسخة جديدة من فئة XmlSchemaComplexContentExtension في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension. يهيّئ نسخة جديدة من فئة XmlSchemaComplexContentExtension في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/xmlschemacomplexcontentextension/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/xmlschemacomplex
 ## XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension constructor
 
 
-يهيئ نسخة جديدة من الفئة [XmlSchemaComplexContentExtension](../).
+يُهيّئ نسخة جديدة من فئة [XmlSchemaComplexContentExtension](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaComplexContentExtension::XmlSchemaComplexContentExtension()

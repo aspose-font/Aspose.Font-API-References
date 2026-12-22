@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature"
+title: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature طريقة"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature. معلومات RTTI في C++."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::CreateSignature طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/asymmetricsignatureformatter/createsignature/
@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) لحساب التجزئة له. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [البيانات](../../../system.data/) لحساب التجزئة لـ. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | System::SharedPtr\<HashAlgorithm\> | خوارزمية التجزئة المستخدمة عند إنشاء التوقيع. |
+| تجزئة | System::SharedPtr\<HashAlgorithm\> | خوارزمية التجزئة للاستخدام عند إنشاء التوقيع. |
 
 ### ReturnValue
 

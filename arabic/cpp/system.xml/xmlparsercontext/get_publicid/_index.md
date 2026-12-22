@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_PublicId طريقة"
+title: "System::Xml::XmlParserContext::get_PublicId method"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_PublicId طريقة. تُرجع المعرف العام في C++."
+description: "System::Xml::XmlParserContext::get_PublicId method. يرجع المعرف العام في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlparsercontext/get_publicid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_publicid/
 ## XmlParserContext::get_PublicId method
 
 
-يعيد المعرف العام.
+يرجع المعرف العام.
 
 ```cpp
 String System::Xml::XmlParserContext::get_PublicId()

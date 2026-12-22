@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDayOfMonth طريقة"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::KoreanCalendar::GetDayOfMonth طريقة. يحصل على اليوم من الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::KoreanCalendar::GetDayOfMonth طريقة. يحصل على يوم الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/koreancalendar/getdayofmonth/
@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetDayOfMonth(DateTime time) const ov
 
 ### ReturnValue
 
-يوم الشهر في النقطة الزمنية الممررة.
+يوم الشهر في نقطة الوقت الممررة.
 
 ## انظر أيضًا
 

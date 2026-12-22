@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getObject method"
+title: "طريقة System::SmartPtrInfo::getObject"
 linktitle: "getObject"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtrInfo::getObject method. يحصل على الكائن الذي يشير إليه المؤشر المرجعي في C++."
+description: "طريقة System::SmartPtrInfo::getObject. يحصل على الكائن الذي يشير إليه المؤشر المرجعي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/smartptrinfo/getobject/

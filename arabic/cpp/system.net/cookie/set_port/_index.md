@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Port method"
+title: "System::Net::Cookie::set_Port طريقة"
 linktitle: "set_Port"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::set_Port طريقة. يضبط قيمة السمة ''Port'' في C++."
+description: "System::Net::Cookie::set_Port طريقة. يحدد قيمة السمة ''Port'' في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system.net/cookie/set_port/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_port/
 ## Cookie::set_Port method
 
 
-يضبط قيمة سمة 'Port'.
+يضبط قيمة الخاصية 'Port'.
 
 ```cpp
 void System::Net::Cookie::set_Port(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Port(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

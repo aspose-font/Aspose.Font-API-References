@@ -1,10 +1,10 @@
 ---
-title: "تعداد System::StringSplitOptions"
+title: "enum System::StringSplitOptions"
 linktitle: "StringSplitOptions"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::StringSplitOptions. يحدد سلوك تقسيم السلسلة في C++."
+description: "enum System::StringSplitOptions. يحدد سلوك تقسيم السلسلة في C++."
 type: docs
-weight: 8700
+weight: 9700
 url: /ar/cpp/system/stringsplitoptions/
 ---
 ## StringSplitOptions enum
@@ -20,7 +20,7 @@ enum class StringSplitOptions
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | احتفظ بالسلاسل الفارغة عند تقسيم السلسلة. |
+| بدون | 0 | الاحتفاظ بالسلاسل الفارغة عند تقسيم السلسلة. |
 | RemoveEmptyEntries | 1 | تجاهل السلاسل الفارغة عند تقسيم السلسلة. |
 
 ## انظر أيضًا

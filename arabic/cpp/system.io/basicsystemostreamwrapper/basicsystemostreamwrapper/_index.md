@@ -19,11 +19,10 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(B
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) لتنقُل |
 
 ## انظر أيضًا
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,13 +38,12 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(c
 ## انظر أيضًا
 
 * Class [BasicSystemOStreamWrapper](../)
-* Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemOStreamWrapper::BasicSystemOStreamWrapper(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) constructor
 
 
-يبني نسخة جديدة من [BasicSystemOStreamWrapper](../).
+ينشئ نسخة جديدة من [BasicSystemOStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(SharedPtr<Stream> str, SystemIOStreamWrappingMode mode=SystemIOStreamWrappingMode::Binary)

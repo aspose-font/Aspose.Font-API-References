@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Permissions::SecurityPermission::get_Flags"
+title: "System::Security::Permissions::SecurityPermission::get_Flags method"
 linktitle: "get_Flags"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Permissions::SecurityPermission::get_Flags. معلومات RTTI في C++."
+description: "System::Security::Permissions::SecurityPermission::get_Flags method. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.permissions/securitypermission/get_flags/

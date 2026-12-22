@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/addminutes/
 ## DateTimeOffset::AddMinutes method
 
 
-تضيف عددًا محددًا من الدقائق إلى كائن [DateTimeOffset](../).
+تضيف عددًا محددًا من الدقائق إلى الكائن [DateTimeOffset](../).
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

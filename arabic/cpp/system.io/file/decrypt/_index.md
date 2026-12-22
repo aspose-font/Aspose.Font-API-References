@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::Decrypt"
-linktitle: "فك التشفير"
+title: "System::IO::File::Decrypt طريقة"
+linktitle: "Decrypt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::Decrypt. غير مُنفَّذة في C++."
+description: "System::IO::File::Decrypt طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/file/decrypt/

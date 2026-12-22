@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::String::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::Clone. تنشئ نسخة من السلسلة الحالية في C++."
 type: docs
@@ -19,11 +19,10 @@ String System::String::Clone() const
 
 ### ReturnValue
 
-نسخة كاملة من السلسلة الحالية والتي لا تكون أبدًا فارغة.
+نسخة كاملة من السلسلة الحالية لا تكون أبداً فارغة.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

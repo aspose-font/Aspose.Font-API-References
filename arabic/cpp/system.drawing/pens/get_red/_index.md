@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_Red"
+title: "System::Drawing::Pens::get_Red طريقة"
 linktitle: "get_Red"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_Red. تُرجع كائن Pen بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FFFF0000 في C++."
+description: "System::Drawing::Pens::get_Red طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له قيمة #FFFF0000 في C++."
 type: docs
 weight: 11400
 url: /ar/cpp/system.drawing/pens/get_red/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_red/
 ## Pens::get_Red method
 
 
-تُرجع كائنًا من [Pen](../../pen/) بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FFFF0000.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له قيمة #FFFF0000.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Red()

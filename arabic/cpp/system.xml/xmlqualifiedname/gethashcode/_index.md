@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XmlQualifiedName::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlQualifiedName::GetHashCode. يعيد قيمة التجزئة لـ XmlQualifiedName في C++."
+description: "طريقة System::Xml::XmlQualifiedName::GetHashCode. تعيد رمز التجزئة لـ XmlQualifiedName في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlqualifiedname/gethashcode/

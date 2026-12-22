@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/checkschemename/
 ## Uri::CheckSchemeName method
 
 
-يحدد ما إذا كان المخطط المحدد صالحًا.
+يحدد ما إذا كان المخطط المحدد صالحاً.
 
 ```cpp
 static bool System::Uri::CheckSchemeName(const String &schemeName)

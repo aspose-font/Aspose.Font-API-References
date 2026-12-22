@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Rendering::IGlyphRasterPainter::DrawPixel"
 linktitle: "DrawPixel"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة DrawPixel في فئة Aspose::Font::Rendering::IGlyphRasterPainter في C++."
+description: "كيفية استخدام طريقة DrawPixel في فئة Aspose::Font::Rendering::IGlyphRasterPainter بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.rendering/iglyphrasterpainter/drawpixel/

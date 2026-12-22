@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::DeriveBytes::GetBytes method"
+title: "طريقة System::Security::Cryptography::DeriveBytes::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Security::Cryptography::DeriveBytes::GetBytes. معلومات RTTI في C++."

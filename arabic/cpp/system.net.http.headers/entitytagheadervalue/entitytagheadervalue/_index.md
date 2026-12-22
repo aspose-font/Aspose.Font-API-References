@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue"
 linktitle: "EntityTagHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue. ينشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue. ينشئ مثيلًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| علامة | String | تمثيل نصي لنسخة من فئة EntityTagHeaderValue. |
+| علامة | سلسلة | تمثيل نصي لمثيل من فئة EntityTagHeaderValue. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| علامة | String | تمثيل نصي لنسخة من فئة EntityTagHeaderValue. |
-| isWeak | bool | قيمة تُشير إلى ما إذا كانت النسخة الحالية مُصَدِّقًا ضعيفًا. |
+| علامة | سلسلة | تمثيل نصي لمثيل من فئة EntityTagHeaderValue. |
+| isWeak | bool | قيمة تشير إلى ما إذا كان المثيل الحالي مُصَدِّقًا ضعيفًا. |
 
 ## انظر أيضًا
 

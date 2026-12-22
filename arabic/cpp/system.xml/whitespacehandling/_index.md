@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/whitespacehandling/
 ## WhitespaceHandling enum
 
 
-يحدد كيفية معالجة المسافة البيضاء.
+يحدد كيفية معالجة المسافات البيضاء.
 
 ```cpp
 enum class WhitespaceHandling
@@ -20,9 +20,9 @@ enum class WhitespaceHandling
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الكل | 0 | إرجاع العقد **Whitespace** و **SignificantWhitespace**. هذا هو الإعداد الافتراضي. |
+| الكل | 0 | إرجاع **Whitespace** و **SignificantWhitespace**. هذا هو الإعداد الافتراضي. |
 | مهم | 1 | إرجاع عقد **SignificantWhitespace** فقط. |
-| None | 2 | إرجاع لا عقد **Whitespace** ولا عقد **SignificantWhitespace**. |
+| بدون | 2 | عدم إرجاع أي عقد **Whitespace** ولا أي عقد **SignificantWhitespace**. |
 
 ## انظر أيضًا
 

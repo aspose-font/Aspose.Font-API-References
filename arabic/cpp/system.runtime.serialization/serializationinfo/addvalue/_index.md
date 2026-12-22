@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::SerializationInfo::AddValue"
 linktitle: "AddValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::SerializationInfo::AddValue. تضع قيمة منطقية. غير مُنفّذة في C++."
+description: "طريقة System::Runtime::Serialization::SerializationInfo::AddValue. تضع قيمة منطقية. غير مُنفذة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.runtime.serialization/serializationinfo/addvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/serializationinfo/addvalue/
 ## SerializationInfo::AddValue(const System::String\&, bool) method
 
 
-يضع قيمة boolean. غير مُنفّذ.
+يضع قيمة منطقية. غير مُنفّذ.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, bool value)
@@ -20,7 +20,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const System::String\& | اسم القيمة. |
-| قيمة | bool | القيمة التي سيتم وضعها. |
+| القيمة | bool | القيمة التي سيتم وضعها. |
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const System::String\& | اسم القيمة. |
-| قيمة | const System::SharedPtr\<System::Object\>\& | القيمة التي سيتم وضعها. |
+| القيمة | const System::SharedPtr\<System::Object\>\& | القيمة التي سيتم وضعها. |
 
 ## انظر أيضًا
 
@@ -54,7 +54,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-يضع قيمة كائن مع النوع المحدد. غير مُنفّذ.
+يضع قيمة كائن بالنوع المحدد. غير مُنفّذ.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, const System::SharedPtr<System::Object> &value, const System::TypeInfo &type)
@@ -64,7 +64,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const System::String\& | اسم القيمة. |
-| قيمة | const System::SharedPtr\<System::Object\>\& | القيمة التي سيتم وضعها. |
+| القيمة | const System::SharedPtr\<System::Object\>\& | القيمة التي سيتم وضعها. |
 | نوع | const System::TypeInfo\& | نوع القيمة التي سيتم وضعها. |
 
 ## انظر أيضًا
@@ -79,7 +79,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, float) method
 
 
-يضع قيمة float. غير مُنفّذ.
+يضع قيمة عائمة. غير مُنفّذ.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, float value)
@@ -89,7 +89,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const System::String\& | اسم القيمة. |
-| قيمة | float | القيمة التي سيتم وضعها. |
+| القيمة | float | القيمة التي سيتم وضعها. |
 
 ## انظر أيضًا
 
@@ -100,7 +100,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, short) method
 
 
-يضع قيمة short. غير مُنفّذ.
+يضع قيمة قصيرة. غير مُنفّذ.
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, short value)
@@ -110,7 +110,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const System::String\& | اسم القيمة. |
-| قيمة | short | القيمة التي سيتم وضعها. |
+| القيمة | short | القيمة التي سيتم وضعها. |
 
 ## انظر أيضًا
 

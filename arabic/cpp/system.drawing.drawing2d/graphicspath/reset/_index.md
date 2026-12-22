@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::Reset"
-linktitle: "إعادة تعيين"
+title: "System::Drawing::Drawing2D::GraphicsPath::Reset طريقة"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::Reset. تُفرغ المسار بإزالة جميع النقاط منه في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Reset طريقة. تُفرغ المسار بإزالة جميع النقاط منه في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/reset/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_MediumSpringGreen"
+title: "System::Drawing::Brushes::get_MediumSpringGreen طريقة"
 linktitle: "get_MediumSpringGreen"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_MediumSpringGreen. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FF00FA9A في C++."
+description: "System::Drawing::Brushes::get_MediumSpringGreen طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF00FA9A في C++."
 type: docs
 weight: 8800
 url: /ar/cpp/system.drawing/brushes/get_mediumspringgreen/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_mediumspringgreen/
 ## Brushes::get_MediumSpringGreen method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF00FA9A.
+إرجاع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FF00FA9A.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumSpringGreen()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Markup"
 linktitle: "get_Markup"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup طريقة. تُرجِع مصفوفة من كائنات XmlNode تمثِّل العقد الفرعية documentation في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Markup. تُرجع مصفوفة من كائنات XmlNode التي تمثل العقد الفرعية للتوثيق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
 ## XmlSchemaDocumentation::get_Markup method
 
 
-تُرجِع مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) تمثِّل العقد الفرعية documentation.
+تُرجع مصفوفة من كائنات [XmlNode](../../../system.xml/xmlnode/) التي تمثل العقد الفرعية للتوثيق.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Ma
 
 ### ReturnValue
 
-المصفوفة التي تمثِّل العقد الفرعية documentation.
+المصفوفة التي تمثل العقد الفرعية للتوثيق.
 
 ## انظر أيضًا
 

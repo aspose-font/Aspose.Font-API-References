@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set طريقة"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set طريقة. يضبط XmlSchemaObject في الفهرس المحدد في C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set طريقة. يضبط XmlSchemaObject عند الفهرس المحدد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/idx_set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/idx_set/
 ## XmlSchemaObjectCollection::idx_set method
 
 
-يضبط [XmlSchemaObject](../../xmlschemaobject/) في الفهرس المحدد.
+يضبط [XmlSchemaObject](../../xmlschemaobject/) عند الفهرس المحدد.
 
 ```cpp
 virtual void System::Xml::Schema::XmlSchemaObjectCollection::idx_set(int32_t index, SharedPtr<XmlSchemaObject> value)
@@ -19,8 +19,8 @@ virtual void System::Xml::Schema::XmlSchemaObjectCollection::idx_set(int32_t ind
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| index | int32_t | فهرس [XmlSchemaObject](../../xmlschemaobject/). |
-| قيمة | SharedPtr\<XmlSchemaObject\> | القيمة التي سيتم تعيينها. |
+| index | int32_t | الفهرس الخاص بـ [XmlSchemaObject](../../xmlschemaobject/). |
+| القيمة | SharedPtr\<XmlSchemaObject\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

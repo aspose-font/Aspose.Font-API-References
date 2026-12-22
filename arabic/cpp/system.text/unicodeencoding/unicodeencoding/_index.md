@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Text::UnicodeEncoding::UnicodeEncoding"
+title: "System::Text::UnicodeEncoding::UnicodeEncoding مُنشئ"
 linktitle: "UnicodeEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::UnicodeEncoding::UnicodeEncoding. المنشئ في C++."
+description: "System::Text::UnicodeEncoding::UnicodeEncoding مُنشئ. المُنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/unicodeencoding/unicodeencoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/unicodeencoding/unicodeencoding/
 ## UnicodeEncoding::UnicodeEncoding() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UnicodeEncoding::UnicodeEncoding()
@@ -24,7 +24,7 @@ System::Text::UnicodeEncoding::UnicodeEncoding()
 ## UnicodeEncoding::UnicodeEncoding(bool, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_mark)
@@ -33,8 +33,8 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| big_endian | bool | إذا كان صحيح، استخدم big endian، وإلا استخدم little endian. |
-| byte_order_mark | bool | إذا كان صحيح، قدم BOM. |
+| big_endian | bool | إذا كان صحيحًا، استخدم النهاية الكبيرة، وإلا استخدم النهاية الصغيرة. |
+| byte_order_mark | bool | إذا كان صحيحًا، قدم BOM. |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 ## UnicodeEncoding::UnicodeEncoding(bool, bool, bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_mark, bool throw_on_invalid_bytes)
@@ -53,9 +53,9 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| big_endian | bool | إذا كان صحيح، استخدم big endian، وإلا استخدم little endian. |
-| byte_order_mark | bool | إذا كان صحيح، قدم BOM. |
-| throw_on_invalid_bytes | bool | إذا كان صحيح، ارمِ استثناءً عند البايتات غير الصالحة، وإلا تخطها. |
+| big_endian | bool | إذا كان صحيحًا، استخدم النهاية الكبيرة، وإلا استخدم النهاية الصغيرة. |
+| byte_order_mark | bool | إذا كان صحيحًا، قدم BOM. |
+| throw_on_invalid_bytes | bool | إذا كان صحيحًا، ارمِ استثناءً على البايتات غير الصالحة، وإلا تخطها. |
 
 ## انظر أيضًا
 

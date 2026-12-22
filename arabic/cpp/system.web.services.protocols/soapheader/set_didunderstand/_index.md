@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapHeader::set_DidUnderstand"
+title: "System::Web::Services::Protocols::SoapHeader::set_DidUnderstand method"
 linktitle: "set_DidUnderstand"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapHeader::set_DidUnderstand. يحدد قيمة تشير إلى ما إذا كان رأس SOAP قد تم معالجته بشكل صحيح في C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_DidUnderstand method. يحدد قيمة تشير إلى ما إذا تم معالجة رأس SOAP بشكل صحيح في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.web.services.protocols/soapheader/set_didunderstand/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_DidUnderstand(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

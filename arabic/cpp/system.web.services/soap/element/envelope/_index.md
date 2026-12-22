@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::Envelope حقل"
-linktitle: "Envelope"
+linktitle: "المغلف"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Element::Envelope حقل. تمثيل السلسلة لاسم العنصر ''Envelope'' في C++."
 type: docs

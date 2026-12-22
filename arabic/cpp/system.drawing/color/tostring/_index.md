@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::ToString"
+title: "System::Drawing::Color::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::ToString. تُرجع تمثيل النص للكائن الحالي في C++."
+description: "System::Drawing::Color::ToString طريقة. تُرجع تمثيل النص للكائن الحالي في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/color/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/tostring/
 ## Color::ToString method
 
 
-يرجع تمثيل النص للكائن الحالي.
+يرجع تمثيل السلسلة للكائن الحالي.
 
 ```cpp
 String System::Drawing::Color::ToString() const

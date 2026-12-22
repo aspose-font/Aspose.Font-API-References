@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Task constructor"
+title: "منشئ System::Threading::Tasks::Task::Task"
 linktitle: "Task"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::Task constructor. مُنشئ داخلي لإنشاء مهام غير مهيأة في C++."
+description: "منشئ System::Threading::Tasks::Task::Task. منشئ داخلي لإنشاء مهام غير مهيأة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading.tasks/task/task/
@@ -24,7 +24,7 @@ System::Threading::Tasks::Task::Task()
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) constructor
 
 
-ينشئ [Task](../) بإجراء يحمل حالة وكائن حالة.
+ينشئ [Task](../) مع إجراء يحمل حالة وكائن حالة.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state)
@@ -40,14 +40,13 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) constructor
 
 
-ينشئ [Task](../) بإجراء يحمل حالة، وحالة، ورمز إلغاء.
+ينشئ [Task](../) مع إجراء يحمل حالة، حالة، ورمز إلغاء.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state, const CancellationToken &cancellationToken)
@@ -58,13 +57,12 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 | --- | --- | --- |
 | action | const Action\<SharedPtr\<Object\>\>\& | الإجراء الذي سيتم تنفيذه (يقبل كائن الحالة) |
 | الحالة | const SharedPtr\<Object\>\& | كائن حالة معرف من قبل المستخدم يُمرَّر إلى الإجراء |
-| cancellationToken | const CancellationToken\& | الرمز لمراقبة طلبات الإلغاء |
+| cancellationToken | const CancellationToken\& | رمز لمراقبة طلبات الإلغاء |
 
 ## انظر أيضًا
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -72,7 +70,7 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 ## Task::Task(const Action<>\&) constructor
 
 
-ينشئ [Task](../) بإجراء للتنفيذ.
+ينشئ [Task](../) مع إجراء للتنفيذ.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<> &action)
@@ -92,7 +90,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 ## Task::Task(const Action<>\&, const CancellationToken\&) constructor
 
 
-ينشئ [Task](../) بإجراء ورمز إلغاء.
+ينشئ [Task](../) مع إجراء ورمز إلغاء.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationToken &cancellationToken)
@@ -102,7 +100,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationT
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | action | const Action<>\& | الإجراء الذي سيتم تنفيذه بشكل غير متزامن |
-| cancellationToken | const CancellationToken\& | الرمز لمراقبة طلبات الإلغاء |
+| cancellationToken | const CancellationToken\& | رمز لمراقبة طلبات الإلغاء |
 
 ## انظر أيضًا
 

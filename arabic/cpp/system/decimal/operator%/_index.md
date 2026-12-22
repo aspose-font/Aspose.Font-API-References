@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::operator% طريقة"
-linktitle: "operator%"
+linktitle: "المعامل%"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::operator% طريقة. تُرجع نسخة جديدة من فئة Decimal تمثل قيمة ناتجة عن عملية باقي القسمة مع القيم التي يمثلها الكائن الحالي والكائن المحدد في C++."
+description: "طريقة System::Decimal::operator% . تُرجع نسخة جديدة من فئة Decimal تمثل قيمة هي نتيجة عملية باقي القسمة مع القيم الممثلة بواسطة الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/decimal/operator%/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator%/
 ## Decimal::operator% method
 
 
-تُرجع نسخة جديدة من فئة [Decimal](../) تمثل قيمة ناتجة عن عملية باقي القسمة مع القيم التي يمثلها الكائن الحالي والكائن المحدد.
+تُرجع نسخة جديدة من فئة [Decimal](../) تمثل قيمة هي نتيجة عملية باقي القسمة مع القيم الممثلة بواسطة الكائن الحالي والكائن المحدد.
 
 ```cpp
 Decimal System::Decimal::operator%(const Decimal &d) const
@@ -23,11 +23,10 @@ Decimal System::Decimal::operator%(const Decimal &d) const
 
 ### ReturnValue
 
-نسخة جديدة من فئة [Decimal](../) تمثل قيمة ناتجة عن عملية باقي القسمة مع القيم التي يمثلها الكائن الحالي والكائن المحدد.
+نسخة جديدة من فئة [Decimal](../) تمثل قيمة هي نتيجة عملية باقي القسمة مع القيم الممثلة بواسطة الكائن الحالي والكائن المحدد.
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

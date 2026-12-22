@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Pragma"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Pragma طريقة"
 linktitle: "get_Pragma"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_Pragma. تُرجع قيمة رأس ''Pragma'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Pragma طريقة. يرجع قيمة رأس ''Pragma'' في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_pragma/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_pragma/
 ## HttpRequestHeaders::get_Pragma method
 
 
-يعيد قيمة رأس 'Pragma'.
+يرجع قيمة من رأس 'Pragma'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<NameValueHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_Pragma()

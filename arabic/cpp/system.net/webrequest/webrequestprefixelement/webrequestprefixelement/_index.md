@@ -2,7 +2,7 @@
 title: "منشئ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement"
 linktitle: "WebRequestPrefixElement"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement. ينشئ مثيلًا جديدًا في C++."
+description: "منشئ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement. يُنشئ مثيلًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webrequest/webrequestprefixelement/webrequestprefixelement/
@@ -19,8 +19,8 @@ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| P | String | البادئة. |
-| C | System::SharedPtr\<IWebRequestCreate\> | ينشئ مثيلات جديدة من فئة [WebRequest](../../). |
+| P | سلسلة | البادئة. |
+| C | System::SharedPtr\<IWebRequestCreate\> | ينشئ مثيلات جديدة من الفئة [WebRequest](../../). |
 
 ## انظر أيضًا
 

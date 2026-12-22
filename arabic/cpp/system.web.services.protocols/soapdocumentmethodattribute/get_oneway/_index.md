@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay"
 linktitle: "get_OneWay"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay طريقة. يحصل على قيمة تشير إلى ما إذا كان العميل لا ينتظر الخادم لإنهاء معالجة طريقة في C++."
+description: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay. يحصل على قيمة تشير إلى ما إذا كان العميل لا ينتظر الخادم لإنهاء معالجة طريقة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_oneway/

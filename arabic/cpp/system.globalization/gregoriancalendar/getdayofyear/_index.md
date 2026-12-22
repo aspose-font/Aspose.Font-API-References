@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::GetDayOfYear"
+title: "System::Globalization::GregorianCalendar::GetDayOfYear طريقة"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::GetDayOfYear. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::GregorianCalendar::GetDayOfYear طريقة. يحصل على اليوم من السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.globalization/gregoriancalendar/getdayofyear/
@@ -23,7 +23,7 @@ int System::Globalization::GregorianCalendar::GetDayOfYear(DateTime time) const 
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

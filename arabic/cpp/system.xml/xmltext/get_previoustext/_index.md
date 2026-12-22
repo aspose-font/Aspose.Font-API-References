@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::get_PreviousText طريقة"
+title: "طريقة System::Xml::XmlText::get_PreviousText"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlText::get_PreviousText طريقة. تُرجع عقدة النص التي تسبق هذه العقدة مباشرةً في C++."
+description: "طريقة System::Xml::XmlText::get_PreviousText. تُرجع عقدة النص التي تسبق هذه العقدة مباشرةً في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmltext/get_previoustext/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlText::get_PreviousText() override
 
 ### ReturnValue
 
-تُرجع [XmlNode](../../xmlnode/).
+يعيد [XmlNode](../../xmlnode/).
 
 ## انظر أيضًا
 

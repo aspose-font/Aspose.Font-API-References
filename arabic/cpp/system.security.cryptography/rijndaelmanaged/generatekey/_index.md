@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RijndaelManaged::GenerateKey"
+title: "System::Security::Cryptography::RijndaelManaged::GenerateKey طريقة"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RijndaelManaged::GenerateKey. ينشئ مفتاحًا عشوائيًا ويخزنه في داخل الخوارزمية في C++."
+description: "System::Security::Cryptography::RijndaelManaged::GenerateKey طريقة. ينشئ مفتاحًا عشوائيًا ويخزّنه في البنية الداخلية للخوارزمية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/rijndaelmanaged/generatekey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rijndaelmanaged/generatekey/
 ## RijndaelManaged::GenerateKey method
 
 
-ينشئ مفتاحًا عشوائيًا ويخزنها في داخل الخوارزمية.
+ينشئ مفتاحًا عشوائيًا ويخزنه في داخل الخوارزمية.
 
 ```cpp
 void System::Security::Cryptography::RijndaelManaged::GenerateKey() override

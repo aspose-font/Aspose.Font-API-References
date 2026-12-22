@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Drawing::Color::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::GetHashCode. تُرجع رمز التجزئة للكائن الحالي في C++."
+description: "System::Drawing::Color::GetHashCode طريقة. تُرجع رمز التجزئة (hash code) للكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/color/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/gethashcode/
 ## Color::GetHashCode method
 
 
-يعيد رمز التجزئة (hash code) للكائن الحالي.
+يرجع قيمة التجزئة (hash code) للكائن الحالي.
 
 ```cpp
 int System::Drawing::Color::GetHashCode() const

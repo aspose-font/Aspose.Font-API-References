@@ -4,7 +4,7 @@ linktitle: "HttpKnownHeaderNames"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Net::HttpKnownHeaderNames. تحتوي على القيم النصية لأسماء الرؤوس المعروفة في C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ar/cpp/system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class
@@ -20,7 +20,7 @@ class HttpKnownHeaderNames
 
 | طريقة | الوصف |
 | --- | --- |
-| [HttpKnownHeaderNames](./httpknownheadernames/)() | المنشئ الافتراضي المحذوف. |
+| [HttpKnownHeaderNames](./httpknownheadernames/)() | البناء الافتراضي المحذوف. |
 ## الحقول
 
 | حقل | الوصف |
@@ -43,7 +43,7 @@ class HttpKnownHeaderNames
 | static [ContentMD5](./contentmd5/) | اسم رأس 'Content-MD5'. |
 | static [ContentRange](./contentrange/) | اسم رأس 'Content-Range'. |
 | static [ContentType](./contenttype/) | اسم رأس 'Content-Type'. |
-| static [Cookie](./cookie/) | اسم رأس '[Cookie](../cookie/)'. |
+| static [Cookie](./cookie/) | اسم رأس '[Cookie](../cookie/)' . |
 | static [Cookie2](./cookie2/) | اسم رأس 'Cookie2'. |
 | static [Date](./date/) | اسم رأس 'Date'. |
 | static [ETag](./etag/) | اسم رأس 'ETag'. |
@@ -51,43 +51,43 @@ class HttpKnownHeaderNames
 | static [Expires](./expires/) | اسم رأس 'Expires'. |
 | static [From](./from/) | اسم رأس 'From'. |
 | static [Host](./host/) | اسم رأس 'Host'. |
-| static [IfMatch](./ifmatch/) | اسم الرأس 'If-Match'. |
-| static [IfModifiedSince](./ifmodifiedsince/) | اسم الرأس 'If-Modified-Since'. |
-| static [IfNoneMatch](./ifnonematch/) | اسم الرأس 'If-None-Match'. |
-| static [IfRange](./ifrange/) | اسم الرأس 'If-Range'. |
-| static [IfUnmodifiedSince](./ifunmodifiedsince/) | اسم الرأس 'If-Unmodified-Since'. |
-| static [KeepAlive](./keepalive/) | اسم الرأس 'Keep-Alive'. |
-| static [LastModified](./lastmodified/) | اسم الرأس 'Last-Modified'. |
-| static [Location](./location/) | اسم الرأس 'Location'. |
-| static [MaxForwards](./maxforwards/) | اسم الرأس 'Max-Forwards'. |
-| static [Origin](./origin/) | اسم الرأس 'Origin'. |
-| static [P3P](./p3p/) | اسم الرأس 'P3P'. |
-| static [Pragma](./pragma/) | اسم الرأس 'Pragma'. |
-| static [ProxyAuthenticate](./proxyauthenticate/) | اسم الرأس 'Proxy-Authenticate'. |
-| static [ProxyAuthorization](./proxyauthorization/) | اسم الرأس 'Proxy-Authorization'. |
-| static [ProxyConnection](./proxyconnection/) | اسم الرأس 'Proxy-Connection'. |
-| static [Range](./range/) | اسم الرأس 'Range'. |
-| static [Referer](./referer/) | اسم الرأس 'Referer'. |
-| static [RetryAfter](./retryafter/) | اسم الرأس 'Retry-After'. |
-| static [SecWebSocketAccept](./secwebsocketaccept/) | اسم الرأس 'Sec-WebSocket-Accept'. |
-| static [SecWebSocketExtensions](./secwebsocketextensions/) | اسم الرأس 'Sec-WebSocket-Extensions'. |
-| static [SecWebSocketKey](./secwebsocketkey/) | اسم الرأس 'Sec-WebSocket-Key'. |
-| static [SecWebSocketProtocol](./secwebsocketprotocol/) | اسم الرأس 'Sec-WebSocket-Protocol'. |
-| static [SecWebSocketVersion](./secwebsocketversion/) | اسم الرأس 'Sec-WebSocket-Version'. |
-| static [Server](./server/) | اسم الرأس 'Server'. |
-| static [SetCookie](./setcookie/) | اسم الرأس 'Set-Cookie'. |
-| static [SetCookie2](./setcookie2/) | اسم الرأس 'Set-Cookie2'. |
-| static [TE](./te/) | اسم الرأس 'TE'. |
-| static [Trailer](./trailer/) | اسم الرأس 'Trailer'. |
-| static [TransferEncoding](./transferencoding/) | اسم الرأس 'Transfer-Encoding'. |
-| static [Upgrade](./upgrade/) | اسم الرأس 'Upgrade'. |
-| static [UserAgent](./useragent/) | اسم الرأس 'User-Agent'. |
-| static [Vary](./vary/) | اسم الرأس 'Vary'. |
-| static [Via](./via/) | اسم الرأس 'Via'. |
-| static [Warning](./warning/) | اسم الرأس 'Warning'. |
-| static [WWWAuthenticate](./wwwauthenticate/) | اسم الرأس 'WWW-Authenticate'. |
-| static [XAspNetVersion](./xaspnetversion/) | اسم الرأس 'X-AspNet-Version'. |
-| static [XPoweredBy](./xpoweredby/) | اسم الرأس 'X-Powered-By'. |
+| static [IfMatch](./ifmatch/) | اسم رأس 'If-Match'. |
+| static [IfModifiedSince](./ifmodifiedsince/) | اسم رأس 'If-Modified-Since'. |
+| static [IfNoneMatch](./ifnonematch/) | اسم رأس 'If-None-Match'. |
+| static [IfRange](./ifrange/) | اسم رأس 'If-Range'. |
+| static [IfUnmodifiedSince](./ifunmodifiedsince/) | اسم رأس 'If-Unmodified-Since'. |
+| static [KeepAlive](./keepalive/) | اسم رأس 'Keep-Alive'. |
+| static [LastModified](./lastmodified/) | اسم رأس 'Last-Modified'. |
+| static [Location](./location/) | اسم رأس 'Location'. |
+| static [MaxForwards](./maxforwards/) | اسم رأس 'Max-Forwards'. |
+| static [Origin](./origin/) | اسم رأس 'Origin'. |
+| static [P3P](./p3p/) | اسم رأس 'P3P'. |
+| static [Pragma](./pragma/) | اسم رأس 'Pragma'. |
+| static [ProxyAuthenticate](./proxyauthenticate/) | اسم رأس 'Proxy-Authenticate'. |
+| static [ProxyAuthorization](./proxyauthorization/) | اسم رأس 'Proxy-Authorization'. |
+| static [ProxyConnection](./proxyconnection/) | اسم رأس 'Proxy-Connection'. |
+| static [Range](./range/) | اسم رأس '[Range](../../system/range/)'. |
+| static [Referer](./referer/) | اسم رأس 'Referer'. |
+| static [RetryAfter](./retryafter/) | اسم رأس 'Retry-After'. |
+| static [SecWebSocketAccept](./secwebsocketaccept/) | اسم رأس 'Sec-WebSocket-Accept'. |
+| static [SecWebSocketExtensions](./secwebsocketextensions/) | اسم رأس 'Sec-WebSocket-Extensions'. |
+| static [SecWebSocketKey](./secwebsocketkey/) | اسم رأس 'Sec-WebSocket-Key'. |
+| static [SecWebSocketProtocol](./secwebsocketprotocol/) | اسم رأس 'Sec-WebSocket-Protocol'. |
+| static [SecWebSocketVersion](./secwebsocketversion/) | اسم رأس 'Sec-WebSocket-Version'. |
+| static [Server](./server/) | اسم رأس 'Server'. |
+| static [SetCookie](./setcookie/) | اسم رأس 'Set-Cookie'. |
+| static [SetCookie2](./setcookie2/) | اسم رأس 'Set-Cookie2'. |
+| static [TE](./te/) | اسم رأس 'TE'. |
+| static [Trailer](./trailer/) | اسم رأس 'Trailer'. |
+| static [TransferEncoding](./transferencoding/) | اسم رأس 'Transfer-Encoding'. |
+| static [Upgrade](./upgrade/) | اسم رأس 'Upgrade'. |
+| static [UserAgent](./useragent/) | اسم رأس 'User-Agent'. |
+| static [Vary](./vary/) | اسم رأس 'Vary'. |
+| static [Via](./via/) | اسم رأس 'Via'. |
+| static [Warning](./warning/) | اسم رأس 'Warning'. |
+| static [WWWAuthenticate](./wwwauthenticate/) | اسم رأس 'WWW-Authenticate'. |
+| static [XAspNetVersion](./xaspnetversion/) | اسم رأس 'X-AspNet-Version'. |
+| static [XPoweredBy](./xpoweredby/) | اسم رأس 'X-Powered-By'. |
 ## انظر أيضًا
 
 * Namespace [System::Net](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator= طريقة"
+title: "طريقة System::Decimal::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::operator=. تُعيّن القيمة التي يمثلها الكائن المحدد إلى الكائن الحالي في C++."
+description: "طريقة System::Decimal::operator=. تُعيّن القيمة الممثلة بواسطة الكائن المحدد إلى الكائن الحالي في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system/decimal/operator=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator=/
 ## Decimal::operator= method
 
 
-يعين القيمة التي يمثلها الكائن المحدد إلى الكائن الحالي.
+يقوم بتعيين القيمة الممثلة للكيان المحدد إلى الكيان الحالي.
 
 ```cpp
 Decimal & System::Decimal::operator=(const Decimal &d)
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator=(const Decimal &d)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

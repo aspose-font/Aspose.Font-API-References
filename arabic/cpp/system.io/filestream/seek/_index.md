@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::FileStream::Seek"
-linktitle: "تحريك"
+title: "System::IO::FileStream::Seek طريقة"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileStream::Seek. تضبط موضع الدفق الممثّل بواسطة الكائن الحالي في C++."
+description: "System::IO::FileStream::Seek طريقة. يحدد موضع التدفق المُمَثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/filestream/seek/
@@ -19,12 +19,12 @@ int64_t System::IO::FileStream::Seek(int64_t offset, SeekOrigin origin) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int64_t | إزاحة البايت نسبةً إلى موضع محدد بواسطة **origin**. |
-| origin | SeekOrigin | يحدد الموضع الذي يُحسب منه الإزاحة والاتجاه الذي تُحسب نحوه الإزاحة. |
+| الإزاحة | int64_t | الإزاحة بالبايت نسبةً إلى موضع محدد بواسطة **origin**. |
+| origin | SeekOrigin | يحدد الموضع الذي تُحسب منه الإزاحة والاتجاه الذي تُحسب إليه الإزاحة. |
 
 ### ReturnValue
 
-الموضع الجديد للدفق.
+الموضع الجديد للتدفق.
 
 ## انظر أيضًا
 

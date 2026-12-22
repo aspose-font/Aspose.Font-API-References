@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeBeginConstIterator طريقة"
+title: "System::Array::virtualizeBeginConstIterator method"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::virtualizeBeginConstIterator طريقة. يحصل على تنفيذ مكرر البداية الثابت للحاوية الحالية في C++."
+description: "System::Array::virtualizeBeginConstIterator method. يحصل على تنفيذ بداية المكرر الثابت للحاوية الحالية في C++."
 type: docs
-weight: 4200
+weight: 4300
 url: /ar/cpp/system/array/virtualizebeginconstiterator/
 ---
 ## Array::virtualizeBeginConstIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeBeginC
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::ISupportsNameAddressing"
+title: "Aspose::Font::ISupportsNameAddressing فئة"
 linktitle: "ISupportsNameAddressing"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::ISupportsNameAddressing. تُعرّف الأعضاء التي تخص الترميزات التي تدعم عنونة أسماء الرموز في C++."
+description: "Aspose::Font::ISupportsNameAddressing فئة. يعرّف الأعضاء التي هي محددة للترميزات التي تدعم عنونة أسماء الرموز في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/aspose.font/isupportsnameaddressing/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/isupportsnameaddressing/
 ## ISupportsNameAddressing class
 
 
-يحدد الأعضاء الذين يخصون الترميزات التي تدعم عنونة أسماء الرموز.
+يحدد الأعضاء الخاصة بالترميزات التي تدعم عنونة أسماء الحروف.
 
 ```cpp
 class ISupportsNameAddressing : public virtual System::Object
@@ -20,7 +20,7 @@ class ISupportsNameAddressing : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | يعيد كائن خريطة الاسم إلى الرمز. |
+| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | يرجع كائن خريطة الاسم إلى الرمز. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

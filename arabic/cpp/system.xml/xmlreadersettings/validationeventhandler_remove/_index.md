@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::ValidationEventHandler_remove"
+title: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove طريقة"
 linktitle: "ValidationEventHandler_remove"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::ValidationEventHandler_remove. يزيل معالج حدث يحدث عندما يواجه القارئ أخطاء التحقق في C++."
+description: "System::Xml::XmlReaderSettings::ValidationEventHandler_remove طريقة. يزيل معالج حدث يحدث عندما يواجه القارئ أخطاء التحقق في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.xml/xmlreadersettings/validationeventhandler_remove/
@@ -19,7 +19,7 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_r
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | الوسائط... | طريقة مرتبطة أو ثابتة أو مثيل ValidationEventHandler. |
+| القيمة | المعلمات... | طريقة مرتبطة أو ثابتة أو كائن ValidationEventHandler. |
 
 ## انظر أيضًا
 

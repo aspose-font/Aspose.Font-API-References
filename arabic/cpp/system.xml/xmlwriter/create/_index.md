@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriter::Create method. ينشئ مثيلًا جديدًا من XmlWriter باستخدام الدفق المحدد في C++."
+description: "System::Xml::XmlWriter::Create method. ينشئ كائن XmlWriter جديد باستخدام الدفق المحدد في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml/xmlwriter/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwriter/create/
 ## XmlWriter::Create(const SharedPtr\<IO::Stream\>\&) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الدفق المحدد.
+ينشئ كائنًا جديدًا من [XmlWriter](../) باستخدام الدفق المحدد.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::Stream> &output)
@@ -36,7 +36,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 ## XmlWriter::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الدفق وكائن [XmlWriterSettings](../../xmlwritersettings/).
+ينشئ كائنًا جديدًا من [XmlWriter](../) باستخدام الدفق و كائن [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::Stream> &output, SharedPtr<XmlWriterSettings> settings)
@@ -46,7 +46,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::Stream\>\& | الدفق الذي تريد الكتابة إليه. يقوم [XmlWriter](../) بكتابة صيغة نص XML 1.0 ويضيفها إلى الدفق المحدد. |
-| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين مثيل [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
+| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين كائن [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 ## XmlWriter::Create(const SharedPtr\<IO::TextWriter\>\&) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الـ TextWriter المحدد.
+ينشئ كائنًا جديدًا من [XmlWriter](../) باستخدام الـ TextWriter المحدد.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::TextWriter> &output)
@@ -90,7 +90,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 ## XmlWriter::Create(const SharedPtr\<IO::TextWriter\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الـ TextWriter وكائنات [XmlWriterSettings](../../xmlwritersettings/).
+ينشئ كائنًا جديدًا من [XmlWriter](../) باستخدام الـ TextWriter و كائنات [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::TextWriter> &output, SharedPtr<XmlWriterSettings> settings)
@@ -100,7 +100,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | output | const SharedPtr\<IO::TextWriter\>\& | الـ TextWriter الذي تريد الكتابة إليه. يقوم [XmlWriter](../) بكتابة صيغة نص XML 1.0 ويضيفها إلى الـ TextWriter المحدد. |
-| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين مثيل [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
+| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين كائن [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
 
 ### ReturnValue
 
@@ -118,7 +118,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 ## XmlWriter::Create(const SharedPtr\<Text::StringBuilder\>\&) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الـ [Text::StringBuilder](../../../system.text/stringbuilder/) المحدد.
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام [Text::StringBuilder](../../../system.text/stringbuilder/) المحدد.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text::StringBuilder> &output)
@@ -127,7 +127,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | الـ [Text::StringBuilder](../../../system.text/stringbuilder/) الذي ستكتب إليه. المحتوى الذي يكتبه [XmlWriter](../) يُضاف إلى الـ [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| output | const SharedPtr\<Text::StringBuilder\>\& | الـ [Text::StringBuilder](../../../system.text/stringbuilder/) الذي ستكتب إليه. يتم إلحاق المحتوى المكتوب بواسطة [XmlWriter](../) إلى الـ [Text::StringBuilder](../../../system.text/stringbuilder/). |
 
 ### ReturnValue
 
@@ -144,7 +144,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 ## XmlWriter::Create(const SharedPtr\<Text::StringBuilder\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام الـ [Text::StringBuilder](../../../system.text/stringbuilder/) وكائنات [XmlWriterSettings](../../xmlwritersettings/).
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام كائني [Text::StringBuilder](../../../system.text/stringbuilder/) و [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text::StringBuilder> &output, SharedPtr<XmlWriterSettings> settings)
@@ -153,8 +153,8 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| output | const SharedPtr\<Text::StringBuilder\>\& | الـ [Text::StringBuilder](../../../system.text/stringbuilder/) الذي ستكتب إليه. المحتوى الذي يكتبه [XmlWriter](../) يُضاف إلى الـ [Text::StringBuilder](../../../system.text/stringbuilder/). |
-| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين مثيل [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
+| output | const SharedPtr\<Text::StringBuilder\>\& | الـ [Text::StringBuilder](../../../system.text/stringbuilder/) الذي ستكتب إليه. يتم إلحاق المحتوى المكتوب بواسطة [XmlWriter](../) إلى الـ [Text::StringBuilder](../../../system.text/stringbuilder/). |
+| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين كائن [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
 
 ### ReturnValue
 
@@ -172,7 +172,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 ## XmlWriter::Create(const SharedPtr\<XmlWriter\>\&) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام كائن [XmlWriter](../) المحدد.
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام كائن [XmlWriter](../) المحدد.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWriter> &output)
@@ -185,7 +185,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 ### ReturnValue
 
-كائن [XmlWriter](../) ملفوف حول كائن [XmlWriter](../) المحدد.
+كائن [XmlWriter](../) يلتف حول كائن [XmlWriter](../) المحدد.
 
 ## انظر أيضًا
 
@@ -197,7 +197,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 ## XmlWriter::Create(const SharedPtr\<XmlWriter\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام كائنات [XmlWriter](../) و[XmlWriterSettings](../../xmlwritersettings/) المحددة.
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام كائني [XmlWriter](../) و [XmlWriterSettings](../../xmlwritersettings/) المحددين.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWriter> &output, SharedPtr<XmlWriterSettings> settings)
@@ -207,11 +207,11 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | output | const SharedPtr\<XmlWriter\>\& | كائن [XmlWriter](../) الذي تريد استخدامه ككاتب أساسي. |
-| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين مثيل [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
+| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين كائن [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
 
 ### ReturnValue
 
-كائن [XmlWriter](../) ملفوف حول كائن [XmlWriter](../) المحدد.
+كائن [XmlWriter](../) يلتف حول كائن [XmlWriter](../) المحدد.
 
 ## انظر أيضًا
 
@@ -224,7 +224,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 ## XmlWriter::Create(const String\&) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام اسم الملف المحدد.
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام اسم الملف المحدد.
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputFileName)
@@ -250,7 +250,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 ## XmlWriter::Create(const String\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-ينشئ مثيلًا جديدًا من [XmlWriter](../) باستخدام اسم الملف و كائن [XmlWriterSettings](../../xmlwritersettings/).
+ينشئ مثيلاً جديدًا من [XmlWriter](../) باستخدام اسم الملف وكائن [XmlWriterSettings](../../xmlwritersettings/).
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputFileName, SharedPtr<XmlWriterSettings> settings)
@@ -260,7 +260,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | outputFileName | const String\& | الملف الذي تريد الكتابة إليه. يقوم [XmlWriter](../) بإنشاء ملف في المسار المحدد ويكتب فيه بصيغة نص XML 1.0. يجب أن يكون **outputFileName** مسار نظام ملفات. |
-| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين مثيل [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
+| settings | SharedPtr\<XmlWriterSettings\> | كائن [XmlWriterSettings](../../xmlwritersettings/) المستخدم لتكوين كائن [XmlWriter](../) الجديد. إذا كان هذا **nullptr**، يتم استخدام [XmlWriterSettings](../../xmlwritersettings/) بإعدادات افتراضية. إذا كان يتم استخدام [XmlWriter](../) مع طريقة XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>)، يجب عليك استخدام قيمة XslCompiledTransform::get_OutputSettings للحصول على كائن [XmlWriterSettings](../../xmlwritersettings/) بالإعدادات الصحيحة. هذا يضمن أن كائن [XmlWriter](../) المُنشأ يحتوي على إعدادات الإخراج الصحيحة. |
 
 ### ReturnValue
 

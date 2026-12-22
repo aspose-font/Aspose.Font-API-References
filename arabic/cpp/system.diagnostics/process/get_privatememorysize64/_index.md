@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_PrivateMemorySize64 طريقة"
+title: "طريقة System::Diagnostics::Process::get_PrivateMemorySize64"
 linktitle: "get_PrivateMemorySize64"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::Process::get_PrivateMemorySize64. يسترجع حجم الذاكرة الخاصة بالعملية في C++."
+description: "طريقة System::Diagnostics::Process::get_PrivateMemorySize64. يحصل على حجم الذاكرة الخاصة بالعملية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.diagnostics/process/get_privatememorysize64/

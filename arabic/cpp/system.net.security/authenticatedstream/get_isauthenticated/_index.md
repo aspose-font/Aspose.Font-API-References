@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Security::AuthenticatedStream::get_IsAuthenticated"
+title: "System::Net::Security::AuthenticatedStream::get_IsAuthenticated طريقة"
 linktitle: "get_IsAuthenticated"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::AuthenticatedStream::get_IsAuthenticated. تُرجع قيمة تُشير إلى ما إذا تم تمرير المصادقة بنجاح في C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsAuthenticated طريقة. يعيد قيمة تشير إلى ما إذا تم تمرير المصادقة بنجاح في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.security/authenticatedstream/get_isauthenticated/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/authenticatedstream/get_isauthenticated/
 ## AuthenticatedStream::get_IsAuthenticated method
 
 
-يعيد قيمة تشير إلى ما إذا تم تمرير المصادقة بنجاح.
+يرجع قيمة تشير إلى ما إذا تم تمرير المصادقة بنجاح.
 
 ```cpp
 virtual bool System::Net::Security::AuthenticatedStream::get_IsAuthenticated() const =0
@@ -19,7 +19,7 @@ virtual bool System::Net::Security::AuthenticatedStream::get_IsAuthenticated() c
 
 ### ReturnValue
 
-قيمة تُشير إلى ما إذا تم تمرير المصادقة بنجاح.
+قيمة تشير إلى ما إذا تم تمرير المصادقة بنجاح.
 
 ## انظر أيضًا
 

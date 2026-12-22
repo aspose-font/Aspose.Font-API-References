@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_ProhibitDtd"
+title: "System::Xml::XmlReaderSettings::get_ProhibitDtd طريقة"
 linktitle: "get_ProhibitDtd"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_ProhibitDtd. إرجاع قيمة تشير إلى ما إذا كان يجب حظر معالجة تعريف نوع المستند (DTD) في C++."
+description: "System::Xml::XmlReaderSettings::get_ProhibitDtd طريقة. تُرجع قيمة تُشير إلى ما إذا كان يجب حظر معالجة تعريف نوع المستند (DTD) في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml/xmlreadersettings/get_prohibitdtd/
@@ -22,7 +22,7 @@ bool System::Xml::XmlReaderSettings::get_ProhibitDtd()
 **true** to prohibit DTD processing; otherwise **false**. The default is **true**.
 
 ## Deprecated
-هذه الطريقة قديمة. استخدم XmlTextReader::get_DtdProcessing بدلاً من ذلك.
+هذه الطريقة مهجورة. استخدم XmlTextReader::get_DtdProcessing بدلاً من ذلك.
 
 ## انظر أيضًا
 

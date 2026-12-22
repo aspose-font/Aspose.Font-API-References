@@ -2,7 +2,7 @@
 title: "منشئ System::Collections::IListImplValueType::IListImplValueType"
 linktitle: "IListImplValueType"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::IListImplValueType::IListImplValueType. ينشئ نسخة كائن جديدة في C++."
+description: "منشئ System::Collections::IListImplValueType::IListImplValueType. ينشئ نسخة جديدة من الكائن في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections/ilistimplvaluetype/ilistimplvaluetype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::Enumerator::Enumerator منشئ"
-linktitle: "المُعدِّد"
+title: "منشئ System::Collections::Generic::Queue::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::Enumerator::Enumerator منشئ. ينشئ المُعدِّد الذي يشير إلى طابور محدد في C++."
+description: "منشئ System::Collections::Generic::Queue::Enumerator::Enumerator. ينشئ عدادًا يشير إلى طابور محدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/queue/enumerator/enumerator/

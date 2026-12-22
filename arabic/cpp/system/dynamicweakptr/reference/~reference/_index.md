@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::~Reference method"
+title: "طريقة System::DynamicWeakPtr::Reference::~Reference"
 linktitle: "~Reference"
 second_title: "Aspose.Font لـ C++"
-description: "System::DynamicWeakPtr::Reference::~Reference method. يدمر المرجع. يضمن استدعاء Apply() على المؤشر الذكي المشار إليه في C++."
+description: "طريقة System::DynamicWeakPtr::Reference::~Reference. يدمر الإشارة. يضمن استدعاء Apply() على المؤشر الذكي المُشار إليه في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/dynamicweakptr/reference/~reference/

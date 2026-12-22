@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IKVCollection::GetEnumerator"
+title: "System::Collections::Generic::IKVCollection::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::GetEnumerator. معلومات RTTI في C++."
+description: "System::Collections::Generic::IKVCollection::GetEnumerator طريقة. معلومات RTTI في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/ikvcollection/getenumerator/
@@ -19,11 +19,11 @@ virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IKVCollection<T>
 
 ### ReturnValue
 
-كائن المُعدِّد الذي تم إنشاؤه حديثًا.
+كائن المُعدِّد المُنشأ حديثًا.
 ## ملاحظات
 
 
-يحصل على المُعدِّد للحاوية.
+يحصل على المُعدد للحاوية.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::get_Count"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::get_Count. تُرجع عدد أزواج البادئة والمساحة الاسمية في المجموعة في C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::get_Count طريقة. تُرجع عدد أزواج البادئة والمساحة الاسمية في المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/get_count/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/get_count/
 ## XmlSerializerNamespaces::get_Count method
 
 
-يعيد عدد أزواج البادئة ومساحات الأسماء في المجموعة.
+يعيد عدد أزواج البادئة ومساحات الاسم في المجموعة.
 
 ```cpp
 int32_t System::Xml::Serialization::XmlSerializerNamespaces::get_Count()

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readstring/
 ## XmlReader::ReadString method
 
 
-عند تجاوزها في فئة مشتقة، تقرأ محتويات عنصر أو عقدة نصية كسلسلة. ومع ذلك، يُنصح باستخدام طريقة [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) بدلاً من ذلك، لأنها توفر طريقة أكثر بساطة للتعامل مع هذه العملية.
+عند تجاوزها في فئة مشتقة، تقرأ محتويات عنصر أو عقدة نصية كسلسلة. ومع ذلك، يُنصح باستخدام طريقة [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) بدلاً من ذلك، لأنها توفر طريقة أكثر مباشرة للتعامل مع هذه العملية.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadString()

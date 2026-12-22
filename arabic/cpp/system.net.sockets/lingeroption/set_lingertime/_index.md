@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::set_LingerTime طريقة"
+title: "System::Net::Sockets::LingerOption::set_LingerTime method"
 linktitle: "set_LingerTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::LingerOption::set_LingerTime طريقة. يحدد مهلة تأخير بالثواني في C++."
+description: "System::Net::Sockets::LingerOption::set_LingerTime method. يحدد مهلة تأخير بالثواني في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.sockets/lingeroption/set_lingertime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/lingeroption/set_lingertime/
 ## LingerOption::set_LingerTime method
 
 
-يضبط مهلة تأخير بالثواني.
+يضبط مهلة التأخير بالثواني.
 
 ```cpp
 void System::Net::Sockets::LingerOption::set_LingerTime(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::LingerOption::set_LingerTime(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | قيمة يجب تعيينها. |
+| القيمة | int32_t | قيمة يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::FromHex"
+title: "System::Uri::FromHex طريقة"
 linktitle: "FromHex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::FromHex. يحصل على القيمة العشرية للرقم السداسي العشري في C++."
+description: "System::Uri::FromHex طريقة. يحصل على القيمة العشرية للرقم السداسي العشري في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system/uri/fromhex/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/fromhex/
 ## Uri::FromHex method
 
 
-يحصل على القيمة العشرية لرقم سداسي عشري.
+يحصل على القيمة العشرية للرقم السداسي العشري.
 
 ```cpp
 static int32_t System::Uri::FromHex(char16_t digit)
@@ -19,7 +19,7 @@ static int32_t System::Uri::FromHex(char16_t digit)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرقم | char16_t | الرقم السداسي العشري للتحويل |
+| رقم | char16_t | الرقم السداسي العشري للتحويل |
 
 ### ReturnValue
 

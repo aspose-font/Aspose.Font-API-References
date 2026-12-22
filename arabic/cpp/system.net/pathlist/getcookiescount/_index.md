@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::PathList::GetCookiesCount"
+title: "System::Net::PathList::GetCookiesCount طريقة"
 linktitle: "GetCookiesCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::PathList::GetCookiesCount. تُرجع عدد ملفات تعريف الارتباط لجميع عناصر المجموعة في C++."
+description: "System::Net::PathList::GetCookiesCount طريقة. تُرجع عدد ملفات تعريف الارتباط لجميع عناصر المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/pathlist/getcookiescount/

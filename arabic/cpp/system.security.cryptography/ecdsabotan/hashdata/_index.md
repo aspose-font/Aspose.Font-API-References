@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::HashData طريقة"
+title: "طريقة System::Security::Cryptography::ECDsaBotan::HashData"
 linktitle: "HashData"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::ECDsaBotan::HashData طريقة. يحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::HashData. تحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/ecdsabotan/hashdata/
@@ -20,13 +20,13 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Data](../../../system.data/) للتجزئة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لتجزئتها. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لتجزئتها. |
 | hash_algorithm | HashAlgorithmName | خوارزمية التجزئة. |
 
 ### ReturnValue
 
-بيانات مجزأة.
+البيانات المجزأة.
 
 ## انظر أيضًا
 
@@ -37,7 +37,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 ## ECDsaBotan::HashData(StreamPtr, HashAlgorithmName) method
 
 
-يحسب قيمة التجزئة لتدفق البيانات الثنائي المحدد باستخدام خوارزمية التجزئة المحددة.
+يحسب قيمة التجزئة لتدفق البيانات الثنائية المحدد باستخدام خوارزمية التجزئة المحددة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(StreamPtr stream, HashAlgorithmName hash_algorithm) override
@@ -46,12 +46,12 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(StreamPtr stre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | StreamPtr | تيار ثنائي للهاش. |
+| دفق | StreamPtr | تدفق ثنائي للبيانات المجزأة. |
 | hash_algorithm | HashAlgorithmName | خوارزمية التجزئة. |
 
 ### ReturnValue
 
-بيانات مجزأة.
+البيانات المجزأة.
 
 ## انظر أيضًا
 

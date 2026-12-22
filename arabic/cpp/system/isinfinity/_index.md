@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::IsInfinity"
-linktitle: "IsInfinity"
+linktitle: "هل لا نهائي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IsInfinity. تحدد ما إذا كانت القيمة المحددة تمثل ما لا نهائي في C++."
+description: "طريقة System::IsInfinity. تحدد ما إذا كانت القيمة المحددة تمثل اللانهاية في C++."
 type: docs
-weight: 22700
+weight: 24400
 url: /ar/cpp/system/isinfinity/
 ---
 ## System::IsInfinity method
 
 
-تحدد ما إذا كانت القيمة المحددة تمثل ما لا نهائي.
+تحدد ما إذا كانت القيمة المحددة تمثل اللانهاية.
 
 ```cpp
 template<typename T> bool System::IsInfinity(const T &value)
@@ -23,11 +23,11 @@ template<typename T> bool System::IsInfinity(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة المراد فحصها |
+| القيمة | const T\& | القيمة للتحقق منها |
 
 ### ReturnValue
 
-صحيح إذا كان **value** يمثل ما لا نهائي، وإلا - خطأ
+صحيح إذا كان **value** يمثل اللانهاية، وإلا - خطأ
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLowSurrogate طريقة"
+title: "System::Char::IsLowSurrogate method"
 linktitle: "IsLowSurrogate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::IsLowSurrogate طريقة. يحدد ما إذا كان الحرف المحدد هو مستبدل منخفض في C++."
+description: "System::Char::IsLowSurrogate method. يحدد ما إذا كان الحرف المحدد low surrogate في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system/char/islowsurrogate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/islowsurrogate/
 ## Char::IsLowSurrogate(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد بديلًا منخفضًا.
+يحدد ما إذا كان الحرف المحدد مستبدلًا منخفضًا.
 
 ```cpp
 static bool System::Char::IsLowSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsLowSurrogate(char_t c)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف المحدد مستبدلًا منخفضًا، وإلا - خطأ
+صحيح إذا كان الحرف المحدد low surrogate، وإلا - خطأ
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ static bool System::Char::IsLowSurrogate(char_t c)
 ## Char::IsLowSurrogate(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد بديلًا منخفضًا.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد مستبدلًا منخفضًا.
 
 ```cpp
 static bool System::Char::IsLowSurrogate(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsLowSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف عند الفهرس المحدد مستبدلًا منخفضًا، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد low surrogate، وإلا - خطأ
 
 ## انظر أيضًا
 

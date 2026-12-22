@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode طريقة. تنفيذ GetHashCode في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode. تنفيذ GetHashCode في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.glyphs/glyphuint32id/gethashcode/
@@ -19,7 +19,7 @@ int32_t Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode() const override
 
 ### ReturnValue
 
-رمز التجزئة للكائن
+قيمة التجزئة للكائن
 
 ## انظر أيضًا
 

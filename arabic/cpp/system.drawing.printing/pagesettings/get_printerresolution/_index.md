@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PageSettings::get_PrinterResolution"
+title: "System::Drawing::Printing::PageSettings::get_PrinterResolution طريقة"
 linktitle: "get_PrinterResolution"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PageSettings::get_PrinterResolution. غير مُنفَّذة في C++."
+description: "System::Drawing::Printing::PageSettings::get_PrinterResolution طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.printing/pagesettings/get_printerresolution/

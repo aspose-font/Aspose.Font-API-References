@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadContentAsDateTimeOffset"
 linktitle: "ReadContentAsDateTimeOffset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadContentAsDateTimeOffset. تقرأ محتوى النص في الموضع الحالي ككائن DateTimeOffset في C++."
+description: "طريقة System::Xml::XmlReader::ReadContentAsDateTimeOffset. تقرأ المحتوى النصي في الموضع الحالي ككائن DateTimeOffset في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.xml/xmlreader/readcontentasdatetimeoffset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readcontentasdatetimeoffset/
 ## XmlReader::ReadContentAsDateTimeOffset method
 
 
-تقرأ محتوى النص في الموضع الحالي ككائن [DateTimeOffset](../../../system/datetimeoffset/).
+تقرأ المحتوى النصي في الموضع الحالي ككائن [DateTimeOffset](../../../system/datetimeoffset/).
 
 ```cpp
 virtual DateTimeOffset System::Xml::XmlReader::ReadContentAsDateTimeOffset()
@@ -19,7 +19,7 @@ virtual DateTimeOffset System::Xml::XmlReader::ReadContentAsDateTimeOffset()
 
 ### ReturnValue
 
-محتوى النص ككائن [DateTimeOffset](../../../system/datetimeoffset/).
+المحتوى النصي ككائن [DateTimeOffset](../../../system/datetimeoffset/).
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetKey طريقة"
+title: "System::Net::WebHeaderCollection::GetKey method"
 linktitle: "GetKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::GetKey طريقة. تُرجع مفتاحًا في الفهرس المحدد في C++."
+description: "طريقة System::Net::WebHeaderCollection::GetKey. تُرجع مفتاحًا في الفهرس المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/webheadercollection/getkey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webheadercollection/getkey/
 ## WebHeaderCollection::GetKey method
 
 
-يعيد المفتاح في الفهرس المحدد.
+يعيد مفتاحًا عند الفهرس المحدد.
 
 ```cpp
 String System::Net::WebHeaderCollection::GetKey(int index)
@@ -19,7 +19,7 @@ String System::Net::WebHeaderCollection::GetKey(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس. |
+| المؤشر | int | الفهرس. |
 
 ### ReturnValue
 

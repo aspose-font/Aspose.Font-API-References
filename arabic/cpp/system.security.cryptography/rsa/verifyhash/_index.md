@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::RSA::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::VerifyHash. تتحقق من أن توقيع التجزئة المحددة صالح في C++."
+description: "طريقة System::Security::Cryptography::RSA::VerifyHash. تتحقق من صحة توقيع التجزئة المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography/rsa/verifyhash/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/verifyhash/
 ## RSA::VerifyHash method
 
 
-يتحقق من صحة توقيع التجزئة المحددة.
+يتحقق من أن توقيع التجزئة المحددة صالح.
 
 ```cpp
 virtual bool System::Security::Cryptography::RSA::VerifyHash(ByteArrayPtr hash, ByteArrayPtr signature, const HashAlgorithmName &hash_algorithm, SharedPtr<RSASignaturePadding> padding)
@@ -19,10 +19,10 @@ virtual bool System::Security::Cryptography::RSA::VerifyHash(ByteArrayPtr hash, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | قيمة التجزئة للبيانات الموقّعة. |
+| تجزئة | ByteArrayPtr | قيمة التجزئة للبيانات الموقعة. |
 | التوقيع | ByteArrayPtr | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. |
-| حشو | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
+| حشو | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع true إذا كانت التوقيع صالحة، وإلا - false. |
 
 ## انظر أيضًا
 

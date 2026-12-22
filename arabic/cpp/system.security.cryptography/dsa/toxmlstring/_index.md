@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSA::ToXmlString"
+title: "System::Security::Cryptography::DSA::ToXmlString طريقة"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::ToXmlString. تصدر جميع المعلمات بتنسيق XML في C++."
+description: "System::Security::Cryptography::DSA::ToXmlString طريقة. تصدر جميع المعلمات بتنسيق XML في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/dsa/toxmlstring/
@@ -23,7 +23,7 @@ virtual String System::Security::Cryptography::DSA::ToXmlString(bool include_pri
 
 ### ReturnValue
 
-معلمات مُشفّرة بصيغة XML.
+معلمات مشفرة بصيغة XML.
 
 ## انظر أيضًا
 

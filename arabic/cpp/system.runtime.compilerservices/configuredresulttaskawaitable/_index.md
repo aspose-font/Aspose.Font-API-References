@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable"
+title: "System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable فئة"
 linktitle: "ConfiguredResultTaskAwaitable"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام فئة System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable في C++."
+description: "كيفية استخدام الفئة System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable في C++."
 type: docs
-weight: 100
+weight: 200
 url: /ar/cpp/system.runtime.compilerservices/configuredresulttaskawaitable/
 ---
 ## ConfiguredResultTaskAwaitable class

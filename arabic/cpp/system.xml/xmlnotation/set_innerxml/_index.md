@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNotation::set_InnerXml"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNotation::set_InnerXml. تُحدد العلامة التي تمثل أبناء هذه العقدة في C++."
+description: "طريقة System::Xml::XmlNotation::set_InnerXml. تضبط العلامات التي تمثل أبناء هذه العقدة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlnotation/set_innerxml/
@@ -19,7 +19,7 @@ void System::Xml::XmlNotation::set_InnerXml(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

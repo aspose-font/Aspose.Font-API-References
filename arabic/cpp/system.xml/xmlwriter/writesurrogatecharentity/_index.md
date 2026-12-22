@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteSurrogateCharEntity method"
+title: "طريقة System::Xml::XmlWriter::WriteSurrogateCharEntity"
 linktitle: "WriteSurrogateCharEntity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriter::WriteSurrogateCharEntity method. عند تجاوزها في فئة مشتقة، تُنشئ وتكتب كيان الحرف البديل للزوج البديل في C++."
+description: "طريقة System::Xml::XmlWriter::WriteSurrogateCharEntity. عند تجاوزها في فئة مشتقة، تُنشئ وتكتب كيان الحرف البديل للزوج البديل في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.xml/xmlwriter/writesurrogatecharentity/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteSurrogateCharEntity(char16_t lowChar, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| lowChar | char16_t | البديل الأدنى. يجب أن تكون قيمة بين 0xDC00 و0xDFFF. |
-| highChar | char16_t | البديل الأعلى. يجب أن تكون قيمة بين 0xD800 و0xDBFF. |
+| lowChar | char16_t | البديل المنخفض. يجب أن تكون قيمة بين 0xDC00 و0xDFFF. |
+| highChar | char16_t | البديل العالي. يجب أن تكون قيمة بين 0xD800 و0xDBFF. |
 
 ## انظر أيضًا
 

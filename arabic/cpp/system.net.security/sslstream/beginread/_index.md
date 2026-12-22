@@ -19,11 +19,11 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginRead(Syst
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايتات لقراءة البيانات منها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| count | int32_t | عدد البايتات التي سيتم قراءتها. |
-| asyncCallback | AsyncCallback | دالة رد نداء تُستدعى عند إكمال العملية. |
-| asyncState | System::SharedPtr\<Object\> | بيانات مقدمة من المستخدم تُستخدم لتحديد كل عملية قراءة غير متزامنة بشكل فريد. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايتات لقراءة البيانات منها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| عدد | int32_t | عدد البايتات التي سيتم قراءتها. |
+| asyncCallback | AsyncCallback | دالة رد نداء تُستدعى عند اكتمال العملية. |
+| asyncState | System::SharedPtr\<Object\> | البيانات التي يوفرها المستخدم وتُستخدم لتحديد كل عملية قراءة غير متزامنة بشكل فريد. |
 
 ### ReturnValue
 
@@ -35,7 +35,6 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginRead(Syst
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

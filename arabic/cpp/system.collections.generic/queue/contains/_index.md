@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::Contains طريقة"
+title: "طريقة System::Collections::Generic::Queue::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::Contains طريقة. يتحقق مما إذا كان الطابور يحتوي على عنصر محدد باستخدام العامل == لمقارنة العناصر في C++."
+description: "طريقة System::Collections::Generic::Queue::Contains. تتحقق مما إذا كانت الطابور تحتوي على عنصر محدد باستخدام العامل == لمقارنة العناصر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/queue/contains/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) con
 
 ### ReturnValue
 
-صحيح إذا كان العنصر موجودًا، وإلا خطأ.
+صحيح إذا كان العنصر موجودًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

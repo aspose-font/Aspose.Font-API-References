@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::get_CanSeek طريقة"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::get_CanSeek طريقة. تحدد ما إذا كان الدفق يدعم السعي في C++."
+description: "طريقة System::IO::MemoryStream::get_CanSeek. تحدد ما إذا كان التدفق يدعم البحث في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/memorystream/get_canseek/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/memorystream/get_canseek/
 ## MemoryStream::get_CanSeek method
 
 
-يحدد ما إذا كان التدفق يدعم البحث.
+يحدد ما إذا كان التدفق يدعم التحريك.
 
 ```cpp
 bool System::IO::MemoryStream::get_CanSeek() const override
@@ -19,7 +19,7 @@ bool System::IO::MemoryStream::get_CanSeek() const override
 
 ### ReturnValue
 
-صحيح إذا كان التدفق يدعم البحث؛ وإلا - خطأ
+صحيح إذا كان التدفق يدعم السعي؛ وإلا - خطأ
 
 ## انظر أيضًا
 

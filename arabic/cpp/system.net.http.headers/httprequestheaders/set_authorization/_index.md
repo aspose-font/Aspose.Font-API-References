@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization طريقة"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Authorization"
 linktitle: "set_Authorization"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization طريقة. تعيين قيمة رأس ''Authorization'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Authorization. تعيّن قيمة رأس ''Authorization'' في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_authorization/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Authorization(System::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<AuthenticationHeaderValue\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<AuthenticationHeaderValue\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

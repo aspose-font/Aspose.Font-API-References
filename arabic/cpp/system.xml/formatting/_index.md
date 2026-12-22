@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Formatting enum"
-linktitle: "التنسيق"
+linktitle: "Formatting"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::Formatting enum. يحدد خيارات التنسيق لـ XmlTextWriter في C++."
 type: docs
@@ -20,7 +20,7 @@ enum class Formatting
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا يتم تطبيق أي تنسيق خاص. هذا هو الإعداد الافتراضي. |
+| بدون | 0 | لا يتم تطبيق أي تنسيق خاص. هذا هو الإعداد الافتراضي. |
 | Indented | 1 | يتسبب في إزاحة العناصر الفرعية وفقًا لإعدادات [XmlTextWriter::set_Indentation](../xmltextwriter/set_indentation/) و [XmlTextWriter::set_IndentChar](../xmltextwriter/set_indentchar/). |
 
 ## انظر أيضًا

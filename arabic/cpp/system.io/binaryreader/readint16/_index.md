@@ -2,7 +2,7 @@
 title: "طريقة System::IO::BinaryReader::ReadInt16"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BinaryReader::ReadInt16. يقرأ 2 بايت من الدفق الإدخالي ويعيدها كقيمة عدد صحيح 16‑بت في C++."
+description: "طريقة System::IO::BinaryReader::ReadInt16. تقرأ 2 بايت من تدفق الإدخال وتعيدها كقيمة عدد صحيح 16‑بت في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.io/binaryreader/readint16/
@@ -19,7 +19,7 @@ virtual int16_t System::IO::BinaryReader::ReadInt16()
 
 ### ReturnValue
 
-قيمة عدد صحيح 16‑بت مقروءة
+قيمة عدد صحيح 16‑بت تم قراءتها
 
 ## انظر أيضًا
 

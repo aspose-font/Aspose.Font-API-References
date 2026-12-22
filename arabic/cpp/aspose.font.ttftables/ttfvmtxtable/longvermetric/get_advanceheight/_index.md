@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight"
+title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight طريقة"
 linktitle: "get_AdvanceHeight"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight. يسترجع قيمة ارتفاع التقدم في C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight طريقة. يسترجع قيمة ارتفاع التقدم في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_advanceheight/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_advanceheight/
 ## LongVerMetric::get_AdvanceHeight method
 
 
-يسترجع قيمة ارتفاع التقدم.
+يحصل على قيمة ارتفاع التقدم.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight() const

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Imaging::Encoder::Encoder"
+title: "System::Drawing::Imaging::Encoder::Encoder constructor"
 linktitle: "Encoder"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Imaging::Encoder::Encoder. ينشئ نسخة جديدة من فئة Encoder في C++."
+description: "System::Drawing::Imaging::Encoder::Encoder constructor. يُنشئ مثلاً جديداً من فئة Encoder في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/encoder/encoder/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoder/encoder/
 ## Encoder::Encoder constructor
 
 
-ينشئ نسخة جديدة من فئة [Encoder](../).
+يُنشئ مثلاً جديداً من فئة [Encoder](../).
 
 ```cpp
 System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
@@ -19,7 +19,7 @@ System::Drawing::Imaging::Encoder::Encoder(const Guid &guid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف GUID | const Guid\& | GUID يحدد مجموعة من معلمات مشفر الصورة التي يجب أن يمثلها الكائن الجاري إنشاؤه. |
+| guid | const Guid\& | GUID يحدد مجموعة من معلمات مشفر الصورة التي يجب أن يمثلها الكائن الجاري إنشاؤه. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::ValueTuple::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetHashCode في فئة System::ValueTuple في C++."
+description: "كيفية استخدام طريقة GetHashCode لفئة System::ValueTuple في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/valuetuple/gethashcode/

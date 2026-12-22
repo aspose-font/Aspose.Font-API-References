@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_FontFamily طريقة"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Font::get_FontFamily طريقة. تُرجع عائلة الخط للخط الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Font::get_FontFamily طريقة. تُرجِع عائلة الخط للخط الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/font/get_fontfamily/

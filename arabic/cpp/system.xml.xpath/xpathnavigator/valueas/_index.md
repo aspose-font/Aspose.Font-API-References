@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::ValueAs طريقة"
 linktitle: "ValueAs"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::ValueAs طريقة. تُرجع قيمة العقدة الحالية كـ Type المحدد، باستخدام كائن IXmlNamespaceResolver المحدد لحل بادئات المجال في C++."
+description: "System::Xml::XPath::XPathNavigator::ValueAs طريقة. تُرجِع قيمة العقدة الحالية كـ Type المحدد، باستخدام كائن IXmlNamespaceResolver المحدد لحل بادئات المساحات الاسمية في C++."
 type: docs
 weight: 8100
 url: /ar/cpp/system.xml.xpath/xpathnavigator/valueas/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/valueas/
 ## XPathNavigator::ValueAs method
 
 
-تُرجع قيمة العقدة الحالية كـ Type المحدد، باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات المجال.
+تُرجِع قيمة العقدة الحالية كـ Type المحدد، باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات المساحات الاسمية.
 
 ```cpp
 SharedPtr<Object> System::Xml::XPath::XPathNavigator::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver) override
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::XPath::XPathNavigator::ValueAs(const TypeInfo &re
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | النوع لإرجاع قيمة العقدة الحالية كـ. |
+| returnType | const TypeInfo\& | الـ Type لإرجاع قيمة العقدة الحالية كـ. |
 | nsResolver | SharedPtr\<IXmlNamespaceResolver\> | كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المستخدم لحل بادئات النطاق. |
 
 ### ReturnValue
@@ -29,7 +29,6 @@ SharedPtr<Object> System::Xml::XPath::XPathNavigator::ValueAs(const TypeInfo &re
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

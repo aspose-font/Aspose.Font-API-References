@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::KoreanCalendar::GetMonth"
+title: "System::Globalization::KoreanCalendar::GetMonth طريقة"
 linktitle: "GetMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::KoreanCalendar::GetMonth. يحصل على الشهر للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::KoreanCalendar::GetMonth طريقة. يحصل على الشهر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/koreancalendar/getmonth/
@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetMonth(DateTime time) const overrid
 
 ### ReturnValue
 
-الشهر في النقطة الزمنية المُمرَّرة.
+الشهر في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

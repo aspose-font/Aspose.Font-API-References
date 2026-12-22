@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator float طريقة"
-linktitle: "operator float"
+title: "طريقة System::Decimal::operator float"
+linktitle: "المعامل float"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::operator float طريقة. يحول القيمة التي يمثلها الكائن الحالي إلى قيمة عدد عائم ذات دقة مفردة في C++."
+description: "طريقة System::Decimal::operator float. تُحوّل القيمة الممثلة بواسطة الكائن الحالي إلى قيمة عدد عائم أحادي الدقة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/decimal/operatorfloat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operatorfloat/
 ## Decimal::operator float method
 
 
-يحوّل القيمة التي يمثلها الكائن الحالي إلى قيمة نقطية ذات دقة أحادية.
+يحوّل القيمة التي يمثلها الكائن الحالي إلى قيمة عددية ذات دقة أحادية.
 
 ```cpp
 System::Decimal::operator float() const

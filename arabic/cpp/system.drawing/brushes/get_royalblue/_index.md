@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_RoyalBlue طريقة"
 linktitle: "get_RoyalBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_RoyalBlue طريقة. يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF4169E1 في C++."
+description: "System::Drawing::Brushes::get_RoyalBlue طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FF4169E1 في C++."
 type: docs
 weight: 11600
 url: /ar/cpp/system.drawing/brushes/get_royalblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_royalblue/
 ## Brushes::get_RoyalBlue method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FF4169E1.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FF4169E1.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_RoyalBlue()

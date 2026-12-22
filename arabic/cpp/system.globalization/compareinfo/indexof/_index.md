@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CompareInfo::IndexOf"
+title: "System::Globalization::CompareInfo::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CompareInfo::IndexOf. تبحث عن الحرف المحدد في C++."
+description: "System::Globalization::CompareInfo::IndexOf method. يبحث عن الحرف المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/compareinfo/indexof/
@@ -20,11 +20,11 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
+| القيمة | char16_t | حرف. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -45,12 +45,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | char16_t | حرف. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -72,12 +72,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
+| القيمة | char16_t | حرف. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -98,13 +98,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | char16_t | حرف. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -126,13 +126,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| count | int | عدد الأحرف في سلسلة المصدر. |
+| القيمة | char16_t | حرف. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| عدد | int | عدد الأحرف في سلسلة المصدر. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -153,14 +153,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | char16_t | حرف. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| count | int | عدد الأحرف في سلسلة المصدر. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | char16_t | حرف. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| عدد | int | عدد الأحرف في سلسلة المصدر. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -182,11 +182,11 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
+| القيمة | const String\& | قيمة البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -207,12 +207,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | const String\& | قيمة البحث. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -234,12 +234,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
+| القيمة | const String\& | قيمة البحث. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -260,13 +260,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | const String\& | قيمة البحث. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -288,13 +288,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| count | int | عدد الأحرف في سلسلة المصدر. |
+| القيمة | const String\& | قيمة البحث. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| عدد | int | عدد الأحرف في سلسلة المصدر. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 
@@ -315,14 +315,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | المصدر | const String\& | سلسلة المصدر. |
-| قيمة | const String\& | قيمة البحث. |
-| start_index | int | فهرس بدء البحث في سلسلة المصدر. |
-| count | int | عدد الأحرف في سلسلة المصدر. |
-| الخيارات | CompareOptions | خيارات البحث. |
+| القيمة | const String\& | قيمة البحث. |
+| start_index | int | فهرس البداية للبحث في سلسلة المصدر. |
+| عدد | int | عدد الأحرف في سلسلة المصدر. |
+| خيارات | CompareOptions | خيارات البحث. |
 
 ### ReturnValue
 
-فهرس قيمة البحث في سلسلة المصدر أو -1 إذا لم يتم العثور عليها.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentity/get_localname/
 ## XmlEntity::get_LocalName method
 
 
-يرجع اسم العقدة بدون بادئة النطاق.
+يرجع اسم العقدة بدون بادئة مساحة الاسم.
 
 ```cpp
 String System::Xml::XmlEntity::get_LocalName() override
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_LocalName() override
 
 ### ReturnValue
 
-بالنسبة لعقد [XmlEntity](../)، تُرجع هذه الطريقة اسم الكيان.
+للعقد من نوع [XmlEntity](../)، تُعيد هذه الطريقة اسم الكيان.
 
 ## انظر أيضًا
 

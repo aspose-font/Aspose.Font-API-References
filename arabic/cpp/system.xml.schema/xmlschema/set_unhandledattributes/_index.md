@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes طريقة"
+title: "طريقة System::Xml::Schema::XmlSchema::set_UnhandledAttributes"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes طريقة. يحدد السمات المؤهلة التي لا تنتمي إلى مساحة اسم الهدف للمخطط في C++."
+description: "طريقة System::Xml::Schema::XmlSchema::set_UnhandledAttributes. تُحدد السمات المؤهلة التي لا تنتمي إلى مساحة الاسم المستهدفة للمخطط في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml.schema/xmlschema/set_unhandledattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschema/set_unhandledattributes/
 ## XmlSchema::set_UnhandledAttributes method
 
 
-يضبط السمات المؤهلة التي لا تنتمي إلى مساحة الاسم الهدف للمخطط.
+يضبط السمات المؤهلة التي لا تنتمي إلى مساحة اسم الهدف للمخطط.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_UnhandledAttributes(const ArrayPtr<SharedPtr<XmlAttribute>> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_UnhandledAttributes(const ArrayPtr<Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

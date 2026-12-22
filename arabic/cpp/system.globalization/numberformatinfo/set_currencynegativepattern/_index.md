@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern طريقة"
 linktitle: "set_CurrencyNegativePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern طريقة. يضبط نمط العملة السالب في C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern طريقة. يحدد نمط السالب للعملة في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencynegativepattern/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyNegativePattern(int va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | فهرس النمط في المصفوفة {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}، حيث "n" هو الرقم، "-" هو إشارة السالب و"$" هو رمز العملة. |
+| value | int | [Index](../../../system/index/) للنمط في المصفوفة {"($n)", "-$n", "$-n", "$n-", "(n$)", "-n$", "n-$", "n$-", "-n $", "-$ n", "n $-", "$ n-", "$ -n", "n- $", "($ n)", "(n $)"}, حيث "n" هو الرقم و"-" هو علامة السالب و"$" هو رمز العملة. |
 
 ## انظر أيضًا
 

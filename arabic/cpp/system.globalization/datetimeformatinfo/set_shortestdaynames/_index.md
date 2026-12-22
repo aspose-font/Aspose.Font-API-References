@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::set_ShortestDayNames"
+title: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames طريقة"
 linktitle: "set_ShortestDayNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::set_ShortestDayNames. يضبط أقصر أسماء أيام ممكنة في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames طريقة. يضبط أقصر أسماء الأيام الممكنة في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_shortestdaynames/

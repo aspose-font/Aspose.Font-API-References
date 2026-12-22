@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch"
+title: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch طريقة"
 linktitle: "GetTerrestrialBranch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch. تحصل على الفرع الأرضي في C++."
+description: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch طريقة. يسترجع الفرع الأرضي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/eastasianlunisolarcalendar/getterrestrialbranch/

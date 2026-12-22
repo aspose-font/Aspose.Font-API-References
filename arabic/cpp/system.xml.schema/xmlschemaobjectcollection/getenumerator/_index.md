@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator طريقة. يرجع مُعدِّدًا للتنقل عبر XmlSchemaObjects الموجودة في XmlSchemaObjectCollection في C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator طريقة. تُرجع عدّادًا للتنقل عبر XmlSchemaObjects الموجودة في XmlSchemaObjectCollection في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
 ## XmlSchemaObjectCollection::GetEnumerator method
 
 
-يرجع مُعدِّدًا للتنقل عبر XmlSchemaObjects الموجودة في [XmlSchemaObjectCollection](../).
+يعيد مُعدِّدًا للتنقل عبر كائنات XmlSchemaObjects الموجودة في [XmlSchemaObjectCollection](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchemaObject>>> System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchemaObject>>> System:
 
 ### ReturnValue
 
-المؤشر يُعيد [XmlSchemaObjectEnumerator](../../xmlschemaobjectenumerator/).
+المُتكرِّر يُعيد [XmlSchemaObjectEnumerator](../../xmlschemaobjectenumerator/).
 
 ## انظر أيضًا
 

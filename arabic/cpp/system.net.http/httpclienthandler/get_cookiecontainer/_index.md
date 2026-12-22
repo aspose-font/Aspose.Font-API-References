@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::get_CookieContainer"
+title: "System::Net::Http::HttpClientHandler::get_CookieContainer طريقة"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::get_CookieContainer. يحصل على حاوية ملفات تعريف الارتباط التي تُستخدم لتخزين ملفات تعريف الارتباط الخاصة بالخادم في C++."
+description: "System::Net::Http::HttpClientHandler::get_CookieContainer طريقة. يحصل على حاوية ملفات تعريف الارتباط التي تُستخدم لتخزين ملفات تعريف ارتباط الخادم في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Net::CookieContainer> System::Net::Http::HttpClientHan
 
 ### ReturnValue
 
-حاوية ملفات تعريف الارتباط التي تُستخدم لتخزين ملفات تعريف الارتباط الخاصة بالخادم.
+حاوية ملفات تعريف الارتباط التي تُستخدم لتخزين ملفات تعريف ارتباط الخادم.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::get_ServicePoint"
+title: "System::Net::HttpWebRequest::get_ServicePoint طريقة"
 linktitle: "get_ServicePoint"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::get_ServicePoint. تُرجِع نقطة خدمة تمثل الاتصال الشبكي بالمورد في C++."
+description: "System::Net::HttpWebRequest::get_ServicePoint طريقة. يُرجِع نقطة خدمة تمثل الاتصال الشبكي بالمورد في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net/httpwebrequest/get_servicepoint/

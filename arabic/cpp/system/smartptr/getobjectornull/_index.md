@@ -2,7 +2,7 @@
 title: "طريقة System::SmartPtr::GetObjectOrNull"
 linktitle: "GetObjectOrNull"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::GetObjectOrNull. يحصل على الكائن المشار إليه (إن وجد) أو nullptr. نفسها مثل get() في C++."
+description: "طريقة System::SmartPtr::GetObjectOrNull. يحصل على الكائن المشار إليه (إن وجد) أو nullptr. نفس get() في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/smartptr/getobjectornull/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/getobjectornull/
 ## SmartPtr::GetObjectOrNull method
 
 
-يحصل على الكائن المشار إليه (إن وجد) أو nullptr. نفسها مثل [get()](../get/).
+يحصل على الكائن المشار إليه (إن وجد) أو nullptr. نفس [get()](../get/).
 
 ```cpp
 Object * System::SmartPtr<T>::GetObjectOrNull() const
@@ -19,7 +19,7 @@ Object * System::SmartPtr<T>::GetObjectOrNull() const
 
 ### ReturnValue
 
-مؤشر خام إلى العنصر المشار إليه (إن وجد) أو nullptr.
+مؤشر خام إلى الكائن المشار إليه (إن وجد) أو nullptr.
 
 ## انظر أيضًا
 

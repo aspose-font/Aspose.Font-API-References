@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::WriteContentTo. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlAttribute::WriteContentTo. تحفظ جميع الأطفال للعقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.xml/xmlattribute/writecontentto/

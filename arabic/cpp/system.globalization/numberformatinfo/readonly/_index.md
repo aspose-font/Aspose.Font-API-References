@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::NumberFormatInfo::ReadOnly طريقة"
+title: "System::Globalization::NumberFormatInfo::ReadOnly method"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::NumberFormatInfo::ReadOnly method. يحصل على نسخة للقراءة فقط من المُنسق في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/readonly/
 ## NumberFormatInfo::ReadOnly method
 
 
-يحصل على نسخة للقراءة فقط من المنسق.
+يحصل على نسخة للقراءة فقط من المُنسق.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(NumberFormatInfoPtr nfi)
@@ -19,11 +19,11 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(Num
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nfi | NumberFormatInfoPtr | المُنسق للحصول على نسخة للقراءة فقط من. |
+| nfi | NumberFormatInfoPtr | المُنسق للحصول على نسخة للقراءة فقط. |
 
 ### ReturnValue
 
-إذا كان **nfi** للقراءة فقط، يُعيده، وإلا ينشئ نسخة منه ويُعلِّمها كقراءة فقط.
+إذا كان **nfi** للقراءة فقط، يُعيده، وإلا ينشئ نسخةً منه ويُعلِّمها كقراءة فقط.
 
 ## انظر أيضًا
 

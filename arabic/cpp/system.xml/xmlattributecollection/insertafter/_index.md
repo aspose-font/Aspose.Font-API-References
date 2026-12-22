@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttributeCollection::InsertAfter"
+title: "System::Xml::XmlAttributeCollection::InsertAfter طريقة"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttributeCollection::InsertAfter. يدرج السمة المحددة مباشرةً بعد السمة المرجعية المحددة في C++."
+description: "System::Xml::XmlAttributeCollection::InsertAfter طريقة. يُدرج السمة المحددة مباشرةً بعد السمة المرجعية المحددة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlattributecollection/insertafter/
@@ -19,12 +19,12 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newNode | const SharedPtr\<XmlAttribute\>\& | الخاصية المراد إدراجها. |
-| refNode | const SharedPtr\<XmlAttribute\>\& | السمة المرجعية. **newNode** توضع بعد **refNode**. |
+| newNode | const SharedPtr\<XmlAttribute\>\& | السمة المراد إدراجها. |
+| refNode | const SharedPtr\<XmlAttribute\>\& | سمة المرجع. **newNode** موضوعة بعد **refNode**. |
 
 ### ReturnValue
 
-الـ[XmlAttribute](../../xmlattribute/) لإدراجها في المجموعة.
+الـ[XmlAttribute](../../xmlattribute/) لإدراجه في المجموعة.
 
 ## انظر أيضًا
 

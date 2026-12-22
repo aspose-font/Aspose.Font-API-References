@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression method"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression طريقة"
 linktitle: "set_EnableDecompression"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression method. يضبط قيمة تشير إلى ما إذا كان فك الضغط مفعلاً في C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression طريقة. يحدد قيمة تشير إلى ما إذا كان فك الضغط مفعلاً في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecompression/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/httpwebclientprotocol/set_enabledecom
 ## HttpWebClientProtocol::set_EnableDecompression method
 
 
-يضبط قيمة تشير إلى ما إذا كان فك الضغط مفعلاً.
+يضبط قيمة تُشير إلى ما إذا كان فك الضغط مُفعَّل.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompression(bool value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_EnableDecompre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

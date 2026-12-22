@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Unknown حقل"
+title: "حقل System::Net::HttpVersion::Unknown"
 linktitle: "غير معروف"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpVersion::Unknown حقل. يمثل إصدارًا غير معروف من HTTP في C++."
+description: "حقل System::Net::HttpVersion::Unknown. يمثل إصدارًا غير معروف من HTTP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/httpversion/unknown/

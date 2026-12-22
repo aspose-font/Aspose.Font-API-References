@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_darkturquoise/
 ## Brushes::get_DarkTurquoise method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF00CED1.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF00CED1.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkTurquoise()

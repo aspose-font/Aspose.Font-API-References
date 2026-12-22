@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeHeaderValue::set_Unit طريقة"
 linktitle: "set_Unit"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::set_Unit طريقة. يحدد وحدة في C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::set_Unit طريقة. يضبط وحدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/rangeheadervalue/set_unit/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::RangeHeaderValue::set_Unit(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

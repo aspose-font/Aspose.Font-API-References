@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Contains method"
+title: "System::Xml::Schema::XmlSchemaSet::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::Contains method. يوضح ما إذا كان كائن XmlSchema الخاص بلغة تعريف مخطط XML (XSD) المحدد موجودًا في XmlSchemaSet في C++."
+description: "System::Xml::Schema::XmlSchemaSet::Contains طريقة. يوضح ما إذا كان كائن XmlSchema المحدد لتعريف لغة مخطط XML (XSD) موجودًا في XmlSchemaSet في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaset/contains/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/contains/
 ## XmlSchemaSet::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-يوضح ما إذا كان كائن [XmlSchema](../../xmlschema/) الخاص بلغة تعريف XML [Schema](../../) (XSD) المحدد موجودًا في [XmlSchemaSet](../).
+يوضح ما إذا كان كائن [XmlSchema](../../xmlschema/) المحدد لتعريف لغة [Schema](../../) XML (XSD) موجودًا في [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &schema)
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | كائن الـ [XmlSchema](../../xmlschema/). |
+| schema | const SharedPtr\<XmlSchema\>\& | الكائن [XmlSchema](../../xmlschema/). |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 ## XmlSchemaSet::Contains(String) method
 
 
-يوضح ما إذا كان مخطط XML [Schema](../../) الخاص بلغة تعريف (XSD) مع مساحة الاسم المستهدفة المحددة URI موجودًا في [XmlSchemaSet](../).
+يوضح ما إذا كان مخطط XML [Schema](../../) تعريف لغة (XSD) مع مساحة الاسم الهدف المحددة URI موجودًا في [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| targetNamespace | String | خاصية المخطط **targetNamespace**. |
+| targetNamespace | سلسلة | خاصية **targetNamespace** للمخطط. |
 
 ### ReturnValue
 

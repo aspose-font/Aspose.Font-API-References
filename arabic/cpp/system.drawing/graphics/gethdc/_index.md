@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::GetHdc"
+title: "System::Drawing::Graphics::GetHdc طريقة"
 linktitle: "GetHdc"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::GetHdc. غير مُنفَّذ في C++."
+description: "System::Drawing::Graphics::GetHdc طريقة. غير مُنفّذة في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.drawing/graphics/gethdc/

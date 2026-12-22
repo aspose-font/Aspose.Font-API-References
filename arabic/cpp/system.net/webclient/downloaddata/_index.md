@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::DownloadData طريقة"
+title: "طريقة System::Net::WebClient::DownloadData"
 linktitle: "DownloadData"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebClient::DownloadData طريقة. يقوم بتنزيل المورد المحدد كمصفوفة بايت في C++."
+description: "طريقة System::Net::WebClient::DownloadData. تقوم بتنزيل المورد المحدد كمصفوفة بايت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/webclient/downloaddata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const SharedPtr<Uri> &address)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | const SharedPtr\<Uri\>\& | URI الخاص بالمورد. |
+| address | const SharedPtr\<Uri\>\& | معرف URI للمورد. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const String &address) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | const String\& | URI الخاص بالمورد. |
+| address | const String\& | معرف URI للمورد. |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "تعريف النوع System::Xml::XmlResolver::Ptr typedef"
+title: "System::Xml::XmlResolver::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlResolver::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlresolver/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlResolver::Ptr =  SharedPtr<XmlResolver>
+using System::Xml::XmlResolver::Ptr = SharedPtr<XmlResolver>
 ```
 
 ## انظر أيضًا

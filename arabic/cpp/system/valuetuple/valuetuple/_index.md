@@ -27,13 +27,13 @@ System::ValueTuple<Args>::ValueTuple()
 ينشئ كائن tuple.
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | Args... | المعاملات التي يتم تمريرها إلى مُنشئ كائن [ValueTuple](../) الجاري إنشاؤه |
+| args | Args... | المعاملات التي يتم تمريرها إلى منشئ كائن [ValueTuple](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 

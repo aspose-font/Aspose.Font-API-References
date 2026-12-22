@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Metafile::get_RawFormat"
+title: "System::Drawing::Imaging::Metafile::get_RawFormat طريقة"
 linktitle: "get_RawFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Metafile::get_RawFormat. تُرجع قيمة تُشير إلى تنسيق الصورة في C++."
+description: "System::Drawing::Imaging::Metafile::get_RawFormat طريقة. يرجع قيمة تشير إلى تنسيق الصورة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.imaging/metafile/get_rawformat/

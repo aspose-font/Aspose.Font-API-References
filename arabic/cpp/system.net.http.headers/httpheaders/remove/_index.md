@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::Remove"
-linktitle: "Remove"
+title: "System::Net::Http::Headers::HttpHeaders::Remove طريقة"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::Remove. تحاول إزالة عنصر بالاسم المحدد في C++."
+description: "System::Net::Http::Headers::HttpHeaders::Remove طريقة. يحاول إزالة عنصر بالاسم المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net.http.headers/httpheaders/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheaders/remove/
 ## HttpHeaders::Remove method
 
 
-يحاول إزالة عنصر بالاسم المحدد.
+يحاول إزالة عنصر حسب الاسم المحدد.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
@@ -19,11 +19,11 @@ bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس الذي سيتم إزالته. |
+| name | سلسلة | اسم الرأس المراد إزالته. |
 
 ### ReturnValue
 
-صحيح عندما يتم إزالة العنصر بنجاح، وإلا خطأ.
+صحيح عندما يتم إزالة العنصر بنجاح، وإلا خاطئ.
 
 ## انظر أيضًا
 

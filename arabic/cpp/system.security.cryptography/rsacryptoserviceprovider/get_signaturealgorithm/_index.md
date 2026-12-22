@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm طريقة. يحصل على خوارزمية التوقيع المرتبطة بكائن CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm. تحصل على خوارزمية التوقيع المرتبطة بكائن CSP في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/get_signaturealgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/get_signature
 ## RSACryptoServiceProvider::get_SignatureAlgorithm method
 
 
-يحصل على خوارزمية التوقيع المرتبطة بكائن CSP.
+الحصول على خوارزمية التوقيع المرتبطة بكائن CSP.
 
 ```cpp
 String System::Security::Cryptography::RSACryptoServiceProvider::get_SignatureAlgorithm() override

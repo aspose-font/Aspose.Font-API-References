@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::EventWaitHandle::Set"
 linktitle: "Set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::EventWaitHandle::Set. يضبط الحدث إلى حالة إشارية في C++."
+description: "طريقة System::Threading::EventWaitHandle::Set. تُعيّن الحدث إلى حالة إشارة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/eventwaithandle/set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/eventwaithandle/set/
 ## EventWaitHandle::Set method
 
 
-يضبط الحدث إلى حالة إشارة.
+يضبط الحدث إلى حالة الإشارة.
 
 ```cpp
 virtual bool System::Threading::EventWaitHandle::Set()

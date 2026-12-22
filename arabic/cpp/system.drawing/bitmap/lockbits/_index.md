@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::LockBits method"
+title: "طريقة System::Drawing::Bitmap::LockBits"
 linktitle: "LockBits"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::LockBits method. يقفل صورة Bitmap في ذاكرة النظام في C++."
+description: "طريقة System::Drawing::Bitmap::LockBits. تقوم بقفل صورة Bitmap في ذاكرة النظام في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.drawing/bitmap/lockbits/
@@ -20,8 +20,8 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rect | const Rectangle\& | مستطيل يحدد منطقة الصورة التي سيتم قفلها |
-| الأعلام | Imaging::ImageLockMode | يحدد مستوى الوصول إلى الصورة النقطية |
-| صيغة | Imaging::PixelFormat | تنسيق البيانات لهذه الصورة النقطية |
+| الأعلام | Imaging::ImageLockMode | يحدد مستوى الوصول إلى bitmap |
+| صيغة | Imaging::PixelFormat | تنسيق البيانات لهذه bitmap |
 
 ### ReturnValue
 
@@ -49,8 +49,8 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | rect | const Rectangle\& | مستطيل يحدد منطقة الصورة التي سيتم قفلها |
-| الأعلام | Imaging::ImageLockMode | يحدد مستوى الوصول إلى الصورة النقطية |
-| صيغة | Imaging::PixelFormat | تنسيق البيانات لهذه الصورة النقطية |
+| الأعلام | Imaging::ImageLockMode | يحدد مستوى الوصول إلى bitmap |
+| صيغة | Imaging::PixelFormat | تنسيق البيانات لهذه bitmap |
 | bitmap_data | const Imaging::BitmapDataPtr\& | يحتوي على معلومات حول عملية القفل |
 
 ### ReturnValue

@@ -10,7 +10,7 @@ url: /ar/cpp/system/bitconverter/touint64/
 ## BitConverter::ToUInt64(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64-بت.
+يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64‑بت.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &
 ## BitConverter::ToUInt64(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64-بت.
+يقوم بتحويل ثمانية بايتات من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة عدد صحيح غير موقع 64‑بت.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| القيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 

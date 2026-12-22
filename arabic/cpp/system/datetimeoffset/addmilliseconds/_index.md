@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddMilliseconds طريقة"
+title: "طريقة System::DateTimeOffset::AddMilliseconds"
 linktitle: "AddMilliseconds"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::AddMilliseconds طريقة. يضيف عددًا محددًا من المللي ثانية إلى كائن DateTimeOffset في C++."
+description: "طريقة System::DateTimeOffset::AddMilliseconds. تُضيف عددًا محددًا من المللي ثانية إلى كائن DateTimeOffset في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/datetimeoffset/addmilliseconds/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/addmilliseconds/
 ## DateTimeOffset::AddMilliseconds method
 
 
-يضيف عددًا محددًا من المللي ثانية إلى كائن [DateTimeOffset](../).
+تُضيف عددًا محددًا من المللي ثانية إلى كائن [DateTimeOffset](../).
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddMilliseconds(double milliseconds) const
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddMilliseconds(double milliseconds) cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ميليثواني | double | عدد المللي ثانية إيجابي أو سلبي. |
+| ملليثواني | double | عدد المللي ثانية موجب أو سالب. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddMilliseconds(double milliseconds) cons
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

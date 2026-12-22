@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::GetEnumerator method"
+title: "طريقة System::Collections::CollectionBase::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::CollectionBase::GetEnumerator method. يعيد كائن تعداد يتنقل عبر نسخة المجموعة في C++."
+description: "طريقة System::Collections::CollectionBase::GetEnumerator. تُرجع كائن تعداد يتنقل عبر نسخة المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections/collectionbase/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/collectionbase/getenumerator/
 ## CollectionBase::GetEnumerator method
 
 
-يعيد كائن تعداد يتنقل عبر نسخة المجموعة.
+يعيد عدّادًا يتنقل عبر نسخة المجموعة.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<T>> System::Collections::CollectionBase<T>::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Generic::IEnumerator<T>> System::Collections::CollectionBase<T>::GetEn
 
 ### ReturnValue
 
-[IEnumerator](../../ienumerator/) لنسخة المجموعة.
+كائن [IEnumerator](../../ienumerator/) لنسخة المجموعة.
 
 ## انظر أيضًا
 

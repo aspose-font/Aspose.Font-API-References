@@ -23,7 +23,7 @@ String System::Net::HeaderVariantInfo::get_Name()
 ## ملاحظات
 
 
-يرجع اسم ملف تعريف الارتباط.
+إرجاع اسم ملف تعريف الارتباط.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

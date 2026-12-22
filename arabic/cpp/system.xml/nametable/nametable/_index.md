@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::NameTable منشئ"
+title: "منشئ System::Xml::NameTable::NameTable"
 linktitle: "NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::NameTable::NameTable منشئ. يهيئ نسخة جديدة من الفئة NameTable في C++."
+description: "منشئ System::Xml::NameTable::NameTable. يهيئ نسخة جديدة من فئة NameTable في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/nametable/nametable/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/nametable/nametable/
 ## NameTable::NameTable constructor
 
 
-يهيئ نسخة جديدة من الفئة [NameTable](../).
+يهيئ نسخة جديدة من فئة [NameTable](../).
 
 ```cpp
 System::Xml::NameTable::NameTable()

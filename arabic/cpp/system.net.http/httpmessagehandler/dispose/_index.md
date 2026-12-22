@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMessageHandler::Dispose طريقة"
+title: "طريقة System::Net::Http::HttpMessageHandler::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpMessageHandler::Dispose طريقة. لا يقوم بأي شيء في C++."
+description: "طريقة System::Net::Http::HttpMessageHandler::Dispose. لا تفعل شيئًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httpmessagehandler/dispose/

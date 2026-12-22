@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/createnavigator/
 ## XmlNode::CreateNavigator method
 
 
-ينشئ كائن XPathNavigator للتنقل عبر هذا الكائن.
+ينشئ كائن XPathNavigator للتنقل في هذا الكائن.
 
 ```cpp
 SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() override
@@ -19,7 +19,7 @@ SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() overrid
 
 ### ReturnValue
 
-كائن XPathNavigator يُستخدم للتنقل في العقدة. يكون XPathNavigator موضعه على العقدة التي تم استدعاء الطريقة منها. لا يكون موضعه على جذر المستند.
+كائن XPathNavigator يُستخدم للتنقل عبر العقدة. يكون XPathNavigator موضعه على العقدة التي تم استدعاء الطريقة منها. لا يكون موضعه على جذر المستند.
 
 ## انظر أيضًا
 

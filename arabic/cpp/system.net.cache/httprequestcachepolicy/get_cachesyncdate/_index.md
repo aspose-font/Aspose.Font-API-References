@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate طريقة"
 linktitle: "get_CacheSyncDate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate. يحصل على الوقت الذي يجب فيه إعادة التحقق من صحة الموارد المخزنة في الذاكرة المؤقتة في C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate طريقة. يحصل على الوقت الذي يجب فيه إعادة التحقق من صحة الموارد المخزنة في الذاكرة المؤقتة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.cache/httprequestcachepolicy/get_cachesyncdate/

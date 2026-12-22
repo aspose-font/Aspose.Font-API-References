@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_BypassProxyOnLocal method"
+title: "طريقة System::Net::WebProxy::get_BypassProxyOnLocal"
 linktitle: "get_BypassProxyOnLocal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::get_BypassProxyOnLocal method. يحصل على قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية في C++."
+description: "طريقة System::Net::WebProxy::get_BypassProxyOnLocal. يحصل على قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webproxy/get_bypassproxyonlocal/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/get_bypassproxyonlocal/
 ## WebProxy::get_BypassProxyOnLocal method
 
 
-يحصل على قيمة تشير إلى ما إذا كان يجب استخدام خادم البروكسي للعناوين المحلية.
+يحصل على قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية.
 
 ```cpp
 bool System::Net::WebProxy::get_BypassProxyOnLocal()
@@ -19,7 +19,7 @@ bool System::Net::WebProxy::get_BypassProxyOnLocal()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية.
+قيمة تُشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية.
 
 ## انظر أيضًا
 

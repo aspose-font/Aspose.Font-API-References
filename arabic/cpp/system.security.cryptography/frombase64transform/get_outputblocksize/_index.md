@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize method"
+title: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize طريقة"
 linktitle: "get_OutputBlockSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize method. حجم كتلة الإخراج في C++."
+description: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize طريقة. حجم كتلة الإخراج في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography/frombase64transform/get_outputblocksize/

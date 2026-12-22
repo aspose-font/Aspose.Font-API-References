@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_UtcDateTime طريقة"
+title: "طريقة System::DateTimeOffset::get_UtcDateTime"
 linktitle: "get_UtcDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_UtcDateTime طريقة. يحصل على قيمة DateTime التي تمثل تاريخ ووقت UTC في C++."
+description: "طريقة System::DateTimeOffset::get_UtcDateTime. يحصل على قيمة DateTime التي تمثل تاريخ ووقت UTC في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system/datetimeoffset/get_utcdatetime/

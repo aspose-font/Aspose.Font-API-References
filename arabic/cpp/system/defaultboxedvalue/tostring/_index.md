@@ -1,5 +1,5 @@
 ---
-title: "System::DefaultBoxedValue::ToString طريقة"
+title: "طريقة System::DefaultBoxedValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::DefaultBoxedValue::ToString. تُرجع تمثيل السلسلة للقيمة المعبأة في C++."

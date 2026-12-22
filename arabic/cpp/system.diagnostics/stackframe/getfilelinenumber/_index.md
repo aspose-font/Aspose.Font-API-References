@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::GetFileLineNumber"
+title: "System::Diagnostics::StackFrame::GetFileLineNumber طريقة"
 linktitle: "GetFileLineNumber"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::GetFileLineNumber. يسترجع رقم السطر في C++."
+description: "System::Diagnostics::StackFrame::GetFileLineNumber طريقة. يحصل على رقم السطر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.diagnostics/stackframe/getfilelinenumber/

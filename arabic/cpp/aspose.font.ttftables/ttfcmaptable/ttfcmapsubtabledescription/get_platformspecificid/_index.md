@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId طريقة"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId. يحصل على معرف الترميز الخاص بالمنصة في C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId طريقة. يحصل على معرف الترميز الخاص بالمنصة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformspecificid/

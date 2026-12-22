@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::_ValueCollection منشئ"
+title: "System::Collections::Generic::_ValueCollection::_ValueCollection constructor"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_ValueCollection::_ValueCollection منشئ. يهيئ المجموعة التي تشير إلى القاموس المحدد في C++."
+description: "System::Collections::Generic::_ValueCollection::_ValueCollection constructor. يهيئ مجموعة تشير إلى القاموس المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/_valuecollection/_valuecollection/
@@ -19,7 +19,7 @@ System::Collections::Generic::_ValueCollection<Dict>::_ValueCollection(const typ
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) للإشارة إلى. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) للإشارة. |
 
 ## انظر أيضًا
 

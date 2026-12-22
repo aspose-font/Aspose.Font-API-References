@@ -23,7 +23,7 @@ System::Details::VirtualizedIteratorBase<KVPair> * System::Collections::Generic:
 ## ملاحظات
 
 
-ينسخ المكرِّر الحالي.
+ينسخ المُكرِّر الحالي.
 ## انظر أيضًا
 
 * Typedef [KVPair](../../kvpair/)

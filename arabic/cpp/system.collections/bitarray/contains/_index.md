@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::Contains method"
+title: "طريقة System::Collections::BitArray::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::Contains method. تتحقق مما إذا كانت القيمة المحددة موجودة في الحاوية. غير مُنفذة في C++."
+description: "طريقة System::Collections::BitArray::Contains. يتحقق مما إذا كانت القيمة المحددة موجودة في الحاوية. غير مُنفّذة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections/bitarray/contains/

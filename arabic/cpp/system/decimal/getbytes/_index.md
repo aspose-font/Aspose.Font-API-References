@@ -2,7 +2,7 @@
 title: "طريقة System::Decimal::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::GetBytes. تحويل القيمة المحددة من نوع Decimal إلى مصفوفة من البايتات في C++."
+description: "طريقة System::Decimal::GetBytes. تحويل القيمة Decimal المحددة إلى مصفوفة من البايتات في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system/decimal/getbytes/
@@ -19,12 +19,11 @@ static void System::Decimal::GetBytes(const Decimal &value, const System::ArrayP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const Decimal\& | القيمة [Decimal](../) للتحويل |
-| buffer | const System::ArrayPtr\<uint8_t\>\& | معامل الإخراج الذي، إذا نجحت عملية التحويل، يحتوي على نتيجة التحويل عند عودة الطريقة. |
+| value | const Decimal\& | القيمة [Decimal](../) المراد تحويلها |
+| الذاكرة المؤقتة | const System::ArrayPtr\<uint8_t\>\& | معامل الإخراج الذي، إذا نجحت عملية التحويل، يحتوي على نتيجة التحويل عند عودة الطريقة. |
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Decimal](../)
 * Namespace [System](../../)

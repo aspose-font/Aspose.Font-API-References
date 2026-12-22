@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::AddReference"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::AddReference"
 linktitle: "AddReference"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة AddReference في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الطريقة AddReference في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/signedxml/addreference/
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::SignedXml::AddReference(SharedPtr<Refe
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Reference](../../reference/)
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

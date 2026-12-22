@@ -2,7 +2,7 @@
 title: "System::IO::BinaryWriter::get_BaseStream طريقة"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BinaryWriter::get_BaseStream. تُرجع دفق الإخراج في C++."
+description: "System::IO::BinaryWriter::get_BaseStream طريقة. تُرجع تدفق الإخراج في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/binarywriter/get_basestream/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/binarywriter/get_basestream/
 ## BinaryWriter::get_BaseStream method
 
 
-يرجع تدفق الإخراج.
+يعيد تدفق الإخراج.
 
 ```cpp
 StreamPtr System::IO::BinaryWriter::get_BaseStream()

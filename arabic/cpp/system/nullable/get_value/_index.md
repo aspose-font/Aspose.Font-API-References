@@ -2,7 +2,7 @@
 title: "طريقة System::Nullable::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::get_Value. تُرجع نسخة من القيمة الممثلة بواسطة الكائن الحالي في C++."
+description: "طريقة System::Nullable::get_Value. تُرجع نسخة من القيمة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/nullable/get_value/
@@ -19,7 +19,7 @@ T System::Nullable<T>::get_Value() const
 
 ### ReturnValue
 
-القيمة الممثلة بواسطة الكائن الحالي
+القيمة التي يمثلها الكائن الحالي
 
 ## انظر أيضًا
 

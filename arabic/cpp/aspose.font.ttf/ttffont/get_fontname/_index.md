@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Ttf::TtfFont::get_FontName"
+title: "Aspose::Font::Ttf::TtfFont::get_FontName طريقة"
 linktitle: "get_FontName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfFont::get_FontName. يحصل على اسم واجهة الخط أو يضبطه في C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontName طريقة. يحصل على أو يضبط اسم واجهة الخط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.ttf/ttffont/get_fontname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/ttffont/get_fontname/
 ## TtfFont::get_FontName method
 
 
-يحصل على اسم واجهة [Font](../../../aspose.font/font/) أو يضبطه.
+يحصل على أو يضبط اسم واجهة [Font](../../../aspose.font/font/).
 
 ```cpp
 System::String Aspose::Font::Ttf::TtfFont::get_FontName() override

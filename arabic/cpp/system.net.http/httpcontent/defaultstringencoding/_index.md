@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::DefaultStringEncoding حقل"
+title: "حقل System::Net::Http::HttpContent::DefaultStringEncoding"
 linktitle: "DefaultStringEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpContent::DefaultStringEncoding حقل. الترميز الافتراضي في C++."
+description: "حقل System::Net::Http::HttpContent::DefaultStringEncoding. الترميز الافتراضي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http/httpcontent/defaultstringencoding/

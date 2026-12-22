@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::Metafile::GetHenhmetafile"
+title: "System::Drawing::Imaging::Metafile::GetHenhmetafile طريقة"
 linktitle: "GetHenhmetafile"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::Metafile::GetHenhmetafile. غير مُنفَّذ في C++."
+description: "System::Drawing::Imaging::Metafile::GetHenhmetafile طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing.imaging/metafile/gethenhmetafile/

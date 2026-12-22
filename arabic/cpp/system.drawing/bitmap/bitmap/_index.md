@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/bitmap/
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الصورة الموجودة المحددة.
+ينشئ كائن [Bitmap](../) جديد من الصورة الموجودة المحددة.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
@@ -31,7 +31,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&, const Size\&) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الصورة الموجودة المحددة، مع تحجيم إلى الحجم المحدد.
+ينشئ كائن [Bitmap](../) جديد من الصورة الموجودة المحددة، مُقاسًا إلى الحجم المحدد.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &size)
@@ -41,7 +41,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأصلي | const SharedPtr\<Image\>\& | الصورة الموجودة لإنشاء صورة البت ماب منها |
-| size | const Size\& | حجم الصورة الجديدة |
+| الحجم | const Size\& | حجم الصورة الجديدة |
 
 ## انظر أيضًا
 
@@ -54,7 +54,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 ## Bitmap::Bitmap(const SharedPtr\<Image\>\&, int, int) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الصورة الموجودة المحددة مع تعديل العرض والارتفاع إلى القيم المحددة.
+ينشئ كائن [Bitmap](../) جديد من الصورة الموجودة المحددة مع تعديل العرض والارتفاع إلى القيم المحددة.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int height)
@@ -77,7 +77,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 ## Bitmap::Bitmap(const SharedPtr\<System::IO::Stream\>\&, bool) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الدفق المحدد.
+ينشئ كائن [Bitmap](../) جديد من الدفق المحدد.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, bool useIcm=false)
@@ -99,7 +99,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 ## Bitmap::Bitmap(const String\&) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الملف المحدد.
+ينشئ كائن [Bitmap](../) جديد من الملف المحدد.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename)
@@ -119,7 +119,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename)
 ## Bitmap::Bitmap(const String\&, bool) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) من الملف المحدد.
+ينشئ كائن [Bitmap](../) جديد من الملف المحدد.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
@@ -140,7 +140,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
 ## Bitmap::Bitmap(int, int, Imaging::PixelFormat) constructor
 
 
-ينشئ كائنًا جديدًا من نوع [Bitmap](../) يمثل صورة بت ماب بالعرض والارتفاع وتنسيق البكسل والبيانات البكسلية المحددة.
+ينشئ كائن [Bitmap](../) جديد يمثل صورة بت ماب بالعرض والارتفاع وتنسيق البكسل وبيانات البكسل المحددة.
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat format=Imaging::PixelFormat::Format32bppArgb)

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::PropertyInfo::get_PropertyType طريقة"
+title: "طريقة System::Reflection::PropertyInfo::get_PropertyType"
 linktitle: "get_PropertyType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::PropertyInfo::get_PropertyType طريقة. يحصل على نوع الخاصية في C++."
+description: "طريقة System::Reflection::PropertyInfo::get_PropertyType. يحصل على نوع الخاصية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.reflection/propertyinfo/get_propertytype/

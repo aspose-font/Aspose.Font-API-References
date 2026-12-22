@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions منشئ"
+title: "منشئ System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions"
 linktitle: "HttpRequestHeaderExtensions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions منشئ. المنشئ الافتراضي المحذوف في C++."
+description: "منشئ System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions. المنشئ الافتراضي المحذوف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/
 ## HttpRequestHeaderExtensions::HttpRequestHeaderExtensions constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions()=delete

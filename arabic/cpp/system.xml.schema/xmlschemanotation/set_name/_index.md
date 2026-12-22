@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaNotation::set_Name"
+title: "System::Xml::Schema::XmlSchemaNotation::set_Name طريقة"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaNotation::set_Name. تُعيّن اسم التدوين في C++."
+description: "System::Xml::Schema::XmlSchemaNotation::set_Name طريقة. يحدد اسم التدوين في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemanotation/set_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemanotation/set_name/
 ## XmlSchemaNotation::set_Name method
 
 
-يضبط اسم الترميز.
+يضبط اسم الـ notation.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaNotation::set_Name(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaNotation::set_Name(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

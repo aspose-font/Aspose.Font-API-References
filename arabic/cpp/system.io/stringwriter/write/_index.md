@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::IO::StringWriter::Write"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IO::StringWriter::Write. تكتب الحرف المحدد إلى الدفق في C++."
 type: docs
@@ -19,7 +19,7 @@ virtual void System::IO::StringWriter::Write(char_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | القيمة المراد كتابتها |
+| القيمة | char_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -38,9 +38,9 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
-| الفهرس | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int32_t | عدد الأحرف في النطاق الفرعي الذي سيتم كتابته |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| المؤشر | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int32_t | عدد الأحرف في النطاق الفرعي الذي سيتم كتابته |
 
 ## انظر أيضًا
 
@@ -60,7 +60,7 @@ virtual void System::IO::StringWriter::Write(const String &value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة المراد كتابتها |
+| القيمة | const String\& | السلسلة للكتابة |
 
 ## انظر أيضًا
 

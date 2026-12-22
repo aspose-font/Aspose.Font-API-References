@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm"
+title: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm طريقة"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm. تحدد خوارزمية التجزئة المستخدمة في C++."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm طريقة. يحدد خوارزمية التجزئة للاستخدام في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/asymmetricsignatureformatter/sethashalgorithm/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/asymmetricsignatureformatter/sethashal
 ## AsymmetricSignatureFormatter::SetHashAlgorithm method
 
 
-يضبط خوارزمية التجزئة للاستخدام.
+يضبط خوارزمية التجزئة المستخدمة.
 
 ```cpp
 virtual void System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm(System::String strName)=0

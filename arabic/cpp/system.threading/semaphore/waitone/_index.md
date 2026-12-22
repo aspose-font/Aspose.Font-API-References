@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Semaphore::WaitOne"
+title: "System::Threading::Semaphore::WaitOne طريقة"
 linktitle: "WaitOne"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Semaphore::WaitOne. تُقفل semaphore. تُجري انتظارًا غير محدود إذا لزم الأمر في C++."
+description: "System::Threading::Semaphore::WaitOne طريقة. يقفل semaphore. ينفذ انتظارًا غير محدود إذا كان ذلك ضروريًا في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/semaphore/waitone/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/semaphore/waitone/
 ## Semaphore::WaitOne() method
 
 
-يقفل الـ Semaphore. ينفذ انتظارًا غير محدود إذا لزم الأمر.
+يقفل semaphore. يقوم بالانتظار غير المحدود إذا كان ضرورياً.
 
 ```cpp
 virtual bool System::Threading::Semaphore::WaitOne() override
@@ -19,7 +19,7 @@ virtual bool System::Threading::Semaphore::WaitOne() override
 
 ### ReturnValue
 
-دائمًا تُعيد true لأنه لا يُعيد إلا بعد قفل semaphore.
+دائمًا ما يُعيد true لأنه لا يُعيد إلا عندما يكون semaphore مقفلًا.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual bool System::Threading::Semaphore::WaitOne() override
 ## Semaphore::WaitOne(int) method
 
 
-يقفل الـ Semaphore. ينفذ انتظارًا إذا لزم الأمر.
+يقفل semaphore. يقوم بالانتظار إذا كان ضرورياً.
 
 ```cpp
 virtual bool System::Threading::Semaphore::WaitOne(int millisecondsTimeout) override
@@ -38,11 +38,11 @@ virtual bool System::Threading::Semaphore::WaitOne(int millisecondsTimeout) over
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| millisecondsTimeout | int | مهلة الانتظار بالمللي ثانية. |
+| millisecondsTimeout | int | مهلة الانتظار بالميليثانية. |
 
 ### ReturnValue
 
-تُعيد true إذا تم قفل semaphore أو false إذا تجاوزت المهلة.
+يرجع true إذا كان القفل (semaphore) مقفلًا أو false إذا تجاوزت المهلة.
 
 ## انظر أيضًا
 

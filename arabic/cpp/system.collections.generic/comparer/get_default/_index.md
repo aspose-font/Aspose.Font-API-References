@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::Comparer::get_Default"
 linktitle: "get_Default"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::Comparer::get_Default. تُرجع مُقارن ترتيب افتراضي للنوع المحدد بواسطة الوسيط العام في C++."
+description: "طريقة System::Collections::Generic::Comparer::get_Default. تُرجع مُقارن ترتيب فرز افتراضي للنوع المحدد بواسطة الوسيط العام في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/comparer/get_default/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/comparer/get_default/
 ## Comparer::get_Default method
 
 
-يرجع مقارن ترتيب فرز افتراضي للنوع المحدد بواسطة الوسيط العام.
+يرجع مقارن ترتيب فرز افتراضي للنوع المحدد بواسطة المعامل العام.
 
 ```cpp
 static SharedPtr<IComparer<T>> System::Collections::Generic::Comparer<T>::get_Default()
@@ -19,7 +19,7 @@ static SharedPtr<IComparer<T>> System::Collections::Generic::Comparer<T>::get_De
 
 ### ReturnValue
 
-كائن يرث [System.Collections.Generic.Comparer](../) ويعمل كمقارن ترتيب للنوع T.
+كائن يرث [System.Collections.Generic.Comparer](../) ويعمل كمقارن ترتيب فرز للنوع T.
 
 ## انظر أيضًا
 

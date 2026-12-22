@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::set_InnerText طريقة"
+title: "طريقة System::Xml::XmlCharacterData::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCharacterData::set_InnerText طريقة. يضبط القيم المدمجة للعقدة وجميع أبناء العقدة في C++."
+description: "طريقة System::Xml::XmlCharacterData::set_InnerText. تقوم بتعيين القيم المتسلسلة للعقدة وجميع أبناء العقدة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlcharacterdata/set_innertext/
@@ -19,7 +19,7 @@ void System::Xml::XmlCharacterData::set_InnerText(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

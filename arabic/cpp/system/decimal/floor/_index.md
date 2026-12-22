@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Decimal::Floor"
-linktitle: "الطابق"
+linktitle: "Floor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::Floor. تُرجع أكبر قيمة صحيحة تكون أصغر من أو تساوي القيمة المحددة في C++."
+description: "طريقة System::Decimal::Floor. تُرجع أكبر قيمة صحيحة أصغر من أو تساوي القيمة المحددة في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system/decimal/floor/
@@ -23,11 +23,10 @@ static Decimal System::Decimal::Floor(const Decimal &d)
 
 ### ReturnValue
 
-أكبر قيمة صحيحة تكون أصغر من أو تساوي **d**
+أكبر قيمة صحيحة أصغر من أو تساوي **d**
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

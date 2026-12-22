@@ -4,7 +4,7 @@ linktitle: "Set"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Set. تنفّذ ترجمة نمط ''var'' في C++."
 type: docs
-weight: 37100
+weight: 39100
 url: /ar/cpp/system/set/
 ---
 ## System::Set method
@@ -23,8 +23,8 @@ template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| var | ExpressionT\& | مرجع إلى المتغيّر الذي سيُتهيّأ. |
-| قيمة | const ExpressionT\& | القيمة التي ستُعيّن للمتغيّر. |
+| var | ExpressionT\\& | مرجع إلى المتغيّر الذي سيتم تهيئته. |
+| القيمة | const ExpressionT\& | القيمة التي سيتم تعيينها للمتغيّر. |
 
 ### ReturnValue
 

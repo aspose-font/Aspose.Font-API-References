@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified طريقة"
 linktitle: "set_LastModified"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::set_LastModified. تحدد قيمة رأس ''Last-Modified'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_LastModified طريقة. يحدد قيمة رأس ''Last-Modified'' في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/set_lastmodified/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_LastModified(Nullable<D
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
+| القيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::get_Year"
+title: "System::DateTime::get_Year طريقة"
 linktitle: "get_Year"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::get_Year. تُرجع السنة التي يمثلها الكائن الحالي في C++."
+description: "System::DateTime::get_Year طريقة. تُرجع السنة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system/datetime/get_year/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/get_year/
 ## DateTime::get_Year method
 
 
-يعيد السنة التي يمثلها الكائن الحالي.
+يعيد السنة الممثلة بالكائن الحالي.
 
 ```cpp
 int System::DateTime::get_Year() const

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IKVCollection::Contains"
+title: "System::Collections::Generic::IKVCollection::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::Contains. يتحقق مما إذا كان العنصر موجودًا في الحاوية في C++."
+description: "System::Collections::Generic::IKVCollection::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في الحاوية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/ikvcollection/contains/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Contains(const T &i
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

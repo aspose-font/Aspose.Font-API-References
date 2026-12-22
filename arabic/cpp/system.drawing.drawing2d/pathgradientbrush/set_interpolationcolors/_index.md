@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors"
 linktitle: "set_InterpolationColors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors طريقة. يحدد قيمة تُعرّف تدرجًا خطيًا متعدد الألوان في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors. تُعيّن قيمة تُعرّف تدرجًا خطيًا متعدد الألوان في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
 ## PathGradientBrush::set_InterpolationColors method
 
 
-يضبط قيمة تُعرّف تدرّجًا خطيًا متعدد الألوان.
+يضبط قيمة تُعرّف تدرجًا خطيًا متعدد الألوان.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(const SharedPtr<ColorBlend> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(cons
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<ColorBlend\>\& | القيمة المراد تعيينها |
+| القيمة | const SharedPtr\<ColorBlend\>\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::UdpClient::Send method"
-linktitle: "إرسال"
+title: "طريقة System::Net::Sockets::UdpClient::Send"
+linktitle: "يعطل المقبس للإرسال."
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::UdpClient::Send method. يرسل حزمة UDP إلى مضيف بعيد في C++."
+description: "طريقة System::Net::Sockets::UdpClient::Send. تُرسل حزمة UDP إلى مضيف بعيد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.sockets/udpclient/send/
@@ -46,8 +46,8 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | مصفوفة من النوع [Byte](../../../system/byte/) للإرسال |
 | بايتات | int32_t | عدد البايتات في الحزمة. |
-| اسم المضيف | String | اسم المضيف البعيد. |
-| منفذ | int32_t | رقم المنفذ البعيد. |
+| اسم المضيف | سلسلة | اسم المضيف البعيد. |
+| المنفذ | int32_t | رقم منفذ بعيد. |
 
 ### ReturnValue
 
@@ -74,7 +74,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | مصفوفة من النوع [Byte](../../../system/byte/) للإرسال |
 | بايتات | int32_t | عدد البايتات في الحزمة. |
-| endPoint | System::SharedPtr\<IPEndPoint\> | [IPEndPoint](../../../system.net/ipendpoint/) الذي يمثل المضيف والمنفذ الذي يُرسل إليه الحزمة. |
+| endPoint | System::SharedPtr\<IPEndPoint\> | كائن [IPEndPoint](../../../system.net/ipendpoint/) يمثل المضيف والمنفذ الذي يُرسل إليه الحزمة. |
 
 ### ReturnValue
 

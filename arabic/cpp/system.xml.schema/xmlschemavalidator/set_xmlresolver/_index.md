@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaValidator::set_XmlResolver"
+title: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver method"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::set_XmlResolver. تُعيّن كائن XmlResolver المستخدم لحل عناصر xs:import و xs:include بالإضافة إلى سمات xsi:schemaLocation و xsi:noNamespaceSchemaLocation في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver method. تُعيّن كائن XmlResolver المستخدم لحل عناصر xs:import و xs:include بالإضافة إلى سمات xsi:schemaLocation و xsi:noNamespaceSchemaLocation في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/set_xmlresolver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemavalidator/set_xmlresolver/
 ## XmlSchemaValidator::set_XmlResolver method
 
 
-يُعيّن كائن [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل عناصر **xs:import** و **xs:include** بالإضافة إلى سمات **xsi:schemaLocation** و **xsi:noNamespaceSchemaLocation**.
+تُعيّن الكائن [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل عناصر **xs:import** و **xs:include** بالإضافة إلى سمات **xsi:schemaLocation** و **xsi:noNamespaceSchemaLocation**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_XmlResolver(const SharedPtr<Sy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<System::Xml::XmlResolver\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

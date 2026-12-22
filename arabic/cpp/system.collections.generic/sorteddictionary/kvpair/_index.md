@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/kvpair/
 ## KVPair typedef
 
 
-نوع زوج المفتاح والقيمة.
+نوع زوج المفتاح-القيمة.
 
 ```cpp
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::SortedDictionary< TKey, TValue >::KVPair

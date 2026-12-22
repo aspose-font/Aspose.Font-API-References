@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetEra في System::Globalization::ChineseLunisolarCalendar"
+title: "طريقة System::Globalization::ChineseLunisolarCalendar::GetEra"
 linktitle: "GetEra"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetEra في System::Globalization::ChineseLunisolarCalendar. يحصل على العصر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::ChineseLunisolarCalendar::GetEra. يحصل على العصر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/getera/

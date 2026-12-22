@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Zero حقل"
+title: "حقل System::Decimal::Zero"
 linktitle: "صفر"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::Zero حقل. يمثل الرقم 0 في C++."
+description: "حقل System::Decimal::Zero. يمثل الرقم 0 في C++."
 type: docs
 weight: 6400
 url: /ar/cpp/system/decimal/zero/

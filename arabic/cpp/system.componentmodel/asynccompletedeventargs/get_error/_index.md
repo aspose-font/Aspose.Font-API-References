@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::AsyncCompletedEventArgs::get_Error"
+title: "System::ComponentModel::AsyncCompletedEventArgs::get_Error method"
 linktitle: "get_Error"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::AsyncCompletedEventArgs::get_Error. يحصل على قيمة تشير إلى الخطأ الذي حدث أثناء عملية غير متزامنة في C++."
+description: "System::ComponentModel::AsyncCompletedEventArgs::get_Error method. يحصل على قيمة تشير إلى الخطأ الذي حدث أثناء عملية غير متزامنة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.componentmodel/asynccompletedeventargs/get_error/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/asynccompletedeventargs/get_error/
 ## AsyncCompletedEventArgs::get_Error method
 
 
-يحصل على قيمة تُشير إلى الخطأ الذي حدث أثناء عملية غير متزامنة.
+يحصل على قيمة تشير إلى الخطأ الذي حدث أثناء العملية غير المتزامنة.
 
 ```cpp
 const System::Exception & System::ComponentModel::AsyncCompletedEventArgs::get_Error() const
@@ -19,7 +19,7 @@ const System::Exception & System::ComponentModel::AsyncCompletedEventArgs::get_E
 
 ### ReturnValue
 
-مثال [System.Exception](../../../system/exception/)، إذا حدث خطأ أثناء عملية غير متزامنة وإلا يكون null.
+كائن [System.Exception](../../../system/exception/)، إذا حدث خطأ أثناء عملية غير متزامنة وإلا يكون null.
 
 ## انظر أيضًا
 

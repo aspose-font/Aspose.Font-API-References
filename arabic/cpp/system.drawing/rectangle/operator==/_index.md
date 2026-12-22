@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Rectangle::operator=="
+title: "System::Drawing::Rectangle::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::operator==. تُرجع دائمًا false في C++."
+description: "System::Drawing::Rectangle::operator== طريقة. تُعيد دائمًا false في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/rectangle/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/operator==/
 ## Rectangle::operator== method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Drawing::Rectangle::operator==(std::nullptr_t) const

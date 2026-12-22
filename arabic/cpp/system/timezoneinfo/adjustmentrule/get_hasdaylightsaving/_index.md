@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving"
+title: "System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving method"
 linktitle: "get_HasDaylightSaving"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving. للاستخدام الداخلي فقط في C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving method. للاستخدام الداخلي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system/timezoneinfo/adjustmentrule/get_hasdaylightsaving/

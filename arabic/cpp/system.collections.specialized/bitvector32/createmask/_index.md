@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::BitVector32::CreateMask"
+title: "System::Collections::Specialized::BitVector32::CreateMask method"
 linktitle: "CreateMask"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::BitVector32::CreateMask. تنشئ القناع الأول في سلسلة في C++."
+description: "System::Collections::Specialized::BitVector32::CreateMask method. ينشئ القناع الأول في سلسلة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.specialized/bitvector32/createmask/

@@ -19,11 +19,11 @@ T System::Collections::Generic::List<T>::FindLast(System::Predicate<T> match)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 
-قيمة العنصر المطابق أو nullptr إذا لم يتم العثور عليه.
+قيمة العنصر المتطابق أو nullptr إذا لم يُعثر عليه.
 
 ## انظر أيضًا
 

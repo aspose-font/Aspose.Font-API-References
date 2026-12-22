@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Find طريقة"
+title: "طريقة System::Collections::Generic::List::Find"
 linktitle: "Find"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::Find طريقة. يبحث عن العنصر الذي يطابق شرطًا محددًا في C++."
+description: "طريقة System::Collections::Generic::List::Find. تبحث عن عنصر يطابق شرطًا محددًا في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.collections.generic/list/find/
@@ -19,11 +19,11 @@ T System::Collections::Generic::List<T>::Find(System::Predicate<T> predicate)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| predicate | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 
-قيمة العنصر المطابق أو nullprtr إذا لم يتم العثور عليه
+قيمة العنصر المطابق أو nullprtr إذا لم يُعثر عليه.
 
 ## انظر أيضًا
 

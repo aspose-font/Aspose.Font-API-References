@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Seek طريقة"
-linktitle: "تحريك"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
 description: "System::Security::Cryptography::CryptoStream::Seek طريقة. يبحث عن الموضع في الدفق. غير مدعوم في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/seek/
 ## CryptoStream::Seek method
 
 
-يتم التمرير إلى موضع في الدفق. غير مدعوم.
+يتم تموضع الموضع في التدفق. غير مدعوم.
 
 ```cpp
 int64_t System::Security::Cryptography::CryptoStream::Seek(int64_t offset, IO::SeekOrigin origin) override

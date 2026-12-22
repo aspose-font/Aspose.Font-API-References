@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName method"
+title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName طريقة"
 linktitle: "SetName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName method. يضبط اسم الخط في الفهرس المحدد في C++."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName طريقة. يضبط اسم الخط في الفهرس المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
 يضبط اسم الخط في الفهرس المحدد.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(const System::String &name, int32_t index)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | System::String | [Font](../../../aspose.font/font/) اسم |
+| name | const System::String\& | [Font](../../../aspose.font/font/) اسم |
 | index | int32_t | [Font](../../../aspose.font/font/) فهرس |
 
 ## انظر أيضًا

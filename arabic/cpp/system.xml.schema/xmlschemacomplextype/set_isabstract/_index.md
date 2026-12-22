@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract"
 linktitle: "set_IsAbstract"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract. تحدد المعلومات التي تحدد ما إذا كان يمكن استخدام عنصر complexType في مستند الحالة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract. تُحدد المعلومات التي تحدد ما إذا كان يمكن استخدام عنصر complexType في مستند الحالة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/set_isabstract/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

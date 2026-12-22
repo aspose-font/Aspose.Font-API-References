@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Ttf::TtfFont::get_FontStyle"
+title: "Aspose::Font::Ttf::TtfFont::get_FontStyle طريقة"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfFont::get_FontStyle. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام في C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontStyle طريقة. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttf/ttffont/get_fontstyle/

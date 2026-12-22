@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Base تعريف نوع"
+title: "System::Text::RegularExpressions::CaptureCollection::Base typedef"
 linktitle: "Base"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Base تعريف نوع. النوع الأساسي في C++."
+description: "System::Text::RegularExpressions::CaptureCollection::Base typedef. النوع الأساسي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.text.regularexpressions/capturecollection/base/

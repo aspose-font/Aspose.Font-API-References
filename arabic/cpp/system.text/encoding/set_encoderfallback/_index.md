@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::set_EncoderFallback"
+title: "System::Text::Encoding::set_EncoderFallback طريقة"
 linktitle: "set_EncoderFallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::set_EncoderFallback. يحدد بديل الترميز في C++."
+description: "System::Text::Encoding::set_EncoderFallback طريقة. يحدد encoder fallback في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.text/encoding/set_encoderfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoding/set_encoderfallback/
 ## Encoding::set_EncoderFallback method
 
 
-يضبط تعويض المشفر.
+يضبط احتياطي المُشفّر.
 
 ```cpp
 void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value)
@@ -19,7 +19,7 @@ void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) كائن احتياطي. |
+| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) كائن fallback. |
 
 ## انظر أيضًا
 

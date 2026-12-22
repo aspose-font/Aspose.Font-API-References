@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes"
+title: "System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes طريقة"
 linktitle: "set_DoNotEscapeUriAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes. تعيين قيمة تشير إلى ما إذا كان XmlWriter لا يقوم بتشفير سمات URI في C++."
+description: "System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes طريقة. يحدد قيمة تشير إلى ما إذا كان XmlWriter لا يقوم بتهرب سمات URI في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlwritersettings/set_donotescapeuriattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/set_donotescapeuriattributes/
 ## XmlWriterSettings::set_DoNotEscapeUriAttributes method
 
 
-تعيين قيمة تشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) لا يقوم بتشفير سمات URI.
+يحدد قيمة تشير إلى ما إذا كان [XmlWriter](../../xmlwriter/) لا يقوم بتهرب سمات URI.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes(bool value)
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

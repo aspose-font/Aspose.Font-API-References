@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl حقل"
+title: "الحقل System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl"
 linktitle: "XmlDsigCanonicalizationWithCommentsUrl"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام الحقل XmlDsigCanonicalizationWithCommentsUrl في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الحقل XmlDsigCanonicalizationWithCommentsUrl من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.security.cryptography.xml/signedxml/xmldsigcanonicalizationwithcommentsurl/

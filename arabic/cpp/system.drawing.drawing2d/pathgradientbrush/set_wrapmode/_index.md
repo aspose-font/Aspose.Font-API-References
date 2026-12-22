@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode طريقة. يضبط وضع الالتفاف في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode. يحدد وضع الالتفاف في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/set_wrapmode/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_WrapMode(WrapMode value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | WrapMode | القيمة المراد تعيينها |
+| القيمة | WrapMode | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

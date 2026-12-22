@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetColorMatrices طريقة"
+title: "System::Drawing::Imaging::ImageAttributes::SetColorMatrices method"
 linktitle: "SetColorMatrices"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetColorMatrices طريقة. غير مُنفَّذ في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::SetColorMatrices. غير مُنفَّذة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing.imaging/imageattributes/setcolormatrices/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation طريقة"
+title: "طريقة Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation"
 linktitle: "EndCallbackOperation"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة EndCallbackOperation من فئة Aspose::Font::ICallbackStartEndOperations في C++."
+description: "كيفية استخدام طريقة EndCallbackOperation من الفئة Aspose::Font::ICallbackStartEndOperations في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/icallbackstartendoperations/endcallbackoperation/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font/icallbackstartendoperations/endcallbackoperation/
 
 
 ```cpp
-virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(System::SharedPtr<ICallbackOperationParams> args)=0
+virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(const System::SharedPtr<ICallbackOperationParams> &args)=0
 ```
 
 ## انظر أيضًا

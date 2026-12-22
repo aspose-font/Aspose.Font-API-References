@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::HijriCalendar::get_AlgorithmType"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::HijriCalendar::get_AlgorithmType. يحصل على نوع الخوارزمية في C++."
+description: "طريقة System::Globalization::HijriCalendar::get_AlgorithmType. تحصل على نوع الخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/hijricalendar/get_algorithmtype/

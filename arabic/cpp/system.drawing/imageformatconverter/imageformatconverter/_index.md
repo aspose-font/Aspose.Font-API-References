@@ -2,7 +2,7 @@
 title: "System::Drawing::ImageFormatConverter::ImageFormatConverter منشئ"
 linktitle: "ImageFormatConverter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::ImageFormatConverter::ImageFormatConverter منشئ. ينشئ نسخة جديدة من ImageFormatConverter في C++."
+description: "System::Drawing::ImageFormatConverter::ImageFormatConverter منشئ. ينشئ مثلاً جديداً من ImageFormatConverter في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/imageformatconverter/imageformatconverter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/imageformatconverter/imageformatconverter/
 ## ImageFormatConverter::ImageFormatConverter constructor
 
 
-ينشئ نسخة جديدة من [ImageFormatConverter](../).
+ينشئ مثيلاً جديدًا من [ImageFormatConverter](../).
 
 ```cpp
 System::Drawing::ImageFormatConverter::ImageFormatConverter()

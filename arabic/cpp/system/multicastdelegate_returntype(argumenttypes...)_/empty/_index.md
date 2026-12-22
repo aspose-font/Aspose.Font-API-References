@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty"
-linktitle: "فارغ"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty method"
+linktitle: "empty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty. تحدد ما إذا كانت مجموعة المفوضين فارغة في C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty method. يحدد ما إذا كانت مجموعة المفوضين فارغة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/empty/

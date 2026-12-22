@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext method"
+title: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext طريقة"
 linktitle: "FromCurrentSynchronizationContext"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext method. ينشئ TaskScheduler مرتبط بالخيط الحالي في C++."
+description: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext طريقة. ينشئ TaskScheduler مرتبط بالخيط الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading.tasks/taskscheduler/fromcurrentsynchronizationcontext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/taskscheduler/fromcurrentsynchronizationcont
 ## TaskScheduler::FromCurrentSynchronizationContext method
 
 
-ينشئ [TaskScheduler](../) مرتبط بالخيط الحالي.
+ينشئ [TaskScheduler](../) مرتبطًا بالخيط الحالي.
 
 ```cpp
 static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext()
@@ -24,7 +24,6 @@ static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::FromCur
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

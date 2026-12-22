@@ -7,24 +7,24 @@ type: docs
 weight: 400
 url: /ar/cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 يرخص المكوّن.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | System::SharedPtr\<System::IO::Stream\> | دفق يحتوي على الترخيص. |
+| دفق | const System::SharedPtr\<System::IO::Stream\>\& | دفق يحتوي على الترخيص. |
 ## ملاحظات
 
 
 
-استخدم هذه الطريقة لتحميل الترخيص من دفق.
+استخدم هذه الطريقة لتحميل الترخيص من تدفق.
 
 <javaName>void setLicense(java.io.InputStream stream)</javaName>
 ## انظر أيضًا
@@ -34,19 +34,19 @@ void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> str
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 يرخص المكوّن.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| licenseName | System::String | يمكن أن يكون اسم ملف كامل أو قصير<ms> أو اسم مورد مدمج</ms>. استخدم سلسلة فارغة للتبديل إلى وضع التقييم. |
+| licenseName | const System::String\& | يمكن أن يكون اسم ملف كامل أو قصير<ms> أو اسم مورد مدمج</ms>. استخدم سلسلة فارغة للتبديل إلى وضع التقييم. |
 ## ملاحظات
 
 
@@ -56,27 +56,27 @@ void Aspose::Font::License::SetLicense(System::String licenseName)
 
 <ms>
 
-2. المجلد الذي يحتوي على تجميع مكوّن **Aspose**.
+2. المجلد الذي يحتوي على تجميع المكوّن **Aspose**.
 
-3. المجلد الذي يحتوي على تجميع الاستدعاء الخاص بالعميل.
+3. المجلد الذي يحتوي على تجميع استدعاء العميل.
 
 4. المجلد الذي يحتوي على تجميع الدخول (بدء التشغيل).
 
-5. مورد مدمج في تجميع الاستدعاء الخاص بالعميل.
+5. مورد مدمج في تجميع استدعاء العميل.
 
 **Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. مسار صريح.
 
-2. مورد مدمج في تجميع الاستدعاء الخاص بالعميل.
+2. مورد مدمج في تجميع استدعاء العميل.
 
 </ms>
 
 <java>
 
-2. المجلد الذي يحتوي على ملف JAR لمكوّن **Aspose**.
+2. المجلد الذي يحتوي على ملف JAR مكوّن **Aspose**.
 
-3. المجلد الذي يحتوي على ملف JAR الخاص بالعميل.
+3. المجلد الذي يحتوي على ملف JAR استدعاء العميل.
 
 </java>
 

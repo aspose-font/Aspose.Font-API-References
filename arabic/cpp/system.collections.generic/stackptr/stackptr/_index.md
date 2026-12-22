@@ -33,7 +33,7 @@ System::Collections::Generic::StackPtr<T>::StackPtr(const SharedPtr<Stack<T>> &o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<Stack\<T\>\>\& | لإشارة إلى [Stack](../../stack/). |
+| obj | const SharedPtr\<Stack\<T\>\>\& | [Stack](../../stack/) للإشارة. |
 
 ## انظر أيضًا
 

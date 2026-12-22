@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::RotateFlip طريقة"
+title: "طريقة System::Drawing::Bitmap::RotateFlip"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::RotateFlip طريقة. يدور الصورة إلى مضاعفات 90 درجة ويقلبها في C++."
+description: "طريقة System::Drawing::Bitmap::RotateFlip. تدور الصورة بزاوية مضاعفة 90 درجة وتقوم بقلبها في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/bitmap/rotateflip/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/rotateflip/
 ## Bitmap::RotateFlip method
 
 
-يدور الصورة إلى مضاعفات 90 درجة ويقلبها.
+يدور الصورة بزاوية مضاعفة 90 درجة ويقلبها.
 
 ```cpp
 virtual void System::Drawing::Bitmap::RotateFlip(RotateFlipType rotate_flip_type) override

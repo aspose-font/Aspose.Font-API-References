@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders طريقة"
+title: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders method"
 linktitle: "GetImageDecoders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders طريقة. تُرجِع مصفوفة من كائنات ImageCodecInfo التي تمثل مُشفِّرات الصور المدعومة في C++."
+description: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders method. يرجع مصفوفة من كائنات ImageCodecInfo التي تمثل محولات الصور المدعومة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.imaging/imagecodecinfo/getimagedecoders/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imagecodecinfo/getimagedecoders/
 ## ImageCodecInfo::GetImageDecoders method
 
 
-تُرجِع مصفوفة من كائنات [ImageCodecInfo](../) التي تمثل مُشفِّرات الصور المدعومة.
+يرجع مصفوفة من كائنات [ImageCodecInfo](../) التي تمثل محولات الصور المدعومة.
 
 ```cpp
 static System::ArrayPtr<ImageCodecInfoPtr> System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders()

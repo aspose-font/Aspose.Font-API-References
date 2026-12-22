@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaCollection::Contains"
+title: "System::Xml::Schema::XmlSchemaCollection::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaCollection::Contains. تُرجع قيمة تُشير إلى ما إذا كان **targetNamespace** الخاص بـ XmlSchema المحدد موجودًا في المجموعة في C++."
+description: "System::Xml::Schema::XmlSchemaCollection::Contains طريقة. إرجاع قيمة تشير إلى ما إذا كان targetNamespace لـ XmlSchema المحدد موجودًا في المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemacollection/contains/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacollection/contains/
 ## XmlSchemaCollection::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-تُرجع قيمة تُشير إلى ما إذا كان **targetNamespace** الخاص بـ [XmlSchema](../../xmlschema/) المحدد موجودًا في المجموعة.
+إرجاع قيمة تشير إلى ما إذا كان **targetNamespace** لـ [XmlSchema](../../xmlschema/) المحدد موجودًا في المجموعة.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchema> &schema)
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchem
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | كائن الـ [XmlSchema](../../xmlschema/). |
+| schema | const SharedPtr\<XmlSchema\>\& | الكائن [XmlSchema](../../xmlschema/). |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchem
 ## XmlSchemaCollection::Contains(const String\&) method
 
 
-يعيد قيمة تشير إلى ما إذا كان مخطط بالمساحة الاسمية المحددة موجودًا في المجموعة.
+يعيد قيمة تشير إلى ما إذا كان هناك مخطط بالمساحة الاسمية المحددة موجودًا في المجموعة.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ns | const String\& | عنوان مساحة الاسم المرتبط بالمخطط. بالنسبة لمخططات XML، عادةً ما يكون هذا هو مساحة الاسم الهدف. |
+| ns | const String\& | عنوان مساحة الاسم المرتبط بالمخطط. بالنسبة لمخططات XML، سيكون هذا عادةً هو مساحة الاسم الهدف. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "typedef System::IO::BasicSystemIStreamWrapper::char_type"
+title: "تعريف النوع System::IO::BasicSystemIStreamWrapper::char_type"
 linktitle: "char_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام typedef System::IO::BasicSystemIStreamWrapper::char_type لفئة System::IO::BasicSystemIStreamWrapper في C++."
+description: "كيفية استخدام تعريف النوع System::IO::BasicSystemIStreamWrapper::char_type في فئة System::IO::BasicSystemIStreamWrapper بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/basicsystemistreamwrapper/char_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicsystemistreamwrapper/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::char_type = Elem
 ```
 
 ## انظر أيضًا

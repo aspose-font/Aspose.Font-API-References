@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntity::get_IsReadOnly طريقة"
+title: "طريقة System::Xml::XmlEntity::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlEntity::get_IsReadOnly طريقة. تُرجع قيمة تشير إلى ما إذا كانت العقدة للقراءة فقط في C++."
+description: "طريقة System::Xml::XmlEntity::get_IsReadOnly. تُرجع قيمة تُشير إلى ما إذا كانت العقدة للقراءة فقط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlentity/get_isreadonly/

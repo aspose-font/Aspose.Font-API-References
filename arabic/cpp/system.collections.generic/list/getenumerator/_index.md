@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::List::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::GetEnumerator. يحصل على المُعدِّد للتنقل عبر عناصر القائمة في C++."
+description: "طريقة System::Collections::Generic::List::GetEnumerator. يحصل على المُكرّر للتنقل عبر عناصر القائمة في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.collections.generic/list/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/getenumerator/
 ## List::GetEnumerator method
 
 
-يحصل على المكرّر للتنقل عبر عناصر القائمة.
+يحصل على المُعدد للتنقل عبر عناصر القائمة.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::List<T>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::List<T>::GetEnumerator() override
 
 ### ReturnValue
 
-مؤشر إلى المُعدد الذي تم إنشاؤه حديثًا.
+مؤشر إلى المُعدِّد الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

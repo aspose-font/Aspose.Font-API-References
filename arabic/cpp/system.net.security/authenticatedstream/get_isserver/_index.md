@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Security::AuthenticatedStream::get_IsServer"
+title: "System::Net::Security::AuthenticatedStream::get_IsServer طريقة"
 linktitle: "get_IsServer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::AuthenticatedStream::get_IsServer. تُرجع قيمة تُشير إلى ما إذا كان الجانب المحلي للاتصال هو الخادم في C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsServer طريقة. يعيد قيمة تشير إلى ما إذا كان الجانب المحلي للاتصال هو الخادم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.security/authenticatedstream/get_isserver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/authenticatedstream/get_isserver/
 ## AuthenticatedStream::get_IsServer method
 
 
-يعيد قيمة تشير إلى ما إذا كان الجانب المحلي للاتصال هو الخادم.
+يرجع قيمة تشير إلى ما إذا كان الطرف المحلي للاتصال هو الخادم.
 
 ```cpp
 virtual bool System::Net::Security::AuthenticatedStream::get_IsServer() const =0
@@ -19,7 +19,7 @@ virtual bool System::Net::Security::AuthenticatedStream::get_IsServer() const =0
 
 ### ReturnValue
 
-قيمة تُشير إلى ما إذا كان الجانب المحلي للاتصال هو الخادم.
+قيمة تشير إلى ما إذا كان الجانب المحلي للاتصال هو الخادم.
 
 ## انظر أيضًا
 

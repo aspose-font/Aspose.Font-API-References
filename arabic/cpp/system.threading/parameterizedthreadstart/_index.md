@@ -2,9 +2,9 @@
 title: "System::Threading::ParameterizedThreadStart typedef"
 linktitle: "ParameterizedThreadStart"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ParameterizedThreadStart typedef. دالة الخيط ذات معامل واحد في C++."
+description: "System::Threading::ParameterizedThreadStart typedef. دالة خيط ذات معامل واحد في C++."
 type: docs
-weight: 2100
+weight: 2400
 url: /ar/cpp/system.threading/parameterizedthreadstart/
 ---
 ## ParameterizedThreadStart typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system.threading/parameterizedthreadstart/
 [Thread](../thread/) function with single parameter.
 
 ```cpp
-using System::Threading::ParameterizedThreadStart =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::ParameterizedThreadStart = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## انظر أيضًا

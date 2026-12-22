@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString method"
 linktitle: "GetPublicKeyString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString طريقة. يحصل على المفتاح العام من الشهادة كسلسلة سداسية عشرية في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString method. يحصل على المفتاح العام من الشهادة كسلسلة سداسية عشرية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickeystring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getpu
 ## X509Certificate::GetPublicKeyString method
 
 
-يحصل على المفتاح العام من الشهادة كسلسلة سداسية عشرية.
+يسترجع المفتاح العام من الشهادة كسلسلة ست عشرية.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString() const

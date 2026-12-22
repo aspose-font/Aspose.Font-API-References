@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::Parse طريقة"
+title: "طريقة System::DateTime::Parse"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::Parse طريقة. يحول تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن DateTime المكافئ في C++."
+description: "طريقة System::DateTime::Parse. تُحوِّل تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن DateTime المكافئ في C++."
 type: docs
 weight: 6600
 url: /ar/cpp/system/datetime/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/parse/
 ## DateTime::Parse(const String\&) method
 
 
-يحول تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن [DateTime](../) المكافئ.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s)
@@ -27,7 +27,6 @@ static DateTime System::DateTime::Parse(const String &s)
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -62,7 +60,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -73,7 +70,7 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 ## DateTime::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يحول تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن [DateTime](../) المكافئ باستخدام معلومات تنسيق مخصصة للثقافة.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ باستخدام معلومات تنسيق خاصة بالثقافة.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -92,7 +89,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormat
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -111,7 +107,6 @@ static DateTime System::DateTime::Parse(const String &s, std::nullptr_t, Globali
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

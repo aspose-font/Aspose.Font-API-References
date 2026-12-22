@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::AsnEncodedData::AsnEncodedData"
+title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData منشئ"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::AsnEncodedData::AsnEncodedData. المنشئ في C++."
+description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/asnencodeddata/asnencodeddata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/asnencodeddata/asnencodeddata/
 ## AsnEncodedData::AsnEncodedData(const ByteArrayPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPtr &raw_data)
@@ -19,7 +19,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | البيانات المشفرة بتنسيق بايت خام. |
+| raw_data | const ByteArrayPtr\& | البيانات المشفرة في تنسيق بايت خام. |
 
 ## انظر أيضًا
 
@@ -48,13 +48,12 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<A
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsnEncodedData](../)
-* Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsnEncodedData::AsnEncodedData(const SharedPtr\<Oid\>\&, const ByteArrayPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<Oid> &oid, const ByteArrayPtr &raw_data)
@@ -64,7 +63,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) معرف البيانات المشفرة. |
-| raw_data | const ByteArrayPtr\& | البيانات المشفرة بتنسيق بايت خام. |
+| raw_data | const ByteArrayPtr\& | البيانات المشفرة في تنسيق بايت خام. |
 
 ## انظر أيضًا
 
@@ -77,7 +76,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 ## AsnEncodedData::AsnEncodedData(const String\&, const ByteArrayPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid, const ByteArrayPtr &raw_data)
@@ -87,7 +86,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) معرف البيانات المشفرة. |
-| raw_data | const ByteArrayPtr\& | البيانات المشفرة بتنسيق بايت خام. |
+| raw_data | const ByteArrayPtr\& | البيانات المشفرة في تنسيق بايت خام. |
 
 ## انظر أيضًا
 

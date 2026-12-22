@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::WriteEntityRef method"
+title: "System::Xml::XmlTextWriter::WriteEntityRef طريقة"
 linktitle: "WriteEntityRef"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteEntityRef. يكتب مرجع كيان على شكل &name; في C++."
+description: "System::Xml::XmlTextWriter::WriteEntityRef طريقة. يكتب مرجع كيان كـ &name; في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.xml/xmltextwriter/writeentityref/

@@ -4,7 +4,7 @@ linktitle: "EnumeratorPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Array::EnumeratorPtr typedef. اسم مستعار لنوع المؤشر المشترك الذي يشير إلى كائن IEnumerator يحتوي على عناصر من النوع T في C++."
 type: docs
-weight: 6300
+weight: 6500
 url: /ar/cpp/system/array/enumeratorptr/
 ---
 ## EnumeratorPtr typedef

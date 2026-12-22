@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocument::get_SchemaInfo"
+title: "System::Xml::XmlDocument::get_SchemaInfo طريقة"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::get_SchemaInfo. تُرجع مجموعة معلومات ما بعد التحقق من المخطط (PSVI) للعقدة في C++."
+description: "System::Xml::XmlDocument::get_SchemaInfo طريقة. تُرجع مجموعة معلومات ما بعد التحقق من المخطط (PSVI) للعقدة في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.xml/xmldocument/get_schemainfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/get_schemainfo/
 ## XmlDocument::get_SchemaInfo method
 
 
-يعيد مجموعة معلومات ما بعد التحقق من المخطط (PSVI) للعقدة.
+يعيد مجموعة معلومات ما بعد التحقق من صحة المخطط (PSVI) للعقدة.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlDocument::get_SchemaInfo() override

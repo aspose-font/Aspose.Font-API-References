@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultTask::set_Result"
+title: "System::Threading::Tasks::ResultTask::set_Result method"
 linktitle: "set_Result"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultTask::set_Result. تُعيّن قيمة النتيجة للمهمة في C++."
+description: "System::Threading::Tasks::ResultTask::set_Result method. يحدد قيمة النتيجة للمهمة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.threading.tasks/resulttask/set_result/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resulttask/set_result/
 ## ResultTask::set_Result method
 
 
-يضبط قيمة النتيجة للمهمة.
+يحدد قيمة النتيجة للمهمة.
 
 ```cpp
 void System::Threading::Tasks::ResultTask<T>::set_Result(const T &result)

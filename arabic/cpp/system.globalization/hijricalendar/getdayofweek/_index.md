@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::GetDayOfWeek طريقة"
+title: "طريقة System::Globalization::HijriCalendar::GetDayOfWeek"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HijriCalendar::GetDayOfWeek طريقة. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::HijriCalendar::GetDayOfWeek. تحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/hijricalendar/getdayofweek/
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::HijriCalendar::GetDayOfWeek(DateTime time) cons
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

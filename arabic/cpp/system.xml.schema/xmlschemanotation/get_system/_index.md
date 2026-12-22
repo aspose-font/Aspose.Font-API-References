@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaNotation::get_System"
+title: "System::Xml::Schema::XmlSchemaNotation::get_System طريقة"
 linktitle: "get_System"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaNotation::get_System. تُرجع معرف النظام في C++."
+description: "System::Xml::Schema::XmlSchemaNotation::get_System طريقة. يرجع المعرف النظامي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemanotation/get_system/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_System()
 
 ### ReturnValue
 
-معرف **system**. يجب أن تكون القيمة URI صالحة.
+المعرف **system**. يجب أن تكون القيمة URI صالحة.
 
 ## انظر أيضًا
 

@@ -2,15 +2,15 @@
 title: "فئة System::Boolean"
 linktitle: "Boolean"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Boolean. الفئة التي تحتفظ بالأعضاء الثابتة لنوع System.Boolean .Net في C++."
+description: "فئة System::Boolean. فئة تحتفظ بالأعضاء الثابتة لنوع System.Boolean .Net في C++."
 type: docs
-weight: 600
+weight: 800
 url: /ar/cpp/system/boolean/
 ---
 ## Boolean class
 
 
-الفئة التي تحتفظ بالأعضاء الثابتة لنوع [System.Boolean](./) .[Net](../../system.net/).
+فئة تحتفظ بالأعضاء الثابتة لنوع [System.Boolean](./) .[Net](../../system.net/).
 
 ```cpp
 class Boolean
@@ -42,7 +42,7 @@ int main()
   // إنشاء المتغيّر المنطقي.
   bool isWeekend = false;
 
-  // تحليل السلسلة المدخلة وطباعة النتيجة.
+  // قم بتحليل السلسلة المدخلة واطبع النتيجة.
   if (Boolean::TryParse(u"True", isWeekend))
   {
     std::cout << "Is weekend: " << (isWeekend ? "Yes" : "No");

@@ -18,7 +18,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 ## TimeSpan::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة ومزود الصيغة والأنماط.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغ المحددة، ومزود الصيغة، والأنماط.
 
 ```cpp
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
@@ -59,10 +57,10 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) من سلاسل الصيغ. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
-| الأنماط | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
+| styles | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
 
 ### ReturnValue
 
@@ -70,7 +68,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -108,7 +104,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 ## TimeSpan::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) method
 
 
-يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة ومزود الصيغة والأنماط.
+يحوّل السلسلة إلى كائن [TimeSpan](../) مكافئ باستخدام الصيغة المحددة، ومزود الصيغة، والأنماط.
 
 ```cpp
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
@@ -147,10 +141,10 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
+| الإدخال | const String\& | السلسلة المدخلة. |
 | صيغة | const String\& | سلسلة صيغة قياسية أو مخصصة. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مزود الصيغة الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
-| الأنماط | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
+| styles | Globalization::TimeSpanStyles | يحدد العناصر التي قد تكون موجودة في السلسلة المدخلة. |
 
 ### ReturnValue
 
@@ -158,7 +152,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme طريقة"
 linktitle: "get_Scheme"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme طريقة. معلومات RTTI في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/authenticationheadervalue/get_scheme/
@@ -23,7 +23,7 @@ String System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme()
 ## ملاحظات
 
 
-يعيد المخطط الذي يمكن استخدامه للتفويض.
+يسترجع المخطط الذي يمكن استخدامه للتفويض.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

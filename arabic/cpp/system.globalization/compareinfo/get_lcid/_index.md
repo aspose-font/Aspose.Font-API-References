@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::get_LCID طريقة"
+title: "طريقة System::Globalization::CompareInfo::get_LCID"
 linktitle: "get_LCID"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::get_LCID طريقة. يحصل على معرف LCID للثقافة المرتبطة بالمقارن في C++."
+description: "طريقة System::Globalization::CompareInfo::get_LCID. يحصل على LCID للثقافة المرتبطة بالمقارن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/compareinfo/get_lcid/

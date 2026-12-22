@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType طريقة"
 linktitle: "get_DispositionType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType method. معلومات RTTI في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_dispositiontype/

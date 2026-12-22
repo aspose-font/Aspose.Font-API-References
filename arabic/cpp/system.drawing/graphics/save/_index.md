@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::Save method"
-linktitle: "Save"
+linktitle: "حفظ"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Graphics::Save method. يحفظ الحالة الحالية لهذا الكائن ويعيد الحالة المحفوظة في C++."
 type: docs

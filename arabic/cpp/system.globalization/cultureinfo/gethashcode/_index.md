@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Globalization::CultureInfo::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::GetHashCode. يرجع رمز التجزئة للكائن في C++."
+description: "طريقة System::Globalization::CultureInfo::GetHashCode. تُرجع رمز التجزئة للكائن في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.globalization/cultureinfo/gethashcode/

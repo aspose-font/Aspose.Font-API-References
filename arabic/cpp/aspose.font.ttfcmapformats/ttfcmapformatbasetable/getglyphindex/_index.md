@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex طريقة"
 linktitle: "GetGlyphIndex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex. يحصل على فهرس الشكل لرمز حرف معين في C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex طريقة. يحصل على فهرس الحرف لرمز حرف معين في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/getglyphindex/
@@ -23,7 +23,7 @@ virtual uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphI
 
 ### ReturnValue
 
-فهرس الشكل
+فهرس الحرف
 
 ## انظر أيضًا
 

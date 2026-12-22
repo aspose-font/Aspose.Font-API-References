@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_DataSet طريقة"
+title: "طريقة System::Data::DataTable::get_DataSet"
 linktitle: "get_DataSet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataTable::get_DataSet طريقة. يحصل على مجموعة البيانات التي ينتمي إليها الجدول في C++."
+description: "طريقة System::Data::DataTable::get_DataSet. يحصل على مجموعة البيانات التي ينتمي إليها الجدول في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data/datatable/get_dataset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data/datatable/get_dataset/
 ## DataTable::get_DataSet method
 
 
-يحصل على مجموعة البيانات التي ينتمي إليها الجدول.
+يحصل على جدول مجموعة البيانات التي ينتمي إليها.
 
 ```cpp
 System::SharedPtr<DataSet> System::Data::DataTable::get_DataSet()

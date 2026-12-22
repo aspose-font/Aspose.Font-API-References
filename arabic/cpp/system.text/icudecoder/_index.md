@@ -1,10 +1,10 @@
 ---
-title: "System::Text::ICUDecoder class"
+title: "فئة System::Text::ICUDecoder"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::ICUDecoder class. مُفكّك يستخدم ICU في عملية فك الترميز. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Text::ICUDecoder. المُفكّك الذي يستخدم ICU لفك الترميز. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ar/cpp/system.text/icudecoder/
 ---
 ## ICUDecoder class
@@ -28,14 +28,14 @@ class ICUDecoder : public System::Text::Decoder
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | احصل على الأحرف الناتجة عن فك ترميز مخزن مؤقت. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) | احصل على الأحرف الناتجة عن فك ترميز مخزن مؤقت. |
 | virtual [GetChars](./getchars/)(const uint8_t *, int, char_t *, int, bool) | احصل على الأحرف الناتجة عن فك ترميز مخزن مؤقت. |
-| [ICUDecoder](./icudecoder/)(ICUEncoding *) | المُنشئ. |
+| [ICUDecoder](./icudecoder/)(ICUEncoding *) | منشئ. |
 | virtual [Reset](./reset/)() | يضبط المتغيرات الداخلية إلى الحالة الأولية. |
 | virtual [~ICUDecoder](./~icudecoder/)() | المدمر. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Base](./base/) | نوع [Base](./base/). |
+| [Base](./base/) | [Base](./base/) نوع. |
 ## انظر أيضًا
 
 * Class [Decoder](../decoder/)

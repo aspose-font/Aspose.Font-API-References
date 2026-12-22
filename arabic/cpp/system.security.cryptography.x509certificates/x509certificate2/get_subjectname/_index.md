@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName طريقة"
 linktitle: "get_SubjectName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName طريقة. يسترجع اسم الموضوع من شهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName طريقة. يحصل على اسم الموضوع من شهادة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_subjectname/

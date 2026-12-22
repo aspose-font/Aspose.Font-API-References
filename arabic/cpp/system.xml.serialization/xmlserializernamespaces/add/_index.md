@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::Add"
-linktitle: "Add"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::Add طريقة"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Serialization::XmlSerializerNamespaces::Add. تُضيف زوجًا من البادئة والمساحة الاسمية إلى كائن Serialization::XmlSerializerNamespaces في C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::Add طريقة. يضيف زوجًا من البادئة والمساحة الاسمية إلى كائن Serialization::XmlSerializerNamespaces في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/add/
 ## XmlSerializerNamespaces::Add method
 
 
-تضيف زوجًا من البادئة والمساحة الاسمية إلى كائن [Serialization::XmlSerializerNamespaces](../).
+يضيف زوجًا من البادئة والمساحة الاسمية إلى كائن [Serialization::XmlSerializerNamespaces](../).
 
 ```cpp
 void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &prefix, const String &ns)

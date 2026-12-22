@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetHeaders method"
+title: "طريقة System::Web::Services::Protocols::SoapMessage::SetHeaders"
 linktitle: "SetHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::SetHeaders. تقوم بتعيين مجموعة رؤوس SOAP في C++."
+description: "طريقة System::Web::Services::Protocols::SoapMessage::SetHeaders. يحدد مجموعة رؤوس SOAP في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.web.services.protocols/soapmessage/setheaders/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetHeaders(System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرؤوس | System::SharedPtr\<SoapHeaderCollection\> | مجموعة رؤوس SOAP التي سيتم تعيينها. |
+| headers | System::SharedPtr\<SoapHeaderCollection\> | مجموعة رؤوس SOAP التي يجب تعيينها. |
 
 ## انظر أيضًا
 

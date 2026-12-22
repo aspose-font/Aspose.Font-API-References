@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize طريقة"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize. يحصل على حجم المفتاح المستخدم من قبل الخوارزمية في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize طريقة. يحصل على حجم المفتاح المستخدم من قبل الخوارزمية في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keysize/

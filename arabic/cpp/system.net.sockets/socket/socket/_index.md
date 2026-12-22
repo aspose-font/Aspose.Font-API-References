@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Socket منشئ"
+title: "System::Net::Sockets::Socket::Socket مُنشئ"
 linktitle: "Socket"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::Socket منشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::Sockets::Socket::Socket مُنشئ. يُنشئ مثالًا جديدًا في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.sockets/socket/socket/
@@ -19,7 +19,7 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::AddressFamily address
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| addressFamily | System::Net::Sockets::AddressFamily | عائلة العناوين. |
+| addressFamily | System::Net::Sockets::AddressFamily | فئة العنوان. |
 | socketType | System::Net::Sockets::SocketType | نوع المقبس. |
 | protocolType | System::Net::Sockets::ProtocolType | نوع البروتوكول. |
 

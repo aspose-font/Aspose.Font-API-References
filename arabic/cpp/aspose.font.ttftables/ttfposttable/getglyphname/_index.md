@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphName طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfPostTable::GetGlyphName"
 linktitle: "GetGlyphName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphName طريقة. يحصل على اسم الرمز حسب فهرس الرمز في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfPostTable::GetGlyphName. يحصل على اسم الحرف بناءً على فهرس الحرف في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font.ttftables/ttfposttable/getglyphname/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfposttable/getglyphname/
 ## TtfPostTable::GetGlyphName method
 
 
-يحصل على اسم glyph حسب فهرس glyph.
+يحصل على اسم glyph حسب مؤشر glyph.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfPostTable::GetGlyphName(uint32_t glyphIndex)
@@ -19,11 +19,11 @@ System::String Aspose::Font::TtfTables::TtfPostTable::GetGlyphName(uint32_t glyp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | uint32_t | فهرس الشكل. |
+| glyphIndex | uint32_t | فهرس الحرف. |
 
 ### ReturnValue
 
-اسم الرمز. عندما لا يتم توفير معلومات اسم PostScript للرموز في ملف الخط هذا، يُرجع null.
+اسم الحرف. عندما لا يتم توفير معلومات اسم PostScript للأحرف في ملف الخط هذا، يُرجع null.
 
 ## انظر أيضًا
 

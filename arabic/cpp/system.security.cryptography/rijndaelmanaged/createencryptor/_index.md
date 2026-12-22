@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RijndaelManaged::CreateEncryptor"
+title: "System::Security::Cryptography::RijndaelManaged::CreateEncryptor طريقة"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RijndaelManaged::CreateEncryptor. ينشئ كائن تشفير مع المعلمات المحددة بواسطة كائن الخوارزمية في C++."
+description: "System::Security::Cryptography::RijndaelManaged::CreateEncryptor طريقة. ينشئ كائن تشفير مع المعلمات المحددة بواسطة كائن الخوارزمية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rijndaelmanaged/createencryptor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rijndaelmanaged/createencryptor/
 ## RijndaelManaged::CreateEncryptor() method
 
 
-ينشئ كائن التشفير مع معلمات محددة بواسطة كائن الخوارزمية.
+ينشئ كائن تشفير مع معلمات محددة بواسطة كائن الخوارزمية.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## RijndaelManaged::CreateEncryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-ينشئ كائن التشفير مع معلمات صريحة.
+ينشئ كائن تشفير مع معلمات صريحة.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::CreateEncryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 
 ### ReturnValue
 
-كائن المشفر الذي تم إنشاؤه حديثًا.
+كائن التشفير الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

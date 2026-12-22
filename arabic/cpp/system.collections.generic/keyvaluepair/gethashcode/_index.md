@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::KeyValuePair::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Collections::Generic::KeyValuePair::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyValuePair::GetHashCode. تحسب تجزئة زوج المفتاح والقيمة عن طريق XOR لتجزئات المفتاح والقيمة في C++."
+description: "System::Collections::Generic::KeyValuePair::GetHashCode طريقة. يحسب تجزئة زوج المفتاح والقيمة عن طريق XOR لتجزئات المفتاح'' و القيمة'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/keyvaluepair/gethashcode/

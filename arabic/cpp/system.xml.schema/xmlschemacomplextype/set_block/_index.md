@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::set_Block طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexType::set_Block"
 linktitle: "set_Block"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_Block طريقة. يضبط خاصية الحظر في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexType::set_Block. تُعيّن صفة block في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/set_block/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplextype/set_block/
 ## XmlSchemaComplexType::set_Block method
 
 
-يضبط الخاصية **block**.
+يضبط السمة **block**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexType::set_Block(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_Block(XmlSchemaDerivationMet
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaDerivationMethod | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaDerivationMethod | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

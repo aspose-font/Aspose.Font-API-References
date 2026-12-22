@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::get_QualifiedName"
+title: "System::Xml::Schema::XmlSchemaType::get_QualifiedName طريقة"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::get_QualifiedName. تُرجع الاسم المؤهل للنوع المبني من الخاصية **Name** لهذا النوع. هذه قيمة بعد تجميع المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName طريقة. يعيد الاسم المؤهل للنوع المبني من الخاصية **Name** لهذا النوع. هذه قيمة ما بعد تجميع المخطط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschematype/get_qualifiedname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_qualifiedname/
 ## XmlSchemaType::get_QualifiedName method
 
 
-يرجع الاسم المؤهل للنوع المبني من السمة **Name** لهذا النوع. هذه قيمة بعد تجميع المخطط.
+يعيد الاسم المؤهل للنوع المبني من الخاصية **Name** لهذا النوع. هذه قيمة بعد تجميع المخطط.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaType::get_QualifiedName()

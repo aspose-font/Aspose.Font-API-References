@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Glyphs::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::operator==. يرجع true إذا كان معرفا الحرفين متساويين في C++."
+description: "طريقة Aspose::Font::Glyphs::operator==. تُعيد true إذا كان معرّفا القالبين متساويين في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font.glyphs/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/operator==/
 ## Aspose::Font::Glyphs::operator==(const System::SharedPtr\<GlyphId\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-يرجع true إذا كان معرفا الحرفين متساويين.
+يعيد true إذا كان معرّفا القالبين متساويين.
 
 ```cpp
 bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, const System::SharedPtr<System::Object> &obj2)
@@ -45,8 +45,8 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphUInt32Id> &ob
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | const System::SharedPtr\<GlyphUInt32Id\>\& | معرف glyph الأول للمقارنة |
-| obj2 | const System::SharedPtr\<System::Object\>\& | معرف glyph الثاني للمقارنة |
+| obj1 | const System::SharedPtr\<GlyphUInt32Id\>\& | معرّف glyph الأول للمقارنة |
+| obj2 | const System::SharedPtr\<System::Object\>\& | معرّف glyph الثاني للمقارنة |
 
 ### ReturnValue
 

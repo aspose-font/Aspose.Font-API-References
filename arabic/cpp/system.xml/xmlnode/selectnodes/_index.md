@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::SelectNodes"
+title: "System::Xml::XmlNode::SelectNodes طريقة"
 linktitle: "SelectNodes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::SelectNodes. تختار قائمة من العقد التي تطابق تعبير XPath في C++."
+description: "System::Xml::XmlNode::SelectNodes طريقة. يحدد قائمة من العقد التي تطابق تعبير XPath في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.xml/xmlnode/selectnodes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/selectnodes/
 ## XmlNode::SelectNodes(const String\&) method
 
 
-تختار قائمة من العقد التي تطابق تعبير [XPath](../../../system.xml.xpath/).
+يحدد قائمة من العقد التي تطابق تعبير [XPath](../../../system.xml.xpath/).
 
 ```cpp
 SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
@@ -36,7 +36,7 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
 ## XmlNode::SelectNodes(const String\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-تختار قائمة من العقد التي تطابق تعبير [XPath](../../../system.xml.xpath/). يتم حل أي بادئات موجودة في تعبير [XPath](../../../system.xml.xpath/) باستخدام [XmlNamespaceManager](../../xmlnamespacemanager/) المقدم.
+يحدد قائمة من العقد التي تطابق تعبير [XPath](../../../system.xml.xpath/). أي بادئات تم العثور عليها في تعبير [XPath](../../../system.xml.xpath/) يتم حلها باستخدام [XmlNamespaceManager](../../xmlnamespacemanager/) المقدم.
 
 ```cpp
 SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath, const SharedPtr<XmlNamespaceManager> &nsmgr)
@@ -46,7 +46,7 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath, co
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | xpath | const String\& | تعبير [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | ‏[XmlNamespaceManager](../../xmlnamespacemanager/) لاستخدامه في حل المساحات الاسمية للبادئات في تعبير [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | [XmlNamespaceManager](../../xmlnamespacemanager/) لاستخدامه في حل المساحات الاسمية للبادئات في تعبير [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob"
+title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob طريقة"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob. تصدر كتلة تحتوي على معلومات المفتاح في C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob طريقة. يصدر كتلة تحتوي على معلومات المفتاح في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/icspasymmetricalgorithm/exportcspblob/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ICspAsymmetricAlgorithm::Ex
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| include_private_parameters | bool | True لتضمين المفتاح الخاص، false خلاف ذلك. |
+| include_private_parameters | bool | صحيح لتضمين المفتاح الخاص، خطأ خلاف ذلك. |
 
 ### ReturnValue
 

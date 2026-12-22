@@ -1,8 +1,8 @@
 ---
-title: "المنشئ System::Diagnostics::PerformanceCounter::PerformanceCounter"
+title: "منشئ System::Diagnostics::PerformanceCounter::PerformanceCounter"
 linktitle: "PerformanceCounter"
 second_title: "Aspose.Font لـ C++"
-description: "المنشئ System::Diagnostics::PerformanceCounter::PerformanceCounter. ينشئ عداد أداء في C++."
+description: "منشئ System::Diagnostics::PerformanceCounter::PerformanceCounter. ينشئ عداد أداء في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.diagnostics/performancecounter/performancecounter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/performancecounter/performancecounter/
 ## PerformanceCounter::PerformanceCounter() constructor
 
 
-ينشئ عداد أداء.
+ينشئ عدّاد الأداء.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter()
@@ -24,7 +24,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter()
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&) constructor
 
 
-ينشئ عداد أداء لفئة محددة.
+ينشئ عدّاد أداء لفئة محددة.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name)

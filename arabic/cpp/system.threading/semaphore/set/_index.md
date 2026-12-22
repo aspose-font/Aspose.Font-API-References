@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Set method"
+title: "System::Threading::Semaphore::Set طريقة"
 linktitle: "Set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Semaphore::Set. تُعيّن semaphore إلى الحالة المُشار إليها. غير مدعوم في C++."
+description: "System::Threading::Semaphore::Set طريقة. يضبط semaphore إلى حالة مُشار إليها. غير مدعوم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/semaphore/set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/semaphore/set/
 ## Semaphore::Set method
 
 
-يضبط الـ Semaphore إلى حالة مُشار إليها. غير مدعوم.
+يضبط semaphore إلى حالة الإشارة. غير مدعوم.
 
 ```cpp
 virtual bool System::Threading::Semaphore::Set()

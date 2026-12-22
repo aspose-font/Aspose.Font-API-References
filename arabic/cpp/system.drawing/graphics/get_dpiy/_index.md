@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::get_DpiY"
+title: "System::Drawing::Graphics::get_DpiY طريقة"
 linktitle: "get_DpiY"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::get_DpiY. تُرجع الدقة العمودية في C++."
+description: "System::Drawing::Graphics::get_DpiY طريقة. تُرجع الدقة العمودية في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.drawing/graphics/get_dpiy/

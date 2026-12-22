@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetDaysInYear طريقة"
+title: "طريقة System::Globalization::Calendar::GetDaysInYear"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::Calendar::GetDaysInYear طريقة. يحصل على عدد الأيام في سنة محددة في C++."
+description: "طريقة System::Globalization::Calendar::GetDaysInYear. تحصل على عدد الأيام في سنة محددة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.globalization/calendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/getdaysinyear/
 ## Calendar::GetDaysInYear(int) const method
 
 
-يحصل على عدد الأيام في سنة محددة.
+يحصل على عدد الأيام في سنة معينة.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأيام فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأيام فيها. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## Calendar::GetDaysInYear(int, int) const method
 
 
-يحصل على عدد الأيام في سنة محددة.
+يحصل على عدد الأيام في سنة معينة.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year, int era) const
@@ -42,7 +42,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year, int era) co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السنة | int | السنة للحصول على عدد الأيام فيها. |
+| السنة | int | السنة التي يتم الحصول على عدد الأيام فيها. |
 | العصر | int | العصر. |
 
 ### ReturnValue

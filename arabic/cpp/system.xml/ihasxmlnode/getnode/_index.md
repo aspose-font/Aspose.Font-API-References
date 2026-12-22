@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::IHasXmlNode::GetNode"
+title: "System::Xml::IHasXmlNode::GetNode طريقة"
 linktitle: "GetNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IHasXmlNode::GetNode. تُرجِع XmlNode للموقع الحالي في C++."
+description: "System::Xml::IHasXmlNode::GetNode طريقة. تُرجع XmlNode للموقع الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/ihasxmlnode/getnode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ihasxmlnode/getnode/
 ## IHasXmlNode::GetNode method
 
 
-تُرجِع [XmlNode](../../xmlnode/) للموقع الحالي.
+تُرجع [XmlNode](../../xmlnode/) للموقع الحالي.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::IHasXmlNode::GetNode()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::IHasXmlNode::GetNode()=0
 
 ### ReturnValue
 
-الـ [XmlNode](../../xmlnode/) للموقع الحالي.
+[XmlNode](../../xmlnode/) للموقع الحالي.
 
 ## انظر أيضًا
 

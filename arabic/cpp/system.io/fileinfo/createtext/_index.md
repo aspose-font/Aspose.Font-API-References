@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::CreateText طريقة"
+title: "طريقة System::IO::FileInfo::CreateText"
 linktitle: "CreateText"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::CreateText طريقة. ينشئ ملفًا في الموقع المحدد بالمسار الذي تمثله الكائن الحالي ويفتحه للكتابة النصية باستخدام ترميز UTF-8 دون مشاركة في C++."
+description: "طريقة System::IO::FileInfo::CreateText. تُنشئ ملفًا في الموقع المحدد بالمسار المُمَثَّل بواسطة الكائن الحالي وتفتحه للكتابة بنص باستخدام ترميز UTF-8 دون مشاركة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/fileinfo/createtext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/fileinfo/createtext/
 ## FileInfo::CreateText method
 
 
-ينشئ ملفًا في الموقع المحدد بواسطة المسار الذي يمثله الكائن الحالي ويفتحه للكتابة بنص باستخدام ترميز UTF-8 دون مشاركة.
+ينشئ ملفًا في الموقع المحدد بواسطة المسار الذي يُمثله الكائن الحالي ويفتحه للكتابة بنص باستخدام ترميز UTF-8 دون مشاركة.
 
 ```cpp
 StreamWriterPtr System::IO::FileInfo::CreateText()

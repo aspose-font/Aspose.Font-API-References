@@ -2,7 +2,7 @@
 title: "طريقة System::SmartPtr::SetContainedTemplateWeakPtr"
 linktitle: "SetContainedTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::SetContainedTemplateWeakPtr. تستدعي طريقة SetTemplateWeakPtr() على الكائن المشير إليه (إن وجد) في C++."
+description: "طريقة System::SmartPtr::SetContainedTemplateWeakPtr. تستدعي طريقة SetTemplateWeakPtr() على الكائن المشار إليه (إن وجد) في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system/smartptr/setcontainedtemplateweakptr/
@@ -19,7 +19,7 @@ void System::SmartPtr<T>::SetContainedTemplateWeakPtr(uint32_t argument) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| وسيط | uint32_t | معامل طريقة SetTemplateWeakPtr المستدعى على الكائن المرجعي. |
+| وسيط | uint32_t | معامل طريقة SetTemplateWeakPtr المستدعاة على الكائن المرجعي. |
 ## ملاحظات
 
 

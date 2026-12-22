@@ -1,10 +1,10 @@
 ---
-title: "تعريف نوع System::FileSystemInfoPtr"
+title: "System::FileSystemInfoPtr typedef"
 linktitle: "FileSystemInfoPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::FileSystemInfoPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من فئة System::IO::FileSystemInfo في C++."
 type: docs
-weight: 12000
+weight: 13200
 url: /ar/cpp/system/filesysteminfoptr/
 ---
 ## FileSystemInfoPtr typedef

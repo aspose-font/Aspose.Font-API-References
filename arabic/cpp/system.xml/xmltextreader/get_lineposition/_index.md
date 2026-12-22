@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_lineposition/
 ## XmlTextReader::get_LinePosition method
 
 
-يعيد موضع السطر الحالي.
+يرجع موضع السطر الحالي.
 
 ```cpp
 int32_t System::Xml::XmlTextReader::get_LinePosition() override

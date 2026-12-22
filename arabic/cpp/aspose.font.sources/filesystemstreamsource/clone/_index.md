@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Sources::FileSystemStreamSource::Clone method"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "Aspose::Font::Sources::FileSystemStreamSource::Clone method. ينسخ كائن FileSystemStreamSource في C++."
 type: docs

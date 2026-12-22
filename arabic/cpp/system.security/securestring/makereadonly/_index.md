@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::MakeReadOnly طريقة"
+title: "طريقة MakeReadOnly في System::Security::SecureString"
 linktitle: "MakeReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecureString::MakeReadOnly طريقة. يجعل هذه السلسلة الآمنة للقراءة فقط في C++."
+description: "طريقة MakeReadOnly في System::Security::SecureString. تجعل هذه السلسلة الآمنة للقراءة فقط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security/securestring/makereadonly/

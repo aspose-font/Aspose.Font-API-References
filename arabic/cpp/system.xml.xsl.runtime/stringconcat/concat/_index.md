@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::Runtime::StringConcat::Concat method"
 linktitle: "Concat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::Concat method. يلصق سلسلة جديدة إلى النتيجة في C++."
+description: "System::Xml::Xsl::Runtime::StringConcat::Concat method. يدمج سلسلة جديدة إلى النتيجة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.xsl.runtime/stringconcat/concat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl.runtime/stringconcat/concat/
 ## StringConcat::Concat method
 
 
-يلصق سلسلة جديدة إلى النتيجة.
+يدمج سلسلة جديدة إلى النتيجة.
 
 ```cpp
 void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | قيمة **string** لتُلصق إلى النتيجة. |
+| القيمة | const String\& | قيمة **string** لتتم دمجها إلى النتيجة. |
 
 ## انظر أيضًا
 

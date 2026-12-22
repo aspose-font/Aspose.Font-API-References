@@ -2,7 +2,7 @@
 title: "System::DateTime::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::operator!= method. يحدّد ما إذا كان الكائن الحالي والكائن DateTime المحدد يمثلان قيم تاريخ ووقت متميزة في C++."
+description: "System::DateTime::operator!= method. يحدد ما إذا كان الكائن الحالي والكائن DateTime المحدد يمثلان قيم تاريخ ووقت مختلفة في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system/datetime/operator!=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/operator!=/
 ## DateTime::operator!=(DateTime) const method
 
 
-يحدّد ما إذا كان الكائن الحالي والكائن [DateTime](../) المحدد يمثلان قيم تاريخ ووقت متميزة.
+يحدد ما إذا كان الكائن الحالي والكائن [DateTime](../) المحدد يمثلان قيم تاريخ ووقت مختلفة.
 
 ```cpp
 bool System::DateTime::operator!=(DateTime other) const
@@ -19,15 +19,14 @@ bool System::DateTime::operator!=(DateTime other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | DateTime | الكائن [DateTime](../) للمقارنة مع الكائن الحالي |
+| other | DateTime | كائن [DateTime](../) لمقارنة الكائن الحالي معه |
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي والكائن المحدد يمثلان قيم تاريخ ووقت متميزة، وإلا - خطأ
+صحيح إذا كان الكائن الحالي والكائن المحدد يمثلان قيم تاريخ ووقت مختلفة، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

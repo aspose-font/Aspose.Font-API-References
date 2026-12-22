@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::ColorBlend::get_Colors"
 linktitle: "get_Colors"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::ColorBlend::get_Colors. تُرجع مصفوفة من الألوان لاستخدامها في المواضع المقابلة على طول تدرّج لوني في C++."
+description: "طريقة System::Drawing::Drawing2D::ColorBlend::get_Colors. تُرجع مصفوفة ألوان للاستخدام في المواضع المقابلة على طول تدرج لوني في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/colorblend/get_colors/

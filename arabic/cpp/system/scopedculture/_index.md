@@ -1,10 +1,10 @@
 ---
-title: "فئة System::ScopedCulture"
+title: "System::ScopedCulture فئة"
 linktitle: "ScopedCulture"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::ScopedCulture. تمثّل ثقافة تُستخدم داخل النطاق في C++."
+description: "System::ScopedCulture فئة. تمثل ثقافة تُستخدم داخل النطاق في C++."
 type: docs
-weight: 5400
+weight: 6200
 url: /ar/cpp/system/scopedculture/
 ---
 ## ScopedCulture class

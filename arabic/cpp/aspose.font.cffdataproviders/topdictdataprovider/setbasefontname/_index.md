@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName طريقة"
 linktitle: "SetBaseFontName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName طريقة. يحدد قيمة سلسلة لحقل BaseFontName ويعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName طريقة. يحدد قيمة سلسلة لحقل BaseFontName ويعيد SID المرتبط بالقيمة السلسلية التي تم تعيينها حديثًا في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 يضبط قيمة السلسلة لحقل BaseFontName ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(const System::String &value)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | قيمة لحقل BaseFontName |
+| القيمة | const System::String\& | قيمة لحقل BaseFontName |
 
 ### ReturnValue
 

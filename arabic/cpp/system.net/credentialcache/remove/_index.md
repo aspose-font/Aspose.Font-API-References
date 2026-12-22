@@ -1,6 +1,6 @@
 ---
-title: "طريقة System::Net::CredentialCache::Remove"
-linktitle: "Remove"
+title: "System::Net::CredentialCache::Remove طريقة"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::CredentialCache::Remove. يزيل بيانات الاعتماد الشبكية للاسم المضيف المحدد، المنفذ، ونوع المصادقة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/credentialcache/remove/
 ## CredentialCache::Remove(String, int32_t, String) method
 
 
-يزيل الاعتمادات الشبكية لاسم المضيف المحدد، المنفذ، ونوع المصادقة.
+يزيل بيانات الاعتماد الشبكية لاسم المضيف المحدد، المنفذ، ونوع المصادقة.
 
 ```cpp
 void System::Net::CredentialCache::Remove(String host, int32_t port, String authenticationType)
@@ -19,9 +19,9 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف المرتبط ببيانات الاعتماد. |
-| منفذ | int32_t | رقم المنفذ. |
-| authenticationType | String | نوع مصادقة. |
+| host | سلسلة | اسم المضيف المرتبط ببيانات الاعتماد. |
+| المنفذ | int32_t | رقم المنفذ. |
+| authenticationType | سلسلة | نوع المصادقة. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 ## CredentialCache::Remove(System::SharedPtr\<Uri\>, String) method
 
 
-يزيل الاعتمادات الشبكية للبادئة URI المحددة ونوع المصادقة.
+يزيل بيانات الاعتماد الشبكية للبادئة URI المحددة ونوع المصادقة.
 
 ```cpp
 void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, String authenticationType)
@@ -42,7 +42,7 @@ void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, Stri
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | بادئة URI. |
-| authenticationType | String | نوع المصادقة. |
+| authenticationType | سلسلة | نوع المصادقة. |
 
 ## انظر أيضًا
 

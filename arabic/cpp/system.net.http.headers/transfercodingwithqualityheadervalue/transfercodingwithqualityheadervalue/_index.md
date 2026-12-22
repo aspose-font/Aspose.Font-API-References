@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue منشئ"
+title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue مُنشئ"
 linktitle: "TransferCodingWithQualityHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue منشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue مُنشئ. يُنشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/transfercodingwithqualityheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | قيمة الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | قيمة الرأس. |
-| الجودة | double | قيمة الجودة لرأس 'Accept-Encoding'. |
+| القيمة | سلسلة | قيمة الرأس. |
+| جودة | double | قيمة الجودة لعنوان 'Accept-Encoding'. |
 
 ## انظر أيضًا
 

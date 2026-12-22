@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services.protocols/webclientprotocol/get_requestencoding
 ## WebClientProtocol::get_RequestEncoding method
 
 
-يحصل على الترميز المستخدم لإنشاء طلبات العميل.
+يحصل على الترميز المستخدم لإجراء طلبات العميل.
 
 ```cpp
 System::SharedPtr<Text::Encoding> System::Web::Services::Protocols::WebClientProtocol::get_RequestEncoding()

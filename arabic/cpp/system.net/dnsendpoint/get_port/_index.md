@@ -2,7 +2,7 @@
 title: "طريقة System::Net::DnsEndPoint::get_Port"
 linktitle: "get_Port"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::DnsEndPoint::get_Port. تُرجِع رقم المنفذ في C++."
+description: "طريقة System::Net::DnsEndPoint::get_Port. تُرجع رقم المنفذ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/dnsendpoint/get_port/

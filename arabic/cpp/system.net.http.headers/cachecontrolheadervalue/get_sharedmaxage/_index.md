@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge"
 linktitle: "get_SharedMaxAge"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge. يحصل على قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه ''max-age'' في رأس ''Cache-Control'' أو رأس ''Expires'' لذاكرة مخبأة مشتركة في C++."
+description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge. يحصل على قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه ''max-age'' في رأس ''Cache-Control'' أو رأس ''Expires'' لذاكرة مؤقتة مشتركة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_sharedmaxage/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_sharedmaxage/
 ## CacheControlHeaderValue::get_SharedMaxAge method
 
 
-يحصل على قيمة العمر الأقصى المشتركة بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control'. أو رأس 'Expires' لذاكرة مؤقتة مشتركة.
+يحصل على قيمة العمر الأقصى المشتركة بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control' أو رأس 'Expires' للذاكرة المؤقتة المشتركة.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge()
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_Shar
 
 ### ReturnValue
 
-قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control' أو رأس 'Expires' لذاكرة مخبأة مشتركة.
+قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control' أو رأس 'Expires' لذاكرة مؤقتة مشتركة.
 
 ## انظر أيضًا
 

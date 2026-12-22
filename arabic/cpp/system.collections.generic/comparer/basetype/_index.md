@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Collections::Generic::Comparer::BaseType"
+title: "تعريف النوع System::Collections::Generic::Comparer::BaseType"
 linktitle: "BaseType"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Collections::Generic::Comparer::BaseType. الواجهة المُنفذة في C++."
+description: "System::Collections::Generic::Comparer::BaseType typedef. الواجهة المُنفذة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/comparer/basetype/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/comparer/basetype/
 الواجهة المُنفذة.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::BaseType =  IComparer<T>
+using System::Collections::Generic::Comparer< T >::BaseType = IComparer<T>
 ```
 
 ## انظر أيضًا

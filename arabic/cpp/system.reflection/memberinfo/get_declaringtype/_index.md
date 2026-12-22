@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_DeclaringType method"
+title: "System::Reflection::MemberInfo::get_DeclaringType طريقة"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::MemberInfo::get_DeclaringType method. يحصل على النوع المُعلن في C++."
+description: "System::Reflection::MemberInfo::get_DeclaringType طريقة. يحصل على نوع التعريف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.reflection/memberinfo/get_declaringtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/memberinfo/get_declaringtype/
 ## MemberInfo::get_DeclaringType method
 
 
-يحصل على النوع المُعلن.
+يحصل على النوع المعلن.
 
 ```cpp
 TypeInfo System::Reflection::MemberInfo::get_DeclaringType() const
@@ -19,7 +19,7 @@ TypeInfo System::Reflection::MemberInfo::get_DeclaringType() const
 
 ### ReturnValue
 
-معلومات النوع المُعلن.
+معلومات نوع التعريف.
 
 ## انظر أيضًا
 

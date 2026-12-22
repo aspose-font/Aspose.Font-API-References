@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat طريقة"
 linktitle: "get_GlyphDataFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat. يحصل على int16 glyphDataFormat 0 للتنسيق الحالي في C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_GlyphDataFormat طريقة. يحصل على int16 glyphDataFormat 0 للتنسيق الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_glyphdataformat/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Clear طريقة"
-linktitle: "Clear"
+title: "طريقة Aspose::Font::Glyphs::GlyphIdList::Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Clear طريقة. يفرغ القائمة في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphIdList::Clear. تُفرغ القائمة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/glyphidlist/clear/

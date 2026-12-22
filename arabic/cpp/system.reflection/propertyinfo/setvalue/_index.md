@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::SetValue طريقة"
 linktitle: "SetValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Reflection::PropertyInfo::SetValue طريقة. يحدد قيمة الخاصية إلى كائن محدد في C++."
+description: "System::Reflection::PropertyInfo::SetValue طريقة. يضبط قيمة الخاصية إلى كائن محدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.reflection/propertyinfo/setvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/propertyinfo/setvalue/
 ## PropertyInfo::SetValue(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) method
 
 
-يضبط قيمة الخاصية إلى كائن محدد.
+يعيّن قيمة الخاصية لكائن محدد.
 
 ```cpp
 void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object> obj, System::SharedPtr<System::Object> value)
@@ -19,8 +19,8 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لكتابة الخاصية إليه. |
-| قيمة | System::SharedPtr\<System::Object\> | قيمة الخاصية التي سيتم تعيينها. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) للكتابة إلى الخاصية. |
+| القيمة | System::SharedPtr\<System::Object\> | قيمة الخاصية التي سيتم تعيينها. |
 
 ## انظر أيضًا
 
@@ -32,7 +32,7 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 ## PropertyInfo::SetValue(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) method
 
 
-يضبط قيمة الخاصية إلى كائن محدد.
+يعيّن قيمة الخاصية لكائن محدد.
 
 ```cpp
 void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object> obj, System::SharedPtr<System::Object> value, System::ArrayPtr<System::SharedPtr<System::Object>> indexer)
@@ -41,9 +41,9 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) لكتابة الخاصية إليه. |
-| فهرس | System::SharedPtr\<System::Object\> | هذه قيم فهرسة اختيارية للخصائص المفهرسة. بالنسبة للخصائص غير المفهرسة، يجب أن تكون هذه القيمة فارغة. |
-| قيمة | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | قيمة الخاصية التي سيتم تعيينها. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) للكتابة إلى الخاصية. |
+| فهرس | System::SharedPtr\<System::Object\> | هذه قيم فهرسة اختيارية للخصائص المفهرسة. بالنسبة للخصائص غير المفهرسة، يجب أن تكون هذه القيمة null. |
+| القيمة | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | قيمة الخاصية التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

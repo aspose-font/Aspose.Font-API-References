@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::MakeScopeGuard"
-linktitle: "MakeScopeGuard"
+linktitle: "إنشاء حارس النطاق"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::MakeScopeGuard. دالة مصنع تنشئ مثيلات من فئة ScopedGuard في C++."
 type: docs
-weight: 24800
+weight: 26600
 url: /ar/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method
@@ -23,11 +23,11 @@ template<typename F> ScopeGuard<F> System::MakeScopeGuard(F f)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| f | F | كائن الدالة لتمريره إلى مُنشئ فئة ScopedGuard. |
+| f | ف | كائن الدالة لتمريره إلى مُنشئ فئة ScopedGuard. |
 
 ### ReturnValue
 
-مثال جديد من فئة ScopedGuard
+مثيل جديد من فئة ScopedGuard
 
 ## انظر أيضًا
 

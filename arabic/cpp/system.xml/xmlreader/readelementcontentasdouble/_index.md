@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadElementContentAsDouble"
 linktitle: "ReadElementContentAsDouble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadElementContentAsDouble. تقرأ العنصر الحالي وتعيد المحتوى كرقم عائم ذو دقة مزدوجة في C++."
+description: "طريقة System::Xml::XmlReader::ReadElementContentAsDouble. تقرأ العنصر الحالي وتُرجع المحتويات كرقم عائم بدقة مزدوجة في C++."
 type: docs
 weight: 5800
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasdouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readelementcontentasdouble/
 ## XmlReader::ReadElementContentAsDouble() method
 
 
-يقرأ العنصر الحالي ويعيد المحتويات كعدد عائم بدقة مزدوجة.
+يقرأ العنصر الحالي ويعيد المحتويات كعدد نقطي عائم بدقة مزدوجة.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadElementContentAsDouble()
@@ -19,7 +19,7 @@ virtual double System::Xml::XmlReader::ReadElementContentAsDouble()
 
 ### ReturnValue
 
-محتوى العنصر كرقم عائم ذو دقة مزدوجة.
+محتوى العنصر كرقم عائم بدقة مزدوجة.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual double System::Xml::XmlReader::ReadElementContentAsDouble()
 ## XmlReader::ReadElementContentAsDouble(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد عائم بدقة مزدوجة.
+يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان ما للعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد نقطي عائم بدقة مزدوجة.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadElementContentAsDouble(String localName, String namespaceURI)
@@ -38,12 +38,12 @@ virtual double System::Xml::XmlReader::ReadElementContentAsDouble(String localNa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 
-محتوى العنصر كرقم عائم ذو دقة مزدوجة.
+محتوى العنصر كرقم عائم بدقة مزدوجة.
 
 ## انظر أيضًا
 

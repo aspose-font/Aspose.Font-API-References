@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::IXPathNavigable::CreateNavigator method"
+title: "طريقة System::Xml::XPath::IXPathNavigable::CreateNavigator"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::IXPathNavigable::CreateNavigator method. يُرجع كائن XPathNavigator جديد في C++."
+description: "طريقة System::Xml::XPath::IXPathNavigable::CreateNavigator. تُرجع كائن XPathNavigator جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xpath/ixpathnavigable/createnavigator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/ixpathnavigable/createnavigator/
 ## IXPathNavigable::CreateNavigator method
 
 
-يرجع كائنًا جديدًا من نوع [XPathNavigator](../../xpathnavigator/).
+تُرجع كائنًا جديدًا من نوع [XPathNavigator](../../xpathnavigator/).
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::IXPathNavigable::CreateNavigator()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::IXPathNavigable::CreateNav
 
 ### ReturnValue
 
-كائن [XPathNavigator](../../xpathnavigator/).
+كائن من نوع [XPathNavigator](../../xpathnavigator/).
 
 ## انظر أيضًا
 

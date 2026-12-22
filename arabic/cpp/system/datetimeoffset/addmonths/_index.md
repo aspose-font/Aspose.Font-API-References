@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأشهر | int | عدد الأشهر موجب أو سالب. |
+| أشهر | int | عدد الأشهر إيجابي أو سلبي. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddMonths(int months) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

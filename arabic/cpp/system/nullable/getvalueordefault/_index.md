@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::GetValueOrDefault method"
+title: "طريقة System::Nullable::GetValueOrDefault"
 linktitle: "GetValueOrDefault"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetValueOrDefault لفئة System::Nullable في C++."
+description: "كيفية استخدام طريقة GetValueOrDefault في فئة System::Nullable في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/nullable/getvalueordefault/
@@ -33,11 +33,11 @@ T System::Nullable<T>::GetValueOrDefault(T default_value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| default_value | T | القيمة التي تُرجعها الطريقة إذا كانت القيمة الممثلة بواسطة الكائن الحالي فارغة |
+| default_value | T | القيمة التي تُرجعها الطريقة إذا كانت القيمة التي يمثلها الكائن الحالي فارغة (null) |
 
 ### ReturnValue
 
-نسخة من القيمة الممثلة بواسطة الكائن الحالي إذا لم تكن فارغة، وإلا تُرجع القيمة المحددة
+نسخة من القيمة التي يمثلها الكائن الحالي إذا لم تكن null، وإلا تُرجع القيمة المحددة
 
 ## انظر أيضًا
 

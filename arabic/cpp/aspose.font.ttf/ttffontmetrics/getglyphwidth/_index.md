@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth طريقة"
+title: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth method"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth طريقة. يعيد عرض الحرف حسب معرف الحرف في C++."
+description: "Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth method. يعيد عرض الحروف حسب معرف الحرف في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.ttf/ttffontmetrics/getglyphwidth/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.ttf/ttffontmetrics/getglyphwidth/
 ## TtfFontMetrics::GetGlyphWidth method
 
 
-يرجع عرض الشكل حسب معرف الشكل.
+يرجع عرض الرموز حسب معرّف الرمز.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Ttf::TtfFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
 
 ### ReturnValue
 

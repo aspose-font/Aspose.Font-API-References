@@ -19,7 +19,7 @@ void System::Collections::Generic::SortedList<TKey, TValue>::set_Capacity(int ca
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | السعة التي سيتم ضبطها. |
+| السعة | int | السعة المراد ضبطها. |
 
 ## انظر أيضًا
 

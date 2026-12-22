@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph method"
+title: "طريقة Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph"
 linktitle: "GetFontMatrixForGlyph"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph method. تحسب مصفوفة التحويل للرمز المحدد بالمعرف في C++."
+description: "طريقة Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph. يحسب مصفوفة التحويل للرمز المحدد بالمعرف في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
 ## CffFontMetrics::GetFontMatrixForGlyph method
 
 
-يحسب مصفوفة التحويل للـ glyph المحدد بالمعرف.
+يحسب مصفوفة التحويل للرمز المحدد بالمعرّف.
 
 ```cpp
-System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId)
+System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
 
 ### ReturnValue
 

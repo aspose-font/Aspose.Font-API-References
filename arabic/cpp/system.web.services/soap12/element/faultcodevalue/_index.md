@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element::FaultCodeValue حقل"
+title: "حقل System::Web::Services::Soap12::Element::FaultCodeValue"
 linktitle: "FaultCodeValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Element::FaultCodeValue حقل. تمثيل السلسلة لاسم العنصر ''Value'' في C++."
+description: "حقل System::Web::Services::Soap12::Element::FaultCodeValue. تمثيل السلسلة النصية لاسم العنصر ''Value'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services/soap12/element/faultcodevalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/faultcodevalue/
 ## FaultCodeValue field
 
 
-التمثيل النصي لاسم العنصر 'Value'.
+التمثيل النصي لاسم العنصر 'Value'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultCodeValue

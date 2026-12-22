@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge طريقة"
 linktitle: "get_MaxAge"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge method. يحصل على قيمة العمر الأقصى بالثواني التي تحدد الفترة التي سيقبل فيها العميل استجابة في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge طريقة. يحصل على قيمة العمر الأقصى بالثواني التي تحدد الفترة التي سيقبل فيها العميل استجابة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxage/

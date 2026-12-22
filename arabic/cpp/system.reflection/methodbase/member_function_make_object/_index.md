@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Reflection::MethodBase::MEMBER_FUNCTION_MAKE_OBJECT"
+title: "System::Reflection::MethodBase::MEMBER_FUNCTION_MAKE_OBJECT طريقة"
 linktitle: "MEMBER_FUNCTION_MAKE_OBJECT"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة MEMBER_FUNCTION_MAKE_OBJECT من فئة System::Reflection::MethodBase في C++."
@@ -18,7 +18,6 @@ System::Reflection::MethodBase::MEMBER_FUNCTION_MAKE_OBJECT(MethodBase, CODEPORT
 
 ## انظر أيضًا
 
-* Class [MethodBase](../)
 * Class [String](../../../system/string/)
 * Class [MethodBase](../)
 * Namespace [System::Reflection](../../)

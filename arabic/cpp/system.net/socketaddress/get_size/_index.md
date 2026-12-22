@@ -2,7 +2,7 @@
 title: "System::Net::SocketAddress::get_Size طريقة"
 linktitle: "get_Size"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::SocketAddress::get_Size. تُعيد حجم المخزن المؤقت الأساسي في C++."
+description: "System::Net::SocketAddress::get_Size طريقة. تُرجع حجم المخزن المؤقت الأساسي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/socketaddress/get_size/

@@ -20,11 +20,11 @@ virtual SharedPtr<XmlProcessingInstruction> System::Xml::XmlDocument::CreateProc
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | target | const String\& | اسم تعليمات المعالجة. |
-| البيانات | const String\& | البيانات لتعليمات المعالجة. |
+| بيانات | const String\& | البيانات لتعليمات المعالجة. |
 
 ### ReturnValue
 
-[XmlProcessingInstruction](../../xmlprocessinginstruction/) الجديد.
+الجديد [XmlProcessingInstruction](../../xmlprocessinginstruction/).
 
 ## انظر أيضًا
 

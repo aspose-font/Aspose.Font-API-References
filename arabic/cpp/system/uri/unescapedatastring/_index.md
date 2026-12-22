@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Uri::UnescapeDataString"
+title: "System::Uri::UnescapeDataString طريقة"
 linktitle: "UnescapeDataString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::UnescapeDataString. تُزيل الهروب من السلسلة المشفرة المحددة في C++."
+description: "System::Uri::UnescapeDataString طريقة. يقوم بإلغاء ترميز السلسلة المشفرة المحددة في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system/uri/unescapedatastring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/unescapedatastring/
 ## Uri::UnescapeDataString method
 
 
-يفك هروب السلسلة المُهربة المحددة.
+يفكّ تشفير السلسلة المُهَرَّبة المحددة.
 
 ```cpp
 static String System::Uri::UnescapeDataString(const String &stringToUnescape)
@@ -23,7 +23,7 @@ static String System::Uri::UnescapeDataString(const String &stringToUnescape)
 
 ### ReturnValue
 
-سلسلة جديدة تحتوي على التمثيل غير المُهَرَّب للمتغيّر **stringToUnescape**
+سلسلة جديدة تحتوي على التمثيل غير المشفر لـ **stringToUnescape**
 
 ## انظر أيضًا
 

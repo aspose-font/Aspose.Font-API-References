@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::RenderingPath::MoveTo::MoveTo"
+title: "Aspose::Font::RenderingPath::MoveTo::MoveTo مُنشئ"
 linktitle: "MoveTo"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::RenderingPath::MoveTo::MoveTo. يهيئ كائن MoveTo جديد في C++."
+description: "Aspose::Font::RenderingPath::MoveTo::MoveTo مُنشئ. يهيئ كائن MoveTo جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/moveto/moveto/

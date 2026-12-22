@@ -1,8 +1,8 @@
 ---
-title: "الطريقة System::Diagnostics::TraceListener::Fail"
-linktitle: "فشل"
+title: "System::Diagnostics::TraceListener::Fail طريقة"
+linktitle: "Fail"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::TraceListener::Fail. يكتب رسالة الفشل إلى المصحح في C++."
+description: "طريقة System::Diagnostics::TraceListener::Fail. يكتب رسالة فشل إلى المصحح في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.diagnostics/tracelistener/fail/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/tracelistener/fail/
 ## TraceListener::Fail(System::String) method
 
 
-يكتب رسالة فشل إلى المصحّح.
+يكتب رسالة الفشل إلى المصحح.
 
 ```cpp
 virtual void System::Diagnostics::TraceListener::Fail(System::String message)
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | System::String | رسالة للكتابة. |
+| message | System::String | رسالة للكتابة. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message)
 ## TraceListener::Fail(System::String, System::String) method
 
 
-يكتب رسالة فشل إلى المصحّح.
+يكتب رسالة الفشل إلى المصحح.
 
 ```cpp
 virtual void System::Diagnostics::TraceListener::Fail(System::String message, System::String detailMessage)
@@ -39,7 +39,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message, Sy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | System::String | رسالة للكتابة. |
+| message | System::String | رسالة للكتابة. |
 | detailMessage | System::String | رسالة مفصلة للكتابة. |
 
 ## انظر أيضًا

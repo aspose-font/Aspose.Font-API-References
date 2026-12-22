@@ -2,9 +2,9 @@
 title: "فئة System::Threading::Thread"
 linktitle: "Thread"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::Thread. تنفيذ الخيط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Threading::Thread. تنفيذ الخيط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام العامل new، لأن ذلك سيسبّب أخطاءً وقت التشغيل أو أعطالًا في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1200
+weight: 1500
 url: /ar/cpp/system.threading/thread/
 ---
 ## Thread class
@@ -20,38 +20,38 @@ class Thread : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [Abort](./abort/)() | يوقف الخيط. غير مُنفّذ. |
+| [Abort](./abort/)() | يُوقف الخيط. غير مُنفَّذ. |
 | [get_CurrentCulture](./get_currentculture/)() | يحصل على ثقافة الخيط. |
 | static [get_CurrentThread](./get_currentthread/)() | يحصل على الكائن الذي يصف الخيط الحالي. |
 | [get_CurrentUICulture](./get_currentuiculture/)() | يحصل على ثقافة واجهة المستخدم المستخدمة من قبل الخيط. |
 | [get_IsAlive](./get_isalive/)() | يتحقق مما إذا كان الخيط حياً. |
 | [get_IsBackground](./get_isbackground/)() | يتحقق مما إذا كان الخيط في الخلفية. |
 | [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | يتحقق مما إذا كان الخيط مملوكاً من قبل مجموعة الخيوط. |
-| [get_ManagedThreadId](./get_managedthreadid/)() const | يحصل على معرف الخيط. يمكن الحصول عليه من نظام التشغيل، ولكن إذا تجاوز معرف خيط نظام التشغيل حدود int، قد تتقاطع معرفات الخيوط. |
+| [get_ManagedThreadId](./get_managedthreadid/)() const | يحصل على معرف الخيط. يمكن الحصول عليه من نظام التشغيل، ولكن إذا تجاوز معرف خيط نظام التشغيل حدود النوع int، قد تتقاطع معرّفات الخيوط. |
 | [get_Name](./get_name/)() | يحصل على اسم الخيط. |
 | [get_ThreadState](./get_threadstate/)() | يحصل على حالة الخيط. |
 | static [GetCurrentThreadId](./getcurrentthreadid/)() | يحصل على معرف الخيط الحالي. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | يقاطع الخيط. غير مُنفّذ. |
-| [Join](./join/)() | ينضم إلى الخيط المُدار. يُجري انتظاراً غير محدود إذا لزم الأمر. |
-| [Join](./join/)(int) | ينضم إلى الخيط المُدار. يُجري انتظاراً محدوداً. |
-| [Join](./join/)(TimeSpan) | ينضم إلى الخيط المُدار. يُجري انتظاراً محدوداً. |
+| [Interrupt](./interrupt/)() | يقاطع خيطًا يكون في حالة WaitSleepJoin. إذا كان الخيط حاليًا في حالة Running، يتم تسجيل المقاطعة كقيد التنفيذ وسيتم تسليمها في الاستدعاء التالي لـ [Sleep()](./sleep/). لا يؤثر على خيط لم يبدأ بعد أو تم إيقافه بالفعل. يتطابق مع سلوك .NET لحالة Running. |
+| [Join](./join/)() | ينضم إلى الخيط المدار. ينفذ انتظارًا غير محدود إذا لزم الأمر. |
+| [Join](./join/)(int) | ينضم إلى الخيط المدار. ينفذ انتظارًا محدودًا. |
+| [Join](./join/)(TimeSpan) | ينضم إلى الخيط المدار. ينفذ انتظارًا محدودًا. |
 | static [MemoryBarrier](./memorybarrier/)() | يُزامن الوصول إلى الذاكرة. |
 | [operator=](./operator=/)(const Thread\&) | ينسخ بيانات TLS من خيط مختلف. |
 | [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | يضبط ثقافة الخيط. |
 | [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | يضبط ثقافة واجهة المستخدم المستخدمة من قبل الخيط. |
 | [set_IsBackground](./set_isbackground/)(bool) | يضبط الخيط كخلفية أو أمامية. |
 | [set_Name](./set_name/)(const System::String\&) | يضبط اسم الخيط. |
-| static [Sleep](./sleep/)(int) | يوقف الخيط الحالي لمدة زمنية محددة. |
-| static [Sleep](./sleep/)(TimeSpan) | يوقف الخيط الحالي لمدة زمنية محددة. |
+| static [Sleep](./sleep/)(int) | يوقف الخيط الحالي لمدة مهلة محددة. |
+| static [Sleep](./sleep/)(TimeSpan) | يوقف الخيط الحالي لمدة مهلة محددة. |
 | static [SpinWait](./spinwait/)(int) | ينتظر عددًا محددًا من تكرارات الحلقة. |
 | [Start](./start/)() | يبدأ الخيط باستخدام كائن حجة فارغ. |
 | [Start](./start/)(const System::SharedPtr\<System::Object\>\&) | يبدأ الخيط. |
-| [Thread](./thread/)() | المُنشئ. |
-| [Thread](./thread/)(ThreadStart) | المُنشئ. |
-| [Thread](./thread/)(ParameterizedThreadStart) | المُنشئ. |
+| [Thread](./thread/)() | منشئ. |
+| [Thread](./thread/)(ThreadStart) | منشئ. |
+| [Thread](./thread/)(ParameterizedThreadStart) | منشئ. |
 | [Thread](./thread/)(Thread\&) | منشئ النسخ. |
-| static [Yield](./yield/)() | يُنتج خيطًا. |
+| static [Yield](./yield/)() | يُفرغ الخيط. |
 | virtual [~Thread](./~thread/)() | المدمر. |
 ## ملاحظات
 

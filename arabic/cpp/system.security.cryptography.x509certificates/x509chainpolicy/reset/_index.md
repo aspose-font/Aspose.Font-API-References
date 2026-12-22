@@ -1,6 +1,6 @@
 ---
-title: "طريقة Reset في System::Security::Cryptography::X509Certificates::X509ChainPolicy"
-linktitle: "إعادة تعيين"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset method"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة Reset في فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy في C++."
 type: docs

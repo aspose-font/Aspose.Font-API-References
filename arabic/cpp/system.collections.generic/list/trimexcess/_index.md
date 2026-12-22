@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::TrimExcess طريقة"
+title: "طريقة System::Collections::Generic::List::TrimExcess"
 linktitle: "TrimExcess"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::TrimExcess طريقة. يجعل سعة القائمة تتناسب مع حجمها في C++."
+description: "طريقة System::Collections::Generic::List::TrimExcess. تجعل سعة القائمة تتناسب مع حجمها في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.collections.generic/list/trimexcess/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::ToInt64"
+title: "System::Xml::XmlConvert::ToInt64 طريقة"
 linktitle: "ToInt64"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToInt64. تُحوِّل الـString إلى ما يعادل Int64 في C++."
+description: "System::Xml::XmlConvert::ToInt64 طريقة. يحول الـString إلى ما يعادل Int64 في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.xml/xmlconvert/toint64/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/toint64/
 ## XmlConvert::ToInt64 method
 
 
-يحوِّل الـ[String](../../../system/string/) إلى ما يعادل [Int64](../../../system/int64/).
+يحول الـ[String](../../../system/string/) إلى ما يعادل الـ[Int64](../../../system/int64/).
 
 ```cpp
 static int64_t System::Xml::XmlConvert::ToInt64(const String &s)
@@ -23,7 +23,7 @@ static int64_t System::Xml::XmlConvert::ToInt64(const String &s)
 
 ### ReturnValue
 
-ما يعادل السلسلة من نوع [Int64](../../../system/int64/).
+ما يعادل الـ[Int64](../../../system/int64/) من السلسلة.
 
 ## انظر أيضًا
 

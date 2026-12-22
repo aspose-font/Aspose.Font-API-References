@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClient::get_BaseAddress"
+title: "System::Net::Http::HttpClient::get_BaseAddress طريقة"
 linktitle: "get_BaseAddress"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClient::get_BaseAddress. يحصل على العنوان الأساسي للمورد الذي يُستخدم لإرسال الطلبات في C++."
+description: "System::Net::Http::HttpClient::get_BaseAddress طريقة. يحصل على العنوان الأساسي للمورد الذي يُستخدم لإرسال الطلبات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http/httpclient/get_baseaddress/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph"
+title: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph method"
 linktitle: "ContainsGlyph"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph. تُرجع true إذا كان الجدول يحتوي على حرف (glyph) بالمعرّف glyphIndex في C++."
+description: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph method. تُرجع true في حال كان الجدول يحتوي على شكل (glyph) بالـ glyphIndex في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfglyftable/containsglyph/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfglyftable/containsglyph/
 ## TtfGlyfTable::ContainsGlyph method
 
 
-يرجع true في حال كان الجدول يحتوي على glyph مع glyphIndex.
+يعيد true في حال كان الجدول يحتوي على glyph مع glyphIndex.
 
 ```cpp
 virtual bool Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph(int32_t glyphIndex)
@@ -19,11 +19,11 @@ virtual bool Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph(int32_t glyphI
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | int32_t | فهرس الشكل. |
+| glyphIndex | int32_t | فهرس الحرف. |
 
 ### ReturnValue
 
-True إذا كان الجدول يحتوي على حرف للمعرّف المحدد، false otherwise.
+True إذا كان الجدول يحتوي على شكل للفهارس المحددة، false خلاف ذلك.
 
 ## انظر أيضًا
 

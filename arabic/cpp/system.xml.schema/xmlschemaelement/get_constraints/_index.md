@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_Constraints"
+title: "System::Xml::Schema::XmlSchemaElement::get_Constraints طريقة"
 linktitle: "get_Constraints"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_Constraints. تُرجع مجموعة القيود على العنصر في C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_Constraints طريقة. يرجع مجموعة القيود على العنصر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_constraints/

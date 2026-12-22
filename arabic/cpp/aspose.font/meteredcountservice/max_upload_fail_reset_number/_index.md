@@ -4,7 +4,7 @@ linktitle: "MAX_UPLOAD_FAIL_RESET_NUMBER"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام حقل MAX_UPLOAD_FAIL_RESET_NUMBER من الفئة Aspose::Font::MeteredCountService في C++."
 type: docs
-weight: 1000
+weight: 1500
 url: /ar/cpp/aspose.font/meteredcountservice/max_upload_fail_reset_number/
 ---
 ## MAX_UPLOAD_FAIL_RESET_NUMBER field

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::get_PreviousSibling"
+title: "System::Xml::XmlNode::get_PreviousSibling طريقة"
 linktitle: "get_PreviousSibling"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::get_PreviousSibling. تُرجع العقدة التي تسبق هذه العقدة مباشرةً في C++."
+description: "System::Xml::XmlNode::get_PreviousSibling طريقة. تُرجع العقدة التي تسبق هذه العقدة مباشرةً في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.xml/xmlnode/get_previoussibling/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_previoussibling/
 ## XmlNode::get_PreviousSibling method
 
 
-يرجع العقدة التي تسبق هذه العقدة مباشرةً.
+يعيد العقدة التي تسبق هذه العقدة مباشرةً.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousSibling() final

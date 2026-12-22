@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataView::get_Table طريقة"
+title: "طريقة System::Data::DataView::get_Table"
 linktitle: "get_Table"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataView::get_Table طريقة. يحصل على الجدول الذي ينتمي إليه العرض في C++."
+description: "طريقة System::Data::DataView::get_Table. يحصل على الجدول الذي ينتمي إليه العرض في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data/dataview/get_table/

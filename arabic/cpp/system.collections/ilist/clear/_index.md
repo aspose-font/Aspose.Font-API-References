@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::IList::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::IList::Clear. يزيل جميع العناصر من القائمة في C++."
 type: docs

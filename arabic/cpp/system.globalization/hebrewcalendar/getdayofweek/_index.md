@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::HebrewCalendar::GetDayOfWeek(DateTime time) con
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

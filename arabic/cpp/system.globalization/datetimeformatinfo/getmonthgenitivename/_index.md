@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName"
 linktitle: "GetMonthGenitiveName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName. يحصل على اسم الشهر المجرور في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName. تقوم بالحصول على اسم الشهر المجرَّد في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.globalization/datetimeformatinfo/getmonthgenitivename/

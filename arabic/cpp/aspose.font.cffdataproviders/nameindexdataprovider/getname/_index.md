@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName method"
+title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName طريقة"
 linktitle: "GetName"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName method. يحصل على اسم الخط في الفهرس المحدد في C++."
+description: "طريقة Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName. يحصل على اسم الخط في الفهرس المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.cffdataproviders/nameindexdataprovider/getname/

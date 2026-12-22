@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaComplexType::get_ContentModel"
 linktitle: "get_ContentModel"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaComplexType::get_ContentModel. تُرجع XmlSchemaContentModel ما بعد التجميع لهذا النوع المركب في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexType::get_ContentModel. تُرجع XmlSchemaContentModel بعد التجميع لهذا النوع المركب في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
 ## XmlSchemaComplexType::get_ContentModel method
 
 
-تُرجع ما بعد التجميع [XmlSchemaContentModel](../../xmlschemacontentmodel/) لهذا النوع المركب.
+تُرجع [XmlSchemaContentModel](../../xmlschemacontentmodel/) بعد التجميع لهذا النوع المركب.
 
 ```cpp
 SharedPtr<XmlSchemaContentModel> System::Xml::Schema::XmlSchemaComplexType::get_ContentModel()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaContentModel> System::Xml::Schema::XmlSchemaComplexType::get_
 
 ### ReturnValue
 
-نوع نموذج المحتوى الذي هو أحد فئات [XmlSchemaSimpleContent](../../xmlschemasimplecontent/) أو [XmlSchemaComplexContent](../../xmlschemacomplexcontent/).
+نوع نموذج المحتوى الذي هو أحد الفئات [XmlSchemaSimpleContent](../../xmlschemasimplecontent/) أو [XmlSchemaComplexContent](../../xmlschemacomplexcontent/).
 
 ## انظر أيضًا
 

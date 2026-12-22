@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::StackTrace حقل"
 linktitle: "StackTrace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::Element::StackTrace حقل. تمثيل السلسلة لاسم العنصر ''StackTrace'' في C++."
+description: "System::Web::Services::Soap::Element::StackTrace حقل. تمثيل النص لاسم العنصر ''StackTrace'' في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.web.services/soap/element/stacktrace/

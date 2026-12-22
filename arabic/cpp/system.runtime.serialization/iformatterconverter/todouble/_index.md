@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::IFormatterConverter::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::IFormatterConverter::ToDouble. يقوم بتحويل قيمة إلى double في C++."
+description: "طريقة System::Runtime::Serialization::IFormatterConverter::ToDouble. يحول قيمة إلى double في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.runtime.serialization/iformatterconverter/todouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/iformatterconverter/todouble/
 ## IFormatterConverter::ToDouble method
 
 
-يقوم بتحويل قيمة إلى double.
+يحوّل قيمة إلى double.
 
 ```cpp
 virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Object\> | الكائن الذي سيتم تحويله. |
+| القيمة | System::SharedPtr\<Object\> | الكائن المراد تحويله. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(Sys
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

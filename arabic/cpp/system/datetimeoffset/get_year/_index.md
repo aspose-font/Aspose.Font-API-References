@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Year طريقة"
+title: "طريقة System::DateTimeOffset::get_Year"
 linktitle: "get_Year"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::get_Year طريقة. يحصل على مكوّن السنة للكائن الحالي في C++."
+description: "طريقة System::DateTimeOffset::get_Year. يحصل على مكوّن السنة للكائن الحالي في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/datetimeoffset/get_year/

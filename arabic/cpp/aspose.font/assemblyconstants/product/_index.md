@@ -2,7 +2,7 @@
 title: "حقل Aspose::Font::AssemblyConstants::Product"
 linktitle: "المنتج"
 second_title: "Aspose.Font لـ C++"
-description: "حقل Aspose::Font::AssemblyConstants::Product. يُستخدم هذا بواسطة شفرة ترخيص Aspose للتحقق من أن الترخيص مخصص للمنتج الصحيح في C++."
+description: "حقل Aspose::Font::AssemblyConstants::Product. يُستخدم هذا بواسطة شفرة ترخيص Aspose للتحقق من أن الترخيص للمنتج الصحيح في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/assemblyconstants/product/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/assemblyconstants/product/
 ## Product field
 
 
-يتم استخدام هذا بواسطة شفرة الترخيص الخاصة بـ **Aspose** للتحقق من أن الترخيص للمنتج الصحيح.
+يُستخدم هذا بواسطة كود الترخيص **Aspose** للتحقق من أن الترخيص مخصص للمنتج الصحيح.
 
 ```cpp
 static const System::String Aspose::Font::AssemblyConstants::Product

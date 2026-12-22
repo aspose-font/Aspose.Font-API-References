@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::~DictionaryIterator method"
+title: "طريقة System::Collections::Generic::DictionaryIterator::~DictionaryIterator"
 linktitle: "~DictionaryIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::DictionaryIterator::~DictionaryIterator method. المُدمّر في C++."
+description: "طريقة System::Collections::Generic::DictionaryIterator::~DictionaryIterator. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/dictionaryiterator/~dictionaryiterator/

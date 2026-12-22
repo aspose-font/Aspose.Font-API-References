@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_CanSeek طريقة"
+title: "طريقة System::Net::Sockets::NetworkStream::get_CanSeek"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::NetworkStream::get_CanSeek طريقة. يحدد ما إذا كان التدفق يدعم البحث في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::get_CanSeek. تحدد ما إذا كان التدفق يدعم السعي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.sockets/networkstream/get_canseek/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/get_canseek/
 ## NetworkStream::get_CanSeek method
 
 
-يحدد ما إذا كان التدفق يدعم البحث.
+يحدد ما إذا كان التدفق يدعم التحريك.
 
 ```cpp
 bool System::Net::Sockets::NetworkStream::get_CanSeek() const override
@@ -19,7 +19,7 @@ bool System::Net::Sockets::NetworkStream::get_CanSeek() const override
 
 ### ReturnValue
 
-صحيح إذا كان التدفق يدعم البحث؛ وإلا - خطأ
+صحيح إذا كان التدفق يدعم السعي؛ وإلا - خطأ
 
 ## انظر أيضًا
 

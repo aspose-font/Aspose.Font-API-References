@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::RNGCryptoServiceProvider"
+title: "System::Security::Cryptography::RNGCryptoServiceProvider فئة"
 linktitle: "RNGCryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::RNGCryptoServiceProvider. مولد أرقام عشوائية يتبع مفهوم CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::RNGCryptoServiceProvider فئة. مولد أرقام عشوائية يتبع مفهوم CSP. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/
@@ -20,11 +20,11 @@ class RNGCryptoServiceProvider : public System::Security::Cryptography::RandomNu
 
 | طريقة | الوصف |
 | --- | --- |
-| [GetBytes](./getbytes/)(ArrayPtr\<uint8_t\>) override | يملأ عناصر المصفوفة الحالية ببايتات عشوائية. |
-| [GetBytes](./getbytes/)(System::Details::ArrayView\<uint8_t\>) override | يملأ عناصر عرض المصفوفة الحالية ببايتات عشوائية. |
-| [GetNonZeroBytes](./getnonzerobytes/)(ArrayPtr\<uint8_t\>) override | يملأ عناصر المصفوفة الحالية ببايتات عشوائية غير صفرية. |
-| [GetNonZeroBytes](./getnonzerobytes/)(System::Details::ArrayView\<uint8_t\>) override | يملأ عناصر عرض المصفوفة الحالية ببايتات عشوائية غير صفرية. |
-| [RNGCryptoServiceProvider](./rngcryptoserviceprovider/)() | المُنشئ. |
+| [GetBytes](./getbytes/)(ArrayPtr\<uint8_t\>) override | يملأ عناصر المصفوفة الموجودة بالبايتات العشوائية. |
+| [GetBytes](./getbytes/)(System::Details::ArrayView\<uint8_t\>) override | يملأ عناصر عرض المصفوفة الموجودة بالبايتات العشوائية. |
+| [GetNonZeroBytes](./getnonzerobytes/)(ArrayPtr\<uint8_t\>) override | يملأ عناصر المصفوفة الموجودة بالبايتات العشوائية غير الصفرية. |
+| [GetNonZeroBytes](./getnonzerobytes/)(System::Details::ArrayView\<uint8_t\>) override | يملأ عناصر عرض المصفوفة الموجودة بالبايتات العشوائية غير الصفرية. |
+| [RNGCryptoServiceProvider](./rngcryptoserviceprovider/)() | منشئ. |
 | virtual [~RNGCryptoServiceProvider](./~rngcryptoserviceprovider/)() | المدمر. |
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_DtdProcessing"
+title: "System::Xml::XmlReaderSettings::get_DtdProcessing طريقة"
 linktitle: "get_DtdProcessing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_DtdProcessing. تُرجع قيمة تحدد معالجة ملفات DTD في C++."
+description: "System::Xml::XmlReaderSettings::get_DtdProcessing طريقة. تُرجِع قيمة تحدد معالجة DTDs في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlreadersettings/get_dtdprocessing/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_dtdprocessing/
 ## XmlReaderSettings::get_DtdProcessing method
 
 
-يعيد قيمة تحدد معالجة DTDs.
+يرجع قيمة تحدد معالجة ملفات DTD.
 
 ```cpp
 System::Xml::DtdProcessing System::Xml::XmlReaderSettings::get_DtdProcessing()
@@ -19,7 +19,7 @@ System::Xml::DtdProcessing System::Xml::XmlReaderSettings::get_DtdProcessing()
 
 ### ReturnValue
 
-إحدى قيم التعداد التي تحدد معالجة ملفات DTD. القيمة الافتراضية هي [DtdProcessing::Prohibit](../../dtdprocessing/).
+أحد قيم التعداد التي تحدد معالجة DTDs. القيمة الافتراضية هي [DtdProcessing::Prohibit](../../dtdprocessing/).
 
 ## انظر أيضًا
 

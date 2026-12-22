@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::get_DarkRed"
+title: "System::Drawing::Color::get_DarkRed طريقة"
 linktitle: "get_DarkRed"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::get_DarkRed. تُرجع لونًا تكون قيمة ARGB له في الصيغة السداسية عشرية #FF8B0000 في C++."
+description: "System::Drawing::Color::get_DarkRed طريقة. تُرجع لونًا تكون قيمة ARGB الخاصة به في صيغة ست عشرية هي #FF8B0000 في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.drawing/color/get_darkred/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/get_darkred/
 ## Color::get_DarkRed method
 
 
-يرجع لونًا تكون قيمة ARGB له في الصيغة السداسية العشرية هي #FF8B0000.
+يعيد لونًا تكون قيمته ARGB في الصيغة السداسية العشرية #FF8B0000.
 
 ```cpp
 static Color System::Drawing::Color::get_DarkRed()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkRed()
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

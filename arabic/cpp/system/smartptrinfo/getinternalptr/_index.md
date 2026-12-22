@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getInternalPtr method"
+title: "طريقة System::SmartPtrInfo::getInternalPtr"
 linktitle: "getInternalPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtrInfo::getInternalPtr method. يحصل على الكائن الخام الذي يشير إليه المؤشر المرجعي في C++."
+description: "طريقة System::SmartPtrInfo::getInternalPtr. يحصل على الكائن الخام الذي يشير إليه المؤشر المرجعي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/smartptrinfo/getinternalptr/

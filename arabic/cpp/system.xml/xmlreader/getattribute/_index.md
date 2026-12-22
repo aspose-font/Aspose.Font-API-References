@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/getattribute/
 ## XmlReader::GetAttribute(int32_t) method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على قيمة السمة ذات الفهرس المحدد.
+عند تجاوزها في فئة مشتقة، يحصل على قيمة السمة ذات الفهرس المحدد.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
@@ -43,11 +43,11 @@ virtual String System::Xml::XmlReader::GetAttribute(String name)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم تُعثر على السمة أو كانت القيمة [String::Empty](../../../system/string/empty/)، تُعاد **nullptr**.
+قيمة السمة المحددة. إذا لم يتم العثور على السمة أو كانت القيمة هي [String::Empty](../../../system/string/empty/)، يتم إرجاع **nullptr**.
 
 ## انظر أيضًا
 
@@ -67,12 +67,12 @@ virtual String System::Xml::XmlReader::GetAttribute(String name, String namespac
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| name | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم يتم العثور على السمة أو كانت القيمة [String::Empty](../../../system/string/empty/)، **nullptr** يتم إرجاعها. هذه الطريقة لا تحرك القارئ.
+قيمة السمة المحددة. إذا لم يتم العثور على السمة أو كانت القيمة هي [String::Empty](../../../system/string/empty/)، يتم إرجاع **nullptr**. لا تقوم هذه الطريقة بتحريك القارئ.
 
 ## انظر أيضًا
 

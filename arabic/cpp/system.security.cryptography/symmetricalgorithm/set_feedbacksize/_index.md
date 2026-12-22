@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize"
 linktitle: "set_FeedbackSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize طريقة. يحدد حجم التغذية الراجعة لعملية التشفير في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize. يحدد حجم التغذية الراجعة لعملية التشفير في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_feedbacksize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_feedbacksize/
 ## SymmetricAlgorithm::set_FeedbackSize method
 
 
-يضبط حجم التغذية الراجعة للعملية التشفيرية.
+يضبط حجم التغذية الراجعة لعملية التشفير.
 
 ```cpp
 virtual void System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize(int value)
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSiz
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | حجم التغذية الراجعة بالبتات. |
+| القيمة | int | حجم التغذية الراجعة بالبتات. |
 
 ## انظر أيضًا
 

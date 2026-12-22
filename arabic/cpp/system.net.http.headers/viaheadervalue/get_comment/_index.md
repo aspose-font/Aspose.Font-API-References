@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::get_Comment طريقة"
 linktitle: "get_Comment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_Comment طريقة. تُرجِع التعليق من قيمة رأس ''Via'' في C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::get_Comment طريقة. يعيد التعليق من قيمة الرأس ''Via'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/viaheadervalue/get_comment/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_Comment()
 
 ### ReturnValue
 
-التعليق من قيمة رأس 'Via'.
+التعليق من قيمة الرأس 'Via'.
 
 ## انظر أيضًا
 

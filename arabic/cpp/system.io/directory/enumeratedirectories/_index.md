@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Directory::EnumerateDirectories"
+title: "System::IO::Directory::EnumerateDirectories طريقة"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::EnumerateDirectories. تبحث عن الأدلة التي تلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد في C++."
+description: "System::IO::Directory::EnumerateDirectories طريقة. يبحث عن الأدلة التي تُلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/directory/enumeratedirectories/
@@ -20,7 +20,7 @@ static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const Str
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مسار | const String\& | المسار الكامل أو النسبي إلى الدليل المراد البحث فيه |
-| searchPattern | const String\& | نمط الاسم للمجلدات التي يتم البحث عنها |
+| searchPattern | const String\& | نمط اسم الأدلة المراد البحث عنها |
 | searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل المحدد فقط أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد |
 
 ### ReturnValue

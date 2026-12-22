@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Bitmap::get_Palette"
+title: "System::Drawing::Bitmap::get_Palette طريقة"
 linktitle: "get_Palette"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Bitmap::get_Palette. تُرجع لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Bitmap::get_Palette طريقة. يرجع لوحة الألوان المستخدمة من قبل الصورة الممثلة بالكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/bitmap/get_palette/

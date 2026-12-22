@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaContent class"
+title: "System::Xml::Schema::XmlSchemaContent فئة"
 linktitle: "XmlSchemaContent"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaContent class. فئة تجريدية لمحتوى المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaContent فئة. فئة مجردة لمحتوى المخطط في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.xml.schema/xmlschemacontent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacontent/
 ## XmlSchemaContent class
 
 
-فئة مجردة لمحتوى المخطط.
+فئة تجريدية لمحتوى المخطط.
 
 ```cpp
 class XmlSchemaContent : public System::Xml::Schema::XmlSchemaAnnotated
@@ -20,7 +20,7 @@ class XmlSchemaContent : public System::Xml::Schema::XmlSchemaAnnotated
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## انظر أيضًا
 
 * Class [XmlSchemaAnnotated](../xmlschemaannotated/)

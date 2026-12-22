@@ -19,10 +19,10 @@ void System::Xml::XmlTextWriter::WriteDocType(const String &name, const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم DOCTYPE. يجب أن يكون غير فارغ. |
-| pubid | const String\& | إذا لم يكن فارغًا، فإنه يكتب أيضًا PUBLIC \"pubid\" \"sysid\" حيث يتم استبدال **pubid** و **sysid** بقيمة المعاملات المقدمة. |
-| sysid | const String\& | إذا كان **pubid** فارغًا وكان **sysid** غير فارغ يكتب SYSTEM \"sysid\" حيث يتم استبدال **sysid** بقيمة هذا الوسيط. |
-| subset | const String\& | إذا كان غير فارغ يكتب [subset] حيث يتم استبدال subset بقيمة هذا الوسيط. |
+| name | const String\& | اسم DOCTYPE. يجب أن لا يكون فارغًا. |
+| pubid | const String\& | إذا لم يكن فارغًا، فإنه يكتب أيضًا PUBLIC "pubid" "sysid" حيث يتم استبدال **pubid** و **sysid** بقيمة الوسائط المعطاة. |
+| sysid | const String\& | إذا كان **pubid** فارغًا و **sysid** غير فارغ، فإنه يكتب SYSTEM "sysid" حيث يتم استبدال **sysid** بقيمة هذا الوسيط. |
+| subset | const String\& | إذا لم يكن فارغًا، فإنه يكتب [subset] حيث يتم استبدال subset بقيمة هذا الوسيط. |
 
 ## انظر أيضًا
 

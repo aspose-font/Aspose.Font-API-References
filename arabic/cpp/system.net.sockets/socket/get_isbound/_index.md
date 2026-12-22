@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::Socket::get_IsBound"
+title: "System::Net::Sockets::Socket::get_IsBound طريقة"
 linktitle: "get_IsBound"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::get_IsBound. إرجاع قيمة تشير إلى ما إذا كان المقبس مرتبطًا بمنفذ محلي محدد في C++."
+description: "System::Net::Sockets::Socket::get_IsBound طريقة. تُرجع قيمة تشير إلى ما إذا كان المقبس مرتبطًا بمنفذ محلي محدد في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net.sockets/socket/get_isbound/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/get_isbound/
 ## Socket::get_IsBound method
 
 
-يرجع قيمة تشير إلى ما إذا كان المقبس مرتبطًا بمنفذ محلي محدد.
+يعيد قيمة تشير إلى ما إذا كان المقبس مرتبطًا بمنفذ محلي محدد.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_IsBound()

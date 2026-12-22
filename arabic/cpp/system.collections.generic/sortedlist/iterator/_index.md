@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::SortedList::iterator typedef"
-linktitle: "iterator"
+linktitle: "مكرر"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::SortedList::iterator typedef. نوع المكرر في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedlist/iterator/
 ## iterator typedef
 
 
-نوع المكرر.
+نوع المكرِّر.
 
 ```cpp
 typedef _BaseType::iterator System::Collections::Generic::SortedList< TKey, TValue >::iterator

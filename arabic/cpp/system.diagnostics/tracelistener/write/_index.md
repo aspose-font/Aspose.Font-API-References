@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::TraceListener::Write"
-linktitle: "Write"
+title: "System::Diagnostics::TraceListener::Write طريقة"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::TraceListener::Write. معلومات RTTI في C++."
+description: "System::Diagnostics::TraceListener::Write طريقة. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/tracelistener/write/
@@ -19,11 +19,11 @@ virtual void System::Diagnostics::TraceListener::Write(System::String message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | System::String | رسالة للكتابة. |
+| message | System::String | رسالة للكتابة. |
 ## ملاحظات
 
 
-يكتب رسالة إلى المصحح.
+يكتب رسالة إلى المصحّح.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

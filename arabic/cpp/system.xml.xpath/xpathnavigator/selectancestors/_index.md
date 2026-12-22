@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SelectAncestors طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::SelectAncestors"
 linktitle: "SelectAncestors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::SelectAncestors طريقة. يحدد جميع عقد الأجداد للعقدة الحالية التي لها الاسم المحلي المحدد وعنوان URI للنطاق في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::SelectAncestors. تختار جميع عقد الأسلاف للعقدة الحالية التي لها الاسم المحلي المحدد ومعرف الفضاء الاسمي في C++."
 type: docs
 weight: 7200
 url: /ar/cpp/system.xml.xpath/xpathnavigator/selectancestors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/selectancestors/
 ## XPathNavigator::SelectAncestors(String, String, bool) method
 
 
-يختار جميع العقد الأصلية للعقدة الحالية التي لها الاسم المحلي وURI للفضاء الاسمي المحددين.
+يحدد جميع عقد الأسلاف للعقدة الحالية التي لها الاسم المحلي المحدد وعنوان URI لمساحة الاسم.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectAncestors(String name, String namespaceURI, bool matchSelf)
@@ -19,13 +19,13 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المحلي لعقد الأجداد. |
-| namespaceURI | String | عنوان URI للنطاق لعقد الأجداد. |
+| name | سلسلة | الاسم المحلي لعقد الأسلاف. |
+| namespaceURI | سلسلة | معرف الفضاء الاسمي لعقد الأسلاف. |
 | matchSelf | bool | لتضمين عقدة السياق في الاختيار، **true**؛ وإلا، **false**. |
 
 ### ReturnValue
 
-[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة. العقد المرتجعة تكون بترتيب مستند عكسي.
+كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة. العقد المرتجعة تكون بترتيب مستند عكسي.
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 ## XPathNavigator::SelectAncestors(XPathNodeType, bool) method
 
 
-يحدد جميع عقد الأجداد للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) متطابقة.
+تختار جميع عقد الأسلاف للعقدة الحالية التي لها [XPathNodeType](../../xpathnodetype/) مطابق.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectAncestors(XPathNodeType type, bool matchSelf)
@@ -47,12 +47,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) لعقد الأجداد. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) لعقد الأسلاف. |
 | matchSelf | bool | لتضمين عقدة السياق في الاختيار، **true**؛ وإلا، **false**. |
 
 ### ReturnValue
 
-[XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة. العقد المرتجعة تكون بترتيب مستند عكسي.
+كائن [XPathNodeIterator](../../xpathnodeiterator/) يحتوي على العقد المحددة. العقد المرتجعة تكون بترتيب مستند عكسي.
 
 ## انظر أيضًا
 

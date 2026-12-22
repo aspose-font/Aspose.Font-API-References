@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_GaspTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_GaspTable طريقة"
 linktitle: "get_GaspTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_GaspTable. يحصل على جدول gasp في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_GaspTable طريقة. يحصل على جدول gasp في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_gasptable/

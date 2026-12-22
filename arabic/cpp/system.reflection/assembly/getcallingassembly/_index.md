@@ -25,6 +25,5 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetCallingAssem
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Assembly](../)
-* Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

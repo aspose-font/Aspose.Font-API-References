@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DynamicWeakPtr::operator=="
+title: "System::DynamicWeakPtr::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DynamicWeakPtr::operator==. تتحقق مما إذا كان المؤشر الذكي فارغًا في C++."
+description: "System::DynamicWeakPtr::operator== طريقة. يتحقق مما إذا كان المؤشر الذكي فارغًا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/dynamicweakptr/operator==/
@@ -19,7 +19,7 @@ bool System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator==(std::nullptr_t)
 
 ### ReturnValue
 
-صحيح إذا كان المؤشر الذكي فارغًا وخطأ خلاف ذلك.
+صحيح إذا كان المؤشر الذكي فارغًا وخاطئ غير ذلك.
 
 ## انظر أيضًا
 

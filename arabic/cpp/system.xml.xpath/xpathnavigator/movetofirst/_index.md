@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofirst/
 ## XPathNavigator::MoveToFirst method
 
 
-تنقل [XPathNavigator](../) إلى أول عقدة شقيقة للعقدة الحالية.
+ينقل [XPathNavigator](../) إلى أول عقدة شقيقة للعقدة الحالية.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFirst()

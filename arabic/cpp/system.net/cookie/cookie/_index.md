@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::Net::Cookie::Cookie"
-linktitle: "ملف تعريف الارتباط"
+linktitle: "Cookie"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Cookie::Cookie. ينشئ مثيلًا جديدًا في C++."
+description: "منشئ System::Net::Cookie::Cookie. ينشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/cookie/cookie/
@@ -33,8 +33,8 @@ System::Net::Cookie::Cookie(String name, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم ملف تعريف الارتباط. |
-| قيمة | String | قيمة ملف تعريف الارتباط. |
+| name | سلسلة | اسم ملف تعريف الارتباط. |
+| القيمة | سلسلة | قيمة ملف تعريف الارتباط. |
 
 ## انظر أيضًا
 
@@ -54,9 +54,9 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم ملف تعريف الارتباط. |
-| قيمة | String | قيمة ملف تعريف الارتباط. |
-| مسار | String | قيمة السمة 'Path'. |
+| name | سلسلة | اسم ملف تعريف الارتباط. |
+| القيمة | سلسلة | قيمة ملف تعريف الارتباط. |
+| مسار | سلسلة | قيمة السمة 'Path'. |
 
 ## انظر أيضًا
 
@@ -76,10 +76,10 @@ System::Net::Cookie::Cookie(String name, String value, String path, String domai
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم ملف تعريف الارتباط. |
-| قيمة | String | قيمة ملف تعريف الارتباط. |
-| مسار | String | قيمة السمة 'Path'. |
-| النطاق | String | قيمة السمة 'Domain'. |
+| name | سلسلة | اسم ملف تعريف الارتباط. |
+| القيمة | سلسلة | قيمة ملف تعريف الارتباط. |
+| مسار | سلسلة | قيمة السمة 'Path'. |
+| domain | سلسلة | قيمة السمة 'Domain'. |
 
 ## انظر أيضًا
 

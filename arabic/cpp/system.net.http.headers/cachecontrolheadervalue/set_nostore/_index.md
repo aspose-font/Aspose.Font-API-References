@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoStore method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoStore طريقة"
 linktitle: "set_NoStore"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoStore method. يحدد القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة عدم تخزين أي جزء من طلب HTTP أو استجابة في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoStore طريقة. يضبط القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة عدم تخزين أي جزء من طلب HTTP أو استجابة في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_nostore/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_NoStore(bool value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

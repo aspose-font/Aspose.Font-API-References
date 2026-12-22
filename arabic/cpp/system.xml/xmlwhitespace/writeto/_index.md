@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWhitespace::WriteTo"
+title: "System::Xml::XmlWhitespace::WriteTo طريقة"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWhitespace::WriteTo طريقة. يحفظ العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlWhitespace::WriteTo. يحفظ العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlwhitespace/writeto/

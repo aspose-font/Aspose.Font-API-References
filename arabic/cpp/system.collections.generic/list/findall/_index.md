@@ -19,7 +19,7 @@ ListPtr<T> System::Collections::Generic::List<T>::FindAll(System::Predicate<T> m
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 

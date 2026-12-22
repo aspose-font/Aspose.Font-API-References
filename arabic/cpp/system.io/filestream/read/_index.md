@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::IO::FileStream::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileStream::Read. تقرأ العدد المحدد من البايتات من المجرى وتكتبها إلى المصفوفة البايتية المحددة في C++."
+description: "طريقة System::IO::FileStream::Read. تقرأ عدد البايتات المحدد من المجرى وتكتبها إلى المصفوفة البايتية المحددة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/filestream/read/
@@ -19,9 +19,9 @@ int32_t System::IO::FileStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t of
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مصفوفة البايتات التي تُكتب فيها البايتات المقروءة. |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة. |
-| count | int32_t | عدد البايتات التي سيتم قراءتها. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مصفوفة البايتات لكتابة البايتات المقروءة إليها. |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة. |
+| عدد | int32_t | عدد البايتات التي سيتم قراءتها. |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ int32_t System::IO::FileStream::Read(const System::Details::ArrayView<uint8_t> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | عرض المصفوفة البايتية لكتابة البايتات المقروءة إليه. |
-| إزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة. |
-| count | int32_t | عدد البايتات التي سيتم قراءتها. |
+| الذاكرة المؤقتة | const System::Details::ArrayView\<uint8_t\>\& | عرض مصفوفة البايتات لكتابة البايتات المقروءة إليه. |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة. |
+| عدد | int32_t | عدد البايتات التي سيتم قراءتها. |
 
 ### ReturnValue
 

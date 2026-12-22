@@ -23,7 +23,7 @@ bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &it
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

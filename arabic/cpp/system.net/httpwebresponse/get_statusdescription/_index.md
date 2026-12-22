@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::get_StatusDescription طريقة"
 linktitle: "get_StatusDescription"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebResponse::get_StatusDescription طريقة. تُرجِع تمثيل السلسلة لكود الحالة في C++."
+description: "System::Net::HttpWebResponse::get_StatusDescription طريقة. يعيد تمثيل السلسلة لرمز الحالة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/httpwebresponse/get_statusdescription/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebresponse/get_statusdescription/
 ## HttpWebResponse::get_StatusDescription method
 
 
-يعيد تمثيل السلسلة لرمز الحالة.
+إرجاع تمثيل النصي لرمز الحالة.
 
 ```cpp
 virtual String System::Net::HttpWebResponse::get_StatusDescription()
@@ -19,7 +19,7 @@ virtual String System::Net::HttpWebResponse::get_StatusDescription()
 
 ### ReturnValue
 
-تمثيل النص لسلسلة حالة الرمز.
+تمثيل السلسلة لرمز الحالة.
 
 ## انظر أيضًا
 

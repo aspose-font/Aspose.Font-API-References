@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup"
+title: "System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup طريقة"
 linktitle: "get_SubstitutionGroup"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup. تُرجع اسم العنصر الذي يتم استبداله بهذا العنصر في C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_SubstitutionGroup طريقة. يرجع اسم العنصر الذي يتم استبداله بهذا العنصر في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_substitutiongroup/
@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_Substitut
 
 ### ReturnValue
 
-الاسم المؤهل لعنصر يتم استبداله بهذا العنصر. اختياري.
+الاسم المؤهل للعنصر الذي يتم استبداله بهذا العنصر. اختياري.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::XmlDsigExcC14NTransform منشئ"
+title: "منشئ System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::XmlDsigExcC14NTransform"
 linktitle: "XmlDsigExcC14NTransform"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ XmlDsigExcC14NTransform من الفئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform في C++."
+description: "كيفية استخدام منشئ XmlDsigExcC14NTransform في الفئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/xmldsigexcc14ntransform/

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::set_InterpolationMode"
 linktitle: "set_InterpolationMode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::set_InterpolationMode. يضبط قيمة تشير إلى وضع الاستيفاء المرتبط بالكائن الحالي في C++."
+description: "طريقة System::Drawing::Graphics::set_InterpolationMode. تُعيّن قيمة تُظهر وضع الاستيفاء المرتبط بالكائن الحالي في C++."
 type: docs
 weight: 7700
 url: /ar/cpp/system.drawing/graphics/set_interpolationmode/

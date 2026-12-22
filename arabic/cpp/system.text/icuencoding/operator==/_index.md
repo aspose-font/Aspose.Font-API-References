@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/icuencoding/operator==/
 ## ICUEncoding::operator== method
 
 
-يقارن الترميزات باستخدام صفحات الشيفرة.
+يقارن الترميزات باستخدام صفحات الشفرات.
 
 ```cpp
 bool System::Text::ICUEncoding::operator==(const ICUEncoding &other) const
@@ -23,11 +23,10 @@ bool System::Text::ICUEncoding::operator==(const ICUEncoding &other) const
 
 ### ReturnValue
 
-صحيح إذا تطابقت صفحات الترميز، خطأ خلاف ذلك.
+صحيح إذا تطابقت صفحات الترميز، وإلا خطأ.
 
 ## انظر أيضًا
 
-* Class [ICUEncoding](../)
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

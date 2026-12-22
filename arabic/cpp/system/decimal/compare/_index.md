@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Compare طريقة"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::Compare طريقة. يحدد ما إذا كانت القيمة التي يمثلها كائن Decimal الأول أقل من أو مساوية أو أكبر من القيمة التي يمثلها كائن Decimal الثاني في C++."
+description: "System::Decimal::Compare طريقة. يحدد ما إذا كانت القيمة الممثلة بواسطة كائن Decimal الأول أقل من أو مساوية أو أكبر من القيمة الممثلة بواسطة كائن Decimal الثاني في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system/decimal/compare/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/compare/
 ## Decimal::Compare method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها كائن [Decimal](../) الأول أقل من أو مساوية أو أكبر من القيمة التي يمثلها كائن [Decimal](../) الثاني.
+يحدد ما إذا كانت القيمة الممثلة بواسطة كائن [Decimal](../) الأول أقل من أو مساوية أو أكبر من القيمة الممثلة بواسطة كائن [Decimal](../) الثاني.
 
 ```cpp
 static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
@@ -28,7 +28,6 @@ static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

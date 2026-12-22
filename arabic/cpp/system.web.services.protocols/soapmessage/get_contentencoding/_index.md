@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapMessage::get_ContentEncoding"
+title: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding method"
 linktitle: "get_ContentEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::get_ContentEncoding. تقوم بالحصول على قيمة رأس ''Content-Encoding'' في C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding method. يسترجع قيمة رأس ''Content-Encoding'' في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_contentencoding/

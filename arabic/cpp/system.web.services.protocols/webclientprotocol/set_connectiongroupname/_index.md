@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

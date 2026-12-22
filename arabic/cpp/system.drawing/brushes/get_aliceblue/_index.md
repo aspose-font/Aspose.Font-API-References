@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_AliceBlue طريقة"
 linktitle: "get_AliceBlue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_AliceBlue طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFF0F8FF في C++."
+description: "System::Drawing::Brushes::get_AliceBlue طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFF0F8FF في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/brushes/get_aliceblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_aliceblue/
 ## Brushes::get_AliceBlue method
 
 
-يعيد لون التعبئة الصلبة الذي قيمته الست عشرية هي #FFF0F8FF.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FFF0F8FF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_AliceBlue()

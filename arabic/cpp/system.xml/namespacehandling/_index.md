@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NamespaceHandling enum"
+title: "System::Xml::NamespaceHandling تعداد"
 linktitle: "NamespaceHandling"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::NamespaceHandling enum. يحدد ما إذا كان يجب إزالة إعلانات النطاق المتكررة في XmlWriter في C++."
+description: "System::Xml::NamespaceHandling تعداد. يحدد ما إذا كان يجب إزالة إعلانات مساحة الاسم المكررة في XmlWriter في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.xml/namespacehandling/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/namespacehandling/
 ## NamespaceHandling enum
 
 
-يحدد ما إذا كان يجب إزالة إعلانات النطاق المتكررة في [XmlWriter](../xmlwriter/).
+يحدد ما إذا كان يجب إزالة إعلانات مساحة الاسم المكررة في [XmlWriter](../xmlwriter/).
 
 ```cpp
 enum class NamespaceHandling
@@ -20,8 +20,8 @@ enum class NamespaceHandling
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الافتراضي | 0 | يحدد أن إعلانات النطاق المتكررة لن يتم إزالتها. |
-| OmitDuplicates | 1 | يحدد أن إعلانات النطاق المتكررة سيتم إزالتها. لكي يتم إزالة النطاق المتكرر، يجب أن يتطابق البادئة والنطاق. |
+| افتراضي | 0 | يحدد أن إعلانات مساحة الاسم المكررة لن تُزال. |
+| OmitDuplicates | 1 | يحدد أن إعلانات مساحة الاسم المكررة ستُزال. لكي تُزال مساحة الاسم المكررة، يجب أن يتطابق البادئة ومساحة الاسم. |
 
 ## انظر أيضًا
 

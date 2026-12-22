@@ -1,6 +1,6 @@
 ---
 title: "حقل System::Int32::MaxValue"
-linktitle: "القيمة القصوى"
+linktitle: "MaxValue"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Int32::MaxValue. أكبر قيمة ممكنة في C++."
 type: docs

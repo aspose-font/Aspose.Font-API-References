@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageAttributes::Dispose طريقة. يحرر جميع موارد نظام التشغيل التي تم الحصول عليها بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Imaging::ImageAttributes::Dispose طريقة. يحرّر جميع موارد نظام التشغيل التي تم الحصول عليها بواسطة الكائن الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing.imaging/imageattributes/dispose/

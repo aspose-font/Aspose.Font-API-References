@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::get_Count"
+title: "System::Net::CookieContainer::get_Count الطريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::get_Count. تُرجع عدد عناصر المجموعة في C++."
+description: "System::Net::CookieContainer::get_Count الطريقة. تُرجع عدد عناصر المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/cookiecontainer/get_count/

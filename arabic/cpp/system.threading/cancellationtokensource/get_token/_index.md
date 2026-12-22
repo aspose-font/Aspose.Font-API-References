@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::CancellationTokenSource::get_Token"
 linktitle: "get_Token"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::CancellationTokenSource::get_Token. تُحصل على رمز الإلغاء المرتبط بهذا المصدر في C++."
+description: "طريقة System::Threading::CancellationTokenSource::get_Token. يحصل على رمز الإلغاء المرتبط بهذا المصدر في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/cancellationtokensource/get_token/
@@ -23,7 +23,6 @@ CancellationToken System::Threading::CancellationTokenSource::get_Token() const
 
 ## انظر أيضًا
 
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

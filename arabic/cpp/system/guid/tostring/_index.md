@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Guid::ToString"
+title: "System::Guid::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Guid::ToString. تُحوّل GUID الممثلة بواسطة الكائن الحالي إلى تمثيلها النصي في C++."
+description: "طريقة System::Guid::ToString. تُحوِّل GUID التي يمثلها الكائن الحالي إلى تمثيلها النصي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/guid/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/guid/tostring/
 ## Guid::ToString() const method
 
 
-يحوّل GUID الممثلة بواسطة الكائن الحالي إلى تمثيلها كسلسلة نصية.
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة.
 
 ```cpp
 String System::Guid::ToString() const
@@ -25,7 +25,7 @@ String System::Guid::ToString() const
 ## Guid::ToString(const String\&) const method
 
 
-يحوّل GUID الممثلة بواسطة الكائن الحالي إلى تمثيلها كسلسلة نصية باستخدام التنسيق النصي المحدد.
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة باستخدام تنسيق السلسلة المحدد.
 
 ```cpp
 String System::Guid::ToString(const String &format) const
@@ -34,11 +34,11 @@ String System::Guid::ToString(const String &format) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صيغة | const String\& | الصيغة المستخدمة |
+| صيغة | const String\& | الصيغة المراد استخدامها |
 
 ### ReturnValue
 
-التمثيل النصي لقيمة GUID الممثلة بواسطة الكائن الحالي
+التمثيل النصي لقيمة GUID التي يمثلها الكائن الحالي
 
 ## انظر أيضًا
 
@@ -49,7 +49,7 @@ String System::Guid::ToString(const String &format) const
 ## Guid::ToString(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const method
 
 
-يحوّل GUID الممثلة بواسطة الكائن الحالي إلى تمثيلها كسلسلة نصية باستخدام التنسيق النصي المحدد والثقافة.
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة باستخدام تنسيق السلسلة المحدد والثقافة.
 
 ```cpp
 String System::Guid::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
@@ -58,12 +58,12 @@ String System::Guid::ToString(const String &format, const SharedPtr<Globalizatio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صيغة | const String\& | الصيغة المستخدمة |
-| الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | الثقافة المستخدمة |
+| صيغة | const String\& | الصيغة المراد استخدامها |
+| الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | الثقافة المراد استخدامها |
 
 ### ReturnValue
 
-التمثيل النصي لقيمة GUID الممثلة بواسطة الكائن الحالي
+التمثيل النصي لقيمة GUID التي يمثلها الكائن الحالي
 
 ## انظر أيضًا
 

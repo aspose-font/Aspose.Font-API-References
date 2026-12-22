@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::PathList::Create"
+title: "System::Net::PathList::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::PathList::Create. تُنشئ مثيلاً جديداً في C++."
+description: "System::Net::PathList::Create طريقة. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/pathlist/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/pathlist/create/
 ## PathList::Create method
 
 
-ينشئ مثلاً جديداً.
+ينشئ مثيلاً جديداً.
 
 ```cpp
 static System::SharedPtr<PathList> System::Net::PathList::Create()
@@ -19,12 +19,11 @@ static System::SharedPtr<PathList> System::Net::PathList::Create()
 
 ### ReturnValue
 
-مثيل تم إنشاؤه حديثاً.
+مثلاً تم إنشاؤه حديثاً.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PathList](../)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlImplementation::HasFeature"
+title: "System::Xml::XmlImplementation::HasFeature طريقة"
 linktitle: "HasFeature"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlImplementation::HasFeature طريقة. يختبر ما إذا كان تنفيذ نموذج كائن المستند (DOM) يدعم ميزة محددة في C++."
+description: "System::Xml::XmlImplementation::HasFeature طريقة. يختبر ما إذا كان تنفيذ نموذج كائن الوثيقة (DOM) يدعم ميزة محددة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlimplementation/hasfeature/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlimplementation/hasfeature/
 ## XmlImplementation::HasFeature method
 
 
-يختبر ما إذا كان تنفيذ نموذج المستند [Object](../../../system/object/) (DOM) يدعم ميزة محددة.
+يختبر ما إذا كان تنفيذ نموذج [Object](../../../system/object/) الوثيقة (DOM) يدعم ميزة محددة.
 
 ```cpp
 bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const String &strVersion)
@@ -20,7 +20,7 @@ bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | strFeature | const String\& | اسم الحزمة للميزة التي سيتم اختبارها. هذا الاسم غير حساس لحالة الأحرف. |
-| strVersion | const String\& | هذا هو رقم الإصدار لاسم الحزمة الذي سيتم اختباره. إذا لم يتم تحديد الإصدار (**nullptr**)، فإن دعم أي إصدار من الميزة يجعل الطريقة تُعيد **true**. |
+| strVersion | const String\& | هذا هو رقم الإصدار لاسم الحزمة الذي سيتم اختباره. إذا لم يتم تحديد الإصدار (**nullptr**), فإن دعم أي إصدار من الميزة يجعل الطريقة تُعيد **true**. |
 
 ### ReturnValue
 

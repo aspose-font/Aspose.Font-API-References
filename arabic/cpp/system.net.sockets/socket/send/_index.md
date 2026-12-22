@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Send طريقة"
-linktitle: "إرسال"
+linktitle: "يعطل المقبس للإرسال."
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::Sockets::Socket::Send طريقة. يرسل البيانات المحددة إلى المقبس في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/send/
 ## Socket::Send(System::ArrayPtr\<uint8_t\>) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
 ## Socket::Send(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -43,9 +43,9 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -62,7 +62,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 ## Socket::Send(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -71,11 +71,11 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الإرسال. |
+| errorCode | SocketError\& | معامل الإخراج حيث سيتم تعيين رمز الخطأ عندما تفشل عملية الإرسال. |
 
 ### ReturnValue
 
@@ -92,7 +92,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 ## Socket::Send(System::ArrayPtr\<uint8_t\>, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int32_t size, SocketFlags socketFlags)
@@ -101,8 +101,8 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -119,7 +119,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 ## Socket::Send(System::ArrayPtr\<uint8_t\>, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags)
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, Soc
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -145,7 +145,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, Soc
 ## Socket::Send(System::Details::ArrayView\<uint8_t\>) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> buffer)
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
 
 ### ReturnValue
 
@@ -168,7 +168,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 ## Socket::Send(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -177,9 +177,9 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -195,7 +195,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 ## Socket::Send(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -204,11 +204,11 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الإرسال. |
+| errorCode | SocketError\& | معامل الإخراج حيث سيتم تعيين رمز الخطأ عندما تفشل عملية الإرسال. |
 
 ### ReturnValue
 
@@ -224,7 +224,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 ## Socket::Send(System::Details::ArrayView\<uint8_t\>, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> buffer, int32_t size, SocketFlags socketFlags)
@@ -233,8 +233,8 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -250,7 +250,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 ## Socket::Send(System::Details::ArrayView\<uint8_t\>, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> buffer, SocketFlags socketFlags)
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -275,7 +275,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 ## Socket::Send(System::Details::StackArray\<uint8_t, N\>\&) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details::StackArray<uint8_t, N> &buffer)
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
 
 ### ReturnValue
 
@@ -298,7 +298,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 ## Socket::Send(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details::StackArray<uint8_t, N> &buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -307,9 +307,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -325,7 +325,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 ## Socket::Send(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details::StackArray<uint8_t, N> &buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -334,11 +334,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الإرسال. |
+| errorCode | SocketError\& | معامل الإخراج حيث سيتم تعيين رمز الخطأ عندما تفشل عملية الإرسال. |
 
 ### ReturnValue
 
@@ -354,7 +354,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 ## Socket::Send(System::Details::StackArray\<uint8_t, N\>\&, int32_t, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details::StackArray<uint8_t, N> &buffer, int32_t size, SocketFlags socketFlags)
@@ -363,8 +363,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات من البيانات المحددة التي يجب إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -380,7 +380,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 ## Socket::Send(System::Details::StackArray\<uint8_t, N\>\&, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details::StackArray<uint8_t, N> &buffer, SocketFlags socketFlags)
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -405,7 +405,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 ## Socket::Send(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers)
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
 
 ### ReturnValue
 
@@ -431,7 +431,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 ## Socket::Send(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags)
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
 
 ### ReturnValue
@@ -459,7 +459,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 ## Socket::Send(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags, SocketError\&) method
 
 
-يرسل البيانات المحددة إلى socket.
+يرسل البيانات المحددة إلى المقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags, SocketError &errorCode)
@@ -468,9 +468,9 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مجموعة من مصفوفات البايت التي يجب إرسال البيانات منها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الإرسال. |
+| errorCode | SocketError\& | معامل الإخراج حيث سيتم تعيين رمز الخطأ عندما تفشل عملية الإرسال. |
 
 ### ReturnValue
 

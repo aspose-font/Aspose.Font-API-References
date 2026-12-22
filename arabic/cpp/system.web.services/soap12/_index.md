@@ -2,7 +2,7 @@
 title: "الفئة System::Web::Services::Soap12"
 linktitle: "Soap12"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Web::Services::Soap12. تحتوي على الثوابت النصية لإصدار SOAP 1.2 في C++."
+description: "الفئة System::Web::Services::Soap12. تحتوي على ثوابت السلسلة لإصدار SOAP 1.2 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.web.services/soap12/
@@ -25,14 +25,14 @@ class Soap12
 
 | طريقة | الوصف |
 | --- | --- |
-| [Soap12](./soap12/)() | المنشئ الافتراضي محذوف. |
+| [Soap12](./soap12/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
 | static [Encoding](./encoding/) | قيمة السمة 'xmlns:SOAP-ENC'. |
 | static [Namespace](./namespace/) | قيمة السمة 'xmlns:soapenv'. |
-| static [Prefix](./prefix/) | بادئة نسخة SOAP 1.2. |
+| static [Prefix](./prefix/) | بادئة إصدار SOAP 1.2. |
 | static [RpcNamespace](./rpcnamespace/) | قيمة السمة 'xmlns:rpc'. |
 ## انظر أيضًا
 

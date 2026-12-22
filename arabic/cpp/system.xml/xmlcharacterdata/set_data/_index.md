@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::set_Data طريقة"
+title: "طريقة System::Xml::XmlCharacterData::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCharacterData::set_Data طريقة. يضبط بيانات العقدة في C++."
+description: "طريقة System::Xml::XmlCharacterData::set_Data. تقوم بتعيين بيانات العقدة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlcharacterdata/set_data/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::set_Data(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat طريقة"
+title: "طريقة GetFormat في System::Security::Cryptography::X509Certificates::X509Certificate"
 linktitle: "GetFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat طريقة. يحصل على اسم تنسيق الشهادة في C++."
+description: "طريقة GetFormat في System::Security::Cryptography::X509Certificates::X509Certificate. يحصل على اسم تنسيق الشهادة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getformat/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getfo
 ## X509Certificate::GetFormat method
 
 
-يحصل على اسم تنسيق الشهادة.
+يسترجع اسم تنسيق الشهادة.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat() const

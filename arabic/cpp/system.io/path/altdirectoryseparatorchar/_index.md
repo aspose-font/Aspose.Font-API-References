@@ -2,7 +2,7 @@
 title: "حقل System::IO::Path::AltDirectorySeparatorChar"
 linktitle: "AltDirectorySeparatorChar"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::IO::Path::AltDirectorySeparatorChar . حرف بديل يُستخدم لفصل مستويات الدليل في المسار في C++."
+description: "حقل System::IO::Path::AltDirectorySeparatorChar. حرف بديل يُستخدم لفصل مستويات الدليل في مسار في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.io/path/altdirectoryseparatorchar/

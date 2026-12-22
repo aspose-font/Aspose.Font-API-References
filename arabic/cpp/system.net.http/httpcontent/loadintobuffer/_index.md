@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::LoadIntoBuffer طريقة"
 linktitle: "LoadIntoBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpContent::LoadIntoBuffer طريقة. يَسلسِل المحتوى إلى مخزن مؤقت في الذاكرة في C++."
+description: "System::Net::Http::HttpContent::LoadIntoBuffer طريقة. يقوم بتسلسل المحتوى إلى مخزن مؤقت في الذاكرة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http/httpcontent/loadintobuffer/

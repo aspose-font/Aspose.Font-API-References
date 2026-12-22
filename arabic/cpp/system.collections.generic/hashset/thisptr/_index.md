@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Collections::Generic::HashSet::ThisPtr"
+title: "System::Collections::Generic::HashSet::ThisPtr تعريف نوع"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::HashSet::ThisPtr typedef. نوع المؤشر في C++."
+description: "System::Collections::Generic::HashSet::ThisPtr تعريف نوع. نوع المؤشر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/hashset/thisptr/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/hashset/thisptr/
 نوع المؤشر.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::HashSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## انظر أيضًا

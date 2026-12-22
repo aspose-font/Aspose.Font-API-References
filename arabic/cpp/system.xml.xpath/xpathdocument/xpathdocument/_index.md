@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathDocument::XPathDocument منشئ"
 linktitle: "XPathDocument"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathDocument::XPathDocument منشئ. يتهيئ نسخة جديدة من فئة XPathDocument من بيانات XML في كائن Stream المحدد في C++."
+description: "System::Xml::XPath::XPathDocument::XPathDocument منشئ. يهيئ مثلاً جديداً من فئة XPathDocument من بيانات XML في كائن Stream المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xpath/xpathdocument/xpathdocument/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathdocument/xpathdocument/
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::Stream\>\&) constructor
 
 
-تهيئ نسخة جديدة من الفئة [XPathDocument](../) من بيانات XML في كائن Stream المحدد.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML في كائن Stream المحدد.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &stream)
@@ -31,7 +31,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::TextReader\>\&) constructor
 
 
-تهيئ نسخة جديدة من الفئة [XPathDocument](../) من بيانات XML الموجودة في كائن TextReader المحدد.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML الموجودة في كائن TextReader المحدد.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader> &textReader)
@@ -52,7 +52,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader>
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&) constructor
 
 
-يُنشئ مثيلاً جديدًا لفئة [XPathDocument](../) من بيانات XML الموجودة في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML الموجودة في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader)
@@ -73,7 +73,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&, XmlSpace) constructor
 
 
-يُنشئ مثيلاً جديدًا لفئة [XPathDocument](../) من بيانات XML الموجودة في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد مع معالجة المسافات البيضاء المحددة.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML الموجودة في كائن [XmlReader](../../../system.xml/xmlreader/) المحدد مع معالجة الفراغات المحددة.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader, XmlSpace space)
@@ -96,7 +96,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const String\&) constructor
 
 
-يُنشئ مثيلاً جديدًا لفئة [XPathDocument](../) من بيانات XML الموجودة في الملف المحدد.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML في الملف المحدد.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
@@ -116,7 +116,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 ## XPathDocument::XPathDocument(const String\&, XmlSpace) constructor
 
 
-يُنشئ مثيلاً جديدًا لفئة [XPathDocument](../) من بيانات XML في الملف المحدد مع معالجة المسافات البيضاء المحددة.
+يهيئ مثلاً جديداً من فئة [XPathDocument](../) من بيانات XML في الملف المحدد مع معالجة الفراغات المحددة.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace space)

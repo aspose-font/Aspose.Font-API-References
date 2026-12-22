@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsString طريقة"
+title: "طريقة System::Xml::XmlReader::ReadElementContentAsString"
 linktitle: "ReadElementContentAsString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadElementContentAsString طريقة. يقرأ العنصر الحالي ويعيد المحتويات ككائن String في C++."
+description: "طريقة System::Xml::XmlReader::ReadElementContentAsString. تقرأ العنصر الحالي وتعيد المحتوى ككائن String في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readelementcontentasstring/
 ## XmlReader::ReadElementContentAsString() method
 
 
-يقرأ العنصر الحالي ويعيد المحتويات ككائن [String](../../../system/string/).
+تقرأ العنصر الحالي وتعيد المحتوى ككائن [String](../../../system/string/).
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadElementContentAsString()
@@ -30,7 +30,7 @@ virtual String System::Xml::XmlReader::ReadElementContentAsString()
 ## XmlReader::ReadElementContentAsString(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد ومسار مساحة الاسم يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات ككائن [String](../../../system/string/).
+يتحقق من أن الاسم المحلي المحدد وURI مساحة الاسم يطابقان تلك الخاصة بالعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتوى ككائن [String](../../../system/string/).
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadElementContentAsString(String localName, String namespaceURI)
@@ -39,8 +39,8 @@ virtual String System::Xml::XmlReader::ReadElementContentAsString(String localNa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get. يحصل على المقاييس حسب فهرس الحرف في C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get طريقة. يحصل على المقاييس حسب فهرس الحرف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/idx_get/
 ## MetricList::idx_get method
 
 
-يحصل على المقاييس حسب فهرس الرمز.
+يسترجع المقاييس حسب فهرس الحرف.
 
 ```cpp
 TtfHmtxTable::LongHorMetric Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get(int32_t glyphIndex)

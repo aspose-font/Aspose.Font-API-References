@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ICollection class"
+title: "فئة System::Collections::ICollection"
 linktitle: "ICollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ICollection class. يعرّف واجهة مجموعة غير عامة في C++."
+description: "فئة System::Collections::ICollection. تُعرّف واجهة مجموعة غير عامة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections/icollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/icollection/
 ## ICollection class
 
 
-يعرّف واجهة مجموعة غير عامة.
+يعرف واجهة مجموعة غير عامة.
 
 ```cpp
 class ICollection : public System::Collections::IEnumerable

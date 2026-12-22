@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::GetRequestStream"
+title: "System::Net::HttpWebRequest::GetRequestStream طريقة"
 linktitle: "GetRequestStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::GetRequestStream. تُرجع الدفق لكتابة البيانات إلى المورد في C++."
+description: "System::Net::HttpWebRequest::GetRequestStream طريقة. يُرجِع الدفق لكتابة البيانات إلى المورد في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.net/httpwebrequest/getrequeststream/

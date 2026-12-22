@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint طريقة"
 linktitle: "get_Thumbprint"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint method. يحصل على بصمة الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint طريقة. يحصل على بصمة الشهادة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_thumbprint/

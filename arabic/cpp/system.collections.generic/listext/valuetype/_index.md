@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Collections::Generic::ListExt::ValueType typedef"
+title: "تعريف النوع System::Collections::Generic::ListExt::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع System::Collections::Generic::ListExt::ValueType الخاص بفئة System::Collections::Generic::ListExt في C++."
+description: "كيفية استخدام تعريف النوع System::Collections::Generic::ListExt::ValueType للصف System::Collections::Generic::ListExt في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/listext/valuetype/

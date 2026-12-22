@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatusFlags تعداد"
+title: "التعداد System::Security::Cryptography::X509Certificates::X509ChainStatusFlags"
 linktitle: "X509ChainStatusFlags"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعداد System::Security::Cryptography::X509Certificates::X509ChainStatusFlags في C++."
+description: "كيفية استخدام التعداد System::Security::Cryptography::X509Certificates::X509ChainStatusFlags في C++."
 type: docs
-weight: 1800
+weight: 2100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509chainstatusflags/
 ---
 ## X509ChainStatusFlags enum
@@ -32,20 +32,20 @@ enum class X509ChainStatusFlags
 | InvalidExtension | 256 |  |
 | InvalidPolicyConstraints | 512 |  |
 | InvalidBasicConstraints | 1024 |  |
-| InvalidNameConstraints | 2048 |  |
-| HasNotSupportedNameConstraint | 4096 |  |
-| ليس لديه قيد اسم غير معرف | 8192 |  |
-| ليس لديه قيد اسم غير مسموح | 16384 |  |
-| لديه قيد اسم مستبعد | 32768 |  |
+| قيود الاسم غير صالحة | 2048 |  |
+| لم يتم دعم قيد الاسم | 4096 |  |
+| لم يتم تعريف قيد الاسم | 8192 |  |
+| قيد الاسم غير مسموح به | 16384 |  |
+| قيد الاسم مستبعد | 32768 |  |
 | سلسلة جزئية | 65536 |  |
-| قائمة التحكم غير صالحة زمنياً | 131072 |  |
-| قائمة التحكم توقيعها غير صالح | 262144 |  |
-| قائمة التحكم غير صالحة للاستخدام | 524288 |  |
-| إلغاء الإبطال غير المتصل | 16777216 |  |
-| لا توجد سياسة سلسلة إصدار | 33554432 |  |
+| التحكم غير صالح زمنياً | 131072 |  |
+| التحكم غير صالح توقيعياً | 262144 |  |
+| التحكم غير صالح للاستخدام | 524288 |  |
+| إلغاء التوثيق غير المتصل | 16777216 |  |
+| لا سياسة لسلسلة الإصدار | 33554432 |  |
 | عدم ثقة صريحة | 67108864 |  |
-| ليس لديه امتداد حرج غير مدعوم | 134217728 |  |
-| لديه توقيع ضعيف | 1048576 |  |
+| لم يتم دعم الامتداد الحرج | 134217728 |  |
+| توقيع ضعيف | 1048576 |  |
 
 ## انظر أيضًا
 

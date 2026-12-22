@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Load طريقة"
+title: "System::Xml::Xsl::XslTransform::Load method"
 linktitle: "تحميل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XslTransform::Load طريقة. يقوم بتحميل ورقة الأنماط XSLT الموجودة في IXPathNavigable في C++."
+description: "System::Xml::Xsl::XslTransform::Load method. يقوم بتحميل ورقة الأنماط XSLT الموجودة في IXPathNavigable في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xsl/xsltransform/load/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltransform/load/
 ## XslTransform::Load(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT الموجودة في IXPathNavigable.
+يقوم بتحميل ورقة نمط XSLT الموجودة في IXPathNavigable.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IXPathNavigable> &stylesheet)
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن ينفّذ واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط XSLT. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً ما يكون [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط XSLT. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 ## XslTransform::Load(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT الموجودة في IXPathNavigable.
+يقوم بتحميل ورقة نمط XSLT الموجودة في IXPathNavigable.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IXPathNavigable> &stylesheet, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -40,8 +40,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن ينفّذ واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. الـ [XmlResolver](../../../system.xml/xmlresolver/) غير مخزن مؤقتًا بعد إكمال هذه الطريقة. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً ما يكون [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | المُحَلِّل [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مُشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. لا يتم تخزين [XmlResolver](../../../system.xml/xmlresolver/) في الذاكرة المؤقتة بعد إكمال هذه الطريقة. |
 
 ## انظر أيضًا
 
@@ -54,7 +54,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 ## XslTransform::Load(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT الموجودة في XPathNavigator.
+يقوم بتحميل ورقة نمط XSLT الموجودة في XPathNavigator.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XPathNavigator> &stylesheet)
@@ -75,7 +75,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 ## XslTransform::Load(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT الموجودة في XPathNavigator.
+يقوم بتحميل ورقة نمط XSLT الموجودة في XPathNavigator.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XPathNavigator> &stylesheet, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -85,7 +85,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | ورقة الأنماط | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | كائن XPathNavigator يحتوي على ورقة الأنماط XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. الـ [XmlResolver](../../../system.xml/xmlresolver/) غير مخزن مؤقتًا بعد إكمال هذه الطريقة. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | المُحَلِّل [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مُشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. لا يتم تخزين [XmlResolver](../../../system.xml/xmlresolver/) في الذاكرة المؤقتة بعد إكمال هذه الطريقة. |
 
 ## انظر أيضًا
 
@@ -129,7 +129,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<XmlReader\>\& | كائن [XmlReader](../../../system.xml/xmlreader/) يحتوي على ورقة الأنماط XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. الـ [XmlResolver](../../../system.xml/xmlresolver/) غير مخزن مؤقتًا بعد إكمال هذه الطريقة. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | المُحَلِّل [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل أي أوراق أنماط مُشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. لا يتم تخزين [XmlResolver](../../../system.xml/xmlresolver/) في الذاكرة المؤقتة بعد إكمال هذه الطريقة. |
 
 ## انظر أيضًا
 
@@ -142,7 +142,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 ## XslTransform::Load(const String\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT المحددة بواسطة عنوان URL.
+يقوم بتحميل ورقة نمط XSLT المحددة بواسطة عنوان URL.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const String &url)
@@ -162,7 +162,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url)
 ## XslTransform::Load(const String\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-يقوم بتحميل ورقة الأنماط XSLT المحددة بواسطة عنوان URL.
+يقوم بتحميل ورقة نمط XSLT المحددة بواسطة عنوان URL.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -172,7 +172,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<Sys
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | url | const String\& | عنوان URL الذي يحدد ورقة الأنماط XSLT للتحميل. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل ورقة الأنماط وأي ورقة(ات) أنماط مشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، يتم استخدام [XmlUrlResolver](../../../system.xml/xmlurlresolver/) افتراضي بدون بيانات اعتماد مستخدم لفتح ورقة الأنماط. لا يُستخدم [XmlUrlResolver](../../../system.xml/xmlurlresolver/) الافتراضي لحل أي موارد خارجية في ورقة الأنماط، لذا لا يتم حل عناصر **xsl:import** و **xsl:include**. الـ [XmlResolver](../../../system.xml/xmlresolver/) غير مخزن مؤقتًا بعد إكمال هذه الطريقة. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | المُحَلِّل [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لتحميل ورقة الأنماط وأي ورقة(ات) أنماط مُشار إليها في عناصر **xsl:import** و **xsl:include**. إذا كان هذا **nullptr**، يتم استخدام [XmlUrlResolver](../../../system.xml/xmlurlresolver/) افتراضي بدون بيانات اعتماد المستخدم لفتح ورقة الأنماط. لا يتم استخدام [XmlUrlResolver](../../../system.xml/xmlurlresolver/) الافتراضي لحل أي موارد خارجية في ورقة الأنماط، لذا لا يتم حل عناصر **xsl:import** و **xsl:include**. لا يتم تخزين [XmlResolver](../../../system.xml/xmlresolver/) في الذاكرة المؤقتة بعد إكمال هذه الطريقة. |
 
 ## انظر أيضًا
 

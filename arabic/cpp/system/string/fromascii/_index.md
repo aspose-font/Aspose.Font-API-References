@@ -4,7 +4,7 @@ linktitle: "FromAscii"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::String::FromAscii. تنشئ String من سلسلة ASCII في C++."
 type: docs
-weight: 6700
+weight: 6800
 url: /ar/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -19,7 +19,7 @@ static String System::String::FromAscii(const char *asciiStr)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asciiStr | const char * | مؤشر إلى سلسلة منتهية بـ null مُشفرة باستخدام صفحة ترميز ASCII. |
+| asciiStr | const char * | مؤشر إلى سلسلة منتهية بـ null مشفرة باستخدام صفحة رموز ASCII. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromAscii(const char *asciiStr)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asciiStr | const char * | مؤشر إلى سلسلة مُشفرة باستخدام صفحة ترميز ASCII. |
+| asciiStr | const char * | مؤشر إلى سلسلة مشفرة باستخدام صفحة رموز ASCII. |
 | len | int | عدد الأحرف التي يجب معالجتها. |
 
 ### ReturnValue
@@ -52,7 +51,6 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,7 +66,7 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asciiStr | const std::string\& | سلسلة مُشفرة بـ ASCII. |
+| asciiStr | const std::string\& | سلسلة مشفرة بـ ASCII. |
 
 ### ReturnValue
 
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

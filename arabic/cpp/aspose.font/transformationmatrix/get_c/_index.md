@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/transformationmatrix/get_c/
 ## TransformationMatrix::get_C method
 
 
-يحصل على قيمة C في مصفوفة التحويل.
+يحصل على قيمة مصفوفة التحويل C.
 
 ```cpp
 double Aspose::Font::TransformationMatrix::get_C() const

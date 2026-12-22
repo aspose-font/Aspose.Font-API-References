@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier طريقة"
+title: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddBezier"
 linktitle: "AddBezier"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier طريقة. يضيف المنحنى المكعب Bezier المحدد إلى المسار المُمثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::GraphicsPath::AddBezier. تُضيف المنحنى المكعب Bezier المحدد إلى المسار الممثل بالكائن الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addbezier/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/addbezier/
 ## GraphicsPath::AddBezier(const Point\&, const Point\&, const Point\&, const Point\&) method
 
 
-يضيف المنحنى المكعب Bezier المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف منحنى بيزيه المكعب المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const Point &pt2, const Point &pt3, const Point &pt4)
@@ -22,7 +22,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const
 | pt1 | const Point\& | نقطة البداية للمنحنى المراد إضافته |
 | pt2 | const Point\& | نقطة التحكم الأولى للمنحنى المراد إضافته |
 | pt3 | const Point\& | نقطة التحكم الثانية للمنحنى المراد إضافته |
-| pt4 | const Point\& | نقطة النهاية للمنحنى المراد إضافتها |
+| pt4 | const Point\& | نقطة النهاية للمنحنى المراد إضافته |
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const
 ## GraphicsPath::AddBezier(const PointF\&, const PointF\&, const PointF\&, const PointF\&) method
 
 
-يضيف المنحنى المكعب Bezier المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف منحنى بيزيه المكعب المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, const PointF &pt2, const PointF &pt3, const PointF &pt4)
@@ -45,7 +45,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, cons
 | pt1 | const PointF\& | نقطة البداية للمنحنى المراد إضافته |
 | pt2 | const PointF\& | نقطة التحكم الأولى للمنحنى المراد إضافته |
 | pt3 | const PointF\& | نقطة التحكم الثانية للمنحنى المراد إضافته |
-| pt4 | const PointF\& | نقطة النهاية للمنحنى المراد إضافتها |
+| pt4 | const PointF\& | نقطة النهاية للمنحنى المراد إضافته |
 
 ## انظر أيضًا
 
@@ -56,7 +56,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, cons
 ## GraphicsPath::AddBezier(float, float, float, float, float, float, float, float) method
 
 
-يضيف المنحنى المكعب Bezier المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف منحنى بيزيه المكعب المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4)
@@ -65,14 +65,14 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, flo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x1 | float | الإحداثي X لنقطة البداية للمنحنى المراد إضافتها |
-| y1 | float | الإحداثي Y لنقطة البداية للمنحنى المراد إضافتها |
-| x2 | float | الإحداثي X للنقطة التحكمية الأولى للمنحنى المراد إضافتها |
-| y2 | float | الإحداثي Y للنقطة التحكمية الأولى للمنحنى المراد إضافتها |
-| x3 | float | الإحداثي X للنقطة التحكمية الثانية للمنحنى المراد إضافتها |
-| y3 | float | الإحداثي Y للنقطة التحكمية الثانية للمنحنى المراد إضافتها |
-| x4 | float | الإحداثي X لنقطة النهاية للمنحنى المراد إضافتها |
-| y4 | float | الإحداثي Y لنقطة النهاية للمنحنى المراد إضافتها |
+| x1 | float | الإحداثي X لنقطة البداية للمنحنى المراد إضافته |
+| y1 | float | الإحداثي Y لنقطة البداية للمنحنى المراد إضافته |
+| x2 | float | الإحداثي X لنقطة التحكم الأولى للمنحنى المراد إضافته |
+| y2 | float | الإحداثي Y لنقطة التحكم الأولى للمنحنى المراد إضافته |
+| x3 | float | الإحداثي X للنقطة التحكمية الثانية للمنحنى لإضافتها |
+| y3 | float | الإحداثي Y للنقطة التحكمية الثانية للمنحنى لإضافتها |
+| x4 | float | الإحداثي X لنقطة النهاية للمنحنى لإضافتها |
+| y4 | float | الإحداثي Y لنقطة النهاية للمنحنى لإضافتها |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, flo
 ## GraphicsPath::AddBezier(int, int, int, int, int, int, int, int) method
 
 
-يضيف المنحنى المكعب Bezier المحدد إلى المسار الممثل بواسطة الكائن الحالي.
+يضيف منحنى بيزيه المكعب المحدد إلى المسار الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(int x1, int y1, int x2, int y2, int x3, int y3, int x4, int y4)
@@ -91,14 +91,14 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(int x1, int y1, int x2,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x1 | int | الإحداثي X لنقطة البداية للمنحنى المراد إضافتها |
-| y1 | int | الإحداثي Y لنقطة البداية للمنحنى المراد إضافتها |
-| x2 | int | الإحداثي X للنقطة التحكمية الأولى للمنحنى المراد إضافتها |
-| y2 | int | الإحداثي Y للنقطة التحكمية الأولى للمنحنى المراد إضافتها |
-| x3 | int | الإحداثي X للنقطة التحكمية الثانية للمنحنى المراد إضافتها |
-| y3 | int | الإحداثي Y للنقطة التحكمية الثانية للمنحنى المراد إضافتها |
-| x4 | int | الإحداثي X لنقطة النهاية للمنحنى المراد إضافتها |
-| y4 | int | الإحداثي Y لنقطة النهاية للمنحنى المراد إضافتها |
+| x1 | int | الإحداثي X لنقطة البداية للمنحنى المراد إضافته |
+| y1 | int | الإحداثي Y لنقطة البداية للمنحنى المراد إضافته |
+| x2 | int | الإحداثي X لنقطة التحكم الأولى للمنحنى المراد إضافته |
+| y2 | int | الإحداثي Y لنقطة التحكم الأولى للمنحنى المراد إضافته |
+| x3 | int | الإحداثي X للنقطة التحكمية الثانية للمنحنى لإضافتها |
+| y3 | int | الإحداثي Y للنقطة التحكمية الثانية للمنحنى لإضافتها |
+| x4 | int | الإحداثي X لنقطة النهاية للمنحنى لإضافتها |
+| y4 | int | الإحداثي Y لنقطة النهاية للمنحنى لإضافتها |
 
 ## انظر أيضًا
 

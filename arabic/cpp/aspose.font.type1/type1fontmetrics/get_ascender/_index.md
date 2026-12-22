@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_Ascender طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_Ascender"
 linktitle: "get_Ascender"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_Ascender طريقة. يحصل على قيمة الـ ascender في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_Ascender. يحصل على قيمة الصاعد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_ascender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_ascender/
 ## Type1FontMetrics::get_Ascender method
 
 
-يحصل على قيمة الصاعد.
+يحصل على قيمة الصعود.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_Ascender() override

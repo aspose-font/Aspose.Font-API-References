@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkViolet طريقة"
 linktitle: "get_DarkViolet"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_DarkViolet. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FF9400D3 في C++."
+description: "System::Drawing::Brushes::get_DarkViolet طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FF9400D3 في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.drawing/brushes/get_darkviolet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_darkviolet/
 ## Brushes::get_DarkViolet method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF9400D3.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF9400D3.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkViolet()

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_Datatype طريقة"
 linktitle: "get_Datatype"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaType::get_Datatype طريقة. تُرجع قيمة ما بعد التجميع لنوع البيانات للنوع المركب في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_Datatype طريقة. يُرجع قيمة ما بعد التجميع لنوع البيانات للنوع المركب في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschematype/get_datatype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_datatype/
 ## XmlSchemaType::get_Datatype method
 
 
-يرجع القيمة بعد التجميع لنوع البيانات للنوع المركب.
+يعيد قيمة ما بعد التجميع لنوع البيانات للنوع المركب.
 
 ```cpp
 SharedPtr<XmlSchemaDatatype> System::Xml::Schema::XmlSchemaType::get_Datatype()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaDatatype> System::Xml::Schema::XmlSchemaType::get_Datatype()
 
 ### ReturnValue
 
-قيمة ما بعد تجميع المخطط لـ [XmlSchemaDatatype](../../xmlschemadatatype/).
+القيمة ما بعد تجميع المخطط لـ [XmlSchemaDatatype](../../xmlschemadatatype/).
 
 ## انظر أيضًا
 

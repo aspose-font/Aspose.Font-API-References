@@ -2,15 +2,15 @@
 title: "الفئة System::Runtime::CompilerServices::RuntimeHelpers"
 linktitle: "RuntimeHelpers"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Runtime::CompilerServices::RuntimeHelpers. فئة مساعدة للحصول على بعض معلومات الكائن أثناء التشغيل في C++."
+description: "الفئة System::Runtime::CompilerServices::RuntimeHelpers. توفر مجموعة من الأساليب والخصائص الثابتة التي تدعم المترجمات في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system.runtime.compilerservices/runtimehelpers/
 ---
 ## RuntimeHelpers class
 
 
-فئة مساعدة للحصول على بعض معلومات الكائن في وقت التشغيل.
+يوفر مجموعة من الأساليب والخصائص الساكنة التي تدعم المترجمات.
 
 ```cpp
 class RuntimeHelpers

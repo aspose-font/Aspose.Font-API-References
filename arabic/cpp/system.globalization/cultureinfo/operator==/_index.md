@@ -19,7 +19,7 @@ bool System::Globalization::CultureInfo::operator==(const CultureInfo &other) co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | const CultureInfo\& | الثقافة للمقارنة معها. |
+| أخرى | const CultureInfo\& | الثقافة للمقارنة بها. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Globalization::CultureInfo::operator==(const CultureInfo &other) co
 
 ## انظر أيضًا
 
-* Class [CultureInfo](../)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::operator+= "
+title: "System::DateTime::operator+= طريقة"
 linktitle: "operator+="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::operator+=. تُعيّن الكائن الحالي إلى قيمة التاريخ والوقت التي هي مجموع القيمة التي يمثلها الكائن الحالي والفترة الزمنية المحددة في C++."
+description: "System::DateTime::operator+= طريقة. يضبط الكائن الحالي على قيمة التاريخ والوقت التي هي مجموع القيمة التي يمثلها الكائن الحالي والفترة الزمنية المحددة في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system/datetime/operator+=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/operator+=/
 ## DateTime::operator+= method
 
 
-يضبط الكائن الحالي على قيمة التاريخ والوقت التي هي مجموع القيمة التي يمثلها الكائن الحالي والفترة الزمنية المحددة.
+يضبط الكائن الحالي على قيمة التاريخ والوقت التي هي مجموع القيمة الممثلة بالكائن الحالي والفاصل الزمني المحدد.
 
 ```cpp
 DateTime & System::DateTime::operator+=(TimeSpan value)
@@ -19,7 +19,7 @@ DateTime & System::DateTime::operator+=(TimeSpan value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | TimeSpan | الفترة الزمنية للإضافة |
+| القيمة | TimeSpan | الفترة الزمنية للإضافة |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTime & System::DateTime::operator+=(TimeSpan value)
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

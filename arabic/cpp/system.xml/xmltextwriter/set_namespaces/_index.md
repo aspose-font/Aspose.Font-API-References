@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextWriter::set_Namespaces"
 linktitle: "set_Namespaces"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::set_Namespaces. تُعيّن قيمة تشير إلى ما إذا كان سيتم دعم النطاقات في C++."
+description: "طريقة System::Xml::XmlTextWriter::set_Namespaces. تُحدد قيمة تشير إلى ما إذا كان سيتم دعم المساحات الاسمية في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmltextwriter/set_namespaces/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/set_namespaces/
 ## XmlTextWriter::set_Namespaces method
 
 
-يضبط قيمة تشير إلى ما إذا كان يجب دعم النطاقات.
+يحدد قيمة تشير إلى ما إذا كان سيتم دعم النطاقات.
 
 ```cpp
 void System::Xml::XmlTextWriter::set_Namespaces(bool value)
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_Namespaces(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

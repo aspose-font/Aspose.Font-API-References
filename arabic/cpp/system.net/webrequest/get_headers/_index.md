@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::WebRequest::get_Headers"
+title: "System::Net::WebRequest::get_Headers طريقة"
 linktitle: "get_Headers"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::WebRequest::get_Headers. يحصل على مجموعة رؤوس HTTP في C++."

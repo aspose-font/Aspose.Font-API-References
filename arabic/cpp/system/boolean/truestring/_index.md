@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Boolean::TrueString"
+title: "System::Boolean::TrueString حقل"
 linktitle: "TrueString"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Boolean::TrueString. تمثيل نصي للقيمة المنطقية ''true'' في C++."
+description: "System::Boolean::TrueString حقل. تمثيل نصي للقيمة المنطقية ''true'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/boolean/truestring/

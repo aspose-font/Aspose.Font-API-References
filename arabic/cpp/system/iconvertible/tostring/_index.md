@@ -2,7 +2,7 @@
 title: "طريقة System::IConvertible::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IConvertible::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
+description: "طريقة System::IConvertible::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصّصة إلى سلسلة نصية في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system/iconvertible/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iconvertible/tostring/
 ## IConvertible::ToString() const method
 
 
-تماثل طريقة C# [Object.ToString()](../../object/tostring/). تمكّن من تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 virtual String System::Object::ToString() const
@@ -30,7 +30,7 @@ virtual String System::Object::ToString() const
 ## IConvertible::ToString(System::SharedPtr\<System::IFormatProvider\>) method
 
 
-يقوم بتحويل قيمة هذا الكائن إلى [System::String](../../string/) مكافئ باستخدام معلومات تنسيق محددة حسب الثقافة.
+تحوّل قيمة هذا الكائن إلى [System::String](../../string/) مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
 
 ```cpp
 virtual System::String System::IConvertible::ToString(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -39,11 +39,11 @@ virtual System::String System::IConvertible::ToString(System::SharedPtr<System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ لواجهة [System::IFormatProvider](../../iformatprovider/) التي تزود بمعلومات التنسيق الخاصة بالثقافة. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ واجهة [System::IFormatProvider](../../iformatprovider/) الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
 
-مثيل [System::String](../../string/) مكافئ لقيمة هذا الكائن.
+كائن [System::String](../../string/) مكافئ لقيمة هذا الكائن.
 
 ## انظر أيضًا
 

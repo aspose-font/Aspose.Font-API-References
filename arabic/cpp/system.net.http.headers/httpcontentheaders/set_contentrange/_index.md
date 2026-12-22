@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::Sh
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ContentRangeHeaderValue\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<ContentRangeHeaderValue\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

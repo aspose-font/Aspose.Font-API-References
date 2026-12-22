@@ -19,16 +19,15 @@ bool System::Net::DnsEndPoint::Equals(System::SharedPtr<Object> comparand) overr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة مع الكائن الحالي. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة بالكيان الحالي. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبر الكائنان متساويين وخطأ إذا لم يكن كذلك.
+صحيح إذا اعتُبر الكائنان متساويين وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DnsEndPoint](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

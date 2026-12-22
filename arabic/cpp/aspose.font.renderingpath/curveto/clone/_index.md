@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::CurveTo::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::RenderingPath::Clone طريقة. ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي في C++."
+description: "Aspose::Font::RenderingPath::CurveTo::Clone طريقة. ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.renderingpath/curveto/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/curveto/clone/
 ## CurveTo::Clone method
 
 
-ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي.
+ينشئ كائنًا جديدًا نسخة من المثيل الحالي.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::CurveTo::Clone() override
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::CurveTo::Clone() 
 
 ### ReturnValue
 
-كائن جديد يكون نسخة من هذا المثيل.
+كائن جديد هو نسخة من هذا المثيل.
 
 ## انظر أيضًا
 

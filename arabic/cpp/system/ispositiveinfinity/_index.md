@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::IsPositiveInfinity"
-linktitle: "IsPositiveInfinity"
+linktitle: "هل موجب اللانهاية"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::IsPositiveInfinity. تحدد ما إذا كانت القيمة المحددة تمثل ما لا نهائي موجب في C++."
 type: docs
-weight: 23000
+weight: 24800
 url: /ar/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method
@@ -23,7 +23,7 @@ template<typename T> bool System::IsPositiveInfinity(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة المراد فحصها |
+| القيمة | const T\& | القيمة للتحقق منها |
 
 ### ReturnValue
 

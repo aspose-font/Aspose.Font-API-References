@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidAttributeName طريقة"
 linktitle: "IsValidAttributeName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::IsValidAttributeName. تتحقق مما إذا كان اسم السمة صالحًا في C++."
+description: "System::Security::SecurityElement::IsValidAttributeName طريقة. يتحقق مما إذا كان اسم السمة صالحًا في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.security/securityelement/isvalidattributename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/isvalidattributename/
 ## SecurityElement::IsValidAttributeName method
 
 
-يتحقق مما إذا كان اسم السمة صالحًا.
+يفحص ما إذا كان اسم السمة صالحًا.
 
 ```cpp
 static bool System::Security::SecurityElement::IsValidAttributeName(const String &name)
@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidAttributeName(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | الاسم للتحقق منه. |
+| name | const String\& | الاسم للتحقق. |
 
 ### ReturnValue
 
-صحيح إذا كان الاسم صالحًا، خطأ خلاف ذلك.
+صحيح إذا كان الاسم صالحًا، خطأ غير ذلك.
 
 ## انظر أيضًا
 

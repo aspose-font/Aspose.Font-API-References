@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ParallelOptions::get_MaxDegreeOfParallelism"
+title: "System::Threading::Tasks::ParallelOptions::get_MaxDegreeOfParallelism طريقة"
 linktitle: "get_MaxDegreeOfParallelism"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ParallelOptions::get_MaxDegreeOfParallelism. يحصل على الحد الأقصى لدرجة التوازي التي تم تمكينها بواسطة كائن ParallelOptions هذا في C++."
+description: "System::Threading::Tasks::ParallelOptions::get_MaxDegreeOfParallelism طريقة. يحصل على الحد الأقصى لدرجة التوازي التي تم تمكينها بواسطة كائن ParallelOptions هذا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/paralleloptions/get_maxdegreeofparallelism/

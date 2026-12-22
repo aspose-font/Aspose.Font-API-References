@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInnerXml طريقة"
+title: "طريقة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInnerXml"
 linktitle: "LoadInnerXml"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة LoadInnerXml في فئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform بلغة C++."
+description: "كيفية استخدام طريقة LoadInnerXml في الفئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform بلغة C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/loadinnerxml/

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::set_KeySize"
 linktitle: "set_KeySize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::set_KeySize. يحدد حجم المفتاح في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::set_KeySize. تحدد حجم المفتاح في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/ecdsabotan/set_keysize/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::set_KeySize(int32_t value) over
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | حجم المفتاح للاستخدام. |
+| القيمة | int32_t | حجم المفتاح المراد استخدامه. |
 
 ## انظر أيضًا
 

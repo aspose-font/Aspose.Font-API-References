@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Threading::Semaphore"
+title: "الفئة System::Threading::Semaphore"
 linktitle: "Semaphore"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Threading::Semaphore. تنفيذ Semaphore. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "الفئة System::Threading::Semaphore. تنفيذ Semaphore. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1000
+weight: 1300
 url: /ar/cpp/system.threading/semaphore/
 ---
 ## Semaphore class
@@ -20,20 +20,20 @@ class Semaphore : public System::Threading::WaitHandle
 
 | طريقة | الوصف |
 | --- | --- |
-| [Release](./release/)() | يفرج القفل عن الـ Semaphore. |
-| [Release](./release/)(int) | يفرج عدة أقفال عن الـ Semaphore. |
-| virtual [Reset](./reset/)() | يضبط الـ Semaphore إلى حالة غير مُشار إليها. غير مدعوم. |
+| [Release](./release/)() | يفرج القفل على الـ semaphore. |
+| [Release](./release/)(int) | يفرج عدة أقفال على الـ semaphore. |
+| virtual [Reset](./reset/)() | يضبط الـ semaphore إلى حالة غير مُشار إليها. غير مدعوم. |
 | [Semaphore](./semaphore/)(int, int) | معلومات RTTI. |
-| [Semaphore](./semaphore/)(int, int, const String\&) | ينشئ Semaphore مسمى. |
-| [Semaphore](./semaphore/)(int, int, const String\&, bool\&) | ينشئ Semaphore مسمى. |
-| virtual [Set](./set/)() | يضبط الـ Semaphore إلى حالة مُشار إليها. غير مدعوم. |
-| [WaitOne](./waitone/)() override | يقفل الـ Semaphore. ينفذ انتظارًا غير محدود إذا لزم الأمر. |
-| [WaitOne](./waitone/)(int) override | يقفل الـ Semaphore. ينفذ انتظارًا إذا لزم الأمر. |
+| [Semaphore](./semaphore/)(int, int, const String\&) | ينشئ semaphore مسمى. |
+| [Semaphore](./semaphore/)(int, int, const String\&, bool\&) | ينشئ semaphore مسمى. |
+| virtual [Set](./set/)() | يضبط semaphore إلى حالة الإشارة. غير مدعوم. |
+| [WaitOne](./waitone/)() override | يقفل semaphore. يقوم بالانتظار غير المحدود إذا كان ضرورياً. |
+| [WaitOne](./waitone/)(int) override | يقفل semaphore. يقوم بالانتظار إذا كان ضرورياً. |
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُعاد من الدالة، وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة إذا تجاوز المهلة ولم يُشِر شيء. |
+| static [WaitTimeout](../waithandle/waittimeout/) | قيمة خاصة تُرجعها الدالة وإلا تُعيد فهرس الكائن المُشار إليه في المصفوفة، إذا تجاوز المهلة ولم يحدث أي إشارة. |
 ## انظر أيضًا
 
 * Class [WaitHandle](../waithandle/)

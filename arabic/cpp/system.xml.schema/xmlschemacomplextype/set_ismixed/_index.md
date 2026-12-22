@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::set_IsMixed طريقة"
 linktitle: "set_IsMixed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_IsMixed طريقة. يضبط المعلومات التي تحدد ما إذا كان النوع المركب يمتلك نموذج محتوى مختلط (علامات داخل المحتوى) في C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_IsMixed طريقة. يضبط المعلومات التي تحدد ما إذا كان النوع المركب يحتوي على نموذج محتوى مختلط (علامات داخل المحتوى) في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.xml.schema/xmlschemacomplextype/set_ismixed/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_IsMixed(bool value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

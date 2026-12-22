@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pens::get_PeachPuff"
 linktitle: "get_PeachPuff"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_PeachPuff. تُرجع كائن Pen بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FFFFDAB9 في C++."
+description: "طريقة System::Drawing::Pens::get_PeachPuff. تُرجع كائن Pen بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FFFFDAB9 في C++."
 type: docs
 weight: 10800
 url: /ar/cpp/system.drawing/pens/get_peachpuff/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_peachpuff/
 ## Pens::get_PeachPuff method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FFFFDAB9.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FFFFDAB9.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PeachPuff()

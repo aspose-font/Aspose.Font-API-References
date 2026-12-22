@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNodeReader::get_IsDefault"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeReader::get_IsDefault. تُعيد قيمة تُشير إلى ما إذا كانت العقدة الحالية سمة تم إنشاؤها من القيمة الافتراضية المعرفة في تعريف نوع المستند (DTD) أو المخطط في C++."
+description: "طريقة System::Xml::XmlNodeReader::get_IsDefault. تُرجع قيمة تُشير إلى ما إذا كانت العقدة الحالية سمة تم إنشاؤها من القيمة الافتراضية المعرفة في تعريف نوع المستند (DTD) أو المخطط في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlnodereader/get_isdefault/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::IXmlSerializable::~IXmlSerializable طريقة"
+title: "طريقة System::Xml::Serialization::IXmlSerializable::~IXmlSerializable"
 linktitle: "~IXmlSerializable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::IXmlSerializable::~IXmlSerializable طريقة. المُدمّر في C++."
+description: "طريقة System::Xml::Serialization::IXmlSerializable::~IXmlSerializable. المُدمّر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/ixmlserializable/~ixmlserializable/

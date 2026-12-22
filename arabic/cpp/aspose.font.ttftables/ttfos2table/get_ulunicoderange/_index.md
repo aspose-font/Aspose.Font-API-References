@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange طريقة"
 linktitle: "get_ULUnicodeRange"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange. يحصل على قيمة ULUnicodeRange في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange طريقة. يحصل على قيمة ULUnicodeRange في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_ulunicoderange/

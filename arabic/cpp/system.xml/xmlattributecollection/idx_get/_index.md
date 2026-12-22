@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttributeCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttributeCollection::idx_get. تُرجع الخاصية ذات الاسم المحلي والمساحة الاسمية (URI) في C++."
+description: "طريقة System::Xml::XmlAttributeCollection::idx_get. تُرجع السمة ذات الاسم المحلي والمساحة الاسمية المحددين Uniform Resource Identifier (URI) في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlattributecollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattributecollection/idx_get/
 ## XmlAttributeCollection::idx_get(const String\&, const String\&) method
 
 
-يعيد السمة ذات الاسم المحلي والمساحة الاسمية المحددة (Uniform Resource Identifier (URI)).
+يعيد السمة ذات الاسم المحلي ومساحة الاسم معرف المورد الموحد (URI) المحددين.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const String &localName, const String &namespaceURI)
@@ -24,7 +24,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 ### ReturnValue
 
-الخاصية ذات الاسم المحلي والمساحة الاسمية (URI) المحددين. إذا لم تكن الخاصية موجودة، تُرجع هذه الطريقة **nullptr**.
+السمة ذات الاسم المحلي والمساحة الاسمية (URI) المحددين. إذا لم تكن السمة موجودة، تُعيد هذه الطريقة **nullptr**.
 
 ## انظر أيضًا
 
@@ -50,7 +50,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 ### ReturnValue
 
-الخاصية ذات الاسم المحدد. إذا لم تكن الخاصية موجودة، تُرجع هذه الطريقة **nullptr**.
+السمة ذات الاسم المحدد. إذا لم تكن السمة موجودة، تُعيد هذه الطريقة **nullptr**.
 
 ## انظر أيضًا
 
@@ -76,7 +76,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(int32_t i)
 
 ### ReturnValue
 
-الخاصية في الفهرس المحدد.
+السمة في الفهرس المحدد.
 
 ## انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "تعريف System::Globalization::JulianCalendarPtr"
+title: "System::Globalization::JulianCalendarPtr typedef"
 linktitle: "JulianCalendarPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Globalization::JulianCalendarPtr typedef. نوع مؤشر JulianCalendar في C++."

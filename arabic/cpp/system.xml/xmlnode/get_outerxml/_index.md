@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_OuterXml طريقة"
+title: "طريقة System::Xml::XmlNode::get_OuterXml"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_OuterXml طريقة. تُرجع العلامة التي تحتوي على هذه العقدة وجميع العقد الفرعية في C++."
+description: "طريقة System::Xml::XmlNode::get_OuterXml. تُرجع العلامة التي تحتوي على هذه العقدة وجميع العقد الفرعية في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml/xmlnode/get_outerxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_outerxml/
 ## XmlNode::get_OuterXml method
 
 
-يعيد الترميز الذي يحتوي على هذه العقدة وجميع عقدها الفرعية.
+يعيد العلامة التي تحتوي على هذه العقدة وجميع عقدها الفرعية.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_OuterXml()

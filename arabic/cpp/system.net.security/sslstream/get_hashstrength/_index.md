@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_hashstrength/
 ## SslStream::get_HashStrength method
 
 
-يعيد قوة خوارزمية التجزئة المستخدمة.
+يرجع قوة خوارزمية التجزئة المستخدمة.
 
 ```cpp
 virtual int32_t System::Net::Security::SslStream::get_HashStrength()

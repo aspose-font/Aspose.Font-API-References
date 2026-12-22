@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue"
 linktitle: "AuthenticationHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue. المنشئ في C++."
+description: "منشئ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/authenticationheadervalue/authenticationheadervalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/authenticationheadervalue/authenticationhea
 ## AuthenticationHeaderValue::AuthenticationHeaderValue(String) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue(String scheme)
@@ -19,7 +19,7 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scheme | String | المخطط الذي يمكن استخدامه للتفويض. |
+| المخطط | سلسلة | المخطط الذي يمكن استخدامه للتفويض. |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 ## AuthenticationHeaderValue::AuthenticationHeaderValue(String, String) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue(String scheme, String parameter)
@@ -39,8 +39,8 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scheme | String | المخطط الذي يمكن استخدامه للتفويض. |
-| parameter | String | بيانات الاعتماد التي تحتوي على معلومات المصادقة. |
+| المخطط | سلسلة | المخطط الذي يمكن استخدامه للتفويض. |
+| المعامل | سلسلة | بيانات الاعتماد التي تحتوي على معلومات المصادقة. |
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IList::ValueType typedef"
+title: "System::Collections::Generic::IList::ValueType تعريف نوع"
 linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::IList::ValueType typedef. نوع القيمة في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.collections.generic/ilist/valuetype/
 ---
 ## ValueType typedef

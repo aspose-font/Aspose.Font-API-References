@@ -2,7 +2,7 @@
 title: "طريقة System::Version::get_MajorRevision"
 linktitle: "get_MajorRevision"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Version::get_MajorRevision. تُرجع القيمة ذات الـ 16 بت العليا لرقم المراجعة في C++."
+description: "طريقة System::Version::get_MajorRevision. تُرجِع القيمة ذات الـ 16‑بت العالية لرقم المراجعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/version/get_majorrevision/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/version/get_majorrevision/
 ## Version::get_MajorRevision method
 
 
-يعيد القيمة العليا ذات الـ 16 بت لرقم المراجعة.
+يعيد القيمة ذات الـ 16 بت العليا لرقم المراجعة.
 
 ```cpp
 int16_t System::Version::get_MajorRevision() const

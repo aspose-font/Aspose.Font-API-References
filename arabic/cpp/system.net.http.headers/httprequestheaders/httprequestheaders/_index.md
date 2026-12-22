@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders"
+title: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders منشئ"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders. يُنشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders. ينشئ مثيلًا جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/httprequestheaders/httprequestheaders/

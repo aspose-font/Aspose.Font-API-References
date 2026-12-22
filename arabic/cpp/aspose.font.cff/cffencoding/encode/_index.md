@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffEncoding::Encode"
+title: "Aspose::Font::Cff::CffEncoding::Encode طريقة"
 linktitle: "Encode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffEncoding::Encode. تقوم بترميز الشكل. غير مدعوم لأنواع خطوط CFF في C++."
+description: "Aspose::Font::Cff::CffEncoding::Encode طريقة. يقوم بترميز الرمز. غير مدعومة لأنواع خطوط CFF في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.cff/cffencoding/encode/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cffencoding/encode/
 ## CffEncoding::Encode method
 
 
-يقوم بترميز الشكل. غير مدعوم لأنواع [Font](../../../aspose.font/font/) CFF.
+يقوم بترميز الرمز. غير مدعومة لأنواع CFF [Font](../../../aspose.font/font/) .
 
 ```cpp
 void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) override
@@ -19,8 +19,8 @@ void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) ove
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| gid | uint32_t | معرّف الشكل. |
-| charCode | uint32_t | رمز الحرف المرتبط بمعرف الشكل. |
+| gid | uint32_t | معرف الحرف. |
+| charCode | uint32_t | رمز الحرف المرتبط بمعرف الرمز. |
 
 ## انظر أيضًا
 

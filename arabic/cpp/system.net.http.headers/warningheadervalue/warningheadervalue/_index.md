@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue"
 linktitle: "WarningHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue. يُنشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue. ينشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/warningheadervalue/warningheadervalue/
@@ -20,8 +20,8 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | رمز | int32_t | رمز التحذير. |
-| عميل | String | معلومات المضيف. |
-| نص | String | نص التحذير. |
+| عميل | سلسلة | معلومات المضيف. |
+| نص | سلسلة | نص التحذير. |
 
 ## انظر أيضًا
 
@@ -42,9 +42,9 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | رمز | int32_t | رمز التحذير. |
-| عميل | String | معلومات المضيف. |
-| نص | String | نص التحذير. |
-| التاريخ | DateTimeOffset | التاريخ والوقت للتحذير. |
+| عميل | سلسلة | معلومات المضيف. |
+| نص | سلسلة | نص التحذير. |
+| التاريخ | DateTimeOffset | تاريخ ووقت التحذير. |
 
 ## انظر أيضًا
 

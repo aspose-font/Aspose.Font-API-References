@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::ToString"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::ToString طريقة. تمثيل مشابه لطريقة C# Object.ToString(). يُمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/tostring/
 ## StringWithQualityHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::StringWithQualityHeaderValue::ToString() const override

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox فئة"
+title: "فئة Aspose::Font::FontBBox"
 linktitle: "FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::FontBBox فئة. يمثل صندوق حدود الخط (BBox) في C++."
+description: "فئة Aspose::Font::FontBBox. تمثل مربع حدود الخط (BBox) في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/fontbbox/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontbbox/
 ## FontBBox class
 
 
-يمثل صندوق حدود [Font](../font/) (BBox).
+تمثل مربع حدود [Font](../font/) (BBox).
 
 ```cpp
 class FontBBox : public System::Object

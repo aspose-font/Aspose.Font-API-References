@@ -2,7 +2,7 @@
 title: "طريقة System::Text::Encoding::get_UTF32"
 linktitle: "get_UTF32"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_UTF32 في فئة System::Text::Encoding بلغة C++."
+description: "كيفية استخدام طريقة get_UTF32 من فئة System::Text::Encoding في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.text/encoding/get_utf32/

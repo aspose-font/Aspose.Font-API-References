@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::set_HotkeyPrefix طريقة"
 linktitle: "set_HotkeyPrefix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::set_HotkeyPrefix طريقة. تُحدد القيمة التي تحدد كيفية عرض بادئة المفتاح السريع في C++."
+description: "System::Drawing::StringFormat::set_HotkeyPrefix طريقة. تُعيّن القيمة التي تحدد كيفية عرض بادئة المفتاح السريع في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing/stringformat/set_hotkeyprefix/
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_HotkeyPrefix(Text::HotkeyPrefix value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Text::HotkeyPrefix | القيمة المراد تعيينها |
+| القيمة | Text::HotkeyPrefix | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

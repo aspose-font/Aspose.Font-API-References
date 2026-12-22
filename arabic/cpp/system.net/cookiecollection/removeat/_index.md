@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieCollection::RemoveAt"
+title: "System::Net::CookieCollection::RemoveAt طريقة"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::RemoveAt. تُزيل ملف تعريف ارتباط عند الفهرس المحدد في C++."
+description: "System::Net::CookieCollection::RemoveAt طريقة. يزيل ملف تعريف الارتباط عند الفهرس المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/cookiecollection/removeat/

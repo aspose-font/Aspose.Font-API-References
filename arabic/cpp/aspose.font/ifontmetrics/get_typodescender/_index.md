@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::get_TypoDescender method"
 linktitle: "get_TypoDescender"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontMetrics::get_TypoDescender method. يحصل على قيمة النزول الطباعي للخط في وحدات الخط في C++."
+description: "Aspose::Font::IFontMetrics::get_TypoDescender method. يحصل على قيمة النزول الطباعي للخط بوحدات الخط في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font/ifontmetrics/get_typodescender/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontmetrics/get_typodescender/
 ## IFontMetrics::get_TypoDescender method
 
 
-يحصل على قيمة النازل الطباعي للـ[Font](../../font/) بوحدات الـ[Font](../../font/).
+يحصل على قيمة النازل الطباعي للـ[Font](../../font/) في وحدات [Font](../../font/).
 
 ```cpp
 virtual double Aspose::Font::IFontMetrics::get_TypoDescender()=0

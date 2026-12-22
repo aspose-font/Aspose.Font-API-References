@@ -24,7 +24,7 @@ bool System::TimeSpan::operator<(std::nullptr_t) const
 ## TimeSpan::operator<(TimeSpan) const method
 
 
-يحدد ما إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي أقصر من الفاصل الزمني الممثل بواسطة الكائن المحدد.
+يحدد ما إذا كان الفاصل الزمني الممثّل بواسطة الكائن الحالي أقصر من الفاصل الزمني الممثّل بواسطة الكائن المحدد.
 
 ```cpp
 bool System::TimeSpan::operator<(TimeSpan value) const
@@ -37,22 +37,21 @@ bool System::TimeSpan::operator<(TimeSpan value) const
 
 ### ReturnValue
 
-صحيح إذا كانت الفترة الزمنية التي يمثلها الكائن الحالي أقصر من الفترة الزمنية التي يمثلها **value**، وإلا - خطأ
+صحيح إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي أقصر من الفاصل الزمني الممثل بواسطة **value**، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 العنوان: طريقة System::TimeSpan::operator>
-عنوان_الرابط: operator>
-العنوان_الثاني: Aspose.Font for C++
+linktitle: operator>
+العنوان الثانوي: Aspose.Font for C++
 الوصف: 'كيفية استخدام طريقة operator> لفئة System::TimeSpan في C++.'
 النوع: docs
 الوزن: 3100
-الرابط: /cpp/system/timespan/operator_/
+url: /cpp/system/timespan/operator_/
 ---
 ## TimeSpan::operator>(std::nullptr_t) const method
 
@@ -71,7 +70,7 @@ bool System::TimeSpan::operator>(std::nullptr_t) const
 ## TimeSpan::operator>(TimeSpan) const method
 
 
-يحدد ما إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي أطول من الفاصل الزمني الممثل بواسطة الكائن المحدد.
+يحدد ما إذا كان الفاصل الزمني الممثّل بواسطة الكائن الحالي أطول من الفاصل الزمني الممثّل بواسطة الكائن المحدد.
 
 ```cpp
 bool System::TimeSpan::operator>(TimeSpan value) const
@@ -84,11 +83,10 @@ bool System::TimeSpan::operator>(TimeSpan value) const
 
 ### ReturnValue
 
-صحيح إذا كانت الفترة الزمنية التي يمثلها الكائن الحالي أطول من الفترة الزمنية التي يمثلها **value**، وإلا - خطأ
+صحيح إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي أطول من الفاصل الزمني الممثل بواسطة **value**، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::GetName طريقة"
+title: "طريقة System::Data::IDataRecord::GetName"
 linktitle: "GetName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::IDataRecord::GetName طريقة. يحصل على اسم الحقل في الموضع المحدد في C++."
+description: "طريقة System::Data::IDataRecord::GetName. يحصل على اسم الحقل في الموضع المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data/idatarecord/getname/
@@ -19,7 +19,7 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | const int32_t | الفهرس للحصول على اسم الحقل عند. |
+| index | const int32_t | [Index](../../../system/index/) للحصول على اسم الحقل في. |
 
 ### ReturnValue
 

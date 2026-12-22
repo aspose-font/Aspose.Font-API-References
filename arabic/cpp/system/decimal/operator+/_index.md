@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Decimal::operator+"
+title: "System::Decimal::operator+ طريقة"
 linktitle: "operator+"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::operator+. يرجع نسخة جديدة من فئة Decimal تمثل قيمة هي مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد في C++."
+description: "System::Decimal::operator+ طريقة. تُرجع نسخة جديدة من فئة Decimal تمثل قيمة هي مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/decimal/operator+/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/operator+/
 ## Decimal::operator+ method
 
 
-يرجع نسخة جديدة من فئة [Decimal](../) تمثل قيمة هي مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد.
+تُرجع نسخة جديدة من فئة [Decimal](../) تمثل قيمة هي مجموع القيم التي يمثلها الكائن الحالي والكائن المحدد.
 
 ```cpp
 Decimal System::Decimal::operator+(const Decimal &d) const
@@ -19,7 +19,7 @@ Decimal System::Decimal::operator+(const Decimal &d) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) الذي يمثل القيمة المراد إضافتها |
+| d | const Decimal\& | الكائن [Decimal](../) الذي يمثل القيمة المراد إضافتها |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Decimal System::Decimal::operator+(const Decimal &d) const
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

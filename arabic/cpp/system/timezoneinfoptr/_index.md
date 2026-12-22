@@ -1,16 +1,16 @@
 ---
-title: "System::TimeZoneInfoPtr تعريف نوع"
+title: "System::TimeZoneInfoPtr typedef"
 linktitle: "TimeZoneInfoPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfoPtr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من فئة TimeZoneInfo في C++."
+description: "System::TimeZoneInfoPtr typedef. اسم مستعار للمؤشر المشترك إلى نسخة من فئة TimeZoneInfo في C++."
 type: docs
-weight: 13400
+weight: 14700
 url: /ar/cpp/system/timezoneinfoptr/
 ---
 ## TimeZoneInfoPtr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من فئة [TimeZoneInfo](../timezoneinfo/)
+اسم مستعار للمؤشر المشترك إلى نسخة من فئة [TimeZoneInfo](../timezoneinfo/).
 
 ```cpp
 typedef SharedPtr<TimeZoneInfo> System::TimeZoneInfoPtr

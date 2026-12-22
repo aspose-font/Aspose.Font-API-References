@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::FrameDimension::get_Guid"
+title: "System::Drawing::Imaging::FrameDimension::get_Guid طريقة"
 linktitle: "get_Guid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::FrameDimension::get_Guid. تُرجع GUID المرتبط بالكائن الحالي في C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Guid طريقة. تُرجع GUID المرتبط بالكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.imaging/framedimension/get_guid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/framedimension/get_guid/
 ## FrameDimension::get_Guid method
 
 
-يعيد GUID المرتبط بالكائن الحالي.
+يرجع GUID المرتبط بالكائن الحالي.
 
 ```cpp
 System::Guid System::Drawing::Imaging::FrameDimension::get_Guid() const

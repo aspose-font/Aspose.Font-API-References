@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::MoveToFirstAttribute"
+title: "System::Xml::XPath::XPathNavigator::MoveToFirstAttribute طريقة"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::MoveToFirstAttribute. عند تجاوزها في فئة مشتقة، تنقل الـ XPathNavigator إلى السمة الأولى للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstAttribute طريقة. عند تجاوزها في فئة مشتقة، تنقل الـ XPathNavigator إلى السمة الأولى للعقدة الحالية في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.xml.xpath/xpathnavigator/movetofirstattribute/

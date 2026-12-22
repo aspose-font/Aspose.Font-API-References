@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlWhitespace::get_PreviousText() override
 
 ### ReturnValue
 
-تُرجع [XmlNode](../../xmlnode/).
+يعيد [XmlNode](../../xmlnode/).
 
 ## انظر أيضًا
 

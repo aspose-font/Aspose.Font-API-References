@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::PathList::GetEnumerator"
+title: "System::Net::PathList::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::PathList::GetEnumerator. تُرجع المُعدِّد للمجموعة الحالية في C++."
+description: "System::Net::PathList::GetEnumerator طريقة. تُرجع المُعدِّد للمجموعة الحالية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/pathlist/getenumerator/

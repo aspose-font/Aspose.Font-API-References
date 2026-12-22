@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::set_Comment"
+title: "System::Net::Cookie::set_Comment method"
 linktitle: "set_Comment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::set_Comment. تعيين قيمة السمة ''Comment'' في C++."
+description: "System::Net::Cookie::set_Comment method. يضبط قيمة السمة ''Comment'' في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net/cookie/set_comment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_comment/
 ## Cookie::set_Comment method
 
 
-يضبط قيمة سمة 'Comment'.
+يضبط قيمة الخاصية 'Comment'.
 
 ```cpp
 void System::Net::Cookie::set_Comment(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Comment(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

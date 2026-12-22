@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Regex::get_MatchTimeout"
+title: "System::Text::RegularExpressions::Regex::get_MatchTimeout طريقة"
 linktitle: "get_MatchTimeout"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::RegularExpressions::Regex::get_MatchTimeout. يحصل على مهلة المطابقة في C++."
@@ -19,7 +19,7 @@ TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()
 
 ### ReturnValue
 
-تم تعيين مهلة المطابقة إلى التعبير النمطي.
+تم تعيين مهلة المطابقة إلى regex.
 
 ## انظر أيضًا
 

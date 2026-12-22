@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType"
+title: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType طريقة"
 linktitle: "GetBuiltInComplexType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType. تُرجع XmlSchemaComplexType الذي يمثل النوع المركب المدمج للنوع المركب المحدد بالاسم المؤهل في C++."
+description: "System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType طريقة. تُرجع XmlSchemaComplexType تمثل النوع المركب المدمج للنوع المركب المحدد بالاسم المؤهل في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/getbuiltincomplextype/
 ## XmlSchemaType::GetBuiltInComplexType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-تُرجع [XmlSchemaComplexType](../../xmlschemacomplextype/) الذي يمثل النوع المركب المدمج للنوع المركب المحدد بالاسم المؤهل.
+تُرجع [XmlSchemaComplexType](../../xmlschemacomplextype/) التي تمثل النوع المركب المدمج للنوع المركب المحدد بالاسم المؤهل.
 
 ```cpp
 static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -23,7 +23,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 ### ReturnValue
 
-الـ [XmlSchemaComplexType](../../xmlschemacomplextype/) الذي يمثل النوع المركب المدمج.
+الـ [XmlSchemaComplexType](../../xmlschemacomplextype/) التي تمثل النوع المركب المدمج.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 ## XmlSchemaType::GetBuiltInComplexType(XmlTypeCode) method
 
 
-تُرجع [XmlSchemaComplexType](../../xmlschemacomplextype/) الذي يمثل النوع المركب المدمج للنوع المركب المحدد.
+تُرجع [XmlSchemaComplexType](../../xmlschemacomplextype/) التي تمثل النوع المركب المدمج للنوع المركب المحدد.
 
 ```cpp
 static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBuiltInComplexType(XmlTypeCode typeCode)
@@ -49,7 +49,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 ### ReturnValue
 
-الـ [XmlSchemaComplexType](../../xmlschemacomplextype/) الذي يمثل النوع المركب المدمج.
+الـ [XmlSchemaComplexType](../../xmlschemacomplextype/) التي تمثل النوع المركب المدمج.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_Groups طريقة"
 linktitle: "get_Groups"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchema::get_Groups طريقة. تُرجِع قيمة ما بعد تجميع المخطط لجميع المجموعات في المخطط في C++."
+description: "System::Xml::Schema::XmlSchema::get_Groups طريقة. تُرجع القيمة بعد تجميع المخطط لجميع المجموعات في المخطط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschema/get_groups/

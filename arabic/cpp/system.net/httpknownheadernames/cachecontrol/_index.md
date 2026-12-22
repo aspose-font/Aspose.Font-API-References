@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::CacheControl"
+title: "System::Net::HttpKnownHeaderNames::CacheControl حقل"
 linktitle: "CacheControl"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::CacheControl. اسم رأس ''Cache-Control'' في C++."
+description: "System::Net::HttpKnownHeaderNames::CacheControl حقل. اسم الرأس ''Cache-Control'' في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/httpknownheadernames/cachecontrol/

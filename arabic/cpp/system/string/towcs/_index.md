@@ -2,9 +2,9 @@
 title: "طريقة System::String::ToWCS"
 linktitle: "ToWCS"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::ToWCS. يحول السلسلة إلى std::wstring في C++."
+description: "طريقة System::String::ToWCS. تقوم بتحويل السلسلة إلى std::wstring في C++."
 type: docs
-weight: 5700
+weight: 5800
 url: /ar/cpp/system/string/towcs/
 ---
 ## String::ToWCS method

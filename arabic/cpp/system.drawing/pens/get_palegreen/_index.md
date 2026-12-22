@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_PaleGreen طريقة"
+title: "طريقة System::Drawing::Pens::get_PaleGreen"
 linktitle: "get_PaleGreen"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_PaleGreen طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF98FB98 في C++."
+description: "طريقة System::Drawing::Pens::get_PaleGreen. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF98FB98 في C++."
 type: docs
 weight: 10400
 url: /ar/cpp/system.drawing/pens/get_palegreen/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_palegreen/
 ## Pens::get_PaleGreen method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF98FB98.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية العشرية له قيمة #FF98FB98.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PaleGreen()

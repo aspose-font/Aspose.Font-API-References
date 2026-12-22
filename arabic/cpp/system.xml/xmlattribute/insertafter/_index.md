@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::InsertAfter"
+title: "System::Xml::XmlAttribute::InsertAfter طريقة"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::InsertAfter. تُدرج العقدة المحددة مباشرةً بعد عقدة الإشارة المحددة في C++."
+description: "System::Xml::XmlAttribute::InsertAfter طريقة. تُدرج العقدة المحددة مباشرةً بعد عقدة الإشارة المحددة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmlattribute/insertafter/
@@ -19,12 +19,12 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertAfter(SharedPtr<XmlNode> new
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | ‏[XmlNode](../../xmlnode/) المراد إدراجه. |
-| refChild | SharedPtr\<XmlNode\> | الـ[XmlNode](../../xmlnode/) الذي هو عقدة الإشارة. يتم وضع **newChild** بعد **refChild**. |
+| newChild | SharedPtr\<XmlNode\> | العقدة [XmlNode](../../xmlnode/) المراد إدراجها. |
+| refChild | SharedPtr\<XmlNode\> | العقدة [XmlNode](../../xmlnode/) التي هي عقدة الإشارة. يتم وضع **newChild** بعد **refChild**. |
 
 ### ReturnValue
 
-‏[XmlNode](../../xmlnode/) المُدرج.
+العقدة [XmlNode](../../xmlnode/) المُدرَجة.
 
 ## انظر أيضًا
 

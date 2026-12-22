@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::SecWebSocketExtensions حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::SecWebSocketExtensions"
 linktitle: "SecWebSocketExtensions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::SecWebSocketExtensions الحقل. اسم الرأس ''Sec-WebSocket-Extensions'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::SecWebSocketExtensions. اسم الرأس ''Sec-WebSocket-Extensions'' في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.net/httpknownheadernames/secwebsocketextensions/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/secwebsocketextensions/
 ## SecWebSocketExtensions field
 
 
-اسم الرأس 'Sec-WebSocket-Extensions'.
+اسم رأس 'Sec-WebSocket-Extensions'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketExtensions

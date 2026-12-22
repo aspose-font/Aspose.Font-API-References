@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNodeType enum"
 linktitle: "XPathNodeType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNodeType enum. يعرّف أنواع عقد XPath التي يمكن إرجاعها من الفئة XPathNavigator في C++."
+description: "System::Xml::XPath::XPathNodeType enum. يعرّف أنواع عقد XPath التي يمكن إرجاعها من فئة XPathNavigator في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.xpath/xpathnodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnodetype/
 ## XPathNodeType enum
 
 
-يعرّف أنواع عقد [XPath](../) التي يمكن إرجاعها من الفئة [XPathNavigator](../xpathnavigator/).
+يعرّف أنواع عقد [XPath](../) التي يمكن إرجاعها من فئة [XPathNavigator](../xpathnavigator/).
 
 ```cpp
 enum class XPathNodeType
@@ -22,13 +22,13 @@ enum class XPathNodeType
 | --- | --- | --- |
 | الجذر | 0 | عقدة الجذر في مستند XML أو شجرة العقد. |
 | Element | 1 | عنصر، مثل **<element>**. |
-| Attribute | 2 | خاصية، مثل **id='123'**. |
-| مساحة الاسم | 3 | مساحة اسم، مثل **xmlns=\"namespace\"**. |
-| Text | 4 | محتوى النص لعقدة. يعادل نموذج كائن المستند [Object](../../system/object/) (DOM) لأنواع العقد [Text](../../system.text/) و CDATA. يحتوي على حرف واحد على الأقل. |
-| مسافة بيضاء هامة | 5 | عقدة تحتوي على أحرف مسافة بيضاء وتكون **xml:space** مضبوطة على **preserve**. |
-| مسافة بيضاء | 6 | عقدة تحتوي فقط على أحرف مسافة بيضاء ولا تحتوي على مسافة بيضاء ذات معنى. أحرف المسافة البيضاء هي **'\\x20'**، **'\\x0d'**، **'\\x0a'**، **'\\x09'**. |
-| ProcessingInstruction | 7 | تعليمات معالجة، مثل **<?pi test?>**. لا تشمل إعلانات XML، التي لا تكون مرئية لفئة [XPathNavigator](../xpathnavigator/). |
-| تعليق | 8 | تعليق، مثل ****. |
+| Attribute | 2 | سمة، مثل **id='123'**. |
+| نطاق الاسم | 3 | نطاق اسم، مثل **xmlns="namespace"**. |
+| Text | 4 | محتوى النص لعقدة. يعادل نموذج كائن المستند [Object](../../system/object/) (DOM) [Text](../../system.text/) وأنواع عقد CDATA. يحتوي على حرف واحد على الأقل. |
+| SignificantWhitespace | 5 | عقدة تحتوي على أحرف مسافة بيضاء و**xml:space** مُعيَّنة إلى **preserve**. |
+| Whitespace | 6 | عقدة تحتوي فقط على أحرف مسافة بيضاء ولا توجد مسافة بيضاء ذات معنى. أحرف المسافة البيضاء هي **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| ProcessingInstruction | 7 | تعليمات معالجة، مثل **<?pi test?>**. لا تشمل هذا إعلانات XML، التي لا تكون مرئية لفئة [XPathNavigator](../xpathnavigator/). |
+| Comment | 8 | تعليق، مثل ****. |
 | All | 9 | أي من أنواع العقد [XPathNodeType](./). |
 
 ## انظر أيضًا

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DeepPink طريقة"
+title: "System::Drawing::Brushes::get_DeepPink طريقة."
 linktitle: "get_DeepPink"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_DeepPink طريقة. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FFFF1493 في C++."
+description: "System::Drawing::Brushes::get_DeepPink طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية #FFFF1493 في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.drawing/brushes/get_deeppink/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_deeppink/
 ## Brushes::get_DeepPink method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFFF1493.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFFF1493.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DeepPink()

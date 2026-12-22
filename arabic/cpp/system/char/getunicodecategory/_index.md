@@ -2,7 +2,7 @@
 title: "طريقة System::Char::GetUnicodeCategory"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::GetUnicodeCategory. تُرجع قيمة تمثل فئة Unicode للحرف المحدد في C++."
+description: "طريقة System::Char::GetUnicodeCategory. تُرجع قيمة تمثل فئة يونيكود للحرف المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/char/getunicodecategory/
@@ -23,7 +23,7 @@ static Globalization::UnicodeCategory System::Char::GetUnicodeCategory(char_t ch
 
 ### ReturnValue
 
-إحدى قيم تعداد UnicodeCategory التي تمثل فئة Unicode التي ينتمي إليها الحرف المحدد.
+إحدى قيم تعداد UnicodeCategory التي تمثل فئة يونيكود التي ينتمي إليها الحرف المحدد.
 
 ## انظر أيضًا
 

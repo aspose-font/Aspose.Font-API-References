@@ -1,5 +1,5 @@
 ---
-title: "تعريف النوع System::IO::BasicSTDIStreamWrapper::traits_type"
+title: "System::IO::BasicSTDIStreamWrapper::traits_type تعريف نوع"
 linktitle: "traits_type"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام تعريف النوع System::IO::BasicSTDIStreamWrapper::traits_type لفئة System::IO::BasicSTDIStreamWrapper في C++."
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicstdistreamwrapper/traits_type/
 
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::traits_type =  typename BaseType::traits_type
+using System::IO::BasicSTDIStreamWrapper< T, typename >::traits_type = typename BaseType::traits_type
 ```
 
 ## انظر أيضًا

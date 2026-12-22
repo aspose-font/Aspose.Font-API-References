@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::Dispose طريقة. يطلق جميع الموارد المستخدمة من قبل النسخة الحالية من فئة XmlReader في C++."
+description: "System::Xml::XmlReader::Dispose طريقة. يحرّر جميع الموارد المستخدمة من قبل النسخة الحالية من فئة XmlReader في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlreader/dispose/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/dispose/
 ## XmlReader::Dispose method
 
 
-يطلق جميع الموارد المستخدمة من قبل النسخة الحالية من فئة [XmlReader](../).
+يحرّر جميع الموارد المستخدمة من قبل النسخة الحالية من الفئة [XmlReader](../).
 
 ```cpp
 void System::Xml::XmlReader::Dispose() override

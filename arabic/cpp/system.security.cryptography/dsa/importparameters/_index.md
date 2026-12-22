@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::DSA::ImportParameters"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::ImportParameters. تستورد جميع المعلمات من بنية البيانات في C++."
+description: "System::Security::Cryptography::DSA::ImportParameters طريقة. تستورد جميع المعلمات من بنية البيانات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/dsa/importparameters/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::DSA::ImportParameters(DSAParameters
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | DSAParameters | الهيكل لاستيراد المعلمات منه. |
+| معلمات | DSAParameters | بنية لاستيراد المعلمات منها. |
 
 ## انظر أيضًا
 

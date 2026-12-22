@@ -2,7 +2,7 @@
 title: "طريقة System::Data::Common::DbConnection::Open"
 linktitle: "Open"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::Common::DbConnection::Open. يفتح اتصالًا بقاعدة البيانات في C++."
+description: "طريقة System::Data::Common::DbConnection::Open. تفتح اتصالًا بقاعدة البيانات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.data.common/dbconnection/open/

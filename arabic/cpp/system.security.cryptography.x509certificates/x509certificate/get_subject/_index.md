@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/get_s
 ## X509Certificate::get_Subject method
 
 
-يحصل على الاسم المميز للموضوع من الشهادة.
+يسترجع الاسم المميز للموضوع من الشهادة.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject() const

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReaderSettings::get_LinePositionOffset"
 linktitle: "get_LinePositionOffset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_LinePositionOffset. تُرجع إزاحة موضع السطر لكائن XmlReader في C++."
+description: "طريقة System::Xml::XmlReaderSettings::get_LinePositionOffset. تُرجِع إزاحة موضع السطر لكائن XmlReader في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlreadersettings/get_linepositionoffset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_linepositionoffset/
 ## XmlReaderSettings::get_LinePositionOffset method
 
 
-إرجاع إزاحة موضع السطر لكائن [XmlReader](../../xmlreader/).
+تُرجِع إزاحة موضع السطر لكائن [XmlReader](../../xmlreader/).
 
 ```cpp
 int32_t System::Xml::XmlReaderSettings::get_LinePositionOffset()
@@ -19,7 +19,7 @@ int32_t System::Xml::XmlReaderSettings::get_LinePositionOffset()
 
 ### ReturnValue
 
-إزاحة موضع السطر. القيمة الافتراضية هي 0.
+إزاحة موضع السطر. الافتراضي هو 0.
 
 ## انظر أيضًا
 

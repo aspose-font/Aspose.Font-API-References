@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_MonthGenitiveNames"
+title: "System::Globalization::DateTimeFormatInfo::get_MonthGenitiveNames طريقة"
 linktitle: "get_MonthGenitiveNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_MonthGenitiveNames. يحصل على أسماء الأشهر في صيغة المجرور في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_MonthGenitiveNames طريقة. يحصل على أسماء الأشهر في صيغة المضاف إليه في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_monthgenitivenames/

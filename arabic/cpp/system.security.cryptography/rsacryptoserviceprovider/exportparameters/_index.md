@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters طريقة. يصدر معلمات CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ExportParameters. تصدر معلمات CSP في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/exportparameters/

@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_EncryptionPolicy طريقة"
 linktitle: "get_EncryptionPolicy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::get_EncryptionPolicy طريقة. يرجع سياسة التشفير التي يستخدمها الكائن الحالي في C++."
+description: "System::Net::ServicePointManager::get_EncryptionPolicy طريقة. تُرجِع سياسة التشفير التي يستخدمها الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/servicepointmanager/get_encryptionpolicy/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/get_encryptionpolicy/
 ## ServicePointManager::get_EncryptionPolicy method
 
 
-يعيد سياسة التشفير المستخدمة من قبل المثيل الحالي.
+يعيد سياسة التشفير المستخدمة من قبل النسخة الحالية.
 
 ```cpp
 static System::Net::Security::EncryptionPolicy System::Net::ServicePointManager::get_EncryptionPolicy()

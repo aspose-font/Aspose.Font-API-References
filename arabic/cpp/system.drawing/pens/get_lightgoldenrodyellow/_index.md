@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LightGoldenrodYellow طريقة"
 linktitle: "get_LightGoldenrodYellow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_LightGoldenrodYellow طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية عشرية له قيمة #FFFAFAD2 في C++."
+description: "System::Drawing::Pens::get_LightGoldenrodYellow طريقة. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFFAFAD2 في C++."
 type: docs
 weight: 6700
 url: /ar/cpp/system.drawing/pens/get_lightgoldenrodyellow/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_lightgoldenrodyellow/
 ## Pens::get_LightGoldenrodYellow method
 
 
-يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية عشرية له قيمة #FFFAFAD2.
+تُرجع كائنًا من [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFFAFAD2.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightGoldenrodYellow()
