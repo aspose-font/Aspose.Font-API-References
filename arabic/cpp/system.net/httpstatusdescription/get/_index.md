@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpStatusDescription::Get"
-linktitle: "احصل على"
+title: "System::Net::HttpStatusDescription::Get طريقة"
+linktitle: "احصل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpStatusDescription::Get. معلومات RTTI في C++."
+description: "System::Net::HttpStatusDescription::Get طريقة. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/httpstatusdescription/get/
@@ -23,7 +23,7 @@ static String System::Net::HttpStatusDescription::Get(HttpStatusCode code)
 
 ### ReturnValue
 
-وصف نصي لرمز حالة HTTP المحدد.
+وصف نصي لرمز الحالة HTTP المحدد.
 ## ملاحظات
 
 
@@ -51,7 +51,7 @@ static String System::Net::HttpStatusDescription::Get(int32_t code)
 
 ### ReturnValue
 
-وصف نصي لرمز حالة HTTP المحدد.
+وصف نصي لرمز الحالة HTTP المحدد.
 
 ## انظر أيضًا
 

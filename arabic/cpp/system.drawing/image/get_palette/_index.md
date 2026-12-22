@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::get_Palette"
+title: "System::Drawing::Image::get_Palette طريقة"
 linktitle: "get_Palette"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::get_Palette. تُرجع لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Image::get_Palette طريقة. تُرجع لوحة الألوان المستخدمة من قبل الصورة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/image/get_palette/

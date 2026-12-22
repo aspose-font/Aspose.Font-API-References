@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Teal طريقة"
+title: "طريقة System::Drawing::Brushes::get_Teal"
 linktitle: "get_Teal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Teal طريقة. تُرجع لون تعبئة صلب قيمته السداسية العشرية #FF008080 في C++."
+description: "طريقة System::Drawing::Brushes::get_Teal. يرجع لون التعبئة الصلب الذي قيمته السداسية #FF008080 في C++."
 type: docs
 weight: 13100
 url: /ar/cpp/system.drawing/brushes/get_teal/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_teal/
 ## Brushes::get_Teal method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FF008080.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FF008080.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Teal()

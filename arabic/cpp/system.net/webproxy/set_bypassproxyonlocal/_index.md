@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::set_BypassProxyOnLocal طريقة"
 linktitle: "set_BypassProxyOnLocal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::set_BypassProxyOnLocal طريقة. يحدد قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل للعناوين المحلية في C++."
+description: "System::Net::WebProxy::set_BypassProxyOnLocal طريقة. يضبط قيمة تشير إلى ما إذا كان يجب استخدام خادم الوكيل لعناوين محلية في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/webproxy/set_bypassproxyonlocal/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_BypassProxyOnLocal(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | قيمة لتعيينها. |
+| القيمة | bool | قيمة لضبطها. |
 
 ## انظر أيضًا
 

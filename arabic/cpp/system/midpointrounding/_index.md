@@ -4,7 +4,7 @@ linktitle: "MidpointRounding"
 second_title: "Aspose.Font لـ C++"
 description: "تعداد System::MidpointRounding. يحدد سلوك دوال التقريب في C++."
 type: docs
-weight: 8300
+weight: 9300
 url: /ar/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum

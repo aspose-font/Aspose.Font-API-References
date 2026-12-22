@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name"
+title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name طريقة"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name. تضبط اسم قيد الهوية في C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name طريقة. يحدد اسم القيد الهوية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemaidentityconstraint/set_name/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name(const String &va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

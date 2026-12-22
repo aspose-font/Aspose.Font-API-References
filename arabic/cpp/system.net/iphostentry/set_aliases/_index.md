@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IPHostEntry::set_Aliases"
+title: "System::Net::IPHostEntry::set_Aliases طريقة"
 linktitle: "set_Aliases"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IPHostEntry::set_Aliases. يحدد مجموعة من الأسماء المستعارة للمضيف في C++."
+description: "System::Net::IPHostEntry::set_Aliases طريقة. تُعيّن مجموعة من الأسماء المستعارة للمضيف في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/iphostentry/set_aliases/
@@ -19,7 +19,7 @@ void System::Net::IPHostEntry::set_Aliases(System::ArrayPtr<String> value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::ArrayPtr\<String\> | مجموعة الأسماء المستعارة التي يجب تحديدها. |
+| القيمة | System::ArrayPtr\<String\> | مجموعة الأسماء المستعارة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

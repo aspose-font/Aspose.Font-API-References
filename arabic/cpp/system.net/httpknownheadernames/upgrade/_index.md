@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Upgrade حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::Upgrade"
 linktitle: "Upgrade"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Upgrade حقل. اسم الترويسة ''Upgrade'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Upgrade. اسم الرأس ''Upgrade'' في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system.net/httpknownheadernames/upgrade/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/upgrade/
 ## Upgrade field
 
 
-اسم الرأس 'Upgrade'.
+اسم رأس 'Upgrade'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Upgrade

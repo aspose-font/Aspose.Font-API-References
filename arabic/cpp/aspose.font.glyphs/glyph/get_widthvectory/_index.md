@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Glyphs::Glyph::get_WidthVectorY"
+title: "Aspose::Font::Glyphs::Glyph::get_WidthVectorY method"
 linktitle: "get_WidthVectorY"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Glyphs::Glyph::get_WidthVectorY. يحصل على متجه عرض الشكل. الإحداثي y في C++."
+description: "Aspose::Font::Glyphs::Glyph::get_WidthVectorY method. يحصل على متجه عرض glyph. إحداثي y في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.glyphs/glyph/get_widthvectory/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/get_widthvectory/
 ## Glyph::get_WidthVectorY method
 
 
-يحصل على متجه عرض glyph. الإحداثي y.
+يحصل على متجه عرض الشكل. إحداثي y.
 
 ```cpp
 double Aspose::Font::Glyphs::Glyph::get_WidthVectorY() const

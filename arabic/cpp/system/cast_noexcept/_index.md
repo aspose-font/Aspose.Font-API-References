@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Cast_noexcept"
-linktitle: "Cast_noexcept"
+title: "System::Cast_noexcept طريقة"
+linktitle: "تحويل_بدون_استثناء"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Cast_noexcept. تُجري تحويلًا على كائنات SmartPtr في C++."
+description: "System::Cast_noexcept طريقة. يُجري تحويلًا على كائنات SmartPtr في C++."
 type: docs
-weight: 15500
+weight: 16800
 url: /ar/cpp/system/cast_noexcept/
 ---
 ## System::Cast_noexcept method
 
 
-تُجري تحويلًا على كائنات [SmartPtr](../smartptr/).
+ينفذ التحويل على كائنات [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::Cast_noexcept(SmartPtr<TFrom> const &obj)
@@ -19,7 +19,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | معامل | الوصف |
 | --- | --- |
-| TTo | نوع العنصر المستهدف. |
+| TTo | نوع العنصر المشار إليه. |
 | TFrom | نوع العنصر المصدر. |
 
 | معامل | نوع | الوصف |
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr وإلا.
+نتيجة التحويل إذا كان التحويل مسموحًا أو nullptr خلاف ذلك.
 
 ## انظر أيضًا
 

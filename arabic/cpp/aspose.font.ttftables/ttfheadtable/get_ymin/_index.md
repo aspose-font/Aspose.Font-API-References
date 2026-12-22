@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_YMin"
 linktitle: "get_YMin"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin طريقة. يحصل على FWord yMin لجميع إطارات الرموز في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHeadTable::get_YMin. يحصل على FWord yMin لجميع صناديق حدود الرموز في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_ymin/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfheadtable/get_ymin/
 ## TtfHeadTable::get_YMin method
 
 
-يحصل على FWord yMin لجميع مربعات حدود الرموز.
+يحصل على FWord yMin لجميع صناديق حدود الرموز.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_YMin() const

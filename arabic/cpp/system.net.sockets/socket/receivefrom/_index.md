@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::ReceiveFrom طريقة"
 linktitle: "ReceiveFrom"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::ReceiveFrom طريقة. يستقبل البيانات من النقطة النهائية المحددة ويكتبها إلى مصفوفة البايت المحددة في C++."
+description: "System::Net::Sockets::Socket::ReceiveFrom طريقة. يتلقى البيانات من نقطة النهاية المحددة ويكتبها إلى مصفوفة البايت المحددة في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.net.sockets/socket/receivefrom/
@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -50,39 +50,10 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
-
-### ReturnValue
-
-عدد البايتات المستلمة.
-
-## انظر أيضًا
-
-* Typedef [ArrayPtr](../../../system/arrayptr/)
-* Enum [SocketFlags](../../socketflags/)
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EndPoint](../../../system.net/endpoint/)
-* Class [Socket](../)
-* Namespace [System::Net::Sockets](../../)
-* Library [Aspose.Font for C++](../../../)
-## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
-
-
-يتلقى البيانات من نقطة النهاية المحددة ويكتبها إلى مصفوفة البايت المحددة.
-
-```cpp
-int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
-```
-
-
-| معامل | نوع | الوصف |
-| --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -109,9 +80,38 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
+
+### ReturnValue
+
+عدد البايتات المستلمة.
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Enum [SocketFlags](../../socketflags/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [EndPoint](../../../system.net/endpoint/)
+* Class [Socket](../)
+* Namespace [System::Net::Sockets](../../)
+* Library [Aspose.Font for C++](../../../)
+## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
+
+
+يتلقى البيانات من نقطة النهاية المحددة ويكتبها إلى مصفوفة البايت المحددة.
+
+```cpp
+int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| socketFlags | SocketFlags | سلوك الاستقبال. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -138,8 +138,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -165,11 +165,11 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -195,10 +195,10 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -224,9 +224,9 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -252,8 +252,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -278,11 +278,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -308,10 +308,10 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -337,8 +337,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 

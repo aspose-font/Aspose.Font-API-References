@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_DeepSkyBlue"
+title: "System::Drawing::Pens::get_DeepSkyBlue طريقة"
 linktitle: "get_DeepSkyBlue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_DeepSkyBlue. تُرجع كائن Pen بعرض 1 ولون ARGB في صيغة سداسية عشرية قيمته #FF00BFFF في C++."
+description: "System::Drawing::Pens::get_DeepSkyBlue طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له قيمة #FF00BFFF في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.drawing/pens/get_deepskyblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_deepskyblue/
 ## Pens::get_DeepSkyBlue method
 
 
-يعيد كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FF00BFFF.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في صيغة سداسية عشرية بقيمة #FF00BFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DeepSkyBlue()

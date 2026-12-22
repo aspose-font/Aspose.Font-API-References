@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime method"
+title: "طريقة System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime method. أقصى نقطة زمنية يدعمها التقويم في C++."
+description: "طريقة System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime. الحد الأقصى للنقطة الزمنية التي يدعمها التقويم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/taiwancalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/taiwancalendar/get_maxsupporteddatetime/
 ## TaiwanCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::TaiwanCalendar::get_MaxSupportedDateTime() const override

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieParser::CheckQuoted"
+title: "System::Net::CookieParser::CheckQuoted طريقة"
 linktitle: "CheckQuoted"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieParser::CheckQuoted. تتحقق مما إذا كانت السلسلة المحددة محاطة بعلامات الاقتباس في C++."
+description: "System::Net::CookieParser::CheckQuoted طريقة. يتحقق مما إذا كانت السلسلة المحددة محاطة بعلامات الاقتباس في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/cookieparser/checkquoted/
@@ -19,11 +19,11 @@ static String System::Net::CookieParser::CheckQuoted(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | السلسلة للتحقق منها. |
+| القيمة | سلسلة | السلسلة للتحقق منها. |
 
 ### ReturnValue
 
-صحيح عندما تكون السلسلة المحددة محاطة بعلامات الاقتباس، وإلا خاطئ.
+صحيح عندما تكون السلسلة المحددة محاطة بعلامات الاقتباس، وإلا خطأ.
 
 ## انظر أيضًا
 

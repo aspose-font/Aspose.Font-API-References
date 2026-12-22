@@ -2,7 +2,7 @@
 title: "طريقة System::Net::FileWebRequest::BeginGetRequestStream"
 linktitle: "BeginGetRequestStream"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::BeginGetRequestStream. تُطلق عملية غير متزامنة للحصول على تدفق لكتابة البيانات إلى المورد في C++."
+description: "طريقة System::Net::FileWebRequest::BeginGetRequestStream. تبدأ عملية غير متزامنة للحصول على تدفق لكتابة البيانات إلى المورد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/filewebrequest/begingetrequeststream/
@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetRequestStre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | AsyncCallback | دالة رد نداء تُستدعى عند إكمال العملية. |
+| دالة رد الاتصال | AsyncCallback | دالة رد نداء تُستدعى عند اكتمال العملية. |
 | الحالة | System::SharedPtr\<Object\> | بيانات يقدمها المستخدم تُستخدم لتحديد كل عملية غير متزامنة بشكل فريد. |
 
 ### ReturnValue
@@ -31,7 +31,6 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetRequestStre
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

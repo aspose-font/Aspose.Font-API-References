@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::HashAlgorithm::ComputeHash"
+title: "System::Security::Cryptography::HashAlgorithm::ComputeHash method"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::HashAlgorithm::ComputeHash. تقوم بتجزئة المخزن في C++."
+description: "System::Security::Cryptography::HashAlgorithm::ComputeHash method. يجري تجزئة المخزن المؤقت في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/hashalgorithm/computehash/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-يحسب تجزئة لشريحة من الذاكرة المؤقتة.
+يحسب تجزئة لجزء من الذاكرة المؤقتة.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer, int offset, int count)
@@ -43,9 +43,9 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
-| إزاحة | int | الإزاحة في المخزن المؤقت المصدر. |
-| count | int | عدد البايتات التي سيتم استخدامها من المخزن المؤقت المصدر. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
+| الإزاحة | int | الإزاحة في مخزن المصدر. |
+| عدد | int | عدد البايتات التي سيتم استخدامها من مخزن المصدر. |
 
 ### ReturnValue
 
@@ -60,7 +60,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(SharedPtr\<IO::Stream\> const\&) method
 
 
-يقرأ الدفق حتى النهاية ويحسب تجزئة للبيانات المقروءة.
+يقرأ الدفق حتى النهاية ويحسب التجزئة للبيانات المقروءة.
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(SharedPtr<IO::Stream> const &inputStream)
@@ -69,7 +69,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| inputStream | SharedPtr\<IO::Stream\> const\& | دفق لقراءة البيانات منه. |
+| inputStream | SharedPtr\\<IO::Stream\\> const\\& | دفق لقراءة البيانات منه. |
 
 ### ReturnValue
 

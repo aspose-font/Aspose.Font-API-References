@@ -1,16 +1,16 @@
 ---
-title: "الطريقة System::dynamic_pointer_cast"
-linktitle: "تحويل مؤشر ديناميكي"
+title: "طريقة System::dynamic_pointer_cast"
+linktitle: "تحويل_مؤشر_ديناميكي"
 second_title: "Aspose.Font لـ C++"
-description: "الطريقة System::dynamic_pointer_cast. تقوم بتحويل المؤشرات الذكية باستخدام dynamic_cast في C++."
+description: "طريقة System::dynamic_pointer_cast. تُحوِّل المؤشرات الذكية باستخدام dynamic_cast في C++."
 type: docs
-weight: 16900
+weight: 18400
 url: /ar/cpp/system/dynamic_pointer_cast/
 ---
 ## System::dynamic_pointer_cast method
 
 
-تحوّل المؤشرات الذكية باستخدام dynamic_cast.
+يحوِّل المؤشرات الذكية باستخدام dynamic_cast.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> const &x)
@@ -19,8 +19,8 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 | معامل | الوصف |
 | --- | --- |
-| X | نوع العنصر المشار إليه من مؤشر المصدر. |
-| Y | نوع العنصر المشار إليه من مؤشر الهدف. |
+| X | نوع العنصر المشار إليه بواسطة المؤشر المصدر. |
+| Y | نوع العنصر المشار إليه بواسطة المؤشر الهدف. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |

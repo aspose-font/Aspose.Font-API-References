@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pen::ResetTransform"
+title: "System::Drawing::Pen::ResetTransform طريقة"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::ResetTransform. تعيد تعيين مصفوفة التحويل للكائن الحالي بحيث تصبح مصفوفة هوية في C++."
+description: "System::Drawing::Pen::ResetTransform طريقة. يعيد تعيين مصفوفة التحويل للكيان الحالي بحيث تصبح مصفوفة هوية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing/pen/resettransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/resettransform/
 ## Pen::ResetTransform method
 
 
-يعيد ضبط مصفوفة التحويل الخاصة بالكائن الحالي لتصبح مصفوفة هوية.
+يعيد تعيين مصفوفة التحويل الخاصة بالكائن الحالي لتصبح مصفوفة هوية.
 
 ```cpp
 void System::Drawing::Pen::ResetTransform()

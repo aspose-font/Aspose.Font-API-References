@@ -1,10 +1,10 @@
 ---
-title: "الفئة System::Collections::IListWrapper"
+title: "فئة System::Collections::IListWrapper"
 linktitle: "IListWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Collections::IListWrapper. واجهة لدعم التحويل من مجموعة عامة إلى مجموعة غير عامة في C++."
+description: "فئة System::Collections::IListWrapper. واجهة لدعم التحويل من مجموعة عامة إلى مجموعة غير عامة في C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /ar/cpp/system.collections/ilistwrapper/
 ---
 ## IListWrapper class
@@ -20,7 +20,7 @@ class IListWrapper
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [CreateIListWrapper](./createilistwrapper/)() | ينشئ كائنًا يعمل مع المجموعة الأصلية عبر واجهة غير عامة. |
+| virtual [CreateIListWrapper](./createilistwrapper/)() | ينشئ كائن يعمل مع المجموعة الأصلية عبر واجهة غير عامة. |
 ## انظر أيضًا
 
 * Namespace [System::Collections](../)

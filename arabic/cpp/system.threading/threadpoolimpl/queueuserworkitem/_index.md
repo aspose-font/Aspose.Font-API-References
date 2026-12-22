@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::QueueUserWorkItem طريقة"
+title: "طريقة System::Threading::ThreadPoolImpl::QueueUserWorkItem"
 linktitle: "QueueUserWorkItem"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::ThreadPoolImpl::QueueUserWorkItem. يضيف عنصر عمل إلى الطابور في C++."
+description: "طريقة System::Threading::ThreadPoolImpl::QueueUserWorkItem. يضيف عنصر عمل إلى القائمة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.threading/threadpoolimpl/queueuserworkitem/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/threadpoolimpl/queueuserworkitem/
 ## ThreadPoolImpl::QueueUserWorkItem method
 
 
-يضيف عنصر عمل إلى القائمة.
+يضيف عنصر عمل إلى الطابور.
 
 ```cpp
 bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback, const System::SharedPtr<System::Object> &state)
@@ -19,12 +19,12 @@ bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | WaitCallback | دالة رد النداء للتنفيذ. |
+| دالة رد الاتصال | WaitCallback | دالة رد النداء للتنفيذ. |
 | الحالة | const System::SharedPtr\<System::Object\>\& | معامل دالة رد النداء. |
 
 ### ReturnValue
 
-دائمًا تُعيد true.
+دائمًا يعيد true.
 
 ## انظر أيضًا
 

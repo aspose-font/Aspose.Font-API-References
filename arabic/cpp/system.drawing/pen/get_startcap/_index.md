@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_StartCap طريقة"
+title: "طريقة System::Drawing::Pen::get_StartCap"
 linktitle: "get_StartCap"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pen::get_StartCap طريقة. تُرجع قيمة تشير إلى غطاء الخط الابتدائي لكائن Pen الحالي في C++."
+description: "طريقة System::Drawing::Pen::get_StartCap. تُرجع قيمة تُشير إلى غطاء الخط الابتدائي لكائن Pen الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/pen/get_startcap/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/get_startcap/
 ## Pen::get_StartCap method
 
 
-إرجاع قيمة تشير إلى قمة الخط الابتدائية للكائن الحالي [Pen](../).
+إرجاع قيمة تشير إلى قبضة الخط الابتدائية للـ [Pen](../) الحالي.
 
 ```cpp
 Drawing2D::LineCap System::Drawing::Pen::get_StartCap() const

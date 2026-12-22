@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlSignificantWhitespace::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlSignificantWhitespace::WriteContentTo. تحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
+description: "طريقة System::Xml::XmlSignificantWhitespace::WriteContentTo. تُحفظ جميع أبناء العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlsignificantwhitespace/writecontentto/

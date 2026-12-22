@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_MediumOrchid طريقة"
+title: "طريقة System::Drawing::Brushes::get_MediumOrchid"
 linktitle: "get_MediumOrchid"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_MediumOrchid طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFBA55D3 في C++."
+description: "طريقة System::Drawing::Brushes::get_MediumOrchid. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFBA55D3 في C++."
 type: docs
 weight: 8400
 url: /ar/cpp/system.drawing/brushes/get_mediumorchid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_mediumorchid/
 ## Brushes::get_MediumOrchid method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFBA55D3.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FFBA55D3.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumOrchid()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::PropertyItem::set_Len طريقة"
+title: "طريقة System::Drawing::Imaging::PropertyItem::set_Len"
 linktitle: "set_Len"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::PropertyItem::set_Len طريقة. تعيين طول الخاصية التي يمثلها الكائن الحالي بالبايت في C++."
+description: "طريقة System::Drawing::Imaging::PropertyItem::set_Len. تُحدد طول الخاصية التي يمثلها الكائن الحالي بالبايت في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.imaging/propertyitem/set_len/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::PropertyItem::set_Len(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة المراد تعيينها |
+| القيمة | int32_t | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

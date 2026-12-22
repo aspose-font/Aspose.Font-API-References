@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::IsLocalDomain method"
+title: "طريقة System::Net::CookieContainer::IsLocalDomain"
 linktitle: "IsLocalDomain"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::CookieContainer::IsLocalDomain method. يتحقق مما إذا كان النطاق المحدد هو localhost في C++."
+description: "طريقة System::Net::CookieContainer::IsLocalDomain. تتحقق مما إذا كان النطاق المحدد هو localhost في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/cookiecontainer/islocaldomain/
@@ -19,11 +19,11 @@ bool System::Net::CookieContainer::IsLocalDomain(String host)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | النطاق المراد التحقق منه. |
+| host | سلسلة | النطاق المراد التحقق منه. |
 
 ### ReturnValue
 
-صحيح عندما يكون النطاق المحدد هو localhost، وإلا خطأ.
+صحيح عندما يكون النطاق المحدد هو localhost، وإلا خاطئ.
 
 ## انظر أيضًا
 

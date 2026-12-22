@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::XmlEntityReference"
+title: "System::Xml::XmlEntityReference class"
 linktitle: "XmlEntityReference"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Xml::XmlEntityReference. تمثل عقدة إشارة كيان في C++."
+description: "System::Xml::XmlEntityReference class. يمثل عقدة إشارة كيان في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml/xmlentityreference/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlentityreference/
 ## XmlEntityReference class
 
 
-يمثل عقدة إشارة كيان.
+يمثل عقدة مرجع كيان.
 
 ```cpp
 class XmlEntityReference : public System::Xml::XmlLinkedNode
@@ -21,10 +21,10 @@ class XmlEntityReference : public System::Xml::XmlLinkedNode
 | طريقة | الوصف |
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | ينشئ نسخة مكررة من هذه العقدة. |
-| [get_BaseURI](./get_baseuri/)() override | يرجع معرف الموارد الموحد (URI) الأساسي للعقدة الحالية. |
+| [get_BaseURI](./get_baseuri/)() override | يعيد معرف الموارد الموحد (URI) الأساسي للعقدة الحالية. |
 | [get_IsReadOnly](./get_isreadonly/)() override | يعيد قيمة تشير إلى ما إذا كانت العقدة للقراءة فقط. |
 | [get_LocalName](./get_localname/)() override | يعيد الاسم المحلي للعقدة. |
-| [get_Name](./get_name/)() override | يرجع اسم العقدة. |
+| [get_Name](./get_name/)() override | يعيد اسم العقدة. |
 | [get_NodeType](./get_nodetype/)() override | يعيد نوع العقدة. |
 | [get_Value](./get_value/)() override | يعيد قيمة العقدة. |
 | [set_Value](./set_value/)(String) override | يضبط قيمة العقدة. |
@@ -34,12 +34,12 @@ class XmlEntityReference : public System::Xml::XmlLinkedNode
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

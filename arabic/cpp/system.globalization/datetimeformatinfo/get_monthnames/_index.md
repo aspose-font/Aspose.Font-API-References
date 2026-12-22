@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_MonthNames طريقة"
 linktitle: "get_MonthNames"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::get_MonthNames طريقة. يحصل على أسماء الشهور في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_MonthNames طريقة. يسترجع أسماء الشهور في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_monthnames/

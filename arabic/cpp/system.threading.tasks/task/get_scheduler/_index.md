@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::get_Scheduler"
+title: "System::Threading::Tasks::Task::get_Scheduler طريقة"
 linktitle: "get_Scheduler"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::get_Scheduler. يحصل على المجدول المرتبط بهذه المهمة في C++."
+description: "System::Threading::Tasks::Task::get_Scheduler طريقة. يحصل على المجدول المرتبط بهذه المهمة في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system.threading.tasks/task/get_scheduler/
 ---
 ## Task::get_Scheduler method

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize"
 linktitle: "set_BlockSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize طريقة. يحدد حجم الكتلة لعملية التشفير في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize. يحدد حجم الكتلة لعملية التشفير في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_blocksize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_blocksize/
 ## SymmetricAlgorithm::set_BlockSize method
 
 
-يضبط حجم الكتلة للعملية التشفيرية.
+يضبط حجم الكتلة لعملية التشفير.
 
 ```cpp
 virtual void System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize(int value)
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize(i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | حجم الكتلة بالبتات. |
+| القيمة | int | حجم الكتلة بالبتات. |
 
 ## انظر أيضًا
 

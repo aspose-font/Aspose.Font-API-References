@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetColorMatrix طريقة"
+title: "System::Drawing::Imaging::ImageAttributes::SetColorMatrix method"
 linktitle: "SetColorMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetColorMatrix طريقة. يضبط مصفوفة تعديل اللون في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::SetColorMatrix. تحدد مصفوفة تعديل اللون في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing.imaging/imageattributes/setcolormatrix/
@@ -19,8 +19,8 @@ void System::Drawing::Imaging::ImageAttributes::SetColorMatrix(const SharedPtr<C
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newColorMatrix | const SharedPtr\<ColorMatrix\>\& | مصفوفة تعديل اللون لتعيينها |
-| mode | ColorMatrixFlag | يحدد نوع الصورة واللون الذي سيتأثر بمصفوفة تعديل اللون |
+| newColorMatrix | const SharedPtr\<ColorMatrix\>\& | مصفوفة تعديل اللون التي سيتم تعيينها |
+| mode | ColorMatrixFlag | يحدد نوع الصورة واللون اللذين سيتأثران بمصفوفة تعديل اللون |
 | نوع | ColorAdjustType | يحدد نوع الكائنات التي يتم تعيين مصفوفة تعديل اللون لها |
 
 ## انظر أيضًا

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics class"
+title: "فئة Aspose::Font::Cff::CffFontMetrics"
 linktitle: "CffFontMetrics"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFontMetrics class. يمثل مقاييس خط CFF في C++."
+description: "فئة Aspose::Font::Cff::CffFontMetrics. تمثل مقاييس خط CFF في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.cff/cfffontmetrics/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffontmetrics/
 ## CffFontMetrics class
 
 
-يمثل مقاييس CFF [Font](../../aspose.font/font/).
+تمثل مقاييس الخط CFF [Font](../../aspose.font/font/).
 
 ```cpp
 class CffFontMetrics : public Aspose::Font::FontMetrics
@@ -25,10 +25,10 @@ class CffFontMetrics : public Aspose::Font::FontMetrics
 | [get_FontBBox](./get_fontbbox/)() override | يحصل على قيمة [FontBBox](../../aspose.font/fontbbox/). |
 | [get_FontMatrix](./get_fontmatrix/)() override | يحصل على قيمة FontMatrix. |
 | [get_UnitsPerEM](./get_unitsperem/)() override | يحصل على قيمة UnitsPerEM. |
-| [GetFontMatrixForGlyph](./getfontmatrixforglyph/)(System::SharedPtr\<Glyphs::GlyphId\>) | يحسب مصفوفة التحويل للـ glyph المحدد بالمعرف. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | يرجع عرض glyph. قد يتم تجاوزها من قبل وراثي تشفير [Font](../../aspose.font/font/) المحددين. |
-| [MeasureString](./measurestring/)(System::String, double) override | يقيس السلسلة ويعيد عرض السلسلة. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | يضبط عرض الشكل. |
+| [GetFontMatrixForGlyph](./getfontmatrixforglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) | يحسب مصفوفة التحويل للرمز المحدد بالمعرّف. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | يرجع عرض الرمز. قد يتم تجاوزها بواسطة وراثي ترميز الخط [Font](../../aspose.font/font/) المحدد. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | يقيس السلسلة ويعيد عرض السلسلة. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | يضبط عرض glyph. |
 ## انظر أيضًا
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

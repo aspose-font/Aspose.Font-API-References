@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::MacLanguageId enum"
 linktitle: "MacLanguageId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::MacLanguageId enum. تعداد معرف لغة منصة ماك في C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::MacLanguageId enum. تعداد معرفات اللغة لمنصة ماك في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/maclanguageid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/maclanguageid/
 ## MacLanguageId enum
 
 
-تعداد معرف لغة منصة ماك.
+تعداد معرف لغة منصة Macintosh.
 
 ```cpp
 enum class MacLanguageId
@@ -20,124 +20,124 @@ enum class MacLanguageId
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الإنجليزية | 0 | قيمة LanguageId للإنجليزية. |
-| الفرنسية | 1 | قيمة LanguageId للفرنسية. |
-| الألمانية | 2 | قيمة LanguageId للألمانية. |
-| الإيطالية | 3 | قيمة LanguageId للإيطالية. |
-| الهولندية | 4 | قيمة LanguageId للهولندية. |
-| السويدية | 5 | قيمة LanguageId للسويدية. |
-| الإسبانية | 6 | قيمة LanguageId للإسبانية. |
-| الدنماركية | 7 | قيمة LanguageId للدنماركية. |
-| البرتغالية | 8 | قيمة LanguageId للبرتغالية. |
-| النرويجية | 9 | قيمة LanguageId للنرويجية. |
-| العبرية | 10 | قيمة LanguageId للعبرية. |
-| Japanese | 11 | قيمة LanguageId لليابانية. |
-| Arabic | 12 | قيمة LanguageId للعربية. |
-| الفنلندية | 13 | قيمة LanguageId للفنلندية. |
-| اليونانية | 14 | قيمة LanguageId لليونانية. |
-| الأيسلندية | 15 | قيمة LanguageId للآيسلندية. |
-| المالطية | 16 | قيمة LanguageId للمالطية. |
-| التركية | 17 | قيمة LanguageId للتركية. |
-| الكرواتية | 18 | قيمة LanguageId للكرواتية. |
-| Chinese_Traditional | 19 | قيمة LanguageId للصينية (التقليدية). |
-| الأردية | 20 | قيمة LanguageId للأردية. |
-| الهندية | 21 | قيمة LanguageId للهندية. |
-| التايلاندية | 22 | قيمة LanguageId للتايلاندية. |
-| Korean | 23 | قيمة LanguageId للكورية. |
-| الليتوانية | 24 | قيمة LanguageId للليتوانية. |
-| البولندية | 25 | قيمة LanguageId للبولندية. |
-| المجرية | 26 | قيمة LanguageId للمجرية. |
-| الإستونية | 27 | قيمة LanguageId للإستونية. |
-| اللاتفية | 28 | قيمة LanguageId لللاتفية. |
-| السامي | 29 | قيمة LanguageId للسامي. |
-| الفاروية | 30 | قيمة LanguageId للفاروية. |
-| Farsi_Persian | 31 | قيمة LanguageId للفارسية. |
-| الروسية | 32 | قيمة LanguageId للروسية. |
-| Chinese_Simplified | 33 | قيمة LanguageId للصينية (المبسطة). |
-| الفلامنكية | 34 | قيمة LanguageId للفلامنكية. |
-| Irish_Gaelic | 35 | قيمة LanguageId للغة الأيرلندية الغيلية. |
-| الألبانية | 36 | قيمة LanguageId للغة الألبانية. |
-| الرومانية | 37 | قيمة LanguageId للغة الرومانية. |
-| التشيكية | 38 | قيمة LanguageId للغة التشيكية. |
-| Slovak | 39 | قيمة LanguageId للغة السلوفاكية. |
-| Slovenian | 40 | قيمة LanguageId للغة السلوفينية. |
-| Yiddish | 41 | قيمة LanguageId للغة اليديشية. |
-| Serbian | 42 | قيمة LanguageId للغة الصربية. |
-| المقدونية | 43 | قيمة LanguageId للغة المقدونية. |
-| Bulgarian | 44 | قيمة LanguageId للغة البلغارية. |
-| الأوكرانية | 45 | قيمة LanguageId للغة الأوكرانية. |
-| البيلاروسية | 46 | قيمة LanguageId للغة البيلاروسية. |
-| الأوزبكية | 47 | قيمة LanguageId للغة الأوزبكية. |
-| Kazakh | 48 | قيمة LanguageId للغة الكازاخية. |
-| Azerbaijani_Cyrillic | 49 | قيمة LanguageId للغة الأذربيجانية (النص السيريلي). |
-| Azerbaijani_Arabic | 50 | قيمة LanguageId للغة الأذربيجانية (النص العربي). |
-| الأرمنية | 51 | قيمة LanguageId للغة الأرمنية. |
-| الجورجية | 52 | قيمة LanguageId للغة الجورجية. |
-| المولدوفية | 53 | قيمة LanguageId للغة المولدوفية. |
-| القيرغيزية | 54 | قيمة LanguageId للغة القيرغيزية. |
-| الطاجيكية | 55 | قيمة LanguageId للغة الطاجيكية. |
-| التركمانية | 56 | قيمة LanguageId للغة التركمان. |
-| المنغولية | 57 | قيمة LanguageId للغة المنغولية (الخط المنغولي). |
-| Mongolian_Cyrillic | 58 | قيمة LanguageId للغة المنغولية (الخط السيريللي). |
-| البشتونية | 59 | قيمة LanguageId للغة البشتو. |
-| الكردية | 60 | قيمة LanguageId للغة الكردية. |
-| الكشميرية | 61 | قيمة LanguageId للغة الكشميرية. |
-| Sindhi | 62 | قيمة LanguageId للغة السندية. |
-| التبتية | 63 | قيمة LanguageId للغة التبتية. |
-| النيبالية | 64 | قيمة LanguageId للغة النيبالية. |
-| Sanskrit | 65 | قيمة LanguageId للغة السنسكريتية. |
-| الماراثية | 66 | قيمة LanguageId للغة الماراثية. |
-| Bengali | 67 | قيمة LanguageId للغة البنغالية. |
-| الأسامية | 68 | قيمة LanguageId للغة الأسامية. |
-| الغوجاراتية | 69 | قيمة LanguageId للغة الغوجاراتية. |
-| البنجابية | 70 | قيمة LanguageId للغة البنجابية. |
-| Oriya | 71 | قيمة LanguageId للغة الأوريّة. |
-| المالايالامية | 72 | قيمة LanguageId للغة المالايالامية. |
-| Kannada | 73 | قيمة LanguageId للغة الكانادا. |
-| التاميلية | 74 | قيمة LanguageId للغة التاميلية. |
-| التيلوغو | 75 | قيمة LanguageId للغة التيلوغوية. |
-| السنهالية | 76 | قيمة LanguageId للغة السنهالية. |
-| البورمية | 77 | قيمة LanguageId للغة البورمية. |
-| Khmer | 78 | قيمة LanguageId للغة الخميرية. |
-| Lao | 79 | قيمة LanguageId للغة لاو. |
-| الفيتنامية | 80 | قيمة LanguageId للغة الفيتنامية. |
-| الإندونيسية | 81 | قيمة LanguageId للغة الإندونيسية. |
-| التاغالوغية | 82 | قيمة LanguageId للغة التاغالوغية. |
-| Malay_Roman | 83 | قيمة LanguageId للغة الملايو (النص الروماني). |
-| Malay_Arabic | 84 | قيمة LanguageId للغة الملايو (النص العربي). |
-| الأمهرية | 85 | قيمة LanguageId للغة الأمهرية. |
-| التغرينية | 86 | قيمة LanguageId للغة التغرينية. |
-| غالا | 87 | قيمة LanguageId للغة الغالا. |
-| الصومالية | 88 | الصومالية LanguageId القيمة. |
-| السواحيلية | 89 | السواحيلية LanguageId القيمة. |
-| Kinyarwanda_Ruanda | 90 | Kinyarwanda/Ruanda LanguageId القيمة. |
-| الروندي | 91 | الروندي LanguageId القيمة. |
-| Nyanja_Chewa | 92 | Nyanja/Chewa LanguageId القيمة. |
-| المالاجاشية | 93 | المالاجاشية LanguageId القيمة. |
-| الإسبرانتو | 94 | الإسبرانتو LanguageId القيمة. |
-| الويلزية | 128 | الويلزية LanguageId القيمة. |
-| Basque | 129 | الباسكية LanguageId القيمة. |
-| Catalan | 130 | الكاتالونية LanguageId القيمة. |
-| اللاتينية | 131 | قيمة LanguageId للغة اللاتينية. |
+| الإنجليزية | 0 | قيمة معرف اللغة للإنجليزية. |
+| الفرنسية | 1 | قيمة معرف اللغة للفرنسية. |
+| الألمانية | 2 | قيمة معرف اللغة للألمانية. |
+| الإيطالية | 3 | قيمة معرف اللغة للإيطالية. |
+| الهولندية | 4 | قيمة معرف اللغة للهولندية. |
+| السويدية | 5 | قيمة معرف اللغة للسويدية. |
+| الإسبانية | 6 | قيمة معرف اللغة للإسبانية. |
+| الدنماركية | 7 | قيمة معرف اللغة للدنماركية. |
+| البرتغالية | 8 | قيمة معرف اللغة للبرتغالية. |
+| النرويجية | 9 | قيمة معرف اللغة للنرويجية. |
+| العبرية | 10 | قيمة معرف اللغة للعبرية. |
+| Japanese | 11 | قيمة معرف اللغة لليابانية. |
+| Arabic | 12 | قيمة معرف اللغة للعربية. |
+| الفنلندية | 13 | قيمة معرف اللغة للفنلندية. |
+| اليونانية | 14 | قيمة معرف اللغة لليونانية. |
+| الأيسلندية. | 15 | قيمة معرف اللغة للأيسلندية. |
+| Maltese | 16 | قيمة LanguageId للغة المالطية. |
+| التركية | 17 | قيمة LanguageId للغة التركية. |
+| الكرواتية | 18 | قيمة LanguageId للغة الكرواتية. |
+| الصينية_التقليدية | 19 | قيمة LanguageId للغة الصينية (التقليدية). |
+| الأردية | 20 | قيمة LanguageId للغة الأردية. |
+| الهندية. | 21 | قيمة LanguageId للغة الهندية. |
+| التايلاندية | 22 | قيمة LanguageId للغة التايلاندية. |
+| Korean | 23 | قيمة LanguageId للغة الكورية. |
+| Lithuanian | 24 | قيمة LanguageId للغة الليتوانية. |
+| Polish | 25 | قيمة LanguageId للغة البولندية. |
+| المجرية. | 26 | قيمة LanguageId للغة الهنغارية. |
+| الإستونية | 27 | قيمة LanguageId للغة الإستونية. |
+| Latvian | 28 | قيمة LanguageId للغة اللاتفية. |
+| سامي | 29 | قيمة LanguageId للغة السامي. |
+| الفاروية | 30 | قيمة LanguageId للغة الفاروية. |
+| الفارسية_الفارسية | 31 | قيمة LanguageId للغة الفارسية/الفارسية. |
+| الروسية | 32 | قيمة LanguageId للغة الروسية. |
+| الصينية_المبسطة | 33 | قيمة LanguageId للغة الصينية (المبسطة). |
+| الفلامندية | 34 | قيمة LanguageId للغة الفلامندية. |
+| الأيرلندية_الغيلية | 35 | الأيرلندية الغيلية LanguageId قيمة. |
+| Albanian | 36 | الألبانية LanguageId قيمة. |
+| الرومانية | 37 | الرومانية LanguageId قيمة. |
+| التشيكية | 38 | التشيكية LanguageId قيمة. |
+| السلوفاكية | 39 | السلوفاكية LanguageId قيمة. |
+| السلوفينية | 40 | السلوفينية LanguageId قيمة. |
+| يديش | 41 | يديش LanguageId قيمة. |
+| الصربية | 42 | الصربية LanguageId قيمة. |
+| Macedonian | 43 | المقدونية LanguageId قيمة. |
+| البلغارية | 44 | البلغارية LanguageId قيمة. |
+| الأوكرانية | 45 | الأوكرانية LanguageId قيمة. |
+| البيلاروسية | 46 | البيلاروسية LanguageId قيمة. |
+| الأوزبكية | 47 | الأوزبكية LanguageId قيمة. |
+| Kazakh | 48 | الكازاخستانية LanguageId قيمة. |
+| Azerbaijani_Cyrillic | 49 | الأذربيجانية (الخط السيريلكي) LanguageId قيمة. |
+| Azerbaijani_Arabic | 50 | الأذربيجانية (الخط العربي) LanguageId قيمة. |
+| الأرمنية | 51 | الأرمنية LanguageId قيمة. |
+| الجورجية | 52 | الجورجية LanguageId قيمة. |
+| المولدوفية | 53 | قيمة LanguageId للمولدوفية. |
+| القيرغيزية | 54 | قيمة LanguageId للقيرغيزية. |
+| الطاجيكية | 55 | قيمة LanguageId للطاجيكية. |
+| التركمانية | 56 | قيمة LanguageId للتركمانية. |
+| منغولي | 57 | قيمة LanguageId للمنغولية (الخط المنغولي). |
+| Mongolian_Cyrillic | 58 | قيمة LanguageId للمنغولية (الخط السيريليني). |
+| Pashto | 59 | قيمة LanguageId للبشتونية. |
+| الكردية | 60 | قيمة LanguageId للكردية. |
+| الكشميرية | 61 | قيمة LanguageId للكشميرية. |
+| سندية | 62 | قيمة LanguageId للسندية. |
+| التبتية | 63 | قيمة LanguageId للتبتية. |
+| Nepali | 64 | قيمة LanguageId للنيبالية. |
+| Sanskrit | 65 | قيمة LanguageId للسنسكريتية. |
+| Marathi | 66 | قيمة LanguageId للماراثية. |
+| Bengali | 67 | قيمة LanguageId للبنغالية. |
+| الأسامية | 68 | قيمة LanguageId للأسامية. |
+| الغوجاراتية. | 69 | قيمة LanguageId للغوجاراتية. |
+| البنجابية | 70 | قيمة LanguageId للبنجابية. |
+| Oriya | 71 | قيمة LanguageId للأوريا. |
+| Malayalam | 72 | قيمة LanguageId للمالايالامية. |
+| Kannada | 73 | قيمة LanguageId للكانادا. |
+| التاميل | 74 | قيمة LanguageId للتاميلية. |
+| التيلوغو | 75 | قيمة LanguageId لـTelugu. |
+| Sinhalese | 76 | قيمة LanguageId لـSinhalese. |
+| Burmese | 77 | قيمة LanguageId لـBurmese. |
+| Khmer | 78 | قيمة LanguageId لـKhmer. |
+| Lao | 79 | قيمة LanguageId لـLao. |
+| الفيتنامية | 80 | قيمة LanguageId لـVietnamese. |
+| الإندونيسية. | 81 | قيمة LanguageId لـIndonesian. |
+| Tagalog | 82 | قيمة LanguageId لـTagalog. |
+| Malay_Roman | 83 | قيمة LanguageId لـMalay (Roman script). |
+| Malay_Arabic | 84 | قيمة LanguageId لـMalay (Arabic script). |
+| Amharic | 85 | قيمة LanguageId لـAmharic. |
+| Tigrinya | 86 | قيمة LanguageId لـTigrinya. |
+| Galla | 87 | قيمة LanguageId لـGalla. |
+| Somali | 88 | قيمة LanguageId لـSomali. |
+| Swahili | 89 | قيمة LanguageId لـSwahili. |
+| Kinyarwanda_Ruanda | 90 | قيمة LanguageId لـKinyarwanda/Ruanda. |
+| Rundi | 91 | قيمة LanguageId للغة روندي. |
+| Nyanja_Chewa | 92 | قيمة LanguageId للغة نيانجا/تشوا. |
+| المالاجاشية | 93 | قيمة LanguageId للغة المالاجاشية. |
+| الإسبرانتو | 94 | قيمة LanguageId للغة الإسبرانتو. |
+| الويلزية | 128 | قيمة LanguageId للغة الويلزية. |
+| الباسكية | 129 | قيمة LanguageId للغة الباسكية. |
+| الكتالونية | 130 | قيمة LanguageId للغة الكاتالانية. |
+| لاتينية | 131 | قيمة LanguageId للغة اللاتينية. |
 | الكويتشو | 132 | قيمة LanguageId للغة الكويتشو. |
 | الغواراني | 133 | قيمة LanguageId للغة الغواراني. |
 | الأيمارا | 134 | قيمة LanguageId للغة الأيمارا. |
-| التتارية | 135 | قيمة LanguageId للغة التتار. |
+| التتارية | 135 | قيمة LanguageId للغة التتارية. |
 | الأويغورية | 136 | قيمة LanguageId للغة الأويغورية. |
 | الدزونغخا | 137 | قيمة LanguageId للغة الدزونغخا. |
-| الجافانية | 138 | قيمة LanguageId للغة الجافانية (النص الروماني). |
+| الجاوية | 138 | قيمة LanguageId للغة الجاوية (النص الروماني). |
 | السوندانية | 139 | قيمة LanguageId للغة السوندانية (النص الروماني). |
-| الجاليكية | 140 | قيمة LanguageId للجاليكية. |
-| الأفريكانية | 141 | قيمة LanguageId للأفريكانية. |
-| Breton | 142 | قيمة LanguageId للبريتونية. |
-| إنوكتيتوت | 143 | قيمة LanguageId للإنكتيتوت. |
-| Scottish_Gaelic | 144 | قيمة LanguageId للغيلية الاسكتلندية. |
-| Manx_Gaelic | 145 | قيمة LanguageId للغة المانكس الغيلية. |
-| Irish_Gaelic_WDA | 146 | قيمة LanguageId للغة الأيرلندية الغيلية (مع نقطة فوق). |
-| التونغية | 147 | قيمة LanguageId للغة التونغية. |
-| Greek_Polytonic | 148 | قيمة LanguageId للغة اليونانية (متعدد النغمات). |
-| الجرينلاندية | 149 | قيمة LanguageId للغة الغرينلاندية. |
-| Azerbaijani_Roman | 150 | قيمة LanguageId للأذربيجانية (النص الروماني). |
+| الجاليكية | 140 | قيمة LanguageId للغاليكية. |
+| Afrikaans | 141 | قيمة LanguageId للأفريكانية. |
+| البريتونية | 142 | قيمة LanguageId للبريتونية. |
+| الإينوكتيت. | 143 | قيمة LanguageId للإنكتيتوت. |
+| الاسكتلندية_الغيلية | 144 | قيمة LanguageId للغيلية الاسكتلندية. |
+| المانكسية_الغيلية | 145 | قيمة LanguageId للغيلية المانكسية. |
+| الغيلية_الأيرلندية_WDA | 146 | قيمة LanguageId للغيلية الأيرلندية (مع نقطة فوق). |
+| التونغية | 147 | قيمة LanguageId للتونغية. |
+| اليونانية_متعددة_النغمات | 148 | قيمة LanguageId لليونانية (متعددة النغمات). |
+| الجرينلاندية. | 149 | قيمة LanguageId للغرينلاندية. |
+| الأذربيجانية_الرومانية | 150 | قيمة LanguageId للأذربيجانية (نص رومان). |
 
 ## انظر أيضًا
 

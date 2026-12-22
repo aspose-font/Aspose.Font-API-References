@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_Available طريقة"
+title: "طريقة System::Net::Sockets::Socket::get_Available"
 linktitle: "get_Available"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_Available طريقة. يحصل على عدد البايتات المستلمة من الشبكة والمتاحة للقراءة في C++."
+description: "طريقة System::Net::Sockets::Socket::get_Available. تحصل على عدد البايتات المستلمة من الشبكة والمتاحة للقراءة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net.sockets/socket/get_available/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_CanRead في System::Net::Sockets::NetworkStream"
+title: "طريقة System::Net::Sockets::NetworkStream::get_CanRead"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_CanRead في System::Net::Sockets::NetworkStream. معلومات RTTI في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::get_CanRead. معلومات RTTI في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.sockets/networkstream/get_canread/
@@ -19,11 +19,11 @@ bool System::Net::Sockets::NetworkStream::get_CanRead() const override
 
 ### ReturnValue
 
-صحيح إذا كان الدفق قابلًا للقراءة؛ وإلا - خطأ
+صحيح إذا كان التدفق قابلًا للقراءة؛ وإلا - خطأ
 ## ملاحظات
 
 
-يحدد ما إذا كان الدفق قابلًا للقراءة.
+يحدد ما إذا كان التدفق قابلًا للقراءة.
 
 ## انظر أيضًا
 

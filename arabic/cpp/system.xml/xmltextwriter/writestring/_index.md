@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextWriter::WriteString"
 linktitle: "WriteString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteString. تكتب محتوى النص المعطى في C++."
+description: "طريقة System::Xml::XmlTextWriter::WriteString. يكتب محتوى النص المعطى في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.xml/xmltextwriter/writestring/

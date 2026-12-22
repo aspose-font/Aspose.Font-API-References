@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::StringInfo::StringInfo منشئ"
+title: "منشئ System::Globalization::StringInfo::StringInfo"
 linktitle: "StringInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::StringInfo::StringInfo منشئ. معلومات RTTI في C++."
+description: "منشئ System::Globalization::StringInfo::StringInfo. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/stringinfo/stringinfo/
@@ -19,7 +19,7 @@ System::Globalization::StringInfo::StringInfo()
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [StringInfo](../)
@@ -28,7 +28,7 @@ System::Globalization::StringInfo::StringInfo()
 ## StringInfo::StringInfo(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::StringInfo::StringInfo(const String &value)
@@ -37,7 +37,7 @@ System::Globalization::StringInfo::StringInfo(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const String\& | سلسلة لتهيئة هذا [StringInfo](../) كائن, |
+| value | const String\& | سلسلة لتجهيز هذا الكائن [StringInfo](../)، |
 
 ## انظر أيضًا
 
@@ -56,7 +56,6 @@ System::Globalization::StringInfo::StringInfo(const StringInfo &)=delete
 
 ## انظر أيضًا
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

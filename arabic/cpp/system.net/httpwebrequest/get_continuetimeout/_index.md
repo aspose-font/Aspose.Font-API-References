@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/get_continuetimeout/
 ## HttpWebRequest::get_ContinueTimeout method
 
 
-يحصل على مهلة الانتظار حتى يتم استلام رمز الحالة 100-Continue.
+يحصل على مهلة للانتظار حتى يتم استلام رمز الحالة 100-Continue.
 
 ```cpp
 int32_t System::Net::HttpWebRequest::get_ContinueTimeout()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::set_Credentials"
+title: "System::Net::Http::HttpClientHandler::set_Credentials طريقة"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::set_Credentials. يحدد معلومات المصادقة في C++."
+description: "System::Net::Http::HttpClientHandler::set_Credentials طريقة. يضبط معلومات المصادقة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http/httpclienthandler/set_credentials/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_Credentials(System::SharedPtr<ICr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ICredentials\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<ICredentials\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

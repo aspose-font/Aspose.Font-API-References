@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey طريقة"
 linktitle: "set_PrivateKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey. تقوم بتعيين أو مسح المفتاح الخاص المرتبط بالشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey طريقة. يضبط أو يمسح المفتاح الخاص المرتبط بالشهادة في C++."
 type: docs
-weight: 2800
+weight: 2200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Pri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<AsymmetricAlgorithm\>\& | كائن المفتاح الخاص (أو nullptr لإلغاء التعيين). |
+| القيمة | const SharedPtr\<AsymmetricAlgorithm\>\& | كائن المفتاح الخاص (أو nullptr لإلغاء التعيين). |
 
 ## انظر أيضًا
 

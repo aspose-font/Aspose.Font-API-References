@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttributeCollection::InsertBefore"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttributeCollection::InsertBefore. تُدرج الخاصية المحددة مباشرةً قبل الخاصية المرجعية المحددة في C++."
+description: "طريقة System::Xml::XmlAttributeCollection::InsertBefore. تُدرج السمة المحددة مباشرةً قبل السمة المرجعية المحددة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlattributecollection/insertbefore/
@@ -19,12 +19,12 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertBefore(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newNode | const SharedPtr\<XmlAttribute\>\& | الخاصية المراد إدراجها. |
-| refNode | const SharedPtr\<XmlAttribute\>\& | الخاصية المرجعية. **newNode** توضع قبل **refNode**. |
+| newNode | const SharedPtr\<XmlAttribute\>\& | السمة المراد إدراجها. |
+| refNode | const SharedPtr\<XmlAttribute\>\& | السمة المرجعية. **newNode** تُوضع قبل **refNode**. |
 
 ### ReturnValue
 
-الـ[XmlAttribute](../../xmlattribute/) لإدراجها في المجموعة.
+الـ[XmlAttribute](../../xmlattribute/) لإدراجه في المجموعة.
 
 ## انظر أيضًا
 

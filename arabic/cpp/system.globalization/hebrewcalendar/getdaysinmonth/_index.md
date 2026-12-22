@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/hebrewcalendar/getdaysinmonth/
 ## HebrewCalendar::GetDaysInMonth method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -25,7 +25,7 @@ int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, i
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة للحقبة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة من الفترة المحددة.
 
 ## انظر أيضًا
 

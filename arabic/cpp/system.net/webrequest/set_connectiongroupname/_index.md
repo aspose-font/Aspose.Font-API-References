@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_ConnectionGroupName(System::String val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::String | اسم مجموعة الاتصال لتحديده. |
+| القيمة | System::String | اسم مجموعة الاتصال لتحديده. |
 
 ## انظر أيضًا
 

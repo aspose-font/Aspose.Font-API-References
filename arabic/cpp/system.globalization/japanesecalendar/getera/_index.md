@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::JapaneseCalendar::GetEra"
+title: "System::Globalization::JapaneseCalendar::GetEra طريقة"
 linktitle: "GetEra"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseCalendar::GetEra. يحصل على العصر للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::JapaneseCalendar::GetEra. تحصل على العصر للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.globalization/japanesecalendar/getera/

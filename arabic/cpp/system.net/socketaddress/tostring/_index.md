@@ -1,5 +1,5 @@
 ---
-title: "System::Net::SocketAddress::ToString طريقة"
+title: "طريقة System::Net::SocketAddress::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::SocketAddress::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/socketaddress/tostring/
 ## SocketAddress::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::SocketAddress::ToString() const override

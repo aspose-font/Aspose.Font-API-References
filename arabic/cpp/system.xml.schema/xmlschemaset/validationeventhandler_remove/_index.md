@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_remove"
+title: "System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_remove طريقة"
 linktitle: "ValidationEventHandler_remove"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_remove. تُزيل معالج حدث لتلقي معلومات حول أخطاء التحقق من مخططات تعريف لغة XML Schema (XSD) في C++."
+description: "System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_remove طريقة. يزيل معالج حدث لتلقي معلومات حول أخطاء التحقق من صحة مخطط XML Schema التعريفي (XSD) في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml.schema/xmlschemaset/validationeventhandler_remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/validationeventhandler_remove/
 ## XmlSchemaSet::ValidationEventHandler_remove method
 
 
-تُزيل معالج حدث لتلقي معلومات حول أخطاء التحقق من مخططات تعريف لغة XML [Schema](../../) (XSD).
+يزيل معالج حدث لتلقي معلومات حول أخطاء التحقق من صحة مخطط XML [Schema](../../) التعريفي (XSD).
 
 ```cpp
 template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_remove(Args... value)
@@ -19,7 +19,7 @@ template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandle
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | Args... | طريقة مرتبطة أو ثابتة أو مثيل من [ValidationEventHandler](../../validationeventhandler/). |
+| value | Args... | طريقة مرتبطة أو ثابتة أو كائن من نوع [ValidationEventHandler](../../validationeventhandler/). |
 
 ## انظر أيضًا
 

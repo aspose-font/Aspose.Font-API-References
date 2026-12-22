@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature طريقة"
+title: "طريقة System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature طريقة. يتحقق من توقيع تجزئة البيانات في C++."
+description: "طريقة System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature. تتحقق من توقيع تجزئة البيانات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/verifysignature/

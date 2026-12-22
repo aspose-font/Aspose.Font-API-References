@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange::operator!= طريقة"
+title: "طريقة System::Drawing::CharacterRange::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::CharacterRange::operator!= طريقة. يحدد ما إذا كان الكائنان الحالي والمحدد يمثلان نطاقات متميزة في C++."
+description: "طريقة System::Drawing::CharacterRange::operator!=. تحدد ما إذا كان الكائنان الحالي والمحدد يمثلان نطاقات متميزة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing/characterrange/operator!=/
@@ -27,7 +27,6 @@ bool System::Drawing::CharacterRange::operator!=(const CharacterRange &cr) const
 
 ## انظر أيضًا
 
-* Class [CharacterRange](../)
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

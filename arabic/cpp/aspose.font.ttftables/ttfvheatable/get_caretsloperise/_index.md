@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise"
+title: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise طريقة"
 linktitle: "get_CaretSlopeRise"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise. يحصل على CaretSlopeRise في C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise طريقة. يحصل على CaretSlopeRise في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_caretsloperise/

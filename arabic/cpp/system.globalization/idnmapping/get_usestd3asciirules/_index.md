@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::IdnMapping::get_UseStd3AsciiRules"
 linktitle: "get_UseStd3AsciiRules"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::IdnMapping::get_UseStd3AsciiRules. يحصل على العلم الذي يشير إلى ما إذا كانت قواعد التسمية القياسية مستخدمة في العمليات في C++."
+description: "طريقة System::Globalization::IdnMapping::get_UseStd3AsciiRules. تحصل على العلامة التي تشير إلى ما إذا كانت قواعد التسمية القياسية تُستَخدم في العمليات في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/idnmapping/get_usestd3asciirules/

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::get_Method طريقة"
 linktitle: "get_Method"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebResponse::get_Method طريقة. تُرجع طريقة HTTP في C++."
+description: "System::Net::HttpWebResponse::get_Method طريقة. يعيد طريقة HTTP في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/httpwebresponse/get_method/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebresponse/get_method/
 ## HttpWebResponse::get_Method method
 
 
-يعيد طريقة HTTP.
+إرجاع طريقة HTTP.
 
 ```cpp
 virtual String System::Net::HttpWebResponse::get_Method()

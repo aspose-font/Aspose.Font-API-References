@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::FromCanceled method"
+title: "طريقة System::Threading::Tasks::FromCanceled"
 linktitle: "FromCanceled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::FromCanceled method. ينشئ مهمة تم إكمالها بسبب الإلغاء باستخدام الرمز المحدد في C++."
+description: "طريقة System::Threading::Tasks::FromCanceled. تُنشئ مهمة تم إكمالها بسبب الإلغاء باستخدام الرمز المحدد في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.threading.tasks/fromcanceled/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/fromcanceled/
 ## System::Threading::Tasks::FromCanceled method
 
 
-ينشئ مهمة تم إكمالها بسبب الإلغاء باستخدام الرمز المحدد.
+تُنشئ مهمة تم إكمالها بسبب الإلغاء باستخدام الرمز المحدد.
 
 ```cpp
 TaskPtr System::Threading::Tasks::FromCanceled(const CancellationToken &cancellationToken)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrinterResolution::set_Y"
+title: "System::Drawing::Printing::PrinterResolution::set_Y طريقة"
 linktitle: "set_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrinterResolution::set_Y. تُعيّن الدقة العمودية في C++."
+description: "System::Drawing::Printing::PrinterResolution::set_Y طريقة. تُعيّن الدقة العمودية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.printing/printerresolution/set_y/
@@ -19,7 +19,7 @@ void System::Drawing::Printing::PrinterResolution::set_Y(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

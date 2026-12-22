@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::IfMatch حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::IfMatch"
 linktitle: "IfMatch"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::IfMatch حقل. اسم الترويسة ''If-Match'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::IfMatch. اسم الرأس ''If-Match'' في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net/httpknownheadernames/ifmatch/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/ifmatch/
 ## IfMatch field
 
 
-اسم الرأس 'If-Match'.
+اسم رأس 'If-Match'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfMatch

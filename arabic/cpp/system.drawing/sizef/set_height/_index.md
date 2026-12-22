@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SizeF::set_Height"
+title: "System::Drawing::SizeF::set_Height طريقة"
 linktitle: "set_Height"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SizeF::set_Height. تُعيّن قيمة الارتفاع التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::SizeF::set_Height طريقة. يحدد قيمة الارتفاع الممثلة بواسطة الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/sizef/set_height/
@@ -19,7 +19,7 @@ void System::Drawing::SizeF::set_Height(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

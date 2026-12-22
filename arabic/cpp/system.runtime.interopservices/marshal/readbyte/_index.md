@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::ReadByte"
+title: "System::Runtime::InteropServices::Marshal::ReadByte طريقة"
 linktitle: "ReadByte"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Runtime::InteropServices::Marshal::ReadByte. يقرأ byte من الذاكرة في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.runtime.interopservices/marshal/readbyte/
 ---
 ## Marshal::ReadByte method
@@ -19,8 +19,8 @@ static uint8_t System::Runtime::InteropServices::Marshal::ReadByte(IntPtr ptr, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | IntPtr | مخزن الذاكرة. |
-| إزاحة | int | الإزاحة إلى مخزن الذاكرة. |
+| ptr | IntPtr | [الذاكرة](../../../system/memory/) مخزن. |
+| الإزاحة | int | الإزاحة إلى مخزن الذاكرة. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_ResponseUri طريقة"
+title: "طريقة System::Net::FileWebResponse::get_ResponseUri"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::get_ResponseUri طريقة. يرجع URI الخاص بالمورد في C++."
+description: "طريقة System::Net::FileWebResponse::get_ResponseUri. تُرجع URI الخاص بالمورد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/filewebresponse/get_responseuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/filewebresponse/get_responseuri/
 ## FileWebResponse::get_ResponseUri method
 
 
-يعيد URI المورد.
+إرجاع URI للمورد.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::FileWebResponse::get_ResponseUri() override
@@ -19,7 +19,7 @@ System::SharedPtr<Uri> System::Net::FileWebResponse::get_ResponseUri() override
 
 ### ReturnValue
 
-URI الخاص بالمورد.
+معرف URI للمورد.
 
 ## انظر أيضًا
 

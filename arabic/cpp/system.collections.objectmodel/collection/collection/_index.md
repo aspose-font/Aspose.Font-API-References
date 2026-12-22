@@ -1,6 +1,6 @@
 ---
 title: "منشئ System::Collections::ObjectModel::Collection::Collection"
-linktitle: "مجموعة"
+linktitle: "Collection"
 second_title: "Aspose.Font لـ C++"
 description: "منشئ System::Collections::ObjectModel::Collection::Collection. ينشئ مجموعة فارغة في C++."
 type: docs

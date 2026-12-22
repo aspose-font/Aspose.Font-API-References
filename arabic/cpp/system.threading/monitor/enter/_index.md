@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Monitor::Enter"
-linktitle: "Enter"
+linktitle: "إدخال"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Monitor::Enter. يحصل على قفل حصري على كائن محدد في C++."
+description: "طريقة System::Threading::Monitor::Enter. تحصل على قفل حصري على كائن محدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/monitor/enter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/monitor/enter/
 ## Monitor::Enter(const SharedPtr\<Object\>\&) method
 
 
-يحصل على قفل حصري على كائن محدد.
+يستحوذ على قفل حصري على كائن محدد.
 
 ```cpp
 static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
@@ -24,14 +24,13 @@ static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Enter(const System::SharedPtr\<Object\>\&, bool\&) method
 
 
-يحصل على قفل حصري على الكائن المحدد، ويضبط قيمة ذرية تشير إلى ما إذا تم أخذ القفل.
+يستحوذ على قفل حصري على الكائن المحدد، ويضبط قيمةً بشكل ذري تُظهر ما إذا تم أخذ القفل.
 
 ```cpp
 static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &obj, bool &lockTaken)
@@ -40,7 +39,6 @@ static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &o
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer. يهيئ كائن GlyphOutlineRenderer جديد في C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor. يهيئ كائن GlyphOutlineRenderer جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
 ## GlyphOutlineRenderer::GlyphOutlineRenderer constructor
 
 
-يهيئ كائنًا جديدًا من [GlyphOutlineRenderer](../).
+يهيئ كائن جديد [GlyphOutlineRenderer](../)
 
 ```cpp
-Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(System::SharedPtr<Rendering::IGlyphOutlinePainter> painter)
+Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(const System::SharedPtr<Rendering::IGlyphOutlinePainter> &painter)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسام | System::SharedPtr\<Rendering::IGlyphOutlinePainter\> | رسام الحرف. |
+| رسام | const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\& | رسام الحرف. |
 
 ## انظر أيضًا
 

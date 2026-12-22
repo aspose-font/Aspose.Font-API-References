@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/removeallattributes/
 ## XmlElement::RemoveAllAttributes method
 
 
-يزيل جميع الخصائص المحددة من العنصر. لا يتم إزالة الخصائص الافتراضية.
+يزيل جميع السمات المحددة من العنصر. لا تُزال السمات الافتراضية.
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAllAttributes()

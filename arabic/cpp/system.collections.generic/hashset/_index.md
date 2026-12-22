@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Collections::Generic::HashSet"
+title: "System::Collections::Generic::HashSet فئة"
 linktitle: "HashSet"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::HashSet. إعلان مسبق لفئة HashSet في C++."
+description: "System::Collections::Generic::HashSet فئة. إعلان مسبق لفئة HashSet في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system.collections.generic/hashset/
 ---
 ## HashSet class
@@ -22,7 +22,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 | --- | --- |
 | [HashSet](./hashset/)() | معلومات RTTI. |
 | [HashSet](./hashset/)(int) | ينشئ مجموعة فارغة بسعة محددة. |
-| [HashSet](./hashset/)(const SharedPtr\<IEqualityComparer\<T\>\>\&) | ينشئ مجموعة فارغة تستخدم مُقارن المساواة المحدد. |
+| [HashSet](./hashset/)(const SharedPtr\<IEqualityComparer\<T\>\>\&) | ينشئ مجموعة فارغة تستخدم المقارن المتساوي المحدد. |
 | [HashSet](./hashset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | ينشئ HashSet بناءً على قيم قابلة للتعداد. |
 ## Typedefs
 
@@ -34,7 +34,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 ## ملاحظات
 
 
-تنفيذ مجموعة يعتمد على التجزئة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تنفيذ مجموعة يعتمد على التجزئة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

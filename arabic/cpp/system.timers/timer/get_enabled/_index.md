@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Timers::Timer::get_Enabled"
+title: "System::Timers::Timer::get_Enabled طريقة"
 linktitle: "get_Enabled"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Timers::Timer::get_Enabled. يتحقق مما إذا كان المؤقت نشطًا في C++."
+description: "System::Timers::Timer::get_Enabled طريقة. يتحقق مما إذا كان المؤقت نشطًا في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.timers/timer/get_enabled/
@@ -19,7 +19,7 @@ bool System::Timers::Timer::get_Enabled() const
 
 ### ReturnValue
 
-صحيح إذا كان المؤقت قيد التنفيذ، خطأ إذا كان متوقفًا.
+true إذا كان المؤقت يعمل، false إذا تم إيقافه.
 
 ## انظر أيضًا
 

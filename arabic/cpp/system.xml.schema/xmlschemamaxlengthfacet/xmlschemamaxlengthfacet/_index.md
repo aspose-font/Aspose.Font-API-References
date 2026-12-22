@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor"
 linktitle: "XmlSchemaMaxLengthFacet"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor. يقوم بإنشاء نسخة جديدة من فئة XmlSchemaMaxLengthFacet في C++."
+description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor. ينشئ نسخة جديدة من فئة XmlSchemaMaxLengthFacet في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemamaxlengthfacet/xmlschemamaxlengthfacet/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemamaxlengthfacet/xmlschemamaxlengthfacet/
 ## XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor
 
 
-يقوم بإنشاء نسخة جديدة من الفئة [XmlSchemaMaxLengthFacet](../).
+ينشئ نسخة جديدة من الفئة [XmlSchemaMaxLengthFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SizeF::get_Width"
+title: "System::Drawing::SizeF::get_Width طريقة"
 linktitle: "get_Width"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SizeF::get_Width. تُرجع قيمة العرض التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::SizeF::get_Width طريقة. يرجع قيمة العرض الممثلة بواسطة الكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/sizef/get_width/

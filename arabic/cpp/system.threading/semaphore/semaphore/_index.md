@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Semaphore constructor"
+title: "System::Threading::Semaphore::Semaphore منشئ"
 linktitle: "Semaphore"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Semaphore::Semaphore constructor. معلومات RTTI في C++."
+description: "System::Threading::Semaphore::Semaphore منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.threading/semaphore/semaphore/
@@ -20,11 +20,11 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | initialCount | int | العدد الأولي للمدخلات النشطة. |
-| maximumCount | int | العدد الأقصى للمدخلات المسموح بها. |
+| maximumCount | int | الحد الأقصى لعدد المدخلات المسموح بها. |
 ## ملاحظات
 
 
-ينشئ Semaphore غير مسمى.
+ينشئ semaphore غير مسمى.
 ## انظر أيضًا
 
 * Class [Semaphore](../)
@@ -33,7 +33,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount)
 ## Semaphore::Semaphore(int, int, const String\&) constructor
 
 
-ينشئ Semaphore مسمى.
+ينشئ semaphore مسمى.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name)
@@ -43,7 +43,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | initialCount | int | العدد الأولي للمدخلات النشطة. |
-| maximumCount | int | العدد الأقصى للمدخلات المسموح بها. |
+| maximumCount | int | الحد الأقصى لعدد المدخلات المسموح بها. |
 | name | const String\& | [Semaphore](../) الاسم. |
 
 ## انظر أيضًا
@@ -55,7 +55,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 ## Semaphore::Semaphore(int, int, const String\&, bool\&) constructor
 
 
-ينشئ Semaphore مسمى.
+ينشئ semaphore مسمى.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name, bool &createdNew)
@@ -65,9 +65,9 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | initialCount | int | العدد الأولي للمدخلات النشطة. |
-| maximumCount | int | العدد الأقصى للمدخلات المسموح بها. |
+| maximumCount | int | الحد الأقصى لعدد المدخلات المسموح بها. |
 | name | const String\& | [Semaphore](../) الاسم. |
-| createdNew | bool\& | إشارة إلى المتغير الذي يُضبط على true إذا تم إنشاء semaphore وإلى false إذا تم إعادة استخدام واحد موجود بنفس الاسم. |
+| createdNew | bool\& | إشارة إلى المتغير الذي يتم تعيينه إلى true إذا تم إنشاء semaphore وإلى false إذا تم إعادة استخدام واحد موجود بنفس الاسم. |
 
 ## انظر أيضًا
 

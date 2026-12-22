@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::IsDerivedFrom"
+title: "System::Xml::Schema::XmlSchemaType::IsDerivedFrom طريقة"
 linktitle: "IsDerivedFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::IsDerivedFrom. تُرجع قيمة تُشير إلى ما إذا كان نوع المخطط المشتق المحدد مُشتقًا من نوع المخطط الأساسي المحدد في C++."
+description: "System::Xml::Schema::XmlSchemaType::IsDerivedFrom طريقة. تُرجع قيمة تشير إلى ما إذا كان نوع المخطط المشتق المحدد مشتقًا من نوع المخطط الأساسي المحدد في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml.schema/xmlschematype/isderivedfrom/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/isderivedfrom/
 ## XmlSchemaType::IsDerivedFrom method
 
 
-يرجع قيمة تشير إلى ما إذا كان نوع المخطط المشتق المحدد مشتقًا من نوع المخطط الأساسي المحدد.
+يعيد قيمة تشير إلى ما إذا كان نوع المخطط المشتق المحدد مشتقًا من نوع المخطط الأساسي المحدد.
 
 ```cpp
 static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchemaType> derivedType, const SharedPtr<XmlSchemaType> &baseType, XmlSchemaDerivationMethod except)
@@ -19,8 +19,8 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| derivedType | SharedPtr\<XmlSchemaType\> | نوع [XmlSchemaType](../) المشتق للاختبار. |
-| baseType | const SharedPtr\<XmlSchemaType\>\& | نوع [XmlSchemaType](../) الأساسي لاختبار النوع المشتق [XmlSchemaType](../) ضده. |
+| derivedType | SharedPtr\<XmlSchemaType\> | الـ [XmlSchemaType](../) المشتق للاختبار. |
+| baseType | const SharedPtr\<XmlSchemaType\>\& | الـ [XmlSchemaType](../) الأساسي لاختبار الـ [XmlSchemaType](../) المشتق ضده. |
 | except | XmlSchemaDerivationMethod | إحدى قيم [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) التي تمثل طريقة اشتقاق نوع لاستبعادها من الاختبار. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

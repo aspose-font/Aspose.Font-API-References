@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::Socket::IOControl"
 linktitle: "IOControl"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::IOControl. تُعيّن أوضاع تشغيل منخفضة المستوى للمقبس في C++."
+description: "طريقة System::Net::Sockets::Socket::IOControl. يحدد أوضاع تشغيل منخفضة المستوى للمقبس في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.net.sockets/socket/iocontrol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/iocontrol/
 ## Socket::IOControl(int32_t, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-يضبط أوضاع التشغيل منخفضة المستوى لـ socket.
+يضبط أوضاع التشغيل منخفضة المستوى للمقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::IOControl(int32_t ioControlCode, System::ArrayPtr<uint8_t> optionInValue, System::ArrayPtr<uint8_t> optionOutValue)
@@ -19,13 +19,13 @@ int32_t System::Net::Sockets::Socket::IOControl(int32_t ioControlCode, System::A
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ioControlCode | int32_t | رمز التحكم للعملية التي سيتم تنفيذها. |
-| optionInValue | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على بيانات الإدخال. |
-| optionOutValue | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على بيانات الإخراج. |
+| ioControlCode | int32_t | رمز التحكم للعملية التي يجب تنفيذها. |
+| optionInValue | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على البيانات المدخلة. |
+| optionOutValue | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على البيانات الخارجة. |
 
 ### ReturnValue
 
-عدد البايتات في المعامل **optionOutValue**.
+عدد البايتات في معامل **optionOutValue**.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ int32_t System::Net::Sockets::Socket::IOControl(int32_t ioControlCode, System::A
 ## Socket::IOControl(IOControlCode, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-يضبط أوضاع التشغيل منخفضة المستوى لـ socket.
+يضبط أوضاع التشغيل منخفضة المستوى للمقبس.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::IOControl(IOControlCode ioControlCode, System::ArrayPtr<uint8_t> optionInValue, System::ArrayPtr<uint8_t> optionOutValue)
@@ -45,13 +45,13 @@ int32_t System::Net::Sockets::Socket::IOControl(IOControlCode ioControlCode, Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ioControlCode | IOControlCode | رمز التحكم للعملية التي سيتم تنفيذها. |
-| optionInValue | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على بيانات الإدخال. |
-| optionOutValue | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي تحتوي على بيانات الإخراج. |
+| ioControlCode | IOControlCode | رمز التحكم للعملية التي يجب تنفيذها. |
+| optionInValue | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على البيانات المدخلة. |
+| optionOutValue | System::ArrayPtr\<uint8_t\> | المصفوفة البايتية التي تحتوي على البيانات الخارجة. |
 
 ### ReturnValue
 
-عدد البايتات في المعامل **optionOutValue**.
+عدد البايتات في معامل **optionOutValue**.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::GetBounds"
+title: "System::Drawing::Image::GetBounds طريقة"
 linktitle: "GetBounds"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::GetBounds. تُرجع حدود الصورة بوحدات القياس المحددة في C++."
+description: "System::Drawing::Image::GetBounds طريقة. تُرجع حدود الصورة بوحدات القياس المحددة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/image/getbounds/
@@ -23,7 +23,7 @@ RectangleF System::Drawing::Image::GetBounds(GraphicsUnit &page_unit)
 
 ### ReturnValue
 
-مثال من الفئة [RectangleF](../../rectanglef/) التي تمثل حدود الصورة بوحدات القياس المحددة
+مثال على فئة [RectangleF](../../rectanglef/) التي تمثل حدود الصورة بوحدات القياس المحددة
 
 ## انظر أيضًا
 

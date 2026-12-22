@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable"
 linktitle: "ClearBrushRemapTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable. غير مُنفَّذة في C++."
+description: "System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable طريقة. غير مُنفَّذة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/imageattributes/clearbrushremaptable/

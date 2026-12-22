@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA512::HMACSHA512 constructor"
+title: "System::Security::Cryptography::HMACSHA512::HMACSHA512 منشئ"
 linktitle: "HMACSHA512"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::HMACSHA512::HMACSHA512 constructor. منشئ في C++."
+description: "System::Security::Cryptography::HMACSHA512::HMACSHA512 منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/hmacsha512/hmacsha512/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/hmacsha512/hmacsha512/
 ## HMACSHA512::HMACSHA512() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::HMACSHA512::HMACSHA512()
@@ -24,7 +24,7 @@ System::Security::Cryptography::HMACSHA512::HMACSHA512()
 ## HMACSHA512::HMACSHA512(const System::ArrayPtr\<uint8_t\>\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::HMACSHA512::HMACSHA512(const System::ArrayPtr<uint8_t> &key)
@@ -33,7 +33,7 @@ System::Security::Cryptography::HMACSHA512::HMACSHA512(const System::ArrayPtr<ui
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const System::ArrayPtr\<uint8_t\>\& | مفتاح الهاشر. |
+| key | const System::ArrayPtr\<uint8_t\>\& | مفتاح الهاشر. |
 
 ## انظر أيضًا
 

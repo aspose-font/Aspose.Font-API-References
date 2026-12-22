@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader::get_DpiX method"
+title: "طريقة System::Drawing::Imaging::MetafileHeader::get_DpiX"
 linktitle: "get_DpiX"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::MetafileHeader::get_DpiX method. غير مُنفَّذ في C++."
+description: "طريقة System::Drawing::Imaging::MetafileHeader::get_DpiX. غير مُنفَّذة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/metafileheader/get_dpix/

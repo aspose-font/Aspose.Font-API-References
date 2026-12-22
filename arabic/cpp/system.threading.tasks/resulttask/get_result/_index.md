@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultTask::get_Result"
+title: "System::Threading::Tasks::ResultTask::get_Result method"
 linktitle: "get_Result"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultTask::get_Result. تُجلب نتيجة العملية غير المتزامنة في C++."
+description: "System::Threading::Tasks::ResultTask::get_Result method. يحصل على نتيجة العملية غير المتزامنة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading.tasks/resulttask/get_result/
@@ -19,7 +19,7 @@ T System::Threading::Tasks::ResultTask<T>::get_Result()
 
 ### ReturnValue
 
-T قيمة النتيجة التي تُنتجها المهمة
+T قيمة النتيجة التي تنتجها المهمة
 ## ملاحظات
 
 

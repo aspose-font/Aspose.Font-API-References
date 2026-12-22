@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Attributes طريقة"
+title: "طريقة System::Xml::XmlNode::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_Attributes طريقة. يعيد XmlAttributeCollection يحتوي على سمات هذه العقدة في C++."
+description: "طريقة System::Xml::XmlNode::get_Attributes. تُرجع XmlAttributeCollection تحتوي على سمات هذه العقدة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlnode/get_attributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/get_attributes/
 ## XmlNode::get_Attributes method
 
 
-يعيد [XmlAttributeCollection](../../xmlattributecollection/) يحتوي على سمات هذه العقدة.
+تُرجع [XmlAttributeCollection](../../xmlattributecollection/) التي تحتوي على سمات هذه العقدة.
 
 ```cpp
 virtual SharedPtr<XmlAttributeCollection> System::Xml::XmlNode::get_Attributes() final
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlAttributeCollection> System::Xml::XmlNode::get_Attributes()
 
 ### ReturnValue
 
-‏[XmlAttributeCollection](../../xmlattributecollection/) يحتوي على سمات العقدة. إذا كانت العقدة من النوع [XmlNodeType::Element](../../xmlnodetype/)، تُعاد سمات العقدة. وإلا، تُعيد هذه الطريقة **nullptr**.
+‏[XmlAttributeCollection](../../xmlattributecollection/) التي تحتوي على سمات العقدة. إذا كانت العقدة من النوع [XmlNodeType::Element](../../xmlnodetype/)، تُرجع سمات العقدة. وإلا، تُرجع هذه الطريقة **nullptr**.
 
 ## انظر أيضًا
 

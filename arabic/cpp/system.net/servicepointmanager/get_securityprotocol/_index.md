@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_SecurityProtocol طريقة"
 linktitle: "get_SecurityProtocol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::get_SecurityProtocol طريقة. يحصل على نوع بروتوكول الأمان المستخدم من قبل كائنات الفئة ServicePoint التي تُدار بواسطة الكائن الحالي في C++."
+description: "System::Net::ServicePointManager::get_SecurityProtocol طريقة. يحصل على نوع بروتوكول الأمان المستخدم من قبل مثيلات الفئة ServicePoint التي يديرها الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/servicepointmanager/get_securityprotocol/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/get_securityprotocol/
 ## ServicePointManager::get_SecurityProtocol method
 
 
-يحصل على نوع بروتوكول الأمان المستخدم من قبل مثيلات ServicePoint-class التي تُدار بواسطة المثيل الحالي.
+يحصل على نوع بروتوكول الأمان المستخدم من قبل كائنات ServicePoint-class التي تُدار بواسطة النسخة الحالية.
 
 ```cpp
 static SecurityProtocolType System::Net::ServicePointManager::get_SecurityProtocol()
@@ -19,7 +19,7 @@ static SecurityProtocolType System::Net::ServicePointManager::get_SecurityProtoc
 
 ### ReturnValue
 
-نوع بروتوكول الأمان المستخدم من قبل كائنات الفئة ServicePoint التي تُدار بواسطة الكائن الحالي.
+نوع بروتوكول الأمان المستخدم من قبل مثيلات الفئة ServicePoint التي يديرها الكائن الحالي.
 
 ## انظر أيضًا
 

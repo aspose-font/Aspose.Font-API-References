@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Xml::Schema::XmlSchemaContentType"
+title: "التعداد System::Xml::Schema::XmlSchemaContentType"
 linktitle: "XmlSchemaContentType"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Xml::Schema::XmlSchemaContentType. تعداد لنموذج المحتوى للنوع المركب. يمثل هذا المحتوى في مجموعة معلومات ما بعد التحقق من صحة المخطط (infoset) في C++."
+description: "التعداد System::Xml::Schema::XmlSchemaContentType. تعداد لنموذج المحتوى للنوع المركب. هذا يمثل المحتوى في مجموعة معلومات ما بعد التحقق من صحة المخطط (infoset) في C++."
 type: docs
 weight: 7400
 url: /ar/cpp/system.xml.schema/xmlschemacontenttype/
@@ -22,7 +22,7 @@ enum class XmlSchemaContentType
 | --- | --- | --- |
 | TextOnly | 0 | محتوى نصي فقط. |
 | فارغ | 1 | محتوى فارغ. |
-| ElementOnly | 2 | محتوى عنصر فقط. |
+| ElementOnly | 2 | محتوى Element-only. |
 | Mixed | 3 | محتوى مختلط. |
 
 ## انظر أيضًا

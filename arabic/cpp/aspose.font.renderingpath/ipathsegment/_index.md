@@ -22,8 +22,8 @@ class IPathSegment : public System::ICloneable
 | --- | --- |
 | virtual [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) |  |
 | virtual [Copy](./copy/)() | ينشئ نسخة من كائن الجزء. |
-| virtual [Shift](./shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
-| virtual [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
+| virtual [Shift](./shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| virtual [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 ## انظر أيضًا
 
 * Class [ICloneable](../../system/icloneable/)

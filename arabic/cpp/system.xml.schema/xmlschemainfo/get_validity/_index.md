@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaInfo::get_Validity"
+title: "System::Xml::Schema::XmlSchemaInfo::get_Validity طريقة"
 linktitle: "get_Validity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaInfo::get_Validity. تُرجع قيمة XmlSchemaValidity لهذا العقدة XML التي تم التحقق منها في C++."
+description: "System::Xml::Schema::XmlSchemaInfo::get_Validity طريقة. تُرجع قيمة XmlSchemaValidity لعقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemainfo/get_validity/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/get_validity/
 ## XmlSchemaInfo::get_Validity method
 
 
-تُرجع قيمة [XmlSchemaValidity](../../xmlschemavalidity/) لهذه العقدة XML التي تم التحقق منها.
+تُرجع قيمة [XmlSchemaValidity](../../xmlschemavalidity/) لعقدة XML التي تم التحقق منها.
 
 ```cpp
 XmlSchemaValidity System::Xml::Schema::XmlSchemaInfo::get_Validity() override
@@ -19,7 +19,7 @@ XmlSchemaValidity System::Xml::Schema::XmlSchemaInfo::get_Validity() override
 
 ### ReturnValue
 
-قيمة [XmlSchemaValidity](../../xmlschemavalidity/)
+قيمة [XmlSchemaValidity](../../xmlschemavalidity/).
 
 ## انظر أيضًا
 

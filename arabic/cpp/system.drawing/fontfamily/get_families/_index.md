@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::FontFamily::get_Families طريقة"
+title: "طريقة System::Drawing::FontFamily::get_Families"
 linktitle: "get_Families"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::FontFamily::get_Families. تُرجع مصفوفة تحتوي على جميع كائنات FontFamily المرتبطة بسياق الرسومات الحالي في C++."
@@ -20,7 +20,6 @@ static ArrayPtr<SharedPtr<FontFamily>> System::Drawing::FontFamily::get_Families
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

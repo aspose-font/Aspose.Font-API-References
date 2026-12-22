@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredState enum"
+title: "تعداد Aspose::Font::MeteredState"
 linktitle: "MeteredState"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::MeteredState enum. يمثل حالات القياس الممكنة في C++."
+description: "تعداد Aspose::Font::MeteredState. يمثل الحالات الممكنة للعداد في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/aspose.font/meteredstate/
@@ -20,8 +20,8 @@ enum class MeteredState
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Evaluation | 0 | القياس هو تقييم. |
-| مدفوع | 1 | القياس هو عميل مدفوع. |
+| تقييم | 0 | العداد هو تقييم. |
+| مدفوع | 1 | العداد هو عميل مدفوع. |
 
 ## انظر أيضًا
 

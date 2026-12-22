@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Authentication::SslProtocols enum"
+title: "System::Security::Authentication::SslProtocols تعداد"
 linktitle: "SslProtocols"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Authentication::SslProtocols enum. يسرد البروتوكولات التشفيرية في C++."
+description: "System::Security::Authentication::SslProtocols تعداد. يُعدد بروتوكولات التشفير في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.authentication/sslprotocols/
@@ -20,11 +20,11 @@ enum class SslProtocols
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | نظام التشغيل يختار بروتوكولًا لاستخدامه. |
+| بدون | 0 | نظام التشغيل يختار بروتوكولًا لاستخدامه. |
 | Ssl2 | 12 | بروتوكول SSL 2.0. |
 | Ssl3 | 48 | بروتوكول SSL 3.0. |
 | Tls | 192 | بروتوكول TLS 1.0. |
-| الافتراضي | 240 | يسمح فقط باستخدام بروتوكولات SSL 3.0 أو TLS 1.0. |
+| افتراضي | 240 | يسمح فقط باستخدام بروتوكولات SSL 3.0 أو TLS 1.0. |
 | Tls11 | 768 | بروتوكول TLS 1.1. |
 | Tls12 | 3072 | بروتوكول TLS 1.2. |
 

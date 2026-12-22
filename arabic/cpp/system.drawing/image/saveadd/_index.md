@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Drawing::Image::SaveAdd"
+title: "System::Drawing::Image::SaveAdd method"
 linktitle: "SaveAdd"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::SaveAdd. تُضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة Save() في C++."
+description: "System::Drawing::Image::SaveAdd method. يضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة Save() في C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /ar/cpp/system.drawing/image/saveadd/
 ---
 ## Image::SaveAdd(const Imaging::EncoderParametersPtr\&) method
 
 
-تضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة [Save()](../save/) .
+يضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encoder_params)
@@ -19,7 +19,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفر للاستخدام |
+| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفّر للاستخدام |
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 ## Image::SaveAdd(const SharedPtr\<Image\>\&, const Imaging::EncoderParametersPtr\&) method
 
 
-تضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة [Save()](../save/) .
+يضيف إطارًا إلى الملف أو الدفق المحدد في استدعاء سابق لطريقة [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imaging::EncoderParametersPtr &encoder_params)
@@ -39,8 +39,8 @@ void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imagin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | كائن [Image](../) يحتوي على الإطار الذي سيُضاف |
-| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفر للاستخدام |
+| image | const SharedPtr\<Image\>\& | كائن [Image](../) يحتوي على الإطار الذي سيتم إضافته |
+| encoder_params | const Imaging::EncoderParametersPtr\& | معلمات المشفّر للاستخدام |
 
 ## انظر أيضًا
 

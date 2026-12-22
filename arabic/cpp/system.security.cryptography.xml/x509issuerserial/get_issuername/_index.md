@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::X509IssuerSerial::get_IssuerName"
 linktitle: "get_IssuerName"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_IssuerName الخاصة بفئة System::Security::Cryptography::Xml::X509IssuerSerial في C++."
+description: "كيفية استخدام طريقة get_IssuerName في فئة System::Security::Cryptography::Xml::X509IssuerSerial بلغة C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.xml/x509issuerserial/get_issuername/

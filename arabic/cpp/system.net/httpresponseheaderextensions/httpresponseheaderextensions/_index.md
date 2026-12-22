@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions منشئ"
+title: "منشئ System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions"
 linktitle: "HttpResponseHeaderExtensions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions منشئ. المنشئ الافتراضي المحذوف في C++."
+description: "منشئ System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions. المنشئ الافتراضي المحذوف في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/httpresponseheaderextensions/httpresponseheaderextensions/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpresponseheaderextensions/httpresponseheaderextension
 ## HttpResponseHeaderExtensions::HttpResponseHeaderExtensions constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::HttpResponseHeaderExtensions::HttpResponseHeaderExtensions()=delete

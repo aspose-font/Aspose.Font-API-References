@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::PrependChild"
 linktitle: "PrependChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::PrependChild. يضيف العقدة المحددة إلى بداية قائمة العقد الفرعية لهذه العقدة في C++."
+description: "طريقة System::Xml::XmlAttribute::PrependChild. تُضيف العقدة المحددة إلى بداية قائمة العقد الفرعية لهذه العقدة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml/xmlattribute/prependchild/
@@ -23,7 +23,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::PrependChild(SharedPtr<XmlNode> ne
 
 ### ReturnValue
 
-العقدة [XmlNode](../../xmlnode/) المضافة.
+العقدة [XmlNode](../../xmlnode/) المُضافة.
 
 ## انظر أيضًا
 

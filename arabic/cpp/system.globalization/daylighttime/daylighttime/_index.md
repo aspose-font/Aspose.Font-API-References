@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Globalization::DaylightTime::DaylightTime"
+title: "System::Globalization::DaylightTime::DaylightTime constructor"
 linktitle: "DaylightTime"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Globalization::DaylightTime::DaylightTime. معلومات RTTI في C++."
+description: "System::Globalization::DaylightTime::DaylightTime constructor. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/daylighttime/daylighttime/
@@ -25,7 +25,7 @@ System::Globalization::DaylightTime::DaylightTime(DateTime start, DateTime end, 
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [DateTime](../../../system/datetime/)

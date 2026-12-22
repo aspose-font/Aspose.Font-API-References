@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::ExportExplicitParameters"
+title: "System::Security::Cryptography::ECDsa::ExportExplicitParameters طريقة"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::ExportExplicitParameters. يصدر المعلمات الصريحة في C++."
+description: "System::Security::Cryptography::ECDsa::ExportExplicitParameters طريقة. يصدر المعلمات الصريحة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/ecdsa/exportexplicitparameters/

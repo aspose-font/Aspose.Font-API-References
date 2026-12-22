@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::ObjectModel::Collection::Add"
-linktitle: "Add"
+title: "System::Collections::ObjectModel::Collection::Add طريقة"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::Add. تُضيف القيمة إلى الحاوية في C++."
+description: "System::Collections::ObjectModel::Collection::Add طريقة. يضيف القيمة إلى الحاوية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.objectmodel/collection/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/collection/add/
 ## Collection::Add method
 
 
-يضيف قيمة إلى الحاوية.
+يضيف القيمة إلى الحاوية.
 
 ```cpp
 virtual void System::Collections::ObjectModel::Collection<T>::Add(const T &item) override

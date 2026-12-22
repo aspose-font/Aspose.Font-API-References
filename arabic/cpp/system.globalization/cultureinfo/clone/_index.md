@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::Clone"
-linktitle: "استنساخ"
+title: "System::Globalization::CultureInfo::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::Clone. تنسخ معلومات الثقافة في C++."
+description: "System::Globalization::CultureInfo::Clone طريقة. ينسخ معلومات الثقافة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/cultureinfo/clone/
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Globalization::CultureInfo::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

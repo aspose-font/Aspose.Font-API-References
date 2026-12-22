@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::get_FirstChild طريقة"
+title: "طريقة System::Xml::XmlNode::get_FirstChild"
 linktitle: "get_FirstChild"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlNode::get_FirstChild. تُرجع الطفل الأول للعقدة في C++."
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_FirstChild() final
 
 ### ReturnValue
 
-الطفل الأول للعقدة. إذا لم توجد مثل هذه العقدة، يتم إرجاع **nullptr**.
+الطفل الأول للعقدة. إذا لم توجد مثل هذه العقدة، تُرجع **nullptr**.
 
 ## انظر أيضًا
 

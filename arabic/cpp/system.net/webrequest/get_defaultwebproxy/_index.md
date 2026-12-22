@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_DefaultWebProxy طريقة"
 linktitle: "get_DefaultWebProxy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequest::get_DefaultWebProxy طريقة. يحصل على الوكيل HTTP العالمي في C++."
+description: "System::Net::WebRequest::get_DefaultWebProxy طريقة. يحصل على وكيل HTTP العالمي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webrequest/get_defaultwebproxy/
@@ -19,7 +19,7 @@ static System::SharedPtr<IWebProxy> System::Net::WebRequest::get_DefaultWebProxy
 
 ### ReturnValue
 
-الوكيل HTTP العالمي.
+وكيل HTTP العالمي.
 
 ## انظر أيضًا
 

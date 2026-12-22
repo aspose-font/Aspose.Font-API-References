@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawCurve طريقة"
+title: "System::Drawing::Graphics::DrawCurve method"
 linktitle: "DrawCurve"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::DrawCurve طريقة. يرسم منحنى باستخدام القلم المحدد في C++."
+description: "System::Drawing::Graphics::DrawCurve method. يرسم منحنى سلس باستخدام القلم المحدد في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.drawing/graphics/drawcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<Point\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| إزاحة | int32_t | الإزاحة من العنصر الأول في مصفوفة **points** |
-| numberOfSegments | int32_t | عدد المقاطع التي يجب تضمينها في المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<Point\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الإزاحة | int32_t | الإزاحة من العنصر الأول في مصفوفة **points** |
+| numberOfSegments | int32_t | عدد المقاطع لتضمينها في المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 
@@ -71,9 +71,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<PointF\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 
@@ -96,11 +96,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| إزاحة | int32_t | الإزاحة من العنصر الأول في مصفوفة **points** |
-| numberOfSegments | int32_t | عدد المقاطع التي يجب تضمينها في المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<PointF\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الإزاحة | int32_t | الإزاحة من العنصر الأول في مصفوفة **points** |
+| numberOfSegments | int32_t | عدد المقاطع لتضمينها في المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 
 ## انظر أيضًا
 

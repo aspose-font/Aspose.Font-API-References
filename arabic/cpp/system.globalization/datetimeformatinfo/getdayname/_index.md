@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetDayName طريقة"
 linktitle: "GetDayName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::GetDayName طريقة. يحصل على اسم يوم الأسبوع في C++."
+description: "System::Globalization::DateTimeFormatInfo::GetDayName طريقة. يسترجع اسم يوم الأسبوع في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.globalization/datetimeformatinfo/getdayname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/getdayname/
 ## DateTimeFormatInfo::GetDayName method
 
 
-يحصل على اسم اليوم الأسبوعي.
+يحصل على اسم اليوم.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetDayName(DayOfWeek day_of_week) const

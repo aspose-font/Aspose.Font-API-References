@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_Prefix"
+title: "System::Xml::XmlAttribute::get_Prefix طريقة"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_Prefix. تُرجع بادئة مساحة الاسم لهذه العقدة في C++."
+description: "System::Xml::XmlAttribute::get_Prefix طريقة. تُرجِع بادئة مساحة الاسم لهذه العقدة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlattribute/get_prefix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/get_prefix/
 ## XmlAttribute::get_Prefix method
 
 
-يعيد بادئة مساحة الاسم لهذه العقدة.
+يرجع بادئة مساحة الاسم لهذه العقدة.
 
 ```cpp
 String System::Xml::XmlAttribute::get_Prefix() override
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_Prefix() override
 
 ### ReturnValue
 
-بادئة مساحة الاسم لهذا العقدة. إذا لم توجد بادئة، تُرجع هذه الطريقة [String::Empty](../../../system/string/empty/).
+بادئة مساحة الاسم لهذه العقدة. إذا لم توجد بادئة، تُرجِع هذه الطريقة [String::Empty](../../../system/string/empty/).
 
 ## انظر أيضًا
 

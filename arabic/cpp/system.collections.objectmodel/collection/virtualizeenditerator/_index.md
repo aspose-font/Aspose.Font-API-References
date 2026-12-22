@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::ObjectModel::Collection::virtualizeEndIterator"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::virtualizeEndIterator. تحصل على تنفيذ مكرّر النهاية للحاوية الحالية في C++."
+description: "طريقة System::Collections::ObjectModel::Collection::virtualizeEndIterator. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.collections.objectmodel/collection/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

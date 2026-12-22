@@ -2,15 +2,15 @@
 title: "System::Net::HttpRequestHeader تعداد"
 linktitle: "HttpRequestHeader"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpRequestHeader تعداد. يُعدد رؤوس الطلب في C++."
+description: "System::Net::HttpRequestHeader تعداد. يسرد رؤوس الطلب في C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ar/cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
 
 
-يسرد رؤوس الطلب. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../system/makeobject/). لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يسرد رؤوس الطلب.
 
 ```cpp
 enum class HttpRequestHeader
@@ -37,10 +37,10 @@ enum class HttpRequestHeader
 | ContentLanguage | 14 | رأس 'Content-Language'. |
 | ContentLocation | 15 | رأس 'Content-Location'. |
 | ContentMd5 | 16 | رأس 'Content-MD5'. |
-| ContentRange | 17 | رأس 'Content-Range'. |
-| Expires | 18 | رأس 'Expires'. |
-| LastModified | 19 | رأس 'Last-Modified'. |
-| Accept | 20 | رأس 'Accept'. |
+| ContentRange | 17 | الـ 'Content-Range' رأس. |
+| Expires | 18 | الـ 'Expires' رأس. |
+| LastModified | 19 | الـ 'Last-Modified' رأس. |
+| قبول | 20 | رأس 'Accept'. |
 | AcceptCharset | 21 | رأس 'Accept-Charset'. |
 | AcceptEncoding | 22 | رأس 'Accept-Encoding'. |
 | AcceptLanguage | 23 | رأس 'Accept-Language'. |
@@ -53,14 +53,14 @@ enum class HttpRequestHeader
 | IfModifiedSince | 30 | رأس 'If-Modified-Since'. |
 | IfNoneMatch | 31 | رأس 'If-None-Match'. |
 | IfRange | 32 | رأس 'If-Range'. |
-| IfUnmodifiedSince | 33 | رأس 'If-Unmodified-Since'. |
-| MaxForwards | 34 | رأس 'Max-Forwards'. |
-| ProxyAuthorization | 35 | رأس 'Proxy-Authorization'. |
-| Referer | 36 | رأس 'Referer'. |
-| Range | 37 | رأس 'Range'. |
-| Te | 38 | رأس 'TE'. |
-| Translate | 39 | رأس 'Translate'. |
-| UserAgent | 40 | رأس 'User-Agent'. |
+| IfUnmodifiedSince | 33 | The 'If-Unmodified-Since' header. |
+| MaxForwards | 34 | The 'Max-Forwards' header. |
+| ProxyAuthorization | 35 | The 'Proxy-Authorization' header. |
+| Referer | 36 | The 'Referer' header. |
+| Range | 37 | The '[Range](../../system/range/)' header. |
+| Te | 38 | The 'TE' header. |
+| Translate | 39 | The 'Translate' header. |
+| UserAgent | 40 | The 'User-Agent' header. |
 
 ## انظر أيضًا
 

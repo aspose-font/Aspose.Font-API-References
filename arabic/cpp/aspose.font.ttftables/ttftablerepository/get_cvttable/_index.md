@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable طريقة"
 linktitle: "get_CvtTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable. يحصل على جدول cvt في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable طريقة. يحصل على جدول cvt في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_cvttable/

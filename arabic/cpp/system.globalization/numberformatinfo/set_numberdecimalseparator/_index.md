@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator"
+title: "System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator method"
 linktitle: "set_NumberDecimalSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator. تحدد الفاصل العشري في C++."
+description: "System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator method. يحدد الفاصل العشري في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.globalization/numberformatinfo/set_numberdecimalseparator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_numberdecimalseparator/
 ## NumberFormatInfo::set_NumberDecimalSeparator method
 
 
-يضبط فاصل الفاصلة العشرية.
+يضبط الفاصل العشري.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator(const String &value)

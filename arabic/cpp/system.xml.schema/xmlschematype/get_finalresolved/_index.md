@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::get_FinalResolved"
+title: "System::Xml::Schema::XmlSchemaType::get_FinalResolved طريقة"
 linktitle: "get_FinalResolved"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::get_FinalResolved. تُرجع تفسير ما بعد التجميع لقيمة XmlSchemaType::get_Final في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_FinalResolved طريقة. يعيد تفسير ما بعد التجميع لقيمة XmlSchemaType::get_Final في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschematype/get_finalresolved/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_finalresolved/
 ## XmlSchemaType::get_FinalResolved method
 
 
-تُرجع تفسير ما بعد التجميع لقيمة [XmlSchemaType::get_Final](../get_final/).
+يعيد تفسير ما بعد التجميع لقيمة [XmlSchemaType::get_Final](../get_final/).
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved()

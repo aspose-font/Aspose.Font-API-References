@@ -2,7 +2,7 @@
 title: "System::IO::SearchOption enum"
 linktitle: "SearchOption"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::SearchOption enum. يحدد أن البحث يجب أن يتم فقط في الدليل الحالي، أو في الدليل الحالي وجميع الأدلة الفرعية في C++."
+description: "System::IO::SearchOption enum. يحدد أن البحث يجب أن يتم فقط في الدليل الحالي، أو في الدليل الحالي وجميع الأدلة الفرعية له في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.io/searchoption/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/searchoption/
 ## SearchOption enum
 
 
-يحدد ما إذا كان يجب إجراء البحث فقط في الدليل الحالي، أو في الدليل الحالي وجميع الأدلة الفرعية.
+يحدّد ما إذا كان يجب إجراء البحث فقط في الدليل الحالي، أو في الدليل الحالي وجميع الأدلة الفرعية.
 
 ```cpp
 enum class SearchOption
@@ -20,8 +20,8 @@ enum class SearchOption
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| AllDirectories | 0 | البحث في الدليل الحالي وجميع الأدلة الفرعية. |
-| TopDirectoryOnly | 1 | البحث في الدليل الحالي فقط. |
+| AllDirectories | 0 | ابحث في الدليل الحالي وجميع الأدلة الفرعية له. |
+| TopDirectoryOnly | 1 | ابحث في الدليل الحالي فقط. |
 
 ## انظر أيضًا
 

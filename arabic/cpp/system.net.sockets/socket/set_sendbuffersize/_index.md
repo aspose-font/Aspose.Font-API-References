@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_SendBufferSize طريقة"
 linktitle: "set_SendBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::set_SendBufferSize طريقة. يضبط حجم مخزن الإرسال في C++."
+description: "System::Net::Sockets::Socket::set_SendBufferSize طريقة. يحدد حجم مخزن الإرسال في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.net.sockets/socket/set_sendbuffersize/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_SendBufferSize(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadEndElement"
 linktitle: "ReadEndElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadEndElement. تتحقق من أن عقدة المحتوى الحالية هي علامة إغلاق وتقدّم القارئ إلى العقدة التالية في C++."
+description: "طريقة System::Xml::XmlReader::ReadEndElement. يتحقق من أن عقدة المحتوى الحالية هي علامة إغلاق ويُقدِّم القارئ إلى العقدة التالية في C++."
 type: docs
 weight: 6500
 url: /ar/cpp/system.xml/xmlreader/readendelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readendelement/
 ## XmlReader::ReadEndElement method
 
 
-يتحقق من أن عقدة المحتوى الحالية هي علامة إغلاق ويُقدِّم القارئ إلى العقدة التالية.
+يتحقق من أن عقدة المحتوى الحالية هي علامة إغلاق ويُحرك القارئ إلى العقدة التالية.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadEndElement()

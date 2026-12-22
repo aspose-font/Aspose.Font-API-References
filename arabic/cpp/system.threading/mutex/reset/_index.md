@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Mutex::Reset"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Mutex::Reset. تعيد ضبط حالة mutex. غير مُنفَّذ في C++."
+description: "طريقة System::Threading::Mutex::Reset. تعيد ضبط حالة القفل المتبادل. غير مُنفذة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading/mutex/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/mutex/reset/
 ## Mutex::Reset method
 
 
-يعيد حالة القفل إلى الوضع الأصلي. غير مُنفّذ.
+يعيد تعيين حالة الـ mutex. غير مُطبق.
 
 ```cpp
 virtual bool System::Threading::Mutex::Reset()

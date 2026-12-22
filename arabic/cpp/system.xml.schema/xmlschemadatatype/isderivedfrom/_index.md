@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom"
 linktitle: "IsDerivedFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom. هذه الطريقة تُعيد دائمًا false في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom. هذه الطريقة تُرجع دائمًا false في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschemadatatype/isderivedfrom/
@@ -23,7 +23,7 @@ virtual bool System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom(SharedPtr<Xml
 
 ### ReturnValue
 
-دائمًا تُعيد **false**.
+دائمًا يُعيد **false**.
 
 ## انظر أيضًا
 

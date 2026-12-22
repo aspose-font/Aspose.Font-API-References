@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format طريقة"
-linktitle: "تنسيق"
+title: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format"
+linktitle: "Format"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format طريقة. ينسق الاسم للطباعة في C++."
+description: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format. ينسق الاسم للطباعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname/format/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname
 ## X500DistinguishedName::Format method
 
 
-ينسق الاسم للطباعة.
+يقوم بتنسيق الاسم للطباعة.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format(bool multi_line) const override
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::X509Certificates::X500Distinguish
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| multi_line | bool | ما إذا كان سيتم استخدام إخراج متعدد الأسطر. |
+| multi_line | bool | ما إذا كان يجب استخدام مخرجات متعددة الأسطر. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed طريقة"
 linktitle: "get_InitialRandomSeed"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed. يحصل/يضبط initialRandomSeed في C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed طريقة. يحصل/يضبط initialRandomSeed في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_initialrandomseed/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_initialran
 ## PrivateDictDataProvider::get_InitialRandomSeed method
 
 
-الحصول على/تعيين initialRandomSeed.
+الحصول/التعيين initialRandomSeed.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed()

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::KeyInfoX509Data::InternalAddIssuerSerial"
 linktitle: "InternalAddIssuerSerial"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة InternalAddIssuerSerial لفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
+description: "كيفية استخدام طريقة InternalAddIssuerSerial من الفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/internaladdissuerserial/

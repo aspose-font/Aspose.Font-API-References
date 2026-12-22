@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::get_Method طريقة"
 linktitle: "get_Method"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpMethod::get_Method طريقة. تُرجع تمثيلًا نصيًا لطريقة HTTP في C++."
+description: "System::Net::Http::HttpMethod::get_Method طريقة. يرجع تمثيلًا نصيًا لطريقة HTTP في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http/httpmethod/get_method/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpmethod/get_method/
 ## HttpMethod::get_Method method
 
 
-يرجع تمثيلًا نصيًا لطريقة HTTP.
+يعيد تمثيلًا نصيًا لطريقة HTTP.
 
 ```cpp
 String System::Net::Http::HttpMethod::get_Method()

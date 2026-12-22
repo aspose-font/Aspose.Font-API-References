@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_Name"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_Name. تُرجع اسم السمة في C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_Name طريقة. تُرجع اسم السمة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_name/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_name/
 ## XmlSchemaAttribute::get_Name method
 
 
-يعيد اسم السمة.
+يرجع اسم السمة.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAttribute::get_Name()

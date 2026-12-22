@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::TtfTables::TtfCffTable"
+title: "Aspose::Font::TtfTables::TtfCffTable فئة"
 linktitle: "TtfCffTable"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::TtfTables::TtfCffTable. تمثل جدول \"cff\" لملف خط TTF في C++."
+description: "فئة Aspose::Font::TtfTables::TtfCffTable. يمثل جدول \"cff\" لملف TTF Font بلغة C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfcfftable/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfcfftable/
 ## TtfCffTable class
 
 
-تمثل جدول "cff" لملف الـ[Font](../../aspose.font/font/) TTF.
+يمثل جدول "cff" لملف TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -20,7 +20,7 @@ class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_CffSource](./get_cffsource/)() | بايتات خام للخطوط الخارجية في تمثيل صيغة الـ[Font](../../aspose.font/font/) المدمجة. |
+| [get_CffSource](./get_cffsource/)() | بايتات خام للخطوط الخارجية في تمثيل تنسيق [Font](../../aspose.font/font/) المدمج. |
 | static [get_Tag](./get_tag/)() | يحصل على علامة الجدول. |
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Collections::ObjectModel::KeyedCollection::defaultThreshold"
+title: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold حقل"
 linktitle: "defaultThreshold"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Collections::ObjectModel::KeyedCollection::defaultThreshold. حد إنشاء قاموس البحث، الافتراضي في C++."
+description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold حقل. حد إنشاء القاموس للبحث، افتراضي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/defaultthreshold/

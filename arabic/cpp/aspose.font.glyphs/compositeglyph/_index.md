@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::Glyphs::CompositeGlyph"
+title: "الفئة Aspose::Font::Glyphs::CompositeGlyph"
 linktitle: "CompositeGlyph"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Glyphs::CompositeGlyph. تمثل رمزًا مركبًا للخط في C++."
+description: "الفئة Aspose::Font::Glyphs::CompositeGlyph. تمثّل قالبًا مركبًا للخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.glyphs/compositeglyph/
@@ -20,8 +20,8 @@ class CompositeGlyph : public Aspose::Font::Glyphs::Glyph
 
 | طريقة | الوصف |
 | --- | --- |
-| [Clone](./clone/)() override | يرجع نسخة من الرمز. |
-| [get_Components](./get_components/)() const | يحصل على قائمة المكونات. |
+| [Clone](./clone/)() override | يعيد نسخة من الشكل. |
+| [get_Components](./get_components/)() const | يحصل على قائمة المكوّنات. |
 ## انظر أيضًا
 
 * Class [Glyph](../glyph/)

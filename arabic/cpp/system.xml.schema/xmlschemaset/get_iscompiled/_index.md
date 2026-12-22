@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaSet::get_IsCompiled"
+title: "System::Xml::Schema::XmlSchemaSet::get_IsCompiled طريقة"
 linktitle: "get_IsCompiled"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSet::get_IsCompiled. تُرجع قيمة تُشير إلى ما إذا كانت مخططات تعريف لغة XML Schema (XSD) في XmlSchemaSet قد تم تجميعها في C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_IsCompiled طريقة. تُرجِع قيمة تُشير إلى ما إذا كانت مخططات XML Schema التعريفية (XSD) في XmlSchemaSet قد تم تجميعها في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.schema/xmlschemaset/get_iscompiled/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/get_iscompiled/
 ## XmlSchemaSet::get_IsCompiled method
 
 
-تُرجع قيمة تُشير إلى ما إذا كانت مخططات تعريف لغة XML [Schema](../../) (XSD) في [XmlSchemaSet](../) قد تم تجميعها.
+تُرجِع قيمة تُشير إلى ما إذا كانت مخططات XML [Schema](../../) التعريفية (XSD) في [XmlSchemaSet](../) قد تم تجميعها.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::get_IsCompiled()

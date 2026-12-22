@@ -19,8 +19,8 @@ void System::Xml::XmlAttributeCollection::CopyTo(const ArrayPtr<SharedPtr<XmlAtt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | المصفوفة التي هي وجهة الكائنات المنقولة من هذه المجموعة. |
-| الفهرس | int32_t | الفهرس في المصفوفة حيث يبدأ النسخ. |
+| مصفوفة | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | المصفوفة التي هي وجهة الكائنات المنسوخة من هذه المجموعة. |
+| المؤشر | int32_t | الفهرس في المصفوفة حيث يبدأ النسخ. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox طريقة"
 linktitle: "set_FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox. يحصل على/يضبط FontBBox في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox طريقة. يحصل/يضبط FontBBox في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
 يحصل/يضبط [FontBBox](../../../aspose.font/fontbbox/).
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(System::SharedPtr<Aspose::Font::FontBBox> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(const System::SharedPtr<Aspose::Font::FontBBox> &value)
 ```
 
 ## انظر أيضًا

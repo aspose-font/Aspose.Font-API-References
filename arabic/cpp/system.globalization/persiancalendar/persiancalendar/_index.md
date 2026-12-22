@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Globalization::PersianCalendar::PersianCalendar"
+title: "System::Globalization::PersianCalendar::PersianCalendar منشئ"
 linktitle: "PersianCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Globalization::PersianCalendar::PersianCalendar. المنشئ في C++."
+description: "System::Globalization::PersianCalendar::PersianCalendar منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/persiancalendar/persiancalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/persiancalendar/persiancalendar/
 ## PersianCalendar::PersianCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::PersianCalendar::PersianCalendar()

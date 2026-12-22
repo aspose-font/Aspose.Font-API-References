@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfNameTable::GetNameById"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameById طريقة"
 linktitle: "GetNameById"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfNameTable::GetNameById. تُرجع اسمًا بحسب nameId إذا وُجد، وإلا null في C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameById طريقة. تُرجع اسمًا حسب nameId إذا وُجد، وإلا تُعيد null في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/getnamebyid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/getnamebyid/
 ## TtfNameTable::GetNameById method
 
 
-يرجع اسمًا حسب nameId إذا وجد، وإلا يُرجع null.
+يعيد اسمًا حسب nameId إذا وجد، وإلا يُعيد null.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfNameTable::GetNameById(TtfNameTable::NameId nameId)
@@ -19,7 +19,7 @@ System::String Aspose::Font::TtfTables::TtfNameTable::GetNameById(TtfNameTable::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | معرّف الاسم |
+| nameId | TtfNameTable::NameId | معرف الاسم |
 
 ### ReturnValue
 

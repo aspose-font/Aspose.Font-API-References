@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_Name method"
+title: "طريقة System::Threading::Thread::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::get_Name method. يحصل على اسم الخيط في C++."
+description: "طريقة System::Threading::Thread::get_Name. تحصل على اسم الخيط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.threading/thread/get_name/

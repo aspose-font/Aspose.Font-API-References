@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Value طريقة"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::set_Value طريقة. يضبط قيمة ملف تعريف الارتباط في C++."
+description: "System::Net::Cookie::set_Value طريقة. يحدد قيمة cookie''s في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.net/cookie/set_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/set_value/
 ## Cookie::set_Value method
 
 
-يضبط قيمة الكوكي.
+يضبط قيمة ملف تعريف الارتباط.
 
 ```cpp
 void System::Net::Cookie::set_Value(String value)
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Value(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

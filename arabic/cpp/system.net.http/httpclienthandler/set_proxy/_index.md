@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::set_Proxy"
+title: "System::Net::Http::HttpClientHandler::set_Proxy طريقة"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::set_Proxy. تعيين معلومات الوكيل في C++."
+description: "System::Net::Http::HttpClientHandler::set_Proxy طريقة. يضبط معلومات الوكيل في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http/httpclienthandler/set_proxy/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_Proxy(System::SharedPtr<IWebProxy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<IWebProxy\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::SharedPtr\<IWebProxy\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

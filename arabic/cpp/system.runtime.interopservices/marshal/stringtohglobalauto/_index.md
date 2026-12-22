@@ -2,9 +2,9 @@
 title: "طريقة System::Runtime::InteropServices::Marshal::StringToHGlobalAuto"
 linktitle: "StringToHGlobalAuto"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::StringToHGlobalAuto. ينسخ محتويات سلسلة محددة إلى ذاكرة غير مُدارة، مع تحويلها إلى تنسيق ANSI إذا لزم الأمر في C++."
+description: "طريقة System::Runtime::InteropServices::Marshal::StringToHGlobalAuto. تنسخ محتويات سلسلة محددة إلى ذاكرة غير مُدارة، مع تحويلها إلى تنسيق ANSI إذا لزم الأمر في C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /ar/cpp/system.runtime.interopservices/marshal/stringtohglobalauto/
 ---
 ## Marshal::StringToHGlobalAuto method
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAuto(con
 
 ### ReturnValue
 
-العنوان، في الذاكرة غير المُدارة.
+العنوان، في الذاكرة غير المدارة.
 
 ## انظر أيضًا
 

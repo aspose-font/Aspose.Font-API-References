@@ -23,7 +23,7 @@ virtual System::SharedPtr<EndPoint> System::Net::EndPoint::Create(System::Shared
 
 ### ReturnValue
 
-نسخة من الفئة EndPoint تم إنشاؤها حديثًا.
+مثال جديد تم إنشاؤه من فئة EndPoint-class.
 
 ## انظر أيضًا
 

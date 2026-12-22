@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::DataObject::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Id في فئة System::Security::Cryptography::Xml::DataObject بلغة C++."
+description: "كيفية استخدام طريقة get_Id من الفئة System::Security::Cryptography::Xml::DataObject في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.xml/dataobject/get_id/

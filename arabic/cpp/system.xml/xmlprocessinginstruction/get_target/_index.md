@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Target طريقة"
+title: "طريقة System::Xml::XmlProcessingInstruction::get_Target"
 linktitle: "get_Target"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::get_Target طريقة. تُرجع هدف تعليمات المعالجة في C++."
+description: "System::Xml::XmlProcessingInstruction::get_Target method. تُرجع هدف تعليمات المعالجة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlprocessinginstruction/get_target/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlprocessinginstruction/get_target/
 ## XmlProcessingInstruction::get_Target method
 
 
-يعيد هدف التعليمة المعالجة.
+يعيد هدف تعليمة المعالجة.
 
 ```cpp
 String System::Xml::XmlProcessingInstruction::get_Target()

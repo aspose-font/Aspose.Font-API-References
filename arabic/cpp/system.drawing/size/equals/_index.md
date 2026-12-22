@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/size/equals/
 ## Size::Equals method
 
 
-يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي يمثلان نفس زوج قيم العرض والارتفاع.
+يحدد ما إذا كان الكائن الحالي والكائن المحدد متساويين، أي أنهما يمثلان نفس زوج قيم العرض والارتفاع.
 
 ```cpp
 bool System::Drawing::Size::Equals(const Size &size) const
@@ -19,7 +19,7 @@ bool System::Drawing::Size::Equals(const Size &size) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| size | const Size\& | الكائن الذي يُقارن به الكائن الحالي |
+| الحجم | const Size\& | الكائن للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::Drawing::Size::Equals(const Size &size) const
 
 ## انظر أيضًا
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

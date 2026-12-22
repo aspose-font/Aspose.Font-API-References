@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::get_IsReadOnly"
+title: "System::Globalization::CultureInfo::get_IsReadOnly طريقة"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_IsReadOnly. يتحقق مما إذا كان كائن الثقافة للقراءة فقط في C++."
+description: "System::Globalization::CultureInfo::get_IsReadOnly طريقة. يتحقق مما إذا كان كائن الثقافة للقراءة فقط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/cultureinfo/get_isreadonly/

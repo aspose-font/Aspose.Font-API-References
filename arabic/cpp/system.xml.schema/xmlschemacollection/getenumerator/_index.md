@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaCollection::GetEnumerator"
+title: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaCollection::GetEnumerator. توفر دعمًا للتكرار عبر مجموعة المخططات في C++."
+description: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator طريقة. يوفر دعمًا للتكرار عبر مجموعة المخططات في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemacollection/getenumerator/

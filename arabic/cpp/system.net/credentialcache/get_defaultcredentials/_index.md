@@ -19,7 +19,7 @@ static System::SharedPtr<ICredentials> System::Net::CredentialCache::get_Default
 ## ملاحظات
 
 
-يعيد بيانات اعتماد النظام للتطبيق.
+تُرجع بيانات الاعتماد النظامية للتطبيق.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

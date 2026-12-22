@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::set_Form"
+title: "System::Xml::Schema::XmlSchemaElement::set_Form طريقة"
 linktitle: "set_Form"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::set_Form. تُعيّن الشكل للعنصر في C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_Form طريقة. يحدد الشكل للعنصر في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_form/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Form(XmlSchemaForm value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaForm | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaForm | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

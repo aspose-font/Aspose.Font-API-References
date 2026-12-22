@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration طريقة"
+title: "طريقة System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration"
 linktitle: "get_LowestBreakIteration"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration طريقة. يحصل على أدنى فهرس تكرار حدث فيه كسر في C++."
+description: "طريقة System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration. يعيد أدنى فهرس للتكرار الذي حدث فيه كسر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading.tasks/parallelloopresult/get_lowestbreakiteration/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/parallelloopresult/get_lowestbreakiteration/
 ## ParallelLoopResult::get_LowestBreakIteration method
 
 
-يحصل على أصغر فهرس للتكرار حدث عنده كسر.
+يحصل على أصغر فهرس تكرار حدث عنده كسر.
 
 ```cpp
 Nullable<int64_t> System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration()
@@ -19,7 +19,7 @@ Nullable<int64_t> System::Threading::Tasks::ParallelLoopResult::get_LowestBreakI
 
 ### ReturnValue
 
-أدنى فهرس تكرار تم فيه استدعاء Break، أو null إذا لم يحدث أي كسر.
+أدنى فهرس للتكرار حيث تم استدعاء Break، أو null إذا لم يحدث أي كسر.
 
 ## انظر أيضًا
 

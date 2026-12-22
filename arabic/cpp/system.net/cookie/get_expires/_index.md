@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::get_Expires طريقة"
+title: "System::Net::Cookie::get_Expires method"
 linktitle: "get_Expires"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::get_Expires طريقة. يحصل على قيمة السمة ''Expires'' في C++."
+description: "System::Net::Cookie::get_Expires method. يحصل على قيمة السمة ''Expires'' في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/cookie/get_expires/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_expires/
 ## Cookie::get_Expires method
 
 
-يحصل على قيمة السمة 'Expires'.
+يحصل على قيمة الخاصية 'Expires'.
 
 ```cpp
 DateTime System::Net::Cookie::get_Expires()

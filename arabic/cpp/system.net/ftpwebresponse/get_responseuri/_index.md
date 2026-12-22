@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FtpWebResponse::get_ResponseUri"
+title: "System::Net::FtpWebResponse::get_ResponseUri طريقة"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FtpWebResponse::get_ResponseUri. غير مُنفّذة في C++."
+description: "System::Net::FtpWebResponse::get_ResponseUri طريقة. غير مُنفّذ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/ftpwebresponse/get_responseuri/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Server الحقل"
+title: "حقل System::Net::HttpKnownHeaderNames::Server"
 linktitle: "Server"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Server الحقل. اسم الرأس ''Server'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Server. اسم الرأس ''Server'' في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.net/httpknownheadernames/server/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/server/
 ## Server field
 
 
-اسم الرأس 'Server'.
+اسم رأس 'Server'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Server

@@ -2,7 +2,7 @@
 title: "تعداد System::Xml::XmlNodeChangedAction"
 linktitle: "XmlNodeChangedAction"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeChangedAction enum. يحدد نوع تغيير العقدة في C++."
+description: "تعداد System::Xml::XmlNodeChangedAction. يحدد نوع تغيير العقدة في C++."
 type: docs
 weight: 6000
 url: /ar/cpp/system.xml/xmlnodechangedaction/
@@ -21,7 +21,7 @@ enum class XmlNodeChangedAction
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | إدراج | 0 | يتم إدراج عقدة في الشجرة. |
-| Remove | 1 | يتم إزالة عقدة من الشجرة. |
+| إزالة | 1 | يتم إزالة عقدة من الشجرة. |
 | تغيير | 2 | يتم تغيير قيمة العقدة. |
 
 ## انظر أيضًا

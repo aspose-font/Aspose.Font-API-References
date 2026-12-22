@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_Use method"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_Use طريقة"
 linktitle: "get_Use"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_Use method. يُرجع معلومات حول كيفية استخدام السمة في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_Use. تُرجع معلومات حول كيفية استخدام السمة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_use/
@@ -19,7 +19,7 @@ XmlSchemaUse System::Xml::Schema::XmlSchemaAttribute::get_Use()
 
 ### ReturnValue
 
-إحدى القيم التالية: None, Prohibited, Optional, أو Required. القيمة الافتراضية هي Optional. Optional.
+إحدى القيم التالية: None، Prohibited، Optional، أو Required. القيمة الافتراضية هي Optional. اختياري.
 
 ## انظر أيضًا
 

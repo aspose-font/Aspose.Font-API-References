@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::SendTo طريقة"
 linktitle: "SendTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::SendTo طريقة. يرسل البيانات المحددة إلى النقطة النهاية المحددة في C++."
+description: "System::Net::Sockets::Socket::SendTo طريقة. يرسل البيانات المحددة إلى نقطة النهاية المحددة في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.net.sockets/socket/sendto/
@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -50,10 +50,10 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -80,9 +80,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -109,8 +109,8 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | البيانات المراد إرسالها. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -136,11 +136,11 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -166,10 +166,10 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -195,9 +195,9 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -223,8 +223,8 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | البيانات المراد إرسالها. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -249,11 +249,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -279,10 +279,10 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -308,9 +308,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 
@@ -336,8 +336,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
-| remoteEP | System::SharedPtr\<EndPoint\> | النقطة النهائية البعيدة. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | البيانات المراد إرسالها. |
+| remoteEP | System::SharedPtr\<EndPoint\> | نقطة النهاية البعيدة. |
 
 ### ReturnValue
 

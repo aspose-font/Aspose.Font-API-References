@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_MulticastLoopback طريقة"
+title: "طريقة System::Net::Sockets::Socket::get_MulticastLoopback"
 linktitle: "get_MulticastLoopback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_MulticastLoopback طريقة. يحصل على قيمة تشير إلى ما إذا كان المقبس يتلقى حزم متعددة البث الصادرة في C++."
+description: "طريقة System::Net::Sockets::Socket::get_MulticastLoopback. تحصل على قيمة تُشير إلى ما إذا كان المقبس يستقبل حزم البث المتعدد الصادرة في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.net.sockets/socket/get_multicastloopback/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_MulticastLoopback()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان المقبس يتلقى حزم متعددة البث الصادرة.
+قيمة تُشير إلى ما إذا كان المقبس يستقبل حزم البث المتعدد الصادرة.
 
 ## انظر أيضًا
 

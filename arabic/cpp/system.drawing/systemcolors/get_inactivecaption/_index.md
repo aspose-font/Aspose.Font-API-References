@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SystemColors::get_InactiveCaption"
+title: "System::Drawing::SystemColors::get_InactiveCaption طريقة"
 linktitle: "get_InactiveCaption"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemColors::get_InactiveCaption. تُرجِع كائن Color يُمثِّل لون خلفية شريط عنوان نافذة غير نشطة في C++."
+description: "طريقة System::Drawing::SystemColors::get_InactiveCaption. تُرجع كائن Color يمثل لون خلفية شريط عنوان نافذة غير نشطة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/systemcolors/get_inactivecaption/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_inactivecaption/
 ## SystemColors::get_InactiveCaption method
 
 
-تُرجِع كائن [Color](../../color/) يُمثِّل لون خلفية شريط عنوان نافذة غير نشطة.
+تُرجع كائنًا من نوع [Color](../../color/) يمثل لون خلفية شريط عنوان نافذة غير نشطة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_InactiveCaption()

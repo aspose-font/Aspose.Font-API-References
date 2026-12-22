@@ -2,7 +2,7 @@
 title: "طريقة System::Net::ServicePoint::get_IdleSince"
 linktitle: "get_IdleSince"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::get_IdleSince. تُرجع التاريخ والوقت لأحدث اتصال بمضيف في C++."
+description: "طريقة System::Net::ServicePoint::get_IdleSince. تُرجع تاريخًا ووقتًا لأحدث اتصال بالمضيف في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/servicepoint/get_idlesince/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_idlesince/
 ## ServicePoint::get_IdleSince method
 
 
-يعيد التاريخ والوقت للاتصال الأخير بالمضيف.
+يرجع التاريخ والوقت لآخر اتصال بالمضيف.
 
 ```cpp
 DateTime System::Net::ServicePoint::get_IdleSince()
@@ -19,7 +19,7 @@ DateTime System::Net::ServicePoint::get_IdleSince()
 
 ### ReturnValue
 
-التاريخ والوقت لأحدث اتصال بمضيف.
+تاريخ ووقت أحدث اتصال بالمضيف.
 
 ## انظر أيضًا
 

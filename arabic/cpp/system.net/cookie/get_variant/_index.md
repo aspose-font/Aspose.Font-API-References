@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::get_Variant"
+title: "System::Net::Cookie::get_Variant method"
 linktitle: "get_Variant"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::get_Variant. يحصل على مواصفات ملف تعريف الارتباط في C++."
+description: "System::Net::Cookie::get_Variant method. يحصل على مواصفة ملف تعريف الارتباط في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.net/cookie/get_variant/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_variant/
 ## Cookie::get_Variant method
 
 
-يحصل على مواصفات الكوكي.
+يحصل على مواصفة ملف تعريف الارتباط.
 
 ```cpp
 CookieVariant System::Net::Cookie::get_Variant() const
@@ -19,7 +19,7 @@ CookieVariant System::Net::Cookie::get_Variant() const
 
 ### ReturnValue
 
-مواصفات ملف تعريف الارتباط.
+مواصفة ملف تعريف الارتباط.
 
 ## انظر أيضًا
 

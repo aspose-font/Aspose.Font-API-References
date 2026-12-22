@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom طريقة"
 linktitle: "CopyFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom. تنسخ بيانات الامتداد من كائن آخر في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom طريقة. ينسخ بيانات الامتداد من كائن آخر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extension/copyfrom/
@@ -24,7 +24,6 @@ virtual void System::Security::Cryptography::X509Certificates::X509Extension::Co
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

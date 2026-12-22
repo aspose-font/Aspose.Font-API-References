@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::set_IsFixed طريقة"
 linktitle: "set_IsFixed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaFacet::set_IsFixed طريقة. يضبط معلومات تشير إلى أن هذه الواجهة ثابتة في C++."
+description: "System::Xml::Schema::XmlSchemaFacet::set_IsFixed method. يحدد المعلومات التي تشير إلى أن هذا الجانب ثابت في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemafacet/set_isfixed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemafacet/set_isfixed/
 ## XmlSchemaFacet::set_IsFixed method
 
 
-يضبط معلومات تشير إلى أن هذا الوجه ثابت.
+يضبط معلومات تشير إلى أن هذه الواجهة ثابتة.
 
 ```cpp
 virtual void System::Xml::Schema::XmlSchemaFacet::set_IsFixed(bool value)
@@ -19,7 +19,7 @@ virtual void System::Xml::Schema::XmlSchemaFacet::set_IsFixed(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

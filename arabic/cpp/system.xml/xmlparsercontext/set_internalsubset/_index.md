@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::set_InternalSubset طريقة"
 linktitle: "set_InternalSubset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_InternalSubset طريقة. تُعيّن مجموعة DTD الداخلية في C++."
+description: "System::Xml::XmlParserContext::set_InternalSubset طريقة. يحدد مجموعة DTD الداخلية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml/xmlparsercontext/set_internalsubset/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_InternalSubset(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

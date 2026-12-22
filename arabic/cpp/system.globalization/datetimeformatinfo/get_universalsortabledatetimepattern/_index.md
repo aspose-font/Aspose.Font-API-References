@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern"
 linktitle: "get_UniversalSortableDateTimePattern"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern طريقة. يحصل على نمط التاريخ والوقت القابل للفرز عالميًا في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern. يحصل على نمط التاريخ والوقت القابل للفرز عالميًا في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_universalsortabledatetimepattern/

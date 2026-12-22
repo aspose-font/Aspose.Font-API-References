@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::Compile method"
 linktitle: "Compile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::Compile method. يقوم بتجميع مخططات تعريف لغة XML Schema (XSD) المضافة إلى XmlSchemaSet في مخطط منطقي واحد في C++."
+description: "System::Xml::Schema::XmlSchemaSet::Compile method. يقوم بتجميع مخططات تعريف لغة XML (XSD) التي تمت إضافتها إلى XmlSchemaSet في مخطط منطقي واحد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaset/compile/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/compile/
 ## XmlSchemaSet::Compile method
 
 
-يقوم بتجميع مخططات تعريف لغة XML [Schema](../../) (XSD) المضافة إلى [XmlSchemaSet](../) في مخطط منطقي واحد.
+يقوم بتجميع مخططات تعريف لغة XML (XSD) التي تمت إضافتها إلى [XmlSchemaSet](../) في مخطط منطقي واحد.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::Compile()

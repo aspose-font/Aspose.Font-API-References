@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Match::get_Empty"
+title: "System::Text::RegularExpressions::Match::get_Empty طريقة"
 linktitle: "get_Empty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Match::get_Empty. موصل المطابقة الفارغة في C++."
+description: "System::Text::RegularExpressions::Match::get_Empty طريقة. وصول إلى المطابقة الفارغة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.text.regularexpressions/match/get_empty/
@@ -19,7 +19,7 @@ static MatchPtr System::Text::RegularExpressions::Match::get_Empty()
 
 ### ReturnValue
 
-كائن مفرد للمطابقة الفارغة.
+كائن مطابقة فارغ وحيد.
 
 ## انظر أيضًا
 

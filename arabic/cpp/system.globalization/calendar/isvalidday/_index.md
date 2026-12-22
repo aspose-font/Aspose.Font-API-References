@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::IsValidDay"
 linktitle: "IsValidDay"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::IsValidDay. يتحقق من قيم السنة والشهر واليوم والعصر في C++."
+description: "طريقة System::Globalization::Calendar::IsValidDay. تتحقق من قيم السنة والشهر واليوم والعصر في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.globalization/calendar/isvalidday/
@@ -21,7 +21,7 @@ bool System::Globalization::Calendar::IsValidDay(int year, int month, int day, i
 | --- | --- | --- |
 | السنة | int | السنة. |
 | الشهر | int | الشهر. |
-| اليوم | int | يوم. |
+| اليوم | int | اليوم. |
 | العصر | int | العصر. |
 
 ### ReturnValue

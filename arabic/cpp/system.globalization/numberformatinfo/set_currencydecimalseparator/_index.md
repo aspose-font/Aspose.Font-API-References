@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator طريقة"
 linktitle: "set_CurrencyDecimalSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator طريقة. يحدد فاصل عشري للعملة في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator. تقوم بتعيين فاصل العملة العشري في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.globalization/numberformatinfo/set_currencydecimalseparator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_currencydecimalseparator/
 ## NumberFormatInfo::set_CurrencyDecimalSeparator method
 
 
-يضبط فاصل الفاصلة العشرية للعملة.
+يضبط فاصل الأرقام العشرية للعملة.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | فاصل عشري للعملة. |
+| القيمة | const String\& | فاصل العملة العشري. |
 
 ## انظر أيضًا
 

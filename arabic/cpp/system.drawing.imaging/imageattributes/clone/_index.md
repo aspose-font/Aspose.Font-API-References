@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::Clone طريقة"
-linktitle: "استنساخ"
+title: "System::Drawing::Imaging::ImageAttributes::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ImageAttributes::Clone. ينشئ نسخة من الكائن الحالي في C++."
+description: "طريقة System::Drawing::Imaging::ImageAttributes::Clone. تُنشئ نسخة من الكائن الحالي في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing.imaging/imageattributes/clone/
@@ -19,12 +19,11 @@ SharedPtr<ImageAttributes> System::Drawing::Imaging::ImageAttributes::Clone()
 
 ### ReturnValue
 
-كائن [ImageAttributes](../) وهو نسخة مطابقة تمامًا من الكائن الحالي.
+كائن [ImageAttributes](../) هو نسخة مطابقة تمامًا من الكائن الحالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ImageAttributes](../)
 * Class [ImageAttributes](../)
 * Namespace [System::Drawing::Imaging](../../)
 * Library [Aspose.Font for C++](../../../)

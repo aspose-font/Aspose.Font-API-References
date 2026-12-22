@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::EndSend method"
+title: "طريقة System::Net::Sockets::Socket::EndSend"
 linktitle: "EndSend"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::Socket::EndSend. تنتظر حتى تكتمل عملية الإرسال غير المتزامنة المحددة في C++."
+description: "طريقة System::Net::Sockets::Socket::EndSend. ينتظر حتى يكتمل عملية الإرسال غير المتزامنة المحددة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.sockets/socket/endsend/
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::Socket::EndSend(System::SharedPtr<IAsyncResult> as
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل عملية إرسال غير متزامنة. |
-| errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الإرسال. |
+| errorCode | SocketError\& | معامل الإخراج حيث سيتم تعيين رمز الخطأ عندما تفشل عملية الإرسال. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::Register طريقة"
-linktitle: "تسجيل"
+title: "طريقة System::Threading::CancellationToken::Register"
+linktitle: "Register"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::CancellationToken::Register. تسجل رد نداء سيتم استدعاؤه عندما يُطلب الإلغاء في C++."
+description: "طريقة System::Threading::CancellationToken::Register. تسجل ردًا نداءً سيتم استدعاؤه عند طلب الإلغاء في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading/cancellationtoken/register/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/cancellationtoken/register/
 ## CancellationToken::Register method
 
 
-يسجل استدعاءً عكسيًا سيتم استدعاؤه عند طلب الإلغاء.
+يسجل رد نداء سيتم استدعاؤه عندما يُطلب الإلغاء.
 
 ```cpp
 CancellationTokenRegistration System::Threading::CancellationToken::Register(const Action<> &callback) const
@@ -19,16 +19,16 @@ CancellationTokenRegistration System::Threading::CancellationToken::Register(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| callback | const Action<>\& | الـ [Action<>](../../../system/action/) للتنفيذ عندما يُطلب الإلغاء. |
+| callback | const Action<>\& | الإجراء [Action<>](../../../system/action/) الذي سيتم تنفيذه عند طلب الإلغاء. |
 
 ### ReturnValue
 
-كائن [CancellationTokenRegistration](../../cancellationtokenregistration/) يمكن استخدامه لإلغاء تسجيل رد النداء.
+كائن [CancellationTokenRegistration](../../cancellationtokenregistration/) يمكن استخدامه لإلغاء تسجيل دالة رد النداء.
 ## ملاحظات
 
 
 
-إذا كان الإلغاء قد طُلب بالفعل، سيتم استدعاء رد النداء فورًا.
+إذا تم طلب الإلغاء بالفعل، سيتم استدعاء دالة رد النداء فوراً.
 
 ## انظر أيضًا
 

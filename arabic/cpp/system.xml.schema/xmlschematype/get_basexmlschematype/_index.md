@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType طريقة"
 linktitle: "get_BaseXmlSchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType طريقة. تُرجع قيمة ما بعد التجميع للنوع الأساسي لهذا النوع المخطط في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType طريقة. يُرجع قيمة ما بعد التجميع للنوع الأساسي لهذا النوع المخطط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschematype/get_basexmlschematype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_basexmlschematype/
 ## XmlSchemaType::get_BaseXmlSchemaType method
 
 
-يرجع القيمة بعد التجميع للنوع الأساسي لهذا النوع في المخطط.
+يعيد قيمة ما بعد التجميع للنوع الأساسي لهذا النوع من المخطط.
 
 ```cpp
 SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType()
@@ -24,7 +24,6 @@ SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaTy
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

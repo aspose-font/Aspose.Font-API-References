@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::get_Count طريقة"
+title: "System::Net::WebHeaderCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::get_Count طريقة. يرجع عدد العناصر في المجموعة في C++."
+description: "System::Net::WebHeaderCollection::get_Count method. يرجع عدد العناصر في المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webheadercollection/get_count/

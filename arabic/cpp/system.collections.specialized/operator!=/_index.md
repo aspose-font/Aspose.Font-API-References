@@ -19,12 +19,12 @@ bool System::Collections::Specialized::operator!=(BitVector32::Section a, BitVec
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | BitVector32::Section | - الكائن الأول للمقارنة |
+| a | BitVector32::Section | - الكائن الأول للمقارنة |
 | b | BitVector32::Section | - الكائن الثاني للمقارنة |
 
 ### ReturnValue
 
-صحيح إذا لم تكونا غير متساويتين، وإلا - خطأ.
+true إذا كان غير متساويين، وإلا - false.
 
 ## انظر أيضًا
 

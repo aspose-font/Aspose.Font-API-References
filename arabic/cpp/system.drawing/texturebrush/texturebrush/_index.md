@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::TextureBrush منشئ"
+title: "منشئ System::Drawing::TextureBrush::TextureBrush"
 linktitle: "TextureBrush"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::TextureBrush::TextureBrush منشئ. ينشئ نسخة جديدة من فئة TextureBrush التي تستخدم الصورة المحددة في C++."
+description: "منشئ System::Drawing::TextureBrush::TextureBrush. ينشئ نسخة جديدة من فئة TextureBrush تستخدم الصورة المحددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/texturebrush/texturebrush/
@@ -19,9 +19,9 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صورة | const SharedPtr\<Image\>\& | صورة تُستخدم بواسطة الفرشاة لملء داخل الشكل |
-| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تكرار كائن الفرشاة |
-| dst_rect | مستطيل | يحدد المستطيل المحيط للفرشاة |
+| صورة | const SharedPtr\<Image\>\& | صورة يستخدمها الفرشاة لملء داخل الشكل |
+| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تجانب كائن الفرشاة |
+| dst_rect | مستطيل | يحدد المستطيل الحدودي للفرشاة |
 
 ## انظر أيضًا
 
@@ -44,9 +44,9 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صورة | const SharedPtr\<Image\>\& | صورة تُستخدم بواسطة الفرشاة لملء داخل الشكل |
-| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تكرار كائن الفرشاة |
-| dst_rect | RectangleF | يحدد المستطيل المحيط للفرشاة |
+| صورة | const SharedPtr\<Image\>\& | صورة يستخدمها الفرشاة لملء داخل الشكل |
+| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تجانب كائن الفرشاة |
+| dst_rect | RectangleF | يحدد المستطيل الحدودي للفرشاة |
 
 ## انظر أيضًا
 
@@ -69,8 +69,8 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صورة | const SharedPtr\<Image\>\& | صورة تُستخدم بواسطة الفرشاة لملء داخل الشكل |
-| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تكرار كائن الفرشاة |
+| صورة | const SharedPtr\<Image\>\& | صورة يستخدمها الفرشاة لملء داخل الشكل |
+| wrap_mode | Drawing2D::WrapMode | يحدد كيفية تجانب كائن الفرشاة |
 
 ## انظر أيضًا
 
@@ -92,9 +92,9 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صورة | const SharedPtr\<Image\>\& | صورة تُستخدم بواسطة الفرشاة لملء داخل الشكل |
-| dst_rect | مستطيل | يحدد المستطيل المحيط للفرشاة |
-| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | سمات الصورة |
+| صورة | const SharedPtr\<Image\>\& | صورة يستخدمها الفرشاة لملء داخل الشكل |
+| dst_rect | مستطيل | يحدد المستطيل الحدودي للفرشاة |
+| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | خصائص الصورة |
 
 ## انظر أيضًا
 
@@ -117,9 +117,9 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| صورة | const SharedPtr\<Image\>\& | صورة تُستخدم بواسطة الفرشاة لملء داخل الشكل |
-| dst_rect | RectangleF | يحدد المستطيل المحيط للفرشاة |
-| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | سمات الصورة |
+| صورة | const SharedPtr\<Image\>\& | صورة يستخدمها الفرشاة لملء داخل الشكل |
+| dst_rect | RectangleF | يحدد المستطيل الحدودي للفرشاة |
+| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | خصائص الصورة |
 
 ## انظر أيضًا
 

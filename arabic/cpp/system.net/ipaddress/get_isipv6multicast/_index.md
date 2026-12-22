@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::get_IsIPv6Multicast طريقة"
 linktitle: "get_IsIPv6Multicast"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::get_IsIPv6Multicast طريقة. تُرجِع قيمة تُشير إلى ما إذا كان العنوان عنوان IPv6 متعدد البث عالمي في C++."
+description: "System::Net::IPAddress::get_IsIPv6Multicast طريقة. تُرجع قيمة تُشير إلى ما إذا كان العنوان عنوان IPv6 متعدد البث عالمي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/ipaddress/get_isipv6multicast/

@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::TtfHelpers::HelpersFactory"
+title: "Aspose::Font::TtfHelpers::HelpersFactory فئة"
 linktitle: "HelpersFactory"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::TtfHelpers::HelpersFactory. إنشاء كائنات متعلقة بنطاق TtfHelpers في C++."
+description: "Aspose::Font::TtfHelpers::HelpersFactory فئة. ينشئ كائنات متعلقة بمساحة الأسماء TtfHelpers في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttfhelpers/helpersfactory/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttfhelpers/helpersfactory/
 ## HelpersFactory class
 
 
-إنشاء كائنات متعلقة بنطاق [TtfHelpers](../).
+ينشئ كائنات مرتبطة بـ مساحة الاسم [TtfHelpers](../).
 
 ```cpp
 class HelpersFactory
@@ -20,7 +20,7 @@ class HelpersFactory
 
 | طريقة | الوصف |
 | --- | --- |
-| static [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Ttf::TtfFont\>, System::SharedPtr\<Ttf::TtfFont\>) | إنشاء نسخة [IFontCharactersMerger](../ifontcharactersmerger/). |
+| static [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Ttf::TtfFont\>\&, const System::SharedPtr\<Ttf::TtfFont\>\&) | ينشئ مثيلًا لـ [IFontCharactersMerger](../ifontcharactersmerger/). |
 | [HelpersFactory](./helpersfactory/)() |  |
 ## انظر أيضًا
 

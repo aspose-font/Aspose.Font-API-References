@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric"
+title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric فئة"
 linktitle: "LongVerMetric"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric. تمثل سجل المقاييس العمودية في C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric فئة. يمثل سجل المقاييس العمودية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/
 ## LongVerMetric class
 
 
-تمثل سجل المقاييس العمودية.
+يمثل سجل المقاييس العمودية.
 
 ```cpp
 class LongVerMetric : public System::Object,
@@ -21,8 +21,8 @@ class LongVerMetric : public System::Object,
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_AdvanceHeight](./get_advanceheight/)() const | يسترجع قيمة ارتفاع التقدم. |
-| [get_TopSideBearing](./get_topsidebearing/)() const | يسترجع قيمة الحافة الجانبية العليا. |
+| [get_AdvanceHeight](./get_advanceheight/)() const | يحصل على قيمة ارتفاع التقدم. |
+| [get_TopSideBearing](./get_topsidebearing/)() const | يحصل على قيمة التحمل الجانبي العلوي. |
 | [LongVerMetric](./longvermetric/)() |  |
 ## انظر أيضًا
 

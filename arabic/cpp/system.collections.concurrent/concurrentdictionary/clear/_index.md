@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Concurrent::ConcurrentDictionary::Clear"
-linktitle: "Clear"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Clear طريقة"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::Clear method. يحذف جميع العناصر في الحاوية في C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Clear طريقة. يحذف جميع العناصر في الحاوية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.concurrent/concurrentdictionary/clear/

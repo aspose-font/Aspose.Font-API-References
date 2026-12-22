@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Thread::Start"
-linktitle: "ابدأ"
+linktitle: "Start"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::Start. يبدأ الخيط باستخدام كائن حجة فارغ في C++."
+description: "طريقة System::Threading::Thread::Start. تبدأ الخيط باستخدام كائن حجة فارغ في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.threading/thread/start/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaCollection::idx_get"
+title: "System::Xml::Schema::XmlSchemaCollection::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaCollection::idx_get. تُرجع XmlSchema المرتبط بعنوان مساحة الاسم المعطى في C++."
+description: "System::Xml::Schema::XmlSchemaCollection::idx_get طريقة. إرجاع XmlSchema المرتبط بعنوان مساحة الاسم المعطى في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.schema/xmlschemacollection/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacollection/idx_get/
 ## XmlSchemaCollection::idx_get method
 
 
-تُرجع [XmlSchema](../../xmlschema/) المرتبط بعنوان مساحة الاسم المعطى.
+إرجاع [XmlSchema](../../xmlschema/) المرتبط بعنوان مساحة الاسم المعطى.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const String &ns)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const Str
 
 ### ReturnValue
 
-الـ[XmlSchema](../../xmlschema/) المرتبط بعنوان مساحة الاسم؛ **nullptr** إذا لم يكن هناك مخطط محمَّل مرتبط بالمساحة المعطاة أو إذا كانت المساحة مرتبطة بمخطط XDR.
+الـ [XmlSchema](../../xmlschema/) المرتبط بعنوان مساحة الاسم؛ **nullptr** إذا لم يكن هناك مخطط محمَّل مرتبط بعنوان مساحة الاسم المعطى أو إذا كان عنوان مساحة الاسم مرتبطًا بمخطط XDR.
 
 ## انظر أيضًا
 

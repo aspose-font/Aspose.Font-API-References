@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::StringInfo::set_String"
 linktitle: "set_String"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::StringInfo::set_String. تعيين قيمة كائن StringInfo في C++."
+description: "طريقة System::Globalization::StringInfo::set_String. يضبط قيمة كائن StringInfo في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/stringinfo/set_string/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/stringinfo/set_string/
 ## StringInfo::set_String method
 
 
-تعيين قيمة كائن [StringInfo](../).
+يضبط قيمة كائن [StringInfo](../).
 
 ```cpp
 void System::Globalization::StringInfo::set_String(const String &value)

@@ -2,7 +2,7 @@
 title: "طريقة System::Runtime::Serialization::SerializationInfo::GetValue"
 linktitle: "GetValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::Serialization::SerializationInfo::GetValue. تسترجع قيمة من مخزن SerializationInfo. غير مُنفّذة في C++."
+description: "طريقة System::Runtime::Serialization::SerializationInfo::GetValue. تسترجع قيمة من مخزن SerializationInfo. غير مُنفذة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.serialization/serializationinfo/getvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.runtime.serialization/serializationinfo/getvalue/
 ## SerializationInfo::GetValue method
 
 
-تسترجع قيمة من مخزن [SerializationInfo](../). غير مُنفّذة.
+تسترجع قيمة من مخزن [SerializationInfo](../). غير مُنفذة.
 
 ```cpp
 System::SharedPtr<System::Object> System::Runtime::Serialization::SerializationInfo::GetValue(const System::String &name, const System::TypeInfo &type)

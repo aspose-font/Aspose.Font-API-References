@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::From حقل"
 linktitle: "From"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::From حقل. اسم رأس ''From'' في C++."
+description: "System::Net::HttpKnownHeaderNames::From حقل. اسم الرأس ''From'' في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.net/httpknownheadernames/from/

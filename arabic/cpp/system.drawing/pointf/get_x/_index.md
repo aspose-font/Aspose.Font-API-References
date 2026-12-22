@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/get_x/
 ## PointF::get_X method
 
 
-يرجع قيمة إحداثي X التي يمثلها الكائن الحالي.
+يعيد قيمة إحداثي X التي يمثلها الكائن الحالي.
 
 ```cpp
 float System::Drawing::PointF::get_X() const

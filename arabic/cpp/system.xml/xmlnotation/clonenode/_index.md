@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::CloneNode method"
+title: "طريقة System::Xml::XmlNotation::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNotation::CloneNode method. ينشئ نسخة مكررة من هذه العقدة. لا يمكن استنساخ عقد التدوين. استدعاء هذه الطريقة على كائن XmlNotation يطرح استثناءً في C++."
+description: "طريقة System::Xml::XmlNotation::CloneNode. تُنشئ نسخة مكررة من هذه العقدة. لا يمكن استنساخ عقد Notation. استدعاء هذه الطريقة على كائن XmlNotation يُثير استثناءً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlnotation/clonenode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/clonenode/
 ## XmlNotation::CloneNode method
 
 
-ينشئ نسخة مكررة من هذه العقدة. لا يمكن استنساخ عقد التدوين. استدعاء هذه الطريقة على كائن [XmlNotation](../) يطرح استثناءً.
+تُنشئ نسخة مكررة من هذه العقدة. لا يمكن استنساخ عقد Notation. استدعاء هذه الطريقة على كائن [XmlNotation](../) يُثير استثناءً.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNotation::CloneNode(bool deep) override
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNotation::CloneNode(bool deep) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| deep | bool | **true** لاستنساخ الشجرة الفرعية تحت العقدة المحددة بشكل متكرر؛ **false** لاستنساخ العقدة نفسها فقط. |
+| عميق | bool | **true** لاستنساخ الشجرة الفرعية تحت العقدة المحددة بشكل متكرر؛ **false** لاستنساخ العقدة نفسها فقط. |
 
 ### ReturnValue
 

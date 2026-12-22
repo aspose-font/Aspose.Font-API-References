@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle method"
 linktitle: "get_Handle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle طريقة. يحصل على مقبض لسياق شهادة Microsoft Cryptographic API في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle method. يحصل على مقبض لسياق شهادة Microsoft Cryptographic API في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/get_handle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/get_h
 ## X509Certificate::get_Handle method
 
 
-يحصل على مقبض لسياق شهادة Microsoft Cryptographic API.
+يسترجع مقبضًا لسياق شهادة Microsoft Cryptographic API.
 
 ```cpp
 IntPtr System::Security::Cryptography::X509Certificates::X509Certificate::get_Handle() const
@@ -19,7 +19,7 @@ IntPtr System::Security::Cryptography::X509Certificates::X509Certificate::get_Ha
 
 ### ReturnValue
 
-دائمًا يُعيد 0.
+دائمًا يُرجع 0.
 
 ## انظر أيضًا
 

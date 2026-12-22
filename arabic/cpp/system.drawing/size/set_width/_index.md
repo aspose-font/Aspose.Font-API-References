@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Size::set_Width"
+title: "System::Drawing::Size::set_Width طريقة"
 linktitle: "set_Width"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Size::set_Width. تعيين قيمة العرض التي يمثلها الكائن الحالي في C++."
+description: "System::Drawing::Size::set_Width طريقة. يحدد قيمة العرض التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing/size/set_width/
@@ -19,7 +19,7 @@ void System::Drawing::Size::set_Width(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

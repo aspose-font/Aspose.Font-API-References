@@ -14,7 +14,8 @@ url: /ar/cpp/system.collections.generic/baseset/
 
 ```cpp
 template<typename T,typename SET_T>class BaseSet : public virtual System::Object,
-                                                   public System::Collections::Generic::ICollection<T>
+                                                   public System::Collections::Generic::ICollection<T>,
+                                                   public System::Collections::Generic::IReadOnlyCollection<T>
 ```
 
 ## Nested classes
@@ -26,19 +27,20 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | --- | --- |
 | [_add_range](./_add_range/)(std::initializer_list\<T\>) | خاص بـ C++. |
 | [Add](./add/)(const T\&) override | يضيف عنصرًا إلى المجموعة. |
-| [begin](./begin/)() const | يحصل على مكرر للعنصر الأول في المجموعة المؤهلة بـ const. |
-| [cbegin](./cbegin/)() const | يحصل على مكرر للعنصر الأول المؤهل بـ const في المجموعة. |
-| [cend](./cend/)() const | يحصل على مكرر لعنصر غير موجود مؤهل بـ const خلف نهاية المجموعة. |
+| [begin](./begin/)() const | يحصل على مكرّر للعنصر الأول في المجموعة المؤهلة بـ const. |
+| [cbegin](./cbegin/)() const | يحصل على مكرّر للعنصر الأول المؤهل بـ const في المجموعة. |
+| [cend](./cend/)() const | يحصل على مكرّر لعنصر غير موجود مؤهل بـ const خلف نهاية المجموعة. |
 | [Clear](./clear/)() override | يحذف جميع العناصر في المجموعة. |
 | [Contains](./contains/)(const T\&) const override | يتحقق مما إذا كان العنصر موجودًا في المجموعة. |
 | [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | ينسخ محتويات التجزئة إلى عناصر المصفوفة الموجودة. |
-| [data](./data/)() | مُدخل للوصول إلى بنية البيانات الأساسية. |
-| [data](./data/)() const | مُدخل للوصول إلى بنية البيانات الأساسية. |
-| [end](./end/)() const | يحصل على مكرر لعنصر غير موجود خلف نهاية المجموعة المؤهلة بـ const. |
+| [data](./data/)() | مُستَخدِم بنية البيانات الأساسية. |
+| [data](./data/)() const | مُستَخدِم بنية البيانات الأساسية. |
+| [end](./end/)() const | يحصل على مكرّر لعنصر غير موجود خلف نهاية المجموعة المؤهلة بـ const. |
 | [get_Count](./get_count/)() const override | يحصل على عدد العناصر في المجموعة. |
-| [GetEnumerator](./getenumerator/)() override | ينشئ مُعدِّد. |
+| [GetEnumerator](./getenumerator/)() override | ينشئ المُعدِّد. |
 | [Remove](./remove/)(const T\&) override | يزيل العنصر من المجموعة. |
 | [TryAdd](./tryadd/)(const T\&) | يضيف عنصرًا إلى المجموعة. |
+| [UnionWith](./unionwith/)(const SharedPtr\<IEnumerable\<T\>\>\&) |  |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | يحصل على تنفيذ begin const iterator للحاوية الحالية. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | يحصل على تنفيذ begin iterator للحاوية الحالية. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | يحصل على تنفيذ end const iterator للحاوية الحالية. |
@@ -47,11 +49,11 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [BaseType](./basetype/) | الواجهة المُنفذة. |
-| [const_iterator](./const_iterator/) | نوع المكرر الثابت. |
-| [IEnumerablePtr](./ienumerableptr/) | مؤشر واجهة قابلة للتعداد. |
+| [BaseType](./basetype/) | واجهة مُنفذة. |
+| [const_iterator](./const_iterator/) | نوع المكرِّر الثابت. |
+| [IEnumerablePtr](./ienumerableptr/) | مؤشر واجهة Enumerable. |
 | [IEnumeratorPtr](./ienumeratorptr/) | مؤشر [Enumerator](./enumerator/). |
-| [iterator](./iterator/) | نوع المكرر. |
+| [iterator](./iterator/) | نوع المكرِّر. |
 | [set_t](./set_t/) | نوع البيانات الأساسي. |
 | [ThisPtr](./thisptr/) | نوع المؤشر. |
 | [ThisType](./thistype/) | النوع الذاتي. |
@@ -60,5 +62,6 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 
 * Class [Object](../../system/object/)
 * Class [ICollection](../icollection/)
+* Class [IReadOnlyCollection](../ireadonlycollection/)
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

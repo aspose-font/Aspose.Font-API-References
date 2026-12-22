@@ -1,5 +1,5 @@
 ---
-title: "تعريف النوع System::Xml::XmlWriterSettings::Ptr typedef"
+title: "System::Xml::XmlWriterSettings::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Xml::XmlWriterSettings::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlwritersettings/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::XmlWriterSettings::Ptr =  SharedPtr<XmlWriterSettings>
+using System::Xml::XmlWriterSettings::Ptr = SharedPtr<XmlWriterSettings>
 ```
 
 ## انظر أيضًا

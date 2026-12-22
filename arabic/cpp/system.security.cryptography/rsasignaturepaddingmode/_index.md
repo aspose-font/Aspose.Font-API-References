@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Security::Cryptography::RSASignaturePaddingMode"
+title: "System::Security::Cryptography::RSASignaturePaddingMode تعداد"
 linktitle: "RSASignaturePaddingMode"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Security::Cryptography::RSASignaturePaddingMode. وضع الحشو المستخدم مع عمليات إنشاء أو التحقق من توقيع RSA في C++."
+description: "System::Security::Cryptography::RSASignaturePaddingMode تعداد. وضع الحشو المستخدم مع عمليات إنشاء أو تحقق توقيع RSA في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system.security.cryptography/rsasignaturepaddingmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsasignaturepaddingmode/
 ## RSASignaturePaddingMode enum
 
 
-وضع الحشو المستخدم مع عمليات إنشاء أو التحقق من توقيع [RSA](../rsa/).
+وضع الحشو المستخدم مع عمليات إنشاء أو تحقق توقيع [RSA](../rsa/).
 
 ```cpp
 enum class RSASignaturePaddingMode
@@ -20,7 +20,7 @@ enum class RSASignaturePaddingMode
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Pkcs1 | 0 | PKCS #1 الإصدار 1.5. |
+| Pkcs1 | 0 | PKCS #1 v1.5. |
 | Pss | 1 | مخطط توقيع احتمالي. |
 
 ## انظر أيضًا

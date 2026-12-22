@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::ToString طريقة"
+title: "طريقة Aspose::Font::Glyphs::GlyphId::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphId::ToString طريقة. يرجع تمثيلًا نصيًا لمعرف الشكل في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphId::ToString. تُرجع تمثيلًا نصيًا لمعرف glyph في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.glyphs/glyphid/tostring/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.glyphs/glyphid/tostring/
 ## GlyphId::ToString method
 
 
-يرجع تمثيل السلسلة لمعرفة الحرف.
+يعيد التمثيل النصي لمعّرف القالب.
 
 ```cpp
-System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
+System::String Aspose::Font::Glyphs::GlyphId::ToString() const override=0
 ```
 
 
 ### ReturnValue
 
-معرف glyph
+معرف الشكل
 
 ## انظر أيضًا
 

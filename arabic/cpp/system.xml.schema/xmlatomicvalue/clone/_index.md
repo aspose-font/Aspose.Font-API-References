@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Xml::Schema::XmlAtomicValue::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlAtomicValue::Clone. تُرجع نسخة من كائن XmlAtomicValue هذا في C++."
 type: docs

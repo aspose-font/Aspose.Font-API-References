@@ -1,8 +1,8 @@
 ---
-title: "منشئ NetworkStream في System::Net::Sockets::NetworkStream"
+title: "منشئ System::Net::Sockets::NetworkStream::NetworkStream"
 linktitle: "NetworkStream"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ NetworkStream في System::Net::Sockets::NetworkStream. ينشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Sockets::NetworkStream::NetworkStream. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.sockets/networkstream/networkstream/
@@ -19,7 +19,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس المستخدم لإرسال واستقبال البيانات. |
+| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس الذي يُستخدم لإرسال واستقبال البيانات. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس المستخدم لإرسال واستقبال البيانات. |
-| ownsSocket | bool | قيمة تشير إلى ما إذا كان الكائن الحالي يتولى ملكية المقبس المحدد عندما تكون القيمة true. |
+| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس الذي يُستخدم لإرسال واستقبال البيانات. |
+| ownsSocket | bool | قيمة تشير إلى ما إذا كانت النسخة الحالية تتولى ملكية المقبس المحدد عندما تكون القيمة صحيحة. |
 
 ## انظر أيضًا
 
@@ -62,9 +62,9 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس المستخدم لإرسال واستقبال البيانات. |
+| مقبس | System::SharedPtr\<System::Net::Sockets::Socket\> | المقبس الذي يُستخدم لإرسال واستقبال البيانات. |
 | وصول | System::IO::FileAccess | يحدد نوع الوصول الممنوح للنسخة عبر المقبس المحدد. |
-| ownsSocket | bool | قيمة تشير إلى ما إذا كان الكائن الحالي يتولى ملكية المقبس المحدد عندما تكون القيمة true. |
+| ownsSocket | bool | قيمة تشير إلى ما إذا كانت النسخة الحالية تتولى ملكية المقبس المحدد عندما تكون القيمة صحيحة. |
 
 ## انظر أيضًا
 

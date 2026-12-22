@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stdhw/
 ## PrivateDictDataProvider::set_StdHW method
 
 
-الحصول على/تعيين StdHW.
+يحصل/يضبط StdHW.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StdHW(int32_t value)

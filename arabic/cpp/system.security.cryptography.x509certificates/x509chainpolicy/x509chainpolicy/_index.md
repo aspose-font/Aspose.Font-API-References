@@ -1,5 +1,5 @@
 ---
-title: "منشئ X509ChainPolicy في System::Security::Cryptography::X509Certificates::X509ChainPolicy"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::X509ChainPolicy منشئ"
 linktitle: "X509ChainPolicy"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام منشئ X509ChainPolicy في فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy في C++."

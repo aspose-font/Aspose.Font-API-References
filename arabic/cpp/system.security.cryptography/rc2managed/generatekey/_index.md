@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::GenerateKey طريقة"
+title: "طريقة System::Security::Cryptography::RC2Managed::GenerateKey"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RC2Managed::GenerateKey طريقة. ينشئ مفتاحًا عشوائيًا ويخزنه في داخل algorithm''s في C++."
+description: "طريقة System::Security::Cryptography::RC2Managed::GenerateKey. تنشئ مفتاحًا عشوائيًا وتخزنه في داخل الخوارزمية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/rc2managed/generatekey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rc2managed/generatekey/
 ## RC2Managed::GenerateKey method
 
 
-ينشئ مفتاحًا عشوائيًا ويخزنها في داخل الخوارزمية.
+ينشئ مفتاحًا عشوائيًا ويخزنه في داخل الخوارزمية.
 
 ```cpp
 void System::Security::Cryptography::RC2Managed::GenerateKey() override

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::SignData"
+title: "System::Security::Cryptography::ECDsa::SignData طريقة"
 linktitle: "SignData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::SignData. يحسب قيمة الهاش لمصفوفة البيانات المحددة باستخدام خوارزمية الهاش المحددة، ويوقع النتيجة في C++."
+description: "System::Security::Cryptography::ECDsa::SignData طريقة. يحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة، ويوقع النتيجة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/ecdsa/signdata/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا
@@ -40,9 +40,9 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لاستخدامها كبيانات إدخال. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لاستخدامها كبيانات مدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا
@@ -54,7 +54,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 ## ECDsa::SignData(const StreamPtr\&, const HashAlgorithmName\&) method
 
 
-يحسب قيمة التجزئة لتدفق البيانات الثنائية المحدد باستخدام خوارزمية التجزئة المحددة، ويوقع النتيجة.
+يحسب قيمة التجزئة لتدفق الباينري المحدد باستخدام خوارزمية التجزئة المحددة، ويوقع النتيجة.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
@@ -63,7 +63,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const Strea
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | تيار ثنائي. |
+| دفق | const StreamPtr\& | دفق ثنائي. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. إرجاع توقيع ECDSA للبيانات المدخلة. |
 
 ## انظر أيضًا

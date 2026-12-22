@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::GetLeapMonth طريقة"
+title: "طريقة System::Globalization::HijriCalendar::GetLeapMonth"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HijriCalendar::GetLeapMonth طريقة. معلومات RTTI في C++."
+description: "طريقة System::Globalization::HijriCalendar::GetLeapMonth. معلومات RTTI في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/hijricalendar/getleapmonth/
@@ -38,7 +38,7 @@ int System::Globalization::HijriCalendar::GetLeapMonth(int year, int era) const 
 
 ### ReturnValue
 
-الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم تكن السنة لها شهر كبيس.
+الشهر الكبيس للسنة المحددة من العصر المحدد أو صفر إذا لم يكن للسنة شهر كبيس.
 
 ## انظر أيضًا
 

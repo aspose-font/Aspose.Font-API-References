@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA384Managed::SHA384Managed constructor"
+title: "منشئ System::Security::Cryptography::SHA384Managed::SHA384Managed"
 linktitle: "SHA384Managed"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SHA384Managed::SHA384Managed constructor. مُنشئ في C++."
+description: "منشئ System::Security::Cryptography::SHA384Managed::SHA384Managed. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/sha384managed/sha384managed/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/sha384managed/sha384managed/
 ## SHA384Managed::SHA384Managed constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::SHA384Managed::SHA384Managed()

@@ -2,25 +2,25 @@
 title: "طريقة Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph"
 linktitle: "RenderGlyph"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph. تصيّر الحرف في C++."
+description: "طريقة Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph. يرسم الحرف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderers/glyphrendererbase/renderglyph/
 ---
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-يرسم الرمز.
+يرسم glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | فهرس الحرف الفعلي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
+| font | const System::SharedPtr\<IFont\>\& | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | فهرس الحرف الفيزيائي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
 
 ## انظر أيضًا
 
@@ -30,22 +30,22 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-يرسم الرمز، وهو هدف هذه النسخة المحملة الزائدة - لاستخدامها مع ذاكرة التخزين المؤقت للرموز.
+يرسم glyph، وهو هدف هذا الإصدار المحمل - لاستخدامه مع ذاكرة التخزين المؤقت للـ glyphs.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | الخط الذي يحتوي على الحرف. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | فهرس الحرف الفعلي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
-| glyph | System::SharedPtr\<Glyphs::Glyph\> | الحرف لتصييره. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | المصفوفة التي تُطبق على إحداثيات الحرف. |
+| خط | const System::SharedPtr\<IFont\>\& | الخط الذي يحتوي على الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | فهرس الحرف الفيزيائي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
+| حرف | const System::SharedPtr\<Glyphs::Glyph\>\& | الحرف المراد رسمه. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ## انظر أيضًا
 
@@ -57,21 +57,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-يرسم الرمز.
+يرسم glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | فهرس الحرف الفعلي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | المصفوفة التي تُطبق على إحداثيات الحرف. |
+| font | const System::SharedPtr\<IFont\>\& | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | فهرس الحرف الفيزيائي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ## انظر أيضًا
 
@@ -82,20 +82,20 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t) method
 
 
-يرسم الرمز.
+يرسم glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
-| glyphIndex | uint32_t | فهرس الحرف الفعلي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
+| font | const System::SharedPtr\<IFont\>\& | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
+| glyphIndex | uint32_t | فهرس الحرف الفيزيائي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
 
 ## انظر أيضًا
 
@@ -104,21 +104,21 @@ void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<I
 * Class [GlyphRendererBase](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## GlyphRendererBase::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t, System::SharedPtr\<TransformationMatrix\>) method
+## GlyphRendererBase::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
-يرسم الرمز.
+يرسم glyph.
 
 ```cpp
-void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix) override
+void Aspose::Font::Renderers::GlyphRendererBase::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font | System::SharedPtr\<IFont\> | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
-| glyphIndex | uint32_t | فهرس الحرف الفعلي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | المصفوفة التي تُطبق على إحداثيات الحرف. |
+| font | const System::SharedPtr\<IFont\>\& | الـ[Font](../../../aspose.font/font/) الذي يحتوي على الحرف. |
+| glyphIndex | uint32_t | فهرس الحرف الفيزيائي داخل [Font](../../../aspose.font/font/). لاحظ أن هذا ليس يونيكود. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
 ## انظر أيضًا
 

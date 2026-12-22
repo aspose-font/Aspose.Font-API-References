@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute طريقة"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute طريقة. يضبط XmlSchemaAnyAttribute لاستخدامه كقيمة للخاصية في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute طريقة. يضبط XmlSchemaAnyAttribute لاستخدامه في قيمة السمة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribut
 ## XmlSchemaSimpleContentRestriction::set_AnyAttribute method
 
 
-يضبط [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لاستخدامه كقيمة للخاصية.
+يضبط [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) لاستخدامه في قيمة السمة.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaAnyAttribute\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

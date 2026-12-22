@@ -1,10 +1,10 @@
 ---
 title: "طريقة System::DynamicCastArray"
-linktitle: "تحويل مصفوفة ديناميكي"
+linktitle: "تحويل_ديناميكي_مصفوفة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::DynamicCastArray. تقوم بتحويل عناصر المصفوفة المحددة إلى نوع مختلف في C++."
 type: docs
-weight: 18000
+weight: 19500
 url: /ar/cpp/system/dynamiccastarray/
 ---
 ## System::DynamicCastArray method
@@ -20,18 +20,18 @@ template<class To,class From> SharedPtr<Array<To>> System::DynamicCastArray(cons
 | معامل | الوصف |
 | --- | --- |
 | إلى | النوع الذي سيتم تحويل عناصر المصفوفة المحددة إليه |
-| From | نوع عناصر العناصر في المصفوفة التي سيتم تحويلها |
+| From | نوع عناصر المصفوفة التي سيتم تحويلها |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| from | const SharedPtr\<Array\<From\>\>\& | مؤشر مشترك إلى المصفوفة التي تحتوي على العناصر التي سيتم تحويلها |
+| من | const SharedPtr\<Array\<From\>\>\& | مؤشر مشترك إلى المصفوفة التي تحتوي على العناصر المراد تحويلها |
 
 ### ReturnValue
 
 مؤشر إلى مصفوفة جديدة تحتوي على عناصر من النوع **To** مكافئة لعناصر **from**
 
 ## Deprecated
-مضاف للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
+تمت الإضافة للتوافق مع الإصدارات السابقة. استخدم ExplicitCast بدلاً من ذلك.
 
 ## انظر أيضًا
 

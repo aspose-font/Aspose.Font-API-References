@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::GetEnumerator طريقة"
+title: "System::Collections::Specialized::StringCollection::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::GetEnumerator طريقة. يحصل على المُعدِّد الذي يتنقل عبر المجموعة الحالية في C++."
+description: "System::Collections::Specialized::StringCollection::GetEnumerator method. يحصل على المُعدِّد الذي يتنقل عبر المجموعة الحالية في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.specialized/stringcollection/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/getenumerator/
 ## StringCollection::GetEnumerator method
 
 
-يحصل على المُعدِّد الذي يتنقل عبر المجموعة الحالية.
+يحصل على المكرِّر الذي يتنقل عبر المجموعة الحالية.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<System::String>> System::Collections::Specialized::StringCollection::GetEnumerator() override

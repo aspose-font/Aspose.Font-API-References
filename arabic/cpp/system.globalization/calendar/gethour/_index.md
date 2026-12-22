@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetHour(DateTime time) const
 
 ### ReturnValue
 
-الساعات في نقطة الوقت التي مرت.
+الساعات في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

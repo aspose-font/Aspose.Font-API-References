@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash طريقة"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash. تتحقق من صحة توقيع التجزئة المحددة في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash طريقة. يتحقق من أن توقيع التجزئة المحددة صالح في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/verifyhash/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/verifyhash/
 ## RSACryptoServiceProvider::VerifyHash(ByteArrayPtr, ByteArrayPtr, const HashAlgorithmName\&, SharedPtr\<RSASignaturePadding\>) method
 
 
-يتحقق من صحة توقيع التجزئة المحددة.
+يتحقق من أن توقيع التجزئة المحددة صالح.
 
 ```cpp
 bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteArrayPtr hash, ByteArrayPtr signature, const HashAlgorithmName &hash_algorithm, SharedPtr<RSASignaturePadding> padding) override
@@ -19,10 +19,10 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteAr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | قيمة التجزئة للبيانات الموقّعة. |
+| تجزئة | ByteArrayPtr | قيمة التجزئة للبيانات الموقعة. |
 | التوقيع | ByteArrayPtr | بيانات التوقيع. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. |
-| حشو | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع true إذا كان التوقيع صالحًا، وإلا - false. |
+| حشو | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع true إذا كانت التوقيع صالحة، وإلا - false. |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgb_hash | const ByteArrayPtr\& | الهاش المحسوب للبيانات المستلمة. |
+| rgb_hash | const ByteArrayPtr\& | تم حساب التجزئة للبيانات المستلمة. |
 | str | const String\& | اسم خوارزمية التجزئة المستخدمة. |
 | rgb_signature | const ByteArrayPtr\& | التوقيع كما تم استلامه. |
 

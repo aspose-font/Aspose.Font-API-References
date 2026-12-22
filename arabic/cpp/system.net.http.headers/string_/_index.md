@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String > class"
+title: "فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >"
 linktitle: "String >"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String > class. التخصيص الجزئي لقالب HttpHeaderValueCollection لنوع String. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >. التخصيص الجزئي لقالب HttpHeaderValueCollection لنوع String. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.http.headers/string_/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/string_/
 ## String > class
 
 
-التخصيص الجزئي لقالب [HttpHeaderValueCollection](../httpheadervaluecollection/) لنوع [String](../../system/string/). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+التخصيص الجزئي لقالب [HttpHeaderValueCollection](../httpheadervaluecollection/) لنوع [String](../../system/string/). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class String > : public System::Collections::Generic::ICollection<System::String>,
@@ -28,7 +28,7 @@ class String > : public System::Collections::Generic::ICollection<System::String
 | [get_Count](./get_count/)() const override | يحصل على عدد العناصر في المجموعة. |
 | [get_IsReadOnly](./get_isreadonly/)() |  |
 | [get_IsSpecialValueSet](./get_isspecialvalueset/)() |  |
-| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدِّد. |
+| [GetEnumerator](./getenumerator/)() override | يحصل على المُعدِّد. |
 | [GetHeaderStringWithoutSpecial](./getheaderstringwithoutspecial/)() |  |
 | [HttpHeaderValueCollection](./httpheadervaluecollection/)(String, System::SharedPtr\<HttpHeaders\>) |  |
 | [HttpHeaderValueCollection](./httpheadervaluecollection/)(String, System::SharedPtr\<HttpHeaders\>, Action\<System::SharedPtr\<HttpHeaderValueCollection\<String\>\>, String\>) |  |
@@ -38,8 +38,8 @@ class String > : public System::Collections::Generic::ICollection<System::String
 | [Remove](./remove/)(const String\&) override | يحذف العنصر من المجموعة. |
 | [RemoveSpecialValue](./removespecialvalue/)() |  |
 | [SetSpecialValue](./setspecialvalue/)() |  |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | عيّن معامل القالب الـ n'th إلى مؤشر ضعيف (بدلاً من المشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
-| [ToString](./tostring/)() const override | تماثل طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | تعيين الوسيط n'th للقالب إلى مؤشر ضعيف (بدلاً من مشترك). يسمح بتبديل المؤشرات في الحاويات إلى الوضع الضعيف. |
+| [ToString](./tostring/)() const override | نظير طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
 | [TryParseAdd](./tryparseadd/)(String) |  |
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Sienna"
+title: "System::Drawing::Brushes::get_Sienna طريقة"
 linktitle: "get_Sienna"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Sienna. تُعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FFA0522D في C++."
+description: "System::Drawing::Brushes::get_Sienna طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFA0522D في C++."
 type: docs
 weight: 12200
 url: /ar/cpp/system.drawing/brushes/get_sienna/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_sienna/
 ## Brushes::get_Sienna method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFA0522D.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FFA0522D.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Sienna()

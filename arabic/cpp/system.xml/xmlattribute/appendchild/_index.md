@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlAttribute::AppendChild"
 linktitle: "AppendChild"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::AppendChild. يضيف العقدة المحددة إلى نهاية قائمة العقد الفرعية لهذه العقدة في C++."
+description: "طريقة System::Xml::XmlAttribute::AppendChild. تُضيف العقدة المحددة إلى نهاية قائمة العقد الفرعية لهذه العقدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlattribute/appendchild/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlattribute/appendchild/
 ## XmlAttribute::AppendChild method
 
 
-يضيف العقدة المحددة إلى نهاية قائمة العقد الفرعية لهذه العقدة.
+يضيف العقدة المحددة إلى نهاية قائمة العقد الفرعية لهذا العقد.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttribute::AppendChild(SharedPtr<XmlNode> newChild) override
@@ -23,7 +23,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::AppendChild(SharedPtr<XmlNode> new
 
 ### ReturnValue
 
-العقدة [XmlNode](../../xmlnode/) المضافة.
+العقدة [XmlNode](../../xmlnode/) المُضافة.
 
 ## انظر أيضًا
 

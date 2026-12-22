@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Prefix method"
+title: "System::Xml::XmlValidatingReader::get_Prefix طريقة"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_Prefix method. تُرجع بادئة الفضاء الاسمي المرتبطة بالعقدة الحالية في C++."
+description: "System::Xml::XmlValidatingReader::get_Prefix طريقة. يرجع بادئة النطاق المرتبطة بالعقدة الحالية في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_prefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::get_Prefix() override
 
 ### ReturnValue
 
-بادئة النطاق المرتبطة بالعقدة الحالية.
+بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ## انظر أيضًا
 

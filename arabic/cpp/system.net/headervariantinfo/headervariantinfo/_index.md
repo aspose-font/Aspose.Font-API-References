@@ -2,7 +2,7 @@
 title: "منشئ System::Net::HeaderVariantInfo::HeaderVariantInfo"
 linktitle: "HeaderVariantInfo"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::HeaderVariantInfo::HeaderVariantInfo. ينشئ نسخة جديدة في C++."
+description: "منشئ System::Net::HeaderVariantInfo::HeaderVariantInfo. ينشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/headervariantinfo/headervariantinfo/
@@ -33,8 +33,8 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant var
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم ملف تعريف الارتباط. |
-| variant | CookieVariant | مواصفات ملف تعريف الارتباط. |
+| name | سلسلة | اسم ملف تعريف الارتباط. |
+| variant | CookieVariant | مواصفة ملف تعريف الارتباط. |
 
 ## انظر أيضًا
 

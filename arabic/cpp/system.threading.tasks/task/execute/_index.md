@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::Execute طريقة"
 linktitle: "تنفيذ"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::Execute طريقة. ينفّذ دالة المهمة'' في C++."
+description: "System::Threading::Tasks::Task::Execute طريقة. ينفذ وظيفة المهمة في C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ar/cpp/system.threading.tasks/task/execute/
 ---
 ## Task::Execute method

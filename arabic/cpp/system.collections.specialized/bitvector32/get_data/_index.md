@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::BitVector32::get_Data"
+title: "System::Collections::Specialized::BitVector32::get_Data method"
 linktitle: "get_Data"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::BitVector32::get_Data. تُرجع البيانات الخام المخزنة في هذا المتجه الثنائي في C++."
+description: "System::Collections::Specialized::BitVector32::get_Data method. يُرجع البيانات الخام المخزنة في هذا المتجه الثنائي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.specialized/bitvector32/get_data/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/bitvector32/get_data/
 ## BitVector32::get_Data method
 
 
-يعيد البيانات الخام المخزنة في هذا المتجه البت...
+يعيد البيانات الخام المخزنة في هذا المتجه الثنائي...
 
 ```cpp
 int32_t System::Collections::Specialized::BitVector32::get_Data()

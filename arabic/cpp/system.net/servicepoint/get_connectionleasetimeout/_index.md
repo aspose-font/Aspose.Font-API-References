@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::ServicePoint::get_ConnectionLeaseTimeout"
+title: "System::Net::ServicePoint::get_ConnectionLeaseTimeout طريقة"
 linktitle: "get_ConnectionLeaseTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::get_ConnectionLeaseTimeout. يحصل على مهلة بالمللي ثانية يتم بعده إغلاق ServicePoint النشط في C++."
+description: "طريقة System::Net::ServicePoint::get_ConnectionLeaseTimeout. يحصل على مهلة بالمللي ثانية يتم بعدها إغلاق ServicePoint النشط في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net/servicepoint/get_connectionleasetimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_connectionleasetimeout/
 ## ServicePoint::get_ConnectionLeaseTimeout method
 
 
-يحصل على مهلة بالمللي ثانية يتم بعده إغلاق [ServicePoint](../) النشط.
+يحصل على مهلة بالمللي ثانية يتم بعدها إغلاق [ServicePoint](../) النشط.
 
 ```cpp
 int32_t System::Net::ServicePoint::get_ConnectionLeaseTimeout()
@@ -19,7 +19,7 @@ int32_t System::Net::ServicePoint::get_ConnectionLeaseTimeout()
 
 ### ReturnValue
 
-مهلة بالمللي ثانية يتم بعده إغلاق [ServicePoint](../) النشط.
+مهلة بالمللي ثانية يتم بعدها إغلاق [ServicePoint](../) النشط.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::set_NumberFormat"
 linktitle: "set_NumberFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::set_NumberFormat. يحصل على معلومات تنسيق الأرقام في C++."
+description: "طريقة System::Globalization::CultureInfo::set_NumberFormat. تحصل على معلومات تنسيق الأرقام في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.globalization/cultureinfo/set_numberformat/
@@ -19,7 +19,7 @@ virtual void System::Globalization::CultureInfo::set_NumberFormat(NumberFormatIn
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | NumberFormatInfoPtr | معلومات تنسيق الأرقام. |
+| القيمة | NumberFormatInfoPtr | معلومات تنسيق الأرقام. |
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/systemcolors/get_menubar/
 ## SystemColors::get_MenuBar method
 
 
-تُرجع كائن [Color](../../color/) يمثل لون خلفية شريط القائمة.
+يعيد كائن [Color](../../color/) يمثل لون خلفية شريط القائمة.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_MenuBar()

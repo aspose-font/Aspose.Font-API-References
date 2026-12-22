@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Maroon طريقة"
+title: "طريقة System::Drawing::Pens::get_Maroon"
 linktitle: "get_Maroon"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pens::get_Maroon طريقة. تُرجِع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF800000 في C++."
+description: "طريقة System::Drawing::Pens::get_Maroon. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FF800000 في C++."
 type: docs
 weight: 8100
 url: /ar/cpp/system.drawing/pens/get_maroon/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_maroon/
 ## Pens::get_Maroon method
 
 
-تُرجِع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية له قيمة #FF800000.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية له قيمة #FF800000.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Maroon()

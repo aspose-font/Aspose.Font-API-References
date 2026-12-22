@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter طريقة"
 linktitle: "get_NotAfter"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter طريقة. يسترجع التاريخ والوقت المحليين بعدهما لا تكون الشهادة صالحة بعد ذلك في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter طريقة. يحصل على التاريخ والوقت المحلي بعدهما لا تكون الشهادة صالحة بعد ذلك في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_notafter/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::get_Formatting"
+title: "System::Xml::XmlTextWriter::get_Formatting method"
 linktitle: "get_Formatting"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::get_Formatting. تشير إلى كيفية تنسيق الإخراج في C++."
+description: "System::Xml::XmlTextWriter::get_Formatting method. يوضح كيف يتم تنسيق المخرجات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmltextwriter/get_formatting/
@@ -19,7 +19,7 @@ System::Xml::Formatting System::Xml::XmlTextWriter::get_Formatting()
 
 ### ReturnValue
 
-واحدة من قيم [Formatting](../../formatting/). القيمة الافتراضية هي [Formatting::None](../../formatting/) (بدون تنسيق خاص).
+واحد من قيم [Formatting](../../formatting/). القيمة الافتراضية هي [Formatting::None](../../formatting/) (بدون تنسيق خاص).
 
 ## انظر أيضًا
 

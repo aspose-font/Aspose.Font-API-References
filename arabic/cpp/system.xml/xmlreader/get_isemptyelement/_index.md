@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_IsEmptyElement طريقة"
+title: "طريقة System::Xml::XmlReader::get_IsEmptyElement"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::get_IsEmptyElement طريقة. عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان العنصر الحالي عنصرًا فارغًا (مثال: <MyElement/>) في C++."
+description: "طريقة System::Xml::XmlReader::get_IsEmptyElement. عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان العقدة الحالية عنصرًا فارغًا (على سبيل المثال، <MyElement/>) في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlreader/get_isemptyelement/

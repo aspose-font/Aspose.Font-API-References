@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendarPtr typedef"
+title: "System::Globalization::TaiwanLunisolarCalendarPtr تعريف نوع"
 linktitle: "TaiwanLunisolarCalendarPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanLunisolarCalendarPtr typedef. نوع مؤشر TaiwanLunisolarCalendar في C++."
+description: "System::Globalization::TaiwanLunisolarCalendarPtr تعريف نوع. نوع مؤشر TaiwanLunisolarCalendar في C++."
 type: docs
 weight: 6400
 url: /ar/cpp/system.globalization/taiwanlunisolarcalendarptr/

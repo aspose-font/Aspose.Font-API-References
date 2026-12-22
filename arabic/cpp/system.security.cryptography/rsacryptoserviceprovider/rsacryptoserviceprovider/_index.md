@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider منشئ"
+title: "منشئ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider منشئ. معلومات RTTI في C++."
+description: "منشئ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/rsacryptoserviceprovider/
@@ -28,7 +28,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 ## RSACryptoServiceProvider::RSACryptoServiceProvider(const RSAParameters\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider(const RSAParameters &parameters)
@@ -68,7 +68,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 ## RSACryptoServiceProvider::RSACryptoServiceProvider(int32_t) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider(int32_t key_size)

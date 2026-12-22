@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr method"
+title: "طريقة System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr method. يجعل معامل القالب المحدد يُعامل كمؤشر ضعيف بدلاً من مؤشر مشترك (إن كان ذلك ممكنًا) في C++."
+description: "طريقة System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr. تجعل معامل القالب المحدد يُعامل كمؤشر ضعيف بدلاً من مؤشر مشترك (إن كان ذلك ممكنًا) في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/settemplateweakptr/

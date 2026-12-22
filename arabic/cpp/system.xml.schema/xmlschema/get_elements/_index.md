@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchema::get_Elements"
+title: "System::Xml::Schema::XmlSchema::get_Elements طريقة"
 linktitle: "get_Elements"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::Schema::XmlSchema::get_Elements. تُرجع القيمة بعد تجميع المخطط لجميع العناصر في المخطط في C++."

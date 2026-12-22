@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::ScaleTransform طريقة"
+title: "طريقة System::Drawing::Pen::ScaleTransform"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pen::ScaleTransform طريقة. يقوم بتغيير مقياس التحويل الهندسي المحلي وفق العوامل المحددة بالترتيب المحدد في C++."
+description: "طريقة System::Drawing::Pen::ScaleTransform. تقوم بتغيير مقياس التحويل الهندسي المحلي وفق العوامل المحددة وبالترتيب المحدد في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/pen/scaletransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/scaletransform/
 ## Pen::ScaleTransform method
 
 
-يقوم بتكبير التحويل الهندسي المحلي بالعوامل المحددة وفق الترتيب المحدد.
+يقوم بتكبير التحول الهندسي المحلي بالعوامل المحددة وفق الترتيب المحدد.
 
 ```cpp
 void System::Drawing::Pen::ScaleTransform(float sx, float sy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,9 +19,9 @@ void System::Drawing::Pen::ScaleTransform(float sx, float sy, Drawing2D::MatrixO
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sx | float | عامل القياس الذي يُستخدم لإجراء التوسيع في اتجاه المحور X |
-| sy | float | عامل المقياس الذي يتم من خلاله تنفيذ التحجيم في اتجاه المحور Y |
-| ترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
+| sx | float | عامل القياس الذي يُستخدم لإجراء التكبير في اتجاه المحور X |
+| sy | float | عامل القياس الذي يُستخدم لإجراء التكبير في اتجاه المحور Y |
+| الترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

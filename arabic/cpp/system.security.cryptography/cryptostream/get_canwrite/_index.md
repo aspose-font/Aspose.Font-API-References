@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::get_CanWrite method"
+title: "الطريقة System::Security::Cryptography::CryptoStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CryptoStream::get_CanWrite method. يتحقق مما إذا كان التدفق قابلًا للكتابة في C++."
+description: "الطريقة System::Security::Cryptography::CryptoStream::get_CanWrite. يتحقق مما إذا كان التدفق قابلًا للكتابة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/cryptostream/get_canwrite/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/cryptostream/get_canwrite/
 ## CryptoStream::get_CanWrite method
 
 
-يتحقق مما إذا كان الدفق قابلًا للكتابة.
+يتحقق مما إذا كان التدفق قابلًا للكتابة.
 
 ```cpp
 bool System::Security::Cryptography::CryptoStream::get_CanWrite() const override
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::CryptoStream::get_CanWrite() const override
 
 ### ReturnValue
 
-صحيح إذا تم إنشاء التدفق باستخدام [CryptoStreamMode::Write](../../cryptostreammode/)، خطأً خلاف ذلك.
+صحيح إذا تم إنشاء الدفق باستخدام [CryptoStreamMode::Write](../../cryptostreammode/)، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

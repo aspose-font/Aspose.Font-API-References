@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::~WebClient طريقة"
+title: "طريقة System::Net::WebClient::~WebClient"
 linktitle: "~WebClient"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebClient::~WebClient طريقة. يدمر المثيل الحالي في C++."
+description: "طريقة System::Net::WebClient::~WebClient. تدمر النسخة الحالية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webclient/~webclient/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webclient/~webclient/
 ## WebClient::~WebClient method
 
 
-يدمر النسخة الحالية.
+يدمر المثيل الحالي.
 
 ```cpp
 System::Net::WebClient::~WebClient()

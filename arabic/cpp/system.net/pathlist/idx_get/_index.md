@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::PathList::idx_get"
+title: "System::Net::PathList::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::PathList::idx_get. تحصل على مجموعة ملفات تعريف الارتباط حسب المسار المحدد في C++."
+description: "System::Net::PathList::idx_get طريقة. يحصل على مجموعة ملفات تعريف الارتباط بالمسار المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/pathlist/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/pathlist/idx_get/
 ## PathList::idx_get method
 
 
-يحصل على مجموعة ملفات تعريف الارتباط حسب المسار المحدد.
+يحصل على مجموعة ملفات تعريف الارتباط بالمسار المحدد.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::PathList::idx_get(String s)
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::PathList::idx_get(String s)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | المسار. |
+| s | سلسلة | المسار. |
 
 ### ReturnValue
 
-مجموعة ملفات تعريف الارتباط حسب المسار المحدد.
+مجموعة ملفات تعريف الارتباط بالمسار المحدد.
 
 ## انظر أيضًا
 

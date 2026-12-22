@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawImageUnscaled طريقة"
+title: "System::Drawing::Graphics::DrawImageUnscaled method"
 linktitle: "DrawImageUnscaled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::DrawImageUnscaled طريقة. يرسم صورة محددة باستخدام حجمها الفيزيائي الأصلي في موقع محدد في C++."
+description: "System::Drawing::Graphics::DrawImageUnscaled method. يرسم صورة محددة باستخدام حجمها الفيزيائي الأصلي في موقع محدد في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/graphics/drawimageunscaled/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| point | const Point\& | الـ [Point](../../point/) بنية التي تحدد الزاوية العليا اليسرى للصورة المرسومة. |
+| point | const Point\& | الهيكلية [Point](../../point/) التي تحدد الزاوية العلوية اليسرى للصورة المرسومة. |
 
 ## انظر أيضًا
 
@@ -43,7 +43,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| rect | const Rectangle\& | المستطيل الذي يحدد الزاوية العليا اليسرى للصورة المرسومة. خصائص X و Y للمستطيل تحدد الزاوية العليا اليسرى. يتم تجاهل قيم العرض والارتفاع. |
+| rect | const Rectangle\& | المستطيل الذي يحدد الزاوية العلوية اليسرى للصورة المرسومة. خصائص X و Y للمستطيل تحدد الزاوية العلوية اليسرى. يتم تجاهل قيم العرض والارتفاع. |
 
 ## انظر أيضًا
 
@@ -66,8 +66,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | int | الإحداثي X للزاوية العليا اليسرى للصورة المرسومة |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للصورة المرسومة |
+| x | int | إحداثي X للزاوية العلوية اليسرى للصورة المرسومة |
+| y | int | إحداثي Y للزاوية العلوية اليسرى للصورة المرسومة |
 
 ## انظر أيضًا
 
@@ -89,8 +89,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صورة | const SharedPtr\<Image\>\& | الصورة المراد رسمها |
-| x | int | الإحداثي X للزاوية العليا اليسرى للصورة المرسومة |
-| y | int | الإحداثي Y للزاوية العليا اليسرى للصورة المرسومة |
+| x | int | إحداثي X للزاوية العلوية اليسرى للصورة المرسومة |
+| y | int | إحداثي Y للزاوية العلوية اليسرى للصورة المرسومة |
 | العرض | int | غير مستخدم |
 | الارتفاع | int | غير مستخدم |
 

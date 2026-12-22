@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::KeyInfoX509Data::GetXml"
 linktitle: "GetXml"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetXml لفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
+description: "كيفية استخدام طريقة GetXml من الفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/getxml/

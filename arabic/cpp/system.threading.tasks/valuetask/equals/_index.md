@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ValueTask::Equals"
+title: "System::Threading::Tasks::ValueTask::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ValueTask::Equals. تحدد ما إذا كانت هذه الحالة تساوي كائنًا آخر في C++."
+description: "System::Threading::Tasks::ValueTask::Equals طريقة. يحدد ما إذا كانت هذه الحالة تساوي كائنًا آخر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading.tasks/valuetask/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/valuetask/equals/
 ## ValueTask::Equals(System::SharedPtr\<System::Object\>) method
 
 
-يحدد ما إذا كانت هذه المثيل مساوية لكائن آخر.
+يحدد ما إذا كانت هذه الحالة تساوي كائنًا آخر.
 
 ```cpp
 bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Object> obj) override
@@ -23,7 +23,7 @@ bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Objec
 
 ### ReturnValue
 
-bool صحيح إذا كان الكائن هو [ValueTask](../) ومساوٍ لهذه الحالة؛ وإلا، false.
+bool صحيح إذا كان الكائن هو [ValueTask](../) ومساوٍ لهذه الحالة؛ وإلا، خاطئ.
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ bool صحيح إذا كان الكائن هو [ValueTask](../) ومساوٍ له
 ## ValueTask::Equals(ValueTask) method
 
 
-تحدد ما إذا كانت هذه الحالة تساوي حالة [ValueTask](../) أخرى.
+يحدد ما إذا كانت هذه الحالة تساوي حالة [ValueTask](../) أخرى.
 
 ```cpp
 bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
@@ -44,15 +44,14 @@ bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | ValueTask | [ValueTask](../) الآخر للمقارنة مع هذا المثيل. |
+| other | ValueTask | الـ [ValueTask](../) الآخر للمقارنة مع هذه الحالة. |
 
 ### ReturnValue
 
-bool صحيح إذا كانت الحالات متساوية؛ وإلا، false.
+bool صحيح إذا كانت الحالات متساوية؛ وإلا، خاطئ.
 
 ## انظر أيضًا
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

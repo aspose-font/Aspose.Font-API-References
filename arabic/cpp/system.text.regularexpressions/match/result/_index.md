@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Match::Result"
-linktitle: "Result"
+title: "System::Text::RegularExpressions::Match::Result طريقة"
+linktitle: "النتيجة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Match::Result. ينسق السلسلة عن طريق استبدال مراجع المطابقات الفرعية بقيمها في C++."
+description: "System::Text::RegularExpressions::Match::Result طريقة. يقوم بتنسيق السلسلة عن طريق استبدال مراجع المطابقة الفرعية بقيمها في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text.regularexpressions/match/result/
@@ -19,11 +19,11 @@ virtual String System::Text::RegularExpressions::Match::Result(const String &rep
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استبدال | const String\& | نسق السلسلة باستخدام استبدالات بنمط '$?'. |
+| استبدال | const String\& | تنسيق السلسلة باستخدام استبدالات على نمط '$?'. |
 
 ### ReturnValue
 
-سلسلة التنسيق مع إتمام الاستبدالات.
+تنسيق السلسلة مع إتمام الاستبدالات.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetDayOfYear طريقة"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::GetDayOfYear طريقة. يسترجع يوم السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::TaiwanCalendar::GetDayOfYear طريقة. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.globalization/taiwancalendar/getdayofyear/
@@ -23,7 +23,7 @@ int System::Globalization::TaiwanCalendar::GetDayOfYear(DateTime time) const ove
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

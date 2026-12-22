@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع Aspose::Font::CffExceptions::CffFontException"
+title: "Aspose::Font::CffExceptions::CffFontException typedef"
 linktitle: "CffFontException"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع Aspose::Font::CffExceptions::CffFontException في C++."
+description: "كيفية استخدام Aspose::Font::CffExceptions::CffFontException typedef في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.cffexceptions/cfffontexception/
@@ -13,7 +13,7 @@ url: /ar/cpp/aspose.font.cffexceptions/cfffontexception/
 
 
 ```cpp
-using Aspose::Font::CffExceptions::CffFontException =  System::ExceptionWrapper<Details_CffFontException>
+using Aspose::Font::CffExceptions::CffFontException = System::ExceptionWrapper<Details_CffFontException>
 ```
 
 ## انظر أيضًا

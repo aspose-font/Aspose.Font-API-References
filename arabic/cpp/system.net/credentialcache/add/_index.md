@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Net::CredentialCache::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::CredentialCache::Add. تُضيف بيانات الاعتماد الشبكية المحددة إلى الذاكرة المؤقتة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/credentialcache/add/
 ## CredentialCache::Add(String, int32_t, String, System::SharedPtr\<NetworkCredential\>) method
 
 
-يضيف الاعتمادات الشبكية المحددة إلى الذاكرة المؤقتة.
+يضيف بيانات الاعتماد الشبكية المحددة إلى الذاكرة المؤقتة.
 
 ```cpp
 void System::Net::CredentialCache::Add(String host, int32_t port, String authenticationType, System::SharedPtr<NetworkCredential> credential)
@@ -19,10 +19,10 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف المرتبط ببيانات الاعتماد. |
-| منفذ | int32_t | رقم المنفذ. |
-| authenticationType | String | نظام المصادقة. |
-| الاعتماد | System::SharedPtr\<NetworkCredential\> | بيانات الاعتماد للإضافة. |
+| host | سلسلة | اسم المضيف المرتبط ببيانات الاعتماد. |
+| المنفذ | int32_t | رقم المنفذ. |
+| authenticationType | سلسلة | نظام المصادقة. |
+| credential | System::SharedPtr\<NetworkCredential\> | بيانات الاعتماد للإضافة. |
 
 ## انظر أيضًا
 
@@ -35,7 +35,7 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 ## CredentialCache::Add(System::SharedPtr\<Uri\>, String, System::SharedPtr\<NetworkCredential\>) method
 
 
-يضيف الاعتمادات الشبكية المحددة إلى الذاكرة المؤقتة.
+يضيف بيانات الاعتماد الشبكية المحددة إلى الذاكرة المؤقتة.
 
 ```cpp
 void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String authenticationType, System::SharedPtr<NetworkCredential> credential)
@@ -44,9 +44,9 @@ void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uriPrefix | System::SharedPtr\<Uri\> | بادئة URI للموارد التي ترتبط بها بيانات الاعتماد. |
-| authenticationType | String | نظام المصادقة. |
-| الاعتماد | System::SharedPtr\<NetworkCredential\> | بيانات الاعتماد للإضافة. |
+| uriPrefix | System::SharedPtr\<Uri\> | بادئة URI للموارد المرتبطة ببيانات الاعتماد. |
+| authenticationType | سلسلة | نظام المصادقة. |
+| credential | System::SharedPtr\<NetworkCredential\> | بيانات الاعتماد للإضافة. |
 
 ## انظر أيضًا
 

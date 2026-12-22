@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_linegap/
 ## TtfVheaTable::get_LineGap method
 
 
-يحصل على LineGap. الفجوة الطباعة العمودية لهذا الخط.
+يحصل على LineGap. الفجوة الطباعية العمودية لهذا الخط.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_LineGap()

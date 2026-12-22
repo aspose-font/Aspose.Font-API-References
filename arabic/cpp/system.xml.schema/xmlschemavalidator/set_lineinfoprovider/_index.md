@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider"
 linktitle: "set_LineInfoProvider"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider. تُعيّن معلومات رقم السطر لعقدة XML التي يتم التحقق منها في C++."
+description: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider method. تُعيّن معلومات رقم السطر لعقدة XML التي يتم التحقق منها في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml.schema/xmlschemavalidator/set_lineinfoprovider/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<IXmlLineInfo\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<IXmlLineInfo\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

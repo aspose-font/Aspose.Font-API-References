@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::DataObject::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_Data في فئة System::Security::Cryptography::Xml::DataObject بلغة C++."
+description: "كيفية استخدام طريقة set_Data من الفئة System::Security::Cryptography::Xml::DataObject في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.xml/dataobject/set_data/

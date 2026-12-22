@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::Calendar::GetMinute"
 linktitle: "GetMinute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::GetMinute. يحصل على الدقائق للنقطة الزمنية المحددة في C++."
+description: "طريقة System::Globalization::Calendar::GetMinute. يحصل على الدقائق لنقطة الوقت المحددة في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.globalization/calendar/getminute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/getminute/
 ## Calendar::GetMinute method
 
 
-يحصل على الدقائق للنقطة الزمنية المحددة.
+يحصل على دقائق للنقطة الزمنية المحددة.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMinute(DateTime time) const
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetMinute(DateTime time) const
 
 ### ReturnValue
 
-الدقائق في النقطة الزمنية الممررة.
+الدقائق في نقطة الوقت الممررة.
 
 ## انظر أيضًا
 

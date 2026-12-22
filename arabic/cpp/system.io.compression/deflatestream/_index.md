@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Compression::DeflateStream تعريف نوع"
+title: "تعريف النوع System::IO::Compression::DeflateStream typedef"
 linktitle: "DeflateStream"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Compression::DeflateStream تعريف نوع. اسم مستعار لـ Aspose::Zip::DeflateStream في C++."
+description: "تعريف النوع System::IO::Compression::DeflateStream. اسم مستعار لـ Aspose::Zip::DeflateStream في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io.compression/deflatestream/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io.compression/deflatestream/
 اسم مستعار لـ **Aspose::Zip::DeflateStream**.
 
 ```cpp
-using System::IO::Compression::DeflateStream =  Aspose::Zip::DeflateStream
+using System::IO::Compression::DeflateStream = Aspose::Zip::DeflateStream
 ```
 
 ## انظر أيضًا

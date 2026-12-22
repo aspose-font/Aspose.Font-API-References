@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt"
 linktitle: "تشفير"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt method. يقوم بتشفير دفق في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt. تقوم بتشفير تدفق في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
 ## RijndaelCryptoProvider::Encrypt method
 
 
-يشفر تدفق.
+يشفر تدفقًا.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | System::SharedPtr\<System::IO::Stream\> | دفق الإدخال للتشفير. |
+| الإدخال | const System::SharedPtr\<System::IO::Stream\>\& | تدفق الإدخال للتشفير. |
 
 ### ReturnValue
 

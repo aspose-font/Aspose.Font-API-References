@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals طريقة"
+title: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals طريقة. يرجع true إذا كانت المعرفات متساوية في C++."
+description: "طريقة Aspose::Font::Glyphs::GlyphUInt32Id::Equals. تُرجع true إذا كانت المعرفات متساوية في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.glyphs/glyphuint32id/equals/
@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphUInt32Id::Equals(System::SharedPtr<System::Objec
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | معرف الشكل للمقارنة معه |
+| obj | System::SharedPtr\<System::Object\> | معرف glyph للمقارنة معه |
 
 ### ReturnValue
 

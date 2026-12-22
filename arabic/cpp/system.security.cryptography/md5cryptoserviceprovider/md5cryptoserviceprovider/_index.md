@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider"
+title: "System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider منشئ"
 linktitle: "MD5CryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider. منشئ. غير مُنفّذ في C++."
+description: "System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider منشئ. منشئ. غير مُنفّذ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/md5cryptoserviceprovider/md5cryptoserviceprovider/

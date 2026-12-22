@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_SystemId طريقة"
+title: "System::Xml::XmlParserContext::set_SystemId method"
 linktitle: "set_SystemId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_SystemId طريقة. يقوم بتعيين معرف النظام في C++."
+description: "System::Xml::XmlParserContext::set_SystemId method. يضبط معرف النظام في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.xml/xmlparsercontext/set_systemid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/set_systemid/
 ## XmlParserContext::set_SystemId method
 
 
-يضبط معرف النظام.
+يضبط المعرف النظامي.
 
 ```cpp
 void System::Xml::XmlParserContext::set_SystemId(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_SystemId(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

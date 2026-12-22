@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/get_bypasslist/
 ## WebProxy::get_BypassList method
 
 
-يحصل على قائمة العناوين التي لا تستخدم خادم البروكسي.
+يحصل على قائمة العناوين التي لا تستخدم خادم الوكيل.
 
 ```cpp
 System::ArrayPtr<String> System::Net::WebProxy::get_BypassList()

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::ObjectModel::KeyedCollection::Contains"
+title: "System::Collections::ObjectModel::KeyedCollection::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::KeyedCollection::Contains. تتحقق مما إذا كان المفتاح موجودًا في الحاوية في C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Contains طريقة. يتحقق مما إذا كان المفتاح موجودًا في الحاوية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/contains/
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TK
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | TKey | المفتاح للبحث عنه. |
+| key | TKey | المفتاح للبحث عنه. |
 
 ### ReturnValue
 

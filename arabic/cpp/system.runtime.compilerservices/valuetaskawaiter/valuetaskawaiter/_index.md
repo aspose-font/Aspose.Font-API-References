@@ -2,7 +2,7 @@
 title: "منشئ System::Runtime::CompilerServices::ValueTaskAwaiter::ValueTaskAwaiter"
 linktitle: "ValueTaskAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ ValueTaskAwaiter في فئة System::Runtime::CompilerServices::ValueTaskAwaiter بلغة C++."
+description: "كيفية استخدام منشئ ValueTaskAwaiter في فئة System::Runtime::CompilerServices::ValueTaskAwaiter في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/valuetaskawaiter/valuetaskawaiter/

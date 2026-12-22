@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_LineNumberOffset"
+title: "System::Xml::XmlReaderSettings::get_LineNumberOffset طريقة"
 linktitle: "get_LineNumberOffset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_LineNumberOffset. تُرجع إزاحة رقم السطر لكائن XmlReader في C++."
+description: "System::Xml::XmlReaderSettings::get_LineNumberOffset طريقة. تُرجِع إزاحة رقم السطر لكائن XmlReader في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlreadersettings/get_linenumberoffset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_linenumberoffset/
 ## XmlReaderSettings::get_LineNumberOffset method
 
 
-تُرجع إزاحة رقم السطر لكائن [XmlReader](../../xmlreader/).
+تُرجِع إزاحة رقم السطر لكائن [XmlReader](../../xmlreader/).
 
 ```cpp
 int32_t System::Xml::XmlReaderSettings::get_LineNumberOffset()

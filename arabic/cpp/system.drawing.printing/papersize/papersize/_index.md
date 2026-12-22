@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Drawing::Printing::PaperSize::PaperSize"
+title: "System::Drawing::Printing::PaperSize::PaperSize منشئ"
 linktitle: "PaperSize"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Drawing::Printing::PaperSize::PaperSize. يهيئ مثيلاً جديداً من الفئة System::Drawing::Printing::PaperSize في C++."
+description: "System::Drawing::Printing::PaperSize::PaperSize منشئ. يهيئ نسخة جديدة من الفئة System::Drawing::Printing::PaperSize في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.printing/papersize/papersize/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/papersize/
 ## PaperSize::PaperSize() constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [System::Drawing::Printing::PaperSize](../).
+يهيئ نسخة جديدة من الفئة [System::Drawing::Printing::PaperSize](../).
 
 ```cpp
 System::Drawing::Printing::PaperSize::PaperSize()
@@ -24,7 +24,7 @@ System::Drawing::Printing::PaperSize::PaperSize()
 ## PaperSize::PaperSize(PaperKind, System::String, int32_t, int32_t) constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [System::Drawing::Printing::PaperSize](../).
+يهيئ نسخة جديدة من الفئة [System::Drawing::Printing::PaperSize](../).
 
 ```cpp
 System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String name, int32_t width, int32_t height)
@@ -48,7 +48,7 @@ System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String n
 ## PaperSize::PaperSize(System::String, int32_t, int32_t) constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [System::Drawing::Printing::PaperSize](../).
+يهيئ نسخة جديدة من الفئة [System::Drawing::Printing::PaperSize](../).
 
 ```cpp
 System::Drawing::Printing::PaperSize::PaperSize(System::String name, int32_t width, int32_t height)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::AddCapture طريقة"
+title: "طريقة System::Text::RegularExpressions::CaptureCollection::AddCapture"
 linktitle: "AddCapture"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::AddCapture طريقة. طريقة خدمة لإضافة الالتقاط إلى المجموعة في C++."
+description: "System::Text::RegularExpressions::CaptureCollection::AddCapture method. طريقة خدمة لإضافة الالتقاط إلى المجموعة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text.regularexpressions/capturecollection/addcapture/

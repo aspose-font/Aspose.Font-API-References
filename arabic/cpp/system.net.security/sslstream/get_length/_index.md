@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_Length طريقة"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::get_Length طريقة. تُرجع طول التدفق بالبايتات في C++."
+description: "System::Net::Security::SslStream::get_Length طريقة. تُرجِع طول التدفق بالبايت في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.net.security/sslstream/get_length/
@@ -19,7 +19,7 @@ int64_t System::Net::Security::SslStream::get_Length() const override
 
 ### ReturnValue
 
-طول التدفق بالبايتات.
+طول التدفق بالبايت.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement طريقة"
 linktitle: "set_SchemaElement"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement طريقة. يضبط كائن XmlSchemaElement المجمّع الذي يتطابق مع هذا العقد XML المُتحقق منه في C++."
+description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement طريقة. يضبط كائن XmlSchemaElement المجمّع الذي يتطابق مع هذه العقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.xml.schema/xmlschemainfo/set_schemaelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/set_schemaelement/
 ## XmlSchemaInfo::set_SchemaElement method
 
 
-يضبط كائن [XmlSchemaElement](../../xmlschemaelement/) المجمّع الذي يتطابق مع هذا العقد XML المُتحقق منه.
+يضبط كائن [XmlSchemaElement](../../xmlschemaelement/) المجمّع الذي يتطابق مع هذه العقدة XML التي تم التحقق منها.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_SchemaElement(const SharedPtr<XmlSchemaElement> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_SchemaElement(const SharedPtr<XmlSc
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaElement\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaElement\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

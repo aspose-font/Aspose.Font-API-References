@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator!= طريقة"
+title: "طريقة Aspose::Font::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::operator!= طريقة. تنفيذ عامل عدم المساواة في C++."
+description: "طريقة Aspose::Font::operator!=. تنفيذ عامل عدم المساواة في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/aspose.font/operator!=/

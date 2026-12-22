@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Threading::Mutex::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Mutex::Remove. تمسح mutex مسمى من النظام في C++."
+description: "طريقة System::Threading::Mutex::Remove. يمسح mutex مسمى من النظام في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading/mutex/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/mutex/remove/
 ## Mutex::Remove method
 
 
-يمسح قفلًا مسمى من النظام.
+يمسح mutex مسمى من النظام.
 
 ```cpp
 static bool System::Threading::Mutex::Remove(const String &mutexName)

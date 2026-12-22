@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_UserName طريقة"
+title: "طريقة System::Net::NetworkCredential::get_UserName"
 linktitle: "get_UserName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::NetworkCredential::get_UserName طريقة. معلومات RTTI في C++."
+description: "طريقة System::Net::NetworkCredential::get_UserName. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/networkcredential/get_username/

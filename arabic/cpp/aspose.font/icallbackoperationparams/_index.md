@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackOperationParams فئة"
+title: "فئة Aspose::Font::ICallbackOperationParams"
 linktitle: "ICallbackOperationParams"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::ICallbackOperationParams فئة. صُممت لحمل معلمات مختلفة للسيناريوهات عندما يتم استخدام واجهة ICallbackStartEndOperations في C++."
+description: "فئة Aspose::Font::ICallbackOperationParams. مصمم لحمل معلمات مختلفة للسيناريوهات عندما يتم استخدام واجهة ICallbackStartEndOperations في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font/icallbackoperationparams/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/icallbackoperationparams/
 ## ICallbackOperationParams class
 
 
-مصمم للاحتفاظ بمعلمات مختلفة للسيناريوهات عندما يتم استخدام واجهة [ICallbackStartEndOperations](../icallbackstartendoperations/).
+مصمم لحمل معلمات مختلفة للسيناريوهات عندما يتم استخدام واجهة [ICallbackStartEndOperations](../icallbackstartendoperations/).
 
 ```cpp
 class ICallbackOperationParams : public System::Object

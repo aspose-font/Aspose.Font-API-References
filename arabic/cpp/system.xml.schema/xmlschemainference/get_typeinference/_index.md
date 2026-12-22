@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::get_TypeInference method"
+title: "طريقة System::Xml::Schema::XmlSchemaInference::get_TypeInference"
 linktitle: "get_TypeInference"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaInference::get_TypeInference. تُرجِع قيمة XmlSchemaInference::InferenceOption التي تؤثر على الأنواع المستنتجة من مستند XML في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaInference::get_TypeInference. تُرجع قيمة XmlSchemaInference::InferenceOption التي تؤثر على الأنواع المستنتجة من مستند XML في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemainference/get_typeinference/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainference/get_typeinference/
 ## XmlSchemaInference::get_TypeInference method
 
 
-تُرجِع قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على الأنواع المستنتجة من مستند XML.
+تُرجع قيمة [XmlSchemaInference::InferenceOption](../inferenceoption/) التي تؤثر على الأنواع المستنتجة من مستند XML.
 
 ```cpp
 XmlSchemaInference::InferenceOption System::Xml::Schema::XmlSchemaInference::get_TypeInference()

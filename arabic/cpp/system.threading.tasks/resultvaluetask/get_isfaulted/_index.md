@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::get_IsFaulted طريقة"
 linktitle: "get_IsFaulted"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted طريقة. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد اكتملت بسبب استثناء غير معالج في C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsFaulted طريقة. يحصل على قيمة تشير إلى ما إذا كانت المهمة قد انتهت بسبب استثناء غير معالج في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.threading.tasks/resultvaluetask/get_isfaulted/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
 
 ### ReturnValue
 
-`bool` True إذا كانت المهمة معطوبة؛ وإلا false.
+bool صحيح إذا كانت المهمة معطوبة؛ وإلا، خطأ.
 ## ملاحظات
 
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_NumberFormat"
 linktitle: "get_NumberFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_NumberFormat. تحصل على معلومات تنسيق الأرقام في C++."
+description: "طريقة System::Globalization::CultureInfo::get_NumberFormat. يحصل على معلومات تنسيق الأرقام في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.globalization/cultureinfo/get_numberformat/

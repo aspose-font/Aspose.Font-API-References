@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::set_Address method"
+title: "طريقة System::Net::WebProxy::set_Address"
 linktitle: "set_Address"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::set_Address method. يحدد عنوان خادم الوكيل الحالي في C++."
+description: "طريقة System::Net::WebProxy::set_Address. يضبط عنوان خادم الوكيل الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net/webproxy/set_address/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_Address(System::SharedPtr<Uri> value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<Uri\> | العنوان المراد تحديده. |
+| القيمة | System::SharedPtr\<Uri\> | العنوان المراد ضبطه. |
 
 ## انظر أيضًا
 

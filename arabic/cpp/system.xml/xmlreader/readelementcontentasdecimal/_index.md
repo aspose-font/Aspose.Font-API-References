@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlReader::ReadElementContentAsDecimal"
 linktitle: "ReadElementContentAsDecimal"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadElementContentAsDecimal. تقرأ العنصر الحالي وتعيد المحتوى ككائن Decimal في C++."
+description: "طريقة System::Xml::XmlReader::ReadElementContentAsDecimal. تقرأ العنصر الحالي وتُرجع المحتوى ككائن Decimal في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system.xml/xmlreader/readelementcontentasdecimal/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readelementcontentasdecimal/
 ## XmlReader::ReadElementContentAsDecimal() method
 
 
-تقرأ العنصر الحالي وتعيد المحتوى ككائن [Decimal](../../../system/decimal/).
+تقرأ العنصر الحالي وتُرجع المحتوى ككائن [Decimal](../../../system/decimal/).
 
 ```cpp
 virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal()
@@ -30,7 +30,7 @@ virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal()
 ## XmlReader::ReadElementContentAsDecimal(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتوى ككائن [Decimal](../../../system/decimal/).
+يتحقق من أن الاسم المحلي المحدد ومسار مساحة الاسم يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويُرجع المحتوى ككائن [Decimal](../../../system/decimal/).
 
 ```cpp
 virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal(String localName, String namespaceURI)
@@ -39,8 +39,8 @@ virtual Decimal System::Xml::XmlReader::ReadElementContentAsDecimal(String local
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_MaxSupportedDateTime في System::Globalization::PersianCalendar"
+title: "طريقة System::Globalization::PersianCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_MaxSupportedDateTime في System::Globalization::PersianCalendar. الحد الأقصى للنقطة الزمنية التي يدعمها التقويم في C++."
+description: "طريقة System::Globalization::PersianCalendar::get_MaxSupportedDateTime. الحد الأقصى للنقطة الزمنية المدعومة من قبل التقويم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/persiancalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/persiancalendar/get_maxsupporteddatetime/
 ## PersianCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::PersianCalendar::get_MaxSupportedDateTime() const override

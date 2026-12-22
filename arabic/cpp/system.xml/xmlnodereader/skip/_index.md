@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Xml::XmlNodeReader::Skip"
-linktitle: "تخطي"
+linktitle: "Skip"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlNodeReader::Skip. تتخطى أبناء العقدة الحالية في C++."
 type: docs

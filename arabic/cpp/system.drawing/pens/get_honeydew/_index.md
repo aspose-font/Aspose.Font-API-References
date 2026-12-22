@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Honeydew طريقة"
 linktitle: "get_Honeydew"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_Honeydew. تُرجع كائن Pen بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FFF0FFF0 في C++."
+description: "طريقة System::Drawing::Pens::get_Honeydew. تُرجع كائن Pen بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FFF0FFF0 في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system.drawing/pens/get_honeydew/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_honeydew/
 ## Pens::get_Honeydew method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الترميز السداسي عشري له القيمة #FFF0FFF0.
+تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB بصيغة سداسية عشرية قيمته #FFF0FFF0.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Honeydew()

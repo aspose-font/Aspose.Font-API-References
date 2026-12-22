@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_xmllang/
 ## XmlTextReader::get_XmlLang method
 
 
-يعيد نطاق **xml:lang** الحالي.
+يرجع نطاق **xml:lang** الحالي.
 
 ```cpp
 String System::Xml::XmlTextReader::get_XmlLang() override
@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_XmlLang() override
 
 ### ReturnValue
 
-النطاق الحالي لـ **xml:lang**.
+نطاق **xml:lang** الحالي.
 
 ## انظر أيضًا
 

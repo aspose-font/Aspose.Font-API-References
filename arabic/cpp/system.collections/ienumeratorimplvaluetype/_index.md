@@ -1,16 +1,16 @@
 ---
-title: "فئة System::Collections::IEnumeratorImplValueType"
+title: "System::Collections::IEnumeratorImplValueType class"
 linktitle: "IEnumeratorImplValueType"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::IEnumeratorImplValueType. غلاف يُنشئ تنفيذ IEnumerator غير عام فوق Iterator العام IEnumeratorImplRefType - غلاف لأنواع القيم في C++."
+description: "فئة System::Collections::IEnumeratorImplValueType. المغلف الذي ينشئ تنفيذ IEnumerator غير عام فوق المكرر العام IEnumeratorImplRefType - مغلف لأنواع القيم في C++."
 type: docs
-weight: 800
+weight: 900
 url: /ar/cpp/system.collections/ienumeratorimplvaluetype/
 ---
 ## IEnumeratorImplValueType class
 
 
-غلاف يُنشئ تنفيذ [IEnumerator](../ienumerator/) غير عام فوق Iterator العام [IEnumeratorImplRefType](../ienumeratorimplreftype/) - غلاف لأنواع القيم.
+المغلف الذي ينشئ تنفيذ [IEnumerator](../ienumerator/) غير عام فوق المكرر العام [IEnumeratorImplRefType](../ienumeratorimplreftype/) - مغلف لأنواع القيم.
 
 ```cpp
 template<typename T>class IEnumeratorImplValueType : public System::Collections::IEnumerator
@@ -25,8 +25,8 @@ template<typename T>class IEnumeratorImplValueType : public System::Collections:
 | طريقة | الوصف |
 | --- | --- |
 | [get_Current](./get_current/)() const override | يحصل على العنصر الحالي. |
-| [IEnumeratorImplValueType](./ienumeratorimplvaluetype/)(System::SharedPtr\<System::Collections::Generic::IEnumerator\<T\>\>) | منشئ الغلاف |
-| [MoveNext](./movenext/)() override | ينقل المُعدِّد إلى العنصر التالي. إذا لم يتم الإشارة إلى أي عنصر من قبل، يضبط الإشارة إلى أول عنصر متاح. إذا تم الوصول إلى نهاية الحاوية، لا يفعل شيئًا. |
+| [IEnumeratorImplValueType](./ienumeratorimplvaluetype/)(System::SharedPtr\<System::Collections::Generic::IEnumerator\<T\>\>) | منشئ المغلف |
+| [MoveNext](./movenext/)() override | ينقل المكرر إلى العنصر التالي. إذا لم يتم الإشارة إلى أي عنصر من قبل، يضبط الإشارة إلى أول عنصر متاح. إذا وصل إلى نهاية الحاوية، لا يفعل شيئًا. |
 
 ## انظر أيضًا
 

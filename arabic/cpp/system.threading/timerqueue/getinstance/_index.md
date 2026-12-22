@@ -19,6 +19,5 @@ static TimerQueue & System::Threading::TimerQueue::GetInstance()
 ## انظر أيضًا
 
 * Class [TimerQueue](../)
-* Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

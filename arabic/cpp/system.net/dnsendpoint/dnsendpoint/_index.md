@@ -19,8 +19,8 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف. |
-| منفذ | int32_t | رقم المنفذ. |
+| host | سلسلة | اسم المضيف. |
+| المنفذ | int32_t | رقم المنفذ. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port, System::Net::So
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| host | String | اسم المضيف. |
-| منفذ | int32_t | رقم المنفذ. |
+| host | سلسلة | اسم المضيف. |
+| المنفذ | int32_t | رقم المنفذ. |
 | addressFamily | System::Net::Sockets::AddressFamily | عائلة عناوين يجب أن تنتمي إليها نسخة الفئة التي تم إنشاؤها حديثًا. |
 
 ## انظر أيضًا

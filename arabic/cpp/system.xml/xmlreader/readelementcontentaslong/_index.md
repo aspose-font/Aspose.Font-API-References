@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsLong طريقة"
+title: "طريقة System::Xml::XmlReader::ReadElementContentAsLong"
 linktitle: "ReadElementContentAsLong"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadElementContentAsLong طريقة. تقرأ العنصر الحالي وتُرجع المحتويات كعدد صحيح موقع 64‑بت في C++."
+description: "طريقة System::Xml::XmlReader::ReadElementContentAsLong. تقرأ العنصر الحالي وتعيد المحتويات كعدد صحيح موقع 64‑بت في C++."
 type: docs
 weight: 6100
 url: /ar/cpp/system.xml/xmlreader/readelementcontentaslong/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readelementcontentaslong/
 ## XmlReader::ReadElementContentAsLong() method
 
 
-يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقّع 64-بت.
+يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقع 64 بت.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
@@ -29,7 +29,7 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
 ## XmlReader::ReadElementContentAsLong(String, String) method
 
 
-يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان العنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقّع 64-بت.
+يتحقق من أن الاسم المحلي المحدد ومسار URI للمساحة الاسمية يطابقان ما للعنصر الحالي، ثم يقرأ العنصر الحالي ويعيد المحتويات كعدد صحيح موقع 64 بت.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر. |
-| namespaceURI | String | معرف مساحة الاسم (URI) للعنصر. |
+| localName | سلسلة | الاسم المحلي للعنصر. |
+| namespaceURI | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ### ReturnValue
 

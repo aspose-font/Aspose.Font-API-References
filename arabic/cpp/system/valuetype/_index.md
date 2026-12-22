@@ -4,13 +4,13 @@ linktitle: "ValueType"
 second_title: "Aspose.Font لـ C++"
 description: "الفئة System::ValueType. الفئة الأساسية للأنواع القيمية مع تقصير وراثة Object لأسباب تتعلق بالأداء. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبداً الفئة System::SmartPtr لإدارة كائنات هذا النوع في C++."
 type: docs
-weight: 7200
+weight: 8100
 url: /ar/cpp/system/valuetype/
 ---
 ## ValueType class
 
 
-الصف الأساسي للأنواع القيمة مع وراثة [Object](../object/) يتم تقصيره لأسباب تتعلق بالأداء. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبداً فئة [System::SmartPtr](../smartptr/) لإدارة كائنات هذا النوع.
+الفئة الأساسية للأنواع القيمية مع وراثة [Object](../object/) مقصرة لأسباب الأداء. يجب تخصيص هذا النوع على المكدس وتمريره إلى الدوال بالقيمة أو بالمرجع. لا تستخدم أبداً الفئة [System::SmartPtr](../smartptr/) لإدارة كائنات هذا النوع.
 
 ```cpp
 class ValueType
@@ -20,7 +20,7 @@ class ValueType
 
 | طريقة | الوصف |
 | --- | --- |
-| static [Equals](./equals/)(const SharedPtr\<Object\>\&) | يدعم مقارنة نوع القيمة ونوع المرجع. |
+| static [Equals](./equals/)(const SharedPtr\<Object\>\&) | يدعم مقارنة الأنواع القيمية والأنواع المرجعية. |
 ## انظر أيضًا
 
 * Namespace [System](../)

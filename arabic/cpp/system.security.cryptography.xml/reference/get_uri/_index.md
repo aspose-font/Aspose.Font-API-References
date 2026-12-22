@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::get_Uri"
 linktitle: "get_Uri"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Uri من فئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة get_Uri في فئة System::Security::Cryptography::Xml::Reference بلغة C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography.xml/reference/get_uri/

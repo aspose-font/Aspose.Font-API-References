@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::RegionInfo منشئ"
+title: "منشئ System::Globalization::RegionInfo::RegionInfo"
 linktitle: "RegionInfo"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام منشئ RegionInfo لفئة System::Globalization::RegionInfo في C++."
@@ -19,7 +19,6 @@ System::Globalization::RegionInfo::RegionInfo(const RegionInfo &)=delete
 ## انظر أيضًا
 
 * Class [RegionInfo](../)
-* Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RegionInfo::RegionInfo(const String\&) constructor
@@ -38,7 +37,7 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
@@ -48,7 +47,7 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 ## RegionInfo::RegionInfo(int) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::RegionInfo::RegionInfo(int culture)

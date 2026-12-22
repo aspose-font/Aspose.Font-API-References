@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_darkslategray/
 ## Brushes::get_DarkSlateGray method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF2F4F4F.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF2F4F4F.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkSlateGray()

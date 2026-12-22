@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey منشئ"
+title: "منشئ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey"
 linktitle: "PublicKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey منشئ. المنشئ في C++."
+description: "منشئ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/publickey/publickey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/publickey/publickey/
 ## PublicKey::PublicKey constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const SharedPtr<Oid> &oid, const SharedPtr<AsnEncodedData> &parameters, const SharedPtr<AsnEncodedData> key_value)
@@ -20,8 +20,8 @@ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const Sha
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | معرف | const SharedPtr\<Oid\>\& | كائن المعرف الذي يمثل المفتاح العام. |
-| معلمات | const SharedPtr\<AsnEncodedData\>\& | معلمات المفتاح العام المشفرة بـ ASN.1. |
-| key_value | const SharedPtr\<AsnEncodedData\> | قيمة المفتاح العام المشفرة بـ ASN.1. |
+| معلمات | const SharedPtr\<AsnEncodedData\>\& | معلمات المفتاح العام المشفرة بتنسيق ASN.1. |
+| key_value | const SharedPtr\<AsnEncodedData\> | قيمة المفتاح العام المشفر بتنسيق ASN.1. |
 
 ## انظر أيضًا
 

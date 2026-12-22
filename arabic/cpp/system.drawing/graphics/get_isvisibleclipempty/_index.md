@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::get_IsVisibleClipEmpty"
 linktitle: "get_IsVisibleClipEmpty"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::get_IsVisibleClipEmpty. غير مُنفَّذة في C++."
+description: "طريقة System::Drawing::Graphics::get_IsVisibleClipEmpty. غير مُنفذة في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.drawing/graphics/get_isvisibleclipempty/

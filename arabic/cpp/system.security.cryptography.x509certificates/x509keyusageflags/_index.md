@@ -4,7 +4,7 @@ linktitle: "X509KeyUsageFlags"
 second_title: "Aspose.Font لـ C++"
 description: "System::Security::Cryptography::X509Certificates::X509KeyUsageFlags enum. يحدد كيف يمكن استخدام مفتاح الشهادة في C++."
 type: docs
-weight: 2200
+weight: 2500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509keyusageflags/
 ---
 ## X509KeyUsageFlags enum
@@ -20,9 +20,9 @@ enum class X509KeyUsageFlags : int32_t
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا توجد معلمات لاستخدام المفتاح. |
-| EncipherOnly | 1 | يمكن استخدام المفتاح فقط للتشفير. |
-| CrlSign | 2 | يمكن استخدام المفتاح لتوقيع قائمة إلغاء الشهادات. |
+| بدون | 0 | لا توجد معلمات لاستخدام المفتاح. |
+| EncipherOnly | 1 | يمكن استخدام المفتاح للتشفير فقط. |
+| CrlSign | 2 | يمكن استخدام المفتاح لتوقيع قائمة إبطال الشهادات. |
 | KeyCertSign | 4 | يمكن استخدام المفتاح لتوقيع الشهادات. |
 | KeyAgreement | 8 | يمكن استخدام المفتاح لتحديد اتفاقية المفتاح. |
 | DataEncipherment | 16 | يمكن استخدام المفتاح لتشفير البيانات. |

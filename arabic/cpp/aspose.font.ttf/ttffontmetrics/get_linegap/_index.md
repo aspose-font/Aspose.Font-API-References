@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/ttffontmetrics/get_linegap/
 ## TtfFontMetrics::get_LineGap method
 
 
-يحصل على قيمة الفجوة بين السطور.
+يحصل على قيمة LineGap.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_LineGap() override

@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/japaneselunisolarcalendar/japaneselunisolarcal
 ## JapaneseLunisolarCalendar::JapaneseLunisolarCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::JapaneseLunisolarCalendar::JapaneseLunisolarCalendar()

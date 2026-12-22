@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::set_Proxy"
+title: "System::Net::HttpWebRequest::set_Proxy طريقة"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::set_Proxy. تحدد وكيل HTTP في C++."
+description: "System::Net::HttpWebRequest::set_Proxy طريقة. يضبط وكيل HTTP في C++."
 type: docs
 weight: 5300
 url: /ar/cpp/system.net/httpwebrequest/set_proxy/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Proxy(System::SharedPtr<IWebProxy> value) 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<IWebProxy\> | الوكيل لتعيينه. |
+| القيمة | System::SharedPtr\<IWebProxy\> | الوكيل لتعيينه. |
 
 ## انظر أيضًا
 

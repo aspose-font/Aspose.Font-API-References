@@ -46,7 +46,6 @@ bool System::Drawing::Region::IsVisible(const Point &point, const SharedPtr<Grap
 
 * Class [Point](../../point/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -89,7 +88,6 @@ bool System::Drawing::Region::IsVisible(const PointF &point, const SharedPtr<Gra
 
 * Class [PointF](../../pointf/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -132,7 +130,6 @@ bool System::Drawing::Region::IsVisible(const Rectangle &rect, const SharedPtr<G
 
 * Class [Rectangle](../../rectangle/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -175,7 +172,6 @@ bool System::Drawing::Region::IsVisible(const RectangleF &rect, const SharedPtr<
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -191,8 +187,8 @@ bool System::Drawing::Region::IsVisible(float x, float y) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | float | إحداثي X للنقطة التي سيتم التحقق منها |
-| y | float | إحداثي Y للنقطة التي سيتم التحقق منها |
+| x | float | إحداثي X للنقطة للتحقق |
+| y | float | إحداثي Y للنقطة للتحقق |
 
 ## انظر أيضًا
 
@@ -211,14 +207,13 @@ bool System::Drawing::Region::IsVisible(float x, float y, const SharedPtr<Graphi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| x | float | إحداثي X للنقطة التي سيتم التحقق منها |
-| y | float | إحداثي Y للنقطة التي سيتم التحقق منها |
+| x | float | إحداثي X للنقطة للتحقق |
+| y | float | إحداثي Y للنقطة للتحقق |
 | الرسومات | const SharedPtr\<Graphics\>\& | سياق الرسومات |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

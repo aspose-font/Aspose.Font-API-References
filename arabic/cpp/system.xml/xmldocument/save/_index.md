@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XmlDocument::Save"
-linktitle: "Save"
+linktitle: "حفظ"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocument::Save. تُحفظ مستند XML إلى الدفق المحدد في C++."
+description: "طريقة System::Xml::XmlDocument::Save. تحفظ مستند XML إلى الدفق المحدد في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.xml/xmldocument/save/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/save/
 ## XmlDocument::Save(SharedPtr\<IO::Stream\>) method
 
 
-يحفظ مستند XML إلى الدفق المحدد.
+يحفظ مستند XML إلى التدفق المحدد.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| outStream | SharedPtr\<IO::Stream\> | الدفق الذي تريد حفظ البيانات إليه. |
+| outStream | SharedPtr\<IO::Stream\> | الدفق الذي تريد الحفظ إليه. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
 ## XmlDocument::Save(SharedPtr\<IO::TextWriter\>) method
 
 
-يحفظ مستند XML إلى كائن TextWriter المحدد.
+يحفظ مستند XML إلى الـ TextWriter المحدد.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كاتب | SharedPtr\<IO::TextWriter\> | كاتب النص الذي تريد الحفظ إليه. |
+| writer | SharedPtr\<IO::TextWriter\> | كائن TextWriter الذي تريد الحفظ إليه. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Save(String filename)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| filename | String | الموقع الخاص بالملف الذي تريد حفظ المستند فيه. |
+| filename | سلسلة | مكان الملف الذي تريد حفظ المستند فيه. |
 
 ## انظر أيضًا
 

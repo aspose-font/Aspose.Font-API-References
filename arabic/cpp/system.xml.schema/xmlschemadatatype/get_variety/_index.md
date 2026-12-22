@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatype::get_Variety طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_Variety"
 linktitle: "get_Variety"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_Variety طريقة. تُرجع قيمة XmlSchemaDatatypeVariety للنوع البسيط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDatatype::get_Variety. تُرجع قيمة XmlSchemaDatatypeVariety للنّوع البسيط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_variety/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemadatatype/get_variety/
 ## XmlSchemaDatatype::get_Variety method
 
 
-تُرجع قيمة [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/) للنوع البسيط.
+تُرجع قيمة [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/) للنّوع البسيط.
 
 ```cpp
 virtual XmlSchemaDatatypeVariety System::Xml::Schema::XmlSchemaDatatype::get_Variety()
@@ -19,7 +19,7 @@ virtual XmlSchemaDatatypeVariety System::Xml::Schema::XmlSchemaDatatype::get_Var
 
 ### ReturnValue
 
-قيمة [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/) للنوع البسيط.
+قيمة [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/) للنّوع البسيط.
 
 ## انظر أيضًا
 

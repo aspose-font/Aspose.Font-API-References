@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages"
+title: "System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages طريقة"
 linktitle: "set_HasMorePages"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages. غير مُنفَّذة في C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages طريقة. غير مُنفَّذ في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing.printing/printpageeventargs/set_hasmorepages/

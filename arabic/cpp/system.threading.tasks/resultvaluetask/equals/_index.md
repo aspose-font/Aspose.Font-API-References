@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ResultValueTask::Equals"
+title: "System::Threading::Tasks::ResultValueTask::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ResultValueTask::Equals. تحدد ما إذا كان هذا المثيل يساوي مثيل ResultValueTask آخر في C++."
+description: "System::Threading::Tasks::ResultValueTask::Equals طريقة. يحدد ما إذا كانت هذه الحالة تساوي حالة ResultValueTask أخرى في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.threading.tasks/resultvaluetask/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/resultvaluetask/equals/
 ## ResultValueTask::Equals(ResultValueTask) method
 
 
-تحدد ما إذا كان هذا المثيل يساوي مثيلًا آخر من [ResultValueTask](../).
+يحدد ما إذا كانت هذه الحالة تساوي حالة [ResultValueTask](../) أخرى.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other) override
@@ -19,22 +19,21 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | ResultValueTask | الكائن الآخر [ResultValueTask](../) للمقارنة مع هذه الحالة. |
+| other | ResultValueTask | الـ [ResultValueTask](../) الآخر للمقارنة مع هذه المثيلة. |
 
 ### ReturnValue
 
-bool صحيح إذا كانت الحالات متساوية؛ وإلا، false.
+bool صحيح إذا كانت الحالات متساوية؛ وإلا، خاطئ.
 
 ## انظر أيضًا
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ResultValueTask::Equals(System::SharedPtr\<System::Object\>) method
 
 
-يحدد ما إذا كانت هذه المثيل مساوية لكائن آخر.
+يحدد ما إذا كانت هذه الحالة تساوي كائنًا آخر.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<System::Object> obj) override
@@ -47,7 +46,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<Syst
 
 ### ReturnValue
 
-bool صحيح إذا كان الكائن هو [ResultValueTask](../) ومساوٍ لهذا المثيل؛ وإلا، خطأ.
+bool صحيح إذا كان الكائن هو [ResultValueTask](../) ومساوٍ لهذه الحالة؛ وإلا، خطأ.
 
 ## انظر أيضًا
 

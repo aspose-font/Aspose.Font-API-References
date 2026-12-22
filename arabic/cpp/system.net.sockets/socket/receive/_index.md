@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Receive طريقة"
-linktitle: "استلام"
+title: "طريقة System::Net::Sockets::Socket::Receive"
+linktitle: "يعطل المقبس للاستقبال."
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::Receive طريقة. تستقبل البيانات من المقبس وتكتبها إلى مصفوفة البايت المحددة في C++."
+description: "طريقة System::Net::Sockets::Socket::Receive. تستقبل البيانات من المقبس وتكتبها إلى مصفوفة البايت المحددة في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.net.sockets/socket/receive/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/receive/
 ## Socket::Receive(System::ArrayPtr\<uint8_t\>) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 ## Socket::Receive(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -43,9 +43,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -62,7 +62,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 ## Socket::Receive(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -71,9 +71,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 | errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الاستقبال. |
 
@@ -92,7 +92,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 ## Socket::Receive(System::ArrayPtr\<uint8_t\>, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, int32_t size, SocketFlags socketFlags)
@@ -101,8 +101,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استلامها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -119,7 +119,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 ## Socket::Receive(System::ArrayPtr\<uint8_t\>, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags)
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -145,7 +145,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 ## Socket::Receive(System::Details::ArrayView\<uint8_t\>) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t> buffer)
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 
 ### ReturnValue
 
@@ -168,7 +168,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 ## Socket::Receive(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -177,9 +177,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -195,7 +195,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 ## Socket::Receive(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t> buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -204,9 +204,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 | errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الاستقبال. |
 
@@ -224,7 +224,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 ## Socket::Receive(System::Details::ArrayView\<uint8_t\>, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t> buffer, int32_t size, SocketFlags socketFlags)
@@ -233,8 +233,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استلامها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -250,7 +250,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 ## Socket::Receive(System::Details::ArrayView\<uint8_t\>, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t> buffer, SocketFlags socketFlags)
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::Details::ArrayView\<uint8_t\> | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -275,7 +275,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 ## Socket::Receive(System::Details::StackArray\<uint8_t, N\>\&) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Details::StackArray<uint8_t, N> &buffer)
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 
 ### ReturnValue
 
@@ -298,7 +298,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Details::StackArray<uint8_t, N> &buffer, int32_t offset, int32_t size, SocketFlags socketFlags)
@@ -307,9 +307,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -325,7 +325,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags, SocketError\&) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Details::StackArray<uint8_t, N> &buffer, int32_t offset, int32_t size, SocketFlags socketFlags, SocketError &errorCode)
@@ -334,9 +334,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها وتعيينها إلى مصفوفة البايت المحددة بدءًا من الفهرس 'offset'. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 | errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الاستقبال. |
 
@@ -354,7 +354,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::Details::StackArray\<uint8_t, N\>\&, int32_t, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Details::StackArray<uint8_t, N> &buffer, int32_t size, SocketFlags socketFlags)
@@ -363,8 +363,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
-| size | int32_t | عدد البايتات التي سيتم استلامها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الحجم | int32_t | عدد البايتات التي سيتم استقبالها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -380,7 +380,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::Details::StackArray\<uint8_t, N\>\&, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفة البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفة البايت المحددة.
 
 ```cpp
 template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Details::StackArray<uint8_t, N> &buffer, SocketFlags socketFlags)
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| الذاكرة المؤقتة | System::Details::StackArray\<uint8_t, N\>\& | مصفوفة البايت التي سيتم تعيين البيانات المستلمة فيها. |
 | socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
@@ -405,7 +405,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفات البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفات البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers)
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت حيث سيتم تعيين البيانات المستلمة. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت التي سيتم تعيين البيانات المستلمة فيها. |
 
 ### ReturnValue
 
@@ -431,7 +431,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفات البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفات البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags)
@@ -440,8 +440,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت حيث سيتم تعيين البيانات المستلمة. |
-| socketFlags | SocketFlags | سلوك الاستلام. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| socketFlags | SocketFlags | سلوك الاستقبال. |
 
 ### ReturnValue
 
@@ -459,7 +459,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags, SocketError\&) method
 
 
-يتلقى البيانات من socket ويكتبها إلى مصفوفات البايت المحددة.
+يتلقى البيانات من المقبس ويكتبها إلى مصفوفات البايت المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags, SocketError &errorCode)
@@ -468,8 +468,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المخازن | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت حيث سيتم تعيين البيانات المستلمة. |
-| socketFlags | SocketFlags | سلوك الاستلام. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | مصفوفات البايت التي سيتم تعيين البيانات المستلمة فيها. |
+| socketFlags | SocketFlags | سلوك الاستقبال. |
 | errorCode | SocketError\& | معامل الإخراج الذي سيتم تعيين رمز الخطأ فيه عندما تفشل عملية الاستقبال. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::TtfTables::TtfVmtxTable"
+title: "Aspose::Font::TtfTables::TtfVmtxTable فئة"
 linktitle: "TtfVmtxTable"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::TtfTables::TtfVmtxTable. تمثل جدول \"vmtx\" لملف خط TTF في C++."
+description: "فئة Aspose::Font::TtfTables::TtfVmtxTable. يمثل جدول \"vmtx\" لملف TTF Font بلغة C++."
 type: docs
 weight: 2100
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/
 ## TtfVmtxTable class
 
 
-تمثل جدول "vmtx" لملف الـ[Font](../../aspose.font/font/) TTF.
+يمثل جدول "vmtx" لملف TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfVmtxTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -25,7 +25,7 @@ class TtfVmtxTable : public Aspose::Font::TtfTables::TtfTableBase
 | --- | --- |
 | static [get_Tag](./get_tag/)() | يحصل على علامة الجدول. |
 | [get_TopSideBearings](./get_topsidebearings/)() | يحصل على الحواجز العلوية الجانبية. مصفوفة من الحواجز العلوية الجانبية للحرف. |
-| [get_VMetrics](./get_vmetrics/)() | يسترجع المقاييس العمودية. |
+| [get_VMetrics](./get_vmetrics/)() | يحصل على المقاييس العمودية. |
 ## انظر أيضًا
 
 * Class [TtfTableBase](../ttftablebase/)

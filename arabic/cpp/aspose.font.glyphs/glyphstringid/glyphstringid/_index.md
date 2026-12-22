@@ -10,16 +10,16 @@ url: /ar/cpp/aspose.font.glyphs/glyphstringid/glyphstringid/
 ## GlyphStringId::GlyphStringId constructor
 
 
-يهيئ كائن [GlyphStringId](../) جديد.
+يُنشئ كائنًا جديدًا من [GlyphStringId](../).
 
 ```cpp
-Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(System::String value)
+Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(const System::String &value)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | System::String | معرّف [Glyph](../../glyph/). |
+| value | const System::String\& | معرّف [Glyph](../../glyph/). |
 
 ## انظر أيضًا
 

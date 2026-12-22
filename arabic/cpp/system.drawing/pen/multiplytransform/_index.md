@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Pen::MultiplyTransform"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pen::MultiplyTransform. تُضرب مصفوفة التحويل للكائن الحالي بالمصفوفة المحددة في C++."
+description: "طريقة System::Drawing::Pen::MultiplyTransform. تضرب مصفوفة التحويل للكيان الحالي بالمصفوفة المحددة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/pen/multiplytransform/
@@ -19,8 +19,8 @@ void System::Drawing::Pen::MultiplyTransform(const SharedPtr<Drawing2D::Matrix> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | المصفوفة التي تُضرب بها مصفوفة تحويل الكائن الحالي |
-| ترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
+| المصفوفة | const SharedPtr\<Drawing2D::Matrix\>\& | المصفوفة التي يتم ضرب مصفوفة تحويل الكائن الحالي بها |
+| الترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

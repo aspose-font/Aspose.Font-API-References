@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks"
+title: "System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks طريقة"
 linktitle: "get_CanTransformMultipleBlocks"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks. يحصل على قيمة تشير إلى ما إذا كان يمكن تحويل كتل متعددة في C++."
+description: "System::Security::Cryptography::ToBase64Transform::get_CanTransformMultipleBlocks طريقة. يحصل على قيمة تشير إلى ما إذا كان يمكن تحويل كتل متعددة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/tobase64transform/get_cantransformmultipleblocks/

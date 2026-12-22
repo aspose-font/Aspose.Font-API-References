@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_fuchsia/
 ## Brushes::get_Fuchsia method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFFF00FF.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFFF00FF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Fuchsia()

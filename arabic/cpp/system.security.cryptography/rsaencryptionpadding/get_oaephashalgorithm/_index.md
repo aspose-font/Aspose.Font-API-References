@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm"
 linktitle: "get_OaepHashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm. تسترجع خوارزمية التجزئة المستخدمة مع OAEP في C++."
+description: "طريقة System::Security::Cryptography::RSAEncryptionPadding::get_OaepHashAlgorithm. يحصل على خوارزمية التجزئة المستخدمة مع OAEP في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/rsaencryptionpadding/get_oaephashalgorithm/

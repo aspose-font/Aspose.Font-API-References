@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/get_systemid/
 ## XmlNotation::get_SystemId method
 
 
-يعيد قيمة المعرف النظامي في إعلان التدوين.
+يعيد قيمة المعرف النظامي في إعلان الترميز.
 
 ```cpp
 String System::Xml::XmlNotation::get_SystemId()

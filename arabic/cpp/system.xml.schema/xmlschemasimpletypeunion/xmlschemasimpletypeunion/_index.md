@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion constructor"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion منشئ"
 linktitle: "XmlSchemaSimpleTypeUnion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion constructor. يُنشئ مثيلاً جديداً من الفئة XmlSchemaSimpleTypeUnion في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion منشئ. يهيئ مثيلًا جديدًا من الفئة XmlSchemaSimpleTypeUnion في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/xmlschemasimpletypeunion/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimpletypeunion/xmlschemasimpletypeunion
 ## XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion constructor
 
 
-يُنشئ مثيلاً جديداً من الفئة [XmlSchemaSimpleTypeUnion](../).
+يهيئ مثيلًا جديدًا من الفئة [XmlSchemaSimpleTypeUnion](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleTypeUnion::XmlSchemaSimpleTypeUnion()

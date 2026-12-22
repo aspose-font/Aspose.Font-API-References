@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::CookieCutter"
+title: "System::Net::CookieContainer::CookieCutter طريقة"
 linktitle: "CookieCutter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::CookieCutter. ينسخ ملفات تعريف الارتباط من رأس HTTP المحدد للـ URI المحدد في C++."
+description: "System::Net::CookieContainer::CookieCutter طريقة. ينسخ ملفات تعريف الارتباط من رأس HTTP المحدد للعنوان المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/cookiecontainer/cookiecutter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookiecontainer/cookiecutter/
 ## CookieContainer::CookieCutter method
 
 
-ينسخ ملفات تعريف الارتباط من رأس HTTP المحدد للـ URI المحدد.
+ينسخ ملفات تعريف الارتباط من رأس HTTP المحدد للعنوان (URI) المحدد إلى المجموعة الحالية.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::CookieContainer::CookieCutter(System::SharedPtr<Uri> uri, String headerName, String setCookieHeader, bool isThrow)

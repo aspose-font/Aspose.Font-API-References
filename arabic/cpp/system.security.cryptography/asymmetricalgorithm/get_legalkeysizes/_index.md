@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes طريقة"
 linktitle: "get_LegalKeySizes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes method. يحصل على مصفوفة أحجام المفاتيح المسموح بها في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes طريقة. يحصل على مصفوفة أحجام المفاتيح المسموح بها في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/get_legalkeysizes/

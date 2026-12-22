@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_InnerText طريقة"
+title: "طريقة System::Xml::XmlProcessingInstruction::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlProcessingInstruction::set_InnerText طريقة. يضبط القيم المتسلسلة للعقدة وجميع أبنائها في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::set_InnerText. تُحدد القيم المتسلسلة للعقدة وجميع أبنائها في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlprocessinginstruction/set_innertext/
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::set_InnerText(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

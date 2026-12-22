@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents method"
 linktitle: "set_ProcessContents"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents. يحدد معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة عنصر anyAttribute في C++."
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents method. يحدد معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة عنصر anyAttribute في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemaanyattribute/set_processcontents/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaanyattribute/set_processcontents/
 ## XmlSchemaAnyAttribute::set_ProcessContents method
 
 
-يضبط معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة عنصر **anyAttribute**.
+يضبط معلومات حول كيفية تعامل التطبيق أو معالج XML مع التحقق من صحة مستندات XML للسمات المحددة بواسطة العنصر **anyAttribute**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents(XmlSchemaContentProcessing value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents(XmlSchemaCo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaContentProcessing | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaContentProcessing | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

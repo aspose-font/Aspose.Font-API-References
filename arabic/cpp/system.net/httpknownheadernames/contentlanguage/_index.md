@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ContentLanguage حقل"
 linktitle: "ContentLanguage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::ContentLanguage حقل. اسم رأس ''Content-Language'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ContentLanguage حقل. اسم الرأس ''Content-Language'' في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/httpknownheadernames/contentlanguage/

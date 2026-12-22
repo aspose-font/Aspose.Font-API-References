@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaElement::set_Block"
 linktitle: "set_Block"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::set_Block. تُحدد اشتقاق Block في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::set_Block. تُعيّن اشتقاق Block في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_block/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaelement/set_block/
 ## XmlSchemaElement::set_Block method
 
 
-يضبط اشتقاق **Block**.
+يضبط استنتاج **Block**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_Block(XmlSchemaDerivationMethod value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Block(XmlSchemaDerivationMethod 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaDerivationMethod | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaDerivationMethod | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

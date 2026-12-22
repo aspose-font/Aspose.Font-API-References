@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextElementEnumerator::MoveNext method"
+title: "System::Globalization::TextElementEnumerator::MoveNext طريقة"
 linktitle: "MoveNext"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TextElementEnumerator::MoveNext method. ينتقل إلى العنصر التالي في C++."
+description: "System::Globalization::TextElementEnumerator::MoveNext طريقة. ينتقل إلى العنصر التالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/textelementenumerator/movenext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/textelementenumerator/movenext/
 ## TextElementEnumerator::MoveNext method
 
 
-يتحرك إلى العنصر التالي.
+ينتقل إلى العنصر التالي.
 
 ```cpp
 bool System::Globalization::TextElementEnumerator::MoveNext()
@@ -19,7 +19,7 @@ bool System::Globalization::TextElementEnumerator::MoveNext()
 
 ### ReturnValue
 
-True إذا نجح، false إذا وصل إلى النهاية.
+True إذا تم بنجاح، false إذا وصل إلى النهاية.
 
 ## انظر أيضًا
 

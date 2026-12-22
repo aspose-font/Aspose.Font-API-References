@@ -1,10 +1,10 @@
 ---
-title: "System::Text::EncoderExceptionFallbackBuffer class"
+title: "فئة System::Text::EncoderExceptionFallbackBuffer"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncoderExceptionFallbackBuffer class. مخزن لاستراتيجية الفشل الاحتياطي للترميز التي تُطلق استثناءً. لا يخزن أي شيء فعليًا، بل يطلق استثناءً بدلاً من ذلك. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Text::EncoderExceptionFallbackBuffer. مخزن لاستراتيجية الفشل في الترميز التي تُطلق استثناءً. لا يخزن أي شيء فعليًا، بل يطلق استثناءً بدلاً من ذلك. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة داخل مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class
@@ -20,7 +20,7 @@ class EncoderExceptionFallbackBuffer : public System::Text::EncoderFallbackBuffe
 
 | طريقة | الوصف |
 | --- | --- |
-| [EncoderExceptionFallbackBuffer](./encoderexceptionfallbackbuffer/)() | المُنشئ. |
+| [EncoderExceptionFallbackBuffer](./encoderexceptionfallbackbuffer/)() | منشئ. |
 | [Fallback](./fallback/)(char_t, int) override | يتعامل مع فشل الترميز. |
 | [Fallback](./fallback/)(char_t, char_t, int) override | يتعامل مع فشل الترميز. |
 | [get_Remaining](./get_remaining/)() const override | يحصل على عدد الأحرف المتبقية. |

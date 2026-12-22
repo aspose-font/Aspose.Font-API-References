@@ -19,7 +19,7 @@ static System::SharedPtr<IPGlobalProperties> System::Net::NetworkInformation::IP
 
 ### ReturnValue
 
-مثال فئة تم إنشاؤه حديثًا.
+مثيل فئة تم إنشاؤه حديثًا.
 ## ملاحظات
 
 

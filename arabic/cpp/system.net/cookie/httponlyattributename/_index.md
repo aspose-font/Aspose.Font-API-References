@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::Cookie::HttpOnlyAttributeName"
+title: "System::Net::Cookie::HttpOnlyAttributeName حقل"
 linktitle: "HttpOnlyAttributeName"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::Cookie::HttpOnlyAttributeName. اسم السمة ''HttpOnly'' في C++."
+description: "حقل System::Net::Cookie::HttpOnlyAttributeName. اسم الخاصية ''HttpOnly'' في C++."
 type: docs
 weight: 4900
 url: /ar/cpp/system.net/cookie/httponlyattributename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/httponlyattributename/
 ## HttpOnlyAttributeName field
 
 
-اسم سمة 'HttpOnly'.
+اسم السمة 'HttpOnly'.
 
 ```cpp
 static const String System::Net::Cookie::HttpOnlyAttributeName

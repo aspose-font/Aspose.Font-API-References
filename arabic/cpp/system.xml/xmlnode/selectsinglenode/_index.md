@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::SelectSingleNode طريقة"
+title: "طريقة System::Xml::XmlNode::SelectSingleNode"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::SelectSingleNode طريقة. يحدد أول XmlNode يطابق تعبير XPath في C++."
+description: "طريقة System::Xml::XmlNode::SelectSingleNode. تختار أول XmlNode يطابق تعبير XPath في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.xml/xmlnode/selectsinglenode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/selectsinglenode/
 ## XmlNode::SelectSingleNode(const String\&) method
 
 
-يحدد أول [XmlNode](../) يطابق تعبير [XPath](../../../system.xml.xpath/).
+تختار أول [XmlNode](../) يطابق تعبير [XPath](../../../system.xml.xpath/).
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath)
@@ -36,7 +36,7 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath)
 ## XmlNode::SelectSingleNode(const String\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-يحدد أول [XmlNode](../) يطابق تعبير [XPath](../../../system.xml.xpath/). أي بادئات تم العثور عليها في تعبير [XPath](../../../system.xml.xpath/) يتم حلها باستخدام [XmlNamespaceManager](../../xmlnamespacemanager/) المقدم.
+تختار أول [XmlNode](../) يطابق تعبير [XPath](../../../system.xml.xpath/). يتم حل أي بادئات موجودة في تعبير [XPath](../../../system.xml.xpath/) باستخدام [XmlNamespaceManager](../../xmlnamespacemanager/) المقدم.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, const SharedPtr<XmlNamespaceManager> &nsmgr)
@@ -46,7 +46,7 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, c
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | xpath | const String\& | تعبير [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | ‏[XmlNamespaceManager](../../xmlnamespacemanager/) لاستخدامه في حل المساحات الاسمية للبادئات في تعبير [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | [XmlNamespaceManager](../../xmlnamespacemanager/) لاستخدامه في حل المساحات الاسمية للبادئات في تعبير [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 

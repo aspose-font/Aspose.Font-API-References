@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph"
+title: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph method"
 linktitle: "GetGlyph"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph. تُرجع حرفًا (glyph) بحسب معرّف glyph في C++."
+description: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph method. تُرجع شكلًا (glyph) حسب فهرس الشكل في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfglyftable/getglyph/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfglyftable/getglyph/
 ## TtfGlyfTable::GetGlyph method
 
 
-يرجع glyph بواسطة glyph index.
+يعيد glyph حسب glyph index.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph(uint32_t glyphIndex)
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphIndex | uint32_t | فهرس الشكل. |
+| glyphIndex | uint32_t | فهرس الحرف. |
 
 ### ReturnValue
 
-الحرف المرتبط بالمعرّف المحدد.
+شكل مرتبط بالفهرس المحدد.
 
 ## انظر أيضًا
 

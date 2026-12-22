@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes طريقة"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes. تُرجع مجموعة السمات لمجموعة السمات. تحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes طريقة. يرجع مجموعة السمات الخاصة بمجموعة السمات. يحتوي على عناصر XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_attributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_attributes/
 ## XmlSchemaAttributeGroup::get_Attributes method
 
 
-تُرجع مجموعة السمات لمجموعة السمات. تحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
+يرجع مجموعة السمات الخاصة بمجموعة السمات. يحتوي على عناصر [XmlSchemaAttribute](../../xmlschemaattribute/) و [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAttributeGrou
 
 ### ReturnValue
 
-مجموعة السمات لمجموعة السمات.
+مجموعة السمات لمجموعة الخصائص.
 
 ## انظر أيضًا
 

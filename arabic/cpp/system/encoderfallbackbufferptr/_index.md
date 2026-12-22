@@ -4,7 +4,7 @@ linktitle: "EncoderFallbackBufferPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::EncoderFallbackBufferPtr typedef. اسم مستعار لمؤشر ذكي يشير إلى نسخة من الفئة System::Text::EncoderFallbackBuffer في C++."
 type: docs
-weight: 10600
+weight: 11800
 url: /ar/cpp/system/encoderfallbackbufferptr/
 ---
 ## EncoderFallbackBufferPtr typedef

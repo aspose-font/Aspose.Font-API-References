@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMap::set_OldColor"
-linktitle: "set_OldColor"
+title: "System::Drawing::Imaging::EncoderParameter::~EncoderParameter طريقة"
+linktitle: "~EncoderParameter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMap::set_OldColor. تُعيّن كائن Color القديم الذي يمثل اللون الذي سيتم تحويله في C++."
+description: "System::Drawing::Imaging::EncoderParameter::~EncoderParameter طريقة. المُدمّر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.imaging/colormap/set_oldcolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormap/set_oldcolor/
 ## ColorMap::set_OldColor method
 
 
-يُعيّن كائن [Color](../../../system.drawing/color/) القديم الذي يمثل اللون الذي سيتم تحويله.
+System::Drawing::Imaging::EncoderParameter::set_Encoder طريقة
 
 ```cpp
 void System::Drawing::Imaging::ColorMap::set_OldColor(const Color &value)
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::ColorMap::set_OldColor(const Color &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const Color\& | القيمة المراد تعيينها |
+| القيمة | const Color\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

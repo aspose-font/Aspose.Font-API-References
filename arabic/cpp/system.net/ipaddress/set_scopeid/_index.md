@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::set_ScopeId طريقة"
 linktitle: "set_ScopeId"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::IPAddress::set_ScopeId طريقة. يحدد معرف النطاق لعنوان IPv6 في C++."
+description: "طريقة System::Net::IPAddress::set_ScopeId. تحدد معرف النطاق لعنوان IPv6 في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/ipaddress/set_scopeid/
@@ -19,7 +19,7 @@ void System::Net::IPAddress::set_ScopeId(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة التي يجب تعيينها. |
+| القيمة | int64_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

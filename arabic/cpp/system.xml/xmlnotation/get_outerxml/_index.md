@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNotation::get_OuterXml"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNotation::get_OuterXml. تُرجع العلامة التي تمثل هذه العقدة وجميع أطفالها في C++."
+description: "طريقة System::Xml::XmlNotation::get_OuterXml. تُرجع العلامات التي تمثل هذه العقدة وجميع أبنائها في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlnotation/get_outerxml/

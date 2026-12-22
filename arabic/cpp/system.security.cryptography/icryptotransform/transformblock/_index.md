@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ICryptoTransform::TransformBlock"
+title: "System::Security::Cryptography::ICryptoTransform::TransformBlock طريقة"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ICryptoTransform::TransformBlock. معلومات RTTI في C++."
+description: "System::Security::Cryptography::ICryptoTransform::TransformBlock طريقة. معلومات RTTI في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography/icryptotransform/transformblock/
@@ -21,9 +21,9 @@ virtual int System::Security::Cryptography::ICryptoTransform::TransformBlock(Arr
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int | إزاحة مخزن الإدخال. |
-| inputCount | int | عدد البايتات للمعالجة. |
-| outputBuffer | ArrayPtr\<uint8_t\> | المخزن المؤقت للإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
-| outputOffset | int | إزاحة المخزن المؤقت للإخراج. |
+| inputCount | int | عدد البايتات التي سيتم معالجتها. |
+| outputBuffer | ArrayPtr\<uint8_t\> | مخزن الإخراج لنسخ البيانات إليه؛ nullptr لعدم النسخ. |
+| outputOffset | int | إزاحة مخزن الإخراج. |
 
 ### ReturnValue
 

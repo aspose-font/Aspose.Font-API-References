@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::ValidationEventArgs::get_Message"
 linktitle: "get_Message"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::ValidationEventArgs::get_Message. تُرجع الوصف النصي المقابل لحدث التحقق في C++."
+description: "طريقة System::Xml::Schema::ValidationEventArgs::get_Message. تُرجع الوصف النصي المتعلق بحدث التحقق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/validationeventargs/get_message/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/validationeventargs/get_message/
 ## ValidationEventArgs::get_Message method
 
 
-تُرجع الوصف النصي المقابل لحدث التحقق.
+يعيد الوصف النصي المقابل لحدث التحقق.
 
 ```cpp
 String System::Xml::Schema::ValidationEventArgs::get_Message()
@@ -19,7 +19,7 @@ String System::Xml::Schema::ValidationEventArgs::get_Message()
 
 ### ReturnValue
 
-وصف النص.
+الوصف النصي.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::set_InnerText طريقة"
+title: "طريقة System::Xml::XmlNode::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::set_InnerText طريقة. يضبط القيم المتسلسلة للعنصر وجميع العقد الفرعية له في C++."
+description: "طريقة System::Xml::XmlNode::set_InnerText. تُعيّن القيم المتسلسلة للعقدة وجميع العقد الفرعية في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.xml/xmlnode/set_innertext/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_InnerText(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

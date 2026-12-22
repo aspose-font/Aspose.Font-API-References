@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::IsNegativeInfinity"
-linktitle: "IsNegativeInfinity"
+title: "System::IsNegativeInfinity طريقة"
+linktitle: "هل سالب اللانهاية"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IsNegativeInfinity. تحدد ما إذا كانت القيمة المحددة تمثل ما لا نهائي سالب في C++."
+description: "System::IsNegativeInfinity طريقة. يحدد ما إذا كانت القيمة المحددة تمثل مالانهاية السالبة في C++."
 type: docs
-weight: 22900
+weight: 24600
 url: /ar/cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method
 
 
-تحدد ما إذا كانت القيمة المحددة تمثل ما لا نهائي سالب.
+يحدد ما إذا كانت القيمة المحددة تمثل مالانهاية السالبة.
 
 ```cpp
 template<typename T> bool System::IsNegativeInfinity(const T &value)
@@ -23,11 +23,11 @@ template<typename T> bool System::IsNegativeInfinity(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة المراد فحصها |
+| القيمة | const T\& | القيمة للتحقق منها |
 
 ### ReturnValue
 
-صحيح إذا كان **value** يمثل ما لا نهائي سالب، وإلا - خطأ
+صحيح إذا كان **value** يمثل مالانهاية السالبة، وإلا - خطأ
 
 ## انظر أيضًا
 

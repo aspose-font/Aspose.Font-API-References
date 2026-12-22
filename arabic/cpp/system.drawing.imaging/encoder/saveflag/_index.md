@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::SaveFlag حقل"
+title: "حقل System::Drawing::Imaging::Encoder::SaveFlag"
 linktitle: "SaveFlag"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::Encoder::SaveFlag حقل. مثال على فئة Encoder التي تمثل فئة معلمة علم الحفظ في C++."
+description: "حقل System::Drawing::Imaging::Encoder::SaveFlag. نسخة من فئة Encoder تمثل فئة معلمة علامة الحفظ في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.imaging/encoder/saveflag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/encoder/saveflag/
 ## SaveFlag field
 
 
-مثال على فئة [Encoder](../) التي تمثل فئة معلمة علم الحفظ.
+نسخة من فئة [Encoder](../) تمثل فئة معلمة علامة الحفظ.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::SaveFlag

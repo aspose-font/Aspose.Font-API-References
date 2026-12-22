@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::XmlSchemaObject منشئ"
+title: "منشئ System::Xml::Schema::XmlSchemaObject::XmlSchemaObject"
 linktitle: "XmlSchemaObject"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::XmlSchemaObject منشئ. يهيئ مثيلاً جديداً لفئة XmlSchemaObject في C++."
+description: "منشئ System::Xml::Schema::XmlSchemaObject::XmlSchemaObject. يهيئ نسخة جديدة من فئة XmlSchemaObject في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaobject/xmlschemaobject/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobject/xmlschemaobject/
 ## XmlSchemaObject::XmlSchemaObject constructor
 
 
-يهيئ مثيلاً جديداً للفئة [XmlSchemaObject](../).
+يهيئ نسخة جديدة من الفئة [XmlSchemaObject](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaObject::XmlSchemaObject()

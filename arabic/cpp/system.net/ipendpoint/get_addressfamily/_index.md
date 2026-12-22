@@ -23,7 +23,7 @@ System::Net::Sockets::AddressFamily System::Net::IPEndPoint::get_AddressFamily()
 ## ملاحظات
 
 
-تُرجِع عائلة العناوين التي تنتمي إليها النسخة الحالية.
+تُرجع عائلة العناوين التي تنتمي إليها النسخة الحالية.
 ## انظر أيضًا
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)

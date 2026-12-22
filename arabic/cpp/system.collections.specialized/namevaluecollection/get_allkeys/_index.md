@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::NameValueCollection::get_AllKeys"
+title: "System::Collections::Specialized::NameValueCollection::get_AllKeys طريقة"
 linktitle: "get_AllKeys"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::NameValueCollection::get_AllKeys. تحصل على جميع المفاتيح في C++."
+description: "System::Collections::Specialized::NameValueCollection::get_AllKeys طريقة. يجلب جميع المفاتيح في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.specialized/namevaluecollection/get_allkeys/

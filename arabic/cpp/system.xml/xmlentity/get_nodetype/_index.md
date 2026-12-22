@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlEntity::get_NodeType"
+title: "System::Xml::XmlEntity::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlEntity::get_NodeType. تُرجِع نوع العقدة في C++."
+description: "System::Xml::XmlEntity::get_NodeType طريقة. تُرجع نوع العقدة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlentity/get_nodetype/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm طريقة"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm. يحصل على خوارزمية التوقيع للاستخدام في C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm طريقة. يحصل على خوارزمية التوقيع للاستخدام في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/get_signaturealgorithm/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAl
 
 ### ReturnValue
 
-Algorithm name.
+اسم الخوارزمية.
 
 ## انظر أيضًا
 

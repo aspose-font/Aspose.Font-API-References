@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pen/set_customendcap/
 ## Pen::set_CustomEndCap method
 
 
-يضبط غطاء نهاية الخط المخصص.
+يضبط غطاء الخط النهائي المخصص.
 
 ```cpp
 void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLineCap> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Drawing2D::CustomLineCap\>\& | القيمة المراد تعيينها |
+| القيمة | const SharedPtr\<Drawing2D::CustomLineCap\>\& | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

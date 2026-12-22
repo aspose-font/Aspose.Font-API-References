@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::StringInfo::ParseCombiningCharacters"
 linktitle: "ParseCombiningCharacters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::StringInfo::ParseCombiningCharacters. تحصل على فهارس الأحرف الأساسية، والبدائل العليا، وأحرف التحكم في C++."
+description: "طريقة System::Globalization::StringInfo::ParseCombiningCharacters. يحصل على فهارس الأحرف الأساسية، والبدائل العليا، وأحرف التحكم في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.globalization/stringinfo/parsecombiningcharacters/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/stringinfo/parsecombiningcharacters/
 ## StringInfo::ParseCombiningCharacters method
 
 
-يحصل على فهارس الأحرف الأساسية، والبدائل العليا، والأحرف التحكمية.
+يحصل على فهارس الأحرف الأساسية، والبدائل العليا، وأحرف التحكم.
 
 ```cpp
 static ArrayPtr<int> System::Globalization::StringInfo::ParseCombiningCharacters(const String &str)
@@ -19,7 +19,7 @@ static ArrayPtr<int> System::Globalization::StringInfo::ParseCombiningCharacters
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة الإدخال. |
+| str | const String\& | السلسلة المدخلة. |
 
 ### ReturnValue
 

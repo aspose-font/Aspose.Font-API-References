@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_CaretOffset"
 linktitle: "get_CaretOffset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_CaretOffset. يحصل على إزاحة المؤشر. المواصفة: مقدار الإزاحة التي يحتاجها التظليل المائل على الحرف ليُظهر أفضل مظهر في C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretOffset طريقة. يحصل على إزاحة المؤشر. المواصفة: مقدار الإزاحة التي يجب أن يُحرك بها التظليل المائل على الحرف لإنتاج أفضل مظهر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_caretoffset/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_caretoffset/
 ## TtfHheaTable::get_CaretOffset method
 
 
-يحصل على إزاحة المؤشر. Spec: مقدار الإزاحة التي يحتاجها التظليل المائل على الحرف لتوفير أفضل مظهر.
+يحصل على caret offset. Spec: المبلغ الذي يجب أن يُزاح به التظليل المائل على الحرف لإنتاج أفضل مظهر.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretOffset() const

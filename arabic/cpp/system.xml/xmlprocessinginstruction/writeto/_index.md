@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::WriteTo طريقة"
 linktitle: "WriteTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlProcessingInstruction::WriteTo. يحفظ العقدة إلى XmlWriter المحدد في C++."
+description: "System::Xml::XmlProcessingInstruction::WriteTo طريقة. يحفظ العقدة إلى XmlWriter المحدد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml/xmlprocessinginstruction/writeto/

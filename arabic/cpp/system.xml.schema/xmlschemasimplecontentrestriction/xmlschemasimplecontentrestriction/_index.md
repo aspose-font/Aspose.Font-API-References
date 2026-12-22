@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/xmlschemasimple
 ## XmlSchemaSimpleContentRestriction::XmlSchemaSimpleContentRestriction constructor
 
 
-يهيئ نسخة جديدة من الفئة [XmlSchemaSimpleContentRestriction](../).
+يُهيئ نسخة جديدة من الفئة [XmlSchemaSimpleContentRestriction](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleContentRestriction::XmlSchemaSimpleContentRestriction()

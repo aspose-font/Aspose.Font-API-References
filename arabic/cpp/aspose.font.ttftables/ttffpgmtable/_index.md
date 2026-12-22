@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttffpgmtable/
 ## TtfFpgmTable class
 
 
-يمثل جدول "fpgm" لملف [Font](../../aspose.font/font/) TTF.
+يمثل جدول "fpgm" لملف TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfFpgmTable : public Aspose::Font::TtfTables::TtfTableBase

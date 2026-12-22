@@ -2,7 +2,7 @@
 title: "System::Threading::WaitHandle::~WaitHandle طريقة"
 linktitle: "~WaitHandle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::WaitHandle::~WaitHandle طريقة. المدمر في C++."
+description: "System::Threading::WaitHandle::~WaitHandle طريقة. المُدمّر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.threading/waithandle/~waithandle/

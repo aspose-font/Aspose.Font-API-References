@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::get_Port"
+title: "System::Net::Cookie::get_Port طريقة"
 linktitle: "get_Port"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::get_Port. يحصل على قيمة السمة ''Port'' في C++."
+description: "System::Net::Cookie::get_Port طريقة. يحصل على قيمة الخاصية ''Port'' في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net/cookie/get_port/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/get_port/
 ## Cookie::get_Port method
 
 
-يحصل على قيمة السمة 'Port'.
+يحصل على قيمة الخاصية 'Port'.
 
 ```cpp
 String System::Net::Cookie::get_Port() const
@@ -19,7 +19,7 @@ String System::Net::Cookie::get_Port() const
 
 ### ReturnValue
 
-قيمة السمة 'Port'.
+قيمة الخاصية 'Port'.
 
 ## انظر أيضًا
 

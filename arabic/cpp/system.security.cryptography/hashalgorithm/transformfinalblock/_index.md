@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::HashAlgorithm::TransformFinalBlock"
+title: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock method"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::HashAlgorithm::TransformFinalBlock. تعالج الكتلة الأخيرة من البيانات وتحسب التجزئة في C++."
+description: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock method. يعالج الكتلة الأخيرة من البيانات ويحسب التجزئة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/hashalgorithm/transformfinalblock/
@@ -21,11 +21,11 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::TransformFinalB
 | --- | --- | --- |
 | inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) لقراءة البيانات من. |
 | inputOffset | int | إزاحة مخزن الإدخال. |
-| inputCount | int | عدد البايتات للمعالجة. |
+| inputCount | int | عدد البايتات التي سيتم معالجتها. |
 
 ### ReturnValue
 
-التجزئة المحسوبة للتسلسل الكامل للبيانات.
+التجزئة المحسوبة لكامل تسلسل البيانات.
 
 ## انظر أيضًا
 

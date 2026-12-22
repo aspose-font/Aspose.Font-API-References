@@ -4,16 +4,16 @@ linktitle: "Action"
 second_title: "Aspose.Font لـ C++"
 description: "System::Action typedef. نوع تفويض يشير إلى طرق لا تُعيد قيمة في C++."
 type: docs
-weight: 9400
+weight: 10400
 url: /ar/cpp/system/action/
 ---
 ## Action typedef
 
 
-نوع تفويض يشير إلى طرق لا تُعيد قيمة.
+نوع التفويض الذي يشير إلى طرق لا تُعيد قيمة.
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## ملاحظات
@@ -34,10 +34,10 @@ void PrintString(const String &string)
 
 int main()
 {
-  // إنشاء نسخة من Action.
+  // أنشئ مثلاً من Action.
   auto action = Action<String>(std::bind(&PrintString, std::placeholders::_1));
 
-  // استدعاء الإجراء.
+  // استدعِ Action.
   action(u"Hello, world!");
 
   return 0;

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey method"
 linktitle: "GetPublicKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey طريقة. يحصل على المفتاح العام من الشهادة كمصفوفة من البايتات في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey method. يحصل على المفتاح العام من الشهادة كمصفوفة من البايتات في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getpu
 ## X509Certificate::GetPublicKey method
 
 
-يحصل على المفتاح العام من الشهادة كمصفوفة من البايتات.
+يسترجع المفتاح العام من الشهادة كمصفوفة من البايتات.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey() const

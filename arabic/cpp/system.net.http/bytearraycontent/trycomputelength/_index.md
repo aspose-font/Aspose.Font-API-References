@@ -2,7 +2,7 @@
 title: "System::Net::Http::ByteArrayContent::TryComputeLength طريقة"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::ByteArrayContent::TryComputeLength. تحاول حساب طول مصفوفة البايت في C++."
+description: "System::Net::Http::ByteArrayContent::TryComputeLength طريقة. يحاول حساب طول مصفوفة البايتات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http/bytearraycontent/trycomputelength/
@@ -19,11 +19,11 @@ bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) over
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطول | int64_t\& | معامل الإخراج حيث سيتم تعيين الطول المحسوب. |
+| الطول | int64_t\& | معامل الإخراج الذي سيتم تعيين الطول المحسوب فيه. |
 
 ### ReturnValue
 
-صحيح عندما يتم حساب الطول بنجاح، وإلا خطأ.
+صحيح عندما يتم حساب الطول بنجاح، وإلا يكون خطأ.
 
 ## انظر أيضًا
 

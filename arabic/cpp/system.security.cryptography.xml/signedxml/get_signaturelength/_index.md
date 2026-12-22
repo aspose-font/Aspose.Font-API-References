@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::get_SignatureLength"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::get_SignatureLength"
 linktitle: "get_SignatureLength"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_SignatureLength في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الطريقة get_SignatureLength في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography.xml/signedxml/get_signaturelength/

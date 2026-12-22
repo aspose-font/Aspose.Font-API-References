@@ -4,7 +4,7 @@ linktitle: "SafeInvoke"
 second_title: "Aspose.Font لـ C++"
 description: "System::SafeInvoke method. تنفيذ ترجمة عامل ''?.'' في C++."
 type: docs
-weight: 37000
+weight: 39000
 url: /ar/cpp/system/safeinvoke/
 ---
 ## System::SafeInvoke method
@@ -20,16 +20,16 @@ template<typename T0,typename T1> static auto System::SafeInvoke(T0 &&expr, T1 &
 | معامل | الوصف |
 | --- | --- |
 | T0 | نوع التعبير. |
-| T1 | نوع الدالة اللامدا التي تغلف تعبير 'WhenTrue'. |
+| T1 | نوع الدالة اللامبدا التي تغلف تعبير 'WhenTrue'. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| expr | T0\&& | قيمة التعبير. |
-| دالة | T1\&& | 'WhenTrue' تعبير مرتبط بـ functor. |
+| expr | T0\\&& | قيمة التعبير. |
+| func | T1\\&& | تعبير 'WhenTrue' مرتبط بـ functor. |
 
 ### ReturnValue
 
-إذا كانت قيمة expr ليست null، تُعيد func تُستدعى بقيمتها كأول وسيط، وإلا تُعيد null.
+إذا كانت قيمة expr غير فارغة، تُرجع func المستدعى بقيمتها كوسيط أول، وإلا تُرجع null.
 
 ## انظر أيضًا
 

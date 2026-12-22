@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_DisplayName طريقة"
+title: "طريقة System::Globalization::RegionInfo::get_DisplayName"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfo::get_DisplayName طريقة. يحصل على الاسم الكامل للمنطقة في C++."
+description: "طريقة System::Globalization::RegionInfo::get_DisplayName. يحصل على الاسم الكامل للمنطقة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/regioninfo/get_displayname/

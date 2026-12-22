@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortKey::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Globalization::SortKey::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::SortKey::GetHashCode طريقة. يحصل على قيمة التجزئة للكائن SortKey الحالي في C++."
+description: "طريقة System::Globalization::SortKey::GetHashCode. تحصل على قيمة التجزئة لكائن SortKey الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/sortkey/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/sortkey/gethashcode/
 ## SortKey::GetHashCode method
 
 
-يحصل على قيمة التجزئة للكائن [SortKey](../) الحالي.
+يحصل على قيمة التجزئة لكائن [SortKey](../) الحالي.
 
 ```cpp
 int System::Globalization::SortKey::GetHashCode() const override
@@ -19,7 +19,7 @@ int System::Globalization::SortKey::GetHashCode() const override
 
 ### ReturnValue
 
-قيمة تجزئة عدد صحيح موقّع 32.
+قيمة تجزئة عدد صحيح موقع 32.
 
 ## انظر أيضًا
 

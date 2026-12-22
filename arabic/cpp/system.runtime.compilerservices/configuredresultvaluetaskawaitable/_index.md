@@ -4,7 +4,7 @@ linktitle: "ConfiguredResultValueTaskAwaitable"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام الفئة System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable في C++."
 type: docs
-weight: 200
+weight: 300
 url: /ar/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 ---
 ## ConfiguredResultValueTaskAwaitable class

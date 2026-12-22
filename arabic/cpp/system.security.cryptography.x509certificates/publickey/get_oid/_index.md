@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::PublicKey::get_Oid طريقة"
 linktitle: "get_Oid"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_Oid طريقة. يحصل على المعرف (OID) للمفتاح العام في C++."
+description: "طريقة System::Security::Cryptography::X509Certificates::PublicKey::get_Oid. يحصل على المعرف (OID) للمفتاح العام في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.x509certificates/publickey/get_oid/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/publickey/get_oid/
 ## PublicKey::get_Oid method
 
 
-يحصل على معرف (OID) المفتاح العام.
+يحصل على المعرف (OID) للمفتاح العام.
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::X509Certificates::PublicKey::get_Oid() const

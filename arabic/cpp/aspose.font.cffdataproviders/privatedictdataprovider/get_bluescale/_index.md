@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_bluescale/
 ## PrivateDictDataProvider::get_BlueScale method
 
 
-الحصول على/تعيين BlueScale.
+الحصول/التعيين BlueScale.
 
 ```cpp
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueScale()

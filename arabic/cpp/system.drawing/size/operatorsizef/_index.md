@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Drawing::Size::operator SizeF"
-linktitle: "المشغل SizeF"
+linktitle: "المعامل SizeF"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Size::operator SizeF. تُنشئ نسخة من كائن SizeF وتُهيئه بقيم العرض والارتفاع لكائن Size الحالي في C++."
+description: "طريقة System::Drawing::Size::operator SizeF. تُنشئ نسخة من كائن SizeF وتُهيئها بقيم العرض والارتفاع لل كائن Size الحالي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/size/operatorsizef/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/size/operatorsizef/
 ## Size::operator SizeF method
 
 
-يُنشئ نسخة من كائن [SizeF](../../sizef/) ويُهيئه بقيم العرض والارتفاع لكائن [Size](../) الحالي.
+يُنشئ نسخة من كائن [SizeF](../../sizef/) ويُهيئها بقيم العرض والارتفاع لل كائن [Size](../) الحالي.
 
 ```cpp
 System::Drawing::Size::operator SizeF() const

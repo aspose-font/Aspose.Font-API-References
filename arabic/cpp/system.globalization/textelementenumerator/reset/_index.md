@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::TextElementEnumerator::Reset طريقة"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TextElementEnumerator::Reset طريقة. تُعيّن المُعدِّد إلى الوضع الأولي في C++."
+description: "System::Globalization::TextElementEnumerator::Reset طريقة. يضبط المُعدِّد إلى الوضع الأولي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.globalization/textelementenumerator/reset/

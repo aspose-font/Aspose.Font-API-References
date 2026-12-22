@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::Xml::Transform"
-linktitle: "تحويل"
+title: "الفئة System::Security::Cryptography::Xml::Transform"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::Xml::Transform. توفر معلومات حول تحويل البيانات بواسطة المُوقّع. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::Xml::Transform class. يوفّر معلومات حول تحويل البيانات بواسطة المُوقّع. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography.xml/transform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.xml/transform/
 ## Transform class
 
 
-توفر معلومات حول تحويل البيانات بواسطة المُوقّع. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يوفّر معلومات حول تحويل البيانات بواسطة المُوقّع. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class Transform : public System::Object

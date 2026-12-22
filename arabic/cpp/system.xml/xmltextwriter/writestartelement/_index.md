@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::WriteStartElement"
+title: "System::Xml::XmlTextWriter::WriteStartElement طريقة"
 linktitle: "WriteStartElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::WriteStartElement. يكتب علامة البداية المحددة ويربطها بالمساحة الاسمية والبادئة المعطاة في C++."
+description: "System::Xml::XmlTextWriter::WriteStartElement طريقة. يكتب علامة البداية المحددة ويربطها بالمساحة الاسمية والبادئة المعطاة في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.xml/xmltextwriter/writestartelement/
@@ -21,7 +21,7 @@ void System::Xml::XmlTextWriter::WriteStartElement(const String &prefix, const S
 | --- | --- | --- |
 | البادئة | const String\& | بادئة مساحة الاسم للعنصر. |
 | localName | const String\& | الاسم المحلي للعنصر. |
-| ns | const String\& | معرف URI لمساحة الاسم لربطه بالعنصر. إذا كانت هذه المساحة الاسمية موجودة بالفعل في النطاق ولها بادئة مرتبطة، فإن الكاتب يكتب تلك البادئة تلقائيًا. |
+| ns | const String\& | معرف URI لمساحة الاسم لربطه بالعنصر. إذا كانت هذه المساحة الاسمية موجودة بالفعل في النطاق ولها بادئة مرتبطة، فإن الكاتب يكتب تلك البادئة تلقائيًا أيضًا. |
 
 ## انظر أيضًا
 

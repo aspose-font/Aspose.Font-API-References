@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_MediumSlateBlue"
+title: "System::Drawing::Brushes::get_MediumSlateBlue طريقة"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_MediumSlateBlue. تُرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF7B68EE في C++."
+description: "System::Drawing::Brushes::get_MediumSlateBlue طريقة. يرجع لون التعبئة الصلب الذي قيمته الست عشرية هي #FF7B68EE في C++."
 type: docs
 weight: 8700
 url: /ar/cpp/system.drawing/brushes/get_mediumslateblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_mediumslateblue/
 ## Brushes::get_MediumSlateBlue method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FF7B68EE.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FF7B68EE.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumSlateBlue()

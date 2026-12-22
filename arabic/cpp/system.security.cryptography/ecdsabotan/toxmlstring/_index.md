@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::ToXmlString"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::ToXmlString. تصدر جميع المعلمات بتنسيق XML. غير مُنفّذة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::ToXmlString. تُصدّر جميع المعلمات بصيغة XML. غير مُنفّذة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography/ecdsabotan/toxmlstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/ecdsabotan/toxmlstring/
 ## ECDsaBotan::ToXmlString(bool) method
 
 
-يصدّر جميع المعلمات بصيغة XML. غير مُنفّذ.
+يصدّر جميع المعلمات بصيغة XML. غير مُطبق.
 
 ```cpp
 String System::Security::Cryptography::ECDsaBotan::ToXmlString(bool include_private_parameters) override
@@ -23,7 +23,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(bool include_priv
 
 ### ReturnValue
 
-معلمات مُشفّرة بصيغة XML.
+معلمات مشفرة بصيغة XML.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(ECKeyXmlFormat fo
 
 ### ReturnValue
 
-معلمات مُشفّرة بصيغة XML.
+معلمات مشفرة بصيغة XML.
 
 ## انظر أيضًا
 

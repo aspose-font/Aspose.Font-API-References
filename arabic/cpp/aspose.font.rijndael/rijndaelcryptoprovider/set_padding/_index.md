@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding"
 linktitle: "set_Padding"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding method. يضبط علم الحشو في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding. يضبط علامة الحشو في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_padding/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_padding/
 ## RijndaelCryptoProvider::set_Padding method
 
 
-يضبط علم الحشو.
+يضبط علامة الحشو.
 
 ```cpp
 void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding(bool value)

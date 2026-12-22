@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo مُنشئ"
+title: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo منشئ"
 linktitle: "DateTimeFormatInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo مُنشئ. المُنشئ الافتراضي، يُنشئ معلومات تنسيق ثابتة في C++."
+description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo منشئ. المنشئ الافتراضي، ينشئ معلومات تنسيق ثابتة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/datetimeformatinfo/datetimeformatinfo/

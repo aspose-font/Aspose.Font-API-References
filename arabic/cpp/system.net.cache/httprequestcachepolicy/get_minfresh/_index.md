@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_MinFresh"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_MinFresh طريقة"
 linktitle: "get_MinFresh"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cache::HttpRequestCachePolicy::get_MinFresh. يحصل على الحد الأدنى للعمر المسموح به للموارد في C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_MinFresh طريقة. يحصل على الحد الأدنى للعمر المسموح به للموارد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.cache/httprequestcachepolicy/get_minfresh/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.cache/httprequestcachepolicy/get_minfresh/
 ## HttpRequestCachePolicy::get_MinFresh method
 
 
-يحصل على الحد الأدنى للعمر المسموح به للمورد.
+يحصل على الحد الأدنى للعمر المسموح به للموارد.
 
 ```cpp
 TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MinFresh() const

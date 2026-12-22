@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsAlive()
 
 ### ReturnValue
 
-True إذا كان الخيط قيد التنفيذ أو الانضمام، false خلاف ذلك.
+صحيح إذا كان الخيط قيد التنفيذ أو الانضمام، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

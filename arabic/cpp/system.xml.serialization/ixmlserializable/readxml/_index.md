@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::IXmlSerializable::ReadXml طريقة"
+title: "طريقة System::Xml::Serialization::IXmlSerializable::ReadXml"
 linktitle: "ReadXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::IXmlSerializable::ReadXml طريقة. تقوم بإلغاء تسلسل الكائن من تمثيله XML في C++."
+description: "طريقة System::Xml::Serialization::IXmlSerializable::ReadXml. تقوم بإلغاء تسلسل الكائن من تمثيله XML في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.serialization/ixmlserializable/readxml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/ixmlserializable/readxml/
 ## IXmlSerializable::ReadXml method
 
 
-يفكّك الكائن من تمثيله في XML.
+يفك تسلسل الكائن من تمثيله في XML.
 
 ```cpp
 virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::SharedPtr<System::Xml::XmlReader> reader)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::Share
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قارئ | System::SharedPtr\<System::Xml::XmlReader\> | المجرى الذي يُقرأ منه تمثيل XML للكائن. |
+| قارئ | System::SharedPtr\<System::Xml::XmlReader\> | الدفق الذي يُقرأ منه تمثيل XML للكائن. |
 
 ## انظر أيضًا
 

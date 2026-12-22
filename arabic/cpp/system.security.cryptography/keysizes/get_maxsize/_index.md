@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::KeySizes::get_MaxSize"
+title: "System::Security::Cryptography::KeySizes::get_MaxSize طريقة"
 linktitle: "get_MaxSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::KeySizes::get_MaxSize. تسترجع الحد الأقصى لحجم المفتاح الصالح في C++."
+description: "System::Security::Cryptography::KeySizes::get_MaxSize طريقة. يحصل على الحد الأقصى لحجم المفتاح الصالح في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/keysizes/get_maxsize/
@@ -19,7 +19,7 @@ int System::Security::Cryptography::KeySizes::get_MaxSize() const
 
 ### ReturnValue
 
-الحد الأقصى لحجم المفتاح الصالح، بالبتات.
+الحد الأقصى لحجم المفتاح الصالح، بالبت.
 
 ## انظر أيضًا
 

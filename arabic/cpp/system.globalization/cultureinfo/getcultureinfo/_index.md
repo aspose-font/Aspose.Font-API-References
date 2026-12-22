@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetCultureInfo طريقة"
 linktitle: "GetCultureInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::GetCultureInfo. يحصل على الثقافة حسب اسمها. نفس CreateSpecificCulture في C++."
+description: "System::Globalization::CultureInfo::GetCultureInfo طريقة. يحصل على الثقافة حسب اسمها. نفس طريقة CreateSpecificCulture في C++."
 type: docs
 weight: 4200
 url: /ar/cpp/system.globalization/cultureinfo/getcultureinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/cultureinfo/getcultureinfo/
 ## CultureInfo::GetCultureInfo(const String\&) method
 
 
-يحصل على الثقافة حسب اسمها. نفس وظيفة CreateSpecificCulture.
+يحصل على الثقافة بحسب اسمها. نفس وظيفة CreateSpecificCulture.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const String &name)
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | اسم ثقافة معرف مسبقًا أو اسم كائن ثقافة موجود. |
+| name | const String\& | اسم ثقافة محدد مسبقًا أو اسم كائن الثقافة الموجود. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 ## CultureInfo::GetCultureInfo(const String\&, const String\&) method
 
 
-يحصل على الثقافة حسب اسمها.
+يحصل على الثقافة بحسب اسمها.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const String &name, const String &text_and_compare_culture_name)
@@ -61,7 +61,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 ## CultureInfo::GetCultureInfo(int32_t) method
 
 
-يحصل على الثقافة حسب المعرف.
+يحصل على الثقافة بحسب المعرف.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(int32_t culture)

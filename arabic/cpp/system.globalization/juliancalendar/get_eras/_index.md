@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::JulianCalendar::get_Eras"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JulianCalendar::get_Eras. يحصل على قائمة الفترات الموجودة في التقويم في C++."
+description: "طريقة System::Globalization::JulianCalendar::get_Eras. يحصل على قائمة العصور الموجودة في التقويم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/juliancalendar/get_eras/

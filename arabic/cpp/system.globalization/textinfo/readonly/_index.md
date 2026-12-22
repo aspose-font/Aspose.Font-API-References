@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TextInfo::ReadOnly"
+title: "System::Globalization::TextInfo::ReadOnly طريقة"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TextInfo::ReadOnly. يحصل على نسخة للقراءة فقط من الثقافة في C++."
+description: "System::Globalization::TextInfo::ReadOnly طريقة. يحصل على نسخة للقراءة فقط من الثقافة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.globalization/textinfo/readonly/
@@ -23,7 +23,7 @@ static TextInfoPtr System::Globalization::TextInfo::ReadOnly(const TextInfoPtr &
 
 ### ReturnValue
 
-إذا كان **text_info** للقراءة فقط، يُعيد نفس الكائن، وإلا يُنشئ نسخة للقراءة فقط.
+إذا كان **text_info** للقراءة فقط، يُعيد نفس الكائن، وإلا ينشئ نسخة للقراءة فقط.
 
 ## انظر أيضًا
 

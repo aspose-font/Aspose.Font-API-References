@@ -4,7 +4,7 @@ linktitle: "UriHostNameType"
 second_title: "Aspose.Font لـ C++"
 description: "System::UriHostNameType تعداد. يمثل نوع اسم المضيف في C++."
 type: docs
-weight: 9100
+weight: 10100
 url: /ar/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum
@@ -20,8 +20,8 @@ enum class UriHostNameType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| غير معروف | 0 | لم يتم توفير نوع اسم المضيف. |
-| Basic | 1 | تم تعيين الاسم لكن لا يمكن تحديد نوعه. |
+| غير معروف | 0 | نوع اسم المضيف غير مُزود. |
+| أساسي | 1 | تم تعيين الاسم ولكن لا يمكن تحديد نوعه. |
 | Dns | 2 | اسم DNS. |
 | IPv4 | 3 | عنوان IPv4. |
 | IPv6 | 4 | عنوان IPv6. |

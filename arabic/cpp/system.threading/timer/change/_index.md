@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Timer::Change طريقة"
+title: "طريقة System::Threading::Timer::Change"
 linktitle: "تغيير"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Timer::Change طريقة. يعيد جدولة أو يلغي المؤقت في C++."
+description: "طريقة System::Threading::Timer::Change. يعيد جدولة أو يلغي المؤقت في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/timer/change/
@@ -19,8 +19,8 @@ bool System::Threading::Timer::Change(int64_t dueTime, int64_t period)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dueTime | int64_t | [Timeout](../../timeout/) قبل الاستدعاء التالي لدالة رد النداء، بالمللي ثانية؛ القيم السلبية تلغي المؤقت حتى لو كان مجدولاً. |
-| period | int64_t | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء، بالمللي ثانية؛ القيم غير الإيجابية تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
+| dueTime | int64_t | [Timeout](../../timeout/) قبل الاستدعاء التالي لدالة رد النداء، بالميلي ثانية؛ القيم السالبة تلغي المؤقت حتى لو كان مجدولًا. |
+| period | int64_t | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء، بالميلي ثانية؛ القيم غير الموجبة تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ bool System::Threading::Timer::Change(System::TimeSpan dueTime, System::TimeSpan
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dueTime | System::TimeSpan | [Timeout](../../timeout/) قبل الاستدعاء التالي لدالة رد النداء؛ القيم السلبية تلغي المؤقت حتى لو كان مجدولاً. |
-| period | System::TimeSpan | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء؛ القيم غير الإيجابية تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) قبل الاستدعاء التالي لدالة رد النداء؛ القيم السالبة تلغي المؤقت حتى لو كان مجدولًا. |
+| period | System::TimeSpan | [Timeout](../../timeout/) بين الاستدعاءات المتتالية لدالة رد النداء؛ القيم غير الموجبة تعني أن المؤقت يجب أن يُنفّذ مرة واحدة فقط. |
 
 ## انظر أيضًا
 

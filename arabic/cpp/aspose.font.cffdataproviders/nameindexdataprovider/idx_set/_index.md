@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set method. يحصل/يضبط اسم الخط في الفهرس المحدد في C++."
+description: "طريقة Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set. يحصل/يضبط اسم الخط في الفهرس المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.cffdataproviders/nameindexdataprovider/idx_set/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_IsNil"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil طريقة"
 linktitle: "get_IsNil"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::IXmlSchemaInfo::get_IsNil. تُعيد قيمة تشير إلى ما إذا كانت قيمة هذا العقدة XML التي تم التحقق منها هي nil في C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil طريقة. تُرجع قيمة تشير إلى ما إذا كانت قيمة هذه العقدة XML التي تم التحقق منها هي nil في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_isnil/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/ixmlschemainfo/get_isnil/
 ## IXmlSchemaInfo::get_IsNil method
 
 
-يعيد قيمة تشير إلى ما إذا كانت قيمة عقدة XML التي تم التحقق منها هي **nil**.
+يرجع قيمة تشير إلى ما إذا كانت قيمة هذه العقدة XML التي تم التحقق منها هي **nil**.
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsNil()=0

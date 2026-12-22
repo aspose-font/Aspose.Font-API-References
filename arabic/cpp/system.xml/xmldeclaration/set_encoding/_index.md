@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDeclaration::set_Encoding طريقة"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDeclaration::set_Encoding طريقة. تُحدد مستوى الترميز لمستند XML في C++."
+description: "System::Xml::XmlDeclaration::set_Encoding طريقة. تُعيّن مستوى الترميز لمستند XML في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmldeclaration/set_encoding/
@@ -19,7 +19,7 @@ void System::Xml::XmlDeclaration::set_Encoding(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

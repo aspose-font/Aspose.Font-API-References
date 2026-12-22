@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsapkcs1signatureformatter/sethashalgo
 ## RSAPKCS1SignatureFormatter::SetHashAlgorithm method
 
 
-يضبط خوارزمية التجزئة للاستخدام.
+يضبط خوارزمية التجزئة المستخدمة.
 
 ```cpp
 virtual void System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHashAlgorithm(System::String strName) override

@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::EndGetResponse طريقة"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::WebRequest::EndGetResponse. ينتظر حتى يكتمل الطلب غير المتزامن المحدد للمورد في C++."
+description: "System::Net::WebRequest::EndGetResponse طريقة. ينتظر حتى يكتمل الطلب غير المتزامن المحدد للمورد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net/webrequest/endgetresponse/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<WebResponse> System::Net::WebRequest::EndGetResponse(S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل طلبًا غير متزامن للمورد. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | كائن [IAsyncResult](../../../system/iasyncresult/) يمثل طلبًا غير متزامنًا للمورد. |
 
 ### ReturnValue
 

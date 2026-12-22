@@ -1,8 +1,8 @@
 ---
-title: "الفئة System::Web::Services::WebServiceBindingAttribute"
+title: "System::Web::Services::WebServiceBindingAttribute فئة"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Web::Services::WebServiceBindingAttribute. تُستخدم لإعلان ربط يحدد طريقة واحدة أو أكثر من خدمة الويب XML. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Web::Services::WebServiceBindingAttribute فئة. تُستخدم للإعلان عن ربط يحدد طريقة واحدة أو أكثر من طرق خدمة XML Web. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services/webservicebindingattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/webservicebindingattribute/
 ## WebServiceBindingAttribute class
 
 
-تُستخدم لإعلان ربط يحدد طريقة واحدة أو أكثر من خدمة الويب XML [Web](../../system.web/). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تُستخدم للإعلان عن ربط يحدد طريقة واحدة أو أكثر من طرق خدمة XML [Web](../../system.web/) . يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class WebServiceBindingAttribute : public System::Attribute
@@ -27,7 +27,7 @@ class WebServiceBindingAttribute : public System::Attribute
 | [get_Namespace](./get_namespace/)() | يحصل على مساحة الاسم المرتبطة بالربط. |
 | [set_ConformsTo](./set_conformsto/)(System::SharedPtr\<WsiProfiles\>) | يضبط مواصفة WSI. |
 | [set_EmitConformanceClaims](./set_emitconformanceclaims/)(bool) | يضبط قيمة تشير إلى ما إذا كان الربط يصدر مطالبات التوافق. |
-| [set_Location](./set_location/)(String) | يضبط الموقع الذي يُعرّف فيه الربط. |
+| [set_Location](./set_location/)(String) | يضبط الموقع الذي يتم فيه تعريف الربط. |
 | [set_Name](./set_name/)(String) | يضبط اسم الربط. |
 | [set_Namespace](./set_namespace/)(String) | يضبط مساحة الاسم المرتبطة بالربط. |
 | [WebServiceBindingAttribute](./webservicebindingattribute/)() | ينشئ نسخة جديدة. |

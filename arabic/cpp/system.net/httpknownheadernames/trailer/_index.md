@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Trailer حقل"
+title: "System::Net::HttpKnownHeaderNames::Trailer الحقل"
 linktitle: "Trailer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Trailer حقل. اسم رأس ''Trailer'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Trailer الحقل. اسم الرأس ''Trailer'' في C++."
 type: docs
 weight: 5500
 url: /ar/cpp/system.net/httpknownheadernames/trailer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/trailer/
 ## Trailer field
 
 
-اسم الرأس 'Trailer'.
+اسم رأس 'Trailer'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Trailer

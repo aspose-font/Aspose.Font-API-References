@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Authentication::HashAlgorithmType enum"
+title: "System::Security::Authentication::HashAlgorithmType تعداد"
 linktitle: "HashAlgorithmType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Authentication::HashAlgorithmType enum. يعدد خوارزميات التجزئة في C++."
+description: "System::Security::Authentication::HashAlgorithmType تعداد. يُعدد خوارزميات التجزئة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.authentication/hashalgorithmtype/
@@ -20,9 +20,9 @@ enum class HashAlgorithmType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لم يتم استخدام أي خوارزمية تجزئة. |
-| Md5 | 32771 | خوارزمية التجزئة Message Digest 5. |
-| Sha1 | 32772 | خوارزمية التجزئة الآمنة 1. |
+| بدون | 0 | لم يتم استخدام أي خوارزمية تجزئة. |
+| Md5 | 32771 | خوارزمية تجزئة Message Digest 5. |
+| Sha1 | 32772 | خوارزمية Secure Hash Algorithm 1. |
 
 ## انظر أيضًا
 

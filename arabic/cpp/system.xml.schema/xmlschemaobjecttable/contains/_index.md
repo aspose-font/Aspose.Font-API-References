@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaObjectTable::Contains"
+title: "System::Xml::Schema::XmlSchemaObjectTable::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaObjectTable::Contains. تحدد ما إذا كان الاسم المؤهل المحدد موجودًا في المجموعة في C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::Contains method. يحدد ما إذا كان الاسم المؤهل المحدد موجودًا في المجموعة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.schema/xmlschemaobjecttable/contains/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaobjecttable/contains/
 ## XmlSchemaObjectTable::Contains method
 
 
-يحدد ما إذا كان الاسم المؤهل المحدد موجودًا في المجموعة.
+يحدد ما إذا كان الاسم المؤهل المحدد موجودًا في التجميع.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaObjectTable::Contains(const SharedPtr<XmlQualifiedName> &name)
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaObjectTable::Contains(const SharedPtr<XmlQual
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const SharedPtr\<XmlQualifiedName\>\& | الـ[XmlQualifiedName](../../../system.xml/xmlqualifiedname/). |
+| name | const SharedPtr\<XmlQualifiedName\>\& | الـ [XmlQualifiedName](../../../system.xml/xmlqualifiedname/). |
 
 ### ReturnValue
 

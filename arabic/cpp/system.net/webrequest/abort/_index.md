@@ -1,6 +1,6 @@
 ---
-title: "طريقة System::Net::WebRequest::Abort"
-linktitle: "Abort"
+title: "System::Net::WebRequest::Abort طريقة"
+linktitle: "إلغاء"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::WebRequest::Abort. يوقف الطلب الحالي في C++."
 type: docs

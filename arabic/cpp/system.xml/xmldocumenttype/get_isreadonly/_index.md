@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlDocumentType::get_IsReadOnly"
+title: "System::Xml::XmlDocumentType::get_IsReadOnly طريقة"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlDocumentType::get_IsReadOnly. تُرجع قيمة تشير إلى ما إذا كانت العقدة للقراءة فقط في C++."
+description: "System::Xml::XmlDocumentType::get_IsReadOnly طريقة. تُعيد قيمة تشير إلى ما إذا كانت العقدة للقراءة فقط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmldocumenttype/get_isreadonly/

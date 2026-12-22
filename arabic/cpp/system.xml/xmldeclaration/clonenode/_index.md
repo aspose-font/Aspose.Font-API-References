@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::CloneNode طريقة"
+title: "طريقة System::Xml::XmlDeclaration::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlDeclaration::CloneNode طريقة. ينشئ نسخة مكررة من هذه العقدة في C++."
+description: "طريقة System::Xml::XmlDeclaration::CloneNode. تُنشئ نسخة مكررة من هذه العقدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmldeclaration/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlDeclaration::CloneNode(bool deep) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| deep | bool | **true** لاستنساخ الشجرة الفرعية بشكل متكرر تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط. لأن عقد [XmlDeclaration](../) لا تحتوي على أبناء، فإن العقدة المستنسخة تتضمن دائمًا قيمة البيانات، بغض النظر عن إعداد المعامل. |
+| deep | bool | **true** لاستنساخ الشجرة الفرعية بشكل متكرر تحت العقدة المحددة؛ **false** لاستنساخ العقدة نفسها فقط. نظرًا لأن عقد [XmlDeclaration](../) لا تحتوي على أبناء، فإن العقدة المستنسخة دائمًا ما تشمل قيمة البيانات، بغض النظر عن إعداد المعامل. |
 
 ### ReturnValue
 

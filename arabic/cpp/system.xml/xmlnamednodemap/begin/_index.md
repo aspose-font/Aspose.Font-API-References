@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNamedNodeMap::begin"
 linktitle: "begin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamedNodeMap::begin. تحصل على مكرّر للعنصر الأول في المجموعة في C++."
+description: "طريقة System::Xml::XmlNamedNodeMap::begin. تحصل على مُكرِّر للعنصر الأول في المجموعة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlnamednodemap/begin/
@@ -19,7 +19,7 @@ iterator System::Xml::XmlNamedNodeMap::begin() const noexcept
 
 ### ReturnValue
 
-مكرّر يشير إلى العنصر الأول في المجموعة.
+مُكرِّر يشير إلى العنصر الأول في المجموعة.
 
 ## انظر أيضًا
 

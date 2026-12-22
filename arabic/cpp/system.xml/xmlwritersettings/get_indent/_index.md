@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_Indent"
+title: "System::Xml::XmlWriterSettings::get_Indent طريقة"
 linktitle: "get_Indent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_Indent. تُرجع قيمة تشير إلى ما إذا كان يجب إزاحة العناصر في C++."
+description: "System::Xml::XmlWriterSettings::get_Indent طريقة. تُرجع قيمة تشير إلى ما إذا كان يجب إزاحة العناصر في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlwritersettings/get_indent/

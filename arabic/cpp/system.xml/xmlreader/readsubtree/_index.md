@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::ReadSubtree"
+title: "System::Xml::XmlReader::ReadSubtree طريقة"
 linktitle: "ReadSubtree"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadSubtree. تُرجع كائن XmlReader جديد يمكن استخدامه لقراءة العقدة الحالية وجميع العقد التابعة لها في C++."
+description: "System::Xml::XmlReader::ReadSubtree طريقة. تُرجع كائن XmlReader جديد يمكن استخدامه لقراءة العقدة الحالية وجميع فروعها في C++."
 type: docs
 weight: 7000
 url: /ar/cpp/system.xml/xmlreader/readsubtree/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readsubtree/
 ## XmlReader::ReadSubtree method
 
 
-تُرجع كائن [XmlReader](../) جديد يمكن استخدامه لقراءة العقدة الحالية وجميع العقد التابعة لها.
+تُرجع كائن [XmlReader](../) جديد يمكن استخدامه لقراءة العقدة الحالية وجميع فروعها.
 
 ```cpp
 virtual SharedPtr<XmlReader> System::Xml::XmlReader::ReadSubtree()

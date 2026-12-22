@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAll method"
+title: "طريقة System::Threading::Tasks::WaitAll"
 linktitle: "WaitAll"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::WaitAll method. ينتظر حتى تكتمل جميع كائنات Task المقدمة في التنفيذ في C++."
+description: "طريقة System::Threading::Tasks::WaitAll. تنتظر إكمال جميع كائنات Task المقدمة للتنفيذ في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.threading.tasks/waitall/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/waitall/
 ## System::Threading::Tasks::WaitAll(const ArrayPtr\<TaskPtr\>\&) method
 
 
-ينتظر حتى تكتمل جميع كائنات [Task](../task/) المقدمة في التنفيذ.
+تنتظر إكمال جميع كائنات [Task](../task/) المقدمة للتنفيذ.
 
 ```cpp
 void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks)
@@ -30,7 +30,7 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks)
 ## System::Threading::Tasks::WaitAll(const ArrayPtr\<TaskPtr\>\&, const CancellationToken\&) method
 
 
-ينتظر حتى تكتمل جميع كائنات [Task](../task/) المقدمة في التنفيذ.
+تنتظر إكمال جميع كائنات [Task](../task/) المقدمة للتنفيذ.
 
 ```cpp
 void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks, const CancellationToken &cancellationToken)
@@ -40,7 +40,7 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks, const Can
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | tasks | const ArrayPtr\<TaskPtr\>\& | مصفوفة من مثيلات [Task](../task/) التي يجب الانتظار عليها. |
-| cancellationToken | const CancellationToken\& | [CancellationToken](../../system.threading/cancellationtoken/) لمراقبته أثناء انتظار إكمال المهام. |
+| cancellationToken | const CancellationToken\& | ‏[CancellationToken](../../system.threading/cancellationtoken/) لمراقبته أثناء انتظار إكمال المهام. |
 
 ## انظر أيضًا
 

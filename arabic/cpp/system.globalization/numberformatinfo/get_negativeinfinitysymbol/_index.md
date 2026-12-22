@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol طريقة"
+title: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol method"
 linktitle: "get_NegativeInfinitySymbol"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol طريقة. يحصل على رمز اللانهاية السالبة في C++."
+description: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol method. يحصل على رمز اللانهاية السالبة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.globalization/numberformatinfo/get_negativeinfinitysymbol/

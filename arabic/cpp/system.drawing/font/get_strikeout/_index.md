@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/font/get_strikeout/
 ## Font::get_Strikeout method
 
 
-يحدد ما إذا كان الخط الممثل بالكائن الحالي يحتوي على نمط الشطب المطبق.
+يحدد ما إذا كان الخط الممثل بواسطة الكائن الحالي يحتوي على النمط المشطوب (Strikeout) مطبقًا.
 
 ```cpp
 bool System::Drawing::Font::get_Strikeout()

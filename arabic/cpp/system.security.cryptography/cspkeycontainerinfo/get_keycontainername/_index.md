@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName طريقة"
 linktitle: "get_KeyContainerName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName طريقة. يحصل على اسم حاوية مفتاح في C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName طريقة. يحصل على اسم حاوية المفتاح في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainername/

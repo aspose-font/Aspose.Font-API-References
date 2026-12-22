@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection::get_Comparer method"
+title: "System::Collections::ObjectModel::KeyedCollection::get_Comparer طريقة"
 linktitle: "get_Comparer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer method. يحصل على المقارن في C++."
+description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer طريقة. يحصل على المقارن في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/get_comparer/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Collections::Generic::IEqualityComparer<TKey>> System:
 
 ### ReturnValue
 
-مؤشر إلى المقارن المستخدم.
+مؤشر إلى المقارن قيد الاستخدام.
 
 ## انظر أيضًا
 

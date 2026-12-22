@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlresolver/supportstype/
 ## XmlResolver::SupportsType method
 
 
-يُمكّن المحلّل من إرجاع أنواع غير الـ Stream.
+يُمكّن المحلّل من إرجاع أنواع غير Stream.
 
 ```cpp
 virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, const TypeInfo &type)
@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | عنوان URI. |
+| absoluteUri | SharedPtr\<Uri\> | معرف URI. |
 | نوع | const TypeInfo\& | النوع المراد إرجاعه. |
 
 ### ReturnValue

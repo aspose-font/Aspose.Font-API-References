@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_MinSupportedDateTime في System::Globalization::ChineseLunisolarCalendar"
+title: "طريقة System::Globalization::ChineseLunisolarCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_MinSupportedDateTime في System::Globalization::ChineseLunisolarCalendar. الحد الأدنى للنقطة الزمنية التي يدعمها التقويم في C++."
+description: "طريقة System::Globalization::ChineseLunisolarCalendar::get_MinSupportedDateTime. الحد الأدنى للنقطة الزمنية المدعومة من قبل التقويم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/get_minsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/chineselunisolarcalendar/get_minsupporteddatet
 ## ChineseLunisolarCalendar::get_MinSupportedDateTime method
 
 
-النقطة الزمنية الدنيا التي يدعمها التقويم.
+أدنى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::ChineseLunisolarCalendar::get_MinSupportedDateTime() const override

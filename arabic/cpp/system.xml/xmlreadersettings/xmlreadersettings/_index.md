@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::XmlReaderSettings::XmlReaderSettings"
+title: "System::Xml::XmlReaderSettings::XmlReaderSettings منشئ"
 linktitle: "XmlReaderSettings"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlReaderSettings::XmlReaderSettings. يتهيئ مثيلاً جديداً لفئة XmlReaderSettings في C++."
+description: "System::Xml::XmlReaderSettings::XmlReaderSettings منشئ. يُنشئ مثيلًا جديدًا من فئة XmlReaderSettings في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlreadersettings/xmlreadersettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/xmlreadersettings/
 ## XmlReaderSettings::XmlReaderSettings constructor
 
 
-تهيئ مثيلاً جديداً للفئة [XmlReaderSettings](../).
+يُنشئ مثيلًا جديدًا من الفئة [XmlReaderSettings](../).
 
 ```cpp
 System::Xml::XmlReaderSettings::XmlReaderSettings()

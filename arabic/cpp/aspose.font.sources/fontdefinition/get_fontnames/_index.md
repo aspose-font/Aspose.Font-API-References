@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Sources::FontDefinition::get_FontNames"
+title: "Aspose::Font::Sources::FontDefinition::get_FontNames طريقة"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Sources::FontDefinition::get_FontNames. يحصل على أسماء الخط كـ MultiLanguageString في C++."
+description: "Aspose::Font::Sources::FontDefinition::get_FontNames طريقة. يحصل على أسماء الخط كـ MultiLanguageString في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.sources/fontdefinition/get_fontnames/

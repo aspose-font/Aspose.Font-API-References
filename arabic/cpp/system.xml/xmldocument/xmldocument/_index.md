@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::XmlDocument::XmlDocument"
+title: "System::Xml::XmlDocument::XmlDocument مُنشئ"
 linktitle: "XmlDocument"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::XmlDocument::XmlDocument. يهيئ مثيلاً جديداً من فئة XmlDocument في C++."
+description: "System::Xml::XmlDocument::XmlDocument مُنشئ. يُهيئ مثيلًا جديدًا من فئة XmlDocument في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmldocument/xmldocument/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/xmldocument/
 ## XmlDocument::XmlDocument() constructor
 
 
-يُنشئ مثيلاً جديدًا من الفئة [XmlDocument](../).
+يُهيئ مثيلًا جديدًا من فئة [XmlDocument](../).
 
 ```cpp
 System::Xml::XmlDocument::XmlDocument()
@@ -24,7 +24,7 @@ System::Xml::XmlDocument::XmlDocument()
 ## XmlDocument::XmlDocument(const SharedPtr\<XmlNameTable\>\&) constructor
 
 
-يُنشئ مثيلاً جديدًا من الفئة [XmlDocument](../) باستخدام [XmlNameTable](../../xmlnametable/) المحدد.
+يُهيئ مثيلًا جديدًا من فئة [XmlDocument](../) مع [XmlNameTable](../../xmlnametable/) المحدد.
 
 ```cpp
 System::Xml::XmlDocument::XmlDocument(const SharedPtr<XmlNameTable> &nt)
@@ -33,7 +33,7 @@ System::Xml::XmlDocument::XmlDocument(const SharedPtr<XmlNameTable> &nt)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | الـ[XmlNameTable](../../xmlnametable/) للاستخدام. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) للاستخدام. |
 
 ## انظر أيضًا
 

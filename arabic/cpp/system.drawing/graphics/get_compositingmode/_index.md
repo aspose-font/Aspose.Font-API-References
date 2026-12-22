@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_CompositingMode طريقة"
 linktitle: "get_CompositingMode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::get_CompositingMode طريقة. تُرجع قيمة تُشير إلى كيفية رسم الصور المركبة على السطح الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::Graphics::get_CompositingMode طريقة. يُرجع قيمة تُظهر كيفية رسم الصور المركبة على السطح الممثل للكائن الحالي في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.drawing/graphics/get_compositingmode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/get_compositingmode/
 ## Graphics::get_CompositingMode method
 
 
-يعيد قيمة تُظهر كيفية رسم الصور المركبة على السطح الممثل بواسطة الكائن الحالي.
+يعيد قيمة تُظهر كيفية رسم الصور المركبة على السطح الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 Drawing2D::CompositingMode System::Drawing::Graphics::get_CompositingMode()

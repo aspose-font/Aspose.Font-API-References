@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlTextWriter::get_IndentChar"
+title: "System::Xml::XmlTextWriter::get_IndentChar طريقة"
 linktitle: "get_IndentChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextWriter::get_IndentChar. تُرجع أي حرف يُستخدم للمسافة البادئة عندما يتم تعيين XmlTextWriter::set_Formatting إلى Formatting::Indented في C++."
+description: "طريقة System::Xml::XmlTextWriter::get_IndentChar. تُرجع أي حرف يُستخدم للمسافة عندما يتم تعيين XmlTextWriter::set_Formatting إلى Formatting::Indented في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmltextwriter/get_indentchar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextwriter/get_indentchar/
 ## XmlTextWriter::get_IndentChar method
 
 
-تُرجع أي حرف يُستخدم للمسافة البادئة عندما يتم تعيين [XmlTextWriter::set_Formatting](../set_formatting/) إلى [Formatting::Indented](../../formatting/).
+تُرجع أي حرف يُستخدم للمسافة عندما يتم تعيين [XmlTextWriter::set_Formatting](../set_formatting/) إلى [Formatting::Indented](../../formatting/).
 
 ```cpp
 char16_t System::Xml::XmlTextWriter::get_IndentChar()
@@ -19,7 +19,7 @@ char16_t System::Xml::XmlTextWriter::get_IndentChar()
 
 ### ReturnValue
 
-الحرف المستخدم للمسافة البادئة. القيمة الافتراضية هي مسافة.
+الحرف المستخدم للمسافة. القيمة الافتراضية هي مسافة.
 
 ## انظر أيضًا
 

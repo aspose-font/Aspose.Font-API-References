@@ -1,16 +1,16 @@
 ---
-title: "فئة System::Collections::Generic::SortedListHelper"
+title: "System::Collections::Generic::SortedListHelper فئة"
 linktitle: "SortedListHelper"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::SortedListHelper. تُستخدم هذه الفئة المساعدة لإخفاء الدوال الافتراضية get_Keys و get_Values التي تأتي من واجهة IDictionary واستبدالها بدوال ذات نوع إرجاع مختلف في C++."
+description: "System::Collections::Generic::SortedListHelper فئة. تُستخدم هذه الفئة المساعدة لإخفاء الدوال الافتراضية get_Keys و get_Values التي تأتي من واجهة IDictionary واستبدالها بدوال ذات نوع إرجاع مختلف في C++."
 type: docs
-weight: 4300
+weight: 4800
 url: /ar/cpp/system.collections.generic/sortedlisthelper/
 ---
 ## SortedListHelper class
 
 
-تُستخدم هذه الفئة المساعدة لإخفاء الدوال الافتراضية get_Keys و get_Values التي تأتي من واجهة [IDictionary](../idictionary/) واستبدالها بدوال ذات نوع إرجاع مختلف.
+تُستخدم هذه الفئة المساعدة لإخفاء الدوال الافتراضية get_Keys و get_Values التي تأتي من واجهة [IDictionary](../idictionary/) وتستبدلها بدوال ذات نوع إرجاع مختلف.
 
 ```cpp
 template<typename TKey,typename TValue>class SortedListHelper

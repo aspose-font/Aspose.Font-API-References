@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::PointF::IsNull"
+title: "System::Drawing::PointF::IsNull طريقة"
 linktitle: "IsNull"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::IsNull. دائمًا تُرجع false في C++."
+description: "System::Drawing::PointF::IsNull طريقة. دائمًا تُعيد false في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing/pointf/isnull/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/isnull/
 ## PointF::IsNull method
 
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ```cpp
 bool System::Drawing::PointF::IsNull() const

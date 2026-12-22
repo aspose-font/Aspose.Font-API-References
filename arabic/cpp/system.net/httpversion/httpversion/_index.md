@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::HttpVersion منشئ"
+title: "منشئ System::Net::HttpVersion::HttpVersion"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpVersion::HttpVersion منشئ. المنشئ الافتراضي المحذوف في C++."
+description: "منشئ System::Net::HttpVersion::HttpVersion. المنشئ الافتراضي المحذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/httpversion/httpversion/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpversion/httpversion/
 ## HttpVersion::HttpVersion constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::HttpVersion::HttpVersion()=delete

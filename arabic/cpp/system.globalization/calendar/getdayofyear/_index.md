@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::Calendar::GetDayOfYear"
+title: "System::Globalization::Calendar::GetDayOfYear method"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::GetDayOfYear. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::Calendar::GetDayOfYear method. يحصل على يوم السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/calendar/getdayofyear/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const
 
 ### ReturnValue
 
-يوم السنة في النقطة الزمنية الممررة.
+اليوم من السنة في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

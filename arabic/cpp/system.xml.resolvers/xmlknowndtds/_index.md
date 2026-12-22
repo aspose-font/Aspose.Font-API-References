@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Resolvers::Empty. تُعيد كائن IEnumerable فارغ في C++."
+title: "التعداد System::Xml::Resolvers::XmlKnownDtds"
 linktitle: "XmlKnownDtds"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Xml::Resolvers::XmlKnownDtds. يُستخدم تعداد Resolvers::XmlKnownDtds بواسطة Resolvers::XmlPreloadedResolver ويحدد أي DTDs المعروفة التي يتعرف عليها Resolvers::XmlPreloadedResolver في C++."
+description: "التعداد System::Xml::Resolvers::XmlKnownDtds. يُستخدم تعداد Resolvers::XmlKnownDtds بواسطة Resolvers::XmlPreloadedResolver ويحدد أي DTDs المعروفة التي يتعرف عليها Resolvers::XmlPreloadedResolver في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.resolvers/xmlknowndtds/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.resolvers/xmlknowndtds/
 ## XmlKnownDtds enum
 
 
-تعداد [Resolvers::XmlKnownDtds](./) يُستخدم بواسطة [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) ويحدد أي DTDs المعروفة التي يتعرف عليها [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/).
+التعداد [Resolvers::XmlKnownDtds](./) يُستخدم بواسطة [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) ويحدد أي DTDs المعروفة التي يتعرف عليها [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/).
 
 ```cpp
 enum class XmlKnownDtds
@@ -20,10 +20,10 @@ enum class XmlKnownDtds
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) لن يتعرف على أي من DTDs المعرفة مسبقاً. |
-| Xhtml10 | 1 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على DTDs والكيانات المعرفة في XHTML 1.0. |
-| Rss091 | 2 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على DTDs والكيانات المعرفة في RSS 0.91. |
-| All | 65535 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على جميع DTDs المدعومة حالياً. هذا هو السلوك الافتراضي. |
+| None | 0 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) لن يتعرف على أي من تعريفات DTD المحددة مسبقًا. |
+| Xhtml10 | 1 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على تعريفات DTD والكيانات المعرفة في XHTML 1.0. |
+| Rss091 | 2 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على تعريفات DTD والكيانات المعرفة في RSS 0.91. |
+| All | 65535 | يحدد أن [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) سيتعرف على جميع تعريفات DTD المدعومة حاليًا. هذا هو السلوك الافتراضي. |
 
 ## انظر أيضًا
 

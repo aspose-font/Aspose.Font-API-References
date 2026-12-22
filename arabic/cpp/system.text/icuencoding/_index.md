@@ -1,16 +1,16 @@
 ---
-title: "فئة System::Text::ICUEncoding"
+title: "System::Text::ICUEncoding class"
 linktitle: "ICUEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة System::Text::ICUEncoding. تنفيذ ترميز يعتمد على ICU. للاستخدام الداخلي فقط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Text::ICUEncoding class. تنفيذ ترميز قائم على ICU. للاستخدام الداخلي فقط. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /ar/cpp/system.text/icuencoding/
 ---
 ## ICUEncoding class
 
 
-تنفيذ ترميز يعتمد على ICU. للاستخدام الداخلي فقط. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تنفيذ ترميز قائم على ICU. للاستخدام الداخلي فقط. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class ICUEncoding : public System::Text::Encoding
@@ -20,7 +20,7 @@ class ICUEncoding : public System::Text::Encoding
 
 | طريقة | الوصف |
 | --- | --- |
-| [GetByteCount](./getbytecount/)(const char_t *, int) override | احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف. |
+| [GetByteCount](./getbytecount/)(const char_t *, int) override | احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف. |
 | virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int) | RTTI. |
 | virtual [GetByteCount](./getbytecount/)(System::Details::ArrayView\<char_t\>, int, int) | RTTI. |
 | [GetByteCount](./getbytecount/)(const System::Details::StackArray\<char_t, N\>\&, int, int) | RTTI. |
@@ -43,13 +43,13 @@ class ICUEncoding : public System::Text::Encoding
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | احصل على الأحرف الناتجة عن فك ترميز مخزن البايتات. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int) | احصل على الأحرف الناتجة عن فك ترميز مخزن البايتات. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>) | احصل على الأحرف الناتجة عن فك ترميز مخزن البايتات. |
-| [GetDecoder](./getdecoder/)() override | احصل على مفكك ترميز يوجه الطلبات إلى هذا الكائن. |
+| [GetDecoder](./getdecoder/)() override | احصل على مفكك تشفير يوجه الطلبات إلى هذا الكائن. |
 | [GetEncoder](./getencoder/)() override | احصل على مشفر يوجه الطلبات إلى هذا الكائن. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | احصل على الحد الأقصى لعدد البايتات المطلوبة لترميز عدد محدد من الأحرف. |
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | احصل على الحد الأقصى لعدد الأحرف المطلوبة لفك ترميز عدد محدد من البايتات. |
 | [GetPreamble](./getpreamble/)() override | يرجع تسلسلًا من البايتات يحدد الترميز (مثال: BOM). |
-| [ICUEncoding](./icuencoding/)(const Details::EncodingInfoInternal *) | المُنشئ. |
-| [operator==](./operator==/)(const ICUEncoding\&) const | يقارن الترميزات باستخدام صفحات الشيفرة. |
+| [ICUEncoding](./icuencoding/)(const Details::EncodingInfoInternal *) | منشئ. |
+| [operator==](./operator==/)(const ICUEncoding\&) const | يقارن الترميزات باستخدام صفحات الشفرات. |
 ## الحقول
 
 | حقل | الوصف |

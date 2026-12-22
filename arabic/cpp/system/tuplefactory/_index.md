@@ -1,16 +1,16 @@
 ---
-title: "System::TupleFactory class"
+title: "فئة System::TupleFactory"
 linktitle: "TupleFactory"
 second_title: "Aspose.Font لـ C++"
-description: "System::TupleFactory class. يوفر طرقًا ثابتة لإنشاء كائنات tuple في C++."
+description: "فئة System::TupleFactory. توفر طرقًا ثابتة لإنشاء كائنات tuple في C++."
 type: docs
-weight: 6500
+weight: 7400
 url: /ar/cpp/system/tuplefactory/
 ---
 ## TupleFactory class
 
 
-يوفر طرقاً ثابتة لإنشاء كائنات tuple.
+توفر طرقًا ثابتة لإنشاء كائنات tuple.
 
 ```cpp
 class TupleFactory

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth"
+title: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth طريقة"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth. يحصل على عدد الأيام في الشهر المحدد في C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth طريقة. يحصل على عدد الأيام في شهر معين في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/taiwanlunisolarcalendar/getdaysinmonth/
 ## TaiwanLunisolarCalendar::GetDaysInMonth(int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة.
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## TaiwanLunisolarCalendar::GetDaysInMonth(int, int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth(int year, int
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة للحقبة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة من الفترة المحددة.
 
 ## انظر أيضًا
 

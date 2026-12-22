@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::HttpWebRequest::get_ContentType"
+title: "System::Net::HttpWebRequest::get_ContentType طريقة"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::HttpWebRequest::get_ContentType. يحصل على نوع MIME للطلب في C++."
+description: "System::Net::HttpWebRequest::get_ContentType طريقة. يحصل على نوع MIME للطلب في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/httpwebrequest/get_contenttype/

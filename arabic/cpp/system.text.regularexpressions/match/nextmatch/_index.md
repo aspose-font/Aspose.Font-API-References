@@ -2,7 +2,7 @@
 title: "طريقة System::Text::RegularExpressions::Match::NextMatch"
 linktitle: "NextMatch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Match::NextMatch. التكرار عبر المطابقات في C++."
+description: "طريقة System::Text::RegularExpressions::Match::NextMatch. التكرار على المطابقات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text.regularexpressions/match/nextmatch/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/match/nextmatch/
 ## Match::NextMatch method
 
 
-التكرار عبر المطابقات.
+التكرار على المطابقات.
 
 ```cpp
 MatchPtr System::Text::RegularExpressions::Match::NextMatch()

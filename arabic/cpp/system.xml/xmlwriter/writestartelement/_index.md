@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriter::WriteStartElement"
+title: "System::Xml::XmlWriter::WriteStartElement method"
 linktitle: "WriteStartElement"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriter::WriteStartElement. عند تجاوزها في فئة مشتقة، تكتب علامة بدء بالاسم المحلي المحدد في C++."
+description: "System::Xml::XmlWriter::WriteStartElement method. عندما يتم تجاوزها في فئة مشتقة، تكتب علامة بدء بالاسم المحلي المحدد في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.xml/xmlwriter/writestartelement/

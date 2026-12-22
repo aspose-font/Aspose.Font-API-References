@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::Dispose طريقة. لا تقوم بأي شيء في C++."
+description: "System::Net::Sockets::Socket::Dispose طريقة. لا يفعل شيئًا في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.net.sockets/socket/dispose/

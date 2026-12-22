@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_DigitSubstitution طريقة"
+title: "طريقة System::Globalization::NumberFormatInfo::set_DigitSubstitution"
 linktitle: "set_DigitSubstitution"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::NumberFormatInfo::set_DigitSubstitution طريقة. يحدد قيمة تحدد كيفية عرض شكل الرقم في C++."
+description: "System::Globalization::NumberFormatInfo::set_DigitSubstitution method. يحدد قيمة تحدد كيفية عرض شكل الرقم في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.globalization/numberformatinfo/set_digitsubstitution/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_DigitSubstitution(DigitShapes 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | DigitShapes | القيمة التي تحدد كيفية عرض شكل الرقم. |
+| القيمة | DigitShapes | القيمة التي تحدد كيفية عرض شكل الرقم. |
 
 ## انظر أيضًا
 

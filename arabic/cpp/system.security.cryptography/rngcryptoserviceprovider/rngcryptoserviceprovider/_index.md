@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider مُنشئ"
+title: "منشئ System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider"
 linktitle: "RNGCryptoServiceProvider"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider مُنشئ. المُنشئ في C++."
+description: "منشئ System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/rngcryptoserviceprovider/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rngcryptoserviceprovider/rngcryptoserv
 ## RNGCryptoServiceProvider::RNGCryptoServiceProvider constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider()

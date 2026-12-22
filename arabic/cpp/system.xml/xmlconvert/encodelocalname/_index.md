@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::EncodeLocalName"
+title: "System::Xml::XmlConvert::EncodeLocalName method"
 linktitle: "EncodeLocalName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::EncodeLocalName. يحول الاسم إلى اسم محلي صالح في XML في C++."
+description: "طريقة System::Xml::XmlConvert::EncodeLocalName. تقوم بتحويل الاسم إلى اسم محلي صالح في XML في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/xmlconvert/encodelocalname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/encodelocalname/
 ## XmlConvert::EncodeLocalName method
 
 
-يحوّل الاسم إلى اسم محلي XML صالح.
+يحول الاسم إلى اسم محلي صالح في XML.
 
 ```cpp
 static String System::Xml::XmlConvert::EncodeLocalName(const String &name)
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeLocalName(const String &name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | const String\& | الاسم الذي سيُشفَّر. |
+| name | const String\& | الاسم المراد ترميزه. |
 
 ### ReturnValue
 

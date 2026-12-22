@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner فئة"
+title: "فئة System::Security::Cryptography::Pkcs::CmsSigner"
 linktitle: "CmsSigner"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner فئة. يوفر واجهة برمجة تطبيقات لتوقيع الكائنات باستخدام CMS. لا يقوم بتوقيع الكائنات بنفسه، استخدم فئة SignedCMS للقيام بذلك. غير مُنفّذ. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Security::Cryptography::Pkcs::CmsSigner. توفر واجهة برمجة تطبيقات لتوقيع الكائنات باستخدام CMS. لا تقوم بتوقيع الكائنات بنفسها، استخدم فئة SignedCMS للقيام بذلك. غير مُنفذة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثيل من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.pkcs/cmssigner/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.pkcs/cmssigner/
 ## CmsSigner class
 
 
-يوفر واجهة برمجة تطبيقات لتوقيع الكائنات باستخدام CMS. لا يقوم بتوقيع الكائنات بنفسه، استخدم فئة SignedCMS للقيام بذلك. غير مُنفّذ. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+توفر واجهة برمجة تطبيقات لتوقيع الكائنات باستخدام CMS. لا تقوم بتوقيع الكائنات بنفسها، استخدم فئة SignedCMS للقيام بذلك. غير مُنفذة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيل من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class CmsSigner : public System::Object

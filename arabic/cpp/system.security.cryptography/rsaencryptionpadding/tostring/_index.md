@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSAEncryptionPadding::ToString"
+title: "System::Security::Cryptography::RSAEncryptionPadding::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSAEncryptionPadding::ToString. نظير طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة نصية في C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding::ToString طريقة. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/rsaencryptionpadding/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsaencryptionpadding/tostring/
 ## RSAEncryptionPadding::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Security::Cryptography::RSAEncryptionPadding::ToString() const override

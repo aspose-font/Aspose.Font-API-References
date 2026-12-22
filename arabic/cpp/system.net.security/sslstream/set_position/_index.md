@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::set_Position طريقة"
 linktitle: "set_Position"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::set_Position طريقة. يحدد موضع الدفق في C++."
+description: "System::Net::Security::SslStream::set_Position طريقة. يضبط موضع الـ stream''s في C++."
 type: docs
 weight: 3400
 url: /ar/cpp/system.net.security/sslstream/set_position/
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::set_Position(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | الإزاحة بالبايت لتحديد موضع التيار إلى |
+| القيمة | int64_t | الإزاحة بالبايت لضبط موضع الدفق إلى |
 
 ## انظر أيضًا
 

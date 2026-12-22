@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::ReadAsString طريقة"
 linktitle: "ReadAsString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpContent::ReadAsString طريقة. يَسلسِل المحتوى ويُعيد سلسلة في C++."
+description: "System::Net::Http::HttpContent::ReadAsString طريقة. يقوم بتسلسل المحتوى ويعيد سلسلة نصية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http/httpcontent/readasstring/

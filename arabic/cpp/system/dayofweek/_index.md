@@ -1,16 +1,16 @@
 ---
-title: "تعداد System::DayOfWeek"
+title: "System::DayOfWeek عدد"
 linktitle: "DayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::DayOfWeek. تعداد يمثل يوماً من أيام الأسبوع في C++."
+description: "System::DayOfWeek عدد. تعداد يمثل يوماً من أيام الأسبوع في C++."
 type: docs
-weight: 8100
+weight: 9000
 url: /ar/cpp/system/dayofweek/
 ---
 ## DayOfWeek enum
 
 
-تعداد يمثل يوماً من أيام الأسبوع.
+تعداد يمثل يومًا من أيام الأسبوع.
 
 ```cpp
 enum class DayOfWeek : int

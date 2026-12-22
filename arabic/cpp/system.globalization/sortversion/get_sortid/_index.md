@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::SortVersion::get_SortId."
+title: "System::Globalization::SortVersion::get_SortId طريقة"
 linktitle: "get_SortId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::SortVersion::get_SortId. يحصل على معرف فريد لهذا الكائن في C++."
+description: "System::Globalization::SortVersion::get_SortId طريقة. يحصل على معرّف فريد لهذا الكائن في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/sortversion/get_sortid/

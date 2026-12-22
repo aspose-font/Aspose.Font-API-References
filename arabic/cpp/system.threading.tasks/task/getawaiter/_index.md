@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Threading::Tasks::Task::GetAwaiter"
+title: "System::Threading::Tasks::Task::GetAwaiter طريقة"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Task::GetAwaiter. يحصل على كائن انتظار لهذه المهمة لاستخدامه مع Await في C++."
+description: "System::Threading::Tasks::Task::GetAwaiter طريقة. يحصل على مُنتظر لهذه المهمة للاستخدام مع Await في C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ar/cpp/system.threading.tasks/task/getawaiter/
 ---
 ## Task::GetAwaiter method
 
 
-يحصل على مُنتظر لهذه المهمة للاستخدام مع Await.
+يحصل على أداة انتظار لهذه المهمة للاستخدام مع Await.
 
 ```cpp
 Runtime::CompilerServices::TaskAwaiter System::Threading::Tasks::Task::GetAwaiter() const

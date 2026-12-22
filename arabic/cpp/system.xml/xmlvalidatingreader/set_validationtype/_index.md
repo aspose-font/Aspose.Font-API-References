@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::set_ValidationType طريقة"
+title: "طريقة System::Xml::XmlValidatingReader::set_ValidationType"
 linktitle: "set_ValidationType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::set_ValidationType طريقة. تُعيّن قيمة تشير إلى نوع التحقق الذي يجب إجراؤه في C++."
+description: "طريقة System::Xml::XmlValidatingReader::set_ValidationType. تُعيّن قيمة تُشير إلى نوع التحقق الذي يجب إجراؤه في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.xml/xmlvalidatingreader/set_validationtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlvalidatingreader/set_validationtype/
 ## XmlValidatingReader::set_ValidationType method
 
 
-يضبط قيمة تشير إلى نوع التحقق الذي سيُجرى.
+يضبط قيمة تشير إلى نوع التحقق الذي يجب إجراؤه.
 
 ```cpp
 void System::Xml::XmlValidatingReader::set_ValidationType(System::Xml::ValidationType value)
@@ -19,7 +19,7 @@ void System::Xml::XmlValidatingReader::set_ValidationType(System::Xml::Validatio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Xml::ValidationType | القيمة التي سيتم تعيينها. |
+| القيمة | System::Xml::ValidationType | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

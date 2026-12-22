@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::SystemFonts::get_IconTitleFont"
+title: "System::Drawing::SystemFonts::get_IconTitleFont طريقة"
 linktitle: "get_IconTitleFont"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::SystemFonts::get_IconTitleFont. غير مُنفَّذة في C++."
+description: "System::Drawing::SystemFonts::get_IconTitleFont طريقة. غير مُنفّذة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/systemfonts/get_icontitlefont/

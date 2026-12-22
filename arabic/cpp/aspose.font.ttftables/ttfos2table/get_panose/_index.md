@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_Panose طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_Panose"
 linktitle: "get_Panose"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_Panose طريقة. تُستخدم سلسلة الأرقام المكوّنة من 10 بايت لوصف الخصائص البصرية لنوع الخط المحدد. تُستخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_Panose. تُستخدم هذه السلسلة المكوّنة من 10 بايت من الأرقام لوصف الخصائص البصرية لنوع الخط المحدد. تُستخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_panose/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_panose/
 ## TtfOs2Table::get_Panose method
 
 
-تُستخدم سلسلة الأرقام المكوّنة من 10 بايت لوصف الخصائص البصرية لنوع الخط المحدد. تُستخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة.
+يُستخدم هذا التسلسل المكوّن من 10 بايت من الأرقام لوصف الخصائص البصرية للخط المعطى. تُستَخدم هذه الخصائص بعد ذلك لربط الخط بخطوط أخرى ذات مظهر مشابه ولكن بأسماء مختلفة.
 
 ```cpp
 System::ArrayPtr<uint8_t> Aspose::Font::TtfTables::TtfOs2Table::get_Panose() const

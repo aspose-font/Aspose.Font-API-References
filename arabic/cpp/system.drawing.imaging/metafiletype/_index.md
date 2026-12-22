@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::MetafileType enum"
 linktitle: "MetafileType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::MetafileType enum. يمثل نوعًا من ملف ميتا رسومي في C++."
+description: "System::Drawing::Imaging::MetafileType enum. يمثل نوعًا من ملفات الميتا الرسومية في C++."
 type: docs
 weight: 2500
 url: /ar/cpp/system.drawing.imaging/metafiletype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/metafiletype/
 ## MetafileType enum
 
 
-يمثل نوعًا من ملف ميتافيل رسومي.
+يمثل نوعًا من ملف ميتا رسومي.
 
 ```cpp
 enum class MetafileType

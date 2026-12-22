@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId طريقة"
 linktitle: "get_UniqueId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId طريقة. يحصل على/يضبط UniqueID في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId طريقة. يحصل/يضبط UniqueID في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_uniqueid/

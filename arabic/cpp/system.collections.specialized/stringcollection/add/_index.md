@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Add طريقة"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Specialized::StringCollection::Add طريقة. يضيف القيمة إلى نهاية القائمة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/add/
 ## StringCollection::Add method
 
 
-يضيف القيمة إلى نهاية القائمة.
+يضيف قيمة إلى نهاية القائمة.
 
 ```cpp
 int System::Collections::Specialized::StringCollection::Add(const System::String &value)
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::Add(const System::String
 
 ### ReturnValue
 
-فهرس العنصر المُدرج.
+[Index](../../../system/index/) of inserted element.
 
 ## انظر أيضًا
 

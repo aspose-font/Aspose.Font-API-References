@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::Task::Dispose طريقة. يحرّر الموارد المرتبطة بالمهمة في C++."
+description: "System::Threading::Tasks::Task::Dispose طريقة. يحرر الموارد المرتبطة بالمهمة في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method

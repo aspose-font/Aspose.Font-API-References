@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Clear طريقة"
-linktitle: "Clear"
+title: "System::Text::RegularExpressions::CaptureCollection::Clear method"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Clear طريقة. يعطل تنظيف المجموعة في C++."
+description: "System::Text::RegularExpressions::CaptureCollection::Clear method. يعطل تنظيف المجموعة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text.regularexpressions/capturecollection/clear/

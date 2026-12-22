@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::get_Height"
 linktitle: "get_Height"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::get_Height. تُرجع ارتفاع المستطيل الممثل بالكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_Height. تُعيد ارتفاع المستطيل المُمَثَّل بالكيان الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/rectanglef/get_height/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/get_height/
 ## RectangleF::get_Height method
 
 
-يعيد ارتفاع المستطيل الممثل بواسطة الكائن الحالي.
+يعيد ارتفاع المستطيل الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 float System::Drawing::RectangleF::get_Height() const

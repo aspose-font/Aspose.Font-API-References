@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EmfType تعداد"
+title: "System::Drawing::Imaging::EmfType enum"
 linktitle: "EmfType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::EmfType تعداد. يحدد أنواع السجلات التي توضع في ملف EMF في C++."
+description: "System::Drawing::Imaging::EmfType enum. يحدد أنواع السجلات التي توضع في ملف EMF في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing.imaging/emftype/
@@ -20,9 +20,9 @@ enum class EmfType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| EmfOnly | n/a | [Windows](../../system.windows/) ملف ميتا محسّن. يحتوي على أوامر GDI. تُشير ملفات الميتا من هذا النوع إلى ملف EMF. |
-| EmfPlusOnly | n/a | [Windows](../../system.windows/) ملف ميتا محسّن بلس. يحتوي على أوامر GDI+. تُشير ملفات الميتا من هذا النوع إلى ملف EMF+. |
-| EmfPlusDual | n/a | ملف ميتا محسّن مزدوج [Windows](../../system.windows/). يحتوي على أوامر GDI و GDI+ المكافئة. تُشير ملفات الميتا من هذا النوع إلى ملف EMF+. |
+| EmfOnly | n/a | [Windows](../../system.windows/) ملف ميتافيل معزز. يحتوي على أوامر GDI. تُشير ملفات الميتافيل من هذا النوع إلى ملف EMF. |
+| EmfPlusOnly | n/a | [Windows](../../system.windows/) ملف ميتافيل معزز بلس. يحتوي على أوامر GDI+. تُشير ملفات الميتافيل من هذا النوع إلى ملف EMF+. |
+| EmfPlusDual | n/a | ملف ميتافيل معزز مزدوج [Windows](../../system.windows/). يحتوي على أوامر GDI و GDI+ مكافئة. تُشير ملفات الميتافيل من هذا النوع إلى ملف EMF+. |
 
 ## انظر أيضًا
 

@@ -4,7 +4,7 @@ linktitle: "GetPixelFormatSize"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Image::GetPixelFormatSize. تُرجع عدد البتات المستخدمة لتمثيل عمق اللون في تنسيق البكسل المحدد في C++."
 type: docs
-weight: 3000
+weight: 3200
 url: /ar/cpp/system.drawing/image/getpixelformatsize/
 ---
 ## Image::GetPixelFormatSize method
@@ -19,7 +19,7 @@ static int System::Drawing::Image::GetPixelFormatSize(Imaging::PixelFormat pixfm
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pixfmt | Imaging::PixelFormat | تنسيق بكسل لتحديد حجمه |
+| pixfmt | Imaging::PixelFormat | تنسيق بكسل لتحديد الحجم |
 
 ### ReturnValue
 

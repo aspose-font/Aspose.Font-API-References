@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Items()
 
 ### ReturnValue
 
-مجموعة [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) لعناصر المخطط في المخطط.
+مجموعة [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/) من عناصر المخطط في المخطط.
 
 ## انظر أيضًا
 

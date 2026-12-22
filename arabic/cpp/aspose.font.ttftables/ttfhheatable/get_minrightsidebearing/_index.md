@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing"
 linktitle: "get_MinRightSideBearing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing. يحصل على قيمة MinRightSideBearing في C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing طريقة. يحصل على قيمة MinRightSideBearing في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_minrightsidebearing/

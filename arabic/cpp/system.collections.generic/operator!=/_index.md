@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Collections::Generic::operator!="
+title: "System::Collections::Generic::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::operator!=. يقارن زوجي مفتاح-قيمة باستخدام دلالة ''equals'' العكسية في C++."
+description: "System::Collections::Generic::operator!= method. يقارن زوجي المفتاح-القيمة باستخدام دلالة ''equals'' العكسية في C++."
 type: docs
-weight: 5300
+weight: 5800
 url: /ar/cpp/system.collections.generic/operator!=/
 ---
 ## System::Collections::Generic::operator!= method
 
 
-يقارن زوجي مفتاح-قيمة باستخدام دلالة 'equals' العكسية.
+يقارن زوجي المفتاح-القيمة باستخدام دلالة 'equals' العكسية.
 
 ```cpp
 template<typename TKey,typename TValue> bool System::Collections::Generic::operator!=(const KeyValuePair<TKey, TValue> &left, const KeyValuePair<TKey, TValue> &right)
@@ -24,12 +24,12 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const KeyValuePair\<TKey, TValue\>\& | المعامل LHS. |
+| اليسار | const KeyValuePair\<TKey, TValue\>\& | المعامل LHS. |
 | يمين | const KeyValuePair\<TKey, TValue\>\& | المعامل RHS. |
 
 ### ReturnValue
 
-صحيح إذا لم تتطابق المفاتيح والقيم، خطأ بخلاف ذلك.
+صحيح إذا كانت المفاتيح والقيم لا تتطابق، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

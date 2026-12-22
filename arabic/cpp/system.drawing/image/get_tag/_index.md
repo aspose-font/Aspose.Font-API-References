@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::get_Tag"
+title: "System::Drawing::Image::get_Tag طريقة"
 linktitle: "get_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::get_Tag. يحصل على كائن يوفر بيانات إضافية حول الصورة في C++."
+description: "System::Drawing::Image::get_Tag طريقة. يحصل على كائن يوفر بيانات إضافية حول الصورة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing/image/get_tag/

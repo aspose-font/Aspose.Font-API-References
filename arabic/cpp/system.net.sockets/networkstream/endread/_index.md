@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::NetworkStream::EndRead"
 linktitle: "EndRead"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::NetworkStream::EndRead. تنتظر حتى تكتمل عملية القراءة غير المتزامنة المحددة في C++."
+description: "طريقة System::Net::Sockets::NetworkStream::EndRead. تنتظر حتى يكتمل عملية القراءة غير المتزامنة المحددة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.sockets/networkstream/endread/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/networkstream/endread/
 ## NetworkStream::EndRead method
 
 
-ينتظر حتى يكتمل عملية القراءة غير المتزامنة المحددة.
+ينتظر حتى تكتمل عملية القراءة غير المتزامنة المحددة.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncResult> asyncResult) override
@@ -23,7 +23,7 @@ int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncRes
 
 ### ReturnValue
 
-عدد البايتات المقروءة أثناء عملية القراءة الممثلة بـ **asyncResult**
+عدد البايتات التي تم قراءتها أثناء عملية القراءة الممثلة بـ **asyncResult**
 
 ## انظر أيضًا
 

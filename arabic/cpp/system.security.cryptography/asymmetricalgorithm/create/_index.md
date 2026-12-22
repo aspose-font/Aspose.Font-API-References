@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::Create method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::Create method. ينشئ خوارزمية افتراضية. غير مُنفذة في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::Create طريقة. ينشئ خوارزمية افتراضية. غير مطبق في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/create/
@@ -19,12 +19,11 @@ static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::Asymmetric
 
 ### ReturnValue
 
-Algorithm object.
+كائن الخوارزمية.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsymmetricAlgorithm](../)
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::Asymmetric
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| alg_name | const String\& | Algorithm name. |
+| alg_name | const String\& | اسم الخوارزمية. |
 
 ### ReturnValue
 
-Algorithm object.
+كائن الخوارزمية.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::Calendar::GetWeekOfYear"
+title: "System::Globalization::Calendar::GetWeekOfYear طريقة"
 linktitle: "GetWeekOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::Calendar::GetWeekOfYear. يحصل على أسبوع السنة للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::Calendar::GetWeekOfYear طريقة. يحصل على أسبوع السنة للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.globalization/calendar/getweekofyear/
@@ -20,7 +20,7 @@ virtual int System::Globalization::Calendar::GetWeekOfYear(DateTime time, Calend
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الوقت | DateTime | الوقت والتاريخ لاستخراج البيانات منه. |
-| قاعدة | CalendarWeekRule | يحدد كيفية تحديد أول أسبوع من السنة. |
+| قاعدة | CalendarWeekRule | يحدد كيفية تحديد الأسبوع الأول من السنة. |
 | first_day_of_week | DayOfWeek | يحدد أول يوم في الأسبوع. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlAttribute::get_Specified"
+title: "System::Xml::XmlAttribute::get_Specified طريقة"
 linktitle: "get_Specified"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlAttribute::get_Specified. تُرجع قيمة تشير إلى ما إذا تم تعيين قيمة السمة صراحةً في C++."
+description: "System::Xml::XmlAttribute::get_Specified طريقة. تُرجع قيمة تشير إلى ما إذا تم تعيين قيمة السمة صراحةً في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlattribute/get_specified/

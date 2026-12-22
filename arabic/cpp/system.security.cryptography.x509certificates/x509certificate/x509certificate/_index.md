@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate منشئ"
+title: "منشئ X509Certificate في System::Security::Cryptography::X509Certificates::X509Certificate"
 linktitle: "X509Certificate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate منشئ. منشئ في C++."
+description: "منشئ X509Certificate في System::Security::Cryptography::X509Certificates::X509Certificate. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/x509certificate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/x509c
 ## X509Certificate::X509Certificate() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate()
@@ -24,7 +24,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &data)
@@ -33,7 +33,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
+| بيانات | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&, const ByteArrayPtr\&, X509KeyStorageFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &raw_data, const ByteArrayPtr &private_key, X509KeyStorageFlags key_storage_flags)
@@ -67,7 +67,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&, const SecureStringPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &raw_data, const SecureStringPtr &password)
@@ -77,7 +77,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
-| password | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 
 ## انظر أيضًا
 
@@ -89,7 +89,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&, const SecureStringPtr\&, X509KeyStorageFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &raw_data, const SecureStringPtr &password, X509KeyStorageFlags key_storage_flags)
@@ -99,7 +99,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
-| password | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags | علامات تشير إلى كيفية تخزين المفتاح. |
 
 ## انظر أيضًا
@@ -113,7 +113,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&, const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &raw_data, const String &password)
@@ -123,7 +123,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
-| password | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 
 ## انظر أيضًا
 
@@ -135,7 +135,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const ByteArrayPtr\&, const String\&, X509KeyStorageFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const ByteArrayPtr &raw_data, const String &password, X509KeyStorageFlags key_storage_flags)
@@ -145,7 +145,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | تسلسل من البايتات يمثل الشهادة المشفرة. |
-| password | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags | علامات تشير إلى كيفية تخزين المفتاح. |
 
 ## انظر أيضًا
@@ -159,7 +159,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const SharedPtr\<X509Certificate\>\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const SharedPtr<X509Certificate> &cert)
@@ -174,13 +174,12 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../)
-* Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X509Certificate::X509Certificate(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const String &filename)
@@ -200,7 +199,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const String\&, const SecureStringPtr\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const String &filename, const SecureStringPtr &password)
@@ -210,7 +209,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | ملف لتحميل الشهادة منه. |
-| password | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 
 ## انظر أيضًا
 
@@ -222,7 +221,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const String\&, const SecureStringPtr\&, X509KeyStorageFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const String &filename, const SecureStringPtr &password, X509KeyStorageFlags key_storage_flags)
@@ -232,7 +231,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | ملف لتحميل الشهادة منه. |
-| password | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags | علامات تشير إلى كيفية تخزين المفتاح. |
 
 ## انظر أيضًا
@@ -246,7 +245,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const String\&, const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const String &filename, const String &password)
@@ -256,7 +255,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | ملف لتحميل الشهادة منه. |
-| password | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 
 ## انظر أيضًا
 
@@ -267,7 +266,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 ## X509Certificate::X509Certificate(const String\&, const String\&, X509KeyStorageFlags) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const String &filename, const String &password, X509KeyStorageFlags key_storage_flags)
@@ -277,7 +276,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | ملف لتحميل الشهادة منه. |
-| password | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المستخدمة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags | علامات تشير إلى كيفية تخزين المفتاح. |
 
 ## انظر أيضًا
@@ -298,7 +297,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 ## انظر أيضًا
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

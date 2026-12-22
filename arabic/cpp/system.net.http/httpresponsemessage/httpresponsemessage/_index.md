@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::HttpResponseMessage::HttpResponseMessage"
 linktitle: "HttpResponseMessage"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::HttpResponseMessage::HttpResponseMessage. ينشئ كائنًا جديدًا في C++."
+description: "منشئ System::Net::Http::HttpResponseMessage::HttpResponseMessage. ينشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httpresponsemessage/httpresponsemessage/

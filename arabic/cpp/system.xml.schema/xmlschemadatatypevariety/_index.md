@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDatatypeVariety تعداد"
+title: "System::Xml::Schema::XmlSchemaDatatypeVariety enum"
 linktitle: "XmlSchemaDatatypeVariety"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDatatypeVariety تعداد. يحدد تنوع نوع بيانات مخطط XML الخاص بـ W3C للنوع في C++."
+description: "System::Xml::Schema::XmlSchemaDatatypeVariety enum. يحدد تنوع نوع بيانات مخطط XML الخاص بـ W3C للنوع في C++."
 type: docs
 weight: 7500
 url: /ar/cpp/system.xml.schema/xmlschemadatatypevariety/
@@ -22,7 +22,7 @@ enum class XmlSchemaDatatypeVariety
 | --- | --- | --- |
 | Atomic | 0 | نوع ذري لمخطط XML الخاص بـ W3C. |
 | List | 1 | نوع قائمة لمخطط XML الخاص بـ W3C. |
-| Union | 2 | نوع اتحاد لمخطط XML الخاص بـ W3C. |
+| Union | 2 | نوع اتحاد مخطط XML من W3C. |
 
 ## انظر أيضًا
 

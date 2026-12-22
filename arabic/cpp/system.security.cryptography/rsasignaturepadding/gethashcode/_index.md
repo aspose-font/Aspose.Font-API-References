@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSASignaturePadding::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Security::Cryptography::RSASignaturePadding::GetHashCode طريقة. نظير طريقة C# Object.GetHashCode(). يتيح تجزئة الكائنات المخصصة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsasignaturepadding/gethashcode/
 ## RSASignaturePadding::GetHashCode method
 
 
-نظير طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/) . يتيح تجزئة الكائنات المخصصة.
+تماثل طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/). تمكّن من تجزئة الكائنات المخصصة.
 
 ```cpp
 int System::Security::Cryptography::RSASignaturePadding::GetHashCode() const override
@@ -19,7 +19,7 @@ int System::Security::Cryptography::RSASignaturePadding::GetHashCode() const ove
 
 ### ReturnValue
 
-قيمة رمز التجزئة كما يحسبها الفئة المقابلة.
+قيمة رمز التجزئة كما تم حسابها بواسطة الفئة المقابلة.
 
 ## انظر أيضًا
 

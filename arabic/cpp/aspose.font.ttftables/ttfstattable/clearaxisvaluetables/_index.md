@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisValueTables طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfStatTable::ClearAxisValueTables"
 linktitle: "ClearAxisValueTables"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisValueTables طريقة. يزيل جميع جداول قيم المحور من الجدول في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfStatTable::ClearAxisValueTables. تُزيل جميع جداول قيم المحور من الجدول في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/clearaxisvaluetables/

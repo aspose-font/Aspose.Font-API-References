@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlCharacterData::InsertData"
+title: "System::Xml::XmlCharacterData::InsertData method"
 linktitle: "InsertData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlCharacterData::InsertData. تُدرج السلسلة المحددة عند الإزاحة المحددة للحرف في C++."
+description: "System::Xml::XmlCharacterData::InsertData method. يُدرج السلسلة المحددة عند الإزاحة الحرفية المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlcharacterdata/insertdata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlcharacterdata/insertdata/
 ## XmlCharacterData::InsertData method
 
 
-يدرج السلسلة المحددة عند الإزاحة الأحرفية المحددة.
+يدرج السلسلة المحددة عند الإزاحة المحددة للأحرف.
 
 ```cpp
 virtual void System::Xml::XmlCharacterData::InsertData(int32_t offset, String strData)
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlCharacterData::InsertData(int32_t offset, String st
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | الموضع داخل السلسلة لإدراج بيانات السلسلة المقدمة. |
-| strData | String | بيانات السلسلة التي سيتم إدراجها في السلسلة الحالية. |
+| الإزاحة | int32_t | الموضع داخل السلسلة لإدراج بيانات السلسلة المقدمة. |
+| strData | سلسلة | بيانات السلسلة التي سيتم إدراجها في السلسلة الحالية. |
 
 ## انظر أيضًا
 

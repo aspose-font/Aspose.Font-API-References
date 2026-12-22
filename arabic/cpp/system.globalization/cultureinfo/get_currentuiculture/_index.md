@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_CurrentUICulture"
 linktitle: "get_CurrentUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_CurrentUICulture. يحصل على ثقافة واجهة المستخدم (UI) للخيط الحالي في C++."
+description: "System::Globalization::CultureInfo::get_CurrentUICulture طريقة. يحصل على ثقافة واجهة المستخدم الخاصة بالخيط الحالي في C++."
 type: docs
 weight: 3700
 url: /ar/cpp/system.globalization/cultureinfo/get_currentuiculture/

@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::set_Credentials طريقة"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::set_Credentials طريقة. يحدد بيانات الاعتماد التي تُرسل إلى خادم الوكيل للمصادقة في C++."
+description: "System::Net::WebProxy::set_Credentials طريقة. يضبط الاعتمادات التي يتم إرسالها إلى خادم الوكيل للمصادقة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/webproxy/set_credentials/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_Credentials(System::SharedPtr<ICredentials> valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<ICredentials\> | بيانات الاعتماد لتعيينها. |
+| القيمة | System::SharedPtr\<ICredentials\> | الاعتمادات المراد ضبطها. |
 
 ## انظر أيضًا
 

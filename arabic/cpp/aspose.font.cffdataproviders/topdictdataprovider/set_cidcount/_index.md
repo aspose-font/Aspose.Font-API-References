@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidCount طريقة"
 linktitle: "set_CidCount"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidCount طريقة. يحصل على/يضبط CIDCount في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidCount طريقة. يحصل/يضبط CIDCount في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidcount/

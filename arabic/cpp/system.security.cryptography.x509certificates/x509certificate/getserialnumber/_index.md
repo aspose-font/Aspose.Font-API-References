@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber طريقة"
 linktitle: "GetSerialNumber"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber method. يحصل على الرقم التسلسلي من الشهادة كمصفوفة من البايتات في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber طريقة. يحصل على الرقم التسلسلي من الشهادة كمصفوفة من البايتات في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getserialnumber/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getse
 ## X509Certificate::GetSerialNumber method
 
 
-يحصل على الرقم التسلسلي من الشهادة كمصفوفة من البايتات.
+يسترجع الرقم التسلسلي من الشهادة كمصفوفة من البايتات.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber() const

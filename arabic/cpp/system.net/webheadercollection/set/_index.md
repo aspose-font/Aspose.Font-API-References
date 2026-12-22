@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::Set طريقة"
 linktitle: "Set"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::Set طريقة. يضبط قيمة الرأس المحدد في C++."
+description: "System::Net::WebHeaderCollection::Set method. يضبط قيمة الرأس المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net/webheadercollection/set/
@@ -19,8 +19,8 @@ void System::Net::WebHeaderCollection::Set(String name, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

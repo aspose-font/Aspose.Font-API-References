@@ -2,7 +2,7 @@
 title: "Aspose::Font::Renderers::RenderingUtils class"
 linktitle: "RenderingUtils"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Renderers::RenderingUtils class. يوفر طرقًا مساعدة للتصيير في C++."
+description: "Aspose::Font::Renderers::RenderingUtils class. يوفر طرقًا مساعدة للتصوير في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.renderers/renderingutils/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderers/renderingutils/
 ## RenderingUtils class
 
 
-يوفر طرقًا مساعدة للتصيير.
+يوفر طرقًا مساعدة للتصوير.
 
 ```cpp
 class RenderingUtils
@@ -25,10 +25,10 @@ class RenderingUtils
 
 | طريقة | الوصف |
 | --- | --- |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double) | [Rendering](../../aspose.font.rendering/) النص في صورة نقطية. إرجاع النتيجة بتنسيق PNG كتيار من البايتات. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) النص في صورة نقطية. إرجاع النتيجة بتنسيق PNG كتيار من البايتات. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double) | [Rendering](../../aspose.font.rendering/) النص في صورة نقطية. إرجاع النتيجة بتنسيق PNG كتيار من البايتات. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) النص في صورة نقطية. إرجاع النتيجة بتنسيق PNG كتيار من البايتات. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double) | نص [Rendering](../../aspose.font.rendering/) في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | نص [Rendering](../../aspose.font.rendering/) في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double) | نص [Rendering](../../aspose.font.rendering/) في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | نص [Rendering](../../aspose.font.rendering/) في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات. |
 | [RenderingUtils](./renderingutils/)() |  |
 ## انظر أيضًا
 

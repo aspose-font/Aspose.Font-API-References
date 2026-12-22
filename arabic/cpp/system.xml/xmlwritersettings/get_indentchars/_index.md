@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::get_IndentChars طريقة"
+title: "طريقة System::Xml::XmlWriterSettings::get_IndentChars"
 linktitle: "get_IndentChars"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriterSettings::get_IndentChars طريقة. إرجاع سلسلة الأحرف المستخدمة عند الإزاحة. يُستخدم هذا الإعداد عندما تكون قيمة XmlWriterSettings::set_Indent مضبوطة على true في C++."
+description: "طريقة System::Xml::XmlWriterSettings::get_IndentChars. تُرجع سلسلة الأحرف التي تُستخدم عند المسافة البادئة. يُستخدم هذا الإعداد عندما تكون قيمة XmlWriterSettings::set_Indent مُعيّنة إلى true في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlwritersettings/get_indentchars/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlwritersettings/get_indentchars/
 ## XmlWriterSettings::get_IndentChars method
 
 
-إرجاع سلسلة الأحرف المستخدمة عند الإزاحة. يُستخدم هذا الإعداد عندما تكون قيمة [XmlWriterSettings::set_Indent](../set_indent/) مضبوطة على **true**.
+تُرجع سلسلة الأحرف التي تُستخدم عند المسافة البادئة. يُستخدم هذا الإعداد عندما تكون قيمة [XmlWriterSettings::set_Indent](../set_indent/) مُعيّنة إلى **true**.
 
 ```cpp
 String System::Xml::XmlWriterSettings::get_IndentChars()
@@ -19,7 +19,7 @@ String System::Xml::XmlWriterSettings::get_IndentChars()
 
 ### ReturnValue
 
-سلسلة الأحرف المستخدمة عند الإزاحة. يمكن تعيينها إلى أي قيمة نصية. ومع ذلك، لضمان XML صالح، يجب تحديد أحرف مسافة بيضاء صالحة فقط، مثل مسافات، علامات تبويب، عودة عربة، أو تغذيات سطر. القيمة الافتراضية هي مسافتان.
+سلسلة الأحرف التي تُستخدم عند المسافة البادئة. يمكن تعيينها إلى أي قيمة نصية. ومع ذلك، لضمان XML صالح، يجب عليك تحديد أحرف مسافة بيضاء صالحة فقط، مثل أحرف المسافة، والتابات، وعائدات السطر، أو تغذيات السطر. القيمة الافتراضية هي مسافتان.
 
 ## انظر أيضًا
 

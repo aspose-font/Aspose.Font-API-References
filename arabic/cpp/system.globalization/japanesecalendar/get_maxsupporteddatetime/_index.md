@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime طريقة"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime طريقة. الحد الأقصى للنقطة الزمنية التي يدعمها التقويم في C++."
+description: "System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime طريقة. أقصى نقطة زمنية يدعمها التقويم في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.globalization/japanesecalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/japanesecalendar/get_maxsupporteddatetime/
 ## JapaneseCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime() const override

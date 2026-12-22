@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator"
 linktitle: "set_PercentDecimalSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator. يحدد الفاصل العشري في القيم النسبية في C++."
+description: "طريقة System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator. تعيين الفاصل العشري في القيم النسبية في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system.globalization/numberformatinfo/set_percentdecimalseparator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_percentdecimalseparator/
 ## NumberFormatInfo::set_PercentDecimalSeparator method
 
 
-يضبط فاصل الفاصلة العشرية في قيم النسبة المئوية.
+يضبط الفاصل العشري في قيم النسبة المئوية.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator(const String &value)

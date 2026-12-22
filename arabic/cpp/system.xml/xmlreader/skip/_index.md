@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Xml::XmlReader::Skip"
-linktitle: "تخطي"
+linktitle: "Skip"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::Skip. يتخطى أبناء العقدة الحالية في C++."
+description: "طريقة System::Xml::XmlReader::Skip. تتخطى العناصر الفرعية للعقدة الحالية في C++."
 type: docs
 weight: 7600
 url: /ar/cpp/system.xml/xmlreader/skip/

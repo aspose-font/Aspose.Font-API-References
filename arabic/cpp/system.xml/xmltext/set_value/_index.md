@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlText::set_Value method"
+title: "System::Xml::XmlText::set_Value طريقة"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlText::set_Value method. يحدد قيمة العقدة في C++."
+description: "System::Xml::XmlText::set_Value طريقة. تعيين قيمة العقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmltext/set_value/
@@ -19,7 +19,7 @@ void System::Xml::XmlText::set_Value(String value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

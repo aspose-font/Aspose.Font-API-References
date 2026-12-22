@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadAttributeValue طريقة"
+title: "طريقة System::Xml::XmlReader::ReadAttributeValue"
 linktitle: "ReadAttributeValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadAttributeValue طريقة. عند تجاوزها في فئة مشتقة، تقوم بتحليل قيمة السمة إلى عقدة أو أكثر من Text أو EntityReference أو EndEntity في C++."
+description: "طريقة System::Xml::XmlReader::ReadAttributeValue. عند تجاوزها في فئة مشتقة، تقوم بتحليل قيمة السمة إلى واحد أو أكثر من العقد Text أو EntityReference أو EndEntity في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.xml/xmlreader/readattributevalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readattributevalue/
 ## XmlReader::ReadAttributeValue method
 
 
-عند تجاوزها في فئة مشتقة، تقوم بتحليل قيمة السمة إلى عقدة أو أكثر من **[Text](../../../system.text/)**، **EntityReference**، أو **EndEntity**.
+عند تجاوزها في فئة مشتقة، تقوم بتحليل قيمة السمة إلى واحد أو أكثر من العقد **[Text](../../../system.text/)**، **EntityReference**، أو **EndEntity**.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadAttributeValue()=0

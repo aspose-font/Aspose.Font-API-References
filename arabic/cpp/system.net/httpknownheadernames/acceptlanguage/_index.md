@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::AcceptLanguage حقل"
 linktitle: "AcceptLanguage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::AcceptLanguage حقل. اسم رأس ''Accept-Language'' في C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptLanguage حقل. اسم الرأس ''Accept-Language'' في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/httpknownheadernames/acceptlanguage/

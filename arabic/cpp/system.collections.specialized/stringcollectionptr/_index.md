@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr فئة"
+title: "فئة System::Collections::Specialized::StringCollectionPtr"
 linktitle: "StringCollectionPtr"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Specialized::StringCollectionPtr فئة. مؤشر مجموعة سلاسل مع عامل الوصول في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollectionptr/
 ## StringCollectionPtr class
 
 
-مجموعة سلاسل مؤشر مع عامل الوصول.
+مؤشر مجموعة السلاسل مع مشغل الوصول.
 
 ```cpp
 class StringCollectionPtr : public System::SmartPtr<T0>
@@ -20,7 +20,7 @@ class StringCollectionPtr : public System::SmartPtr<T0>
 
 | طريقة | الوصف |
 | --- | --- |
-| [operator[]](./operator[]/)(int) const | دالة وصول. |
+| [operator[]](./operator[]/)(int) const | دالة الوصول. |
 | [StringCollectionPtr](./stringcollectionptr/)() | ينشئ مؤشرًا فارغًا. |
 | [StringCollectionPtr](./stringcollectionptr/)(const SharedPtr\<StringCollection\>\&) | ينشئ مؤشرًا إلى مجموعة محددة. |
 ## انظر أيضًا

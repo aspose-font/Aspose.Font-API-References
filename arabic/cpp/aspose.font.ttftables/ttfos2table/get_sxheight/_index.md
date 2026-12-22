@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SXHeight"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_SXHeight طريقة"
 linktitle: "get_SXHeight"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_SXHeight. يحصل على قيمة SXHeight في C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_SXHeight طريقة. يحصل على قيمة SXHeight في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_sxheight/

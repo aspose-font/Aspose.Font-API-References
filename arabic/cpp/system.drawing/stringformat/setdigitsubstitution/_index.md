@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::StringFormat::SetDigitSubstitution"
+title: "System::Drawing::StringFormat::SetDigitSubstitution طريقة"
 linktitle: "SetDigitSubstitution"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::StringFormat::SetDigitSubstitution. تُعيّن لغة وطريقة استبدال الأرقام في C++."
+description: "System::Drawing::StringFormat::SetDigitSubstitution طريقة. تُحدد لغة وطريقة استبدال الأرقام في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing/stringformat/setdigitsubstitution/

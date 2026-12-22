@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::ReadToDescendant"
+title: "System::Xml::XmlReader::ReadToDescendant طريقة"
 linktitle: "ReadToDescendant"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::ReadToDescendant. ينقل XmlReader إلى العنصر السليل التالي بالاسم المحلي المحدد ومعرف مساحة الاسم في C++."
+description: "System::Xml::XmlReader::ReadToDescendant طريقة. يقوم بتحريك XmlReader إلى العنصر المتفرّع التالي بالاسم المحلي المحدد وURI مساحة الاسم في C++."
 type: docs
 weight: 7100
 url: /ar/cpp/system.xml/xmlreader/readtodescendant/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readtodescendant/
 ## XmlReader::ReadToDescendant(String, String) method
 
 
-ينقل [XmlReader](../) إلى العنصر السليل التالي بالاسم المحلي ومعرف مساحة الاسم المحددين.
+يقوم بتحريك [XmlReader](../) إلى العنصر المتفرّع التالي بالاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعنصر الذي ترغب في الانتقال إليه. |
-| namespaceURI | String | معرف مساحة الاسم للعنصر الذي ترغب في الانتقال إليه. |
+| localName | سلسلة | الاسم المحلي للعنصر الذي ترغب في الانتقال إليه. |
+| namespaceURI | سلسلة | URI مساحة الاسم للعنصر الذي ترغب في الانتقال إليه. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 ## XmlReader::ReadToDescendant(String) method
 
 
-ينقل [XmlReader](../) إلى العنصر السليل التالي بالاسم المؤهل المحدد.
+يتقدم الـ [XmlReader](../) إلى العنصر المتفرع التالي بالاسم المؤهل المحدد.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للعنصر الذي ترغب في الانتقال إليه. |
+| name | سلسلة | الاسم المؤهل للعنصر الذي ترغب في الانتقال إليه. |
 
 ### ReturnValue
 

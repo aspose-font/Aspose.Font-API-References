@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::DecryptValue"
+title: "System::Security::Cryptography::RSA::DecryptValue طريقة"
 linktitle: "DecryptValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::DecryptValue. تفكّ الشفرة للقيمة باستخدام المفتاح الخاص في C++."
+description: "System::Security::Cryptography::RSA::DecryptValue طريقة. يفك تشفير القيمة باستخدام المفتاح الخاص في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/rsa/decryptvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/decryptvalue/
 ## RSA::DecryptValue method
 
 
-يفك تشفير القيمة باستخدام المفتاح الخاص.
+فك تشفير القيمة باستخدام المفتاح الخاص.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::RSA::DecryptValue(ByteArrayPtr rgb)
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::DecryptValue(ByteArray
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rgb | ByteArrayPtr | [Byte](../../../system/byte/) مصفوفة لفك التشفير. |
+| rgb | ByteArrayPtr | مصفوفة [Byte](../../../system/byte/) لفك التشفير. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlUrlResolver::set_CachePolicy"
 linktitle: "set_CachePolicy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlUrlResolver::set_CachePolicy. تحدد سياسة التخزين المؤقت لكائن WebRequest الأساسي في C++."
+description: "طريقة System::Xml::XmlUrlResolver::set_CachePolicy. تُحدد سياسة الذاكرة المؤقتة لكائن WebRequest الأساسي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml/xmlurlresolver/set_cachepolicy/
@@ -19,7 +19,7 @@ void System::Xml::XmlUrlResolver::set_CachePolicy(const SharedPtr<Net::Cache::Re
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Net::Cache::RequestCachePolicy\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<Net::Cache::RequestCachePolicy\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

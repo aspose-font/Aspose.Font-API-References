@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAll::get_Items طريقة"
+title: "System::Xml::Schema::XmlSchemaAll::get_Items method"
 linktitle: "get_Items"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAll::get_Items طريقة. تُرجع مجموعة عناصر XmlSchemaElement الموجودة داخل المُركّب all في C++."
+description: "System::Xml::Schema::XmlSchemaAll::get_Items method. يرجع مجموعة عناصر XmlSchemaElement الموجودة داخل المُركّب all في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemaall/get_items/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaall/get_items/
 ## XmlSchemaAll::get_Items method
 
 
-تُرجع مجموعة [XmlSchemaElement](../../xmlschemaelement/) الموجودة داخل المُركّب **all**.
+يرجع مجموعة [XmlSchemaElement](../../xmlschemaelement/) الموجودة داخل المُركّب **all**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAll::get_Items() override

@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlTextReader::GetAttribute"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlTextReader::GetAttribute. إرجاع قيمة السمة ذات الفهرس المحدد في C++."
+description: "طريقة System::Xml::XmlTextReader::GetAttribute. تُرجع قيمة السمة ذات الفهرس المحدد في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.xml/xmltextreader/getattribute/
@@ -34,7 +34,7 @@ String System::Xml::XmlTextReader::GetAttribute(int32_t i) override
 ## XmlTextReader::GetAttribute(String, String) method
 
 
-يعيد قيمة السمة ذات الاسم المحلي المحدد ومسار URI مساحة الاسم.
+يعيد قيمة السمة ذات الاسم المحلي المحدد وURI مساحة الاسم.
 
 ```cpp
 String System::Xml::XmlTextReader::GetAttribute(String localName, String namespaceURI) override
@@ -43,12 +43,12 @@ String System::Xml::XmlTextReader::GetAttribute(String localName, String namespa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم يتم العثور على السمة، يتم إرجاع **nullptr**. لا تقوم هذه الطريقة بتحريك القارئ.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**. هذه الطريقة لا تحرك القارئ.
 
 ## انظر أيضًا
 
@@ -68,11 +68,11 @@ String System::Xml::XmlTextReader::GetAttribute(String name) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للسمة. |
+| name | سلسلة | الاسم المؤهل للسمة. |
 
 ### ReturnValue
 
-قيمة السمة المحددة. إذا لم تُعثر على السمة، يتم إرجاع **nullptr**.
+قيمة السمة المحددة. إذا لم تُعثر على السمة، تُرجَع **nullptr**.
 
 ## انظر أيضًا
 

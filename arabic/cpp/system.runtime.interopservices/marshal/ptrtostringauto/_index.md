@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringAuto"
+title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto طريقة"
 linktitle: "PtrToStringAuto"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Runtime::InteropServices::Marshal::PtrToStringAuto. ينشئ String مُدارًا من سلسلة غير مُدارة منتهية بصفر في C++."
 type: docs
-weight: 600
+weight: 700
 url: /ar/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method

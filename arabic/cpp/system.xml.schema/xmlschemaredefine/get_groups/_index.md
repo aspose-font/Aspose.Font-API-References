@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaRedefine::get_Groups"
 linktitle: "get_Groups"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaRedefine::get_Groups. تُرجع XmlSchemaObjectTable، لجميع المجموعات في المخطط، والتي تحتفظ بتفسير ما بعد التجميع لقيمة **Groups** في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaRedefine::get_Groups. تُرجع XmlSchemaObjectTable، لجميع المجموعات في المخطط، والتي تحتوي على تفسير ما بعد التجميع لقيمة Groups في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaredefine/get_groups/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaredefine/get_groups/
 ## XmlSchemaRedefine::get_Groups method
 
 
-تُرجع [XmlSchemaObjectTable](../../xmlschemaobjecttable/)، لجميع المجموعات في المخطط، والتي تحتفظ بتفسير ما بعد التجميع لقيمة **Groups**.
+تُرجع [XmlSchemaObjectTable](../../xmlschemaobjecttable/)، لجميع المجموعات في المخطط، والتي تحتوي على تفسير ما بعد التجميع لقيمة **Groups**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_Groups()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_Grou
 
 ### ReturnValue
 
-الـ [XmlSchemaObjectTable](../../xmlschemaobjecttable/) لجميع المجموعات في المخطط. تفسير ما بعد التجميع لقيمة **Groups**.
+الـ[XmlSchemaObjectTable](../../xmlschemaobjecttable/) لجميع المجموعات في المخطط. تفسير ما بعد التجميع لقيمة **Groups**.
 
 ## انظر أيضًا
 

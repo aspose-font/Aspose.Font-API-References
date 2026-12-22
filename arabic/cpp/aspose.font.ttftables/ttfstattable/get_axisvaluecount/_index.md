@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount"
+title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount method"
 linktitle: "get_AxisValueCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount. تُرجِع عدد جداول قيم المحور في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount method. يُرجع عدد جداول قيم المحور في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluecount/

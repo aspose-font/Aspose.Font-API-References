@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::SendOrPostCallback typedef"
+title: "تعريف نوع System::Threading::SendOrPostCallback"
 linktitle: "SendOrPostCallback"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام System::Threading::SendOrPostCallback typedef في C++."
 type: docs
-weight: 2200
+weight: 2500
 url: /ar/cpp/system.threading/sendorpostcallback/
 ---
 ## SendOrPostCallback typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system.threading/sendorpostcallback/
 
 
 ```cpp
-using System::Threading::SendOrPostCallback =  System::MulticastDelegate<void(System::SharedPtr<Object>)>
+using System::Threading::SendOrPostCallback = System::MulticastDelegate<void(System::SharedPtr<Object>)>
 ```
 
 ## انظر أيضًا

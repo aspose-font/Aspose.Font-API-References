@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::IfModifiedSince الحقل"
+title: "System::Net::HttpKnownHeaderNames::IfModifiedSince حقل"
 linktitle: "IfModifiedSince"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::IfModifiedSince الحقل. اسم الرأس ''If-Modified-Since'' في C++."
+description: "System::Net::HttpKnownHeaderNames::IfModifiedSince حقل. اسم الترويسة ''If-Modified-Since'' في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net/httpknownheadernames/ifmodifiedsince/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/ifmodifiedsince/
 ## IfModifiedSince field
 
 
-اسم الرأس 'If-Modified-Since'.
+اسم رأس 'If-Modified-Since'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfModifiedSince

@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/namevaluecollection/copyto/
 ## NameValueCollection::CopyTo method
 
 
-ينسخ عناصر المجموعة إلى عناصر المصفوفة الموجودة.
+ينسخ عناصر المجموعة إلى عناصر مصفوفة موجودة.
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::CopyTo(System::ArrayPtr<String> array, int32_t arrayIndex) override
@@ -19,8 +19,8 @@ void System::Collections::Specialized::NameValueCollection::CopyTo(System::Array
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::ArrayPtr\<String\> | مصفوفة الوجهة. |
-| arrayIndex | int32_t | فهرس بدء مصفوفة الوجهة. |
+| مصفوفة | System::ArrayPtr\<String\> | المصفوفة الوجهة. |
+| arrayIndex | int32_t | فهرس بدء المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

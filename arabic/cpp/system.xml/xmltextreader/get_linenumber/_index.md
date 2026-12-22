@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_linenumber/
 ## XmlTextReader::get_LineNumber method
 
 
-يعيد رقم السطر الحالي.
+يرجع رقم السطر الحالي.
 
 ```cpp
 int32_t System::Xml::XmlTextReader::get_LineNumber() override

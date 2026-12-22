@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/maxageattributename/
 ## MaxAgeAttributeName field
 
 
-اسم سمة 'Max-Age'.
+اسم السمة 'Max-Age'.
 
 ```cpp
 static const String System::Net::Cookie::MaxAgeAttributeName

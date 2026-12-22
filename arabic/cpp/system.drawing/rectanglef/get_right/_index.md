@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::get_Right طريقة"
+title: "طريقة System::Drawing::RectangleF::get_Right"
 linktitle: "get_Right"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::RectangleF::get_Right طريقة. تُرجع إحداثي X للحافة اليمنى للمستطيل الممثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::get_Right. تُرجع إحداثي X للحافة اليمنى للمستطيل الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing/rectanglef/get_right/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/get_right/
 ## RectangleF::get_Right method
 
 
-يعيد إحداثي X للحافة اليمنى للمستطيل الممثل بواسطة الكائن الحالي.
+يعيد إحداثي X للحافة اليمنى للمستطيل الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 float System::Drawing::RectangleF::get_Right() const

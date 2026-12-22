@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieParser::GetServer"
+title: "System::Net::CookieParser::GetServer طريقة"
 linktitle: "GetServer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieParser::GetServer. تحصل على ملف تعريف الارتباط الخاص بالخادم في C++."
+description: "System::Net::CookieParser::GetServer طريقة. يحصل على ملف تعريف الارتباط الخاص بالخادم في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net/cookieparser/getserver/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaCollection::Add"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaCollection::Add method"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaCollection::Add. تُضيف الـ XmlSchema إلى المجموعة في C++."
+description: "System::Xml::Schema::XmlSchemaCollection::Add method. يضيف XmlSchema إلى المجموعة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemacollection/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacollection/add/
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchema\>\&) method
 
 
-يضيف الـ [XmlSchema](../../xmlschema/) إلى المجموعة.
+يضيف [XmlSchema](../../xmlschema/) إلى المجموعة.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchema> &schema)
@@ -19,11 +19,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | ‏[XmlSchema](../../xmlschema/) المراد إضافتها إلى المجموعة. |
+| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) المراد إضافتها إلى المجموعة. |
 
 ### ReturnValue
 
-كائن الـ [XmlSchema](../../xmlschema/).
+الكائن [XmlSchema](../../xmlschema/).
 
 ## انظر أيضًا
 
@@ -44,12 +44,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | ‏[XmlSchema](../../xmlschema/) المراد إضافتها إلى المجموعة. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | ‏[XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية المشار إليها في عناصر **include** و **import**. إذا كان هذا **nullptr**, لن يتم حل المراجع الخارجية. |
+| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) المراد إضافتها إلى المجموعة. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية المشار إليها في عناصر **include** و **import**. إذا كان هذا **nullptr**، فلن يتم حل المراجع الخارجية. |
 
 ### ReturnValue
 
-‏[XmlSchema](../../xmlschema/) المضافة إلى مجموعة المخططات.
+الـ [XmlSchema](../../xmlschema/) المضاف إلى مجموعة المخططات.
 
 ## انظر أيضًا
 
@@ -71,12 +71,11 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchemaCollection\>\& | ‏[XmlSchemaCollection](../) التي تريد إضافتها إلى هذه المجموعة. |
+| schema | const SharedPtr\<XmlSchemaCollection\>\& | الـ [XmlSchemaCollection](../) الذي تريد إضافته إلى هذه المجموعة. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaCollection](../)
 * Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,12 +91,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ns | const String\& | معرّف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، يكون عادةً هو **targetNamespace**. |
-| reader | const SharedPtr\<XmlReader\>\& | ‏[XmlReader](../../../system.xml/xmlreader/) الذي يحتوي على المخطط للإضافة. |
+| ns | const String\& | معرف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، عادةً ما يكون هذا هو **targetNamespace**. |
+| reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) الذي يحتوي على المخطط للإضافة. |
 
 ### ReturnValue
 
-‏[XmlSchema](../../xmlschema/) المضافة إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
+الـ [XmlSchema](../../xmlschema/) المضاف إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
 
 ## انظر أيضًا
 
@@ -120,13 +119,13 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ns | const String\& | معرّف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، يكون عادةً هو **targetNamespace**. |
-| reader | const SharedPtr\<XmlReader\>\& | ‏[XmlReader](../../../system.xml/xmlreader/) الذي يحتوي على المخطط للإضافة. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | ‏[XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية المشار إليها في عناصر **include** و **import** أو سمة **x-schema** (مخططات XDR). إذا كان هذا **nullptr**, لن يتم حل المراجع الخارجية. |
+| ns | const String\& | معرف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، عادةً ما يكون هذا هو **targetNamespace**. |
+| reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) الذي يحتوي على المخطط للإضافة. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل المساحات الاسمية المشار إليها في عناصر **include** و **import** أو سمة **x-schema** (مخططات XDR). إذا كان هذا **nullptr**، فلن يتم حل المراجع الخارجية. |
 
 ### ReturnValue
 
-‏[XmlSchema](../../xmlschema/) المضافة إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
+الـ [XmlSchema](../../xmlschema/) المضاف إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
 
 ## انظر أيضًا
 
@@ -141,7 +140,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-يضيف المخطط الموجود على عنوان URL المحدد إلى مجموعة المخططات.
+يضيف المخطط الموجود في عنوان URL المحدد إلى مجموعة المخططات.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -150,12 +149,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ns | const String\& | معرّف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، يكون عادةً هو **targetNamespace**. |
-| uri | const String\& | ‏URL الذي يحدد المخطط المراد تحميله. |
+| ns | const String\& | معرف URI للمساحة الاسمية المرتبط بالمخطط. بالنسبة لمخططات XML، عادةً ما يكون هذا هو **targetNamespace**. |
+| uri | const String\& | عنوان URL الذي يحدد المخطط للتحميل. |
 
 ### ReturnValue
 
-‏[XmlSchema](../../xmlschema/) المضافة إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
+الـ [XmlSchema](../../xmlschema/) المضاف إلى مجموعة المخططات؛ **nullptr** إذا كان المخطط المضاف مخطط XDR أو إذا كانت هناك أخطاء تجميع في المخطط.
 
 ## انظر أيضًا
 

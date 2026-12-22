@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm"
+title: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm طريقة"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm. معلومات RTTI في C++."
+description: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm طريقة. معلومات RTTI في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/rsa/get_keyexchangealgorithm/

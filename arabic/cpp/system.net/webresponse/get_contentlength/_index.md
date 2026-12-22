@@ -19,11 +19,11 @@ virtual int64_t System::Net::WebResponse::get_ContentLength()=0
 
 ### ReturnValue
 
-عدد البايتات للمورد.
+عدد بايتات المورد.
 ## ملاحظات
 
 
-تُرجِع عدد البايتات للمورد.
+يعيد عدد بايتات المورد.
 ## انظر أيضًا
 
 * Class [WebResponse](../)

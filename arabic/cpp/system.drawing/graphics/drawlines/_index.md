@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawLines(const SharedPtr<Pen> &pen, const Syste
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم الخطوط |
-| points | const System::ArrayPtr\<System::Drawing::Point\>\& | [Array](../../../system/array/) من النقاط لتوصيلها |
+| points | const System::ArrayPtr\<System::Drawing::Point\>\& | [Array](../../../system/array/) من النقاط للاتصال |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ void System::Drawing::Graphics::DrawLines(const SharedPtr<Pen> &pen, const Syste
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم الخطوط |
-| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | [Array](../../../system/array/) من النقاط لتوصيلها |
+| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | [Array](../../../system/array/) من النقاط للاتصال |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_CurrentUICulture method"
+title: "طريقة System::Threading::Thread::set_CurrentUICulture"
 linktitle: "set_CurrentUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Thread::set_CurrentUICulture. تحدد ثقافة واجهة المستخدم المستخدمة بواسطة الخيط في C++."
+description: "طريقة System::Threading::Thread::set_CurrentUICulture. تعيين ثقافة واجهة المستخدم المستخدمة من قبل الخيط في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.threading/thread/set_currentuiculture/

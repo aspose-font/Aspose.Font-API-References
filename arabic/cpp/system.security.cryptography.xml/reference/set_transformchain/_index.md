@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::set_TransformChain"
 linktitle: "set_TransformChain"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_TransformChain لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة set_TransformChain من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography.xml/reference/set_transformchain/

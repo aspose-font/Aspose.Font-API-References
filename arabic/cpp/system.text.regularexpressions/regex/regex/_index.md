@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::Regex منشئ"
 linktitle: "Regex"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::Regex::Regex منشئ. يُنشئ تعبير نمطي فارغ في C++."
+description: "System::Text::RegularExpressions::Regex::Regex منشئ. ينشئ تعبيرًا نمطيًا فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text.regularexpressions/regex/regex/
@@ -24,7 +24,7 @@ System::Text::RegularExpressions::Regex::Regex()
 ## Regex::Regex(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Regex::Regex(const String &pattern)
@@ -33,7 +33,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pattern | const String\& | نمط بصيغة C#. |
+| نمط | const String\& | نمط بصيغة C#. |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 ## Regex::Regex(const String\&, RegexOptions) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptions options)
@@ -53,7 +53,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pattern | const String\& | نمط بصيغة C#. |
+| نمط | const String\& | نمط بصيغة C#. |
 | options | RegexOptions | [Regex](../) خيارات المطابقة. |
 
 ## انظر أيضًا
@@ -66,7 +66,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 ## Regex::Regex(const String\&, RegexOptions, TimeSpan) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptions options, TimeSpan matchTimeout)
@@ -75,7 +75,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pattern | const String\& | نمط بصيغة C#. |
+| نمط | const String\& | نمط بصيغة C#. |
 | options | RegexOptions | [Regex](../) خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة لإنهاء المطابقة. |
 

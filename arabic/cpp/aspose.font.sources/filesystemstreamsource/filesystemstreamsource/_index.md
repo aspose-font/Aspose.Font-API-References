@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.sources/filesystemstreamsource/filesystemstreamsource/
 يهيئ كائن [FileSystemStreamSource](../) جديد.
 
 ```cpp
-Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(System::String fileName)
+Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(const System::String &fileName)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | System::String | اسم الملف. |
+| fileName | const System::String\& | اسم الملف. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::Close طريقة. عند تجاوزها في فئة مشتقة، تغير XmlReader::get_ReadState إلى ReadState::Closed في C++."
+description: "طريقة System::Xml::XmlReader::Close. عند تجاوزها في فئة مشتقة، تغير XmlReader::get_ReadState إلى ReadState::Closed في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlreader/close/

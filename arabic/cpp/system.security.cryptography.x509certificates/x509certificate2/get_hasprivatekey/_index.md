@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey method"
 linktitle: "get_HasPrivateKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey طريقة. يتحقق مما إذا كان الشهادة تحتوي على مفتاح خاص في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_HasPrivateKey method. يتحقق مما إذا كانت الشهادة تحتوي على مفتاح خاص في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/get_hasprivatekey/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::get_Has
 
 ### ReturnValue
 
-صحيح إذا كان المفتاح الخاص موجودًا، خطأ وإلا.
+True إذا كان المفتاح الخاص موجودًا، false غير ذلك.
 
 ## انظر أيضًا
 

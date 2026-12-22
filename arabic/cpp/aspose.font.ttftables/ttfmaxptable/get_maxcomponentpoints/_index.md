@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints"
+title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints طريقة"
 linktitle: "get_MaxComponentPoints"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints. يحصل على uint16 maxComponentPoints عدد النقاط في الرمز المركب في C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints طريقة. يحصل على uint16 maxComponentPoints عدد النقاط في الرمز المركب في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentpoints/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentpoints/
 ## TtfMaxpTable::get_MaxComponentPoints method
 
 
-يحصل على uint16 maxComponentPoints عدد النقاط في الحرف المركب.
+يحصل على uint16 maxComponentPoints نقاط في الحرف المركب.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints() const

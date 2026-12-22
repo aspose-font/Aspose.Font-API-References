@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::JapaneseCalendar::get_Eras"
+title: "System::Globalization::JapaneseCalendar::get_Eras طريقة"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::JapaneseCalendar::get_Eras. يحصل على قائمة العصور الموجودة في التقويم في C++."
+description: "System::Globalization::JapaneseCalendar::get_Eras طريقة. يحصل على قائمة الفترات الموجودة في التقويم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/japanesecalendar/get_eras/

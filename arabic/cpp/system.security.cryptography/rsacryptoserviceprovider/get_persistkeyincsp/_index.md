@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp"
 linktitle: "get_PersistKeyInCsp"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp طريقة. يتحقق مما إذا كان المفتاح محفوظًا في كائن CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp. تتحقق مما إذا كان المفتاح محفوظًا في كائن CSP في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/get_persistkeyincsp/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInC
 
 ### ReturnValue
 
-صحيح إذا تم حفظ المفتاح، خطأ خلاف ذلك.
+صحيح إذا كان المفتاح محفوظًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

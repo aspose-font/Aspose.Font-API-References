@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::ToByte"
+title: "System::Xml::XmlConvert::ToByte method"
 linktitle: "ToByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToByte. تقوم بتحويل String إلى ما يعادل Byte في C++."
+description: "System::Xml::XmlConvert::ToByte method. يحول الـString إلى مكافئ Byte في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml/xmlconvert/tobyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/tobyte/
 ## XmlConvert::ToByte method
 
 
-يقوم بتحويل [String](../../../system/string/) إلى ما يعادل [Byte](../../../system/byte/).
+يحول الـ[String](../../../system/string/) إلى مكافئ [Byte](../../../system/byte/).
 
 ```cpp
 static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
@@ -23,7 +23,7 @@ static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
 
 ### ReturnValue
 
-مكافئ **[Byte](../../../system/byte/)** للسلسلة.
+ـ **[Byte](../../../system/byte/)** مكافئ للسلسلة.
 
 ## انظر أيضًا
 

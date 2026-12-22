@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/get_feedbacksize/
 ## SymmetricAlgorithm::get_FeedbackSize method
 
 
-يحصل على حجم التغذية الراجعة للعملية التشفيرية.
+يحصل على حجم التغذية الراجعة لعملية التشفير.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_FeedbackSize()

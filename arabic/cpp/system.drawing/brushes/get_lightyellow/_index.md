@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_LightYellow طريقة"
+title: "طريقة System::Drawing::Brushes::get_LightYellow"
 linktitle: "get_LightYellow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_LightYellow طريقة. يعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FFFFFFE0 في C++."
+description: "طريقة System::Drawing::Brushes::get_LightYellow. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFFFFFE0 في C++."
 type: docs
 weight: 7600
 url: /ar/cpp/system.drawing/brushes/get_lightyellow/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_lightyellow/
 ## Brushes::get_LightYellow method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية عشرية هي #FFFFFFE0.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية #FFFFFFE0.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightYellow()

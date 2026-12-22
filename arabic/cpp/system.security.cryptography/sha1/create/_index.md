@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA1::Create method"
+title: "System::Security::Cryptography::SHA1::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SHA1::Create method. ينشئ مثيل خوارزمية التجزئة في C++."
+description: "طريقة System::Security::Cryptography::SHA1::Create. تنشئ مثيل خوارزمية التجزئة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/sha1/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/sha1/create/
 ## SHA1::Create() method
 
 
-ينشئ نسخة من خوارزمية التجزئة.
+ينشئ مثيل خوارزمية التجزئة.
 
 ```cpp
 static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create()
@@ -19,19 +19,18 @@ static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create()
 
 ### ReturnValue
 
-مثيل مُجزئ تم إنشاؤه حديثًا.
+مثيل المُجزئ المُنشأ حديثًا.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA1](../)
 * Class [SHA1](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SHA1::Create(const String\&) method
 
 
-ينشئ نسخة من خوارزمية التجزئة.
+ينشئ مثيل خوارزمية التجزئة.
 
 ```cpp
 static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create(const String &algName)
@@ -40,16 +39,15 @@ static SharedPtr<SHA1> System::Security::Cryptography::SHA1::Create(const String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| algName | const String\& | يجب أن يكون "System.Security.Cryptography.SHA1". |
+| algName | const String\& | يجب أن تكون "System.Security.Cryptography.SHA1". |
 
 ### ReturnValue
 
-مثيل مُجزئ تم إنشاؤه حديثًا.
+مثيل المُجزئ المُنشأ حديثًا.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA1](../)
 * Class [String](../../../system/string/)
 * Class [SHA1](../)
 * Namespace [System::Security::Cryptography](../../)

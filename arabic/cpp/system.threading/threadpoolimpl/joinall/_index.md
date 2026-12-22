@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::JoinAll طريقة"
+title: "طريقة System::Threading::ThreadPoolImpl::JoinAll"
 linktitle: "JoinAll"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::ThreadPoolImpl::JoinAll. تنضم إلى جميع الخيوط المملوكة. تنتظر إلى ما لا نهاية في C++."
+description: "طريقة System::Threading::ThreadPoolImpl::JoinAll. ينضم إلى جميع الخيوط المملوكة. ينتظر إلى ما لا نهاية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading/threadpoolimpl/joinall/

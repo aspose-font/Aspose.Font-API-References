@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::WriteContentTo"
+title: "System::Xml::XmlNode::WriteContentTo طريقة"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::WriteContentTo. تحفظ جميع العقد الفرعية للعقدة إلى XmlWriter المحدد، عند تجاوزها في فئة مشتقة في C++."
+description: "System::Xml::XmlNode::WriteContentTo طريقة. يحفظ جميع العقد الفرعية للعنصر إلى XmlWriter المحدد، عند تجاوزها في فئة مشتقة في C++."
 type: docs
 weight: 4500
 url: /ar/cpp/system.xml/xmlnode/writecontentto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/writecontentto/
 ## XmlNode::WriteContentTo method
 
 
-تحفظ جميع العقد الفرعية للعقدة إلى [XmlWriter](../../xmlwriter/) المحدد، عند تجاوزها في فئة مشتقة.
+يحفظ جميع العقد الفرعية للعنصر إلى [XmlWriter](../../xmlwriter/) المحدد، عند تجاوزها في فئة مشتقة.
 
 ```cpp
 virtual void System::Xml::XmlNode::WriteContentTo(const SharedPtr<XmlWriter> &w)=0

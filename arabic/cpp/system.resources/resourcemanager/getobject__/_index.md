@@ -2,7 +2,7 @@
 title: "طريقة System::Resources::ResourceManager::GetObject__"
 linktitle: "GetObject__"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Resources::ResourceManager::GetObject__. يحصل على كائن من المورد. الاسم ليس GetObject() للتعامل مع مشكلة تعريف GetObjectA في C++."
+description: "طريقة System::Resources::ResourceManager::GetObject__ . يحصل على الكائن من المورد. الاسم ليس GetObject() للتعامل مع مشكلة تعريف GetObjectA في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.resources/resourcemanager/getobject__/
@@ -19,7 +19,7 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المورد. |
+| name | سلسلة | اسم المورد. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [ResourceManager](../)
 * Namespace [System::Resources](../../)
@@ -45,8 +44,8 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم المورد. |
-| الثقافة | SharedPtr\<System::Globalization::CultureInfo\> | الثقافة التي يجب استخدامها عند فك تشفير الأسماء. |
+| name | سلسلة | اسم المورد. |
+| الثقافة | SharedPtr\<System::Globalization::CultureInfo\> | الثقافة المستخدمة عند فك تشفير الأسماء. |
 
 ### ReturnValue
 
@@ -55,7 +54,6 @@ virtual SharedPtr<Object> System::Resources::ResourceManager::GetObject__(String
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ResourceManager](../)

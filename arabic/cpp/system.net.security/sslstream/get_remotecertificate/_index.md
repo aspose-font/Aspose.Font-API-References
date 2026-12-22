@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Security::SslStream::get_RemoteCertificate"
 linktitle: "get_RemoteCertificate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Security::SslStream::get_RemoteCertificate. تُرجع الشهادة المستخدمة للمصادقة على الطرف البعيد في C++."
+description: "طريقة System::Net::Security::SslStream::get_RemoteCertificate. تُرجع الشهادة المستخدمة لمصادقة الطرف البعيد في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net.security/sslstream/get_remotecertificate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.security/sslstream/get_remotecertificate/
 ## SslStream::get_RemoteCertificate method
 
 
-يعيد الشهادة المستخدمة للمصادقة على الطرف البعيد.
+يرجع الشهادة المستخدمة لمصادقة الطرف البعيد.
 
 ```cpp
 virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate> System::Net::Security::SslStream::get_RemoteCertificate()
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 ### ReturnValue
 
-الشهادة المستخدمة للمصادقة على الطرف البعيد.
+الشهادة المستخدمة لمصادقة الطرف البعيد.
 
 ## انظر أيضًا
 

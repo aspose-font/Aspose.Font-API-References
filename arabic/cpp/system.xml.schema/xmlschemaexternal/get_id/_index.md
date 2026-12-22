@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaExternal::get_Id method"
+title: "System::Xml::Schema::XmlSchemaExternal::get_Id طريقة"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_Id method. يُرجِع معرّف السلسلة في C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_Id طريقة. تُرجع معرّف السلسلة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemaexternal/get_id/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaexternal/get_id/
 ## XmlSchemaExternal::get_Id method
 
 
-إرجاع معرف السلسلة.
+يعيد معرف السلسلة.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaExternal::get_Id()

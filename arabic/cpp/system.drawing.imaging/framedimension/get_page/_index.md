@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::FrameDimension::get_Page"
+title: "System::Drawing::Imaging::FrameDimension::get_Page طريقة"
 linktitle: "get_Page"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::FrameDimension::get_Page. تُرجع أبعاد الصفحة في C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Page طريقة. تُرجع أبعاد الصفحة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing.imaging/framedimension/get_page/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/framedimension/get_page/
 ## FrameDimension::get_Page method
 
 
-يعيد أبعاد الصفحة.
+يرجع أبعاد الصفحة.
 
 ```cpp
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Page()

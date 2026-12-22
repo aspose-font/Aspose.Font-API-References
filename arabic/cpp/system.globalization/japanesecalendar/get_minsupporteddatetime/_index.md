@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/japanesecalendar/get_minsupporteddatetime/
 ## JapaneseCalendar::get_MinSupportedDateTime method
 
 
-النقطة الزمنية الدنيا التي يدعمها التقويم.
+أدنى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::JapaneseCalendar::get_MinSupportedDateTime() const override

@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Decrypt طريقة"
-linktitle: "فك التشفير"
+linktitle: "Decrypt"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSA::Decrypt طريقة. يفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد في C++."
+description: "System::Security::Cryptography::RSA::Decrypt طريقة. يفك تشفير بيانات الإدخال باستخدام وضع الحشو المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rsa/decrypt/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/decrypt/
 ## RSA::Decrypt method
 
 
-يفك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد.
+فك تشفير البيانات المدخلة باستخدام وضع الحشو المحدد.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding)
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr d
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) مصفوفة لفك التشفير. |
+| data | ByteArrayPtr | مصفوفة [Byte](../../../system/byte/) لفك التشفير. |
 | حشو | SharedPtr\<RSAEncryptionPadding\> | وضع الحشو. |
 
 ### ReturnValue

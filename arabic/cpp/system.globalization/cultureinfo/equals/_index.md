@@ -19,16 +19,15 @@ bool System::Globalization::CultureInfo::Equals(SharedPtr<Object> obj) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة معه. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة به. |
 
 ### ReturnValue
 
-صحيح إذا كان **obj** هو [CultureInfo](../) وله نفس المعلمات مثل هذا الكائن، وإلا خطأ.
+صحيح إذا كان **obj** هو [CultureInfo](../) ويحتوي على نفس المعلمات مثل هذا الكائن، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

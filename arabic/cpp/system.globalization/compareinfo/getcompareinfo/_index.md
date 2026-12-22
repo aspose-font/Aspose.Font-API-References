@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::GetCompareInfo طريقة"
+title: "طريقة System::Globalization::CompareInfo::GetCompareInfo"
 linktitle: "GetCompareInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareInfo::GetCompareInfo طريقة. يحصل على CompareInfo المرتبط بالثقافة المحددة في C++."
+description: "طريقة System::Globalization::CompareInfo::GetCompareInfo. يحصل على CompareInfo المرتبط بالثقافة المحددة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.globalization/compareinfo/getcompareinfo/
@@ -45,7 +45,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | const String\& | اسم الثقافة. |
-| التجميع | const SharedPtr\<Reflection::Assembly\>\& | التجميع الذي يحتوي على أساليب مقارنة السلاسل. |
+| التجميع | const SharedPtr\<Reflection::Assembly\>\& | التجميع الذي يحتوي على طرق مقارنة السلاسل. |
 
 ### ReturnValue
 
@@ -97,7 +97,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الثقافة | int | معرف الثقافة (LCID). |
-| التجميع | const SharedPtr\<Reflection::Assembly\>\& | التجميع الذي يحتوي على أساليب مقارنة السلاسل. |
+| التجميع | const SharedPtr\<Reflection::Assembly\>\& | التجميع الذي يحتوي على طرق مقارنة السلاسل. |
 
 ### ReturnValue
 

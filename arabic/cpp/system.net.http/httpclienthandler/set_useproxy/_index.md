@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::HttpClientHandler::set_UseProxy"
+title: "System::Net::Http::HttpClientHandler::set_UseProxy طريقة"
 linktitle: "set_UseProxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::HttpClientHandler::set_UseProxy. يحدد القيمة التي تشير إلى ما إذا كانت المثيلة الحالية تستخدم الوكيل لإرسال الطلبات في C++."
+description: "System::Net::Http::HttpClientHandler::set_UseProxy طريقة. يضبط القيمة التي تشير إلى ما إذا كانت المثيلة الحالية تستخدم الوكيل لإرسال الطلبات في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.net.http/httpclienthandler/set_useproxy/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_UseProxy(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

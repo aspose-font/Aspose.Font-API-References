@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/set_linealignment/
 ## StringFormat::set_LineAlignment method
 
 
-يضبط محاذاة النص عموديًا.
+يضبط محاذاة السلسلة عموديًا.
 
 ```cpp
 void System::Drawing::StringFormat::set_LineAlignment(StringAlignment value)
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_LineAlignment(StringAlignment value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | StringAlignment | القيمة المراد تعيينها |
+| القيمة | StringAlignment | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

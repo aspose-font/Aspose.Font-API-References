@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::IXmlLineInfo::get_LinePosition"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IXmlLineInfo::get_LinePosition. تُعيد موضع السطر الحالي في C++."
+description: "طريقة System::Xml::IXmlLineInfo::get_LinePosition. تُرجع موضع السطر الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/ixmllineinfo/get_lineposition/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ixmllineinfo/get_lineposition/
 ## IXmlLineInfo::get_LinePosition method
 
 
-يعيد موضع السطر الحالي.
+يرجع موضع السطر الحالي.
 
 ```cpp
 virtual int32_t System::Xml::IXmlLineInfo::get_LinePosition()=0

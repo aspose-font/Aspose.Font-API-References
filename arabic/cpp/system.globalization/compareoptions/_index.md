@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareOptions enum"
 linktitle: "CompareOptions"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CompareOptions تعداد. خيارات مقارنة السلاسل في C++."
+description: "System::Globalization::CompareOptions enum. خيارات مقارنة السلاسل في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.globalization/compareoptions/
@@ -20,10 +20,10 @@ enum class CompareOptions : int32_t
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا توجد خيارات خاصة. |
-| IgnoreCase | 1 | تجاهل حالة الأحرف. |
+| بدون | 0 | لا توجد خيارات خاصة. |
+| IgnoreCase | 1 | تجاهل الحالة. |
 | IgnoreNonSpace | 2 | تجاهل الأحرف المركبة غير المتباعدة، مثل الحركات. |
-| IgnoreSymbols | 4 | تضمين المسافات البيضاء وعلامات الترقيم وما إلى ذلك. |
+| IgnoreSymbols | 4 | تضمين المسافات البيضاء، علامات الترقيم وما إلى ذلك. |
 | IgnoreKanaType | 8 | تجاهل نوع الكانا (اليابانية). |
 | IgnoreWidth | 16 | تجاهل عرض الأحرف عند مقارنة السلاسل. |
 | OrdinalIgnoreCase | 268435456 | مقارنة ترتيبية مع تجاهل اختلاف الحالة. |

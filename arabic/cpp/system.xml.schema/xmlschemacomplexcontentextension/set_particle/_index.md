@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_particle/
 ## XmlSchemaComplexContentExtension::set_Particle method
 
 
-يحدد أحد فئات [XmlSchemaGroupRef](../../xmlschemagroupref/)، [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaAll](../../xmlschemaall/)، أو [XmlSchemaSequence](../../xmlschemasequence/).
+تُعيّن إحدى فئات [XmlSchemaGroupRef](../../xmlschemagroupref/)، [XmlSchemaChoice](../../xmlschemachoice/)، [XmlSchemaAll](../../xmlschemaall/)، أو [XmlSchemaSequence](../../xmlschemasequence/).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle(const SharedPtr<XmlSchemaParticle> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle(const S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlSchemaParticle\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlSchemaParticle\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

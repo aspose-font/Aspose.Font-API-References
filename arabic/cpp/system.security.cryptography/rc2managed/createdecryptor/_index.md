@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::CreateDecryptor طريقة"
+title: "طريقة System::Security::Cryptography::RC2Managed::CreateDecryptor"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RC2Managed::CreateDecryptor طريقة. ينشئ كائن فك التشفير بالمعلمات المحددة بواسطة كائن الخوارزمية في C++."
+description: "طريقة System::Security::Cryptography::RC2Managed::CreateDecryptor. تنشئ كائن فك التشفير مع المعلمات المحددة بواسطة كائن الخوارزمية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/rc2managed/createdecryptor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rc2managed/createdecryptor/
 ## RC2Managed::CreateDecryptor() method
 
 
-ينشئ كائن فك التشفير مع معلمات محددة بواسطة كائن الخوارزمية.
+ينشئ كائن فك تشفير مع معلمات محددة بواسطة كائن الخوارزمية.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## RC2Managed::CreateDecryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-ينشئ كائن فك التشفير مع معلمات صريحة.
+ينشئ كائن فك تشفير مع معلمات صريحة.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateDecryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override

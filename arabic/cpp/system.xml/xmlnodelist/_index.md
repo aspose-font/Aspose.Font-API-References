@@ -21,15 +21,15 @@ class XmlNodeList : public System::Collections::Generic::IEnumerable<SharedPtr<S
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [get_Count](./get_count/)() | يعيد عدد العقد في [XmlNodeList](./). |
-| virtual [GetEnumerator](./getenumerator/)() | يوفر دعمًا للتكرار على مجموعة العقد في [XmlNodeList](./). |
+| virtual [get_Count](./get_count/)() | يعيد عدد العقد في الـ [XmlNodeList](./). |
+| virtual [GetEnumerator](./getenumerator/)() | يوفر دعمًا للتكرار عبر مجموعة العقد في الـ [XmlNodeList](./). |
 | virtual [idx_get](./idx_get/)(int32_t) | يعيد عقدة في الفهرس المحدد. |
 | virtual [Item](./item/)(int32_t) | يسترجع عقدة في الفهرس المحدد. |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## انظر أيضًا
 
 * Class [IEnumerable](../../system.collections.generic/ienumerable/)

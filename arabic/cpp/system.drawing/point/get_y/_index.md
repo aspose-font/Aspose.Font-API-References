@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/point/get_y/
 ## Point::get_Y method
 
 
-يرجع قيمة إحداثي Y التي يمثلها الكائن الحالي.
+يعيد قيمة إحداثي Y التي يمثلها الكائن الحالي.
 
 ```cpp
 int System::Drawing::Point::get_Y() const

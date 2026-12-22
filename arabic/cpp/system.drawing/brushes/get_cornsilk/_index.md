@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Cornsilk طريقة"
+title: "طريقة System::Drawing::Brushes::get_Cornsilk"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Brushes::get_Cornsilk طريقة. تُرجع لون التعبئة الصلبة الذي قيمته السداسية #FFFFF8DC في C++."
+description: "طريقة System::Drawing::Brushes::get_Cornsilk. يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFFF8DC في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing/brushes/get_cornsilk/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_cornsilk/
 ## Brushes::get_Cornsilk method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FFFFF8DC.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFFFF8DC.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Cornsilk()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::GetNamespaceOfPrefix طريقة"
+title: "طريقة System::Xml::XmlNode::GetNamespaceOfPrefix"
 linktitle: "GetNamespaceOfPrefix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::GetNamespaceOfPrefix طريقة. يبحث عن أقرب تعريف xmlns للبادئة المعطاة والذي يكون ضمن نطاق العقدة الحالية ويعيد URI مساحة الاسم في ذلك التعريف في C++."
+description: "طريقة System::Xml::XmlNode::GetNamespaceOfPrefix. تبحث عن أقرب إعلان xmlns للبادئ المعطى الموجود ضمن نطاق العقدة الحالية وتعيد معرف URI للمساحة الاسمية في الإعلان في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.xml/xmlnode/getnamespaceofprefix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnode/getnamespaceofprefix/
 ## XmlNode::GetNamespaceOfPrefix method
 
 
-يبحث عن أقرب تعريف **xmlns** للبادئة المعطاة الموجود ضمن نطاق العقدة الحالية ويعيد عنوان URI للمساحة الاسمية في التعريف.
+يبحث عن أقرب تعريف **xmlns** للبادئة المعطاة الموجود في نطاق العقدة الحالية ويعيد URI مساحة الاسم في التعريف.
 
 ```cpp
 virtual String System::Xml::XmlNode::GetNamespaceOfPrefix(String prefix)
@@ -19,11 +19,11 @@ virtual String System::Xml::XmlNode::GetNamespaceOfPrefix(String prefix)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البادئة | String | البادئة التي تريد إيجاد URI مساحة الاسم لها. |
+| البادئة | سلسلة | البادئ الذي تريد العثور على معرف URI للمساحة الاسمية الخاصة به. |
 
 ### ReturnValue
 
-URI مساحة الاسم للبادئة المحددة.
+معرف URI للمساحة الاسمية للبادئ المحدد.
 
 ## انظر أيضًا
 

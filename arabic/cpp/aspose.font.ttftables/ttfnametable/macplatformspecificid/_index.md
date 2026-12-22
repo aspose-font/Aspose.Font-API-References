@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId enum"
+title: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId تعداد"
 linktitle: "MacPlatformSpecificId"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId enum. يمثل تعداد PlatformSpecificId لمنصة Macintosh في C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId تعداد. يمثل تعداد PlatformSpecificId الخاص بمنصة Macintosh في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.ttftables/ttfnametable/macplatformspecificid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfnametable/macplatformspecificid/
 ## MacPlatformSpecificId enum
 
 
-تمثل تعداد PlatformSpecificId لمنصة ماك.
+يمثل تعداد PlatformSpecificId لمنصة Macintosh.
 
 ```cpp
 enum class MacPlatformSpecificId
@@ -20,39 +20,39 @@ enum class MacPlatformSpecificId
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Roman | 0 | قيمة خاصة بمنصة Roman. |
-| Japanese | 1 | قيمة خاصة بمنصة Japanese. |
-| Traditional_Chinese | 2 | قيمة خاصة بمنصة Traditional Chinese. |
-| Korean | 3 | قيمة خاصة بمنصة Korean. |
-| Arabic | 4 | قيمة خاصة بمنصة Arabic. |
-| العبرية | 5 | قيمة خاصة بالمنصة العبرية. |
-| اليونانية | 6 | قيمة خاصة بالمنصة اليونانية. |
-| الروسية | 7 | قيمة خاصة بالمنصة الروسية. |
-| RSymbol | 8 | قيمة خاصة بالمنصة RSymbol. |
-| Devanagari | 9 | قيمة خاصة بالمنصة ديفاناغاري. |
-| Gurmukhi | 10 | قيمة خاصة بالمنصة غورموخي. |
-| الغوجاراتية | 11 | قيمة خاصة بالمنصة جوجاراتية. |
-| Oriya | 12 | قيمة خاصة بالمنصة أوريا. |
-| Bengali | 13 | قيمة خاصة بالمنصة البنغالية. |
-| التاميلية | 14 | قيمة خاصة بالمنصة التاميلية. |
-| التيلوغو | 15 | قيمة خاصة بالمنصة التيلوغوية. |
-| Kannada | 16 | قيمة خاصة بالمنصة الكانادية. |
-| المالايالامية | 17 | قيمة خاصة بمنصة المالايالام. |
-| السنهالية | 18 | قيمة خاصة بمنصة السنهالية. |
-| البورمية | 19 | قيمة خاصة بمنصة البورمية. |
-| Khmer | 20 | قيمة خاصة بمنصة الخمرية. |
+| Roman | 0 | قيمة منصة Roman الخاصة. |
+| Japanese | 1 | قيمة منصة Japanese الخاصة. |
+| Traditional_Chinese | 2 | قيمة خاصة بمنصة الصينية التقليدية. |
+| Korean | 3 | قيمة خاصة بمنصة الكورية. |
+| Arabic | 4 | قيمة خاصة بمنصة العربية. |
+| العبرية | 5 | قيمة خاصة بمنصة العبرية. |
+| اليونانية | 6 | قيمة خاصة بمنصة اليونانية. |
+| الروسية | 7 | قيمة خاصة بمنصة الروسية. |
+| RSymbol | 8 | قيمة خاصة بمنصة RSymbol. |
+| Devanagari | 9 | قيمة خاصة بمنصة Devanagari. |
+| Gurmukhi | 10 | قيمة خاصة بمنصة Gurmukhi. |
+| الغوجاراتية. | 11 | قيمة خاصة بمنصة Gujarati. |
+| Oriya | 12 | قيمة خاصة بمنصة Oriya. |
+| Bengali | 13 | قيمة خاصة بمنصة Bengali. |
+| التاميل | 14 | قيمة خاصة بمنصة Tamil. |
+| التيلوغو | 15 | قيمة خاصة بمنصة Telugu. |
+| Kannada | 16 | قيمة خاصة بمنصة Kannada. |
+| Malayalam | 17 | قيمة خاصة بمنصة Malayalam. |
+| Sinhalese | 18 | قيمة خاصة بمنصة Sinhalese. |
+| Burmese | 19 | قيمة خاصة بمنصة Burmese. |
+| Khmer | 20 | قيمة خاصة بمنصة الخميرية. |
 | التايلاندية | 21 | قيمة خاصة بمنصة التايلاندية. |
-| اللاوسية | 22 | قيمة خاصة بمنصة اللاوسية. |
+| لاوسي | 22 | قيمة خاصة بمنصة لاوسية. |
 | الجورجية | 23 | قيمة خاصة بمنصة الجورجية. |
-| الأرمنية | 24 | قيمة خاصة بمنصة الأرمينية. |
+| الأرمنية | 24 | قيمة خاصة بمنصة الأرمنية. |
 | Simplified_Chinese | 25 | قيمة خاصة بمنصة الصينية المبسطة. |
 | التبتية | 26 | قيمة خاصة بمنصة التبتية. |
-| المنغولية | 27 | قيمة خاصة بالمنصة المنغولية. |
-| Geez | 28 | قيمة خاصة بالمنصة جيز. |
-| Slavic | 29 | قيمة خاصة بالمنصة السلافية. |
-| الفيتنامية | 30 | قيمة خاصة بالمنصة الفيتنامية. |
-| Sindhi | 31 | قيمة خاصة بالمنصة السندية. |
-| غير مفسَّر | 32 | قيمة خاصة بالمنصة غير مفسَّرة. |
+| منغولي | 27 | قيمة خاصة بمنصة المنغولية. |
+| جعيز | 28 | قيمة خاصة بمنصة الجعيزية. |
+| سلافي | 29 | قيمة خاصة بمنصة السلافية. |
+| الفيتنامية | 30 | قيمة خاصة بمنصة الفيتنامية. |
+| سندية | 31 | قيمة خاصة بمنصة السندية. |
+| غير مفسَّر | 32 | قيمة خاصة بمنصة غير مفسَّرة. |
 
 ## انظر أيضًا
 

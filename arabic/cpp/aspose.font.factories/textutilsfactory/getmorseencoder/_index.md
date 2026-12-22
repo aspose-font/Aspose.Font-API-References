@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder method"
+title: "طريقة Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder"
 linktitle: "GetMorseEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder method. يحصل على مثيل IMorseEncoder في C++."
+description: "طريقة Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder. يحصل على مثيل IMorseEncoder في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/
 ## TextUtilsFactory::GetMorseEncoder method
 
 
-يحصل على نسخة من [IMorseEncoder](../).
+يحصل على مثيل [IMorseEncoder](../).
 
 ```cpp
 System::SharedPtr<TextUtils::IMorseEncoder> Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder()

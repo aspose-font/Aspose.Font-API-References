@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::IXmlNamespaceResolver::GetNamespacesInScope"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::IXmlNamespaceResolver::GetNamespacesInScope. تُعيد مجموعة من تعيينات البادئة-مساحة الاسم المعرفة حاليًا ضمن النطاق في C++."
+description: "طريقة System::Xml::IXmlNamespaceResolver::GetNamespacesInScope. تُرجع مجموعة من تعيينات البادئة-مساحة الاسم المعرفة والمتاحة حاليًا في النطاق في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
 ## IXmlNamespaceResolver::GetNamespacesInScope method
 
 
-يرجع مجموعة من تعيينات بادئة-مساحة الاسم المعرفة التي هي حالياً في النطاق.
+يرجع مجموعة من تعيينات البادئة-المساحة الاسمية المعرفة والتي هي حاليًا ضمن النطاق.
 
 ```cpp
 virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::IXmlNamespaceResolver::GetNamespacesInScope(XmlNamespaceScope scope)=0
@@ -19,11 +19,11 @@ virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | قيمة [XmlNamespaceScope](../../xmlnamespacescope/) التي تحدد نوع عقد الفضاء الاسمي التي يجب إرجاعها. |
+| scope | XmlNamespaceScope | قيمة [XmlNamespaceScope](../../xmlnamespacescope/) التي تحدد نوع عقد مساحات الاسم التي يجب إرجاعها. |
 
 ### ReturnValue
 
-مجموعة IDictionary التي تحتوي على مساحات الاسم الحالية ضمن النطاق.
+مجموعة IDictionary التي تحتوي على مساحات الاسم الحالية المتوفرة في النطاق.
 
 ## انظر أيضًا
 

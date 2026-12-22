@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_PaleGoldenrod"
+title: "System::Drawing::Pens::get_PaleGoldenrod طريقة"
 linktitle: "get_PaleGoldenrod"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_PaleGoldenrod. تُرجع كائن Pen بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFEEE8AA في C++."
+description: "System::Drawing::Pens::get_PaleGoldenrod طريقة. يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FFEEE8AA في C++."
 type: docs
 weight: 10300
 url: /ar/cpp/system.drawing/pens/get_palegoldenrod/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_palegoldenrod/
 ## Pens::get_PaleGoldenrod method
 
 
-تُرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB في الصيغة السداسية عشرية قيمته #FFEEE8AA.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الترميز السداسي عشري له القيمة #FFEEE8AA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_PaleGoldenrod()

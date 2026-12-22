@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlinePosition"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlinePosition method"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlinePosition. يحصل/يضبط UnderlinePosition في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlinePosition method. يحصل/يضبط UnderlinePosition في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_underlineposition/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex"
+title: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex طريقة"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex. تُرجع خريطة ترميز الاسم إلى رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط في C++."
+description: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex طريقة. تُرجع خريطة ترميز الاسم إلى رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
 ## CffEncoding::GetNameToCharCodeIndex method
 
 
-تُرجع خريطة ترميز الاسم إلى رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في ترميز [Font](../../../aspose.font/font/) "الجدول".
+تُرجع خريطة ترميز الاسم إلى رمز الحرف. ملاحظة: رمز الحرف ليس يونيكود. رمز الحرف هو فهرس حرف في ترميز [Font](../../../aspose.font/font/) "جدول".
 
 ```cpp
 System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex() override
@@ -19,7 +19,7 @@ System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToCharCo
 
 ### ReturnValue
 
-خريطة الترميز من الاسم إلى رمز الحرف.
+خريطة ترميز الاسم إلى رمز الحرف.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::GregorianCalendar::IsLeapYear"
+title: "System::Globalization::GregorianCalendar::IsLeapYear طريقة"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::GregorianCalendar::IsLeapYear. يتحقق مما إذا كانت السنة كبيسة في C++."
+description: "System::Globalization::GregorianCalendar::IsLeapYear طريقة. يتحقق مما إذا كانت السنة كبيسة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.globalization/gregoriancalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 
@@ -47,7 +47,7 @@ bool System::Globalization::GregorianCalendar::IsLeapYear(int year, int era) con
 
 ### ReturnValue
 
-صحيح إذا كانت السنة المحددة كبيسة، خطأ وإلا.
+True إذا كان العام المحدد سنة كبيسة، false غير ذلك.
 
 ## انظر أيضًا
 

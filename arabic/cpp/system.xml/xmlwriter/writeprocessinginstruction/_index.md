@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteProcessingInstruction طريقة"
+title: "طريقة System::Xml::XmlWriter::WriteProcessingInstruction"
 linktitle: "WriteProcessingInstruction"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriter::WriteProcessingInstruction طريقة. عند تجاوزها في فئة مشتقة، تقوم بكتابة تعليمات معالجة مع مسافة بين الاسم والنص كما يلي: <?name text?> في C++."
+description: "طريقة System::Xml::XmlWriter::WriteProcessingInstruction. عند تجاوزها في فئة مشتقة، تكتب تعليمًا معالجة مع مسافة بين الاسم والنص كما يلي: <?name text?> في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml/xmlwriter/writeprocessinginstruction/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteProcessingInstruction(String name, Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم تعليمات المعالجة. |
-| نص | String | النص الذي سيتم تضمينه في تعليمات المعالجة. |
+| name | سلسلة | اسم تعليمات المعالجة. |
+| نص | سلسلة | النص المراد تضمينه في تعليم المعالجة. |
 ## ملاحظات
 
 

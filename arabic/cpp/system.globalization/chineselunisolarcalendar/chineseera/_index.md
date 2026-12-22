@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::ChineseEra field"
+title: "System::Globalization::ChineseLunisolarCalendar::ChineseEra حقل"
 linktitle: "ChineseEra"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::ChineseLunisolarCalendar::ChineseEra field. العصر الصيني الحالي في C++."
+description: "System::Globalization::ChineseLunisolarCalendar::ChineseEra حقل. العصر الصيني الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.globalization/chineselunisolarcalendar/chineseera/

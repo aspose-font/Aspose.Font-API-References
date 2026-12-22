@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Image::get_HorizontalResolution"
+title: "System::Drawing::Image::get_HorizontalResolution طريقة"
 linktitle: "get_HorizontalResolution"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::get_HorizontalResolution. تُرجع الدقة الأفقية للصورة التي يمثلها الكائن الحالي بوحدة بكسل لكل بوصة في C++."
+description: "System::Drawing::Image::get_HorizontalResolution طريقة. تُرجع الدقة الأفقية للصورة التي يمثلها الكائن الحالي بوحدات البكسل لكل بوصة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/image/get_horizontalresolution/

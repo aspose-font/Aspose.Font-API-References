@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id منشئ"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id مُنشئ"
 linktitle: "GlyphUInt32Id"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id منشئ. يقوم بإنشاء كائن GlyphUInt32Id جديد في C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id مُنشئ. يهيئ كائن GlyphUInt32Id جديد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.glyphs/glyphuint32id/glyphuint32id/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyphuint32id/glyphuint32id/
 ## GlyphUInt32Id::GlyphUInt32Id constructor
 
 
-يُنشئ كائن جديد [GlyphUInt32Id](../).
+يهيئ كائن [GlyphUInt32Id](../) جديد.
 
 ```cpp
 Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id(uint32_t value)

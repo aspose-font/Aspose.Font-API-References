@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Interlocked::Increment طريقة"
-linktitle: "Increment"
+linktitle: "زيادة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Interlocked::Increment طريقة. يزيد القيمة بصورة ذرية في C++."
+description: "طريقة System::Threading::Interlocked::Increment. تزيد القيمة بصورة ذرية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading/interlocked/increment/
@@ -19,11 +19,11 @@ static int32_t System::Threading::Interlocked::Increment(int32_t &location)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| location | int32_t\& | مرجع المتغير للزيادة. |
+| الموقع | int32_t\& | مرجع المتغير للزيادة. |
 
 ### ReturnValue
 
-قيمة المتغير مباشرةً بعد أن تم زيادةه.
+قيمة المتغير مباشرةً بعد أن تم زيادتها.
 
 ## انظر أيضًا
 
@@ -42,11 +42,11 @@ static int64_t System::Threading::Interlocked::Increment(int64_t &location)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| location | int64_t\& | مرجع المتغير للزيادة. |
+| الموقع | int64_t\& | مرجع المتغير للزيادة. |
 
 ### ReturnValue
 
-قيمة المتغير مباشرةً بعد أن تم زيادةه.
+قيمة المتغير مباشرةً بعد أن تم زيادتها.
 
 ## انظر أيضًا
 

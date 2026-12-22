@@ -2,7 +2,7 @@
 title: "طريقة System::Globalization::CultureInfo::get_TextInfo"
 linktitle: "get_TextInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_TextInfo. تحصل على معلمات النص المستخدمة من قبل الثقافة في C++."
+description: "طريقة System::Globalization::CultureInfo::get_TextInfo. يحصل على معلمات النص المستخدمة من قبل الثقافة في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/cultureinfo/get_textinfo/

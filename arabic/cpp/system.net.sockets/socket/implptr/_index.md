@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::ImplPtr typedef"
+title: "System::Net::Sockets::Socket::ImplPtr تعريف نوع"
 linktitle: "ImplPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::ImplPtr typedef. تنفيذ المقبس في C++."
+description: "System::Net::Sockets::Socket::ImplPtr تعريف نوع. تنفيذ المقبس في C++."
 type: docs
 weight: 6400
 url: /ar/cpp/system.net.sockets/socket/implptr/

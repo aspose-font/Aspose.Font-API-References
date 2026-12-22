@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::get_MaxSupportedDateTime طريقة"
+title: "طريقة System::Globalization::HijriCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HijriCalendar::get_MaxSupportedDateTime طريقة. أقصى نقطة زمنية يدعمها التقويم في C++."
+description: "طريقة System::Globalization::HijriCalendar::get_MaxSupportedDateTime. أقصى نقطة زمنية يدعمها التقويم في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.globalization/hijricalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/hijricalendar/get_maxsupporteddatetime/
 ## HijriCalendar::get_MaxSupportedDateTime method
 
 
-النقطة الزمنية القصوى التي يدعمها التقويم.
+أقصى نقطة زمنية يدعمها التقويم.
 
 ```cpp
 DateTime System::Globalization::HijriCalendar::get_MaxSupportedDateTime() const override

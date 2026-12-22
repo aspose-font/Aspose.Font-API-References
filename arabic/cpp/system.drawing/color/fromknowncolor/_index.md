@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Color::FromKnownColor"
+title: "System::Drawing::Color::FromKnownColor طريقة"
 linktitle: "FromKnownColor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Color::FromKnownColor. تُنشئ نسخة من فئة Color التي تمثل اللون المعروف المحدد في C++."
+description: "System::Drawing::Color::FromKnownColor طريقة. تُنشئ مثيلًا لفئة Color تمثل اللون المعروف المحدد في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.drawing/color/fromknowncolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/color/fromknowncolor/
 ## Color::FromKnownColor method
 
 
-تنشئ نسخة من فئة [Color](../) التي تمثل اللون المعروف المحدد.
+تنشئ مثيلًا لفئة [Color](../) تمثل اللون المعروف المحدد.
 
 ```cpp
 static Color System::Drawing::Color::FromKnownColor(KnownColor kc)
@@ -23,11 +23,10 @@ static Color System::Drawing::Color::FromKnownColor(KnownColor kc)
 
 ### ReturnValue
 
-نسخة من فئة [Color](../) التي تمثل اللون **kc**
+مثيل لفئة [Color](../) يمثل اللون **kc**
 
 ## انظر أيضًا
 
-* Class [Color](../)
 * Enum [KnownColor](../../knowncolor/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

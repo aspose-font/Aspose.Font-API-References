@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::Xml::Schema::XmlSchemaAnnotation::Ptr"
+title: "System::Xml::Schema::XmlSchemaAnnotation::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::Xml::Schema::XmlSchemaAnnotation::Ptr. اسم مستعار لمؤشر مشترك إلى مثال من هذه الفئة في C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::Ptr typedef. اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemaannotation/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlschemaannotation/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAnnotation::Ptr =  SharedPtr<XmlSchemaAnnotation>
+using System::Xml::Schema::XmlSchemaAnnotation::Ptr = SharedPtr<XmlSchemaAnnotation>
 ```
 
 ## انظر أيضًا

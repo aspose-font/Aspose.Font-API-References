@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_ChildNodes طريقة"
+title: "طريقة System::Xml::XmlNode::get_ChildNodes"
 linktitle: "get_ChildNodes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::get_ChildNodes طريقة. تُرجع جميع العقد الفرعية للعقدة في C++."
+description: "طريقة System::Xml::XmlNode::get_ChildNodes. تُرجع جميع العقد الفرعية للعقدة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlnode/get_childnodes/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlNode::get_ChildNodes()
 
 ### ReturnValue
 
-كائن يحتوي على جميع العقد الفرعية للعقدة. إذا لم تكن هناك عقد فرعية، تُرجع هذه الطريقة قائمة فارغة من نوع [XmlNodeList](../../xmlnodelist/).
+كائن يحتوي على جميع العقد الفرعية للعقدة. إذا لم توجد عقد فرعية، تُرجع هذه الطريقة قائمة فارغة من نوع [XmlNodeList](../../xmlnodelist/).
 
 ## انظر أيضًا
 

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Xml::XmlTextReader::Read"
-linktitle: "Read"
+linktitle: "قراءة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlTextReader::Read. تقرأ العقدة التالية من الدفق في C++."
 type: docs

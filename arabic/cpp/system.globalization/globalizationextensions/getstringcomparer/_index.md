@@ -19,7 +19,7 @@ static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| compare_info | const CompareInfoPtr\& | كائن [CompareInfo](../../compareinfo/). |
+| compare_info | const CompareInfoPtr\& | [CompareInfo](../../compareinfo/) كائن. |
 | options | CompareOptions | خيارات مقارنة [String](../../../system/string/). |
 
 ### ReturnValue

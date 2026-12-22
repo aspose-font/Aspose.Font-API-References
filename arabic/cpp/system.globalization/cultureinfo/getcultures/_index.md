@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::GetCultures طريقة"
+title: "طريقة System::Globalization::CultureInfo::GetCultures"
 linktitle: "GetCultures"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CultureInfo::GetCultures طريقة. يحصل على الثقافات التي تنتمي إلى الأنواع المحددة في C++."
+description: "طريقة System::Globalization::CultureInfo::GetCultures. يحصل على الثقافات التي تنتمي إلى الأنواع المحددة في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.globalization/cultureinfo/getcultures/
@@ -19,7 +19,7 @@ static ArrayPtr<CultureInfoPtr> System::Globalization::CultureInfo::GetCultures(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أنواع | CultureTypes | يحد ما يتم جلبه من الثقافات. |
+| أنواع | CultureTypes | يحد ما يتم جلبه من ثقافات. |
 
 ### ReturnValue
 

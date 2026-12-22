@@ -1,16 +1,16 @@
 ---
-title: "System::Net::WebHeaderCollection class"
+title: "فئة System::Net::WebHeaderCollection"
 linktitle: "WebHeaderCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection class. تمثّل مجموعة رؤوس البروتوكول. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Net::WebHeaderCollection. تمثل مجموعة رؤوس البروتوكول. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 3600
+weight: 3700
 url: /ar/cpp/system.net/webheadercollection/
 ---
 ## WebHeaderCollection class
 
 
-يمثّل مجموعة رؤوس البروتوكول. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تمثل مجموعة رؤوس البروتوكول. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) . لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class WebHeaderCollection : public System::Object
@@ -26,7 +26,7 @@ class WebHeaderCollection : public System::Object
 | [AllKeys](./allkeys/)() | يعيد مجموعة من أسماء الرؤوس المخزنة في المجموعة. |
 | [get_Count](./get_count/)() const | يعيد عدد العناصر في المجموعة. |
 | [get_Keys](./get_keys/)() | يعيد مجموعة من أسماء الرؤوس المخزنة في المجموعة. |
-| [GetKey](./getkey/)(int) | يعيد المفتاح في الفهرس المحدد. |
+| [GetKey](./getkey/)(int) | يعيد مفتاحًا عند الفهرس المحدد. |
 | [GetValues](./getvalues/)(String) | يعيد مجموعة قيم الرؤوس. |
 | [idx_get](./idx_get/)(HttpRequestHeader) | يحصل على قيمة الرأس باستخدام رأس الطلب المحدد. |
 | [idx_get](./idx_get/)(HttpResponseHeader) | يحصل على قيمة الرأس باستخدام رأس الاستجابة المحدد. |
@@ -35,11 +35,11 @@ class WebHeaderCollection : public System::Object
 | [idx_set](./idx_set/)(HttpResponseHeader, String) | يضبط قيمة الرأس باستخدام رأس الاستجابة المحدد. |
 | [idx_set](./idx_set/)(String, String) | يضبط قيمة الرأس باستخدام اسم الرأس المحدد. |
 | static [IsRestricted](./isrestricted/)(const String\&) | يفحص ما إذا كان يمكن ضبط رأس HTTP المحدد للطلب. |
-| [Remove](./remove/)(String) | يزيل الرأس باستخدام اسم الرأس المحدد. |
+| [Remove](./remove/)(String) | يزيل الرأس وفقًا لاسم الرأس المحدد. |
 | [Remove](./remove/)(HttpResponseHeader) | يزيل رأس الاستجابة المحدد. |
 | [Remove](./remove/)(HttpRequestHeader) | يزيل رأس الطلب المحدد. |
 | [Set](./set/)(String, String) | يضبط قيمة الرأس المحدد. |
-| [ToString](./tostring/)() const override | تماثل طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
+| [ToString](./tostring/)() const override | نظير طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
 | [WebHeaderCollection](./webheadercollection/)() | ينشئ نسخة جديدة. |
 ## انظر أيضًا
 

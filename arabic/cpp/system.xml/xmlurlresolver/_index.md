@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Xml::XmlUrlResolver"
+title: "الفئة System::Xml::XmlUrlResolver"
 linktitle: "XmlUrlResolver"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Xml::XmlUrlResolver. تحل الموارد الخارجية للـ XML التي يُشار إليها بمعرف موحد للموارد (URI) في C++."
+description: "الفئة System::Xml::XmlUrlResolver. تحل الموارد الخارجية لـ XML المسماة بواسطة معرف الموارد الموحد (URI) في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.xml/xmlurlresolver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlurlresolver/
 ## XmlUrlResolver class
 
 
-يحلّ الموارد الخارجية لـ XML التي تم تسميتها بواسطة معرف الموارد الموحد (URI).
+يقوم بحل موارد XML الخارجية المسماة بمعرف الموارد الموحد (URI).
 
 ```cpp
 class XmlUrlResolver : public System::Xml::XmlResolver
@@ -20,22 +20,22 @@ class XmlUrlResolver : public System::Xml::XmlResolver
 
 | طريقة | الوصف |
 | --- | --- |
-| [GetEntity](./getentity/)(SharedPtr\<Uri\>, String, const TypeInfo\&) override | يربط معرف URI بكائن يحتوي على المورد الفعلي. |
-| [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) override | يحل المعرف المطلق URI من المعرف الأساسي والنسبي. |
+| [GetEntity](./getentity/)(SharedPtr\<Uri\>, String, const TypeInfo\&) override | يربط معرف الموارد (URI) بكائن يحتوي على المورد الفعلي. |
+| [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) override | يحل المعرف المطلق (URI) من المعرف الأساسي والنسبي. |
 | [set_CachePolicy](./set_cachepolicy/)(const SharedPtr\<Net::Cache::RequestCachePolicy\>\&) | يضبط سياسة التخزين المؤقت لكائن WebRequest الأساسي. |
 | [set_Credentials](./set_credentials/)(SharedPtr\<Net::ICredentials\>) override | يضبط بيانات الاعتماد المستخدمة لمصادقة طلبات الويب. |
 | [set_Proxy](./set_proxy/)(const SharedPtr\<Net::IWebProxy\>\&) | يضبط وكيل الشبكة لكائن WebRequest الأساسي. |
-| [XmlUrlResolver](./xmlurlresolver/)() | ينشئ مثيلاً جديدًا من الفئة [XmlUrlResolver](./). |
+| [XmlUrlResolver](./xmlurlresolver/)() | يُهيئ نسخة جديدة من الفئة [XmlUrlResolver](./). |
 ## Typedefs
 
 | تعريف نوع | الوصف |
 | --- | --- |
-| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة. |
+| [Ptr](./ptr/) | اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة. |
 ## ملاحظات
 
 
 
-يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخ من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. قم دائمًا بلف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثيلات من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ## انظر أيضًا
 

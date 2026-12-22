@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ICryptoTransform::get_InputBlockSize"
+title: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize طريقة"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ICryptoTransform::get_InputBlockSize. حجم كتلة الإدخال في C++."
+description: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize طريقة. حجم كتلة الإدخال في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/icryptotransform/get_inputblocksize/

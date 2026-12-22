@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::XmlNodeReader::MoveToNextAttribute"
+title: "System::Xml::XmlNodeReader::MoveToNextAttribute طريقة"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlNodeReader::MoveToNextAttribute. ينتقل إلى السمة التالية في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodereader/movetonextattribute/
 ## XmlNodeReader::MoveToNextAttribute method
 
 
-ينتقل إلى السمة التالية.
+يتنقل إلى السمة التالية.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToNextAttribute() override

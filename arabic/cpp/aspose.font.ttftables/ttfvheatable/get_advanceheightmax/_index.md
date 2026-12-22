@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax"
+title: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax طريقة"
 linktitle: "get_AdvanceHeightMax"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax. يحصل على AdvanceHeightMax. الحد الأقصى لقياس ارتفاع التقدم بوحدات FUnits الموجود في الخط في C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax طريقة. يحصل على AdvanceHeightMax. الحد الأقصى لقياس ارتفاع التقدم بوحدات FUnits الموجود في الخط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_advanceheightmax/

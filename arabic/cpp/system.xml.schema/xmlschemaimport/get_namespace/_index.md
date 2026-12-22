@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaImport::get_Namespace method"
+title: "System::Xml::Schema::XmlSchemaImport::get_Namespace طريقة"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaImport::get_Namespace method. يعيد مساحة الاسم المستهدفة للمخطط المستورد كمرجع معرف مورد موحد (URI) في C++."
+description: "System::Xml::Schema::XmlSchemaImport::get_Namespace طريقة. يُرجِع مساحة الاسم الهدف للمخطط المستورد كمرجع معرف مورد موحد (URI) في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemaimport/get_namespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaimport/get_namespace/
 ## XmlSchemaImport::get_Namespace method
 
 
-يرجع مساحة الاسم الهدف للمخطط المستورد كمرجع معرف مورد موحد (URI).
+يعيد مساحة الاسم الهدف للمخطط المستورد كمرجع معرف مورد موحد (URI).
 
 ```cpp
 String System::Xml::Schema::XmlSchemaImport::get_Namespace()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaImport::get_Namespace()
 
 ### ReturnValue
 
-مساحة الاسم المستهدفة للمخطط المستورد كمرجع URI. اختياري.
+مساحة الاسم الهدف للمخطط المستورد كمرجع URI. اختياري.
 
 ## انظر أيضًا
 

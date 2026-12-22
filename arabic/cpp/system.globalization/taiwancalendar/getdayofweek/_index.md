@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetDayOfWeek طريقة"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::TaiwanCalendar::GetDayOfWeek طريقة. يسترجع يوم الأسبوع للنقطة الزمنية المحددة في C++."
+description: "System::Globalization::TaiwanCalendar::GetDayOfWeek طريقة. يحصل على يوم الأسبوع للنقطة الزمنية المحددة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/taiwancalendar/getdayofweek/
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::TaiwanCalendar::GetDayOfWeek(DateTime time) con
 
 ### ReturnValue
 
-يوم الأسبوع في النقطة الزمنية الممررة.
+اليوم من الأسبوع في النقطة الزمنية الممررة.
 
 ## انظر أيضًا
 

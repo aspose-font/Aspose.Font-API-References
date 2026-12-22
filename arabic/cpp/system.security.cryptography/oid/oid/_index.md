@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Security::Cryptography::Oid::Oid"
+title: "System::Security::Cryptography::Oid::Oid منشئ"
 linktitle: "Oid"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Security::Cryptography::Oid::Oid. معلومات RTTI في C++."
+description: "System::Security::Cryptography::Oid::Oid منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography/oid/oid/
@@ -19,7 +19,7 @@ System::Security::Cryptography::Oid::Oid()
 ## ملاحظات
 
 
-منشئ افتراضي.
+المنشئ الافتراضي.
 ## انظر أيضًا
 
 * Class [Oid](../)
@@ -43,13 +43,12 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../)
-* Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Oid::Oid(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::Oid::Oid(const String &oid)
@@ -58,7 +57,7 @@ System::Security::Cryptography::Oid::Oid(const String &oid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| oid | const String\& | قيمة [String](../../../system/string/) لمعرف العنصر. |
+| oid | const String\& | [String](../../../system/string/) قيمة معرف الكائن. |
 
 ## انظر أيضًا
 
@@ -69,7 +68,7 @@ System::Security::Cryptography::Oid::Oid(const String &oid)
 ## Oid::Oid(const String\&, const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Security::Cryptography::Oid::Oid(const String &value, const String &friendly_name)
@@ -78,8 +77,8 @@ System::Security::Cryptography::Oid::Oid(const String &value, const String &frie
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const String\& | قيمة [String](../../../system/string/) لمعرف العنصر. |
-| friendly_name | const String\& | اسم العنصر الودي. |
+| value | const String\& | [String](../../../system/string/) قيمة معرف الكائن. |
+| friendly_name | const String\& | اسم كائن صديق للمستخدم. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "منشئ System::Net::Http::HttpClient::HttpClient"
 linktitle: "HttpClient"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::HttpClient::HttpClient. ينشئ مثيلاً جديداً في C++."
+description: "منشئ System::Net::Http::HttpClient::HttpClient. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httpclient/httpclient/
@@ -55,7 +55,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | معالج | System::SharedPtr\<HttpMessageHandler\> | معالج HTTP المستخدم لإرسال الطلبات. |
-| disposeHandler | bool | القيمة التي تشير إلى ما إذا كان يجب إفراغ المعالج عندما يتم إفراغ هذا المثيل. |
+| disposeHandler | bool | القيمة التي تشير إلى ما إذا كان يجب تحرير المعالج عندما يتم تحرير هذا المثيل. |
 
 ## انظر أيضًا
 

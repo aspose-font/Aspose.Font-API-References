@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern طريقة"
 linktitle: "get_RFC1123Pattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern. يحصل على نمط RFC1123 في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern طريقة. يحصل على نمط RFC1123 في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_rfc1123pattern/

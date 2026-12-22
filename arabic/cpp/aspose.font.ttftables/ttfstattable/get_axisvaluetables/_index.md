@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueTables طريقة"
+title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueTables method"
 linktitle: "get_AxisValueTables"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueTables طريقة. تُرجع مصفوفة من جداول قيم المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط محددة على محور معين من تباين التصميم، أو مجموعة من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء العائلات الفرعية في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueTables method. تُرجع مصفوفة من جداول قيمة المحور. Spec: جداول قيمة المحور توفر تفاصيل حول قيمة سمة نمط معينة على محور معين من تباين التصميم، أو مزيج من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluetables/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluetables/
 ## TtfStatTable::get_AxisValueTables method
 
 
-يعيد مصفوفة من جداول قيم المحور. ملاحظة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط معينة على محور محدد من تباين التصميم، أو مجموعة من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع.
+يعيد مصفوفة من Axis Value Tables. Spec: Axis Value Tables توفر تفاصيل حول قيمة سمة نمطية محددة على محور معين من تباين التصميم، أو مزيج من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValueTableBase>> Aspose::Font::TtfTables::TtfStatTable::get_AxisValueTables()

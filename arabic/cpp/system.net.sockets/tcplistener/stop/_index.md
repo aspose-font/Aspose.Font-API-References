@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Sockets::TcpListener::Stop"
+title: "System::Net::Sockets::TcpListener::Stop طريقة"
 linktitle: "إيقاف"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::TcpListener::Stop. توقف عن الاستماع للاتصالات الواردة في C++."
+description: "System::Net::Sockets::TcpListener::Stop طريقة. يوقف الاستماع للاتصالات الواردة في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.sockets/tcplistener/stop/

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.printing/papersize/get_height/
 ## PaperSize::get_Height method
 
 
-يحصل على ارتفاع الورقة، بالمئات من البوصة.
+يحصل على ارتفاع الورقة، بوحدات مئوية من البوصة.
 
 ```cpp
 int32_t System::Drawing::Printing::PaperSize::get_Height() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::WebHeaderCollection مُنشئ"
+title: "System::Net::WebHeaderCollection::WebHeaderCollection constructor"
 linktitle: "WebHeaderCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebHeaderCollection::WebHeaderCollection مُنشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::WebHeaderCollection::WebHeaderCollection constructor. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webheadercollection/webheadercollection/

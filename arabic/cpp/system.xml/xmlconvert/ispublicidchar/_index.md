@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::IsPublicIdChar"
 linktitle: "IsPublicIdChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::IsPublicIdChar. تُعيد نسخة الحرف المُمرَّر إذا كان الحرف في الوسيط هو حرف معرف عام صالح، وإلا تُعيد nullptr في C++."
+description: "طريقة System::Xml::XmlConvert::IsPublicIdChar. تُعيد نسخة الحرف الممرّر إذا كان الحرف في الوسيط هو حرف معرف عام صالح، وإلا تُعيد **nullptr** في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlconvert/ispublicidchar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/ispublicidchar/
 ## XmlConvert::IsPublicIdChar method
 
 
-يرجع نسخة الحرف المُمرَّ إذا كان الحرف في الوسيط هو حرف معرف عام صالح، وإلا **nullptr**.
+يرجع كائن الحرف المُمرَّر إذا كان الحرف في الوسيط هو حرف معرف عام صالح، وإلا **nullptr**.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsPublicIdChar(char16_t ch)
@@ -23,7 +23,7 @@ static bool System::Xml::XmlConvert::IsPublicIdChar(char16_t ch)
 
 ### ReturnValue
 
-الحرف المُمرَّر إذا كان الحرف هو حرف معرف عام صالح، وإلا **nullptr**.
+الحرف الممرّر إذا كان الحرف هو حرف معرف عام صالح، وإلا **nullptr**.
 
 ## انظر أيضًا
 

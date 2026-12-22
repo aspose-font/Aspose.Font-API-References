@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Xml::XmlReader::ReadOuterXml"
+title: "System::Xml::XmlReader::ReadOuterXml طريقة"
 linktitle: "ReadOuterXml"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlReader::ReadOuterXml. عند تجاوزها في فئة مشتقة، تقرأ المحتوى، بما في ذلك العلامات، التي تمثل هذه العقدة وجميع أبنائها في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readouterxml/
 ## XmlReader::ReadOuterXml method
 
 
-عند تجاوزها في فئة مشتقة، تقرأ المحتوى، بما في ذلك العلامات، الذي يمثل هذه العقدة وجميع أبنائها.
+عند تجاوزها في فئة مشتقة، تقرأ المحتوى، بما في ذلك العلامات، التي تمثل هذه العقدة وجميع أبنائها.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadOuterXml()
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::ReadOuterXml()
 
 ### ReturnValue
 
-إذا كان القارئ مُوضعًا على عقدة عنصر أو سمة، تُرجع هذه الطريقة كل محتوى XML، بما في ذلك العلامات، للعقدة الحالية وجميع أبنائها؛ وإلا، تُرجع سلسلة فارغة.
+إذا كان القارئ موضعًا على عنصر أو عقدة سمة، تُرجع هذه الطريقة كل محتوى XML، بما في ذلك العلامات، للعقدة الحالية وجميع أبنائها؛ وإلا، تُرجع سلسلة فارغة.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo class"
 linktitle: "RegionInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::RegionInfo class. يوفر معلومات عن المنطقة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Globalization::RegionInfo class. يوفر معلومات عن المنطقة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() . لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.globalization/regioninfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/regioninfo/
 ## RegionInfo class
 
 
-يوفر معلومات حول المنطقة. يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء مثيل لهذا النوع على المكدس أو باستخدام المشغل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل و/أو أخطاء التأكيد. دائمًا قم بلف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+يوفر معلومات عن المنطقة. يجب تخصيص كائنات هذه الفئة فقط باستخدام دالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائماً على تغليف هذه الفئة داخل مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class RegionInfo : public virtual System::Object
@@ -35,12 +35,12 @@ class RegionInfo : public virtual System::Object
 | virtual [get_ThreeLetterISORegionName](./get_threeletterisoregionname/)() const | يحصل على رمز المنطقة المكوّن من 3 أحرف وفق ISO. |
 | virtual [get_ThreeLetterWindowsRegionName](./get_threeletterwindowsregionname/)() const | يحصل على رمز المنطقة المكوّن من 3 أحرف وفق [Windows](../../system.windows/). |
 | virtual [get_TwoLetterISORegionName](./get_twoletterisoregionname/)() const | يحصل على رمز المنطقة المكوّن من حرفين وفق ISO. |
-| [GetHashCode](./gethashcode/)() const override | نظير طريقة C# [Object.GetHashCode()](../../system/object/gethashcode/). يتيح تجزئة الكائنات المخصصة. |
+| [GetHashCode](./gethashcode/)() const override | تمثيل مشابه لطريقة C# [Object.GetHashCode()](../../system/object/gethashcode/). يتيح تجزئة الكائنات المخصصة. |
 | [operator=](./operator=/)(const RegionInfo\&) |  |
 | [RegionInfo](./regioninfo/)(const String\&) | معلومات RTTI. |
-| [RegionInfo](./regioninfo/)(int) | المُنشئ. |
+| [RegionInfo](./regioninfo/)(int) | منشئ. |
 | [RegionInfo](./regioninfo/)(const RegionInfo\&) |  |
-| [ToString](./tostring/)() const override | تماثل طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
+| [ToString](./tostring/)() const override | نظير طريقة C# [Object.ToString()](../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

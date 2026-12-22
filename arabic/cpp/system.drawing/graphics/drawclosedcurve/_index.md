@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawClosedCurve method"
+title: "طريقة System::Drawing::Graphics::DrawClosedCurve"
 linktitle: "DrawClosedCurve"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Graphics::DrawClosedCurve method. يرسم منحنى مكعب مغلق باستخدام القلم المحدد في C++."
+description: "طريقة System::Drawing::Graphics::DrawClosedCurve. ترسم منحنى مغلق باستخدام القلم المحدد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing/graphics/drawclosedcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<Point\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 | fillmode | Drawing2D::FillMode | متجاهل |
 
 ## انظر أيضًا
@@ -46,9 +46,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المنحنى |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
-| توتر | float | القيمة التي تحدد توتر المنحنى |
+| قلم | const SharedPtr\<Pen\>\& | قلم للاستخدام عند رسم المنحنى السلس |
+| points | const ArrayPtr\<PointF\>\& | مصفوفة [Array](../../../system/array/) من النقاط التي تحدد المنحنى |
+| الشد | float | القيمة التي تحدد شد المنحنى |
 | fillmode | Drawing2D::FillMode | متجاهل |
 
 ## انظر أيضًا

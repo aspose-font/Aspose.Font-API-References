@@ -2,7 +2,7 @@
 title: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName method"
 linktitle: "get_HostName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName method. تُرجع اسم المضيف للكمبيوتر المحلي في C++."
+description: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName method. يعيد اسم المضيف للكمبيوتر المحلي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.networkinformation/ipglobalproperties/get_hostname/

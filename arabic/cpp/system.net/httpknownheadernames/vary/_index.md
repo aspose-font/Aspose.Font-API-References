@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Vary حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::Vary"
 linktitle: "Vary"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Vary حقل. اسم الترويسة ''Vary'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Vary. اسم الرأس ''Vary'' في C++."
 type: docs
 weight: 5900
 url: /ar/cpp/system.net/httpknownheadernames/vary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/vary/
 ## Vary field
 
 
-اسم الرأس 'Vary'.
+اسم رأس 'Vary'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Vary

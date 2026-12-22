@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlNodeReader::get_Depth"
 linktitle: "get_Depth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNodeReader::get_Depth. تُعيد عمق العقدة الحالية في مستند XML في C++."
+description: "طريقة System::Xml::XmlNodeReader::get_Depth. تُرجع عمق العقدة الحالية في مستند XML في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml/xmlnodereader/get_depth/

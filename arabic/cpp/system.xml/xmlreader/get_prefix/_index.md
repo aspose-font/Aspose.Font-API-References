@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_prefix/
 ## XmlReader::get_Prefix method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
+عند تجاوزها في فئة مشتقة، يحصل على بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XmlReader::get_Prefix()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::get_Prefix()=0
 
 ### ReturnValue
 
-بادئة النطاق المرتبطة بالعقدة الحالية.
+بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Region::Complement"
+title: "System::Drawing::Region::Complement طريقة"
 linktitle: "مكمل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::Complement. تستبدل المنطقة التي يمثلها الكائن الحالي بالجزء من المنطقة المحددة بالمستطيل المحدد والذي لا يتقاطع مع هذه المنطقة في C++."
+description: "System::Drawing::Region::Complement طريقة. يستبدل المنطقة التي يمثلها الكائن الحالي بالجزء من المنطقة المحددة بالمستطيل المحدد والذي لا يتقاطع مع هذه المنطقة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.drawing/region/complement/
@@ -71,7 +71,7 @@ void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath
 ## Region::Complement(const SharedPtr\<Region\>\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بالجزء من المنطقة المحددة التي لا تتقاطع مع هذه المنطقة.
+يستبدل المنطقة التي يمثلها الكائن الحالي بالجزء من المنطقة المحددة والذي لا يتقاطع مع هذه المنطقة.
 
 ```cpp
 void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
@@ -85,7 +85,6 @@ void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

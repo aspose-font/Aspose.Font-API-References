@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_Normalization طريقة"
+title: "طريقة System::Xml::XmlTextReader::get_Normalization"
 linktitle: "get_Normalization"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::get_Normalization طريقة. يُعيد قيمة تشير إلى ما إذا كان يجب تطبيع المسافات البيضاء وقيم السمات في C++."
+description: "طريقة System::Xml::XmlTextReader::get_Normalization. تُرجع قيمة تشير إلى ما إذا كان يجب تطبيع المسافات البيضاء وقيم السمات في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml/xmltextreader/get_normalization/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/get_normalization/
 ## XmlTextReader::get_Normalization method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب تطبيع المسافات البيضاء وقيم السمات.
+يرجع قيمة تشير إلى ما إذا كان يجب تطبيع المسافات الفارغة وقيم السمات.
 
 ```cpp
 bool System::Xml::XmlTextReader::get_Normalization()

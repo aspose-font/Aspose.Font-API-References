@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_Timeout طريقة"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpWebRequest::get_Timeout طريقة. يسترجع مقدار الوقت بالمللي ثانية الذي بعده تنتهي مهلة الطلب في C++."
+description: "System::Net::HttpWebRequest::get_Timeout طريقة. يحصل على مقدار الوقت بالمللي ثانية الذي بعده ينتهي مهلة الطلب في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.net/httpwebrequest/get_timeout/
@@ -19,7 +19,7 @@ int32_t System::Net::HttpWebRequest::get_Timeout() override
 
 ### ReturnValue
 
-مقدار الوقت بالمللي ثانية الذي بعده سينتهي الطلب.
+مقدار من الوقت بالمللي ثانية الذي ينتهي عنده الطلب.
 
 ## انظر أيضًا
 

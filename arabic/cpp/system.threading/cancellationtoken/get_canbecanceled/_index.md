@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::CancellationToken::get_CanBeCanceled"
+title: "طريقة System::Threading::Mutex::get_CanBeCanceled"
 linktitle: "get_CanBeCanceled"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::CancellationToken::get_CanBeCanceled. يحصل على ما إذا كان هذا الرمز قادرًا على أن يكون في حالة الإلغاء في C++."
+description: "طريقة System::Threading::Mutex::get_CanBeCanceled. يحصل على ما إذا كان هذا الرمز قادرًا على أن يكون في حالة الإلغاء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/cancellationtoken/get_canbecanceled/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/cancellationtoken/get_canbecanceled/
 ## CancellationToken::get_CanBeCanceled method
 
 
-يحصل على ما إذا كان هذا الرمز قادرًا على أن يكون في الحالة الملغاة.
+يحدد ما إذا كان هذا الـ token قادرًا على أن يكون في الحالة الملغاة.
 
 ```cpp
 bool System::Threading::CancellationToken::get_CanBeCanceled() const

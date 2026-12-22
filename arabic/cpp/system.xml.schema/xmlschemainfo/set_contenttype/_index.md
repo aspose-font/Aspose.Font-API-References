@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaInfo::set_ContentType"
+title: "System::Xml::Schema::XmlSchemaInfo::set_ContentType طريقة"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaInfo::set_ContentType. تعيين كائن XmlSchemaContentType الذي يتطابق مع نوع المحتوى لهذه العقدة XML التي تم التحقق منها في C++."
+description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType طريقة. يحدد كائن XmlSchemaContentType الذي يتطابق مع نوع المحتوى لعقدة XML التي تم التحقق منها في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschemainfo/set_contenttype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainfo/set_contenttype/
 ## XmlSchemaInfo::set_ContentType method
 
 
-تعيّن كائن [XmlSchemaContentType](../../xmlschemacontenttype/) الذي يتطابق مع نوع المحتوى لهذه العقدة XML التي تم التحقق منها.
+يحدد كائن [XmlSchemaContentType](../../xmlschemacontenttype/) الذي يتطابق مع نوع المحتوى لعقدة XML التي تم التحقق منها.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_ContentType(XmlSchemaContentType value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_ContentType(XmlSchemaContentType va
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | XmlSchemaContentType | القيمة التي سيتم تعيينها. |
+| القيمة | XmlSchemaContentType | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

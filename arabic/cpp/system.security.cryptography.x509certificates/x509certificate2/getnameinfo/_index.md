@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo طريقة"
 linktitle: "GetNameInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo. يحصل على اسم الموضوع أو المُصدر من الشهادة في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo method. يحصل على اسم الموضوع أو اسم المُصدر من الشهادة في C++."
 type: docs
-weight: 2100
+weight: 1700
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method
 
 
-يحصل على اسم الموضوع أو المصدر من الشهادة.
+يحصل على اسم الموضوع أو المُصدر من الشهادة.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo(X509NameType name_type, bool for_issuer) const
@@ -20,7 +20,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNa
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name_type | X509NameType | خيارات تنسيق الاسم. |
-| for_issuer | bool | إذا كان true، يُرجع اسم المُصدر، وإلا يُرجع اسم الموضوع. |
+| for_issuer | bool | إذا كان true، يرجع اسم المُصدر، وإلا يرجع اسم الموضوع. |
 
 ### ReturnValue
 

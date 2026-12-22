@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::HttpRequestMessage منشئ"
+title: "منشئ System::Net::Http::HttpRequestMessage::HttpRequestMessage"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage منشئ. ينشئ مثلاً جديداً في C++."
+description: "منشئ System::Net::Http::HttpRequestMessage::HttpRequestMessage. يُنشئ مثيلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httprequestmessage/httprequestmessage/
@@ -34,7 +34,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | طريقة | System::SharedPtr\<HttpMethod\> | طريقة HTTP. |
-| requestUri | String | الـ URI للموارد المطلوبة. |
+| requestUri | سلسلة | URI للموارد المطلوبة. |
 
 ## انظر أيضًا
 
@@ -57,7 +57,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | طريقة | System::SharedPtr\<HttpMethod\> | طريقة HTTP. |
-| requestUri | System::SharedPtr\<Uri\> | الـ URI للموارد المطلوبة. |
+| requestUri | System::SharedPtr\<Uri\> | URI للموارد المطلوبة. |
 
 ## انظر أيضًا
 

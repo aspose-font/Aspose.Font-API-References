@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::SetMeasurableCharacterRanges طريقة"
+title: "طريقة System::Drawing::StringFormat::SetMeasurableCharacterRanges"
 linktitle: "SetMeasurableCharacterRanges"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::SetMeasurableCharacterRanges طريقة. يضبط مصفوفة من كائنات CharacterRange التي تمثل نطاقات الأحرف التي تم قياسها بواسطة استدعاء طريقة MeasureCharacterRanges() في C++."
+description: "طريقة System::Drawing::StringFormat::SetMeasurableCharacterRanges. تُحدد مصفوفة من كائنات CharacterRange التي تمثل نطاقات الأحرف التي يتم قياسها بواسطة استدعاء طريقة MeasureCharacterRanges() في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
 ## StringFormat::SetMeasurableCharacterRanges method
 
 
-يضبط مصفوفة من كائنات [CharacterRange](../../characterrange/) التي تمثل نطاقات الأحرف التي تم قياسها بواسطة استدعاء طريقة MeasureCharacterRanges().
+تُحدد مصفوفة من كائنات [CharacterRange](../../characterrange/) التي تمثل نطاقات الأحرف التي يتم قياسها بواسطة استدعاء طريقة MeasureCharacterRanges().
 
 ```cpp
 void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<CharacterRange> &ranges)
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نطاقات | const ArrayPtr\<CharacterRange\>\& | نطاقات الأحرف لتعيينها |
+| نطاقات | const ArrayPtr\<CharacterRange\>\& | نطاقات الأحرف التي سيتم تعيينها |
 
 ## انظر أيضًا
 

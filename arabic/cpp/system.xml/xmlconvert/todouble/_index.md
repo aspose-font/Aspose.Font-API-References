@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlConvert::ToDouble"
+title: "System::Xml::XmlConvert::ToDouble method"
 linktitle: "ToDouble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToDouble. تُحوِّل الـString إلى ما يعادلها من Double في C++."
+description: "System::Xml::XmlConvert::ToDouble method. يقوم بتحويل الـ String إلى ما يعادل Double في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.xml/xmlconvert/todouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/todouble/
 ## XmlConvert::ToDouble method
 
 
-يحوِّل الـ[String](../../../system/string/) إلى ما يعادلها من [Double](../../../system/double/).
+يقوم بتحويل الـ [String](../../../system/string/) إلى ما يعادل [Double](../../../system/double/).
 
 ```cpp
 static double System::Xml::XmlConvert::ToDouble(String s)
@@ -19,11 +19,11 @@ static double System::Xml::XmlConvert::ToDouble(String s)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| s | String | السلسلة للتحويل. |
+| s | سلسلة | السلسلة للتحويل. |
 
 ### ReturnValue
 
-ما يعادل الـ[Double](../../../system/double/) للسلسلة.
+ما يعادل [Double](../../../system/double/) للسلسلة.
 
 ## انظر أيضًا
 

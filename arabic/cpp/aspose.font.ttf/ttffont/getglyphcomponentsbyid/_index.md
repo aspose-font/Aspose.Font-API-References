@@ -1,30 +1,30 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById method"
+title: "Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById طريقة"
 linktitle: "GetGlyphComponentsById"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById method. يحصل على شكل باستخدام معرف الشكل الممرّر ويملأ القائمة الممرّرة لمعرفات الأشكال بمكونات هذا الشكل. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. يمكن أن يكون معرف شكل خط TTF مثالاً على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id). يتم دعم عنونة الشكل بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لعناوين الأشكال بالاسم في C++."
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById طريقة. يحصل على حرف بواسطة معرف الحرف الممرَّر ويملأ القائمة الممرَّرة لمعرفات الحروف بمكونات هذا الحرف. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف خط TTF مثالاً على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id). دعم توجيه الحروف بالاسم (سلسلة) للخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لتوجيه الحروف بالاسم في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
-## TtfFont::GetGlyphComponentsById(System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::GlyphIdList\>) method
+## TtfFont::GetGlyphComponentsById(const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::GlyphIdList\>\&) method
 
 
-يحصل على شكل باستخدام معرف الشكل الممرّر ويملأ القائمة الممرّرة لمعرفات الأشكال بمكونات هذا الشكل. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. يمكن أن يكون معرف شكل TTF [Font](../../../aspose.font/font/) مثالاً على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)). يتم دعم عنونة الشكل بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF [Font](../../../aspose.font/font/) داخل، تُستخدم هياكل CFF لعناوين الأشكال بالاسم.
+يحصل على حرف بواسطة معرف الحرف الممرَّر ويملأ القائمة الممرَّرة لمعرفات الحروف بمكونات هذا الحرف. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف خط TTF [Font](../../../aspose.font/font/) مثالاً على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)). دعم توجيه الحروف بالاسم (سلسلة) للخطوط TTF عبر تعيين جدول Post. في حالة وجود [Font](../../../aspose.font/font/) CFF داخل، تُستخدم هياكل CFF لتوجيه الحروف بالاسم.
 
 ```cpp
-virtual void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(System::SharedPtr<Glyphs::GlyphId> id, System::SharedPtr<Glyphs::GlyphIdList> componentsToPopulate)
+virtual void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(const System::SharedPtr<Glyphs::GlyphId> &id, const System::SharedPtr<Glyphs::GlyphIdList> &componentsToPopulate)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | System::SharedPtr\<Glyphs::GlyphId\> | معرّف الشكل. |
-| componentsToPopulate | System::SharedPtr\<Glyphs::GlyphIdList\> | قائمة بمعرفات الأشكال لتعبئتها. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الحرف. |
+| componentsToPopulate | const System::SharedPtr\<Glyphs::GlyphIdList\>\& | قائمة معرفات الحروف للتعبئة. |
 ## ملاحظات
 
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة بمعرفات مكونات الشكل.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الحرف.
 
 ## انظر أيضًا
 
@@ -34,24 +34,24 @@ virtual void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(System::SharedPt
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphComponentsById(System::String, System::SharedPtr\<Glyphs::GlyphIdList\>) method
+## TtfFont::GetGlyphComponentsById(const System::String\&, const System::SharedPtr\<Glyphs::GlyphIdList\>\&) method
 
 
-يحصل على رمز بناءً على الاسم الممرَّر ويملأ القائمة الممرَّرة لمعرفات الرموز بمكونات هذا الرمز.
+يحصل على حرف بواسطة اسم الحرف الممرّر ويملأ القائمة الممرّرة لمعرفات الحروف بمكونات هذا الحرف.
 
 ```cpp
-void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(System::String glyphName, System::SharedPtr<Glyphs::GlyphIdList> componentsToPopulate)
+void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(const System::String &glyphName, const System::SharedPtr<Glyphs::GlyphIdList> &componentsToPopulate)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | System::String | اسم الشكل. |
-| componentsToPopulate | System::SharedPtr\<Glyphs::GlyphIdList\> | قائمة بمعرفات الأشكال لتعبئتها. |
+| glyphName | const System::String\& | اسم الحرف. |
+| componentsToPopulate | const System::SharedPtr\<Glyphs::GlyphIdList\>\& | قائمة معرفات الحروف للتعبئة. |
 ## ملاحظات
 
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة بمعرفات مكونات الشكل.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الحرف.
 
 ## انظر أيضًا
 
@@ -61,24 +61,24 @@ void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(System::String glyphName
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphComponentsById(uint32_t, System::SharedPtr\<Glyphs::GlyphIdList\>) method
+## TtfFont::GetGlyphComponentsById(const uint32_t\&, const System::SharedPtr\<Glyphs::GlyphIdList\>\&) method
 
 
-يحصل على رمز بناءً على الفهرس الممرَّر ويملأ القائمة الممرَّرة لمعرفات الرموز بمكونات هذا الرمز.
+يحصل على حرف بواسطة فهرس الحرف الممرّر ويملأ القائمة الممرّرة لمعرفات الحروف بمكونات هذا الحرف.
 
 ```cpp
-void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(uint32_t id, System::SharedPtr<Glyphs::GlyphIdList> componentsToPopulate)
+void Aspose::Font::Ttf::TtfFont::GetGlyphComponentsById(const uint32_t &id, const System::SharedPtr<Glyphs::GlyphIdList> &componentsToPopulate)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | uint32_t | فهرس الشكل. |
-| componentsToPopulate | System::SharedPtr\<Glyphs::GlyphIdList\> | قائمة بمعرفات الأشكال لتعبئتها. |
+| id | const uint32_t\& | فهرس الحرف. |
+| componentsToPopulate | const System::SharedPtr\<Glyphs::GlyphIdList\>\& | قائمة معرفات الحروف للتعبئة. |
 ## ملاحظات
 
 
-يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة بمعرفات مكونات الشكل.
+يجب تمرير مجموعة فارغة componentsToPopulate التي ستحتوي على قائمة معرفات مكونات الحرف.
 
 ## انظر أيضًا
 

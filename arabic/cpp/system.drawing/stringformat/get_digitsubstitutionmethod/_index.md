@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_DigitSubstitutionMethod طريقة"
+title: "طريقة System::Drawing::StringFormat::get_DigitSubstitutionMethod"
 linktitle: "get_DigitSubstitutionMethod"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::get_DigitSubstitutionMethod طريقة. تُرجِع طريقة استبدال الأرقام في C++."
+description: "طريقة System::Drawing::StringFormat::get_DigitSubstitutionMethod. تُرجع طريقة استبدال الأرقام في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/stringformat/get_digitsubstitutionmethod/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/get_digitsubstitutionmethod/
 ## StringFormat::get_DigitSubstitutionMethod method
 
 
-يعيد طريقة استبدال الأرقام.
+يرجع طريقة استبدال الأرقام.
 
 ```cpp
 StringDigitSubstitute System::Drawing::StringFormat::get_DigitSubstitutionMethod() const

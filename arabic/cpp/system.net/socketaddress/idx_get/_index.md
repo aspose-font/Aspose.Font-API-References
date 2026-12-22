@@ -1,5 +1,5 @@
 ---
-title: "System::Net::SocketAddress::idx_get طريقة"
+title: "طريقة System::Net::SocketAddress::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::SocketAddress::idx_get. يحصل على قيمة من المخزن المؤقت الأساسي عند الفهرس المحدد في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/socketaddress/idx_get/
 ## SocketAddress::idx_get method
 
 
-يحصل على قيمة من المخزن المؤقت الأساسي عند الفهرس المحدد.
+يحصل على قيمة المخزن المؤقت الأساسي عند الفهرس المحدد.
 
 ```cpp
 uint8_t System::Net::SocketAddress::idx_get(int32_t offset)
@@ -19,7 +19,7 @@ uint8_t System::Net::SocketAddress::idx_get(int32_t offset)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int32_t | فهرس العنصر. |
+| الإزاحة | int32_t | فهرس العنصر. |
 
 ### ReturnValue
 

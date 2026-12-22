@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_StrokeWidth"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_StrokeWidth طريقة"
 linktitle: "get_StrokeWidth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::CffDataProviders::TopDictDataProvider::get_StrokeWidth. يحصل/يضبط StrokeWidth في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_StrokeWidth طريقة. يحصل/يضبط StrokeWidth في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_strokewidth/

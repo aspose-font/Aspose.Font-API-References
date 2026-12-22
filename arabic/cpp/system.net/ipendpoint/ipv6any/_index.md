@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::IPv6Any حقل"
 linktitle: "IPv6Any"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::IPEndPoint::IPv6Any. نقطة النهاية لأي عنوان IPv6 وأي منفذ في C++."
+description: "System::Net::IPEndPoint::IPv6Any حقل. نقطة النهاية لأي عنوان IPv6 وأي منفذ في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/ipendpoint/ipv6any/

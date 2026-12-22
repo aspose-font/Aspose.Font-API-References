@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString طريقة"
+title: "طريقة GetEffectiveDateString في System::Security::Cryptography::X509Certificates::X509Certificate"
 linktitle: "GetEffectiveDateString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString طريقة. يحصل على تاريخ السريان للشهادة الحالية في C++."
+description: "طريقة GetEffectiveDateString في System::Security::Cryptography::X509Certificates::X509Certificate. يحصل على تاريخ السريان للشهادة الحالية في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/geteffectivedatestring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/getef
 ## X509Certificate::GetEffectiveDateString method
 
 
-يحصل على تاريخ السريان للشهادة الحالية.
+يسترجع تاريخ السريان لـ sertificate الحالي.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetEffectiveDateString() const

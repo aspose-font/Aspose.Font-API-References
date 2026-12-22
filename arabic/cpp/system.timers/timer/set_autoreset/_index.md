@@ -10,7 +10,7 @@ url: /ar/cpp/system.timers/timer/set_autoreset/
 ## Timer::set_AutoReset method
 
 
-يضبط المؤقت في وضع إعادة الضبط التلقائي أو خارجه.
+يضبط المؤقت في وضع إعادة الضبط التلقائي أو يخرجه منه.
 
 ```cpp
 void System::Timers::Timer::set_AutoReset(bool autoreset)
@@ -19,7 +19,7 @@ void System::Timers::Timer::set_AutoReset(bool autoreset)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إعادة الضبط التلقائي | bool | true لجعل المؤقت يُستدعى في حلقة، false لإيقافه بعد الاستدعاء الأول. |
+| إعادة ضبط تلقائي | bool | صحيح لجعل المؤقت يستدعي في حلقة، خطأ لإيقافه بعد الاستدعاء الأول. |
 
 ## انظر أيضًا
 

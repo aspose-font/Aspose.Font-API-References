@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAll method"
+title: "طريقة System::Threading::Tasks::WhenAll"
 linktitle: "WhenAll"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Tasks::WhenAll method. ينشئ مهمة ستكتمل عندما تكتمل جميع المهام الموردة في C++."
+description: "طريقة System::Threading::Tasks::WhenAll. تُنشئ مهمة ستكتمل عندما تنتهي جميع المهام المُزودة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.threading.tasks/whenall/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/whenall/
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-ينشئ مهمة ستكتمل عندما تكتمل جميع المهام الموردة.
+تُنشئ مهمة ستكتمل عندما تنتهي جميع المهام المُزودة.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -38,7 +38,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<TaskPtr\>\&) method
 
 
-ينشئ مهمة ستكتمل عندما تكتمل جميع المهام الموردة.
+تُنشئ مهمة ستكتمل عندما تنتهي جميع المهام المُزودة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
@@ -51,7 +51,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 
 ### ReturnValue
 
-مهمة تمثل إكمال جميع المهام الموردة.
+مهمة تمثل إكمال جميع المهام المُزودة.
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-ينشئ مهمة ستكتمل عندما تكتمل جميع المهام الموردة.
+تُنشئ مهمة ستكتمل عندما تنتهي جميع المهام المُزودة.
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -92,7 +92,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-ينشئ مهمة ستكتمل عندما تكتمل جميع المهام الموردة.
+تُنشئ مهمة ستكتمل عندما تنتهي جميع المهام المُزودة.
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -105,7 +105,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::
 
 ### ReturnValue
 
-مهمة تمثل إكمال جميع المهام الموردة.
+مهمة تمثل إكمال جميع المهام المُزودة.
 
 ## انظر أيضًا
 

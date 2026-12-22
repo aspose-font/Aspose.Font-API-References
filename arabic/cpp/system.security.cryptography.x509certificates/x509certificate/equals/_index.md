@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals method. يقارن شهادتين في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals طريقة. يقارن شهادتين في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/equals/
@@ -28,7 +28,6 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate::Equals(S
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

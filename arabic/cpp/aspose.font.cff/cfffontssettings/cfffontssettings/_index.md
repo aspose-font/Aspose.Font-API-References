@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFontsSettings::CffFontsSettings منشئ"
 linktitle: "CffFontsSettings"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Cff::CffFontsSettings::CffFontsSettings منشئ. منشئ في C++."
+description: "منشئ Aspose::Font::Cff::CffFontsSettings::CffFontsSettings. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.cff/cfffontssettings/cfffontssettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cfffontssettings/cfffontssettings/
 ## CffFontsSettings::CffFontsSettings constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 Aspose::Font::Cff::CffFontsSettings::CffFontsSettings()

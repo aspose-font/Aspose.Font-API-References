@@ -20,6 +20,5 @@ static System::SharedPtr<GlyphUInt32Id> Aspose::Font::Glyphs::GlyphUInt32Id::get
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphUInt32Id](../)
-* Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

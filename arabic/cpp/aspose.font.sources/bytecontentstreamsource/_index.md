@@ -1,8 +1,8 @@
 ---
-title: "الفئة Aspose::Font::Sources::ByteContentStreamSource"
+title: "فئة Aspose::Font::Sources::ByteContentStreamSource"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font لـ C++"
-description: "الفئة Aspose::Font::Sources::ByteContentStreamSource. تمثل مصدر تدفق يعتمد على تدفق المحتوى في C++."
+description: "فئة Aspose::Font::Sources::ByteContentStreamSource. تمثل مصدر تدفق يعتمد على تدفق المحتوى في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -20,9 +20,9 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | طريقة | الوصف |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | يهيئ كائنًا جديدًا من النوع [ByteContentStreamSource](./). |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | يُهيئ كائنًا جديدًا من [ByteContentStreamSource](./). |
 | [Clone](./clone/)() override | ينسخ كائن [ByteContentStreamSource](./). |
-| [GetFontStream](./getfontstream/)() override | يرجع تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام. |
+| [GetFontStream](./getfontstream/)() override | يعيد تدفق ملف الخط. لا تنس إغلاق التدفق بعد الاستخدام. |
 ## انظر أيضًا
 
 * Class [StreamSource](../streamsource/)

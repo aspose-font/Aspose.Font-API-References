@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::idx_get طريقة"
+title: "طريقة System::Text::RegularExpressions::GroupCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::RegularExpressions::GroupCollection::idx_get طريقة. مُستخرج المجموعة في C++."
+description: "طريقة System::Text::RegularExpressions::GroupCollection::idx_get. مُدخل المجموعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.text.regularexpressions/groupcollection/idx_get/
@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(int index) c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| index | int | [Group](../../group/) فهرس. |
+| index | int | فهرس [Group](../../group/). |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ virtual GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | [Group](../../group/) الاسم. |
+| name | String | اسم [Group](../../group/). |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp طريقة"
+title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp"
 linktitle: "set_PersistKeyInCsp"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp طريقة. يحدد ما إذا كان المفتاح محفوظًا في كائن CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp. تحدد ما إذا كان المفتاح محفوظًا في كائن CSP في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/set_persistkeyincsp/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInC
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | صحيح لحفظ المفتاح، وإلا خطأ. |
+| القيمة | bool | صحيح لحفظ المفتاح، وإلا خطأ. |
 
 ## انظر أيضًا
 

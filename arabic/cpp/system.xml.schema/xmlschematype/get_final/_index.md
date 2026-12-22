@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaType::get_Final"
+title: "System::Xml::Schema::XmlSchemaType::get_Final طريقة"
 linktitle: "get_Final"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaType::get_Final. تُرجع الخاصية final للنوع المشتق التي تشير إلى ما إذا كان مسموحًا بمزيد من الاشتقاقات في C++."
+description: "System::Xml::Schema::XmlSchemaType::get_Final طريقة. يعيد الخاصية final لاستنتاج النوع التي تشير إلى ما إذا كان يُسمح بمزيد من الاستنتاجات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml.schema/xmlschematype/get_final/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschematype/get_final/
 ## XmlSchemaType::get_Final method
 
 
-يرجع السمة final لاشتقاق النوع التي تشير إلى ما إذا كان السماح بمزيد من الاشتقاقات مسموحًا.
+يعيد السمة النهائية لاستنتاج النوع التي تشير إلى ما إذا كان يُسمح بمزيد من الاستنتاجات.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
 
 ### ReturnValue
 
-أحد القيم الصالحة لـ [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/). القيمة الافتراضية هي [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
+إحدى القيم الصالحة لـ [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/). القيمة الافتراضية هي [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/).
 
 ## انظر أيضًا
 

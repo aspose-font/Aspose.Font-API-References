@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Rectangle::set_Height"
 linktitle: "set_Height"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::set_Height. تُعيّن ارتفاع المستطيل المُمَثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Rectangle::set_Height. تقوم بتعيين ارتفاع المستطيل الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.drawing/rectangle/set_height/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/set_height/
 ## Rectangle::set_Height method
 
 
-يضبط ارتفاع المستطيل الممثل بالكائن الحالي.
+يضبط ارتفاع المستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Rectangle::set_Height(int value)
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Height(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

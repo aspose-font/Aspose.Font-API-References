@@ -23,7 +23,7 @@ virtual bool System::Collections::Specialized::NameValueCollection::Contains(con
 
 ### ReturnValue
 
-صحيح إذا كان العنصر موجودًا، وإلا خطأ.
+صحيح إذا كان العنصر موجودًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

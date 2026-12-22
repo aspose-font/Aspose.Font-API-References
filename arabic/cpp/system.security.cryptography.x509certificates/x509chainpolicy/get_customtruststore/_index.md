@@ -1,5 +1,5 @@
 ---
-title: "طريقة get_CustomTrustStore في System::Security::Cryptography::X509Certificates::X509ChainPolicy"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_CustomTrustStore طريقة"
 linktitle: "get_CustomTrustStore"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة get_CustomTrustStore في فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy في C++."

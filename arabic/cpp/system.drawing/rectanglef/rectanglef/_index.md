@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::RectangleF منشئ"
+title: "منشئ System::Drawing::RectangleF::RectangleF"
 linktitle: "RectangleF"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::RectangleF::RectangleF منشئ. ينشئ نسخة جديدة من كائن RectangleF يمثل مستطيلًا بإحداثيات X و Y وعرض وارتفاع مُعَدَّة إلى 0 في C++."
+description: "منشئ System::Drawing::RectangleF::RectangleF. ينشئ نسخة جديدة من كائن RectangleF يمثل مستطيلًا تكون إحداثيات X و Y وعرضه وارتفاعه مضبوطة على 0 في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/rectanglef/rectanglef/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/rectanglef/
 ## RectangleF::RectangleF() constructor
 
 
-يقوم بإنشاء نسخة جديدة من كائن [RectangleF](../) الذي يمثل مستطيلًا بإحداثيات X و Y وعرض وارتفاع مُعيَّن إلى 0.
+ينشئ نسخة جديدة من كائن [RectangleF](../) يمثل مستطيلًا تكون إحداثيات X و Y وعرضه وارتفاعه مضبوطة على 0.
 
 ```cpp
 System::Drawing::RectangleF::RectangleF()
@@ -24,7 +24,7 @@ System::Drawing::RectangleF::RectangleF()
 ## RectangleF::RectangleF(const PointF\&, const SizeF\&) constructor
 
 
-يقوم بإنشاء نسخة جديدة من كائن [RectangleF](../) الذي يمثل مستطيلًا بإحداثيات الزاوية العلوية اليسرى المحددة ككائن من فئة [PointF](../../pointf/) وعرضه وارتفاعه ككائن من فئة [SizeF](../../sizef/).
+ينشئ نسخة جديدة من كائن [RectangleF](../) يمثل مستطيلًا بإحداثيات زاويته العلوية اليسرى المحددة كنسخة من فئة [PointF](../../pointf/) وعرضه وارتفاعه كنسخة من فئة [SizeF](../../sizef/).
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &size)
@@ -33,8 +33,8 @@ System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &siz
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| location | const PointF\& | يحدد موقع الزاوية العلوية اليسرى للمستطيل |
-| size | const SizeF\& | يحدد عرض وارتفاع المستطيل |
+| الموقع | const PointF\& | يحدد موقع الزاوية العلوية اليسرى للمستطيل |
+| الحجم | const SizeF\& | يحدد عرض وارتفاع المستطيل |
 
 ## انظر أيضًا
 
@@ -46,7 +46,7 @@ System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &siz
 ## RectangleF::RectangleF(const Rectangle\&) constructor
 
 
-يقوم بإنشاء نسخة جديدة من كائن [RectangleF](../) الذي يمثل المستطيل المكافئ للمعطى.
+ينشئ نسخة جديدة من كائن [RectangleF](../) يمثل المستطيل المكافئ للمعطى.
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(const Rectangle &rect)
@@ -55,7 +55,7 @@ System::Drawing::RectangleF::RectangleF(const Rectangle &rect)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | نسخة من فئة [Rectangle](../../rectangle/) التي تحدد موضع وحجم المستطيل الذي سيمثله الكائن الجاري إنشاؤه |
+| rect | const Rectangle\& | نسخة من فئة [Rectangle](../../rectangle/) التي تحدد موضع وحجم المستطيل الذي سيُمثَّل بواسطة الكائن الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -66,7 +66,7 @@ System::Drawing::RectangleF::RectangleF(const Rectangle &rect)
 ## RectangleF::RectangleF(float, float, float, float) constructor
 
 
-يقوم بإنشاء نسخة جديدة من كائن [RectangleF](../) الذي يمثل مستطيلًا بالإحداثيات المحددة للزاوية العلوية اليسرى وعرضه وارتفاعه.
+ينشئ نسخة جديدة من كائن [RectangleF](../) يمثل مستطيلًا بالإحداثيات المحددة للزاوية العلوية اليسرى وعرضه وارتفاعه.
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(float x, float y, float width, float height)

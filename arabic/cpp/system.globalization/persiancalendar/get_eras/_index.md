@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_Eras في System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::get_Eras طريقة"
 linktitle: "get_Eras"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_Eras في System::Globalization::PersianCalendar. يحصل على قائمة العصور الموجودة في التقويم في C++."
+description: "System::Globalization::PersianCalendar::get_Eras طريقة. يحصل على قائمة العصور الموجودة في التقويم في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/persiancalendar/get_eras/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute منشئ"
+title: "منشئ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute"
 linktitle: "XmlRootAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute منشئ. ينشئ مثيلاً جديداً لفئة XmlRootAttribute في C++."
+description: "منشئ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute. ينشئ مثلاً جديداً لفئة XmlRootAttribute في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/
 ## XmlRootAttribute::XmlRootAttribute() constructor
 
 
-ينشئ مثيلاً جديداً لفئة [XmlRootAttribute](../).
+ينشئ مثلاً جديداً لفئة [XmlRootAttribute](../).
 
 ```cpp
 System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute()
@@ -24,7 +24,7 @@ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute()
 ## XmlRootAttribute::XmlRootAttribute(const System::String\&) constructor
 
 
-ينشئ مثيلاً جديداً لفئة [XmlRootAttribute](../) ويقوم بتهيئته بالاسم العنصري المحدد.
+ينشئ مثلاً جديداً لفئة [XmlRootAttribute](../) ويُهيئه باسم العنصر المحدد.
 
 ```cpp
 System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute(const System::String &elementName)
@@ -33,7 +33,7 @@ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute(const System::Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| elementName | const System::String\& | اسم عنصر جذر XML |
+| elementName | const System::String\& | اسم عنصر الجذر XML |
 
 ## انظر أيضًا
 

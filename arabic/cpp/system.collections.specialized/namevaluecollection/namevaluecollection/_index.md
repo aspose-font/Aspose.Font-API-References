@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor"
+title: "منشئ System::Collections::Specialized::NameValueCollection::NameValueCollection"
 linktitle: "NameValueCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::NameValueCollection::NameValueCollection constructor. يهيئ نسخة جديدة من فئة NameValueCollection تكون فارغة في C++."
+description: "منشئ System::Collections::Specialized::NameValueCollection::NameValueCollection. يهيئ مثيلًا جديدًا من فئة NameValueCollection يكون فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.specialized/namevaluecollection/namevaluecollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/namevaluecollection/namevaluecollect
 ## NameValueCollection::NameValueCollection() constructor
 
 
-يهيئ نسخة جديدة من فئة [NameValueCollection](../) تكون فارغة.
+يُنشئ نسخة جديدة من الفئة [NameValueCollection](../) التي تكون فارغة.
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection()
@@ -24,7 +24,7 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection()
 ## NameValueCollection::NameValueCollection(const System::SharedPtr\<NameValueCollection\>\&) constructor
 
 
-ينسخ الإدخالات من [NameValueCollection](../) المحددة إلى [NameValueCollection](../) جديدة.
+ينسخ الإدخالات من [NameValueCollection](../) المحدد إلى [NameValueCollection](../) جديد.
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection(const System::SharedPtr<NameValueCollection> &col)
@@ -33,7 +33,6 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection(const
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

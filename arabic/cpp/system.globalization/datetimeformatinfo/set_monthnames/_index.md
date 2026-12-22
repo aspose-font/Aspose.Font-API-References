@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_MonthNames طريقة"
 linktitle: "set_MonthNames"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_MonthNames طريقة. يضبط أسماء الشهور في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_MonthNames. تقوم بتعيين أسماء الشهور في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_monthnames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_MonthNames(const ArrayPtr<St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) لأسماء الشهور، بدءًا من يناير. |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) من أسماء الأشهر، بدءًا من يناير. |
 
 ## انظر أيضًا
 

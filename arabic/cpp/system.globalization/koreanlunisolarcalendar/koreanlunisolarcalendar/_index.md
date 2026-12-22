@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/koreanlunisolarcalendar/koreanlunisolarcalenda
 ## KoreanLunisolarCalendar::KoreanLunisolarCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::KoreanLunisolarCalendar::KoreanLunisolarCalendar()

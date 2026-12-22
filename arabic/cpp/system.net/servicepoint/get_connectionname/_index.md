@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_connectionname/
 ## ServicePoint::get_ConnectionName method
 
 
-يعيد اسم الاتصال.
+يرجع اسم الاتصال.
 
 ```cpp
 String System::Net::ServicePoint::get_ConnectionName()

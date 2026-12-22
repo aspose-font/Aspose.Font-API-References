@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::CancellationTokenSource::Cancel"
+title: "System::Threading::CancellationTokenSource::Cancel طريقة"
 linktitle: "إلغاء"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::CancellationTokenSource::Cancel. تُبلّغ عن طلب إلغاء في C++."
+description: "System::Threading::CancellationTokenSource::Cancel طريقة. ينقل طلب إلغاء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/cancellationtokensource/cancel/
@@ -20,7 +20,7 @@ void System::Threading::CancellationTokenSource::Cancel()
 
 
 
-يتم تنفيذ ردود النداء بشكل متزامن أثناء هذا الاستدعاء.
+يتم تنفيذ الاستدعاءات المرتدة بشكل متزامن أثناء هذا الاستدعاء.
 
 ## انظر أيضًا
 

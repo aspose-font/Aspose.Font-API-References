@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters طريقة"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters. يستورد معلمات CSP في C++."
+description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters. تستورد معلمات CSP في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/importparameters/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| parameters | RSAParameters | [Data](../../../system.data/) بنية مع معلمات CSP. |
+| parameters | RSAParameters | بنية [Data](../../../system.data/) مع معلمات CSP. |
 
 ## انظر أيضًا
 

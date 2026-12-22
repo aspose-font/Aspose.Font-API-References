@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::Cookie"
-linktitle: "ملف تعريف الارتباط"
+title: "System::Net::HttpKnownHeaderNames::Cookie حقل"
+linktitle: "Cookie"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::Cookie. اسم رأس ''Cookie'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Cookie حقل. اسم الرأس ''Cookie'' في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net/httpknownheadernames/cookie/

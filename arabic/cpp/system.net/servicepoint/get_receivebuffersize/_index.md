@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_ReceiveBufferSize طريقة"
+title: "System::Net::ServicePoint::get_ReceiveBufferSize method"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePoint::get_ReceiveBufferSize. تحصل على حجم مخزن الاستقبال في C++."
+description: "System::Net::ServicePoint::get_ReceiveBufferSize method. يحصل على حجم مخزن الاستقبال في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/servicepoint/get_receivebuffersize/

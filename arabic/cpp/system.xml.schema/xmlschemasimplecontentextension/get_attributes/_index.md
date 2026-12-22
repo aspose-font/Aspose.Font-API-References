@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_Attributes method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_Attributes طريقة"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_Attributes method. يرجع مجموعة XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_Attributes طريقة. يرجع مجموعة XmlSchemaAttribute و XmlSchemaAttributeGroupRef في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentextension/get_attributes/

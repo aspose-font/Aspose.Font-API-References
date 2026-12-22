@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ColorTranslator::ToHtml طريقة"
+title: "طريقة System::Drawing::ColorTranslator::ToHtml"
 linktitle: "ToHtml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::ColorTranslator::ToHtml طريقة. تقوم بتحويل كائن Color المحدد إلى تمثيل السلسلة للون HTML المكافئ في C++."
+description: "طريقة System::Drawing::ColorTranslator::ToHtml. يحوّل كائن Color المحدد إلى تمثيل السلسلة للون HTML المكافئ في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing/colortranslator/tohtml/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/colortranslator/tohtml/
 ## ColorTranslator::ToHtml method
 
 
-يقوم بتحويل كائن [Color](../../color/) المحدد إلى تمثيل السلسلة للون HTML المكافئ.
+يحوّل كائن [Color](../../color/) المحدد إلى تمثيل السلسلة للون HTML المكافئ.
 
 ```cpp
 static String System::Drawing::ColorTranslator::ToHtml(const Color &color)
@@ -23,7 +23,7 @@ static String System::Drawing::ColorTranslator::ToHtml(const Color &color)
 
 ### ReturnValue
 
-اسم لون HTML المكافئ للون الممثَّل بواسطة **color**
+اسم لون HTML المكافئ للون الممثَّل بـ **color**
 
 ## انظر أيضًا
 

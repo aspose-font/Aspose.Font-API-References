@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_X method"
+title: "طريقة System::Drawing::Rectangle::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Rectangle::set_X method. يحدد إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Rectangle::set_X. تقوم بتعيين إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.drawing/rectangle/set_x/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/set_x/
 ## Rectangle::set_X method
 
 
-يضبط إحداثي X للزاوية العليا اليسرى للمستطيل الممثل بالكائن الحالي.
+يضبط إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Rectangle::set_X(int value)
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_X(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد تعيينها |
+| القيمة | int | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

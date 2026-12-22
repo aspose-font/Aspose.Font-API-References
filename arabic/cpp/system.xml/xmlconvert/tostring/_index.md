@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToString. تقوم بتحويل القيمة Boolean إلى String في C++."
+description: "طريقة System::Xml::XmlConvert::ToString. يحول القيمة المنطقية Boolean إلى سلسلة String في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml/xmlconvert/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/tostring/
 ## XmlConvert::ToString(bool) method
 
 
-يقوم بتحويل الـ[Boolean](../../../system/boolean/) إلى [String](../../../system/string/).
+يحول الـ[Boolean](../../../system/boolean/) إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(bool value)
@@ -19,11 +19,11 @@ static String System::Xml::XmlConvert::ToString(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد تحويلها. |
+| القيمة | bool | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
-تمثيل نصي للـ[Boolean](../../../system/boolean/)، أي \"true\" أو \"false\".
+تمثيل نصي للـ[Boolean](../../../system/boolean/)، أي "true" أو "false".
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ static String System::Xml::XmlConvert::ToString(bool value)
 ## XmlConvert::ToString(char16_t) method
 
 
-يقوم بتحويل الـ[Char](../../../system/char/) إلى [String](../../../system/string/).
+يحول الـ[Char](../../../system/char/) إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(char16_t value)
@@ -43,7 +43,7 @@ static String System::Xml::XmlConvert::ToString(char16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char16_t | القيمة المراد تحويلها. |
+| القيمة | char16_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ static String System::Xml::XmlConvert::ToString(char16_t value)
 ## XmlConvert::ToString(DateTime) method
 
 
-يقوم بتحويل الـ[DateTime](../../../system/datetime/) إلى [String](../../../system/string/).
+يحول الـ[DateTime](../../../system/datetime/) إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTime value)
@@ -67,11 +67,11 @@ static String System::Xml::XmlConvert::ToString(DateTime value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | DateTime | القيمة المراد تحويلها. |
+| القيمة | DateTime | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
-تمثيل نصي للـ[DateTime](../../../system/datetime/) بالتنسيق yyyy-MM-ddTHH:mm:ss حيث 'T' هو حرف ثابت.
+تمثيل نصي للـ[DateTime](../../../system/datetime/) بالتنسيق yyyy-MM-ddTHH:mm:ss حيث أن 'T' هو حرف ثابت.
 
 ## انظر أيضًا
 
@@ -83,7 +83,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value)
 ## XmlConvert::ToString(DateTime, const String\&) method
 
 
-يقوم بتحويل الـ[DateTime](../../../system/datetime/) إلى [String](../../../system/string/).
+يحول الـ[DateTime](../../../system/datetime/) إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTime value, const String &format)
@@ -92,8 +92,8 @@ static String System::Xml::XmlConvert::ToString(DateTime value, const String &fo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | DateTime | القيمة المراد تحويلها. |
-| صيغة | const String\& | هيكل الصيغة الذي يحدد كيفية عرض السلسلة المحوَّلة. تشمل الصيغ الصالحة \"yyyy-MM-ddTHH:mm:sszzzzzz\" ومجموعاتها الفرعية. |
+| القيمة | DateTime | القيمة المراد تحويلها. |
+| صيغة | const String\& | هيكل الصيغة الذي يحدد كيفية عرض السلسلة المحوّلة. تشمل الصيغ الصالحة "yyyy-MM-ddTHH:mm:sszzzzzz" ومجموعاتها الفرعية. |
 
 ### ReturnValue
 
@@ -109,7 +109,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, const String &fo
 ## XmlConvert::ToString(DateTime, XmlDateTimeSerializationMode) method
 
 
-يقوم بتحويل الـ[DateTime](../../../system/datetime/) إلى [String](../../../system/string/) باستخدام [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/) المحدد.
+يحول الـ[DateTime](../../../system/datetime/) إلى الـ[String](../../../system/string/) باستخدام وضع [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/) المحدد.
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSerializationMode dateTimeOption)
@@ -123,7 +123,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSeria
 
 ### ReturnValue
 
-مكافئ [String](../../../system/string/) للـ[DateTime](../../../system/datetime/).
+نص [String](../../../system/string/) مكافئ للـ[DateTime](../../../system/datetime/).
 
 ## انظر أيضًا
 
@@ -136,7 +136,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSeria
 ## XmlConvert::ToString(DateTimeOffset) method
 
 
-يقوم بتحويل الـ[DateTimeOffset](../../../system/datetimeoffset/) المزوَّد إلى [String](../../../system/string/).
+يحول الـ[DateTimeOffset](../../../system/datetimeoffset/) المزوّد إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
@@ -149,7 +149,7 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
 
 ### ReturnValue
 
-تمثيل [String](../../../system/string/) للـ[DateTimeOffset](../../../system/datetimeoffset/) المزوَّد.
+تمثيل نصي للـ[String](../../../system/string/) للـ[DateTimeOffset](../../../system/datetimeoffset/) المزوّد.
 
 ## انظر أيضًا
 
@@ -161,7 +161,7 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
 ## XmlConvert::ToString(DateTimeOffset, const String\&) method
 
 
-يقوم بتحويل الـ[DateTimeOffset](../../../system/datetimeoffset/) المزوَّد إلى [String](../../../system/string/) بالتنسيق المحدد.
+يحول الـ[DateTimeOffset](../../../system/datetimeoffset/) المزوّد إلى الـ[String](../../../system/string/) بالتنسيق المحدد.
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const String &format)
@@ -171,11 +171,11 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const Stri
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | DateTimeOffset | الـ[DateTimeOffset](../../../system/datetimeoffset/) المراد تحويله. |
-| format | const String\& | الصيغة التي يتم تحويل **s** إليها. يمكن أن يكون معامل الصيغة أي مجموعة فرعية من توصية W3C لنوع XML dateTime. لمزيد من المعلومات، راجع قسم [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) من مواصفة XML [Schema](../../../system.xml.schema/). |
+| format | const String\& | الصيغة التي يتم تحويل **s** إليها. يمكن أن يكون معامل الصيغة أي مجموعة فرعية من توصية W3C لنوع XML dateTime. لمزيد من المعلومات، راجع قسم [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) من مواصفات XML [Schema](../../../system.xml.schema/). |
 
 ### ReturnValue
 
-تمثيل [String](../../../system/string/) في الصيغة المحددة للـ [DateTimeOffset](../../../system/datetimeoffset/) المزوَّد.
+تمثيل نصي للـ[String](../../../system/string/) بالتنسيق المحدد للـ[DateTimeOffset](../../../system/datetimeoffset/) المزوّد.
 
 ## انظر أيضًا
 
@@ -187,7 +187,7 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const Stri
 ## XmlConvert::ToString(Decimal) method
 
 
-يحوِّل الـ [Decimal](../../../system/decimal/) إلى [String](../../../system/string/).
+يحول الـ[Decimal](../../../system/decimal/) إلى الـ[String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(Decimal value)
@@ -196,7 +196,7 @@ static String System::Xml::XmlConvert::ToString(Decimal value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Decimal | القيمة المراد تحويلها. |
+| القيمة | Decimal | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -212,7 +212,7 @@ static String System::Xml::XmlConvert::ToString(Decimal value)
 ## XmlConvert::ToString(double) method
 
 
-يحوِّل الـ [Double](../../../system/double/) إلى [String](../../../system/string/).
+يحوّل الـ [Double](../../../system/double/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(double value)
@@ -221,7 +221,7 @@ static String System::Xml::XmlConvert::ToString(double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد تحويلها. |
+| القيمة | double | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -236,7 +236,7 @@ static String System::Xml::XmlConvert::ToString(double value)
 ## XmlConvert::ToString(float) method
 
 
-يحوِّل الـ [Single](../../../system/single/) إلى [String](../../../system/string/).
+يحوّل الـ [Single](../../../system/single/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(float value)
@@ -245,7 +245,7 @@ static String System::Xml::XmlConvert::ToString(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تحويلها. |
+| القيمة | float | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -260,7 +260,7 @@ static String System::Xml::XmlConvert::ToString(float value)
 ## XmlConvert::ToString(Guid) method
 
 
-يحوِّل الـ [Guid](../../../system/guid/) إلى [String](../../../system/string/).
+يحوّل الـ [Guid](../../../system/guid/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(Guid value)
@@ -269,7 +269,7 @@ static String System::Xml::XmlConvert::ToString(Guid value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Guid | القيمة المراد تحويلها. |
+| القيمة | Guid | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -285,7 +285,7 @@ static String System::Xml::XmlConvert::ToString(Guid value)
 ## XmlConvert::ToString(int16_t) method
 
 
-يحوِّل الـ [Int16](../../../system/int16/) إلى [String](../../../system/string/).
+يحوّل الـ [Int16](../../../system/int16/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(int16_t value)
@@ -294,7 +294,7 @@ static String System::Xml::XmlConvert::ToString(int16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int16_t | القيمة المراد تحويلها. |
+| القيمة | int16_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -309,7 +309,7 @@ static String System::Xml::XmlConvert::ToString(int16_t value)
 ## XmlConvert::ToString(int32_t) method
 
 
-يحوِّل الـ [Int32](../../../system/int32/) إلى [String](../../../system/string/).
+يحوّل الـ [Int32](../../../system/int32/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(int32_t value)
@@ -318,7 +318,7 @@ static String System::Xml::XmlConvert::ToString(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة المراد تحويلها. |
+| القيمة | int32_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -333,7 +333,7 @@ static String System::Xml::XmlConvert::ToString(int32_t value)
 ## XmlConvert::ToString(int64_t) method
 
 
-يحوِّل الـ [Int64](../../../system/int64/) إلى [String](../../../system/string/).
+يحوّل الـ [Int64](../../../system/int64/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(int64_t value)
@@ -342,7 +342,7 @@ static String System::Xml::XmlConvert::ToString(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد تحويلها. |
+| القيمة | int64_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -357,7 +357,7 @@ static String System::Xml::XmlConvert::ToString(int64_t value)
 ## XmlConvert::ToString(int8_t) method
 
 
-يحوِّل الـ [SByte](../../../system/sbyte/) إلى [String](../../../system/string/).
+يحوّل الـ [SByte](../../../system/sbyte/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(int8_t value)
@@ -366,7 +366,7 @@ static String System::Xml::XmlConvert::ToString(int8_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int8_t | القيمة المراد تحويلها. |
+| القيمة | int8_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -381,7 +381,7 @@ static String System::Xml::XmlConvert::ToString(int8_t value)
 ## XmlConvert::ToString(TimeSpan) method
 
 
-يحوِّل الـ [TimeSpan](../../../system/timespan/) إلى [String](../../../system/string/).
+يحوّل الـ [TimeSpan](../../../system/timespan/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(TimeSpan value)
@@ -390,7 +390,7 @@ static String System::Xml::XmlConvert::ToString(TimeSpan value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | TimeSpan | القيمة المراد تحويلها. |
+| القيمة | TimeSpan | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -406,7 +406,7 @@ static String System::Xml::XmlConvert::ToString(TimeSpan value)
 ## XmlConvert::ToString(uint16_t) method
 
 
-يحوِّل الـ [UInt16](../../../system/uint16/) إلى [String](../../../system/string/).
+يحوّل الـ [UInt16](../../../system/uint16/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(uint16_t value)
@@ -415,7 +415,7 @@ static String System::Xml::XmlConvert::ToString(uint16_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint16_t | القيمة المراد تحويلها. |
+| القيمة | uint16_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -430,7 +430,7 @@ static String System::Xml::XmlConvert::ToString(uint16_t value)
 ## XmlConvert::ToString(uint32_t) method
 
 
-يحوِّل الـ [UInt32](../../../system/uint32/) إلى [String](../../../system/string/).
+يحوّل الـ [UInt32](../../../system/uint32/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(uint32_t value)
@@ -439,7 +439,7 @@ static String System::Xml::XmlConvert::ToString(uint32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد تحويلها. |
+| القيمة | uint32_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
@@ -454,7 +454,7 @@ static String System::Xml::XmlConvert::ToString(uint32_t value)
 ## XmlConvert::ToString(uint64_t) method
 
 
-يحوّل [UInt64](../../../system/uint64/) إلى [String](../../../system/string/).
+يحوّل الـ [UInt64](../../../system/uint64/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(uint64_t value)
@@ -463,11 +463,11 @@ static String System::Xml::XmlConvert::ToString(uint64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد تحويلها. |
+| القيمة | uint64_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
-تمثيل نصي للـ [UInt64](../../../system/uint64/).
+تمثيل نصي لـ [UInt64](../../../system/uint64/).
 
 ## انظر أيضًا
 
@@ -478,7 +478,7 @@ static String System::Xml::XmlConvert::ToString(uint64_t value)
 ## XmlConvert::ToString(uint8_t) method
 
 
-يحوّل [Byte](../../../system/byte/) إلى [String](../../../system/string/).
+يقوم بتحويل [Byte](../../../system/byte/) إلى [String](../../../system/string/).
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(uint8_t value)
@@ -487,11 +487,11 @@ static String System::Xml::XmlConvert::ToString(uint8_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint8_t | القيمة المراد تحويلها. |
+| القيمة | uint8_t | القيمة المراد تحويلها. |
 
 ### ReturnValue
 
-تمثيل نصي للـ [Byte](../../../system/byte/).
+تمثيل نصي لـ [Byte](../../../system/byte/).
 
 ## انظر أيضًا
 

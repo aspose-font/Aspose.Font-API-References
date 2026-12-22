@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::TransformChain::idx_get طريقة"
+title: "طريقة System::Security::Cryptography::Xml::TransformChain::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة idx_get من فئة System::Security::Cryptography::Xml::TransformChain في C++."
+description: "كيفية استخدام طريقة idx_get في فئة System::Security::Cryptography::Xml::TransformChain بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/transformchain/idx_get/

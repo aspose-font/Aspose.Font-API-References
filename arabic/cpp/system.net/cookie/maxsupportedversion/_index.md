@@ -19,7 +19,7 @@ static const int32_t System::Net::Cookie::MaxSupportedVersion
 ## ملاحظات
 
 
-الإصدار الأقصى المدعوم.
+الإصدار المدعوم الأقصى.
 ## انظر أيضًا
 
 * Class [Cookie](../)

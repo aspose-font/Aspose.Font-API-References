@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::ObjectModel::Collection::IndexOf"
+title: "System::Collections::ObjectModel::Collection::IndexOf طريقة"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::IndexOf. تبحث عن العنصر في المجموعة في C++."
+description: "System::Collections::ObjectModel::Collection::IndexOf طريقة. يبحث عن العنصر في المجموعة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.objectmodel/collection/indexof/
@@ -23,7 +23,7 @@ int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) cons
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of first occurrence of specified item or -1 if not found.
 
 ## انظر أيضًا
 

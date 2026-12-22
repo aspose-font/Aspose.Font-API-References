@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Rectangle::ToString"
+title: "System::Drawing::Rectangle::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::ToString. تُرجِع تمثيل السلسلة للكائن الحالي في C++."
+description: "System::Drawing::Rectangle::ToString طريقة. تُرجع تمثيل السلسلة للكائن الحالي في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.drawing/rectangle/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectangle/tostring/
 ## Rectangle::ToString method
 
 
-يرجع تمثيل النص للكائن الحالي.
+يرجع تمثيل السلسلة للكائن الحالي.
 
 ```cpp
 String System::Drawing::Rectangle::ToString() const

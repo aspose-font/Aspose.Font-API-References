@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::ObjectModel::Collection::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::ObjectModel::Collection::Remove. تزيل العنصر المحدد في C++."
+description: "طريقة System::Collections::ObjectModel::Collection::Remove. يزيل العنصر المحدد في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections.objectmodel/collection/remove/
@@ -23,7 +23,7 @@ bool System::Collections::ObjectModel::Collection<T>::Remove(const T &item) over
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر وإزالته، وإلا خاطئ.
+صحيح إذا تم العثور على العنصر وإزالته، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

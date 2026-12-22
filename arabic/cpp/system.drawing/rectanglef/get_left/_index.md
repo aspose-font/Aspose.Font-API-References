@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/get_left/
 ## RectangleF::get_Left method
 
 
-يعيد إحداثي X للحافة اليسرى للمستطيل الممثل بواسطة الكائن الحالي.
+يعيد إحداثي X للحافة اليسرى للمستطيل الممثّل بواسطة الكائن الحالي.
 
 ```cpp
 float System::Drawing::RectangleF::get_Left() const

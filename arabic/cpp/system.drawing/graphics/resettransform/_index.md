@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/graphics/resettransform/
 ## Graphics::ResetTransform method
 
 
-يعيد تعيين مصفوفة التحويل العالمي للكائن الحالي لتصبح مصفوفة هوية.
+يعيد تعيين مصفوفة التحويل العالمية للكائن الحالي لتصبح مصفوفة هوية.
 
 ```cpp
 void System::Drawing::Graphics::ResetTransform()

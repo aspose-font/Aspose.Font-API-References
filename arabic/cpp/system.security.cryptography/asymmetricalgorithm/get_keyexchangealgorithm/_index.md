@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm طريقة"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm method. يحصل على خوارزمية تبادل المفاتيح للاستخدام في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm طريقة. يحصل على خوارزمية تبادل المفاتيح للاستخدام في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/get_keyexchangealgorithm/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExcha
 
 ### ReturnValue
 
-Algorithm name.
+اسم الخوارزمية.
 
 ## انظر أيضًا
 

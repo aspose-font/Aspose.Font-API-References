@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA512::ComputeHash method"
+title: "System::Security::Cryptography::HMACSHA512::ComputeHash طريقة"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::HMACSHA512::ComputeHash method. يحسب HMAC في C++."
+description: "System::Security::Cryptography::HMACSHA512::ComputeHash طريقة. يحسب HMAC في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/hmacsha512/computehash/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HMACSHA512::ComputeHash(const 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مخزن المصدر. |
 
 ### ReturnValue
 

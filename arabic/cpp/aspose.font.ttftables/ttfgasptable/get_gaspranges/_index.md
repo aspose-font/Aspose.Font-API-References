@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges"
 linktitle: "get_GaspRanges"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges طريقة. القائمة التي تحتوي على سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges. توفر قائمة سجلات GaspRange سلوكيات موصى بها لأحجام ppem المختلفة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfgasptable/get_gaspranges/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfgasptable/get_gaspranges/
 ## TtfGaspTable::get_GaspRanges method
 
 
-القائمة التي تحتوي على سجلات [GaspRange](../gasprange/) توفر سلوكيات موصى بها لأحجام ppem المختلفة.
+توفر قائمة سجلات [GaspRange](../gasprange/) سلوكيات موصى بها لأحجام ppem المختلفة.
 
 ```cpp
 System::SharedPtr<System::Collections::Generic::List<TtfGaspTable::GaspRange>> Aspose::Font::TtfTables::TtfGaspTable::get_GaspRanges()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::set_Alignment طريقة"
+title: "طريقة System::Drawing::StringFormat::set_Alignment"
 linktitle: "set_Alignment"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::StringFormat::set_Alignment طريقة. يضبط محاذاة أفقية للسلسلة في C++."
+description: "طريقة System::Drawing::StringFormat::set_Alignment. تُحدد المحاذاة الأفقية للسلسلة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.drawing/stringformat/set_alignment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/set_alignment/
 ## StringFormat::set_Alignment method
 
 
-يضبط محاذاة النص أفقياً.
+يضبط محاذاة السلسلة أفقياً.
 
 ```cpp
 void System::Drawing::StringFormat::set_Alignment(StringAlignment value)
@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_Alignment(StringAlignment value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | StringAlignment | القيمة المراد تعيينها |
+| القيمة | StringAlignment | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

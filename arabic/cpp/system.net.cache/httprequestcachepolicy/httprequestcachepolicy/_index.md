@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy منشئ"
+title: "منشئ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy منشئ. ينشئ مثيلاً جديداً في C++."
+description: "منشئ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy. ينشئ مثيلاً جديدًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
@@ -54,7 +54,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | يتحكم في سلوك التخزين المؤقت للموارد. |
-| ageOrFreshOrStale | TimeSpan | كمية من الوقت. |
+| ageOrFreshOrStale | TimeSpan | مدة زمنية. |
 
 ## انظر أيضًا
 
@@ -77,7 +77,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | يتحكم في سلوك التخزين المؤقت للموارد. |
 | maxAge | TimeSpan | الحد الأقصى للعمر المسموح به للموارد. |
-| freshOrStale | TimeSpan | كمية من الوقت. |
+| freshOrStale | TimeSpan | مدة زمنية. |
 
 ## انظر أيضًا
 
@@ -100,7 +100,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | يتحكم في سلوك التخزين المؤقت للموارد. |
 | maxAge | TimeSpan | الحد الأقصى للعمر المسموح به للموارد. |
-| freshOrStale | TimeSpan | كمية من الوقت. |
+| freshOrStale | TimeSpan | مدة زمنية. |
 | cacheSyncDate | DateTime | الوقت الذي يجب فيه إعادة التحقق من صحة الموارد المخزنة في الذاكرة المؤقتة. |
 
 ## انظر أيضًا
@@ -123,7 +123,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المستوى | HttpRequestCacheLevel | سلوك التخزين المؤقت للموارد. |
+| level | HttpRequestCacheLevel | سلوك التخزين المؤقت للموارد. |
 
 ## انظر أيضًا
 

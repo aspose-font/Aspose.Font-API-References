@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::operator= طريقة"
+title: "طريقة System::Threading::ThreadPool::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::operator= طريقة. لا نسخ في C++."
+description: "طريقة System::Threading::ThreadPool::operator= . لا توجد نسخة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.threading/threadpool/operator=/
@@ -18,7 +18,6 @@ void System::Threading::ThreadPool::operator=(const ThreadPool &)=delete
 
 ## انظر أيضًا
 
-* Class [ThreadPool](../)
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

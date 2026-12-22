@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::EqualsLiteral field"
+title: "System::Net::Cookie::EqualsLiteral حقل"
 linktitle: "EqualsLiteral"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Cookie::EqualsLiteral field. الفاصل المستخدم لفصل اسم السمة وقيمتها في C++."
+description: "System::Net::Cookie::EqualsLiteral حقل. الفاصل الذي يُستخدم لفصل الاسم والقيمة لسمة في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system.net/cookie/equalsliteral/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookie/equalsliteral/
 ## EqualsLiteral field
 
 
-الفاصل المستخدم لفصل الاسم والقيمة لسمة.
+الفاصل المستخدم لفصل اسم السمة عن قيمتها.
 
 ```cpp
 static const String System::Net::Cookie::EqualsLiteral

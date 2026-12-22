@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Oid::get_FriendlyName"
+title: "System::Security::Cryptography::Oid::get_FriendlyName طريقة"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::Oid::get_FriendlyName. يحصل على الاسم الودي للعنصر في C++."
+description: "System::Security::Cryptography::Oid::get_FriendlyName طريقة. يحصل على اسم صديق للمستخدم للكائن في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.security.cryptography/oid/get_friendlyname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/oid/get_friendlyname/
 ## Oid::get_FriendlyName method
 
 
-يحصل على الاسم الودي للكائن.
+الحصول على الاسم الودي للكائن.
 
 ```cpp
 String System::Security::Cryptography::Oid::get_FriendlyName() const
@@ -19,7 +19,7 @@ String System::Security::Cryptography::Oid::get_FriendlyName() const
 
 ### ReturnValue
 
-اسم العنصر الودي.
+اسم كائن صديق للمستخدم.
 
 ## انظر أيضًا
 

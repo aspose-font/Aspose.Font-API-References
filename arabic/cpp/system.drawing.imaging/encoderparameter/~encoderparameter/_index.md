@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::EncoderParameter::~EncoderParameter"
-linktitle: "~EncoderParameter"
+title: "set_Encoder"
+linktitle: "System::Drawing::Imaging::EncoderParameter::set_Encoder طريقة. يربط كائن Encoder المحدد مع كائن EncoderParameter الحالي في C++."
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::EncoderParameter::~EncoderParameter طريقة. المُدمّر في C++."
+description: "يربط الكائن [Encoder](../../encoder/) المحدد مع كائن [EncoderParameter](../) الحالي."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.imaging/encoderparameter/~encoderparameter/

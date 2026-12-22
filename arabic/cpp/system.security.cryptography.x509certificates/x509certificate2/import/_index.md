@@ -4,7 +4,7 @@ linktitle: "Import"
 second_title: "Aspose.Font لـ C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import طريقة. يستورد المعلومات من بيانات الشهادة المحددة في C++."
 type: docs
-weight: 2400
+weight: 1800
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate2/import/
 ---
 ## X509Certificate2::Import(const ByteArrayPtr\&) method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
+| بيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
 
 ## انظر أيضًا
 
@@ -39,8 +39,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | بيانات شهادة X.509. |
-| password | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| بيانات | const ByteArrayPtr\& | بيانات شهادة X.509. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -63,8 +63,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
-| password | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| بيانات | const ByteArrayPtr\& | اسم ملف الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -108,7 +108,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم ملف الشهادة. |
-| password | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const SecureStringPtr\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا
@@ -132,7 +132,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | const String\& | اسم ملف الشهادة. |
-| password | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
+| كلمة المرور | const String\& | كلمة المرور المطلوبة للوصول إلى بيانات الشهادة. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## انظر أيضًا

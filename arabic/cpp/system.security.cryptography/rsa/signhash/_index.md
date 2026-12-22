@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::RSA::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::SignHash. تحسب التوقيع للقيمة التجزئة المحددة في C++."
+description: "طريقة System::Security::Cryptography::RSA::SignHash. يحسب التوقيع للقيمة التجزئة المحددة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/rsa/signhash/
@@ -19,9 +19,9 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::SignHash(ByteArrayPtr 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهاش | ByteArrayPtr | قيمة التجزئة. |
+| تجزئة | ByteArrayPtr | قيمة التجزئة. |
 | hash_algorithm | HashAlgorithmName | خوارزمية التجزئة. |
-| padding | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع توقيع [RSA](../) للتجزئة المحددة. |
+| padding | SharedPtr\<RSASignaturePadding\> | وضع الحشو. إرجاع توقيع [RSA](../) للقيمة التجزئة المحددة. |
 
 ## انظر أيضًا
 

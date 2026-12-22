@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::get_Source طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Source"
 linktitle: "get_Source"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Source طريقة. يرجع مصدر معرف الموارد الموحد (URI) للمعلومات في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaDocumentation::get_Source. تُرجع مصدر معرف المورد الموحد (URI) للمعلومات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemadocumentation/get_source/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaDocumentation::get_Source()
 
 ### ReturnValue
 
-مرجع URI. القيمة الافتراضية هي [String::Empty](../../../system/string/empty/). اختياري.
+مرجع URI. الافتراضي هو [String::Empty](../../../system/string/empty/). اختياري.
 
 ## انظر أيضًا
 

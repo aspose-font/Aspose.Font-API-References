@@ -19,12 +19,12 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | مخزن مؤقت لقراءة البيانات منه. |
-| إزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
-| size | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
+| الذاكرة المؤقتة | System::ArrayPtr\<uint8_t\> | مخزن مؤقت لقراءة البيانات منه. |
+| الإزاحة | int32_t | الإزاحة بالبايت في المصفوفة المحددة. |
+| الحجم | int32_t | عدد البايتات في المصفوفة المحددة بدءًا من المعامل 'offset'. |
 | socketFlags | SocketFlags | سلوك الإرسال. |
-| استدعاء رد | AsyncCallback | استدعاء رد نداء سيتم استدعاؤه عندما تكتمل العملية. |
-| الحالة | System::SharedPtr\<Object\> | البيانات التي يوفرها المستخدم وتُستخدم لتحديد كل عملية إرسال غير متزامنة بشكل فريد. |
+| دالة رد الاتصال | AsyncCallback | دالة رد سيتم استدعاؤها عند اكتمال العملية. |
+| الحالة | System::SharedPtr\<Object\> | بيانات يقدمها المستخدم تُستخدم لتحديد كل عملية إرسال غير متزامنة بشكل فريد. |
 
 ### ReturnValue
 
@@ -37,7 +37,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Http::HttpClientHandler::HttpClientHandler"
+title: "System::Net::Http::HttpClientHandler::HttpClientHandler مُنشئ"
 linktitle: "HttpClientHandler"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::HttpClientHandler::HttpClientHandler. معلومات RTTI في C++."
+description: "System::Net::Http::HttpClientHandler::HttpClientHandler مُنشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httpclienthandler/httpclienthandler/

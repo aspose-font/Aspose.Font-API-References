@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::KeyInfoX509Data::KeyInfoX509Data"
 linktitle: "KeyInfoX509Data"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ KeyInfoX509Data لفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
+description: "كيفية استخدام منشئ KeyInfoX509Data من الفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/keyinfox509data/

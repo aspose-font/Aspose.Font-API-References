@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSA::SignData"
+title: "System::Security::Cryptography::RSA::SignData طريقة"
 linktitle: "SignData"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSA::SignData. تحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، وتوقع النتيجة في C++."
+description: "System::Security::Cryptography::RSA::SignData طريقة. يحسب قيمة التجزئة لمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، ويوقع النتيجة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.security.cryptography/rsa/signdata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/signdata/
 ## RSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-يحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، ويوقع النتيجة.
+حساب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، وتوقيع النتيجة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -19,9 +19,9 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) لبيانات الإدخال. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 ## RSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-يحسب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، ويوقع النتيجة.
+حساب قيمة التجزئة للمصفوفة البيانات المحددة باستخدام خوارزمية التجزئة المحددة والحشو، وتوقيع النتيجة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -43,11 +43,11 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
-| إزاحة | int32_t | الإزاحة في **data**. |
-| count | int32_t | عدد البايتات لاستخدامها كبيانات إدخال. |
+| بيانات | const ByteArrayPtr\& | مصفوفة البيانات المدخلة. |
+| الإزاحة | int32_t | الإزاحة في **data**. |
+| عدد | int32_t | عدد البايتات لاستخدامها كبيانات مدخلة. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) لبيانات الإدخال. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا
 
@@ -60,7 +60,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 ## RSA::SignData(const StreamPtr\&, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-يحسب قيمة التجزئة لتدفق البيانات الثنائية المحدد باستخدام خوارزمية التجزئة المحددة والحشو، ويوقع النتيجة.
+يحسب قيمة التجزئة لتدفق البيانات الثنائي المحدد باستخدام خوارزمية التجزئة المحددة والحشو، ويوقع النتيجة.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -69,9 +69,9 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | const StreamPtr\& | تيار ثنائي. |
+| دفق | const StreamPtr\& | دفق ثنائي. |
 | hash_algorithm | const HashAlgorithmName\& | خوارزمية التجزئة. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) لبيانات الإدخال. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | وضع الحشو. إرجاع توقيع [RSA](../) للبيانات المدخلة. |
 
 ## انظر أيضًا
 

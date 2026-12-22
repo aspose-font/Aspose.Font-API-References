@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_FontType طريقة"
+title: "طريقة Aspose::Font::Sources::FontDefinition::get_FontType"
 linktitle: "get_FontType"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FontType طريقة. يحصل على نوع الخط في C++."
+description: "طريقة Aspose::Font::Sources::FontDefinition::get_FontType. يحصل على نوع الخط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.sources/fontdefinition/get_fonttype/

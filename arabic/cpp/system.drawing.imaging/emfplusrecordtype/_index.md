@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EmfPlusRecordType تعداد"
+title: "System::Drawing::Imaging::EmfPlusRecordType enum"
 linktitle: "EmfPlusRecordType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::EmfPlusRecordType تعداد. يمثل الطرق التي يمكن استخدامها مع ملف ميتا لقراءة وكتابة أوامر الرسومات في C++."
+description: "System::Drawing::Imaging::EmfPlusRecordType enum. يمثل الطرق التي يمكن استخدامها مع ملف ميتا لقراءة وكتابة أوامر الرسومات في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing.imaging/emfplusrecordtype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/emfplusrecordtype/
 ## EmfPlusRecordType enum
 
 
-يمثل الطرق التي يمكن استخدامها مع ملف ميتافيل لقراءة وكتابة أوامر رسومية.
+يمثل الأساليب التي يمكن استخدامها مع ملف ميتا لقراءة وكتابة أوامر رسومية.
 
 ```cpp
 enum class EmfPlusRecordType
@@ -58,31 +58,31 @@ enum class EmfPlusRecordType
 | EmfSetWorldTransform | 35 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | EmfModifyWorldTransform | 36 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | EmfSelectObject | 37 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfCreatePen | 38 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfCreateBrushIndirect | 39 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfDeleteObject | 40 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfAngleArc | 41 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfEllipse | 42 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfRectangle | 43 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfRoundRect | 44 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfRoundArc | 45 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfChord | 46 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfPie | 47 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfSelectPalette | 48 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfCreatePalette | 49 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfSetPaletteEntries | 50 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfResizePalette | 51 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfRealizePalette | 52 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfExtFloodFill | 53 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfLineTo | 54 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfArcTo | 55 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfPolyDraw | 56 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfSetArcDirection | 57 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfSetMiterLimit | 58 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfBeginPath | 59 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfEndPath | 60 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfCloseFigure | 61 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| EmfFillPath | 62 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إنشاء قلم Emf | 38 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إنشاء فرشاة غير مباشرة Emf | 39 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| حذف كائن Emf | 40 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| قوس زاوية Emf | 41 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إهليلج Emf | 42 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| مستطيل Emf | 43 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| مستطيل مستدير Emf | 44 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| قوس مستدير Emf | 45 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| وتر Emf | 46 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| فطيرة Emf | 47 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| اختيار لوحة ألوان Emf | 48 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إنشاء لوحة ألوان Emf | 49 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| تعيين مدخلات لوحة ألوان Emf | 50 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| تغيير حجم لوحة ألوان Emf | 51 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| تحقق من لوحة ألوان Emf | 52 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| ملء فيض ممتد Emf | 53 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| خط إلى Emf | 54 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| قوس إلى Emf | 55 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| رسم متعدد Emf | 56 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| تعيين اتجاه القوس Emf | 57 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| تعيين حد القطع Emf | 58 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| بدء مسار Emf | 59 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إنهاء مسار Emf | 60 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| إغلاق الشكل Emf | 61 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
+| ملء المسار Emf | 62 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | EmfStrokeAndFillPath | 63 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | EmfStrokePath | 64 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | EmfFlattenPath | 65 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
@@ -147,24 +147,24 @@ enum class EmfPlusRecordType
 | EmfPlusRecordBase | 16384 | ارجع إلى "Enhanced-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | Invalid | 16384 | بيانات غير صالحة. |
 | الرأس | 16385 | يحدد سجلاً هو رأس EMF+. |
-| Min | 16385 | القيمة الدنيا لهذا التعداد. |
-| EndOfFile | 16386 | يحدد سجلاً يعلّم السجل الأخير لـ EMF+ في ملف تعريف. |
-| تعليق | 16387 | ارجع إلى System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
+| الحد الأدنى | 16385 | القيمة الدنيا لهذا التعداد. |
+| EndOfFile | 16386 | يحدد سجلاً يعلّم السجل الأخير لـ EMF+ في ملف الميتا. |
+| Comment | 16387 | ارجع إلى System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
 | GetDC | 16388 | ارجع إلى [System::Drawing::Graphics::GetHdc](../../system.drawing/graphics/gethdc/). |
-| MultiFormatStart | 16389 | يحدد بداية قسم متعدد الصيغ. |
-| MultiFormatSection | 16390 | يحدد قسمًا متعدد الصيغ. |
-| MultiFormatEnd | 16391 | يحدد نهاية قسم متعدد الصيغ. |
-| Object | 16392 | يحدد كائنًا. |
+| MultiFormatStart | 16389 | يُشير إلى بداية قسم متعدد الصيغ. |
+| MultiFormatSection | 16390 | يُشير إلى قسم متعدد الصيغ. |
+| MultiFormatEnd | 16391 | يُشير إلى نهاية قسم متعدد الصيغ. |
+| Object | 16392 | يُشير إلى كائن. |
 | Clear | 16393 | ارجع إلى [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
-| FillRects | 16394 | ارجع إلى Overload:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) الطرق. |
-| DrawRects | 16395 | ارجع إلى Overload:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) الطرق. |
-| FillPolygon | 16396 | ارجع إلى Overload:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) الطرق. |
-| DrawLines | 16397 | ارجع إلى Overload:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) الطرق. |
-| FillEllipse | 16398 | ارجع إلى Overload:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) الطرق. |
-| DrawEllipse | 16399 | ارجع إلى Overload:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) الطرق. |
-| FillPie | 16400 | ارجع إلى Overload:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) الطرق. |
-| DrawPie | 16401 | ارجع إلى Overload:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) الطرق. |
-| DrawArc | 16402 | ارجع إلى Overload:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) الطرق. |
+| FillRects | 16394 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) الطرق. |
+| DrawRects | 16395 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) الطرق. |
+| FillPolygon | 16396 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) الطرق. |
+| DrawLines | 16397 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) الطرق. |
+| FillEllipse | 16398 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) الطرق. |
+| DrawEllipse | 16399 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) الطرق. |
+| FillPie | 16400 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) الطرق. |
+| DrawPie | 16401 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) الطرق. |
+| DrawArc | 16402 | ارجع إلى التحميل الزائد:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) الطرق. |
 | FillRegion | 16403 | ارجع إلى System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
 | FillPath | 16404 | ارجع إلى System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
 | DrawPath | 16405 | ارجع إلى System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
@@ -184,7 +184,7 @@ enum class EmfPlusRecordType
 | SetCompositingMode | 16419 | ارجع إلى System::Drawing::Graphics::CompositingMode. |
 | SetCompositingQuality | 16420 | ارجع إلى System::Drawing::Graphics::CompositingQuality. |
 | Save | 16421 | ارجع إلى [System::Drawing::Graphics::Save](../../system.drawing/graphics/save/). |
-| استعادة | 16422 | ارجع إلى System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
+| Restore | 16422 | ارجع إلى System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
 | BeginContainer | 16423 | ارجع إلى [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) الطرق. |
 | BeginContainerNoParams | 16424 | ارجع إلى [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) الطرق. |
 | EndContainer | 16425 | ارجع إلى System::Drawing::Graphics::EndContainer(System::Drawing::Drawing2D::GraphicsContainer). |
@@ -200,8 +200,8 @@ enum class EmfPlusRecordType
 | SetClipPath | 16435 | ارجع إلى Overload:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) الطرق. |
 | SetClipRegion | 16436 | ارجع إلى Overload:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) الطرق. |
 | OffsetClip | 16437 | ارجع إلى Overload:System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/) الطرق. |
-| DrawDriverString | 16438 | يحدد سلسلة أحرف، موقعًا، ومعلومات تنسيق. |
-| Max | 16438 | القيمة القصوى لهذا التعداد. |
+| DrawDriverString | 16438 | يحدد سلسلة أحرف وموقع ومعلومات تنسيق. |
+| MAX | 16438 | القيمة القصوى لهذا التعداد. |
 | الإجمالي | 16439 | مستخدم داخليًا. |
 | WmfRecordBase | 65536 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | WmfSaveDC | 65566 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
@@ -221,7 +221,7 @@ enum class EmfPlusRecordType
 | WmfSelectClipRegion | 65836 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | WmfSelectObject | 65837 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | WmfSetTextAlign | 65838 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
-| WmfResizePalette | 65849 | يزيد أو يقلل حجم لوحة الألوان المنطقية بناءً على القيمة المحددة. |
+| WmfResizePalette | 65849 | يزيد أو يقلل حجم لوحة ألوان منطقية بناءً على القيمة المحددة. |
 | WmfDibCreatePatternBrush | 65858 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | WmfSetLayout | 65865 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |
 | WmfDeleteObject | 66032 | ارجع إلى "Windows-Format Metafiles" في قسم GDI من مكتبة MSDN. |

@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.rendering/iglyphoutlinepainter/moveto/
 يعالج عملية MoveTo.
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo(System::SharedPtr<Aspose::Font::RenderingPath::MoveTo> moveTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::MoveTo(const System::SharedPtr<Aspose::Font::RenderingPath::MoveTo> &moveTo)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| moveTo | System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\> | مرجع MoveTo |
+| moveTo | const System::SharedPtr\<Aspose::Font::RenderingPath::MoveTo\>\& | مرجع MoveTo |
 
 ## انظر أيضًا
 

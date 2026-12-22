@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/capture/get_index/
 ## Capture::get_Index method
 
 
-يحصل على فهرس السلسلة الفرعية الملتقطة.
+يحصل على فهرس الجزء الملتقط.
 
 ```cpp
 int System::Text::RegularExpressions::Capture::get_Index() const
@@ -19,7 +19,7 @@ int System::Text::RegularExpressions::Capture::get_Index() const
 
 ### ReturnValue
 
-فهرس بداية الجزء الملتقط.
+[Index](../../../system/index/) of beginning of captured substring.
 
 ## انظر أيضًا
 

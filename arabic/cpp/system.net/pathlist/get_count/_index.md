@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::PathList::get_Count"
+title: "System::Net::PathList::get_Count طريقة"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::PathList::get_Count. تُرجع عدد العناصر في C++."
+description: "System::Net::PathList::get_Count طريقة. تُرجِع عدد العناصر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/pathlist/get_count/

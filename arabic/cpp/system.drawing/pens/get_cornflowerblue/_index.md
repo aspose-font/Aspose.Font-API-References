@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_CornflowerBlue"
+title: "System::Drawing::Pens::get_CornflowerBlue طريقة"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_CornflowerBlue. إرجاع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF6495ED في C++."
+description: "System::Drawing::Pens::get_CornflowerBlue طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF6495ED في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing/pens/get_cornflowerblue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_cornflowerblue/
 ## Pens::get_CornflowerBlue method
 
 
-إرجاع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF6495ED.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FF6495ED.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_CornflowerBlue()

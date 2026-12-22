@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::Dispose طريقة"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Region::Dispose طريقة. يحرر جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
+description: "System::Drawing::Region::Dispose طريقة. يفرج عن جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.drawing/region/dispose/

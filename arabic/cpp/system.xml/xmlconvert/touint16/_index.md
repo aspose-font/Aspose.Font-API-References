@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::ToUInt16"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::ToUInt16. يحول الـ String إلى ما يعادل UInt16 في C++."
+description: "طريقة System::Xml::XmlConvert::ToUInt16. تقوم بتحويل الـ String إلى ما يعادل UInt16 في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmlconvert/touint16/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/touint16/
 ## XmlConvert::ToUInt16 method
 
 
-يحول الـ [String](../../../system/string/) إلى ما يعادل [UInt16](../../../system/uint16/).
+يقوم بتحويل الـ [String](../../../system/string/) إلى ما يعادل الـ [UInt16](../../../system/uint16/).
 
 ```cpp
 static uint16_t System::Xml::XmlConvert::ToUInt16(const String &s)
@@ -23,7 +23,7 @@ static uint16_t System::Xml::XmlConvert::ToUInt16(const String &s)
 
 ### ReturnValue
 
-ما يعادل [UInt16](../../../system/uint16/) للسلسلة.
+ما يعادل الـ [UInt16](../../../system/uint16/) للسلسلة.
 
 ## انظر أيضًا
 

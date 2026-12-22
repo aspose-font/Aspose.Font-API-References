@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::X509IssuerSerial::set_SerialNumber"
 linktitle: "set_SerialNumber"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة set_SerialNumber الخاصة بفئة System::Security::Cryptography::Xml::X509IssuerSerial في C++."
+description: "كيفية استخدام طريقة set_SerialNumber في فئة System::Security::Cryptography::Xml::X509IssuerSerial بلغة C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/x509issuerserial/set_serialnumber/

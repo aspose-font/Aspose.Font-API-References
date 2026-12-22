@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlParserContext::set_NamespaceManager"
+title: "System::Xml::XmlParserContext::set_NamespaceManager method"
 linktitle: "set_NamespaceManager"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::set_NamespaceManager طريقة. تقوم بتعيين XmlNamespaceManager في C++."
+description: "System::Xml::XmlParserContext::set_NamespaceManager method. يحدد XmlNamespaceManager في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.xml/xmlparsercontext/set_namespacemanager/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/set_namespacemanager/
 ## XmlParserContext::set_NamespaceManager method
 
 
-يقوم بتعيين [XmlNamespaceManager](../../xmlnamespacemanager/).
+يحدد الـ [XmlNamespaceManager](../../xmlnamespacemanager/).
 
 ```cpp
 void System::Xml::XmlParserContext::set_NamespaceManager(const SharedPtr<XmlNamespaceManager> &value)
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_NamespaceManager(const SharedPtr<XmlName
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlNamespaceManager\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlNamespaceManager\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

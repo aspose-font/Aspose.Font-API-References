@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Tomato"
+title: "System::Drawing::Brushes::get_Tomato طريقة"
 linktitle: "get_Tomato"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Tomato. تُرجع لون التعبئة الصلبة الذي قيمته الست عشرية #FFFF6347 في C++."
+description: "System::Drawing::Brushes::get_Tomato طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFFF6347 في C++."
 type: docs
 weight: 13300
 url: /ar/cpp/system.drawing/brushes/get_tomato/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_tomato/
 ## Brushes::get_Tomato method
 
 
-يرجع لون التعبئة الصلب الذي قيمته السداسية #FFFF6347.
+يعيد لون التعبئة الصلب الذي قيمته السداسية #FFFF6347.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Tomato()

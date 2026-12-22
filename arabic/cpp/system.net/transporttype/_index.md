@@ -4,13 +4,13 @@ linktitle: "TransportType"
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::TransportType تعداد. يحدد نوع النقل المسموح به للمقبس في C++."
 type: docs
-weight: 4800
+weight: 4900
 url: /ar/cpp/system.net/transporttype/
 ---
 ## TransportType enum
 
 
-يعرف نوع النقل المسموح به للمقبس.
+يحدد نوع النقل المسموح به للمقبس.
 
 ```cpp
 enum class TransportType
@@ -21,9 +21,9 @@ enum class TransportType
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Udp | 1 | نوع النقل UDP. |
-| Connectionless | غير متوفر | نوع النقل هو بدون اتصال. |
+| بدون اتصال | n/a | نوع النقل هو بدون اتصال. |
 | Tcp | 2 | نوع النقل TCP. |
-| ConnectionOriented | غير متوفر | النقل هو موجه للاتصال. |
+| متصل | n/a | النقل موجه للاتصال. |
 | الكل | 3 | جميع أنواع النقل. |
 
 ## انظر أيضًا

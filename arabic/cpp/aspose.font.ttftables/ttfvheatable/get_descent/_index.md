@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVheaTable::get_Descent طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_Descent method"
 linktitle: "get_Descent"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_Descent طريقة. يحصل على Descent. المسافة بوحدات FUnits من الخط المركزي إلى صعود السطر التالي في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfVheaTable::get_Descent. تسترجع Descent. المسافة بوحدات FUnits من الخط المركزي إلى ارتفاع السطر التالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.ttftables/ttfvheatable/get_descent/

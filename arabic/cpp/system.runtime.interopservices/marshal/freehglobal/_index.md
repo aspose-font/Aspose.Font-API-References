@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::FreeHGlobal"
+title: "System::Runtime::InteropServices::Marshal::FreeHGlobal طريقة"
 linktitle: "FreeHGlobal"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::InteropServices::Marshal::FreeHGlobal. يحرر الذاكرة غير المُدارة في C++."
+description: "System::Runtime::InteropServices::Marshal::FreeHGlobal طريقة. يحرّر الذاكرة غير المُدارة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.runtime.interopservices/marshal/freehglobal/
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::FreeHGlobal(IntPtr addres
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | IntPtr | مؤشر إلى الذاكرة المخصصة. |
+| address | IntPtr | مؤشر إلى الذاكرة المخصصة. |
 
 ## انظر أيضًا
 

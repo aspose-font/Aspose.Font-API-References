@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob طريقة"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob. تصدّر كتلة تحتوي على معلومات المفتاح. غير مُنفّذة في C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob طريقة. يصدر كتلة تحتوي على معلومات عن المفتاح. غير مُنفّذ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/exportcspblob/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsacryptoserviceprovider/exportcspblob
 ## DSACryptoServiceProvider::ExportCspBlob method
 
 
-يصدّر كتلة بيانات تحتوي على معلومات عن المفتاح. غير مُنفّذ.
+يصدّر كتلة بيانات تحتوي على معلومات حول المفتاح. غير مُنفّذ.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::ExportCspBlob(bool include_private_parameters) override

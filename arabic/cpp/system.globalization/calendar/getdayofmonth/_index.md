@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetDayOfMonth(DateTime time) const
 
 ### ReturnValue
 
-يوم الشهر في النقطة الزمنية الممررة.
+يوم الشهر في نقطة الوقت الممررة.
 
 ## انظر أيضًا
 

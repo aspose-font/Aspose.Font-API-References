@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::rend طريقة"
 linktitle: "rend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::rend طريقة. تُرجع مكرّرًا عكسيًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يتطابق مع العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف في C++."
+description: "System::Collections::Specialized::StringCollection::rend طريقة. تُرجِع مُؤَشِّرًا عكسيًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يطابق العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.collections.specialized/stringcollection/rend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/rend/
 ## StringCollection::rend() const method
 
 
-يعيد مُكرِّر عكسي إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يطابق العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف.
+يعيد مكرِّرًا عكسيًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يتطابق مع العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف.
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rend(
 
 ### ReturnValue
 
-مكرّر يشير إلى العنصر النظري الذي يسبق العنصر الأول في الحاوية المؤهلة بـ const.
+مؤشر يشير إلى العنصر النظري الذي يسبق العنصر الأول في الحاوية المؤهلة بالثابت.
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rend(
 ## StringCollection::rend() method
 
 
-يعيد مُكرِّر عكسي إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يطابق العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف.
+يعيد مكرِّرًا عكسيًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المعكوسة. وهو يتطابق مع العنصر الذي يسبق العنصر الأول في الحاوية غير المعكوسة. هذا العنصر يعمل كعنصر نائب، ومحاولة الوصول إليه تؤدي إلى سلوك غير معرف.
 
 ```cpp
 reverse_iterator System::Collections::Specialized::StringCollection::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Specialized::StringCollection::rend() noex
 
 ### ReturnValue
 
-مكرّر يشير إلى العنصر النظري الذي يسبق العنصر الأول في الحاوية.
+مؤشر يشير إلى العنصر النظري الذي يسبق العنصر الأول في الحاوية.
 
 ## انظر أيضًا
 

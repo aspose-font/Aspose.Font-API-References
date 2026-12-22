@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Name طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaElement::set_Name"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Name طريقة. يحدد اسم العنصر في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::set_Name. تُعيّن اسم العنصر في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_name/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Name(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

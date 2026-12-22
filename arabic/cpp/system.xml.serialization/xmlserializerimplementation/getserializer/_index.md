@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation::GetSerializer طريقة"
+title: "طريقة System::Xml::Serialization::XmlSerializerImplementation::GetSerializer"
 linktitle: "GetSerializer"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة GetSerializer في فئة System::Xml::Serialization::XmlSerializerImplementation بلغة C++."
+description: "كيفية استخدام طريقة GetSerializer من فئة System::Xml::Serialization::XmlSerializerImplementation في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.serialization/xmlserializerimplementation/getserializer/

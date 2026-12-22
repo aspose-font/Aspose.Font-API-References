@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::DoWorkEventHandler typedef"
+title: "typedef System::ComponentModel::DoWorkEventHandler"
 linktitle: "DoWorkEventHandler"
 second_title: "Aspose.Font لـ C++"
-description: "System::ComponentModel::DoWorkEventHandler typedef. نوع المعالج للتعامل مع حدث DoWork في C++."
+description: "typedef System::ComponentModel::DoWorkEventHandler. نوع المعالج للتعامل مع حدث DoWork في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.componentmodel/doworkeventhandler/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.componentmodel/doworkeventhandler/
 نوع المعالج للتعامل مع حدث DoWork.
 
 ```cpp
-using System::ComponentModel::DoWorkEventHandler =  System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
+using System::ComponentModel::DoWorkEventHandler = System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
 ```
 
 ## انظر أيضًا

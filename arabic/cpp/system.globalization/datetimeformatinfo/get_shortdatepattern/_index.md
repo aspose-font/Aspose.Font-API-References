@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::get_ShortDatePattern"
+title: "System::Globalization::DateTimeFormatInfo::get_ShortDatePattern طريقة"
 linktitle: "get_ShortDatePattern"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::get_ShortDatePattern. يحصل على نمط التاريخ القصير في C++."
+description: "System::Globalization::DateTimeFormatInfo::get_ShortDatePattern طريقة. يحصل على نمط التاريخ القصير في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.globalization/datetimeformatinfo/get_shortdatepattern/

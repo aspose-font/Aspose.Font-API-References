@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup"
+title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup طريقة"
 linktitle: "set_SubstitutionGroup"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup. تُعيّن اسم العنصر الذي يتم استبداله بهذا العنصر في C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup طريقة. يحدد اسم العنصر الذي يتم استبداله بهذا العنصر في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup(const SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

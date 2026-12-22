@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation طريقة"
+title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation طريقة. يعيد قيمة التعليق التوضيحي في C++."
+description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method. يُرجع قيمة التعليق التوضيحي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemainclude/get_annotation/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemainclude/get_annotation/
 ## XmlSchemaInclude::get_Annotation method
 
 
-يرجع قيمة **annotation**.
+يعيد قيمة **annotation**.
 
 ```cpp
 SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaInclude::get_Annotation()

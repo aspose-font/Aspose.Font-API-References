@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::AsnEncodedData::get_RawData() const
 
 ### ReturnValue
 
-مصفوفة البيانات المشفرة بتنسيق بايت.
+مصفوفة البيانات المشفرة في تنسيق بايت.
 
 ## انظر أيضًا
 

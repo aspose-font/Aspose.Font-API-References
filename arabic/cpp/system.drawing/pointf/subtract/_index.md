@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::PointF::Subtract"
+title: "System::Drawing::PointF::Subtract طريقة"
 linktitle: "طرح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::PointF::Subtract. تُطرح قيم العرض والارتفاع لكائن Size المحدد من قيم إحداثيات X و Y لكائن PointF المحدد على التوالي في C++."
+description: "System::Drawing::PointF::Subtract طريقة. تُطرح قيم العرض والارتفاع لكائن Size المحدد من قيم إحداثيات X و Y لكائن PointF المحدد على التوالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing/pointf/subtract/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pointf/subtract/
 ## PointF::Subtract(const PointF\&, const Size\&) method
 
 
-تطرح قيم العرض والارتفاع لكائن [Size](../../size/) المحدد من قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
+تُطرح قيم العرض والارتفاع لكائن [Size](../../size/) المحدد من قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
 
 ```cpp
 static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size &size)
@@ -19,16 +19,15 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة | const PointF\& | النقطة للترجمة |
-| size | const Size\& | كائن [Size](../../size/) الذي يحدد القيم التي تُطرح من قيم إحداثيات **point** |
+| نقطة | const PointF\& | النقطة المراد نقلها |
+| size | const Size\& | كائن [Size](../../size/) الذي يحدد القيم لطرحها من قيم إحداثيات **point** |
 
 ### ReturnValue
 
-كائن جديد من [PointF](../) تكون قيمة إحداثي X فيه مساوية لنتيجة طرح قيمة العرض من **size** من قيمة إحداثي X لـ **point**، وتكون قيمة إحداثي Y مساوية لنتيجة طرح قيمة الارتفاع من **size** من قيمة إحداثي Y لـ **point**
+كائن [PointF](../) جديد تكون قيمة إحداثي X مساوية لنتيجة طرح قيمة العرض **size** من قيمة إحداثي X **point** وتكون قيمة إحداثي Y مساوية لنتيجة طرح قيمة الارتفاع **size** من قيمة إحداثي Y **point**
 
 ## انظر أيضًا
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -36,7 +35,7 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size 
 ## PointF::Subtract(const PointF\&, const SizeF\&) method
 
 
-تطرح قيم العرض والارتفاع لكائن [SizeF](../../sizef/) المحدد من قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
+يطرح قيم العرض والارتفاع لكائن [SizeF](../../sizef/) المحدد من قيم إحداثيات X و Y لكائن [PointF](../) المحدد على التوالي.
 
 ```cpp
 static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF &size)
@@ -45,16 +44,15 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نقطة | const PointF\& | النقطة للترجمة |
-| size | const SizeF\& | كائن [SizeF](../../sizef/) الذي يحدد القيم التي تُطرح من قيم إحداثيات **point** |
+| نقطة | const PointF\& | النقطة المراد نقلها |
+| size | const SizeF\& | كائن [SizeF](../../sizef/) الذي يحدد القيم التي سيتم طرحها من قيم الإحداثيات الخاصة بـ **point** |
 
 ### ReturnValue
 
-كائن جديد من [PointF](../) تكون قيمة إحداثي X فيه مساوية لنتيجة طرح قيمة العرض من **size** من قيمة إحداثي X لـ **point**، وتكون قيمة إحداثي Y مساوية لنتيجة طرح قيمة الارتفاع من **size** من قيمة إحداثي Y لـ **point**
+كائن [PointF](../) جديد تكون قيمة إحداثي X مساوية لنتيجة طرح قيمة العرض **size** من قيمة إحداثي X **point** وتكون قيمة إحداثي Y مساوية لنتيجة طرح قيمة الارتفاع **size** من قيمة إحداثي Y **point**
 
 ## انظر أيضًا
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

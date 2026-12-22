@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaObjectCollection::Contains(const SharedPtr<Xm
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/). |
+| item | const SharedPtr\<XmlSchemaObject\>\& | الـ [XmlSchemaObject](../../xmlschemaobject/). |
 
 ### ReturnValue
 

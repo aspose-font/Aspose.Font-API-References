@@ -2,7 +2,7 @@
 title: "طريقة System::Timers::ElapsedEventArgs::get_SignalTime"
 linktitle: "get_SignalTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Timers::ElapsedEventArgs::get_SignalTime. يحصل على وقت الإشارة في C++."
+description: "طريقة System::Timers::ElapsedEventArgs::get_SignalTime. الحصول على وقت الإشارة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.timers/elapsedeventargs/get_signaltime/

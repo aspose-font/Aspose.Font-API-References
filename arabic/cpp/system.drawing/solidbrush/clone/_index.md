@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Drawing::SolidBrush::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::SolidBrush::Clone. تنشئ نسخة من الكائن الحالي في C++."
 type: docs
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Drawing::SolidBrush::Clone() override
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SolidBrush](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

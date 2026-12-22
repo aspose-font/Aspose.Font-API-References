@@ -4,7 +4,7 @@ linktitle: "HashSetPtr"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Collections::Generic::HashSetPtr. مؤشر للاحتفاظ بمراجع HashSet. هذا النوع هو مؤشر لإدارة حذف الكائنات الأخرى. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ar/cpp/system.collections.generic/hashsetptr/
 ---
 ## HashSetPtr class
@@ -20,7 +20,7 @@ template<typename T>class HashSetPtr : public System::SmartPtr<T0>
 
 | طريقة | الوصف |
 | --- | --- |
-| [HashSetPtr](./hashsetptr/)() | منشئ مؤشر فارغ. |
+| [HashSetPtr](./hashsetptr/)() | منشئ المؤشر الفارغ. |
 | [HashSetPtr](./hashsetptr/)(const SharedPtr\<HashSet\<T\>\>\&) | منشئ النسخ. |
 
 ## انظر أيضًا

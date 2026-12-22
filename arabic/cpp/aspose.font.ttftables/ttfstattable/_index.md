@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable فئة"
+title: "فئة Aspose::Font::TtfTables::TtfStatTable"
 linktitle: "TtfStatTable"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable class. يمثل جدول سمات النمط (STAT) لخط OpenType في C++."
+description: "فئة Aspose::Font::TtfTables::TtfStatTable. تمثل جدول سمات النمط (STAT) لخط OpenType في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/
 ## TtfStatTable class
 
 
-يمثل جدول Style Attributes Table(STAT) لخط OpenType.
+يمثل جدول سمات النمط (STAT) لخط OpenType.
 
 ```cpp
 class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -34,16 +34,16 @@ class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | طريقة | الوصف |
 | --- | --- |
-| [AddAxisRecord](./addaxisrecord/)(System::SharedPtr\<TtfStatTable::AxisRecord\>) | يضيف بنية سجل المحور إلى الجدول. |
-| [AddAxisValueTable](./addaxisvaluetable/)(System::SharedPtr\<TtfStatTable::AxisValueTableBase\>) | يضيف بنية جدول قيم المحور إلى الجدول. |
+| [AddAxisRecord](./addaxisrecord/)(const System::SharedPtr\<TtfStatTable::AxisRecord\>\&) | يضيف بنية سجل المحور إلى الجدول. |
+| [AddAxisValueTable](./addaxisvaluetable/)(const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\&) | يضيف بنية جدول قيمة المحور إلى الجدول. |
 | [ClearAxisRecords](./clearaxisrecords/)() | يزيل جميع سجلات المحور من الجدول. |
 | [ClearAxisValueTables](./clearaxisvaluetables/)() | يزيل جميع جداول قيم المحور من الجدول. |
-| [get_AxisRecords](./get_axisrecords/)() | يعيد مصفوفة محاور التصميم. مصفوفة المحاور هي مصفوفة من البُنى من نوع سجل المحور. ملاحظة: سجل المحور يوفر معلومات حول محور تصميم واحد. |
+| [get_AxisRecords](./get_axisrecords/)() | يعيد مصفوفة محاور التصميم. مصفوفة المحاور هي مصفوفة من الهياكل من نوع سجل المحور. Spec: سجل المحور يوفر معلومات حول محور تصميم واحد. |
 | [get_AxisValueCount](./get_axisvaluecount/)() | يعيد عدد جداول قيم المحور. |
-| [get_AxisValueTables](./get_axisvaluetables/)() | يعيد مصفوفة من جداول قيم المحور. ملاحظة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط معينة على محور محدد من تباين التصميم، أو مجموعة من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع. |
-| [get_DesignAxisCount](./get_designaxiscount/)() | يعيد عدد سجلات المحور. ملاحظة: في خط يحتوي على جدول 'fvar'، يجب أن تكون هذه القيمة أكبر من أو تساوي قيمة axisCount في جدول 'fvar'. في جميع الخطوط، يجب أن تكون أكبر من الصفر إذا كان axisValueCount أكبر من الصفر. |
-| [get_ElidedFallbackName](./get_elidedfallbackname/)() | ملاحظة: الاسم المستخدم كاحتياطي عندما ينتج إسقاط الأسماء في نموذج خط معين اسم فرعي يحتوي فقط على عناصر قابلة للحذف. |
-| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | ملاحظة: معرف الاسم المستخدم كاحتياطي عندما ينتج إسقاط الأسماء في نموذج خط معين اسم فرعي يحتوي فقط على عناصر قابلة للحذف. |
+| [get_AxisValueTables](./get_axisvaluetables/)() | يعيد مصفوفة من Axis Value Tables. Spec: Axis Value Tables توفر تفاصيل حول قيمة سمة نمطية محددة على محور معين من تباين التصميم، أو مزيج من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع. |
+| [get_DesignAxisCount](./get_designaxiscount/)() | يعيد عدد سجلات المحور. Spec: في خط يحتوي على جدول 'fvar'، يجب أن تكون هذه القيمة أكبر من أو تساوي قيمة axisCount في جدول 'fvar'. في جميع الخطوط، يجب أن تكون أكبر من الصفر إذا كان axisValueCount أكبر من الصفر. |
+| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Spec: الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر قابلة للحذف. |
+| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Spec: معرف الاسم المستخدم كبديل عندما ينتج إسقاط الأسماء في نموذج خط معين اسم عائلة فرعية يحتوي فقط على عناصر قابلة للحذف. |
 | static [get_Tag](./get_tag/)() | يحصل على علامة الجدول. |
 ## انظر أيضًا
 

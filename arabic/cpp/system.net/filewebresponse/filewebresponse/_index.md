@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::FileWebResponse منشئ"
+title: "منشئ System::Net::FileWebResponse::FileWebResponse"
 linktitle: "FileWebResponse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::FileWebResponse منشئ. ينشئ مثيلاً جديداً في C++."
+description: "منشئ System::Net::FileWebResponse::FileWebResponse. يُنشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/filewebresponse/filewebresponse/
@@ -19,7 +19,7 @@ System::Net::FileWebResponse::FileWebResponse(System::SharedPtr<Uri> uri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI لاستجابة نظام الملفات. |
+| uri | System::SharedPtr\<Uri\> | URI استجابة نظام الملفات. |
 
 ## انظر أيضًا
 

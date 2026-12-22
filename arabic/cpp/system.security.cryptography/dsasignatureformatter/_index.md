@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::DSASignatureFormatter"
+title: "System::Security::Cryptography::DSASignatureFormatter فئة"
 linktitle: "DSASignatureFormatter"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::DSASignatureFormatter. تُستخدم لإنشاء توقيع DSA. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::DSASignatureFormatter فئة. تُستخدم لإنشاء توقيع DSA. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.security.cryptography/dsasignatureformatter/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/dsasignatureformatter/
 ## DSASignatureFormatter class
 
 
-تُستخدم لإنشاء توقيع [DSA](../dsa/). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل أو أعطال في التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تُستخدم لإنشاء توقيع [DSA](../dsa/). يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricSignatureFormatter
@@ -20,9 +20,11 @@ class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricS
 
 | طريقة | الوصف |
 | --- | --- |
-| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | غير مُنفّذ. |
-| [SetHashAlgorithm](./sethashalgorithm/)(String) override | غير مُنفّذ. |
-| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | غير مُنفّذ. |
+| [CreateSignature](./createsignature/)(ArrayPtr\<uint8_t\>) override | ينشئ توقيع [DSA](../dsa/) للمختصر المحدد. |
+| [DSASignatureFormatter](./dsasignatureformatter/)() | منشئ. |
+| [DSASignatureFormatter](./dsasignatureformatter/)(const SharedPtr\<AsymmetricAlgorithm\>\&) | منشئ. |
+| [SetHashAlgorithm](./sethashalgorithm/)(String) override | يضبط خوارزمية التجزئة المستخدمة. |
+| [SetKey](./setkey/)(SharedPtr\<AsymmetricAlgorithm\>) override | يضبط المفتاح المستخدم للتوقيع. |
 ## انظر أيضًا
 
 * Class [AsymmetricSignatureFormatter](../asymmetricsignatureformatter/)

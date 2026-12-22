@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::CancellationToken::ThrowIfCancellationRequested"
 linktitle: "ThrowIfCancellationRequested"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::CancellationToken::ThrowIfCancellationRequested. تُلقي استثناء OperationCanceledException إذا تم طلب الإلغاء في C++."
+description: "طريقة System::Threading::CancellationToken::ThrowIfCancellationRequested. تُطلق استثناء OperationCanceledException إذا تم طلب الإلغاء في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.threading/cancellationtoken/throwifcancellationrequested/
@@ -20,7 +20,7 @@ void System::Threading::CancellationToken::ThrowIfCancellationRequested() const
 
 
 
-توفر هذه الطريقة طريقة مريحة للتحقق من الإلغاء في نقاط محددة من الشيفرة حيث يكون من الآمن رمي استثناء.
+توفر هذه الطريقة طريقة مريحة للتحقق من الإلغاء في نقاط محددة من الشيفرة حيث يكون من الآمن إلقاء استثناء.
 
 ## انظر أيضًا
 

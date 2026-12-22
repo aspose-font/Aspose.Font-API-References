@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_StatTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_StatTable طريقة"
 linktitle: "get_StatTable"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_StatTable. يحصل على جدول STAT في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_StatTable طريقة. يحصل على جدول STAT في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_stattable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfStatTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfStatTable](../../ttfstattable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

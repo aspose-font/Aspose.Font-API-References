@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::TcpClient مُنشئ"
+title: "منشئ System::Net::Sockets::TcpClient::TcpClient"
 linktitle: "TcpClient"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Sockets::TcpClient::TcpClient. ينشئ مثيلاً جديداً في C++."
+description: "منشئ System::Net::Sockets::TcpClient::TcpClient. ينشئ مثيلة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.sockets/tcpclient/tcpclient/
@@ -33,7 +33,7 @@ System::Net::Sockets::TcpClient::TcpClient(AddressFamily family)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العائلة | AddressFamily | عائلة عنوان. |
+| العائلة | AddressFamily | عائلة عناوين. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| اسم المضيف | String | اسم مضيف بعيد للاتصال. |
-| منفذ | int32_t | منفذ المضيف البعيد للاتصال. |
+| اسم المضيف | سلسلة | اسم مضيف بعيد للاتصال. |
+| المنفذ | int32_t | منفذ المضيف البعيد للاتصال. |
 
 ## انظر أيضًا
 

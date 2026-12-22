@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix طريقة"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix طريقة. يحصل/يضبط FontMatrix في C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix طريقة. يحصل على/يضبط FontMatrix في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fontmatrix/

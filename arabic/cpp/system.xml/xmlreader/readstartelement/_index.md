@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadStartElement طريقة"
+title: "طريقة System::Xml::XmlReader::ReadStartElement"
 linktitle: "ReadStartElement"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlReader::ReadStartElement طريقة. يتحقق من أن العقدة الحالية عنصر ويقدم القارئ إلى العقدة التالية في C++."
+description: "طريقة System::Xml::XmlReader::ReadStartElement. يتحقق من أن العقدة الحالية عنصر ويقدم القارئ إلى العقدة التالية في C++."
 type: docs
 weight: 6800
 url: /ar/cpp/system.xml/xmlreader/readstartelement/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/readstartelement/
 ## XmlReader::ReadStartElement() method
 
 
-يتحقق من أن العقدة الحالية عنصر ويُقدِّم القارئ إلى العقدة التالية.
+يتحقق من أن العقدة الحالية عنصر ويُحرك القارئ إلى العقدة التالية.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement()
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlReader::ReadStartElement()
 ## XmlReader::ReadStartElement(String, String) method
 
 
-يتحقق من أن عقدة المحتوى الحالية عنصر مع القيم [XmlReader::get_LocalName](../get_localname/) و[XmlReader::get_NamespaceURI](../get_namespaceuri/) المعطاة ويقدم القارئ إلى العقدة التالية.
+يتحقق من أن عقدة المحتوى الحالية عنصر مع القيم [XmlReader::get_LocalName](../get_localname/) و[XmlReader::get_NamespaceURI](../get_namespaceuri/) المحددة ويقدم القارئ إلى العقدة التالية.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String localname, String ns)
@@ -34,8 +34,8 @@ virtual void System::Xml::XmlReader::ReadStartElement(String localname, String n
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم المحلي | String | الاسم المحلي للعنصر. |
-| ns | String | معرف مساحة الاسم (URI) للعنصر. |
+| الاسم المحلي | سلسلة | الاسم المحلي للعنصر. |
+| ns | سلسلة | معرف URI للمساحة الاسمية للعنصر. |
 
 ## انظر أيضًا
 
@@ -46,7 +46,7 @@ virtual void System::Xml::XmlReader::ReadStartElement(String localname, String n
 ## XmlReader::ReadStartElement(String) method
 
 
-يتحقق من أن عقدة المحتوى الحالية عنصر مع القيمة [XmlReader::get_Name](../get_name/) المعطاة ويقدم القارئ إلى العقدة التالية.
+يتحقق من أن عقدة المحتوى الحالية عنصر مع القيمة [XmlReader::get_Name](../get_name/) المحددة ويقدم القارئ إلى العقدة التالية.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String name)
@@ -55,7 +55,7 @@ virtual void System::Xml::XmlReader::ReadStartElement(String name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | الاسم المؤهل للعنصر. |
+| name | سلسلة | الاسم المؤهل للعنصر. |
 
 ## انظر أيضًا
 

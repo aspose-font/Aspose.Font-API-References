@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfTableRepository::get_NameTable"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable طريقة"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable طريقة. يحصل على جدول الاسم في C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable طريقة. يحصل على جدول name في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font.ttftables/ttftablerepository/get_nametable/

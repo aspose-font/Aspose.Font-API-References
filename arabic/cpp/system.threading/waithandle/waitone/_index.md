@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::WaitHandle::WaitOne"
+title: "System::Threading::WaitHandle::WaitOne طريقة"
 linktitle: "WaitOne"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::WaitHandle::WaitOne. ينتظر حتى يتم تشغيل المقبض لفترة غير محدودة في C++."
+description: "System::Threading::WaitHandle::WaitOne طريقة. ينتظر حتى يتم تشغيل المقبض لفترة غير محدودة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading/waithandle/waitone/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading/waithandle/waitone/
 ## WaitHandle::WaitOne() method
 
 
-ينتظر حتى يُطلق المقبض لفترة غير محدودة.
+ينتظر المقبض لتصبح نشطًا لفترة غير محدودة.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne()
@@ -19,7 +19,7 @@ virtual bool System::Threading::WaitHandle::WaitOne()
 
 ### ReturnValue
 
-دائمًا تُعيد صحيح لأنه لا يحدث مهلة.
+دائمًا ما تُعيد true لأنه لا يحدث مهلة.
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ virtual bool System::Threading::WaitHandle::WaitOne()
 ## WaitHandle::WaitOne(int) method
 
 
-ينتظر حتى يُطلق المقبض.
+ينتظر المقبض لتصبح نشطًا.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
@@ -42,7 +42,7 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
 
 ### ReturnValue
 
-صحيح إذا تم تشغيل المقبض، خطأ إذا تجاوزت المهلة.
+صحيح إذا تم إطلاق المقبض، خطأ إذا تجاوز المهلة.
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
 ## WaitHandle::WaitOne(int, bool) method
 
 
-ينتظر حتى يُطلق المقبض.
+ينتظر المقبض لتصبح نشطًا.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, bool exitContext)
@@ -62,11 +62,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, boo
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | millisecondsTimeout | int | [Timeout](../../timeout/) للانتظار، بالمللي ثانية؛ -1 يعني انتظار لا نهائي، 0 يعني فحص وإرجاع، القيم الموجبة هي مهلات. |
-| exitContext | bool | إذا كان صحيحًا، يجب أن يترك الانتظار القفل على المقبض قبل الانتظار له. |
+| exitContext | bool | إذا كان صحيحًا، يجب على الانتظار تحرير القفل على المقبض قبل الانتظار له. |
 
 ### ReturnValue
 
-صحيح إذا تم تشغيل المقبض، خطأ إذا تجاوزت المهلة.
+صحيح إذا تم إطلاق المقبض، خطأ إذا تجاوز المهلة.
 
 ## انظر أيضًا
 
@@ -76,7 +76,7 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, boo
 ## WaitHandle::WaitOne(TimeSpan) method
 
 
-ينتظر حتى يُطلق المقبض.
+ينتظر المقبض لتصبح نشطًا.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
@@ -85,11 +85,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| timeout | TimeSpan | ‏[System::TimeSpan](../../../system/timespan/) يمثل عدد المللي ثانية للانتظار، أو ‏[System::TimeSpan](../../../system/timespan/) يمثل -1 مللي ثانية للانتظار إلى ما لا نهاية. |
+| timeout | TimeSpan | ‏[System::TimeSpan](../../../system/timespan/) التي تمثل عدد المللي ثانية للانتظار، أو [System::TimeSpan](../../../system/timespan/) التي تمثل -1 مللي ثانية للانتظار إلى ما لا نهاية. |
 
 ### ReturnValue
 
-صحيح إذا تم تشغيل المقبض، خطأ إذا تجاوزت المهلة.
+صحيح إذا تم إطلاق المقبض، خطأ إذا تجاوز المهلة.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/image/get_propertyidlist/
 ## Image::get_PropertyIdList method
 
 
-يحصل على معرّفات عناصر الخاصية المخزنة في هذه الصورة.
+يحصل على معرفات عناصر الخاصية المخزنة في هذه الصورة.
 
 ```cpp
 virtual ArrayPtr<int> System::Drawing::Image::get_PropertyIdList() const

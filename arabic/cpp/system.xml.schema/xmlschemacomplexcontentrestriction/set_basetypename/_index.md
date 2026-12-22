@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName method"
+title: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName method. يحدد اسم النوع المركب الذي يُشتق منه هذا النوع عن طريق التقييد في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName. تُعيّن اسم النوع المركب الذي يُشتق منه هذا النوع عن طريق التقييد في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypena
 ## XmlSchemaComplexContentRestriction::set_BaseTypeName method
 
 
-يضبط اسم نوع معقّد يُستمد منه هذا النوع عن طريق التقييد.
+يضبط اسم النوع المركب الذي يُشتق منه هذا النوع عبر التقييد.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

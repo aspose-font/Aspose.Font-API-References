@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepoint/get_currentconnections/
 ## ServicePoint::get_CurrentConnections method
 
 
-يعيد عدد الاتصالات المفتوحة.
+يرجع عدد الاتصالات المفتوحة.
 
 ```cpp
 int32_t System::Net::ServicePoint::get_CurrentConnections()

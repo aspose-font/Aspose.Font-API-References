@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities::IsHttpUri طريقة"
+title: "طريقة System::Net::Http::HttpUtilities::IsHttpUri"
 linktitle: "IsHttpUri"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::HttpUtilities::IsHttpUri طريقة. يتحقق مما إذا كان الـ URI المحدد هو URI HTTP في C++."
+description: "طريقة System::Net::Http::HttpUtilities::IsHttpUri. تتحقق مما إذا كان الـ URI المحدد هو URI HTTP في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http/httputilities/ishttpuri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httputilities/ishttpuri/
 ## HttpUtilities::IsHttpUri method
 
 
-يتحقق مما إذا كان عنوان URI المحدد هو عنوان URI HTTP.
+يتحقق مما إذا كان عنوان URI المحدد هو عنوان HTTP.
 
 ```cpp
 static bool System::Net::Http::HttpUtilities::IsHttpUri(System::SharedPtr<Uri> uri)

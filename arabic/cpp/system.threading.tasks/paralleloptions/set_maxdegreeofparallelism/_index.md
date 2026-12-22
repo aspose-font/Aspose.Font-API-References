@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism"
+title: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism طريقة"
 linktitle: "set_MaxDegreeOfParallelism"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism. يحدد الحد الأقصى لدرجة التوازي التي تم تمكينها بواسطة كائن ParallelOptions هذا في C++."
+description: "System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism طريقة. يحدد الحد الأقصى لدرجة التوازي التي تم تمكينها بواسطة كائن ParallelOptions هذا في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.threading.tasks/paralleloptions/set_maxdegreeofparallelism/
@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | الحد الأقصى لعدد المهام المتزامنة (يجب أن يكون موجبًا). |
+| القيمة | int32_t | الحد الأقصى لعدد المهام المتزامنة (يجب أن يكون موجبًا). |
 
 ## انظر أيضًا
 

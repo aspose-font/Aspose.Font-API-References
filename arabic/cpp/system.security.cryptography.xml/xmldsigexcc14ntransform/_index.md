@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform"
+title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform فئة"
 linktitle: "XmlDsigExcC14NTransform"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Security::Cryptography::Xml::XmlDsigExcC14NTransform. تمثل تحويل التوحيد القياسي XML الحصري C14N لتوقيع رقمي بدون تعليقات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform فئة. يمثل التحويل الحصري C14N لتقنين XML لتوقيع رقمي بدون تعليقات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject() function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/
 ## XmlDsigExcC14NTransform class
 
 
-تمثل تحويل التوحيد القياسي XML الحصري C14N لتوقيع رقمي بدون تعليقات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يمثل التحويل الحصري C14N لتقنين XML لتوقيع رقمي بدون تعليقات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/) function. لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class XmlDsigExcC14NTransform : public System::Security::Cryptography::Xml::Transform

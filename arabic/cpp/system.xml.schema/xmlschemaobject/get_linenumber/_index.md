@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_LineNumber طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaObject::get_LineNumber"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_LineNumber طريقة. يرجع رقم السطر في الملف الذي يشير إليه عنصر المخطط في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaObject::get_LineNumber. تُرجع رقم السطر في الملف الذي يشير إليه عنصر المخطط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.schema/xmlschemaobject/get_linenumber/

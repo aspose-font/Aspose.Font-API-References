@@ -19,15 +19,15 @@ virtual System::SharedPtr<WebRequest> System::Net::IWebRequestCreate::Create(Sys
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI الخاص بالمورد. |
+| uri | System::SharedPtr\<Uri\> | معرف URI للمورد. |
 
 ### ReturnValue
 
-مثال جديد من فئة WebRequest.
+مثال جديد من فئة WebRequest-class.
 ## ملاحظات
 
 
-ينشئ مثالًا من فئة WebRequest لعنوان URI الخاص بالمورد المحدد.
+ينشئ مثالًا من فئة WebRequest-class للعنوان (URI) الخاص بالمورد المحدد.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

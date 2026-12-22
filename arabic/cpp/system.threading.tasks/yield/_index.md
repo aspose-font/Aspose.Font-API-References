@@ -2,7 +2,7 @@
 title: "طريقة System::Threading::Tasks::Yield"
 linktitle: "Yield"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Threading::Tasks::Yield. تنشئ مهمة قابلة للانتظار تُعيد التحكم إلى السياق الحالي بشكل غير متزامن عند الانتظار في C++."
+description: "طريقة System::Threading::Tasks::Yield. تنشئ مهمة قابلة للانتظار تُعيد التحكم بشكل غير متزامن إلى السياق الحالي عند الانتظار في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.threading.tasks/yield/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.threading.tasks/yield/
 ## System::Threading::Tasks::Yield method
 
 
-ينشئ مهمة قابلة للانتظار تُعيد التحكم إلى السياق الحالي بشكل غير متزامن عند الانتظار.
+ينشئ مهمة قابلة للانتظار تُعيد التحكم بشكل غير متزامن إلى السياق الحالي عند الانتظار.
 
 ```cpp
 Runtime::CompilerServices::YieldAwaitable System::Threading::Tasks::Yield()

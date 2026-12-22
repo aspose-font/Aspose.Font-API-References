@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::StackPtr فئة"
 linktitle: "StackPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::StackPtr فئة. مؤشر مكدس. هذا النوع هو مؤشر لإدارة حذف الكائن الآخر. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
+description: "System::Collections::Generic::StackPtr فئة. مؤشر مكدس. هذا النوع هو مؤشر لإدارة حذف كائن آخر. يجب تخصيصه على المكدس وتمريره إلى الدوال إما بالقيمة أو بالمرجع الثابت في C++."
 type: docs
-weight: 4700
+weight: 5200
 url: /ar/cpp/system.collections.generic/stackptr/
 ---
 ## StackPtr class

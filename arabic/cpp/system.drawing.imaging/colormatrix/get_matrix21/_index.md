@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix21"
 linktitle: "get_Matrix21"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix21 طريقة. تُرجع قيمة في الصف الثاني والعمود الأول في C++."
+description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix21. تُرجع قيمة في الصف الثاني والعمود الأول في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix21/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix21/
 ## ColorMatrix::get_Matrix21 method
 
 
-إرجاع قيمة في الصف الثاني والعمود الأول.
+يعيد قيمة في الصف 2 والعمود 1.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix21() const

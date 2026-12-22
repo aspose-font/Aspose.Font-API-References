@@ -2,9 +2,9 @@
 title: "طريقة System::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::operator+. دمج السلاسل في C++."
+description: "طريقة System::operator+ . دمج السلاسل في C++."
 type: docs
-weight: 27600
+weight: 29600
 url: /ar/cpp/system/operator+/
 ---
 ## System::operator+(const char_t, const String\&) method
@@ -19,7 +19,7 @@ String System::operator+(const char_t left, const String &right)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const char_t | حرف للدمج مع السلسلة. |
+| اليسار | const char_t | حرف للدمج مع السلسلة. |
 | right | const String\& | [String](../string/) للدمج. |
 
 ### ReturnValue
@@ -34,7 +34,7 @@ String System::operator+(const char_t left, const String &right)
 ## System::operator+(const T\&, const Decimal\&) method
 
 
-يعيد نسخة جديدة من فئة [Decimal](../decimal/) تمثل قيمة هي مجموع القيمة المحددة والقيمة التي يمثلها كائن [Decimal](../decimal/) المحدد.
+يرجع مثيلاً جديداً من فئة [Decimal](../decimal/) يمثل قيمة هي مجموع القيمة المحددة والقيمة الممثلة بواسطة كائن [Decimal](../decimal/) المحدد.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator+(const T &x, const Decimal &d)
@@ -44,11 +44,11 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | x | const T\& | المجمع الأول |
-| d | const Decimal\& | المرجع الثابت إلى كائن [Decimal](../decimal/) الذي يمثل المُجمع الثاني |
+| d | const Decimal\& | المرجع الثابت إلى كائن [Decimal](../decimal/) الذي يمثل المجمع الثاني |
 
 ### ReturnValue
 
-نسخة جديدة من فئة [Decimal](../decimal/) تمثل قيمة هي مجموع **x** والقيمة التي يمثلها **d**.
+مثيل جديد من فئة [Decimal](../decimal/) يمثل قيمة هي مجموع **x** والقيمة الممثلة بواسطة **d**.
 
 ## انظر أيضًا
 
@@ -67,12 +67,12 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 
 | معامل | الوصف |
 | --- | --- |
-| T1 | نوع العامل الأيسر. |
-| T2 | نوع العامل الأيمن. |
+| T1 | نوع المعامل الأيسر. |
+| T2 | نوع المعامل الأيمن. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| بعض | const T1\& | العامل الأيسر. |
+| بعض | const T1\& | المعامل الأيسر. |
 | أخرى | const Nullable\<T2\>\& | العامل الأيمن. |
 
 ### ReturnValue
@@ -87,7 +87,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 ## System::operator+(MulticastDelegate\<T\>, MulticastDelegate\<T\>) method
 
 
-يوصل جميع ردود النداء من المفوض الأيمن إلى نهاية قائمة ردود النداء للمفوض الأيسر.
+يربط جميع ردود النداء من المفوض الأيمن إلى نهاية قائمة ردود النداء للمفوض الأيسر.
 
 ```cpp
 template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T> lhv, MulticastDelegate<T> rhv)
@@ -101,7 +101,7 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 
 ### ReturnValue
 
-يعيد مفوضًا يحتوي على ردود النداء للقيمة اليسرى ثم ردود النداء للجانب الأيمن.
+يرجع مفوضًا يحتوي على ردود النداء للقيمة اليسرى ثم ردود النداء للقيمة اليمنى.
 
 ## انظر أيضًا
 
@@ -113,17 +113,17 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 [String](../string/) concatenation.
 
 ```cpp
-template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | [String](../string/) نوع حرفي. |
+| T | [String](../string/) نوع المؤشر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | T\& | قيمة حرفية للربط إلى سلسلة. |
+| left | T\& | مؤشر [String](../string/) للدمج مع السلسلة. |
 | right | const String\& | [String](../string/) للدمج. |
 
 ### ReturnValue
@@ -141,17 +141,17 @@ template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::
 [String](../string/) concatenation.
 
 ```cpp
-template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع مؤشر [String](../string/). |
+| T | [String](../string/) نوع الحرفي. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| left | T\& | [String](../string/) مؤشر للربط إلى سلسلة. |
+| اليسار | T\& | قيمة حرفية للدمج مع السلسلة. |
 | right | const String\& | [String](../string/) للدمج. |
 
 ### ReturnValue

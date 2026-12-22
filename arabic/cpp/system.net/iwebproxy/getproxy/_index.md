@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::IWebProxy::GetProxy"
+title: "System::Net::IWebProxy::GetProxy طريقة"
 linktitle: "GetProxy"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::IWebProxy::GetProxy. تُرجع URI للوكيل في C++."
+description: "System::Net::IWebProxy::GetProxy طريقة. تُرجع URI الوكيل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/iwebproxy/getproxy/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/iwebproxy/getproxy/
 ## IWebProxy::GetProxy method
 
 
-يرجع URI الوكيل.
+يعيد URI الوكيل.
 
 ```cpp
 virtual System::SharedPtr<Uri> System::Net::IWebProxy::GetProxy(System::SharedPtr<Uri> destination)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Uri> System::Net::IWebProxy::GetProxy(System::SharedPt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| destination | System::SharedPtr\<Uri\> | مسار URI للمورد. |
+| الوجهة | System::SharedPtr\<Uri\> | URI المورد. |
 
 ### ReturnValue
 
-مسار URI للوكيل.
+URI الوكيل.
 
 ## انظر أيضًا
 

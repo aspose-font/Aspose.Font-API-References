@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_Goldenrod"
+title: "System::Drawing::Brushes::get_Goldenrod طريقة."
 linktitle: "get_Goldenrod"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_Goldenrod. تُرجع لون التعبئة الصلب الذي قيمته السداسية #FFDAA520 في C++."
+description: "System::Drawing::Brushes::get_Goldenrod طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية #FFDAA520 في C++."
 type: docs
 weight: 5000
 url: /ar/cpp/system.drawing/brushes/get_goldenrod/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_goldenrod/
 ## Brushes::get_Goldenrod method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية العشرية هو #FFDAA520.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFDAA520.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Goldenrod()

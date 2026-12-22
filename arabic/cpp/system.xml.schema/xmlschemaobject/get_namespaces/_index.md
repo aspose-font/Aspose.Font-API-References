@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_Namespaces طريقة"
+title: "System::Xml::Schema::XmlSchemaObject::get_Namespaces method"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_Namespaces طريقة. يرجع XmlSerializerNamespaces لاستخدامه مع كائن المخطط هذا في C++."
+description: "System::Xml::Schema::XmlSchemaObject::get_Namespaces method. يعيد XmlSerializerNamespaces لاستخدامه مع هذا كائن المخطط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.schema/xmlschemaobject/get_namespaces/

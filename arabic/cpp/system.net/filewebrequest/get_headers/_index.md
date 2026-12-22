@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FileWebRequest::get_Headers"
+title: "System::Net::FileWebRequest::get_Headers طريقة"
 linktitle: "get_Headers"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::get_Headers. يحصل على مجموعة رؤوس HTTP في C++."
+description: "System::Net::FileWebRequest::get_Headers طريقة. يحصل على مجموعة رؤوس HTTP في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/filewebrequest/get_headers/

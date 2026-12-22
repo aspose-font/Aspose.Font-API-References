@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::Ptr تعريف نوع"
+title: "System::Xml::Schema::XmlAtomicValue::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlAtomicValue::Ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "System::Xml::Schema::XmlAtomicValue::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml.schema/xmlatomicvalue/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml.schema/xmlatomicvalue/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Schema::XmlAtomicValue::Ptr =  SharedPtr<XmlAtomicValue>
+using System::Xml::Schema::XmlAtomicValue::Ptr = SharedPtr<XmlAtomicValue>
 ```
 
 ## انظر أيضًا

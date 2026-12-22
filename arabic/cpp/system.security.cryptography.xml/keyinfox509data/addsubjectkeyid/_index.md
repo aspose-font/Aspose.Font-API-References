@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectKeyId"
 linktitle: "AddSubjectKeyId"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة AddSubjectKeyId لفئة System::Security::Cryptography::Xml::KeyInfoX509Data في C++."
+description: "كيفية استخدام طريقة AddSubjectKeyId في فئة System::Security::Cryptography::Xml::KeyInfoX509Data بلغة C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.xml/keyinfox509data/addsubjectkeyid/

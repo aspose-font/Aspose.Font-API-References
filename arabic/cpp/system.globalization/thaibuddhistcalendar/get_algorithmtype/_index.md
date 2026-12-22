@@ -1,8 +1,8 @@
 ---
-title: "طريقة get_AlgorithmType في System::Globalization::ThaiBuddhistCalendar"
+title: "طريقة System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة get_AlgorithmType في System::Globalization::ThaiBuddhistCalendar. يحصل على نوع الخوارزمية في C++."
+description: "طريقة System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType. يحصل على نوع الخوارزمية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/thaibuddhistcalendar/get_algorithmtype/

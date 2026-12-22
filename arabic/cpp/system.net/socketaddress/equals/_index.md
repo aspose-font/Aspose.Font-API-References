@@ -2,7 +2,7 @@
 title: "System::Net::SocketAddress::Equals طريقة"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::SocketAddress::Equals. تقارن الكائنات باستخدام دلالات C# Object.Equals في C++."
+description: "System::Net::SocketAddress::Equals طريقة. يقارن الكائنات باستخدام دلالات C# Object.Equals في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/socketaddress/equals/
@@ -19,16 +19,15 @@ bool System::Net::SocketAddress::Equals(System::SharedPtr<Object> comparand) ove
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة مع الكائن الحالي. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) للمقارنة بالكيان الحالي. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبر الكائنان متساويين وخطأ إذا لم يكن كذلك.
+صحيح إذا اعتُبر الكائنان متساويين وخطأ خلاف ذلك.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SocketAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

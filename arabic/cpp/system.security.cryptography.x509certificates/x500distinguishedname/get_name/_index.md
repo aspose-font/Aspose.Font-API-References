@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name طريقة"
+title: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name طريقة. يحصل على الاسم المميز للشهادة في C++."
+description: "طريقة System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name. يحصل على الاسم المميز للشهادة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography.x509certificates/x500distinguishedname/get_name/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 ### ReturnValue
 
-الاسم كما يُخزن داخليًا.
+الاسم كما هو مخزن داخليًا.
 
 ## انظر أيضًا
 

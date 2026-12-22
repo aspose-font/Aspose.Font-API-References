@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_FormatFlags(StringFormatFlags value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | StringFormatFlags | القيمة المراد تعيينها |
+| القيمة | StringFormatFlags | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

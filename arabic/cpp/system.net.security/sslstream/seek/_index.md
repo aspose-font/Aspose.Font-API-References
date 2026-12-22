@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Security::SslStream::Seek طريقة"
-linktitle: "تحريك"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Security::SslStream::Seek طريقة. يحدد موضع الدفق الممثَّل بواسطة الكائن الحالي في C++."
+description: "System::Net::Security::SslStream::Seek طريقة. يضبط موضع الـ stream الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.net.security/sslstream/seek/
@@ -19,8 +19,8 @@ int64_t System::Net::Security::SslStream::Seek(int64_t offset, IO::SeekOrigin or
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int64_t | الإزاحة بالبايت بالنسبة إلى موضع محدد بواسطة **origin** |
-| origin | IO::SeekOrigin | يحدد الموضع الذي تُحسب منه الإزاحة والاتجاه الذي تُحسب إليه. |
+| الإزاحة | int64_t | الإزاحة بالبايت نسبةً إلى موضع محدد بواسطة **origin** |
+| origin | IO::SeekOrigin | يحدد الموضع الذي يُحسب منه الإزاحة والاتجاه الذي تُحسب نحوه الإزاحة |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat method"
+title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat"
 linktitle: "get_MetricDataFormat"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat. يحصل على تنسيق بيانات القياس في C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat طريقة. يحصل على تنسيق بيانات المقياس في C++."
 type: docs
 weight: 900
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_metricdataformat/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_metricdataformat/
 ## TtfHheaTable::get_MetricDataFormat method
 
 
-يحصل على تنسيق بيانات القياس.
+يحصل على metric data format.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat() const
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat() const
 ## ملاحظات
 
 
-الـ metricDataFormat.
+metricDataFormat.
 ## انظر أيضًا
 
 * Class [TtfHheaTable](../)

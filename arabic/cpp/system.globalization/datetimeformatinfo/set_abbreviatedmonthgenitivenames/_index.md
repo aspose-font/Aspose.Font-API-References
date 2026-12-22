@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames طريقة"
+title: "طريقة System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames"
 linktitle: "set_AbbreviatedMonthGenitiveNames"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames طريقة. يضبط أسماء الأشهر المختصرة في صيغة المضاف في C++."
+description: "طريقة System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames. يضبط أسماء الأشهر المختصرة في صيغة المضاف في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitivenames/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitiv
 ## DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames method
 
 
-يضبط أسماء الأشهر المختصرة بصيغة المجرور.
+يضبط أسماء الأشهر المختصرة في صيغة المجرور.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames(const ArrayPtr<String> &value)

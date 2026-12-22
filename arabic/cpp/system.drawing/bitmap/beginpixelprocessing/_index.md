@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::BeginPixelProcessing method"
+title: "طريقة System::Drawing::Bitmap::BeginPixelProcessing"
 linktitle: "BeginPixelProcessing"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Bitmap::BeginPixelProcessing method. يُمكّن وضع معالجة البكسل في C++."
+description: "طريقة System::Drawing::Bitmap::BeginPixelProcessing. تمكّن وضع معالجة البكسل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/bitmap/beginpixelprocessing/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/beginpixelprocessing/
 ## Bitmap::BeginPixelProcessing method
 
 
-يفعل وضع معالجة البكسل.
+يفعّل وضع معالجة البكسل.
 
 ```cpp
 bool System::Drawing::Bitmap::BeginPixelProcessing(bool update_colors=true)

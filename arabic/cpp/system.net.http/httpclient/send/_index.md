@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Net::Http::HttpClient::Send"
-linktitle: "إرسال"
+linktitle: "يعطل المقبس للإرسال."
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::HttpClient::Send. يرسل طلب HTTP المحدد في C++."
 type: docs

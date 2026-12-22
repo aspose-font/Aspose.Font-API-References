@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/removenamespace/
 ## XmlNamespaceManager::RemoveNamespace method
 
 
-يزيل مساحة الاسم المحددة للمقدمة المحددة.
+يزيل مساحة الاسم المحددة للبادئة المحددة.
 
 ```cpp
 virtual void System::Xml::XmlNamespaceManager::RemoveNamespace(String prefix, String uri)
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlNamespaceManager::RemoveNamespace(String prefix, St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البادئة | String | البادئة الخاصة بمساحة الاسم. |
-| uri | String | مساحة الاسم التي يجب إزالتها للبادئة المحددة. مساحة الاسم التي تم إزالتها هي من النطاق الحالي لمساحة الاسم. يتم تجاهل مساحات الاسم خارج النطاق الحالي. |
+| البادئة | سلسلة | البادئة الخاصة بمساحة الاسم. |
+| uri | سلسلة | مساحة الاسم التي يجب إزالتها للبادئة المحددة. مساحة الاسم التي تُزال هي من النطاق الحالي لمساحة الاسم. يتم تجاهل مساحات الاسم خارج النطاق الحالي. |
 
 ## انظر أيضًا
 

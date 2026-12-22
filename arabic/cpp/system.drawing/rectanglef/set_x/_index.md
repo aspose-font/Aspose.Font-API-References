@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::set_X. تُعيّن إحداثي X للزاوية العليا اليسرى للمستطيل الذي يمثله الكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::set_X. تُحدد إحداثي X للزاوية العلوية اليسرى للمستطيل الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.drawing/rectanglef/set_x/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/set_x/
 ## RectangleF::set_X method
 
 
-يضبط إحداثي X للزاوية العليا اليسرى للمستطيل الممثل بالكائن الحالي.
+يضبط إحداثي X للزاوية العلوية اليسرى للمستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::RectangleF::set_X(float value)
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_X(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

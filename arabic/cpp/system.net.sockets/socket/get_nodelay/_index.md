@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_NoDelay طريقة"
+title: "طريقة System::Net::Sockets::Socket::get_NoDelay"
 linktitle: "get_NoDelay"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_NoDelay طريقة. يحصل على قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية ناغل في C++."
+description: "طريقة System::Net::Sockets::Socket::get_NoDelay. يحصل على قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية Nagle في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net.sockets/socket/get_nodelay/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/socket/get_nodelay/
 ## Socket::get_NoDelay method
 
 
-يحصل على قيمة تشير إلى ما إذا كان socket يستخدم خوارزمية Nagle.
+يحصل على قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية ناغل.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_NoDelay()
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_NoDelay()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية ناغل.
+قيمة تشير إلى ما إذا كان المقبس يستخدم خوارزمية Nagle.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_OldParent method"
+title: "System::Xml::XmlNodeChangedEventArgs::get_OldParent طريقة"
 linktitle: "get_OldParent"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_OldParent method. يعيد قيمة XmlNode::get_ParentNode قبل بدء العملية في C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_OldParent طريقة. تُعيد قيمة XmlNode::get_ParentNode قبل بدء العملية في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_oldparent/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnodechangedeventargs/get_oldparent/
 ## XmlNodeChangedEventArgs::get_OldParent method
 
 
-يعيد قيمة [XmlNode::get_ParentNode](../../xmlnode/get_parentnode/) قبل بدء العملية.
+تُعيد قيمة [XmlNode::get_ParentNode](../../xmlnode/get_parentnode/) قبل بدء العملية.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_OldParent()

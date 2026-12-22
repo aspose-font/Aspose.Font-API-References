@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_CanResolveEntity طريقة"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlValidatingReader::get_CanResolveEntity طريقة. تُرجِع قيمة تشير إلى ما إذا كان هذا القارئ يمكنه تحليل وحل الكيانات في C++."
+description: "System::Xml::XmlValidatingReader::get_CanResolveEntity طريقة. تُرجِع قيمة تشير إلى ما إذا كان هذا القارئ يستطيع تحليل وحل الكيانات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlvalidatingreader/get_canresolveentity/

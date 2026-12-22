@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method"
+title: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey"
 linktitle: "InitKey"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method. تهيئة توسيع المفتاح في C++."
+description: "طريقة Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey. تهيئ توسيع المفتاح في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
 تهيئة توسيع المفتاح.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(System::ArrayPtr<uint8_t> key)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(const System::ArrayPtr<uint8_t> &key)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | System::ArrayPtr\<uint8_t\> | قيمة المفتاح. |
+| key | const System::ArrayPtr\<uint8_t\>\& | قيمة المفتاح. |
 
 ## انظر أيضًا
 

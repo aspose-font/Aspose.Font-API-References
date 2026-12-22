@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReaderSettings::get_IgnoreComments"
+title: "System::Xml::XmlReaderSettings::get_IgnoreComments طريقة"
 linktitle: "get_IgnoreComments"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReaderSettings::get_IgnoreComments. تُرجع قيمة تُشير إلى ما إذا كان سيتم تجاهل التعليقات في C++."
+description: "طريقة System::Xml::XmlReaderSettings::get_IgnoreComments. تُرجع قيمة تُشير إلى ما إذا كان يجب تجاهل التعليقات في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml/xmlreadersettings/get_ignorecomments/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreadersettings/get_ignorecomments/
 ## XmlReaderSettings::get_IgnoreComments method
 
 
-يعيد قيمة تشير إلى ما إذا كان يجب تجاهل التعليقات.
+يرجع قيمة تشير إلى ما إذا كان يجب تجاهل التعليقات.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_IgnoreComments()

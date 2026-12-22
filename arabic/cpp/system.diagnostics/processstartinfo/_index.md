@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Diagnostics::ProcessStartInfo"
+title: "System::Diagnostics::ProcessStartInfo class"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Diagnostics::ProcessStartInfo. تصف معلمات بدء العملية. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Diagnostics::ProcessStartInfo class. يصف معلمات بدء العملية. يجب تخصيص كائنات هذه الفئة باستخدام الدالة System::MakeObject() فقط. لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.diagnostics/processstartinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.diagnostics/processstartinfo/
 ## ProcessStartInfo class
 
 
-يصف معلمات بدء العملية. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل و/أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+يصف معلمات بدء العملية. يجب تخصيص كائنات هذه الفئة باستخدام الدالة [System::MakeObject()](../../system/makeobject/) فقط. لا تقم بإنشاء مثيل من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class ProcessStartInfo : public System::Object
@@ -20,7 +20,7 @@ class ProcessStartInfo : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| [get_Arguments](./get_arguments/)() const | يحصل على معلمات العملية. |
+| [get_Arguments](./get_arguments/)() const | يحصل على وسائط العملية. |
 | [get_CreateNoWindow](./get_createnowindow/)() const | يحصل على خاصية NoWindow. |
 | [get_EnvironmentVariables](./get_environmentvariables/)() const | يحصل على متغيرات بيئة العملية. |
 | [get_FileName](./get_filename/)() const | يحصل على اسم ملف العملية. |
@@ -30,9 +30,9 @@ class ProcessStartInfo : public System::Object
 | [get_UseShellExecute](./get_useshellexecute/)() const | يحصل على خاصية UseShellExecute. |
 | [get_WindowStyle](./get_windowstyle/)() const | يحصل على نمط النافذة. |
 | [get_WorkingDirectory](./get_workingdirectory/)() const | يحصل على دليل العمل للعملية. |
-| [ProcessStartInfo](./processstartinfo/)() | ينشئ كائن معلومات بدء فارغ. |
-| [ProcessStartInfo](./processstartinfo/)(const String\&) | ينشئ كائن معلومات بدء. |
-| [ProcessStartInfo](./processstartinfo/)(const String\&, const String\&) | ينشئ كائن معلومات بدء. |
+| [ProcessStartInfo](./processstartinfo/)() | ينشئ كائن start info فارغ. |
+| [ProcessStartInfo](./processstartinfo/)(const String\&) | ينشئ كائن start info. |
+| [ProcessStartInfo](./processstartinfo/)(const String\&, const String\&) | ينشئ كائن start info. |
 | [set_Arguments](./set_arguments/)(const String\&) | يضبط معلمات العملية. |
 | [set_CreateNoWindow](./set_createnowindow/)(bool) | يضبط خاصية NoWindow. |
 | [set_FileName](./set_filename/)(const String\&) | يضبط اسم ملف العملية. |

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Graphics::get_TextRenderingHint"
+title: "System::Drawing::Graphics::get_TextRenderingHint method"
 linktitle: "get_TextRenderingHint"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::get_TextRenderingHint. تُرجع قيمة تُشير إلى جودة عرض النص في C++."
+description: "System::Drawing::Graphics::get_TextRenderingHint method. تُرجع قيمة تُشير إلى جودة عرض النص في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.drawing/graphics/get_textrenderinghint/

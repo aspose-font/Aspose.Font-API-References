@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces مُنشئ"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces منشئ"
 linktitle: "XmlSerializerNamespaces"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces مُنشئ. يهيئ نسخة جديدة من فئة Serialization::XmlSerializerNamespaces في C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces منشئ. يُهيئ نسخة جديدة من الفئة Serialization::XmlSerializerNamespaces في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernamespaces/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernames
 ## XmlSerializerNamespaces::XmlSerializerNamespaces() constructor
 
 
-يُهيئ نسخة جديدة من فئة [Serialization::XmlSerializerNamespaces](../).
+يُهيئ نسخة جديدة من الفئة [Serialization::XmlSerializerNamespaces](../).
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
@@ -24,7 +24,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\&) constructor
 
 
-يُهيئ نسخة جديدة من فئة [Serialization::XmlSerializerNamespaces](../).
+يُهيئ نسخة جديدة من الفئة [Serialization::XmlSerializerNamespaces](../).
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const ArrayPtr<SharedPtr<XmlQualifiedName>> &namespaces)
@@ -46,7 +46,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr\<XmlSerializerNamespaces\>\&) constructor
 
 
-يُنشئ مثيلاً جديدًا للفئة [Serialization::XmlSerializerNamespaces](../)، باستخدام المثيل المحدد من **[XmlSerializerNamespaces](../)** الذي يحتوي على مجموعة أزواج البادئة والمساحة الاسمية.
+يُهيئ نسخة جديدة من الفئة [Serialization::XmlSerializerNamespaces](../)، باستخدام النسخة المحددة من **[XmlSerializerNamespaces](../)** التي تحتوي على مجموعة أزواج البادئة والمساحة الاسمية.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr<XmlSerializerNamespaces> &namespaces)
@@ -55,12 +55,11 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | مثيل من [Serialization::XmlSerializerNamespaces](../) يحتوي على أزواج المساحة الاسمية والبادئة. |
+| namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | نسخة من الفئة [Serialization::XmlSerializerNamespaces](../) تحتوي على أزواج المساحة الاسمية والبادئة. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

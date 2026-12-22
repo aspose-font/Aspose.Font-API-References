@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection فئة"
+title: "فئة System::Collections::ObjectModel::KeyedCollection"
 linktitle: "KeyedCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::ObjectModel::KeyedCollection فئة. مجموعة تجريدية من العناصر ذات المفاتيح المدمجة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Collections::ObjectModel::KeyedCollection. مجموعة مجردة من العناصر ذات المفاتيح المدمجة. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء تشغيلية و/أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.objectmodel/keyedcollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.objectmodel/keyedcollection/
 ## KeyedCollection class
 
 
-مجموعة تجريدية من العناصر ذات المفاتيح المدمجة. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء مثال من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل.
+مجموعة مجردة من العناصر ذات المفاتيح المدمجة. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيسبب أخطاء تشغيلية و/أو أخطاء تأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريرها إلى الدوال كمعامل.
 
 ```cpp
 template<typename TKey,typename TItem>class KeyedCollection : public System::Collections::ObjectModel::Collection<TItem>
@@ -35,7 +35,11 @@ template<typename TKey,typename TItem>class KeyedCollection : public System::Col
 
 | حقل | الوصف |
 | --- | --- |
+| [comparer](./comparer/) | المقارن للاستخدام. |
 | static [defaultThreshold](./defaultthreshold/) | حد عتبة إنشاء قاموس البحث، الافتراضي. |
+| [dict](./dict/) | القاموس المغلف. |
+| [keyCount](./keycount/) | عدد المفاتيح التي تم إدخالها في المجموعة. |
+| [threshold](./threshold/) | حد عتبة إنشاء قاموس البحث، المحلي. |
 
 ## انظر أيضًا
 

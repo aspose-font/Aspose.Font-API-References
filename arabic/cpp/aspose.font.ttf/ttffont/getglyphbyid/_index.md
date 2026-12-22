@@ -1,29 +1,29 @@
 ---
-title: "طريقة Aspose::Font::Ttf::TtfFont::GetGlyphById"
+title: "Aspose::Font::Ttf::TtfFont::GetGlyphById طريقة"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfFont::GetGlyphById. تُرجِع الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد لكل حرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف TTF Font مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id). يتم دعم عنونة الحرف بالاسم (string) للخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لعناوين الحروف بالاسم في C++."
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphById طريقة. يرجع الرمز حسب معرف الرمز. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز الخط TTF مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id). دعم عنوان الرمز (string) بالاسم متاح لخطوط TTF عبر تخطيط جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لتوجيه الرموز حسب الاسم في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/aspose.font.ttf/ttffont/getglyphbyid/
 ---
-## TtfFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## TtfFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-تُرجِع الحرف بناءً على معرف الحرف. معرف الحرف هو رقم فريد لكل حرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف TTF [Font](../../../aspose.font/font/) مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)). يتم دعم عنونة الحرف بالاسم (string) للخطوط TTF عبر تعيين جدول Post. في حالة وجود [Font](../../../aspose.font/font/) CFF داخل، تُستخدم هياكل CFF لعناوين الحروف بالاسم.
+يرجع الرمز حسب معرف الرمز. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز TTF [Font](../../../aspose.font/font/) مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)). دعم عنوان الرمز (string) بالاسم متاح لخطوط TTF عبر تخطيط جدول Post. في حالة وجود [Font](../../../aspose.font/font/) CFF داخل، تُستخدم هياكل CFF لتوجيه الرموز حسب الاسم.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | System::SharedPtr\<Glyphs::GlyphId\> | معرّف الشكل. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الحرف. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 
@@ -33,23 +33,23 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(System::String) method
+## TtfFont::GetGlyphById(const System::String\&) method
 
 
-تُرجِع الحرف بناءً على اسم الحرف. يتم دعم عنونة الحرف بالاسم (string) للخطوط TTF عبر تعيين جدول Post. في حالة وجود [Font](../../../aspose.font/font/) CFF داخل، تُستخدم هياكل CFF لعناوين الحروف بالاسم.
+يرجع الرمز حسب اسم الرمز. دعم عنوان الرمز (string) بالاسم متاح لخطوط TTF عبر تخطيط جدول Post. في حالة وجود [Font](../../../aspose.font/font/) CFF داخل، تُستخدم هياكل CFF لتوجيه الرموز حسب الاسم.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | System::String | معرف سلسلة الحرف. |
+| glyphName | const System::String\& | معرف سلسلة الرمز. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 
@@ -59,23 +59,23 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(uint32_t) method
+## TtfFont::GetGlyphById(const uint32_t\&) method
 
 
-يرجع الرمز بناءً على معرف الرمز.
+يرجع الحرف حسب معرف الحرف.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | uint32_t | فهرس الشكل. |
+| id | const uint32_t\& | فهرس الحرف. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 

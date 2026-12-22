@@ -2,7 +2,7 @@
 title: "System::Drawing::CharacterRange::set_First طريقة"
 linktitle: "set_First"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::CharacterRange::set_First طريقة. يحدد موضع الحرف الأول للنطاق الذي يمثله الكائن الحالي في C++."
+description: "System::Drawing::CharacterRange::set_First طريقة. يحدد موضع الحرف الأول للنطاق الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing/characterrange/set_first/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/characterrange/set_first/
 ## CharacterRange::set_First method
 
 
-يضبط موضع الحرف الأول من النطاق الذي يمثله الكائن الحالي.
+يضبط موضع الحرف الأول للنطاق الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::CharacterRange::set_First(int32_t first)

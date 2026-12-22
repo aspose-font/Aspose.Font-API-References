@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DaylightTime::get_Start"
+title: "System::Globalization::DaylightTime::get_Start method"
 linktitle: "get_Start"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DaylightTime::get_Start. تحصل على التاريخ والوقت عندما يبدأ التوقيت الصيفي في C++."
+description: "System::Globalization::DaylightTime::get_Start method. يحصل على التاريخ والوقت عندما يبدأ التوقيت الصيفي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.globalization/daylighttime/get_start/

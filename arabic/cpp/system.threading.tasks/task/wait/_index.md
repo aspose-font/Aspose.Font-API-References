@@ -4,13 +4,13 @@ linktitle: "انتظار"
 second_title: "Aspose.Font لـ C++"
 description: "System::Threading::Tasks::Task::Wait طريقة. ينتظر حتى تكتمل المهمة في C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /ar/cpp/system.threading.tasks/task/wait/
 ---
 ## Task::Wait() method
 
 
-ينتظر إكمال المهمة.
+ينتظر انتهاء المهمة.
 
 ```cpp
 void System::Threading::Tasks::Task::Wait()
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::Wait()
 ## Task::Wait(const CancellationToken\&) method
 
 
-ينتظر إكمال المهمة مع دعم الإلغاء.
+ينتظر انتهاء المهمة مع دعم الإلغاء.
 
 ```cpp
 void System::Threading::Tasks::Task::Wait(const CancellationToken &cancellationToken)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Image::Clone طريقة"
-linktitle: "استنساخ"
+title: "System::Drawing::Image::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Image::Clone. تُنشئ نسخة من الكائن الحالي في C++."
+description: "System::Drawing::Image::Clone method. ينشئ نسخة من الكائن الحالي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing/image/clone/

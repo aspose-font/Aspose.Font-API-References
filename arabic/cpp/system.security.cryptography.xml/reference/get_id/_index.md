@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::Xml::Reference::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Id لفئة System::Security::Cryptography::Xml::Reference في C++."
+description: "كيفية استخدام طريقة get_Id من فئة System::Security::Cryptography::Xml::Reference في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.security.cryptography.xml/reference/get_id/

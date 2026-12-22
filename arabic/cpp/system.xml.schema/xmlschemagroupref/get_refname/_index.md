@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaGroupRef::get_RefName"
 linktitle: "get_RefName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaGroupRef::get_RefName طريقة. تُرجع اسم مجموعة معرفة في هذا المخطط (أو مخطط آخر يُحدد بالمساحة الاسمية المحددة) في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaGroupRef::get_RefName. تُرجع اسم مجموعة معرفة في هذا المخطط (أو مخطط آخر يُشار إليه بالمساحة الاسمية المحددة) في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.schema/xmlschemagroupref/get_refname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemagroupref/get_refname/
 ## XmlSchemaGroupRef::get_RefName method
 
 
-إرجاع اسم مجموعة معرفة في هذا المخطط (أو مخطط آخر يُحدّد بالمساحة الاسمية المحددة).
+يرجع اسم مجموعة معرفة في هذا schema (أو مخطط آخر يشير إليه النطاق المحدد).
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaGroupRef::get_RefName()

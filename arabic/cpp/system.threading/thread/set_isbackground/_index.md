@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_IsBackground method"
+title: "طريقة System::Threading::Thread::set_IsBackground"
 linktitle: "set_IsBackground"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::Thread::set_IsBackground method. يحدد الخيط كخلفية أو أمامية في C++."
+description: "طريقة System::Threading::Thread::set_IsBackground. تعيين الخيط إلى الخلفية أو المقدمة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.threading/thread/set_isbackground/
@@ -19,7 +19,7 @@ void System::Threading::Thread::set_IsBackground(bool is_background)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| is_background | bool | إذا كان true، حدد الخيط كخلفية، وإلا كأمامية. |
+| is_background | bool | إذا كان true، يتم تعيين الخيط إلى الخلفية، وإلا إلى المقدمة. |
 
 ## انظر أيضًا
 

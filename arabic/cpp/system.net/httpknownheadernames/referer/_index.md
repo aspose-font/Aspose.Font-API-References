@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Referer حقل"
+title: "حقل System::Net::HttpKnownHeaderNames::Referer"
 linktitle: "Referer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Referer حقل. اسم الترويسة ''Referer'' في C++."
+description: "حقل System::Net::HttpKnownHeaderNames::Referer. اسم الرأس ''Referer'' في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.net/httpknownheadernames/referer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/referer/
 ## Referer field
 
 
-اسم الرأس 'Referer'.
+اسم رأس 'Referer'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Referer

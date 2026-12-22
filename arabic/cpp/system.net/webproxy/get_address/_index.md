@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_Address طريقة"
+title: "طريقة System::Net::WebProxy::get_Address"
 linktitle: "get_Address"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebProxy::get_Address طريقة. يحصل على عنوان خادم الوكيل الحالي في C++."
+description: "طريقة System::Net::WebProxy::get_Address. يحصل على عنوان خادم الوكيل الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webproxy/get_address/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webproxy/get_address/
 ## WebProxy::get_Address method
 
 
-يحصل على عنوان خادم البروكسي الحالي.
+يحصل على عنوان خادم الوكيل الحالي.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::WebProxy::get_Address()

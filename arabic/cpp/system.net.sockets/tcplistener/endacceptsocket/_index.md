@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Sockets::TcpListener::EndAcceptSocket"
 linktitle: "EndAcceptSocket"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Sockets::TcpListener::EndAcceptSocket. تنتظر حتى تكتمل عملية القبول غير المتزامنة المحددة في C++."
+description: "طريقة System::Net::Sockets::TcpListener::EndAcceptSocket. تنتظر حتى يكتمل عملية القبول غير المتزامنة المحددة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.sockets/tcplistener/endacceptsocket/

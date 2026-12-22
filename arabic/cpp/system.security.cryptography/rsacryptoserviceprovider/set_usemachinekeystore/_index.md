@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore طريقة"
 linktitle: "set_UseMachineKeyStore"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore. يحدد ما إذا كان المفتاح يبقى في مخزن الجهاز بدلاً من مخزن المستخدم في C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore طريقة. يحدد ما إذا كان المفتاح يبقى في مخزن الجهاز بدلاً من مخزن المستخدم في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.security.cryptography/rsacryptoserviceprovider/set_usemachinekeystore/
@@ -19,7 +19,7 @@ static void System::Security::Cryptography::RSACryptoServiceProvider::set_UseMac
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | صحيح إذا كان يجب حفظ المفتاح في مخزن الجهاز، خطأ إذا كان يجب حفظه في مخزن المستخدم. |
+| القيمة | bool | صحيح إذا كان يجب حفظ المفتاح في مخزن الجهاز، خطأ إذا كان يجب حفظه في مخزن المستخدم. |
 
 ## انظر أيضًا
 

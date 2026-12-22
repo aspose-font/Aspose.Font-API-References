@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/japanesecalendar/japanesecalendar/
 ## JapaneseCalendar::JapaneseCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::JapaneseCalendar::JapaneseCalendar()

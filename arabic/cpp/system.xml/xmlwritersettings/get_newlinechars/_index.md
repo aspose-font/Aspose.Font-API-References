@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlWriterSettings::get_NewLineChars"
+title: "System::Xml::XmlWriterSettings::get_NewLineChars طريقة"
 linktitle: "get_NewLineChars"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlWriterSettings::get_NewLineChars. تُرجع سلسلة الأحرف المستخدمة لفواصل الأسطر في C++."
+description: "System::Xml::XmlWriterSettings::get_NewLineChars طريقة. تُرجع سلسلة الأحرف المستخدمة لفواصل الأسطر في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlwritersettings/get_newlinechars/
@@ -19,7 +19,7 @@ String System::Xml::XmlWriterSettings::get_NewLineChars()
 
 ### ReturnValue
 
-سلسلة الأحرف المستخدمة لفواصل الأسطر. يمكن تعيينها إلى أي قيمة نصية. ومع ذلك، لضمان XML صالح، يجب عليك تحديد أحرف مسافة بيضاء صالحة فقط، مثل أحرف المسافة، والتابات، وعائدات السطر، أو تغذيات السطر. القيمة الافتراضية هي **\\r\\n** (عائد سطر، سطر جديد).
+سلسلة الأحرف المستخدمة لفواصل الأسطر. يمكن تعيينها إلى أي قيمة نصية. ومع ذلك، لضمان XML صالح، يجب عليك تحديد أحرف مسافة بيضاء صالحة فقط، مثل أحرف المسافة، والتابات، وعائدات السطر، أو تغذيات السطر. القيمة الافتراضية هي **\\r\\n** (عائد السطر، سطر جديد).
 
 ## انظر أيضًا
 

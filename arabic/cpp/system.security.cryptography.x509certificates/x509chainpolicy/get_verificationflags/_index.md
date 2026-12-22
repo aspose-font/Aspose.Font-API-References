@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationFlags"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationFlags طريقة"
 linktitle: "get_VerificationFlags"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_VerificationFlags في فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy بلغة C++."
+description: "كيفية استخدام طريقة get_VerificationFlags من فئة System::Security::Cryptography::X509Certificates::X509ChainPolicy في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_verificationflags/

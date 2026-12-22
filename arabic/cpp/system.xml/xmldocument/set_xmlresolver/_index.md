@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldocument/set_xmlresolver/
 ## XmlDocument::set_XmlResolver method
 
 
-يُعيّن الـ [XmlResolver](../../xmlresolver/) لاستخدامه في حل الموارد الخارجية.
+تُعيّن الـ [XmlResolver](../../xmlresolver/) لاستخدامه في حل الموارد الخارجية.
 
 ```cpp
 virtual void System::Xml::XmlDocument::set_XmlResolver(SharedPtr<System::Xml::XmlResolver> value)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlDocument::set_XmlResolver(SharedPtr<System::Xml::Xm
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<System::Xml::XmlResolver\> | القيمة التي سيتم تعيينها. |
+| القيمة | SharedPtr\<System::Xml::XmlResolver\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

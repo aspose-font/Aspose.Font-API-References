@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SocketFlags enum"
+title: "System::Net::Sockets::SocketFlags تعداد"
 linktitle: "SocketFlags"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::SocketFlags enum. يوفر قيمًا ثابتة لرسائل المقبس في C++."
+description: "System::Net::Sockets::SocketFlags تعداد. يوفر قيمًا ثابتة لرسائل المقبس في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.sockets/socketflags/
@@ -20,15 +20,15 @@ enum class SocketFlags
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | 0 | لا توجد أعلام مستخدمة لهذا الاستدعاء. |
+| بدون | 0 | لا توجد أعلام مستخدمة لهذه العملية. |
 | OutOfBand | 1 | يتم معالجة البيانات خارج النطاق. |
 | Peek | 2 | معاينة رسالة واردة. |
 | DontRoute | 4 | إرسال رسالة دون استخدام جداول التوجيه. |
-| Truncated | 256 | الرسالة كبيرة جدًا بحيث لا يمكن أن تتسع في المخزن المؤقت المحدد. تم تقصيرها. |
-| ControlDataTruncated | 512 | بيانات التحكم أكبر من 64 كيلوبايت ولا تتسع في المخزن المؤقت الداخلي. تم تقصيرها. |
+| Truncated | 256 | الرسالة كبيرة جدًا لتناسب المخزن المؤقت المحدد. تم اقتطاعها. |
+| ControlDataTruncated | 512 | بيانات التحكم أكبر من 64 كيلوبايت ولا تتناسب مع المخزن المؤقت الداخلي. تم اقتطاعها. |
 | Broadcast | 1024 | حزمة بث. |
-| Multicast | 2048 | حزمة متعددة الإرسال. |
-| جزئي | 32768 | رسالة تم إرسالها أو استلامها جزئيًا. |
+| Multicast | 2048 | حزمة متعددة البث. |
+| Partial | 32768 | رسالة تم إرسالها أو استلامها جزئيًا. |
 
 ## انظر أيضًا
 

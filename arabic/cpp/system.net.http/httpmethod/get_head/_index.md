@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http/httpmethod/get_head/
 ## HttpMethod::get_Head method
 
 
-يرجع طريقة HTTP 'HEAD'.
+يعيد طريقة HTTP 'HEAD'.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Head()
@@ -24,7 +24,6 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Head()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

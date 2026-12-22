@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::IMorseEncoder فئة"
 linktitle: "IMorseEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TextUtils::IMorseEncoder فئة. يعلن عن الوظيفة لتشفير النص بشفرة مورس في C++."
+description: "فئة Aspose::Font::TextUtils::IMorseEncoder. تعلن عن وظيفة تشفير النص باستخدام شفرة مورس في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.textutils/imorseencoder/
@@ -20,8 +20,8 @@ class IMorseEncoder : public virtual System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [Encode](./encode/)(System::String, MorseAlphabets, char16_t, char16_t) | يشفر النص بشفرة مورس. |
-| virtual [Encode](./encode/)(System::String, char16_t, char16_t) | يقوم بترميز النص باستخدام شفرة مورس. يتم استخدام التحليل الاستدلالي لحساب أبجدية النص المدخل. يتم اختيار الأبجدية بناءً على الكلمة الأولى. |
+| virtual [Encode](./encode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | يقوم بتشفير النص باستخدام شفرة مورس. |
+| virtual [Encode](./encode/)(const System::String\&, char16_t, char16_t) | يقوم بتشفير النص باستخدام شفرة مورس. يتم استخدام التحليل الاستدلالي لحساب أبجدية النص المدخل. يتم اختيار الأبجدية بناءً على الكلمة الأولى. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IApplicationResourceStreamResolver فئة"
+title: "فئة System::Xml::IApplicationResourceStreamResolver"
 linktitle: "IApplicationResourceStreamResolver"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::IApplicationResourceStreamResolver فئة. تمثل محلل تدفق موارد التطبيق في C++."
+description: "فئة System::Xml::IApplicationResourceStreamResolver. تمثل محلل تدفق موارد التطبيق في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/iapplicationresourcestreamresolver/
@@ -20,7 +20,7 @@ class IApplicationResourceStreamResolver : public System::Object
 
 | طريقة | الوصف |
 | --- | --- |
-| virtual [GetApplicationResourceStream](./getapplicationresourcestream/)(SharedPtr\<Uri\>) | يعيد تدفق مورد التطبيق من عنوان URI المحدد. |
+| virtual [GetApplicationResourceStream](./getapplicationresourcestream/)(SharedPtr\<Uri\>) | يرجع تدفق موارد التطبيق من عنوان URI المحدد. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

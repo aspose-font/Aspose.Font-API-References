@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CalendarWeekRule enum"
+title: "System::Globalization::CalendarWeekRule تعداد"
 linktitle: "CalendarWeekRule"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CalendarWeekRule enum. كيفية تحديد الأسبوع الأول من السنة في C++."
+description: "System::Globalization::CalendarWeekRule enum. كيف يتم تحديد الأسبوع الأول من السنة في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.globalization/calendarweekrule/
@@ -20,9 +20,9 @@ enum class CalendarWeekRule : int32_t
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| FirstDay | 0 | يبدأ اليوم الأول من السنة الأسبوع الأول من السنة. |
+| FirstDay | 0 | اليوم الأول من السنة يبدأ الأسبوع الأول من السنة. |
 | FirstFullWeek | 1 | الأسبوع الكامل الأول من السنة هو الأول. |
-| FirstFourDayWeek | 2 | الأسبوع الذي يمتد لأربعة أيام في السنة هو الأول. |
+| FirstFourDayWeek | 2 | الأسبوع الذي يمتد لأربعة أيام في بداية السنة هو الأول. |
 
 ## انظر أيضًا
 

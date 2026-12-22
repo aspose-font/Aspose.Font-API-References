@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Collections::Generic::KeyIterator"
+title: "System::Collections::Generic::KeyIterator فئة"
 linktitle: "KeyIterator"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Collections::Generic::KeyIterator. مكرّر القاموس الذي يوفر وصولًا إلى المفاتيح في C++."
+description: "System::Collections::Generic::KeyIterator فئة. مكرّر القاموس الذي يوفر وصول المفتاح في C++."
 type: docs
-weight: 2800
+weight: 3200
 url: /ar/cpp/system.collections.generic/keyiterator/
 ---
 ## KeyIterator class
@@ -20,16 +20,16 @@ template<typename Dict>class KeyIterator : public System::Details::NativeIterato
 
 | معامل | الوصف |
 | --- | --- |
-| Dict | فئة [Dictionary](../dictionary/). |
+| Dict | [Dictionary](../dictionary/) فئة. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [CloneIterator](./cloneiterator/)() const override | ينسخ المكرِّر الحالي. |
+| [CloneIterator](./cloneiterator/)() const override | ينسخ المُكرِّر الحالي. |
 | [DecrementIterator](./decrementiterator/)() override | يحرك المكرّر خطوة إلى الخلف. |
 | [IncrementIterator](./incrementiterator/)() override | يحرك المكرّر خطوة إلى الأمام. |
-| [KeyIterator](./keyiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | المُنشئ. |
-| [KeyIterator](./keyiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | المُنشئ. |
+| [KeyIterator](./keyiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | منشئ. |
+| [KeyIterator](./keyiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | منشئ. |
 | [KeyIterator](./keyiterator/)(KeyIterator\&&) | منشئ نقل. |
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | يحرك المكرّر بعدد الخطوات المحدد. |
 | virtual [~KeyIterator](./~keyiterator/)() | المدمر. |

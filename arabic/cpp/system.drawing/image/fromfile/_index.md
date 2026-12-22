@@ -4,13 +4,13 @@ linktitle: "FromFile"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Drawing::Image::FromFile. ينشئ كائن Image من الملف المحدد في C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ar/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method
 
 
-ينشئ كائنًا من [Image](../) من الملف المحدد.
+ينشئ كائن [Image](../) من الملف المحدد.
 
 ```cpp
 static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename, bool use_embedded_color_management=false)

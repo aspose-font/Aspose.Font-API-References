@@ -1,8 +1,8 @@
 ---
-title: "فئة Aspose::Font::Glyphs::Glyph"
+title: "Aspose::Font::Glyphs::Glyph class"
 linktitle: "Glyph"
 second_title: "Aspose.Font لـ C++"
-description: "فئة Aspose::Font::Glyphs::Glyph. تمثّل رمز الخط في C++."
+description: "Aspose::Font::Glyphs::Glyph class. تمثّل شكلًا من الخط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.glyphs/glyph/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.glyphs/glyph/
 ## Glyph class
 
 
-يمثّل رمزًا من [Font](../../aspose.font/font/).
+يمثّل شكلًا من الخط [Font](../../aspose.font/font/).
 
 ```cpp
 class Glyph : public System::ICloneable
@@ -20,16 +20,16 @@ class Glyph : public System::ICloneable
 
 | طريقة | الوصف |
 | --- | --- |
-| [Clone](./clone/)() override | يرجع نسخة من الرمز. |
-| [get_GlyphBBox](./get_glyphbbox/)() | يحصل على BBox للرمز. |
-| [get_IsEmpty](./get_isempty/)() | صحيح إذا كان الرمز لا يحتوي على تعليمات رسم. |
-| [get_LeftSidebearingX](./get_leftsidebearingx/)() | يحصل على إحداثي x للجانب الجانبي للglyph. |
-| [get_LeftSidebearingY](./get_leftsidebearingy/)() | يحصل على إحداثي y للجانب الجانبي للglyph. |
-| virtual [get_Path](./get_path/)() | يحصل على مسار glyph. |
+| [Clone](./clone/)() override | يعيد نسخة من الشكل. |
+| [get_GlyphBBox](./get_glyphbbox/)() | يحصل على BBox الشكل. |
+| [get_IsEmpty](./get_isempty/)() | صحيح إذا كان الشكل لا يحتوي على تعليمات رسم. |
+| [get_LeftSidebearingX](./get_leftsidebearingx/)() | يحصل على إحداثي x للـ side bearing للشكل. |
+| [get_LeftSidebearingY](./get_leftsidebearingy/)() | يحصل على إحداثي y للـ side bearing للشكل. |
+| virtual [get_Path](./get_path/)() | يحصل على مسار الشكل. |
 | [get_SourceResolution](./get_sourceresolution/)() const | يحصل على دقة مجموعة أوامر المصدر. |
-| [get_State](./get_state/)() const | يحصل على حالة glyph. |
-| [get_WidthVectorX](./get_widthvectorx/)() const | يحصل على متجه عرض glyph. الإحداثي x. |
-| [get_WidthVectorY](./get_widthvectory/)() const | يحصل على متجه عرض glyph. الإحداثي y. |
+| [get_State](./get_state/)() const | يحصل على حالة الشكل. |
+| [get_WidthVectorX](./get_widthvectorx/)() const | يحصل على متجه عرض الشكل. إحداثي x. |
+| [get_WidthVectorY](./get_widthvectory/)() const | يحصل على متجه عرض الشكل. إحداثي y. |
 ## انظر أيضًا
 
 * Class [ICloneable](../../system/icloneable/)

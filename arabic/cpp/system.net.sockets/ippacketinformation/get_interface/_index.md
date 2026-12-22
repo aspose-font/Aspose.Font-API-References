@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.sockets/ippacketinformation/get_interface/
 ## IPPacketInformation::get_Interface method
 
 
-يعيد معلومات واجهة الشبكة.
+يرجع معلومات واجهة الشبكة.
 
 ```cpp
 int32_t System::Net::Sockets::IPPacketInformation::get_Interface()

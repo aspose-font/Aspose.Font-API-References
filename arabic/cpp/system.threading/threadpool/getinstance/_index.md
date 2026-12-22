@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::GetInstance طريقة"
+title: "طريقة System::Threading::ThreadPool::GetInstance"
 linktitle: "GetInstance"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ThreadPool::GetInstance طريقة. معلومات RTTI في C++."
+description: "طريقة System::Threading::ThreadPool::GetInstance. معلومات RTTI في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.threading/threadpool/getinstance/
@@ -23,7 +23,7 @@ static ThreadPoolImpl & System::Threading::ThreadPool::GetInstance()
 ## ملاحظات
 
 
-مثيل التنفيذ الذي يحمل قائمة الوظائف ومعلمات أخرى.
+مثيل التنفيذ الذي يحتفظ بقائمة الوظائف والمعلمات الأخرى.
 ## انظر أيضًا
 
 * Class [ThreadPoolImpl](../../threadpoolimpl/)

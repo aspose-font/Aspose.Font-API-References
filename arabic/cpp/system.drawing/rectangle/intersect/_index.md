@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Rectangle::Intersect"
 linktitle: "Intersect"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Rectangle::Intersect. تستبدل المستطيل المُمَثَّل بواسطة الكائن الحالي بالمستطيل الناتج عن تقاطعه مع المستطيل المُمَثَّل بواسطة الكائن المحدد في C++."
+description: "طريقة System::Drawing::Rectangle::Intersect. تستبدل المستطيل الممثل بواسطة الكائن الحالي بالمستطيل الناتج عن تقاطعه مع المستطيل الممثل بواسطة الكائن المحدد في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.drawing/rectangle/intersect/
@@ -24,13 +24,12 @@ void System::Drawing::Rectangle::Intersect(const Rectangle &rect)
 ## انظر أيضًا
 
 * Class [Rectangle](../)
-* Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Rectangle::Intersect(const Rectangle\&, const Rectangle\&) method
 
 
-يعيد مستطيلًا يكون نتيجة تقاطع المستطيلات المحددة.
+يعيد مستطيلًا هو نتيجة تقاطع المستطيلات المحددة.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Intersect(const Rectangle &a, const Rectangle &b)
@@ -39,7 +38,7 @@ static Rectangle System::Drawing::Rectangle::Intersect(const Rectangle &a, const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | const Rectangle\& | المستطيل الأول للتقاطع |
+| a | const Rectangle\& | المستطيل الأول للتقاطع |
 | b | const Rectangle\& | المستطيل الثاني للتقاطع |
 
 ### ReturnValue
@@ -48,7 +47,6 @@ static Rectangle System::Drawing::Rectangle::Intersect(const Rectangle &a, const
 
 ## انظر أيضًا
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

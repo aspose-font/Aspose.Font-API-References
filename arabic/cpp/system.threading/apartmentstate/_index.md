@@ -2,15 +2,15 @@
 title: "System::Threading::ApartmentState enum"
 linktitle: "ApartmentState"
 second_title: "Aspose.Font لـ C++"
-description: "System::Threading::ApartmentState enum. يحدد حالة الشقة للخيط في C++."
+description: "System::Threading::ApartmentState enum. يحدد حالة الشقة للثريد في C++."
 type: docs
-weight: 1800
+weight: 2100
 url: /ar/cpp/system.threading/apartmentstate/
 ---
 ## ApartmentState enum
 
 
-يضبط حالة الشقة للخلية.
+يضبط حالة الـ apartment للخيط.
 
 ```cpp
 enum class ApartmentState

@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Tuple"
+title: "الفئة System::Tuple"
 linktitle: "Tuple"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Tuple. فئة تمثّل بنية بيانات الـ tuple. الحد الأقصى لعدد العناصر هو 8 في C++."
+description: "الفئة System::Tuple. فئة تمثل بنية بيانات Tuple. الحد الأقصى لعدد العناصر هو 8 في C++."
 type: docs
-weight: 6400
+weight: 7300
 url: /ar/cpp/system/tuple/
 ---
 ## Tuple class
@@ -19,12 +19,12 @@ template<typename ...>class Tuple : public System::Runtime::CompilerServices::IT
 
 | معامل | الوصف |
 | --- | --- |
-| المعاملات | أنواع عناصر الـ tuple. |
+| Args | أنواع عناصر الـ tuple. |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [Equals](./equals/)(SharedPtr\<Object\>) override | يحدد ما إذا كان الكائنان الحالي والمحدد متطابقان. |
+| [Equals](./equals/)(SharedPtr\<Object\>) override | يحدد ما إذا كان الكائنان الحالي والمحدد متطابقين. |
 | [get_Item](./get_item/)() const | يحصل على قيمة مكوّن كائن [Tuple](./). |
 | [Tuple](./tuple/)(Args...) | ينشئ كائن tuple. |
 ## ملاحظات

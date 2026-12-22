@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Brushes::get_DarkMagenta"
+title: "System::Drawing::Brushes::get_DarkMagenta طريقة"
 linktitle: "get_DarkMagenta"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Brushes::get_DarkMagenta. تُعيد لون التعبئة الصلب الذي قيمته الست عشرية هي #FF8B008B في C++."
+description: "System::Drawing::Brushes::get_DarkMagenta طريقة. يرجع لون التعبئة الصلب الذي قيمته السداسية #FF8B008B في C++."
 type: docs
 weight: 2800
 url: /ar/cpp/system.drawing/brushes/get_darkmagenta/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_darkmagenta/
 ## Brushes::get_DarkMagenta method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FF8B008B.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FF8B008B.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkMagenta()

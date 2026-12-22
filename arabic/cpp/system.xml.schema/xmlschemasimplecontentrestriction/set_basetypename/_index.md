@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseTypeName. تقوم بتعيين اسم نوع البيانات المدمج أو النوع البسيط الذي يُشتق منه هذا النوع في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseTypeName. تُعيّن اسم نوع البيانات المدمج أو النوع البسيط الذي يُشتق منه هذا النوع في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_basetypename/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_basetypenam
 ## XmlSchemaSimpleContentRestriction::set_BaseTypeName method
 
 
-يضبط اسم نوع البيانات المدمج أو النوع البسيط الذي تم اشتقاق هذا النوع منه.
+يضبط اسم نوع البيانات المدمج أو النوع البسيط الذي يُشتق منه هذا النوع.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseTypeName(co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي سيتم تعيينها. |
+| القيمة | const SharedPtr\<XmlQualifiedName\>\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

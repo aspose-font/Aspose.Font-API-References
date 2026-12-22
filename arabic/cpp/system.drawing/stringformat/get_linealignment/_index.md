@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::StringFormat::get_LineAlignment"
+title: "System::Drawing::StringFormat::get_LineAlignment طريقة"
 linktitle: "get_LineAlignment"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::StringFormat::get_LineAlignment. تُرجع قيمة تُشير إلى المحاذاة العمودية للسلسلة في C++."
+description: "System::Drawing::StringFormat::get_LineAlignment طريقة. تُرجع قيمة تُشير إلى المحاذاة العمودية للسلسلة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing/stringformat/get_linealignment/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/stringformat/get_linealignment/
 ## StringFormat::get_LineAlignment method
 
 
-يعيد قيمة تشير إلى محاذاة النص عموديًا.
+يعيد قيمة تشير إلى محاذاة السلسلة عموديًا.
 
 ```cpp
 StringAlignment System::Drawing::StringFormat::get_LineAlignment() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::iterator typedef"
-linktitle: "iterator"
+title: "System::Xml::XmlNamedNodeMap::iterator تعريف نوع"
+linktitle: "مكرر"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNamedNodeMap::iterator typedef. نوع المؤشر في C++."
+description: "System::Xml::XmlNamedNodeMap::iterator تعريف نوع. نوع المكرر في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.xml/xmlnamednodemap/iterator/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.xml/xmlnamednodemap/iterator/
 ## iterator typedef
 
 
-نوع المكرر.
+نوع المكرِّر.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::iterator =  SmallXmlNodeList::Iterator
+using System::Xml::XmlNamedNodeMap::iterator = SmallXmlNodeList::Iterator
 ```
 
 ## انظر أيضًا

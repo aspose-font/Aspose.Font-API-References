@@ -1,10 +1,10 @@
 ---
-title: "System::Predicate typedef"
+title: "تعريف النوع System::Predicate"
 linktitle: "Predicate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Predicate typedef. يمثل مؤشرًا إلى Predicate - كيانًا قابلًا للاستدعاء يقبل وسيطًا واحدًا ويعيد قيمة منطقية (bool) في C++."
+description: "System::Predicate typedef. يمثل مؤشرًا إلى دالة شرطية - كيانًا قابلًا للاستدعاء يقبل معلمة واحدة ويعيد قيمة منطقية bool في C++."
 type: docs
-weight: 12600
+weight: 13900
 url: /ar/cpp/system/predicate/
 ---
 ## Predicate typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/predicate/
 يمثل مؤشرًا إلى دالة شرطية - كيانًا قابلًا للاستدعاء يقبل وسيطًا واحدًا ويعيد قيمة منطقية.
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## ملاحظات
@@ -30,13 +30,13 @@ int main()
   // املأ المصفوفة.
   auto arr = System::MakeArray<int>({-1, -123, 5, 3, 7});
 
-  // أنشئ الـ Predicate الذي يُعيد عنصرًا من المصفوفة أكبر من 3.
+  // أنشئ الدالة الشرطية التي تُعيد عنصرًا من المصفوفة أكبر من 3.
   const auto predicate = static_cast<System::Predicate<int>>([](int a) -> bool
   {
       return a > 3;
   });
 
-  // اعثر على العنصر الأول في المصفوفة باستخدام الـ Predicate المُنشأ واطبعَه.
+  // اعثر على العنصر الأول في المصفوفة باستخدام الدالة الشرطية التي تم إنشاؤها واطبعها.
   int firstItem = System::Array<int>::Find(arr, predicate);
   std::cout << firstItem << std::endl;
 

@@ -2,7 +2,7 @@
 title: "منشئ System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue"
 linktitle: "RSAKeyValue"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ RSAKeyValue في فئة System::Security::Cryptography::Xml::RSAKeyValue بلغة C++."
+description: "كيفية استخدام منشئ RSAKeyValue من الفئة System::Security::Cryptography::Xml::RSAKeyValue في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.xml/rsakeyvalue/rsakeyvalue/

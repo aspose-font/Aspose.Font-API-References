@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::Allow الحقل"
+title: "System::Net::HttpKnownHeaderNames::Allow حقل"
 linktitle: "Allow"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::HttpKnownHeaderNames::Allow الحقل. اسم الرأس ''Allow'' في C++."
+description: "System::Net::HttpKnownHeaderNames::Allow حقل. اسم الترويسة ''Allow'' في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/httpknownheadernames/allow/

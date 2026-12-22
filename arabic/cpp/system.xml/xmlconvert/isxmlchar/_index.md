@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlConvert::IsXmlChar"
 linktitle: "IsXmlChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlConvert::IsXmlChar. تتحقق مما إذا كان الحرف المُمرَّر هو حرف XML صالح في C++."
+description: "طريقة System::Xml::XmlConvert::IsXmlChar. يتحقق مما إذا كان الحرف الممرّر هو حرف XML صالح في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlconvert/isxmlchar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/isxmlchar/
 ## XmlConvert::IsXmlChar method
 
 
-يفحص ما إذا كان الحرف المُمرَّ هو حرف XML صالح.
+يتحقق مما إذا كان الحرف المُمرَّر حرف XML صالح.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlChar(char16_t ch)

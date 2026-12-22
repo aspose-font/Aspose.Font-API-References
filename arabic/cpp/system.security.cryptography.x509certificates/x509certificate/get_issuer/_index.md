@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer طريقة"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer method"
 linktitle: "get_Issuer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer طريقة. يحصل على اسم سلطة الشهادة التي أصدرت شهادة X.509v3 في C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer method. يحصل على اسم سلطة الشهادة التي أصدرت شهادة X.509v3 في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/get_issuer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509certificate/get_i
 ## X509Certificate::get_Issuer method
 
 
-يحصل على اسم سلطة الشهادة التي أصدرت شهادة X-509v3.
+يسترجع اسم سلطة الشهادة التي أصدرّت شهادة X.509v3.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer() const
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::get_Is
 
 ### ReturnValue
 
-اسم المصدر.
+اسم الجهة المصدرة.
 
 ## انظر أيضًا
 

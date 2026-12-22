@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_SchemaType"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType طريقة"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaAttribute::get_SchemaType. تُرجع نوع السمة إلى نوع بسيط في C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType طريقة. تُرجع نوع السمة إلى نوع بسيط في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_schematype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattribute/get_schematype/
 ## XmlSchemaAttribute::get_SchemaType method
 
 
-يعيد نوع السمة إلى نوع بسيط.
+يرجع نوع السمة إلى نوع بسيط.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaAttribute::get_SchemaType()

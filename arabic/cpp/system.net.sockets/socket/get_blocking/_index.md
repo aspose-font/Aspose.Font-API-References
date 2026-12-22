@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_Blocking method"
+title: "طريقة System::Net::Sockets::Socket::get_Blocking"
 linktitle: "get_Blocking"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Sockets::Socket::get_Blocking method. يحصل على قيمة تشير إلى ما إذا كان المقبس في وضع الحجب في C++."
+description: "طريقة System::Net::Sockets::Socket::get_Blocking. يحصل على قيمة تشير إلى ما إذا كان المقبس في وضع الحظر في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net.sockets/socket/get_blocking/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_Blocking()
 
 ### ReturnValue
 
-قيمة تشير إلى ما إذا كان المقبس في وضع الحجب.
+قيمة تشير إلى ما إذا كان المقبس في وضع الحظر.
 
 ## انظر أيضًا
 

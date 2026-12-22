@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix13"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix13 طريقة"
 linktitle: "get_Matrix13"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Imaging::ColorMatrix::get_Matrix13. إرجاع قيمة في الصف الأول والعمود الثالث في C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix13 طريقة. تُرجع قيمة في الصف الأول والعمود الثالث في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix13/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix13/
 ## ColorMatrix::get_Matrix13 method
 
 
-إرجاع قيمة في الصف الأول والعمود الثالث.
+يعيد قيمة في الصف 1 والعمود 3.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix13() const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSubset فئة"
+title: "فئة Aspose::Font::IFontSubset"
 linktitle: "IFontSubset"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontSubset فئة. تمثّل واجهة مجموعة الخطوط الفرعية في C++."
+description: "فئة Aspose::Font::IFontSubset. تمثّل واجهة مجموعة الخطوط الفرعية في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/aspose.font/ifontsubset/
@@ -21,9 +21,9 @@ class IFontSubset : public virtual Aspose::Font::IFont
 | طريقة | الوصف |
 | --- | --- |
 | virtual [get_OriginalFont](./get_originalfont/)() | يحصل على الخط الأصلي لمجموعة [Font](../font/) الفرعية. |
-| virtual [get_SubsetName](./get_subsetname/)() | اسم المجموعة. إذا تم تعيينه، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة. |
+| virtual [get_SubsetName](./get_subsetname/)() | اسم المجموعة الفرعية. إذا تم تحديده، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة الفرعية. |
 | virtual [get_UsedGlyphs](./get_usedglyphs/)() | يحصل على قائمة معرفات الحروف المستخدمة. |
-| virtual [set_SubsetName](./set_subsetname/)(System::String) | اسم المجموعة. إذا تم تعيينه، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة. |
+| virtual [set_SubsetName](./set_subsetname/)(System::String) | اسم المجموعة الفرعية. إذا تم تحديده، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة الفرعية. |
 ## انظر أيضًا
 
 * Class [IFont](../ifont/)

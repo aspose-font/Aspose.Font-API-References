@@ -1,16 +1,16 @@
 ---
 title: "طريقة System::LEqual"
-linktitle: "LEqual"
+linktitle: "أقل أو يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::LEqual. تنفذ ترجمة النمط النسبي ''<='' في C++."
+description: "طريقة System::LEqual. تنفّذ ترجمة النمط النسبي ''<='' في C++."
 type: docs
-weight: 23900
+weight: 25700
 url: /ar/cpp/system/lequal/
 ---
 ## System::LEqual method
 
 
-تنفذ ترجمة النمط النسبي '<='.
+تنفّذ ترجمة النمط النسبي '<='.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::LEqual(const ExpressionT &left, const ConstantT &constant)
@@ -24,8 +24,8 @@ template<class ExpressionT,class ConstantT> bool System::LEqual(const Expression
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
-| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته بالجانب الأيسر. |
+| اليسار | const ExpressionT\& | التعبير الذي سيتم فحصه. |
+| ثابت | const ConstantT\& | التعبير الذي سيتم مقارنته مع التعبير الأيسر. |
 
 ### ReturnValue
 

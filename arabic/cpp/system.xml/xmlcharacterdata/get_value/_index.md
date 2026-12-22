@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlCharacterData::get_Value"
+title: "System::Xml::XmlCharacterData::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlCharacterData::get_Value. تُرجع قيمة العقدة في C++."
+description: "System::Xml::XmlCharacterData::get_Value method. يُعيد قيمة العقدة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlcharacterdata/get_value/

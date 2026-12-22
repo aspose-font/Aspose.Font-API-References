@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Pens::get_LightGray"
+title: "System::Drawing::Pens::get_LightGray طريقة"
 linktitle: "get_LightGray"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Pens::get_LightGray. إرجاع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFD3D3D3 في C++."
+description: "System::Drawing::Pens::get_LightGray طريقة. يرجع كائن Pen بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFD3D3D3 في C++."
 type: docs
 weight: 6800
 url: /ar/cpp/system.drawing/pens/get_lightgray/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/pens/get_lightgray/
 ## Pens::get_LightGray method
 
 
-إرجاع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFD3D3D3.
+يرجع كائن [Pen](../../pen/) بعرض 1 ولون ARGB الخاص به في الصيغة السداسية العشرية له القيمة #FFD3D3D3.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightGray()

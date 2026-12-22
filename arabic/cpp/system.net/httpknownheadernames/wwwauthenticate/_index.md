@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/wwwauthenticate/
 ## WWWAuthenticate field
 
 
-اسم الرأس 'WWW-Authenticate'.
+اسم رأس 'WWW-Authenticate'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::WWWAuthenticate

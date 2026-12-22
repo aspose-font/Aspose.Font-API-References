@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfLocaTable::get_Offsets"
+title: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets طريقة"
 linktitle: "get_Offsets"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfLocaTable::get_Offsets. يحصل على قائمة إزاحات الحروف في C++."
+description: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets طريقة. يحصل على قائمة إزاحات الرموز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttflocatable/get_offsets/

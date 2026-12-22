@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::DateTimeFormatInfo::set_PMDesignator"
+title: "System::Globalization::DateTimeFormatInfo::set_PMDesignator طريقة"
 linktitle: "set_PMDesignator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::DateTimeFormatInfo::set_PMDesignator. يضبط مُحدد فترة ما بعد الظهر في C++."
+description: "System::Globalization::DateTimeFormatInfo::set_PMDesignator طريقة. يضبط رمز ما بعد الظهر في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system.globalization/datetimeformatinfo/set_pmdesignator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/datetimeformatinfo/set_pmdesignator/
 ## DateTimeFormatInfo::set_PMDesignator method
 
 
-يضبط رمز المساء (PM).
+يضبط محدد المساء (PM).
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_PMDesignator(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_PMDesignator(const String &v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة محدد فترة ما بعد الظهر. |
+| القيمة | const String\& | سلسلة محدد المساء PM. |
 
 ## انظر أيضًا
 

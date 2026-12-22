@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Globalization::KoreanCalendar::KoreanCalendar"
+title: "System::Globalization::KoreanCalendar::KoreanCalendar منشئ"
 linktitle: "KoreanCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Globalization::KoreanCalendar::KoreanCalendar. المنشئ في C++."
+description: "System::Globalization::KoreanCalendar::KoreanCalendar منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/koreancalendar/koreancalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/koreancalendar/koreancalendar/
 ## KoreanCalendar::KoreanCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::KoreanCalendar::KoreanCalendar()

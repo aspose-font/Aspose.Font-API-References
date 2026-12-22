@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::Clone طريقة"
-linktitle: "استنساخ"
+title: "طريقة System::Drawing::Pen::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Pen::Clone طريقة. تُرجع نسخة من الكائن الحالي في C++."
+description: "طريقة System::Drawing::Pen::Clone. تُرجع نسخة من الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/pen/clone/
@@ -19,7 +19,6 @@ SharedPtr<Pen> System::Drawing::Pen::Clone()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Pen](../)
 * Class [Pen](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

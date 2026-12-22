@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpknownheadernames/p3p/
 ## P3P field
 
 
-اسم الرأس 'P3P'.
+اسم رأس 'P3P'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::P3P

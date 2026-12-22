@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Regex::IsMatch"
+title: "System::Text::RegularExpressions::Regex::IsMatch طريقة"
 linktitle: "IsMatch"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Regex::IsMatch. يطابق التعبير النمطي مع السلسلة في C++."
+description: "طريقة System::Text::RegularExpressions::Regex::IsMatch. يطابق regex مع السلسلة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text.regularexpressions/regex/ismatch/
@@ -24,7 +24,7 @@ bool System::Text::RegularExpressions::Regex::IsMatch(const String &input, int s
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة تطابق التعبير النمطي، وإلا خطأ.
+صحيح إذا كانت السلسلة تطابق regex، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
@@ -44,15 +44,15 @@ static bool System::Text::RegularExpressions::Regex::IsMatch(const String &input
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | سلسلة الإدخال. |
-| pattern | const String\& | نمط التعبير النمطي. |
-| الخيارات | RegexOptions | خيارات المطابقة. |
+| الإدخال | const String\& | السلسلة المدخلة. |
+| نمط | const String\& | نمط Regexp. |
+| خيارات | RegexOptions | خيارات المطابقة. |
 | matchTimeout | TimeSpan | مهلة. |
 | startat | int | [Match](../../match/) موضع البداية. |
 
 ### ReturnValue
 
-صحيح إذا تم العثور على تطابق، وإلا خطأ.
+صحيح إذا تم العثور على تطابق، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::Create طريقة"
+title: "طريقة System::Security::Cryptography::RSA::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::RSA::Create طريقة. ينشئ تنفيذ RSA الافتراضي في C++."
+description: "طريقة System::Security::Cryptography::RSA::Create. تنشئ تنفيذًا افتراضيًا لخوارزمية RSA في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.security.cryptography/rsa/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/rsa/create/
 ## RSA::Create() method
 
 
-ينشئ تنفيذ [RSA](../) الافتراضي.
+ينشئ تنفيذًا افتراضيًا لخوارزمية [RSA](../).
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
@@ -20,13 +20,12 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const RSAParameters\&) method
 
 
-ينشئ تنفيذ [RSA](../) الافتراضي مع المعلمات المحددة.
+ينشئ تنفيذًا افتراضيًا لخوارزمية [RSA](../) مع معلمات محددة.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParameters &parameters)
@@ -41,13 +40,12 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../)
-* Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const String\&) method
 
 
-ينشئ تنفيذ [RSA](../) الافتراضي.
+ينشئ تنفيذًا افتراضيًا لخوارزمية [RSA](../).
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &alg_name)
@@ -61,7 +59,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -69,7 +66,7 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## RSA::Create(int32_t) method
 
 
-ينشئ تنفيذ [RSA](../) الافتراضي مع حجم المفتاح المحدد.
+ينشئ تنفيذًا افتراضيًا لخوارزمية [RSA](../) مع حجم مفتاح محدد.
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_size_in_bits)
@@ -83,7 +80,6 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

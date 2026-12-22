@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNode::get_InnerText"
+title: "System::Xml::XmlNode::get_InnerText طريقة"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNode::get_InnerText. تُرجع القيم المتسلسلة للعقدة وجميع العقد الفرعية لها في C++."
+description: "System::Xml::XmlNode::get_InnerText طريقة. تُرجع القيم المتسلسلة للعقدة وجميع عقدها الفرعية في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.xml/xmlnode/get_innertext/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_InnerText()
 
 ### ReturnValue
 
-القيم المتسلسلة للعقدة وجميع العقد الفرعية لها.
+القيم المتسلسلة للعقدة وجميع عقدها الفرعية.
 
 ## انظر أيضًا
 

@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_version/
 ## TtfMaxpTable::get_Version method
 
 
-يحصل على النسخة الثابتة 0x00010000 إذا (النسخة 1.0). مهجور، استخدم خاصية [TableVersion](../) بدلاً من ذلك.
+يحصل على نسخة ثابتة 0x00010000 إذا (النسخة 1.0). مهجّرة، استخدم خاصية [TableVersion](../) بدلاً من ذلك.
 
 ```cpp
 float Aspose::Font::TtfTables::TtfMaxpTable::get_Version() const

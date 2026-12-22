@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements"
 linktitle: "get_MaxStackElements"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements. يحصل على uint16 maxStackElements أقصى عمق للمكدس في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements. يحصل على uint16 maxStackElements كأقصى عمق للمكدس في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstackelements/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstackelements/
 ## TtfMaxpTable::get_MaxStackElements method
 
 
-يحصل على أقصى عمق للمكدس (uint16 maxStackElements).
+يحصل على uint16 maxStackElements أقصى عمق للمكدس.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements() const

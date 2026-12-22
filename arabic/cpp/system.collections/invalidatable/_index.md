@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Invalidatable class"
-linktitle: "قابل للإبطال"
+title: "فئة System::Collections::Invalidatable"
+linktitle: "Invalidatable"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Invalidatable class. الفئة التي تجعل من الممكن تتبع حالة سابقتها عبر كائنات InvalidatableTracker في C++."
+description: "فئة System::Collections::Invalidatable. فئة تجعل من الممكن تتبع حالة سلالتها عبر كائنات InvalidatableTracker في C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /ar/cpp/system.collections/invalidatable/
 ---
 ## Invalidatable class
 
 
-الفئة التي تجعل من الممكن تتبع حالة سابقتها عبر كائنات [InvalidatableTracker](../invalidatabletracker/).
+فئة تجعل من الممكن تتبع حالة سلالتها عبر كائنات [InvalidatableTracker](../invalidatabletracker/).
 
 ```cpp
 class Invalidatable
@@ -20,8 +20,8 @@ class Invalidatable
 
 | طريقة | الوصف |
 | --- | --- |
-| [GetState](./getstate/)() | يعيد الحالة الحالية. |
-| [Invalidate](./invalidate/)() | يغيّر الحالة الحالية، ملغيًا جميع المتعقّبات التي تم إنشاؤها مسبقًا. |
+| [GetState](./getstate/)() | يرجع الحالة الحالية. |
+| [Invalidate](./invalidate/)() | يغيّر الحالة الحالية، ملغيًا جميع المتعقّبين الذين تم إنشاؤهم مسبقًا. |
 ## انظر أيضًا
 
 * Namespace [System::Collections](../)

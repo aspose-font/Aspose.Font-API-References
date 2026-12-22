@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation منشئ"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Sockets::IPPacketInformation::IPPacketInformation. يُنشئ مثيلاً جديدًا في C++."
+description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation منشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
@@ -33,7 +33,7 @@ System::Net::Sockets::IPPacketInformation::IPPacketInformation(System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العنوان | System::SharedPtr\<IPAddress\> | العنوان الذي يتم استلام الحزمة منه. |
+| address | System::SharedPtr\<IPAddress\> | العنوان الذي يتم استلام الحزمة منه. |
 | networkInterface | int32_t | معلومات واجهة الشبكة. |
 
 ## انظر أيضًا

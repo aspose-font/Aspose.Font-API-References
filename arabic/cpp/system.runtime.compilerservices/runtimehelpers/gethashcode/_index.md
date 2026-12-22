@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode method"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode method. تحصل على قيمة التجزئة لنوع عشوائي. تستدعي Object::GetHashCode() للقيام بذلك في C++."
+description: "طريقة System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode. تحصل على قيمة التجزئة لنوع عشوائي. تستدعي Object::GetHashCode() للقيام بذلك في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/runtimehelpers/gethashcode/

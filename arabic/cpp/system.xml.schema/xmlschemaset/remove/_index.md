@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Schema::XmlSchemaSet::Remove"
-linktitle: "Remove"
+title: "System::Xml::Schema::XmlSchemaSet::Remove طريقة"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::Remove طريقة. يزيل مخطط تعريف لغة XML Schema (XSD) المحدد من XmlSchemaSet في C++."
+description: "System::Xml::Schema::XmlSchemaSet::Remove طريقة. يزيل المخطط المحدد من نوع XML Schema التعريفي (XSD) من XmlSchemaSet في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.xml.schema/xmlschemaset/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/remove/
 ## XmlSchemaSet::Remove method
 
 
-يزيل مخطط XML [Schema](../../) تعريف اللغة (XSD) المحدد من [XmlSchemaSet](../).
+يزيل المخطط المحدد من نوع XML [Schema](../../) التعريفي (XSD) من [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Remove(const SharedPtr<XmlSchema> &schema)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Remove(const SharedPtr<X
 
 ### ReturnValue
 
-كائن [XmlSchema](../../xmlschema/) الذي تمت إزالته من [XmlSchemaSet](../) أو **nullptr** إذا لم يتم العثور على المخطط في [XmlSchemaSet](../).
+كائن [XmlSchema](../../xmlschema/) الذي أُزيل من [XmlSchemaSet](../) أو **nullptr** إذا لم يُعثر على المخطط في [XmlSchemaSet](../).
 
 ## انظر أيضًا
 

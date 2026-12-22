@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_ServerCertificateValidationCallback method"
+title: "طريقة System::Net::ServicePointManager::get_ServerCertificateValidationCallback"
 linktitle: "get_ServerCertificateValidationCallback"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePointManager::get_ServerCertificateValidationCallback. تحصل على الدالة الراجعة التي تُستخدم للتحقق من صحة شهادة الخادم في C++."
+description: "طريقة System::Net::ServicePointManager::get_ServerCertificateValidationCallback. تحصل على رد النداء المستخدم للتحقق من شهادة الخادم في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/servicepointmanager/get_servercertificatevalidationcallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/get_servercertificatevalidationcallb
 ## ServicePointManager::get_ServerCertificateValidationCallback method
 
 
-يحصل على رد النداء المستخدم للتحقق من صحة شهادة الخادم.
+يحصل على رد النداء (callback) المستخدم للتحقق من صحة شهادة الخادم.
 
 ```cpp
 static Security::RemoteCertificateValidationCallback System::Net::ServicePointManager::get_ServerCertificateValidationCallback()
@@ -19,7 +19,7 @@ static Security::RemoteCertificateValidationCallback System::Net::ServicePointMa
 
 ### ReturnValue
 
-الدالة الراجعة التي تُستخدم للتحقق من صحة شهادة الخادم.
+رد النداء المستخدم للتحقق من شهادة الخادم.
 
 ## انظر أيضًا
 

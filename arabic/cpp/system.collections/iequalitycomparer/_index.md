@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::IEqualityComparer class"
+title: "فئة System::Collections::IEqualityComparer"
 linktitle: "IEqualityComparer"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام فئة System::Collections::IEqualityComparer في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.collections/iequalitycomparer/
 ---
 ## IEqualityComparer class
@@ -21,7 +21,7 @@ class IEqualityComparer : public virtual System::Object
 | طريقة | الوصف |
 | --- | --- |
 | virtual [Equals](./equals/)(const SharedPtr\<Object\>\&, const SharedPtr\<Object\>\&) const | معلومات RTTI. |
-| virtual [GetHashCode](./gethashcode/)(const SharedPtr\<Object\>\&) const | يحصل على قيمة التجزئة لكائن ما. |
+| virtual [GetHashCode](./gethashcode/)(const SharedPtr\<Object\>\&) const | يحصل على رمز التجزئة لكائن ما. |
 ## انظر أيضًا
 
 * Class [Object](../../system/object/)

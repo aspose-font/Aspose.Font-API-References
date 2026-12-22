@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetNumericValue طريقة"
+title: "طريقة System::Globalization::CharUnicodeInfo::GetNumericValue"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CharUnicodeInfo::GetNumericValue طريقة. يحصل على القيمة الرقمية المرتبطة بالحرف المحدد في C++."
+description: "طريقة System::Globalization::CharUnicodeInfo::GetNumericValue. يحصل على القيمة الرقمية المرتبطة بالحرف المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.globalization/charunicodeinfo/getnumericvalue/
@@ -23,7 +23,7 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(char16_t c
 
 ### ReturnValue
 
-القيمة الرقمية أو -1 إذا كان الحرف المحدد ليس حرفًا رقميًا.
+القيمة الرقمية أو -1 إذا لم يكن الحرف المحدد حرفًا رقميًا.
 
 ## انظر أيضًا
 
@@ -43,11 +43,11 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | str | const String\& | السلسلة التي تحتوي على حرف يونيكود. |
-| الفهرس | int | فهرس الحرف Unicode. |
+| المؤشر | int | فهرس حرف اليونيكود. |
 
 ### ReturnValue
 
-القيمة الرقمية أو -1 إذا كان الحرف المحدد ليس حرفًا رقميًا.
+القيمة الرقمية أو -1 إذا لم يكن الحرف المحدد حرفًا رقميًا.
 
 ## انظر أيضًا
 

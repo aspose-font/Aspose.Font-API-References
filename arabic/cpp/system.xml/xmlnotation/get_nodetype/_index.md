@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNotation::get_NodeType method"
+title: "طريقة System::Xml::XmlNotation::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Xml::XmlNotation::get_NodeType. تُرجع نوع العقدة الحالية في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnotation/get_nodetype/
 ## XmlNotation::get_NodeType method
 
 
-يعيد نوع العقدة الحالية.
+يرجع نوع العقدة الحالية.
 
 ```cpp
 XmlNodeType System::Xml::XmlNotation::get_NodeType() override

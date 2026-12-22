@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::Create"
+title: "System::Security::Cryptography::ECDsa::Create طريقة"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::Create. ينشئ تنفيذ الخوارزمية الافتراضية ECDSA في C++."
+description: "System::Security::Cryptography::ECDsa::Create طريقة. ينشئ تنفيذًا افتراضيًا لخوارزمية ECDSA في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.security.cryptography/ecdsa/create/
@@ -25,13 +25,12 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ECDsa](../)
-* Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECCurve\&) method
 
 
-ينشئ تنفيذًا افتراضيًا لخوارزمية ECDSA مع مفتاح تم إنشاؤه حديثًا على المنحنى المحدد.
+ينشئ تنفيذًا افتراضيًا لخوارزمية ECDSA بمفتاح تم إنشاؤه حديثًا على المنحنى المحدد.
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCurve &curve)
@@ -40,7 +39,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| curve | const ECCurve\& | المنحنى المستخدم لإنشاء المفتاح. |
+| منحنى | const ECCurve\& | المنحنى المستخدم لإنشاء المفتاح. |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -65,7 +63,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | const ECParameters\& | معلمات تمثل المفتاح. |
+| معلمات | const ECParameters\& | المعلمات التي تمثل المفتاح. |
 
 ### ReturnValue
 
@@ -74,7 +72,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -90,7 +87,7 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| algorithm | const String\& | Algorithm name. |
+| خوارزمية | const String\& | اسم الخوارزمية. |
 
 ### ReturnValue
 
@@ -99,7 +96,6 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm"
 linktitle: "set_HashAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm. يحدد خوارزمية التجزئة في C++."
+description: "طريقة System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm. تحدد خوارزمية التجزئة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/ecdsabotan/set_hashalgorithm/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm(const HashAlg
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const HashAlgorithmName\& | اسم خوارزمية التجزئة. |
+| القيمة | const HashAlgorithmName\& | اسم خوارزمية التجزئة. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Runtime::CompilerServices::TaskAwaiter::TaskAwaiter"
+title: "System::Runtime::CompilerServices::TaskAwaiter::TaskAwaiter منشئ"
 linktitle: "TaskAwaiter"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ TaskAwaiter من الفئة System::Runtime::CompilerServices::TaskAwaiter في C++."
+description: "كيفية استخدام منشئ TaskAwaiter في فئة System::Runtime::CompilerServices::TaskAwaiter في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.runtime.compilerservices/taskawaiter/taskawaiter/

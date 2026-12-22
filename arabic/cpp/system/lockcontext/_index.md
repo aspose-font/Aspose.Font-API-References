@@ -2,15 +2,15 @@
 title: "System::LockContext class"
 linktitle: "LockContext"
 second_title: "Aspose.Font لـ C++"
-description: "System::LockContext class. كائن حارس ينفّذ بيان القفل lock() في C# داخل C++."
+description: "System::LockContext class. كائن حارس ينفّذ بيان lock() في C# داخل C++."
 type: docs
-weight: 4300
+weight: 4700
 url: /ar/cpp/system/lockcontext/
 ---
 ## LockContext class
 
 
-كائن الحراسة الذي ينفّذ بيان lock() في C#.
+كائن حراسة يطبق عبارة C# lock().
 
 ```cpp
 class LockContext
@@ -20,9 +20,9 @@ class LockContext
 
 | طريقة | الوصف |
 | --- | --- |
-| [LockContext](./lockcontext/)(Object *) | قفل الكائن. |
-| [unlock](./unlock/)() | يفك قفل الكائن. |
-| [~LockContext](./~lockcontext/)() | يفك قفل الكائن إذا لم يكن مقفلاً بعد. |
+| [LockContext](./lockcontext/)(Object *) | يقفل الكائن. |
+| [unlock](./unlock/)() | يفك القفل عن الكائن. |
+| [~LockContext](./~lockcontext/)() | يفك القفل عن الكائن إذا لم يكن مقفلًا بعد. |
 ## انظر أيضًا
 
 * Namespace [System](../)

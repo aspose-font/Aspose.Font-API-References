@@ -25,7 +25,7 @@ String System::Collections::Specialized::BitVector32::ToString() const
 ## BitVector32::ToString(const BitVector32\&) method
 
 
-يحوّل القيمة الممثلة بواسطة معامل القيمة إلى سلسلة.
+يحوّل القيمة الممثلة بواسطة معلمة القيمة إلى سلسلة.
 
 ```cpp
 static String System::Collections::Specialized::BitVector32::ToString(const BitVector32 &value)
@@ -34,16 +34,15 @@ static String System::Collections::Specialized::BitVector32::ToString(const BitV
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const BitVector32\& | الكائن الذي سيتم تحويله |
+| القيمة | const BitVector32\& | الكائن المراد تحويله |
 
 ### ReturnValue
 
-تمثيل الكائن كسلسلة
+تمثيل السلسلة للكائن
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::RectangleF::set_Height"
 linktitle: "set_Height"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::RectangleF::set_Height. تُحدد ارتفاع المستطيل الممثل بالكائن الحالي في C++."
+description: "طريقة System::Drawing::RectangleF::set_Height. تُعيّن ارتفاع المستطيل المُمَثَّل بالكيان الحالي في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.drawing/rectanglef/set_height/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/rectanglef/set_height/
 ## RectangleF::set_Height method
 
 
-يضبط ارتفاع المستطيل الممثل بالكائن الحالي.
+يضبط ارتفاع المستطيل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::RectangleF::set_Height(float value)
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Height(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

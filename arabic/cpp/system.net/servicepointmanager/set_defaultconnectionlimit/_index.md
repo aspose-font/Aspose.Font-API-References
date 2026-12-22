@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_DefaultConnectionLimit method"
+title: "طريقة System::Net::ServicePointManager::set_DefaultConnectionLimit"
 linktitle: "set_DefaultConnectionLimit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePointManager::set_DefaultConnectionLimit. تحدد الحد الأقصى لعدد الاتصالات المتزامنة المسموح بها من قبل كائنات ServicePoint-class في C++."
+description: "طريقة System::Net::ServicePointManager::set_DefaultConnectionLimit. تحدد الحد الأقصى لعدد الاتصالات المتزامنة المسموح بها لنسخ فئة ServicePoint في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
 ## ServicePointManager::set_DefaultConnectionLimit method
 
 
-يضبط الحد الأقصى لعدد الاتصالات المتزامنة المسموح بها من قبل مثيلات ServicePoint-class.
+يضبط الحد الأقصى لعدد الاتصالات المتزامنة المسموح بها من قبل كائنات ServicePoint-class.
 
 ```cpp
 static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي سيتم تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

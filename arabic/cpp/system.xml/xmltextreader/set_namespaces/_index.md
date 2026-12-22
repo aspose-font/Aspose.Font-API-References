@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_Namespaces method"
+title: "طريقة System::Xml::XmlTextReader::set_Namespaces"
 linktitle: "set_Namespaces"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextReader::set_Namespaces method. يضبط قيمة تشير إلى ما إذا كان سيتم دعم النطاقات في C++."
+description: "طريقة System::Xml::XmlTextReader::set_Namespaces. تُعيّن قيمة تُشير إلى ما إذا كان يجب دعم النطاقات في C++."
 type: docs
 weight: 5600
 url: /ar/cpp/system.xml/xmltextreader/set_namespaces/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmltextreader/set_namespaces/
 ## XmlTextReader::set_Namespaces method
 
 
-يضبط قيمة تشير إلى ما إذا كان يجب دعم النطاقات.
+يحدد قيمة تشير إلى ما إذا كان سيتم دعم النطاقات.
 
 ```cpp
 void System::Xml::XmlTextReader::set_Namespaces(bool value)
@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_Namespaces(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

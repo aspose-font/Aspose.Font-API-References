@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlconvert/toint16/
 ## XmlConvert::ToInt16 method
 
 
-تحول [String](../../../system/string/) إلى ما يعادل [Int16](../../../system/int16/).
+تحول الـ [String](../../../system/string/) إلى ما يعادل [Int16](../../../system/int16/).
 
 ```cpp
 static int16_t System::Xml::XmlConvert::ToInt16(const String &s)
@@ -23,7 +23,7 @@ static int16_t System::Xml::XmlConvert::ToInt16(const String &s)
 
 ### ReturnValue
 
-ما يعادل [Int16](../../../system/int16/) للسلسلة.
+[Int16](../../../system/int16/) معادل للسلسلة.
 
 ## انظر أيضًا
 

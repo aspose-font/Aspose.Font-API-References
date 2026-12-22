@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem طريقة"
 linktitle: "RemoveNamedItem"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamedNodeMap::RemoveNamedItem. يزيل عقدةً ذات قيم XmlNode::get_LocalName و XmlNode::get_NamespaceURI المتطابقة في C++."
+description: "طريقة System::Xml::XmlNamedNodeMap::RemoveNamedItem. تُزيل عقدةً ذات القيم المطابقة لـ XmlNode::get_LocalName و XmlNode::get_NamespaceURI في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlnamednodemap/removenameditem/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamednodemap/removenameditem/
 ## XmlNamedNodeMap::RemoveNamedItem(String, String) method
 
 
-يزيل عقدةً ذات قيم [XmlNode::get_LocalName](../../xmlnode/get_localname/) و [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) المتطابقة.
+تُزيل عقدةً ذات القيم المطابقة لـ [XmlNode::get_LocalName](../../xmlnode/get_localname/) و [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للعقدة التي سيتم إزالتها. |
-| namespaceURI | String | معرف URI للمساحة الاسمية للعقدة التي سيتم إزالتها. |
+| localName | سلسلة | الاسم المحلي للعقدة التي سيتم إزالتها. |
+| namespaceURI | سلسلة | معرف مساحة الاسم (URI) للعقدة التي سيتم إزالتها. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 ## XmlNamedNodeMap::RemoveNamedItem(String) method
 
 
-يزيل العقدة من [XmlNamedNodeMap](../).
+تُزيل العقدة من الـ [XmlNamedNodeMap](../).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String name)
@@ -50,7 +50,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 ### ReturnValue
 
-العقدة [XmlNode](../../xmlnode/) التي تم إزالتها من هذا [XmlNamedNodeMap](../) أو **nullptr** إذا لم يتم العثور على عقدة مطابقة.
+العقدة [XmlNode](../../xmlnode/) التي تم إزالتها من هذا الـ [XmlNamedNodeMap](../) أو **nullptr** إذا لم يتم العثور على عقدة مطابقة.
 
 ## انظر أيضًا
 

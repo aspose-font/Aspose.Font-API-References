@@ -19,7 +19,7 @@ void System::Net::IPAddress::SetImpl(ImplPtr impl)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| impl | ImplPtr | مؤشر يجب تعيينه. |
+| تنفيذ | ImplPtr | مؤشر يجب تعيينه. |
 
 ## انظر أيضًا
 

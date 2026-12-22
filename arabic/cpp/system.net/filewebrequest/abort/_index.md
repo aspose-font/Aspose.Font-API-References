@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::FileWebRequest::Abort"
-linktitle: "Abort"
+title: "System::Net::FileWebRequest::Abort طريقة"
+linktitle: "إلغاء"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::FileWebRequest::Abort. يلغي الطلب الحالي في C++."
+description: "System::Net::FileWebRequest::Abort طريقة. يوقف الطلب الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/filewebrequest/abort/

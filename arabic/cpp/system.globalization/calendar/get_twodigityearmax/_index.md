@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/get_twodigityearmax/
 ## Calendar::get_TwoDigitYearMax method
 
 
-يحصل على آخر سنة يمكن تمثيلها برقم مكوّن من رقمين.
+يحصل على آخر سنة يمكن تمثيلها برقم من رقمين.
 
 ```cpp
 virtual int System::Globalization::Calendar::get_TwoDigitYearMax() const

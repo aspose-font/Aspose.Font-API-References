@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues"
 linktitle: "get_ControlValues"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues. يحصل على قائمة القيم التي يمكن الإشارة إليها بواسطة التعليمات في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfcvttable/get_controlvalues/
 ## TtfCvtTable::get_ControlValues method
 
 
-يحصل على قائمة القيم التي يمكن الإشارة إليها بواسطة التعليمات.
+يحصل على قائمة القيم التي يمكن الإشارة إليها عبر التعليمات.
 
 ```cpp
 System::ArrayPtr<int16_t> Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues()

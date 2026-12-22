@@ -4,7 +4,7 @@ linktitle: "GetThumbnailImage"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Image::GetThumbnailImage طريقة. يحصل على صورة مصغرة لهذا الكائن System::Drawing::Image في C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ar/cpp/system.drawing/image/getthumbnailimage/
 ---
 ## Image::GetThumbnailImage method
@@ -21,12 +21,12 @@ SharedPtr<Image> System::Drawing::Image::GetThumbnailImage(int thumbWidth, int t
 | --- | --- | --- |
 | thumbWidth | int | عرض الصورة المصغرة |
 | thumbHeight | int | ارتفاع الصورة المصغرة |
-| استدعاء رد | Image::GetThumbnailImageAbort | متجاهل |
+| دالة رد الاتصال | Image::GetThumbnailImageAbort | متجاهل |
 | callbackData | IntPtr | متجاهل |
 
 ### ReturnValue
 
-صورة مصغرة لهذا الكائن [System::Drawing::Image](../).
+صورة مصغرة لهذا الكائن [System::Drawing::Image](../)
 
 ## انظر أيضًا
 

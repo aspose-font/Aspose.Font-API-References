@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::set_Formatting طريقة"
+title: "System::Xml::XmlTextWriter::set_Formatting method"
 linktitle: "set_Formatting"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlTextWriter::set_Formatting طريقة. يوضح كيف يتم تنسيق الإخراج في C++."
+description: "System::Xml::XmlTextWriter::set_Formatting method. يوضح كيفية تنسيق الإخراج في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml/xmltextwriter/set_formatting/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::set_Formatting(System::Xml::Formatting value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::Xml::Formatting | القيمة التي سيتم تعيينها. |
+| القيمة | System::Xml::Formatting | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

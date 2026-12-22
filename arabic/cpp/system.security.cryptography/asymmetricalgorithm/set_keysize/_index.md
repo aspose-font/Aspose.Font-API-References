@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize طريقة"
 linktitle: "set_KeySize"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize method. يحدد حجم المفتاح في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize طريقة. يضبط حجم المفتاح في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/set_keysize/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize(in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | حجم المفتاح للاستخدام. |
+| القيمة | int32_t | حجم المفتاح المراد استخدامه. |
 
 ## انظر أيضًا
 

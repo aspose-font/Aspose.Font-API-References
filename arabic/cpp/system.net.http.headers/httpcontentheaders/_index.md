@@ -1,8 +1,8 @@
 ---
-title: "فئة System::Net::Http::Headers::HttpContentHeaders"
+title: "System::Net::Http::Headers::HttpContentHeaders فئة"
 linktitle: "HttpContentHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Net::Http::Headers::HttpContentHeaders. تمثّل مجموعة رؤوس ''Content''. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders فئة. تمثل مجموعة رؤوس ''Content''. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpcontentheaders/
 ## HttpContentHeaders class
 
 
-تمثّل مجموعة رؤوس 'Content'. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أخطاء تأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
+تمثل مجموعة رؤوس 'Content'. يجب إنشاء كائنات هذه الفئة فقط باستخدام الدالة [System::MakeObject()](../../system/makeobject/). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر [System::SmartPtr](../../system/smartptr/) واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل.
 
 ```cpp
 class HttpContentHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -27,11 +27,11 @@ class HttpContentHeaders : public System::Net::Http::Headers::HttpHeaders
 | [get_ContentLanguage](./get_contentlanguage/)() | يحصل على قيمة رأس 'Content-Language'. |
 | [get_ContentLength](./get_contentlength/)() | يحصل على قيمة رأس 'Content-Length'. |
 | [get_ContentLocation](./get_contentlocation/)() | يحصل على قيمة رأس 'Content-Location'. |
-| [get_ContentMD5](./get_contentmd5/)() | يسترجع قيمة من رأس 'Content-MD5'. |
-| [get_ContentRange](./get_contentrange/)() | يسترجع قيمة من رأس 'Content-Range'. |
-| [get_ContentType](./get_contenttype/)() | يسترجع قيمة من رأس 'Content-Type'. |
-| [get_Expires](./get_expires/)() | يسترجع قيمة من رأس 'Expires'. |
-| [get_LastModified](./get_lastmodified/)() | يسترجع قيمة من رأس 'Last-Modified'. |
+| [get_ContentMD5](./get_contentmd5/)() | يحصل على قيمة رأس 'Content-MD5'. |
+| [get_ContentRange](./get_contentrange/)() | يحصل على قيمة رأس 'Content-Range'. |
+| [get_ContentType](./get_contenttype/)() | يحصل على قيمة رأس 'Content-Type'. |
+| [get_Expires](./get_expires/)() | يحصل على قيمة رأس 'Expires'. |
+| [get_LastModified](./get_lastmodified/)() | يحصل على قيمة رأس 'Last-Modified'. |
 | [HttpContentHeaders](./httpcontentheaders/)(HeaderFunc\<Nullable\<int64_t\>\>) | ينشئ نسخة جديدة. |
 | [set_ContentDisposition](./set_contentdisposition/)(System::SharedPtr\<ContentDispositionHeaderValue\>) | يضبط قيمة رأس 'Content-Disposition'. |
 | [set_ContentLength](./set_contentlength/)(Nullable\<int64_t\>) | يضبط قيمة رأس 'Content-Length'. |

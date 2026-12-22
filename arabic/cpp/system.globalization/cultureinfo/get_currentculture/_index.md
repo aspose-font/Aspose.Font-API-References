@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::CultureInfo::get_CurrentCulture"
+title: "System::Globalization::CultureInfo::get_CurrentCulture طريقة"
 linktitle: "get_CurrentCulture"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::CultureInfo::get_CurrentCulture. يحصل على الثقافة المحددة للخيط الحالي في C++."
+description: "System::Globalization::CultureInfo::get_CurrentCulture طريقة. يحصل على الثقافة المحددة للخيط الحالي في C++."
 type: docs
 weight: 3600
 url: /ar/cpp/system.globalization/cultureinfo/get_currentculture/

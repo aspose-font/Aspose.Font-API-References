@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::get_InputTypes طريقة"
+title: "طريقة System::Security::Cryptography::Xml::XmlDsigC14NTransform::get_InputTypes"
 linktitle: "get_InputTypes"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة get_InputTypes لفئة System::Security::Cryptography::Xml::XmlDsigC14NTransform في C++."

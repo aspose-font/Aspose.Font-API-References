@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator منشئ"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator منشئ. ينشئ مُعدد في C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator منشئ. ينشئ مُعدِّد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/x509extensionenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography.x509certificates/x509extensionenumerat
 ## X509ExtensionEnumerator::X509ExtensionEnumerator constructor
 
 
-ينشئ مُعدِّد.
+ينشئ المُعدِّد.
 
 ```cpp
 System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator(const SharedPtr<X509ExtensionCollection> &collection)
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509E
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | const SharedPtr\<X509ExtensionCollection\>\& | المجموعة التي يتم التكرار عبرها. |
+| collection | const SharedPtr\<X509ExtensionCollection\>\& | مجموعة للتكرار عبرها. |
 
 ## انظر أيضًا
 

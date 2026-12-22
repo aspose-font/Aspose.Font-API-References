@@ -1,8 +1,8 @@
 ---
-title: "تعداد System::Net::CookieCollection::Stamp"
-linktitle: "Stamp"
+title: "System::Net::CookieCollection::Stamp تعداد"
+linktitle: "ختم"
 second_title: "Aspose.Font لـ C++"
-description: "تعداد System::Net::CookieCollection::Stamp. معلومات RTTI في C++."
+description: "System::Net::CookieCollection::Stamp enum. معلومات RTTI في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net/cookiecollection/stamp/
@@ -20,7 +20,7 @@ enum class Stamp
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Check | 0 | لا تفعل شيئًا. |
+| تحقق | 0 | لا تفعل شيئًا. |
 | Set | 1 | عيّن التاريخ والوقت الحالي. |
 | SetToUnused | 2 | عيّن القيمة الدنيا. |
 | SetToMaxUsed | 3 | عيّن القيمة القصوى. |
@@ -28,7 +28,7 @@ enum class Stamp
 ## ملاحظات
 
 
-يعدّ عمليات تعيين الطابع الزمني.
+يسرد عمليات تعيين الطابع الزمني.
 ## انظر أيضًا
 
 * Class [CookieCollection](../)

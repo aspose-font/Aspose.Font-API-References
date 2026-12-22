@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::set_Value طريقة"
+title: "طريقة System::Xml::XmlNode::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlNode::set_Value طريقة. تعيين قيمة العقدة في C++."
+description: "طريقة System::Xml::XmlNode::set_Value. تُعيّن قيمة العقدة في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system.xml/xmlnode/set_value/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_Value(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

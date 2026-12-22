@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::IPEndPoint::MaxPort"
+title: "System::Net::IPEndPoint::MaxPort حقل"
 linktitle: "MaxPort"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::IPEndPoint::MaxPort. أقصى رقم منفذ في C++."
+description: "System::Net::IPEndPoint::MaxPort حقل. أقصى رقم للمنفذ في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net/ipendpoint/maxport/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlNamespaceManager::GetNamespacesInScope"
+title: "System::Xml::XmlNamespaceManager::GetNamespacesInScope طريقة"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlNamespaceManager::GetNamespacesInScope. تُرجع مجموعة من أسماء مساحات الاسم المفهرسة بالبادئة والتي يمكن استخدامها لتعداد مساحات الاسم الحالية في النطاق في C++."
+description: "System::Xml::XmlNamespaceManager::GetNamespacesInScope طريقة. تُرجِع مجموعة من أسماء المجالات (namespace) التي تُعَرَّف بالمفتاح البادئة والتي يمكن استخدامها لتعداد المجالات الحالية في النطاق في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlnamespacemanager/getnamespacesinscope/
 ## XmlNamespaceManager::GetNamespacesInScope method
 
 
-يعيد مجموعة من أسماء مساحات الأسماء مفهرسة بالبادئة يمكن استخدامها لتعداد مساحات الأسماء الحالية في النطاق.
+يعيد مجموعة من أسماء المساحات الاسمية مفهرسة بالبادئة يمكن استخدامها لتعداد المساحات الاسمية الحالية في النطاق.
 
 ```cpp
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNamespaceManager::GetNamespacesInScope(XmlNamespaceScope scope) override
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نطاق | XmlNamespaceScope | قيمة تعداد تحدد نوع عقد مساحات الاسم التي يجب إرجاعها. |
+| النطاق | XmlNamespaceScope | قيمة تعداد تحدد نوع عقد المجال (namespace) التي يجب إرجاعها. |
 
 ### ReturnValue
 
-مجموعة من أزواج مساحات الاسم والبادئة الحالية في النطاق.
+مجموعة من أزواج المجال (namespace) والبادئة الحالية في النطاق.
 
 ## انظر أيضًا
 

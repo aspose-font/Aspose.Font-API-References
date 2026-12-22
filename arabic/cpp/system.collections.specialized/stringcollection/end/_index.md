@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::end طريقة"
 linktitle: "end"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Specialized::StringCollection::end طريقة. يعيد مكرِّرًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المؤهلة بـ const. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف في C++."
+description: "System::Collections::Specialized::StringCollection::end طريقة. يُرجِع مُكرِّرًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المؤهلة كـ const. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.specialized/stringcollection/end/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/stringcollection/end/
 ## StringCollection::end() const method
 
 
-يعيد مُكرِّر إلى العنصر الذي يلي العنصر الأخير في الحاوية المؤهلة بالثابت. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف.
+يعيد مكرِّرًا إلى العنصر الذي يلي العنصر الأخير في الحاوية المؤهلة بالثابت. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف.
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::end() const n
 
 ### ReturnValue
 
-مكرِّر يشير إلى العنصر النظري الموضوع بعد العنصر الأخير في الحاوية المؤهلة بـ const.
+مُكرِّر يشير إلى العنصر النظري الموضوع بعد العنصر الأخير في الحاوية المؤهلة كـ const.
 
 ## انظر أيضًا
 
@@ -30,7 +30,7 @@ const_iterator System::Collections::Specialized::StringCollection::end() const n
 ## StringCollection::end() method
 
 
-يعيد مُكرِّر إلى العنصر الذي يلي العنصر الأخير في الحاوية. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف.
+يعيد مكرِّرًا إلى العنصر الذي يلي العنصر الأخير في الحاوية. هذا العنصر يعمل كعنصر نائب؛ محاولة الوصول إليه تؤدي إلى سلوك غير معرف.
 
 ```cpp
 iterator System::Collections::Specialized::StringCollection::end() noexcept
@@ -39,7 +39,7 @@ iterator System::Collections::Specialized::StringCollection::end() noexcept
 
 ### ReturnValue
 
-مكرِّر يشير إلى العنصر النظري الموضوع بعد العنصر الأخير في الحاوية.
+مُكرِّر يشير إلى العنصر النظري الموضوع بعد العنصر الأخير في الحاوية.
 
 ## انظر أيضًا
 

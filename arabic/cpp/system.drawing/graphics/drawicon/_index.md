@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Graphics::DrawIcon"
 linktitle: "DrawIcon"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Graphics::DrawIcon. غير مُنفَّذة في C++."
+description: "طريقة System::Drawing::Graphics::DrawIcon. غير مُنفذة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.drawing/graphics/drawicon/

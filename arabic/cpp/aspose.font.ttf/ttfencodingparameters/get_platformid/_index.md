@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId. الحصول على قيمة PlatformId في C++."
+description: "طريقة Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformId. يحصل على قيمة PlatformId في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttf/ttfencodingparameters/get_platformid/

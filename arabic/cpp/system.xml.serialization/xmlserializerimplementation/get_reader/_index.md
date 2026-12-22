@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation::get_Reader طريقة"
+title: "طريقة System::Xml::Serialization::XmlSerializerImplementation::get_Reader"
 linktitle: "get_Reader"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_Reader في فئة System::Xml::Serialization::XmlSerializerImplementation بلغة C++."
+description: "كيفية استخدام طريقة get_Reader من فئة System::Xml::Serialization::XmlSerializerImplementation في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.serialization/xmlserializerimplementation/get_reader/

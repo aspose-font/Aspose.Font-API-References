@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/bitmap/getskbitmap/
 ## Bitmap::GetSkBitmap method
 
 
-يعيد مؤشرًا خامًا إلى كائن SkBitmap الأساسي.
+يرجع مؤشرًا خامًا إلى كائن SkBitmap الأساسي.
 
 ```cpp
 virtual const SkBitmap * System::Drawing::Bitmap::GetSkBitmap() const override

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ColorChannelFlag enum"
+title: "System::Drawing::Imaging::ColorChannelFlag تعداد"
 linktitle: "ColorChannelFlag"
 second_title: "Aspose.Font لـ C++"
 description: "System::Drawing::Imaging::ColorChannelFlag enum. يحدد قناة لون في مساحة ألوان CMYK في C++."
@@ -24,7 +24,7 @@ enum class ColorChannelFlag
 | ColorChannelM | 1 | قناة اللون الأرجواني. |
 | ColorChannelY | 2 | قناة اللون الأصفر. |
 | ColorChannelK | 3 | قناة اللون الأسود. |
-| ColorChannelLast | 4 | يجب استخدام القناة المختارة الأخيرة. |
+| ColorChannelLast | 4 | يجب استخدام القناة الأخيرة المختارة. |
 
 ## انظر أيضًا
 

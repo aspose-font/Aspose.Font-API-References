@@ -2,7 +2,7 @@
 title: "طريقة System::Net::CookieCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieCollection::Contains. تتحقق مما إذا كانت المجموعة تحتوي على الكوكي المحدد في C++."
+description: "طريقة System::Net::CookieCollection::Contains. تتحقق مما إذا كانت المجموعة تحتوي على ملف تعريف الارتباط المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/cookiecollection/contains/
@@ -19,11 +19,11 @@ bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ملف تعريف الارتباط | const System::SharedPtr\<Cookie\>\& | الكوكي للتحقق منه. |
+| ملف تعريف ارتباط | const System::SharedPtr\<Cookie\>\& | ملف تعريف الارتباط للتحقق منه. |
 
 ### ReturnValue
 
-صحيح عندما تحتوي المجموعة على الكوكي المحدد، وإلا خطأ.
+True عندما تحتوي المجموعة على ملف تعريف الارتباط المحدد، وإلا false.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TextUtils::LetterPosition تعداد"
+title: "تعداد Aspose::Font::TextUtils::LetterPosition"
 linktitle: "LetterPosition"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام Aspose::Font::TextUtils::LetterPosition تعداد في C++."
+description: "كيفية استخدام تعداد Aspose::Font::TextUtils::LetterPosition في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.textutils/letterposition/
@@ -20,10 +20,10 @@ enum class LetterPosition
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| الافتراضي | 0 |  |
-| بداية | 1 |  |
-| وسط | 2 |  |
-| End | 3 |  |
+| افتراضي | 0 |  |
+| البداية | 1 |  |
+| الوسط | 2 |  |
+| نهاية | 3 |  |
 | فصل | 4 |  |
 
 ## انظر أيضًا

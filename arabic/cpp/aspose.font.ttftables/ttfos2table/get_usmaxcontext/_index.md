@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext طريقة"
+title: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext"
 linktitle: "get_USMaxContext"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext طريقة. يحصل على قيمة USMaxContext في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext. يحصل على قيمة USMaxContext في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/aspose.font.ttftables/ttfos2table/get_usmaxcontext/

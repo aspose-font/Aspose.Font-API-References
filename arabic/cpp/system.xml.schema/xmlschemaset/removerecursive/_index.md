@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive طريقة"
+title: "طريقة System::Xml::Schema::XmlSchemaSet::RemoveRecursive"
 linktitle: "RemoveRecursive"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive طريقة. يزيل مخطط لغة تعريف XML (XSD) المحدد وجميع المخططات التي يستوردها من XmlSchemaSet في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaSet::RemoveRecursive. تُزيل مخطط XML Schema (XSD) المحدد وجميع المخططات التي يستوردها من XmlSchemaSet في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.xml.schema/xmlschemaset/removerecursive/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaset/removerecursive/
 ## XmlSchemaSet::RemoveRecursive method
 
 
-يزيل مخطط XML [Schema](../../) المحدد وجميع المخططات التي يستوردها من [XmlSchemaSet](../).
+تُزيل مخطط XML [Schema](../../) المحدد وجميع المخططات التي يستوردها من [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::RemoveRecursive(const SharedPtr<XmlSchema> &schemaToRemove)

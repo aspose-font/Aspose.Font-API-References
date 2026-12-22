@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::HijriCalendar مُنشئ"
+title: "منشئ System::Globalization::HijriCalendar::HijriCalendar"
 linktitle: "HijriCalendar"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::HijriCalendar::HijriCalendar مُنشئ. مُنشئ في C++."
+description: "منشئ System::Globalization::HijriCalendar::HijriCalendar. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.globalization/hijricalendar/hijricalendar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/hijricalendar/hijricalendar/
 ## HijriCalendar::HijriCalendar constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Globalization::HijriCalendar::HijriCalendar()

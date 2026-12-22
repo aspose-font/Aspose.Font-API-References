@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XmlReader::get_EOF"
+title: "System::Xml::XmlReader::get_EOF طريقة"
 linktitle: "get_EOF"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlReader::get_EOF. عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان القارئ في نهاية الدفق في C++."
+description: "System::Xml::XmlReader::get_EOF طريقة. عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان القارئ في نهاية الدفق في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml/xmlreader/get_eof/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlreader/get_eof/
 ## XmlReader::get_EOF method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان القارئ في وضعية النهاية في الدفق.
+عند تجاوزها في فئة مشتقة، تحصل على قيمة تشير إلى ما إذا كان القارئ في موضع نهاية الدفق.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_EOF()=0

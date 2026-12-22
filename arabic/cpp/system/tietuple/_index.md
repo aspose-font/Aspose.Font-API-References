@@ -2,15 +2,15 @@
 title: "طريقة System::TieTuple"
 linktitle: "TieTuple"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TieTuple. تُنشئ مجموعة مرتبطة ببعض القيم في C++."
+description: "طريقة System::TieTuple. تنشئ Tuple مرتبطة ببعض القيم في C++."
 type: docs
-weight: 40100
+weight: 42100
 url: /ar/cpp/system/tietuple/
 ---
 ## System::TieTuple method
 
 
-ينشئ مجموعة مرتبطة ببعض القيم.
+ينشئ Tuple مرتبطًا ببعض القيم.
 
 ```cpp
 template<typename...> ValueTuple<Args...> System::TieTuple(Args &&... args)
@@ -19,7 +19,7 @@ template<typename...> ValueTuple<Args...> System::TieTuple(Args &&... args)
 
 | معامل | الوصف |
 | --- | --- |
-| Args | أنواع أعضاء [Tuple](../tuple/). |
+| Args | أنواع الأعضاء في [Tuple](../tuple/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<typename...> ValueTuple<Args...> System::TieTuple(Args &&... args)
 
 ### ReturnValue
 
-مجموعة تم إنشاؤها حديثًا مرتبطة بالقيم المعطاة.
+Tuple تم إنشاؤه حديثًا مرتبط بالقيم المعطاة.
 
 ## انظر أيضًا
 

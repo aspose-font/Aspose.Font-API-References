@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Region::Intersect"
 linktitle: "Intersect"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Region::Intersect. تستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة محددة بالمستطيل المحدد في C++."
+description: "طريقة System::Drawing::Region::Intersect. تستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة معرفة بالمستطيل المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.drawing/region/intersect/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/region/intersect/
 ## Region::Intersect(const Rectangle\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة مع منطقة محددة بواسطة المستطيل المحدد.
+يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة محددة بواسطة المستطيل المحدد.
 
 ```cpp
 void System::Drawing::Region::Intersect(const Rectangle &rect)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Intersect(const Rectangle &rect)
 ## Region::Intersect(const RectangleF\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة مع منطقة محددة بواسطة المستطيل المحدد.
+يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة محددة بواسطة المستطيل المحدد.
 
 ```cpp
 void System::Drawing::Region::Intersect(const RectangleF &rect)
@@ -50,7 +50,7 @@ void System::Drawing::Region::Intersect(const RectangleF &rect)
 ## Region::Intersect(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة معرفة بالمسار المحدد.
+يستبدل المنطقة التي يمثلها الكائن الحالي بنتيجة تقاطع هذه المنطقة ومنطقة محددة بواسطة المسار المحدد.
 
 ```cpp
 void System::Drawing::Region::Intersect(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -85,7 +85,6 @@ void System::Drawing::Region::Intersect(const SharedPtr<Region> &region)
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

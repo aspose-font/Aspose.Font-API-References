@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics"
+title: "Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics طريقة"
 linktitle: "get_VMetrics"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics. يسترجع المقاييس العمودية في C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics طريقة. يحصل على المقاييس العمودية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/get_vmetrics/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfvmtxtable/get_vmetrics/
 ## TtfVmtxTable::get_VMetrics method
 
 
-يسترجع المقاييس العمودية.
+يحصل على المقاييس العمودية.
 
 ```cpp
 System::ArrayPtr<TtfVmtxTable::LongVerMetric> Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics()

@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/brushes/get_crimson/
 ## Brushes::get_Crimson method
 
 
-يعيد لون التعبئة الصلب الذي قيمته السداسية #FFDC143C.
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFDC143C.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Crimson()

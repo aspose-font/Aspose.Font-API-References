@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName طريقة"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName method. يرجع الاسم المؤهل لمجموعة السمات في C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName طريقة. يرجع الاسم المؤهل لمجموعة السمات في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_qualifiedname/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.schema/xmlschemaattributegroup/get_qualifiedname/
 ## XmlSchemaAttributeGroup::get_QualifiedName method
 
 
-يعيد الاسم المؤهل لمجموعة السمات.
+يرجع الاسم المؤهل لمجموعة السمات.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName()

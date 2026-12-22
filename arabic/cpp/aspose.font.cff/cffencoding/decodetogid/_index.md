@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Cff::CffEncoding::DecodeToGid"
+title: "Aspose::Font::Cff::CffEncoding::DecodeToGid طريقة"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Cff::CffEncoding::DecodeToGid. تحصل على Gid لـ charCode الممرَّر. تم تصميم هذه الطريقة لخطوط CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. يمكن أن يكون معرف حرف CFF Font مثالًا على فئة (GlyphStringId) أو فئة (GlyphUInt32Id) في C++."
+description: "Aspose::Font::Cff::CffEncoding::DecodeToGid طريقة. تحصل على Gid للـ charCode الممرَّر. تم تصميم هذه الطريقة لخطوط CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. يمكن أن يكون معرف الشكل لخط CFF مثالًا على الفئة (GlyphStringId) أو الفئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.cff/cffencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cff/cffencoding/decodetogid/
 ## CffEncoding::DecodeToGid method
 
 
-تحصل على Gid لـ charCode الممرَّر. تم تصميم هذه الطريقة لخطوط CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. معرف الحرف هو رقم فريد لحرف، يعتمد على نوع الخط. معرف حرف CFF [Font](../../../aspose.font/font/) يمكن أن يكون مثالًا على فئة ([GlyphStringId](../)) أو فئة ([GlyphUInt32Id](../)).
+تحصل على Gid للـ charCode الممرَّر. تم تصميم هذه الطريقة لخطوط CFF CIDFonts، حيث يجب أن يكون charCode قيمة CID صالحة. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. يمكن أن يكون معرف الشكل لخط CFF مثالًا على الفئة ([GlyphStringId](../)) أو الفئة ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGid(uint32_t charCode) override
@@ -19,11 +19,11 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGid(u
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCode | uint32_t | رمز الحرف (CID) للحصول على معرف الحرف. |
+| charCode | uint32_t | رمز الحرف (CID) للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الحرف المتعلق بـ CID الممرَّر.
+معرف الشكل المتعلق بـ CID الممرَّر.
 
 ## انظر أيضًا
 

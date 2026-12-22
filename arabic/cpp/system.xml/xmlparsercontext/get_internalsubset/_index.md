@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_InternalSubset طريقة"
+title: "طريقة System::Xml::XmlParserContext::get_InternalSubset"
 linktitle: "get_InternalSubset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlParserContext::get_InternalSubset طريقة. تُرجع مجموعة DTD الداخلية في C++."
+description: "طريقة System::Xml::XmlParserContext::get_InternalSubset. تُعيد مجموعة DTD الداخلية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml/xmlparsercontext/get_internalsubset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlparsercontext/get_internalsubset/
 ## XmlParserContext::get_InternalSubset method
 
 
-يعيد مجموعة DTD الداخلية.
+يرجع مجموعة DTD الداخلية.
 
 ```cpp
 String System::Xml::XmlParserContext::get_InternalSubset()
@@ -19,7 +19,7 @@ String System::Xml::XmlParserContext::get_InternalSubset()
 
 ### ReturnValue
 
-مجموعة DTD الداخلية. على سبيل المثال، تُرجع هذه الطريقة كل شيء بين الأقواس المربعة **<!DOCTYPE doc [...]>**.
+مجموعة DTD الداخلية. على سبيل المثال، تُعيد هذه الطريقة كل ما بين الأقواس المربعة **<!DOCTYPE doc [...]>**.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Security::Cryptography::DSA::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::DSA::Create. تنشئ تنفيذًا افتراضيًا لخوارزمية DSA في C++."
+description: "طريقة System::Security::Cryptography::DSA::Create. ينشئ تنفيذًا افتراضيًا لخوارزمية DSA في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.security.cryptography/dsa/create/
@@ -25,7 +25,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../)
-* Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const DSAParameters\&) method
@@ -46,7 +45,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParam
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../)
-* Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const String\&) method
@@ -61,7 +59,7 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| alg_name | const String\& | يجب أن يكون "System.Security.Cryptography.DSACryptoServiceProvider". |
+| alg_name | const String\& | يجب أن تكون "System.Security.Cryptography.DSACryptoServiceProvider". |
 
 ### ReturnValue
 
@@ -70,7 +68,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -92,7 +89,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_si
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

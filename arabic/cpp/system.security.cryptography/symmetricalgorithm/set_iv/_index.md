@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_IV طريقة"
+title: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_IV"
 linktitle: "set_IV"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_IV طريقة. يضبط القيمة الأولية للعملية التشفيرية في C++."
+description: "طريقة System::Security::Cryptography::SymmetricAlgorithm::set_IV. يحدد القيمة الأولية لعملية التشفير في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_iv/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security.cryptography/symmetricalgorithm/set_iv/
 ## SymmetricAlgorithm::set_IV method
 
 
-يضبط القيمة الأولية للعملية التشفيرية.
+يضبط القيمة الأولية لعملية التشفير.
 
 ```cpp
 virtual void System::Security::Cryptography::SymmetricAlgorithm::set_IV(System::ArrayPtr<uint8_t> value)
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_IV(System::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::ArrayPtr\<uint8_t\> | القيمة الأولية لتعيينها. |
+| القيمة | System::ArrayPtr\<uint8_t\> | القيمة الأولية لتعيينها. |
 
 ## انظر أيضًا
 

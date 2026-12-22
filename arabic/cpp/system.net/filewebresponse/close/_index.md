@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::Close طريقة"
+title: "طريقة System::Net::FileWebResponse::Close"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::FileWebResponse::Close طريقة. يغلق تدفق الاستجابة في C++."
+description: "طريقة System::Net::FileWebResponse::Close. تُغلق تدفق الاستجابة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/filewebresponse/close/

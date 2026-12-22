@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::set_Capacity"
+title: "System::Net::CookieContainer::set_Capacity طريقة"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::set_Capacity. تعيين سعة المجموعة في C++."
+description: "System::Net::CookieContainer::set_Capacity طريقة. يضبط سعة المجموعة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/cookiecontainer/set_capacity/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::set_Capacity(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_NewLineChars طريقة"
+title: "طريقة System::Xml::XmlWriterSettings::set_NewLineChars"
 linktitle: "set_NewLineChars"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineChars طريقة. يحدد سلسلة الأحرف المستخدمة لفواصل الأسطر في C++."
+description: "طريقة System::Xml::XmlWriterSettings::set_NewLineChars. يحدد سلسلة الأحرف المستخدمة لفواصل الأسطر في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmlwritersettings/set_newlinechars/
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_NewLineChars(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | القيمة التي سيتم تعيينها. |
+| القيمة | const String\& | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

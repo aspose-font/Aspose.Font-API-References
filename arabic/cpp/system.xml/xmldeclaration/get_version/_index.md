@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmldeclaration/get_version/
 ## XmlDeclaration::get_Version method
 
 
-تُرجع إصدار XML للمستند.
+تُرجع نسخة XML للمستند.
 
 ```cpp
 String System::Xml::XmlDeclaration::get_Version()
@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_Version()
 
 ### ReturnValue
 
-القيمة دائمًا **1.0**.
+القيمة دائمًا هي **1.0**.
 
 ## انظر أيضًا
 

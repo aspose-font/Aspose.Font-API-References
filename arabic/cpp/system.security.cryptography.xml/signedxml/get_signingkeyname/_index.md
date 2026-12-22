@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::Xml::SignedXml::get_SigningKeyName"
+title: "الطريقة System::Security::Cryptography::Xml::SignedXml::get_SigningKeyName"
 linktitle: "get_SigningKeyName"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_SigningKeyName في فئة System::Security::Cryptography::Xml::SignedXml بلغة C++."
+description: "كيفية استخدام الطريقة get_SigningKeyName من فئة System::Security::Cryptography::Xml::SignedXml في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.security.cryptography.xml/signedxml/get_signingkeyname/

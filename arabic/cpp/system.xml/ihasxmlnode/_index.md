@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IHasXmlNode class"
+title: "System::Xml::IHasXmlNode فئة"
 linktitle: "IHasXmlNode"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::IHasXmlNode class. يتيح للفئة إرجاع XmlNode من السياق أو الموضع الحالي في C++."
+description: "System::Xml::IHasXmlNode فئة. تمكّن فئة من إرجاع XmlNode من السياق الحالي أو الموضع في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml/ihasxmlnode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/ihasxmlnode/
 ## IHasXmlNode class
 
 
-يتيح للفئة إرجاع [XmlNode](../xmlnode/) من السياق أو الموضع الحالي.
+تمكّن فئة من إرجاع [XmlNode](../xmlnode/) من السياق الحالي أو الموضع.
 
 ```cpp
 class IHasXmlNode : public virtual System::Object

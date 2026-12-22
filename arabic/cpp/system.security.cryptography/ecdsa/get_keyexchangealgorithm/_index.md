@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm"
+title: "System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm طريقة"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm. معلومات RTTI في C++."
+description: "System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.security.cryptography/ecdsa/get_keyexchangealgorithm/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm() overrid
 
 ### ReturnValue
 
-Algorithm name.
+اسم الخوارزمية.
 ## ملاحظات
 
 

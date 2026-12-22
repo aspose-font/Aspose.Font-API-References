@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_MaxServicePointIdleTime طريقة"
 linktitle: "set_MaxServicePointIdleTime"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime طريقة. يضبط الحد الأقصى لوقت الخمول لكائنات الفئة ServicePoint في C++."
+description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime طريقة. يحدد الحد الأقصى لوقت الخمول لمثيلات الفئة ServicePoint في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
 ## ServicePointManager::set_MaxServicePointIdleTime method
 
 
-يضبط الحد الأقصى لوقت الخمول لمثيلات ServicePoint-class.
+يضبط الحد الأقصى لوقت الخمول لكائنات ServicePoint-class.
 
 ```cpp
 static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_t value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي سيتم تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieContainer::set_PerDomainCapacity"
+title: "System::Net::CookieContainer::set_PerDomainCapacity طريقة"
 linktitle: "set_PerDomainCapacity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieContainer::set_PerDomainCapacity. تعيين سعة المجموعة لكل نطاق في C++."
+description: "System::Net::CookieContainer::set_PerDomainCapacity طريقة. يضبط سعة المجموعة لكل نطاق في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net/cookiecontainer/set_perdomaincapacity/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::set_PerDomainCapacity(int32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة التي يجب تعيينها. |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

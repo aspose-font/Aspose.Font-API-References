@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding method"
+title: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding"
 linktitle: "get_IsBitmapOnlyEmbedding"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding. يكتشف ما إذا كان fsType يسمح بتضمين BitmapOnly في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttf/licenseflags/get_isbitmaponlyembedding/
 ## LicenseFlags::get_IsBitmapOnlyEmbedding method
 
 
-يكشف ما إذا كان fsType يسمح بالتضمين BitmapOnly.
+يكشف ما إذا كان fsType يسمح بتضمين BitmapOnly.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding()

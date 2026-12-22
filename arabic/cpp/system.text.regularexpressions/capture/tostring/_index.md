@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::RegularExpressions::Capture::ToString"
+title: "System::Text::RegularExpressions::Capture::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::RegularExpressions::Capture::ToString. يحصل على الجزء الملتقط من السلسلة في C++."
+description: "طريقة System::Text::RegularExpressions::Capture::ToString. يحصل على الجزء الملتقط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text.regularexpressions/capture/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text.regularexpressions/capture/tostring/
 ## Capture::ToString method
 
 
-يحصل على السلسلة الفرعية الملتقطة.
+يحصل على الجزء الملتقط.
 
 ```cpp
 String System::Text::RegularExpressions::Capture::ToString() const override

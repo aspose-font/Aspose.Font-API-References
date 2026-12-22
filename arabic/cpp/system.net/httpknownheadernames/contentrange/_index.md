@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::HttpKnownHeaderNames::ContentRange"
+title: "System::Net::HttpKnownHeaderNames::ContentRange حقل"
 linktitle: "ContentRange"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::HttpKnownHeaderNames::ContentRange. اسم رأس ''Content-Range'' في C++."
+description: "System::Net::HttpKnownHeaderNames::ContentRange حقل. اسم الرأس ''Content-Range'' في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net/httpknownheadernames/contentrange/

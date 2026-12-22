@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Specialized::BitVector32::idx_set"
+title: "System::Collections::Specialized::BitVector32::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Specialized::BitVector32::idx_set. تعيين القيمة للقسم المحدد في C++."
+description: "System::Collections::Specialized::BitVector32::idx_set method. يضبط القيمة للقسم المحدد في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.specialized/bitvector32/idx_set/
@@ -19,8 +19,8 @@ void System::Collections::Specialized::BitVector32::idx_set(BitVector32::Section
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قسم | BitVector32::Section | القسم المحدد. |
-| قيمة | int32_t | القيمة المحددة. |
+| القسم | BitVector32::Section | القسم المحدد. |
+| القيمة | int32_t | القيمة المحددة. |
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ void System::Collections::Specialized::BitVector32::idx_set(int32_t bit, bool va
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | بت | int32_t | البتات المحددة. |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة لتعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm method"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm طريقة"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm method. يحصل على خوارزمية التوقيع للاستخدام في C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm طريقة. يحصل على خوارزمية التوقيع للاستخدام في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.security.cryptography/asymmetricalgorithm/get_signaturealgorithm/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_Signatur
 
 ### ReturnValue
 
-Algorithm name.
+اسم الخوارزمية.
 
 ## انظر أيضًا
 

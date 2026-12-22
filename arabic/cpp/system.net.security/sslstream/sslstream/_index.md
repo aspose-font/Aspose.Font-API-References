@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Net::Security::SslStream::SslStream"
+title: "System::Net::Security::SslStream::SslStream مُنشئ"
 linktitle: "SslStream"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Security::SslStream::SslStream. يُنشئ نسخة جديدة في C++."
+description: "System::Net::Security::SslStream::SslStream مُنشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.security/sslstream/sslstream/
@@ -19,7 +19,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | الدفق الذي يُستخدم لإرسال واستقبال البيانات. |
+| innerStream | System::SharedPtr\<IO::Stream\> | الدفق المستخدم لإرسال واستقبال البيانات. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | الدفق الذي يُستخدم لإرسال واستقبال البيانات. |
-| leaveInnerStreamOpen | bool | إذا كان true، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
+| innerStream | System::SharedPtr\<IO::Stream\> | الدفق المستخدم لإرسال واستقبال البيانات. |
+| leaveInnerStreamOpen | bool | إذا كان صحيحًا، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
 
 ## انظر أيضًا
 
@@ -62,9 +62,9 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | الدفق الذي يُستخدم لإرسال واستقبال البيانات. |
-| leaveInnerStreamOpen | bool | إذا كان true، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة التي يقدمها الطرف البعيد. |
+| innerStream | System::SharedPtr\<IO::Stream\> | الدفق المستخدم لإرسال واستقبال البيانات. |
+| leaveInnerStreamOpen | bool | إذا كان صحيحًا، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة المقدمة من الطرف البعيد. |
 
 ## انظر أيضًا
 
@@ -86,9 +86,9 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | الدفق الذي يُستخدم لإرسال واستقبال البيانات. |
-| leaveInnerStreamOpen | bool | إذا كان true، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة التي يقدمها الطرف البعيد. |
+| innerStream | System::SharedPtr\<IO::Stream\> | الدفق المستخدم لإرسال واستقبال البيانات. |
+| leaveInnerStreamOpen | bool | إذا كان صحيحًا، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة المقدمة من الطرف البعيد. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | المندوب الذي يُستخدم لاختيار الشهادة المستخدمة للمصادقة. |
 
 ## انظر أيضًا
@@ -112,9 +112,9 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | الدفق الذي يُستخدم لإرسال واستقبال البيانات. |
-| leaveInnerStreamOpen | bool | إذا كان true، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة التي يقدمها الطرف البعيد. |
+| innerStream | System::SharedPtr\<IO::Stream\> | الدفق المستخدم لإرسال واستقبال البيانات. |
+| leaveInnerStreamOpen | bool | إذا كان صحيحًا، فإن إغلاق النسخة الحالية لا يؤثر على 'InnerStream'. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | المندوب الذي يُستخدم للتحقق من صحة الشهادة المقدمة من الطرف البعيد. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | المندوب الذي يُستخدم لاختيار الشهادة المستخدمة للمصادقة. |
 | encryptionPolicy | EncryptionPolicy | سياسة التشفير. |
 

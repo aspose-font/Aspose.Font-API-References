@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Cookie::set_DomainImplicit"
+title: "System::Net::Cookie::set_DomainImplicit method"
 linktitle: "set_DomainImplicit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Cookie::set_DomainImplicit. يحدد قيمة تشير إلى ما إذا كان النطاق ضمنيًا في C++."
+description: "طريقة System::Net::Cookie::set_DomainImplicit. تحدد قيمة تشير إلى ما إذا كان النطاق ضمنيًا في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.net/cookie/set_domainimplicit/
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_DomainImplicit(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

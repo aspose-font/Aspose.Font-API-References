@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/calendar/readonly/
 ## Calendar::ReadOnly method
 
 
-يحصل على نسخة التقويم للقراءة فقط.
+يحصل على نسخة القراءة فقط من التقويم.
 
 ```cpp
 static CalendarPtr System::Globalization::Calendar::ReadOnly(const CalendarPtr &calendar)

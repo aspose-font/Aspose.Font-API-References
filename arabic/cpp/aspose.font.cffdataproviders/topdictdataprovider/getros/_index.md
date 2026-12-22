@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.cffdataproviders/topdictdataprovider/getros/
 ## TopDictDataProvider::GetRos(int32_t\&, int32_t\&, int32_t\&) method
 
 
-يحصل على قيم حقل ROS(Registry Ordering Supplement) (operator). تُستخدم معرفات السلسلة (SID) لأنواع السلاسل الناتجة.
+يحصل على قيم حقل ROS(Registry Ordering Supplement) (operator). تُستخدم معرفات السلسلة (SID) لأنواع سلاسل الإخراج.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &registrySid, int32_t &orderingSid, int32_t &supplement)
@@ -20,7 +20,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::GetRos(int32_t &regist
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | registrySid | int32_t\& | SID لحقل السجل |
-| orderingSid | int32_t\& | SID لحقل الترتيب |
+| orderingSid | int32_t\& | معرف SID لحقل الترتيب |
 | ملحق | int32_t\& | قيمة حقل الملحق |
 
 ## انظر أيضًا

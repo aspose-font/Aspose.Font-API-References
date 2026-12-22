@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_Name طريقة"
 linktitle: "get_Name"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XmlCDataSection::get_Name طريقة. تُرجِع الاسم المؤهل للعقدة في C++."
+description: "طريقة System::Xml::XmlCDataSection::get_Name. يعيد الاسم المؤهل للعقدة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml/xmlcdatasection/get_name/

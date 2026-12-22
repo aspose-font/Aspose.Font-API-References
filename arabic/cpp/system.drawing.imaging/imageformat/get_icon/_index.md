@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Icon طريقة"
+title: "طريقة System::Drawing::Imaging::ImageFormat::get_Icon"
 linktitle: "get_Icon"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Icon طريقة. تُرجِع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل تنسيق أيقونة Windows في C++."
+description: "طريقة System::Drawing::Imaging::ImageFormat::get_Icon. تُرجِع مؤشرًا مشتركًا إلى كائن ImageFormat يمثل تنسيق صورة أيقونة Windows في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.imaging/imageformat/get_icon/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.imaging/imageformat/get_icon/
 ## ImageFormat::get_Icon method
 
 
-تُرجِع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل تنسيق أيقونة [Windows](../../../system.windows/).
+يرجع مؤشرًا مشتركًا إلى كائن [ImageFormat](../) يمثل تنسيق صورة أيقونة [Windows](../../../system.windows/).
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Icon()

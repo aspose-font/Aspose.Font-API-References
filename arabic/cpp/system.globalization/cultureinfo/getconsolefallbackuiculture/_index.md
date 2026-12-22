@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture طريقة"
+title: "طريقة System::Globalization::CultureInfo::GetConsoleFallbackUICulture"
 linktitle: "GetConsoleFallbackUICulture"
 second_title: "Aspose.Font لـ C++"
-description: "System::Globalization::CultureInfo::GetConsoleFallbackUICulture طريقة. يحصل على ثقافة بديلة مناسبة لتطبيقات وحدة التحكم في C++."
+description: "طريقة System::Globalization::CultureInfo::GetConsoleFallbackUICulture. يحصل على ثقافة بديلة مناسبة لتطبيقات وحدة التحكم في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.globalization/cultureinfo/getconsolefallbackuiculture/

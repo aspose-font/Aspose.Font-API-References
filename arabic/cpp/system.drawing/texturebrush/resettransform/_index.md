@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/texturebrush/resettransform/
 ## TextureBrush::ResetTransform method
 
 
-يعيد ضبط مصفوفة التحويل الخاصة بالكائن الحالي لتصبح مصفوفة هوية.
+يعيد تعيين مصفوفة التحويل الخاصة بالكائن الحالي لتصبح مصفوفة هوية.
 
 ```cpp
 void System::Drawing::TextureBrush::ResetTransform()

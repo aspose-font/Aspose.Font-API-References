@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintAction تعداد"
+title: "تعداد System::Drawing::Printing::PrintAction"
 linktitle: "PrintAction"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Printing::PrintAction تعداد. يحدد نوع عملية الطباعة في C++."
+description: "تعداد System::Drawing::Printing::PrintAction. يحدد نوع عملية الطباعة في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.printing/printaction/

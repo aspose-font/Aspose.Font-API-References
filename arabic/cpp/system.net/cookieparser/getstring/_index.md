@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::CookieParser::GetString"
+title: "System::Net::CookieParser::GetString طريقة"
 linktitle: "GetString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::CookieParser::GetString. تُرجع تمثيل النص لسطر رأس ملف تعريف الارتباط في C++."
+description: "System::Net::CookieParser::GetString طريقة. تُرجع تمثيل النص لسطر رأس ملف تعريف الارتباط في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/cookieparser/getstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/cookieparser/getstring/
 ## CookieParser::GetString method
 
 
-يرجع تمثيل السلسلة لرأس ملف تعريف الارتباط.
+يعيد تمثيل السلسلة لرأس ملف تعريف الارتباط.
 
 ```cpp
 String System::Net::CookieParser::GetString()

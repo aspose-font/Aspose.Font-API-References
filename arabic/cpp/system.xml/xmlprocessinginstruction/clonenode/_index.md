@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlProcessingInstruction::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlProcessingInstruction::CloneNode. تنشئ نسخة مكررة من هذه العقدة في C++."
+description: "طريقة System::Xml::XmlProcessingInstruction::CloneNode. تُنشئ نسخة مكررة من هذه العقدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml/xmlprocessinginstruction/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlProcessingInstruction::CloneNode(bool deep) o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| deep | bool | **true** لاستنساخ الشجرة الفرعية تحت العقدة المحددة بشكل متكرر؛ **false** لاستنساخ العقدة نفسها فقط. |
+| عميق | bool | **true** لاستنساخ الشجرة الفرعية تحت العقدة المحددة بشكل متكرر؛ **false** لاستنساخ العقدة نفسها فقط. |
 
 ### ReturnValue
 

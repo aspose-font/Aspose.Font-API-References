@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Schema::XmlSchemaElement::get_FinalResolved"
 linktitle: "get_FinalResolved"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Schema::XmlSchemaElement::get_FinalResolved. تُرجع التفسير بعد التجميع لقيمة Final في C++."
+description: "طريقة System::Xml::Schema::XmlSchemaElement::get_FinalResolved. تُرجع التفسير بعد التجميع لقيمة **Final** في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.xml.schema/xmlschemaelement/get_finalresolved/

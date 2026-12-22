@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::PropertyChangedEventHandler typedef"
+title: "تعريف نوع System::ComponentModel::PropertyChangedEventHandler"
 linktitle: "PropertyChangedEventHandler"
 second_title: "Aspose.Font لـ C++"
 description: "System::ComponentModel::PropertyChangedEventHandler typedef. نوع المعالج للتعامل مع حدث PropertyChanged في C++."
@@ -13,7 +13,7 @@ url: /ar/cpp/system.componentmodel/propertychangedeventhandler/
 نوع المعالج للتعامل مع حدث PropertyChanged.
 
 ```cpp
-using System::ComponentModel::PropertyChangedEventHandler =  System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
+using System::ComponentModel::PropertyChangedEventHandler = System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
 ```
 
 ## انظر أيضًا

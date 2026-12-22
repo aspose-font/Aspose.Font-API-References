@@ -1,10 +1,10 @@
 ---
-title: "System::AggregateException تعريف النوع"
+title: "تعريف النوع System::AggregateException"
 linktitle: "AggregateException"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام تعريف النوع System::AggregateException في C++."
 type: docs
-weight: 9500
+weight: 10500
 url: /ar/cpp/system/aggregateexception/
 ---
 ## AggregateException typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system/aggregateexception/
 
 
 ```cpp
-using System::AggregateException =  ExceptionWrapper<Details_AggregateException>
+using System::AggregateException = ExceptionWrapper<Details_AggregateException>
 ```
 
 ## انظر أيضًا

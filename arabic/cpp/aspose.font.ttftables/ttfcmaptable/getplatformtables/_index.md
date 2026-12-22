@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables"
 linktitle: "GetPlatformTables"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables. تُرجع جداول فرعية CMap للمعرف platformId والمعرف platformSpecificId في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables. تُرجع جداول فرعية CMap للمعرف planformId والمعرف platformSpecificId في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/
 ## TtfCMapTable::GetPlatformTables method
 
 
-يعيد جداول فرعية لـ CMap للمعرف planformId والمعرف platformSpecificId.
+يرجع جداول فرعية CMap للمعرف planformId والمعرف platformSpecificId.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfCMapFormats::TtfCMapFormatBaseTable>> Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables(uint16_t platformId, uint16_t platformSpecificId)

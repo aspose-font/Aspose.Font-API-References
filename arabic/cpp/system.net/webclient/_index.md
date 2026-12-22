@@ -1,10 +1,10 @@
 ---
-title: "فئة System::Net::WebClient"
+title: "System::Net::WebClient فئة"
 linktitle: "WebClient"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::Net::WebClient. يوفر WebClient طرقًا شائعة لإرسال واستقبال البيانات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء مثيل من هذا النوع على المكدس أو باستخدام العامل new، حيث سيؤدي ذلك إلى أخطاء تشغيلية و/أو أعطال في التحقق. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "فئة System::Net::WebClient. يوفر WebClient طرقًا شائعة لإرسال واستقبال البيانات. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء مثال من هذا النوع على المكدس أو باستخدام العامل new، حيث سيتسبب ذلك في أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /ar/cpp/system.net/webclient/
 ---
 ## WebClient class
@@ -22,13 +22,13 @@ class WebClient : public System::ComponentModel::Component
 | --- | --- |
 | [DownloadData](./downloaddata/)(const String\&) const | يقوم بتنزيل المورد المحدد كمصفوفة بايت. |
 | [DownloadData](./downloaddata/)(const SharedPtr\<Uri\>\&) const | يقوم بتنزيل المورد المحدد كمصفوفة بايت. |
-| [DownloadString](./downloadstring/)(const String\&) const | يقوم بتنزيل المورد المحدد كسلسلة نصية. |
-| [DownloadString](./downloadstring/)(const SharedPtr\<Uri\>\&) const | يقوم بتنزيل المورد المحدد كسلسلة نصية. |
+| [DownloadString](./downloadstring/)(const String\&) const | يقوم بتنزيل المورد المحدد كسلسلة. |
+| [DownloadString](./downloadstring/)(const SharedPtr\<Uri\>\&) const | يقوم بتنزيل المورد المحدد كسلسلة. |
 | [get_Encoding](./get_encoding/)() const | يحصل على الترميز المستخدم لتنزيل أو رفع السلاسل. |
-| [set_Encoding](./set_encoding/)(const SharedPtr\<Text::Encoding\>\&) | يحدد الترميز المستخدم لتنزيل أو رفع السلاسل. |
+| [set_Encoding](./set_encoding/)(const SharedPtr\<Text::Encoding\>\&) | يضبط الترميز المستخدم لتنزيل أو رفع السلاسل. |
 | [set_UseDefaultCredentials](./set_usedefaultcredentials/)(bool) | غير مُنفّذ. |
 | [WebClient](./webclient/)() | معلومات RTTI. |
-| [~WebClient](./~webclient/)() | يدمر النسخة الحالية. |
+| [~WebClient](./~webclient/)() | يدمر المثيل الحالي. |
 ## انظر أيضًا
 
 * Class [Component](../../system.componentmodel/component/)

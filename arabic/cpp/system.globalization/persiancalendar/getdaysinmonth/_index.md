@@ -1,8 +1,8 @@
 ---
-title: "طريقة GetDaysInMonth في System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::GetDaysInMonth طريقة"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة GetDaysInMonth في System::Globalization::PersianCalendar. معلومات RTTI في C++."
+description: "System::Globalization::PersianCalendar::GetDaysInMonth طريقة. معلومات RTTI في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.globalization/persiancalendar/getdaysinmonth/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## PersianCalendar::GetDaysInMonth(int, int, int) const method
 
 
-يحصل على عدد الأيام في شهر محدد.
+يحصل على عدد الأيام في شهر معين.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -39,7 +39,7 @@ int System::Globalization::PersianCalendar::GetDaysInMonth(int year, int month, 
 
 ### ReturnValue
 
-عدد الأيام في الشهر المحدد للسنة المحددة للحقبة المحددة.
+عدد الأيام في الشهر المحدد من السنة المحددة من الفترة المحددة.
 
 ## انظر أيضًا
 

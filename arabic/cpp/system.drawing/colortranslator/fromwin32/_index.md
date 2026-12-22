@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ColorTranslator::FromWin32 طريقة"
+title: "طريقة System::Drawing::ColorTranslator::FromWin32"
 linktitle: "FromWin32"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::ColorTranslator::FromWin32 طريقة. تقوم بتحويل لون Windows المحدد إلى كائن Color المكافئ في C++."
+description: "طريقة System::Drawing::ColorTranslator::FromWin32. يحوّل لون Windows المحدد إلى كائن Color المكافئ في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing/colortranslator/fromwin32/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing/colortranslator/fromwin32/
 ## ColorTranslator::FromWin32 method
 
 
-يقوم بتحويل لون [Windows](../../../system.windows/) المحدد إلى كائن [Color](../../color/) المكافئ.
+يحوّل لون [Windows](../../../system.windows/) المحدد إلى كائن [Color](../../color/) المكافئ.
 
 ```cpp
 static Color System::Drawing::ColorTranslator::FromWin32(int win32_color)

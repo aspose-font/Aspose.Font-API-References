@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable فئة"
 linktitle: "TtfCMapFormatBaseTable"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable فئة. تمثل الفئة الأساسية لجدول CMap subtable في C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable فئة. يمثل الفئة الأساسية لجدول فرعي CMap في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
 ## TtfCMapFormatBaseTable class
 
 
-يمثل الفئة الأساسية للجدول الفرعي CMap.
+يمثل الفئة الأساسية لجدول فرعي CMap.
 
 ```cpp
 class TtfCMapFormatBaseTable : public System::Object

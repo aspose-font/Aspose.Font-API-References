@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::XmlElement::SetAttribute"
 linktitle: "SetAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XmlElement::SetAttribute. تُعيّن قيمة الخاصية بالاسم المحلي والمسار الاسمي المحددين في C++."
+description: "طريقة System::Xml::XmlElement::SetAttribute. تعيين قيمة السمة بالاسم المحلي والمسار الاسمي المحددين في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml/xmlelement/setattribute/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml/xmlelement/setattribute/
 ## XmlElement::SetAttribute(String, String, String) method
 
 
-يضبط قيمة الخاصية بالاسم المحلي ومسار مساحة الاسم المحددين.
+يضبط قيمة السمة بالاسم المحلي ومسار URI للمساحة الاسمية المحددين.
 
 ```cpp
 virtual String System::Xml::XmlElement::SetAttribute(String localName, String namespaceURI, String value)
@@ -19,9 +19,9 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| localName | String | الاسم المحلي للخاصية. |
-| namespaceURI | String | مسار URI للمساحة الاسمية للخاصية. |
-| قيمة | String | القيمة التي سيتم تعيينها للخاصية. |
+| localName | سلسلة | الاسم المحلي للخاصية. |
+| namespaceURI | سلسلة | مسار URI للمساحة الاسمية للخاصية. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها للخاصية. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 ## XmlElement::SetAttribute(String, String) method
 
 
-يضبط قيمة الخاصية بالاسم المحدد.
+يضبط قيمة السمة بالاسم المحدد.
 
 ```cpp
 virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
@@ -45,8 +45,8 @@ virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الخاصية لإنشائها أو تعديلها. هذا اسم مؤهل. إذا كان الاسم يحتوي على نقطتين، يتم تقسيمه إلى مكوّنات البادئة والاسم المحلي. |
-| قيمة | String | القيمة التي سيتم تعيينها للخاصية. |
+| name | سلسلة | اسم الخاصية لإنشائها أو تعديلها. هذا اسم مؤهل. إذا كان الاسم يحتوي على نقطتين، يتم تقسيمه إلى مكوّنات البادئة والاسم المحلي. |
+| القيمة | سلسلة | القيمة التي سيتم تعيينها للخاصية. |
 
 ## انظر أيضًا
 

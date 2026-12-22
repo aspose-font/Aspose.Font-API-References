@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Globalization::NumberFormatInfo::set_NegativeSign"
+title: "System::Globalization::NumberFormatInfo::set_NegativeSign method"
 linktitle: "set_NegativeSign"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Globalization::NumberFormatInfo::set_NegativeSign. تحدد علامة السالب في C++."
+description: "System::Globalization::NumberFormatInfo::set_NegativeSign method. يحدد العلامة السالبة في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system.globalization/numberformatinfo/set_negativesign/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.globalization/numberformatinfo/set_negativesign/
 ## NumberFormatInfo::set_NegativeSign method
 
 
-يضبط علامة السالب.
+يضبط العلامة السالبة.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | إشارة سلبية. |
+| القيمة | const String\& | العلامة السالبة. |
 
 ## انظر أيضًا
 

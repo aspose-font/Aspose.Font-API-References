@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/httpwebrequest/get_allowautoredirect/
 ## HttpWebRequest::get_AllowAutoRedirect method
 
 
-يحصل على قيمة تشير إلى ما إذا كان يجب على الطلب متابعة عمليات إعادة التوجيه.
+يحصل على قيمة تشير إلى ما إذا كان يجب على الطلب اتباع عمليات إعادة التوجيه.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowAutoRedirect()

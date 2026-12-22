@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent"
+title: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent method"
 linktitle: "get_XMaxExtent"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent. يحصل على قيمة XMaxExtent في C++."
+description: "طريقة Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent. تسترجع قيمة XMaxExtent في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/aspose.font.ttftables/ttfhheatable/get_xmaxextent/

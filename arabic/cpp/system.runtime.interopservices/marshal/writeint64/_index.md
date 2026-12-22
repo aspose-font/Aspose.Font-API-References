@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::Runtime::InteropServices::Marshal::WriteInt64"
+title: "System::Runtime::InteropServices::Marshal::WriteInt64 طريقة"
 linktitle: "WriteInt64"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Runtime::InteropServices::Marshal::WriteInt64. يكتب long إلى الذاكرة في C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ar/cpp/system.runtime.interopservices/marshal/writeint64/
 ---
 ## Marshal::WriteInt64 method
 
 
-يكتب قيمة طويلة إلى الذاكرة.
+يكتب long إلى الذاكرة.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, int offset, int64_t value)
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | IntPtr | مخزن الذاكرة. |
-| إزاحة | int | الإزاحة إلى مخزن الذاكرة. |
-| قيمة | int64_t | للكتابة. |
+| ptr | IntPtr | [الذاكرة](../../../system/memory/) مخزن. |
+| الإزاحة | int | الإزاحة إلى مخزن الذاكرة. |
+| القيمة | int64_t | للـ كتابة. |
 
 ## انظر أيضًا
 

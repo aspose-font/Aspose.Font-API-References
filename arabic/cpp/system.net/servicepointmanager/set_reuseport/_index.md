@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_ReusePort طريقة"
+title: "طريقة System::Net::ServicePointManager::set_ReusePort"
 linktitle: "set_ReusePort"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::ServicePointManager::set_ReusePort. يحدد قيمة تشير إلى ما إذا كانت مآخذ اتصالات الإخراج تستخدم الخيار ''SO_REUSE_UNICASTPORT'' في C++."
+description: "طريقة System::Net::ServicePointManager::set_ReusePort. تحدد قيمة تشير إلى ما إذا كانت مآخذ اتصالات الإخراج تستخدم الخيار ''SO_REUSE_UNICASTPORT'' في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.net/servicepointmanager/set_reuseport/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/servicepointmanager/set_reuseport/
 ## ServicePointManager::set_ReusePort method
 
 
-يضبط قيمة تشير إلى ما إذا كانت مآخذ اتصالات الإخراج تستخدم خيار 'SO_REUSE_UNICASTPORT'.
+يضبط قيمة تشير إلى ما إذا كانت مآخذ (sockets) الاتصالات الخارجة تستخدم الخيار 'SO_REUSE_UNICASTPORT'.
 
 ```cpp
 static void System::Net::ServicePointManager::set_ReusePort(bool value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_ReusePort(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي سيتم تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 
