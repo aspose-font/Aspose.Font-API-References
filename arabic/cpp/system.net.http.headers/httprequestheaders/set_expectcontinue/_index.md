@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue method"
 linktitle: "set_ExpectContinue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue طريقة. تعيين قيمة تشير إلى ما إذا كانت قيمة رأس ''Expect'' تحتوي على ''Continue'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue method. يضبط قيمة تشير إلى ما إذا كانت قيمة رأس ''Expect'' تحتوي على ''Continue'' في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_expectcontinue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/set_expectcontinue/
 ## HttpRequestHeaders::set_ExpectContinue method
 
 
-يضبط قيمة تشير إلى ما إذا كانت قيمة رأس 'Expect' تحتوي على 'Continue'.
+يضبط قيمة تشير إلى ما إذا كان قيمة رأس 'Expect' يحتوي على 'Continue'.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue(Nullable<bool> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue(Nullable
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<bool\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<bool\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::get_Tag method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::get_Tag طريقة"
 linktitle: "get_Tag"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::get_Tag method. تُرجِع علامة تحدد محور التغيير في التصميم. المواصفة: كل سجل محور يحتوي على علامة تحدد المحور. يجب أن تتبع قيم العلامة القواعد الخاصة بوسوم المحاور الموضحة في سجل وسوم محاور OpenType Design-Variation في C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::get_Tag طريقة. تُرجِع علامة تحدد محور التغيير التصميمي. المواصفة: كل سجل محور يحتوي على علامة تحدد المحور. يجب أن تتبع قيم العلامة القواعد الخاصة بعلامات المحاور الموضحة في سجل علامات محور التصميم OpenType Design-Variation Axis Tag Registry في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisrecord/get_tag/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisrecord/get_tag/
 ## AxisRecord::get_Tag method
 
 
-يرجع علامة تحدد محور التباين التصميمي. مواصفة: كل سجل محور يحتوي على علامة تحدد المحور. يجب أن تتبع قيم العلامات القواعد الخاصة بعلامات المحور الموضحة في سجل علامات محور التباين في OpenType.
+يرجع وسمًا يحدد محور التباين التصميمي. المواصفة: كل سجل محور يحتوي على وسم يحدد المحور. يجب أن تتبع قيم الوسم القواعد الخاصة بوسوم المحاور الموضحة في سجل وسوم محاور OpenType Design-Variation.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfStatTable::AxisRecord::get_Tag() const

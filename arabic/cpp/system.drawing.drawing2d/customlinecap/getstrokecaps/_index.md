@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps طريقة"
 linktitle: "GetStrokeCaps"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps طريقة. يحصل على أغطية الخط البداية والنهاية للغطاء المخصص الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps طريقة. يحصل على قبعات الخط البداية والنهاية للقبعة المخصصة التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
 ## CustomLineCap::GetStrokeCaps method
 
 
-يحصل على أغطية الخط البداية والنهاية للغطاء المخصص الذي يمثله الكائن الحالي.
+يحصل على أغطية الخط البداية والنهاية للغطاء المخصص الممثل بواسطة الكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap, LineCap &endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| startCap | LineCap\\& | معامل الإخراج؛ يحتوي على غطاء البداية |
-| endCap | LineCap\\& | معامل الإخراج؛ يحتوي على غطاء النهاية |
+| startCap | LineCap\& | معامل الإخراج؛ يحتوي على قبعة البداية |
+| endCap | LineCap\& | معامل الإخراج؛ يحتوي على قبعة النهاية |
 
 ## انظر أيضًا
 

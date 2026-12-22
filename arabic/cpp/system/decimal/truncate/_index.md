@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Truncate طريقة"
+title: "طريقة System::Decimal::Truncate"
 linktitle: "اقتطاع"
 second_title: "Aspose.Font لـ C++"
-description: "System::Decimal::Truncate طريقة. تُرجع كائن Decimal يمثل قيمة لها الجزء الصحيح مساويًا للجزء الصحيح للقيمة التي يمثلها كائن Decimal المحدد مع حذف جميع الأرقام العشرية في C++."
+description: "طريقة System::Decimal::Truncate. تُرجع كائن Decimal الذي يمثل قيمة يكون الجزء الصحيح منها مساويًا للجزء الصحيح للقيمة التي يمثلها كائن Decimal المحدد مع حذف جميع الأجزاء العشرية في C++."
 type: docs
 weight: 5700
 url: /ar/cpp/system/decimal/truncate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/truncate/
 ## Decimal::Truncate method
 
 
-يرجع كائن [Decimal](../) الذي يمثل قيمة يكون الجزء الصحيح منها مساويًا للجزء الصحيح للقيمة التي يمثلها كائن [Decimal](../) المحدد مع حذف جميع الأرقام العشرية.
+تُرجع كائن [Decimal](../) الذي يمثل قيمة يكون الجزء الصحيح منها مساويًا للجزء الصحيح للقيمة التي يمثلها كائن [Decimal](../) المحدد مع حذف جميع الأجزاء العشرية.
 
 ```cpp
 static Decimal System::Decimal::Truncate(const Decimal &d)
@@ -23,11 +23,10 @@ static Decimal System::Decimal::Truncate(const Decimal &d)
 
 ### ReturnValue
 
-كائن [Decimal](../) يمثل قيمة عشرية يكون الجزء الصحيح منها مساويًا للجزء الصحيح للقيمة المحددة وجميع الأرقام العشرية تساوي 0.
+كائن [Decimal](../) يمثل قيمة عشرية يكون الجزء الصحيح منها مساويًا للجزء الصحيح للقيمة المحددة وجميع الأجزاء العشرية تساوي 0.
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

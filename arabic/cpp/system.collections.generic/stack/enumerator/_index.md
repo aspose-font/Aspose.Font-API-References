@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Enumerator class"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::Stack::Enumerator فئة"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Stack::Enumerator class. عداد للتنقل عبر المكدس. يجب تخصيص كائنات هذا الصنف فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، لأن ذلك سيتسبب في أخطاء وقت التشغيل أو أعطال التأكيد. احرص دائماً على تغليف هذا الصنف في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Collections::Generic::Stack::Enumerator فئة. عداد للتنقل عبر المكدس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبداً بإنشاء نسخة من هذا النوع على المكدس أو باستخدام عامل new، لأن ذلك سيؤدي إلى أخطاء وقت التشغيل و/أو أعطال التأكيد. احرص دائماً على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.collections.generic/stack/enumerator/
@@ -20,7 +20,7 @@ class Enumerator : public System::Collections::Generic::ReverseEnumerator<stack_
 
 | طريقة | الوصف |
 | --- | --- |
-| [Enumerator](./enumerator/)(const ThisPtr\&) | يبني عدادًا يتنقل عبر المكدس المعطى. |
+| [Enumerator](./enumerator/)(const ThisPtr\&) | ينشئ عدادًا يتنقل عبر المكدس المحدد. |
 ## انظر أيضًا
 
 * Class [ReverseEnumerator](../../reverseenumerator/)

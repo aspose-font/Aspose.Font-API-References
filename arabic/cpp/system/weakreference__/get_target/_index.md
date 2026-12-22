@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::WeakReference<>::get_Target"
+title: "System::WeakReference<>::get_Target طريقة"
 linktitle: "get_Target"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::WeakReference<>::get_Target. تحصل على الكائن (الهدف) المشار إليه بواسطة كائن WeakReference الحالي في C++."
+description: "System::WeakReference<>::get_Target طريقة. يحصل على الكائن (الهدف) المشار إليه بواسطة كائن WeakReference الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/weakreference__/get_target/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/weakreference__/get_target/
 ## WeakReference<>::get_Target method
 
 
-تحصل على الكائن (الهدف) المشار إليه بواسطة كائن [WeakReference](../../weakreference/) الحالي.
+يحصل على الكائن (الهدف) المشار إليه بواسطة كائن [WeakReference](../../weakreference/) الحالي.
 
 ```cpp
 const WeakPtr<Object> & System::WeakReference<>::get_Target() const

@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/defaultbuffersize/
 ## DefaultBufferSize field
 
 
-القيمة الافتراضية لعدد البايتات المخزنة مؤقتًا أثناء القراءة من الملف والكتابة إليه.
+القيمة الافتراضية لعدد البايتات المخزنة مؤقتًا أثناء القراءة من ملف والكتابة إليه.
 
 ```cpp
 static const int32_t System::IO::File::DefaultBufferSize

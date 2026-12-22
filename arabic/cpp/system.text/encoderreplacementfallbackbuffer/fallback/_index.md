@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallbackBuffer::Fallback طريقة"
-linktitle: "Fallback"
+title: "طريقة System::Text::EncoderReplacementFallbackBuffer::Fallback"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::Fallback طريقة. يتعامل مع فشل الترميز في C++."
+description: "طريقة System::Text::EncoderReplacementFallbackBuffer::Fallback. تتعامل مع فشل الترميز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
@@ -19,8 +19,8 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charUnknown | char_t | حرف غير معروف؛ تم التجاهل. |
-| الفهرس | int | موضع حرف غير معروف؛ تم التجاهل. |
+| charUnknown | char_t | حرف غير معروف؛ تم تجاهله. |
+| المؤشر | int | موضع حرف غير معروف؛ تم تجاهله. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charUnknownHigh | char_t | الجزء العالي من زوج البديل الذي تسبب في الخطأ. |
-| charUnknownLow | char_t | الجزء المنخفض من زوج البديل الذي تسبب في الخطأ. |
-| الفهرس | int | موضع حرف غير معروف؛ تم التجاهل. |
+| charUnknownHigh | char_t | الجزء العالي من زوج الاستبدال الذي تسبب في الخطأ. |
+| charUnknownLow | char_t | الجزء المنخفض من زوج الاستبدال الذي تسبب في الخطأ. |
+| المؤشر | int | موضع حرف غير معروف؛ تم تجاهله. |
 
 ### ReturnValue
 

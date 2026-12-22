@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Clear طريقة"
-linktitle: "Clear"
+title: "طريقة System::Collections::IListImplRefType::Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplRefType::Clear طريقة. يحذف جميع العناصر في C++."
+description: "طريقة System::Collections::IListImplRefType::Clear. تحذف جميع العناصر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/ilistimplreftype/clear/

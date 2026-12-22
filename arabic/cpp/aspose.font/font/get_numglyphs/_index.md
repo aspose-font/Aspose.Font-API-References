@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_NumGlyphs method"
+title: "Aspose::Font::Font::get_NumGlyphs طريقة"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::get_NumGlyphs method. يحصل على عدد الحروف في الخط في C++."
+description: "Aspose::Font::Font::get_NumGlyphs طريقة. يحصل على عدد glyphs في Font في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font/font/get_numglyphs/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/font/get_numglyphs/
 ## Font::get_NumGlyphs method
 
 
-يحصل على عدد الرموز في الـ [Font](../).
+يحصل على عدد glyphs في [Font](../).
 
 ```cpp
 int32_t Aspose::Font::Font::get_NumGlyphs() override=0

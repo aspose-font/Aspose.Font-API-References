@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::ProcessStartInfo::get_UseShellExecute"
 linktitle: "get_UseShellExecute"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::ProcessStartInfo::get_UseShellExecute. تحصل على خاصية UseShellExecute في C++."
+description: "طريقة System::Diagnostics::ProcessStartInfo::get_UseShellExecute. يحصل على خاصية UseShellExecute في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.diagnostics/processstartinfo/get_useshellexecute/
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_UseShellExecute() const
 
 ### ReturnValue
 
-إذا كان true، يتم استخدام الصدفة لتنفيذ العملية، وإلا يكون false.
+إذا كان true، يتم استخدام الصدفة لتنفيذ العملية، وإلا false.
 
 ## انظر أيضًا
 

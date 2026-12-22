@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IList::idx_get"
+title: "System::Collections::Generic::IList::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IList::idx_get. يحصل على العنصر عند الفهرس المحدد في C++."
+description: "System::Collections::Generic::IList::idx_get method. يحصل على العنصر عند الفهرس المحدد في C++."
 type: docs
-weight: 200
+weight: 300
 url: /ar/cpp/system.collections.generic/ilist/idx_get/
 ---
 ## IList::idx_get method
@@ -19,11 +19,11 @@ virtual T System::Collections::Generic::IList<T>::idx_get(int index) const =0
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر المراد الحصول عليه. |
+| index | int | [Index](../../../system/index/) للعنصر المراد الحصول عليه. |
 
 ### ReturnValue
 
-نسخة من العنصر عند الفهرس المحدد.
+نسخة من العنصر في الفهرس المحدد.
 
 ## انظر أيضًا
 

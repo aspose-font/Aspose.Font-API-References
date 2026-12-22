@@ -1,8 +1,8 @@
 ---
-title: "System::Buffer::SetByte طريقة"
+title: "System::Buffer::SetByte method"
 linktitle: "SetByte"
 second_title: "Aspose.Font لـ C++"
-description: "System::Buffer::SetByte طريقة. يفسّر المصفوفة المكتوبة المحددة كمصفوفة بايتات خام ويضبط قيمة البايت المحددة عند إزاحة البايت المحددة في C++."
+description: "System::Buffer::SetByte method. يفسّر المصفوفة المكتوبة المحددة كمصفوفة بايتات خام ويضبط قيمة البايت المحددة عند الإزاحة البايتية المحددة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/buffer/setbyte/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/buffer/setbyte/
 ## Buffer::SetByte(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) method
 
 
-يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة.
 
 ```cpp
 template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T>> &array, int index, uint8_t value)
@@ -24,8 +24,8 @@ template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const SharedPtr\<Array\<T\>\>\& | المصفوفة الهدف |
-| الفهرس | int | الإزاحة الصفرية للبايت المراد ضبطه |
-| قيمة | uint8_t | قيمة البايت التي سيتم ضبطها |
+| المؤشر | int | الإزاحة الصفرية للبايت المراد ضبطه |
+| القيمة | uint8_t | قيمة البايت المراد ضبطها |
 
 ## انظر أيضًا
 
@@ -37,7 +37,7 @@ template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T
 ## Buffer::SetByte(const System::Details::ArrayView\<T\>\&, int, uint8_t) method
 
 
-يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة.
 
 ```cpp
 template<typename T> static void System::Buffer::SetByte(const System::Details::ArrayView<T> &array, int index, uint8_t value)
@@ -51,8 +51,8 @@ template<typename T> static void System::Buffer::SetByte(const System::Details::
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const System::Details::ArrayView\<T\>\& | عرض المصفوفة الهدف |
-| الفهرس | int | الإزاحة الصفرية للبايت المراد ضبطه |
-| قيمة | uint8_t | قيمة البايت التي سيتم ضبطها |
+| المؤشر | int | الإزاحة الصفرية للبايت المراد ضبطه |
+| القيمة | uint8_t | قيمة البايت المراد ضبطها |
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ template<typename T> static void System::Buffer::SetByte(const System::Details::
 ## Buffer::SetByte(const System::Details::StackArray\<T, N\>\&, int, uint8_t) method
 
 
-يفسر المصفوفة المكتوبة المحددة كمصفوفة byte خام ويضبط قيمة byte المحددة عند الإزاحة byte المحددة.
+يفسر المصفوفة ذات النوع المحدد كمصوفة بايت خام ويضبط قيمة البايت المحددة عند الإزاحة المحددة.
 
 ```cpp
 template<typename T,std::size_t> static void System::Buffer::SetByte(const System::Details::StackArray<T, N> &array, int index, uint8_t value)
@@ -77,8 +77,8 @@ template<typename T,std::size_t> static void System::Buffer::SetByte(const Syste
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مصفوفة | const System::Details::StackArray\<T, N\>\& | مصفوفة المكدس الهدف |
-| الفهرس | int | الإزاحة الصفرية للبايت المراد ضبطه |
-| قيمة | uint8_t | قيمة البايت التي سيتم ضبطها |
+| المؤشر | int | الإزاحة الصفرية للبايت المراد ضبطه |
+| القيمة | uint8_t | قيمة البايت المراد ضبطها |
 
 ## انظر أيضًا
 

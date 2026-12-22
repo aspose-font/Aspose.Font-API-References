@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_Value طريقة"
+title: "طريقة System::Xml::XPath::XPathItem::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathItem::get_Value طريقة. عندما يتم تجاوزها في فئة مشتقة، يحصل على القيمة النصية للعنصر في C++."
+description: "طريقة System::Xml::XPath::XPathItem::get_Value. عند تجاوزها في فئة مشتقة، تحصل على القيمة النصية للعنصر في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.xpath/xpathitem/get_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathitem/get_value/
 ## XPathItem::get_Value method
 
 
-عند تجاوزها في فئة مشتقة، يحصل على القيمة **string** للعنصر.
+عند تجاوزها في فئة مشتقة، تحصل على القيمة **string** للعنصر.
 
 ```cpp
 virtual String System::Xml::XPath::XPathItem::get_Value()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathItem::get_Value()=0
 
 ### ReturnValue
 
-قيمة **string** للعنصر.
+القيمة **string** للعنصر.
 
 ## انظر أيضًا
 

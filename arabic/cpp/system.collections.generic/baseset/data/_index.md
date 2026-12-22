@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseSet::data طريقة"
-linktitle: "البيانات"
+linktitle: "بيانات"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::BaseSet::data طريقة. وصول إلى بنية البيانات الأساسية في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/baseset/data/
 ## BaseSet::data() method
 
 
-مُدخل للوصول إلى بنية البيانات الأساسية.
+مُستَخدِم بنية البيانات الأساسية.
 
 ```cpp
 set_t & System::Collections::Generic::BaseSet<T, SET_T>::data()
@@ -30,7 +30,7 @@ set_t & System::Collections::Generic::BaseSet<T, SET_T>::data()
 ## BaseSet::data() const method
 
 
-مُدخل للوصول إلى بنية البيانات الأساسية.
+مُستَخدِم بنية البيانات الأساسية.
 
 ```cpp
 const set_t & System::Collections::Generic::BaseSet<T, SET_T>::data() const

@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/get_month/
 ## DateTime::get_Month method
 
 
-يعيد الرقم الترتيبي للشهر في السنة التي يمثلها الكائن الحالي.
+يعيد الرقم الترتيبي للشهر في السنة الممثلة بواسطة الكائن الحالي.
 
 ```cpp
 int System::DateTime::get_Month() const

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::TimeSpan::Compare"
-linktitle: "Compare"
+linktitle: "قارن"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeSpan::Compare. تقارن كائني TimeSpan في C++."
+description: "طريقة System::TimeSpan::Compare. يقارن كائنين من TimeSpan في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system/timespan/compare/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timespan/compare/
 ## TimeSpan::Compare method
 
 
-يقارن كائني [TimeSpan](../).
+يقارن كائنين من [TimeSpan](../).
 
 ```cpp
 static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
@@ -28,7 +28,6 @@ static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

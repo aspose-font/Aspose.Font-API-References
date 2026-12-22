@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::List مُنشئ"
+title: "منشئ System::Collections::Generic::List::List"
 linktitle: "List"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::List مُنشئ. ينشئ قائمة فارغة في C++."
+description: "منشئ System::Collections::Generic::List::List. ينشئ قائمة فارغة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/list/list/
@@ -33,7 +33,7 @@ System::Collections::Generic::List<T>::List(IEnumerablePtr collection)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مجموعة | IEnumerablePtr | المجموعة التي تُنسخ البيانات منها. |
+| collection | IEnumerablePtr | المجموعة التي يُنسخ منها البيانات. |
 
 ## انظر أيضًا
 
@@ -53,7 +53,7 @@ System::Collections::Generic::List<T>::List(int capacity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السعة | int | عدد العناصر التي سيتم حجزها. |
+| السعة | int | عدد العناصر التي يجب حجزها. |
 
 ## انظر أيضًا
 

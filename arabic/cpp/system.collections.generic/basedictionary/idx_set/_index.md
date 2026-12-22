@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::idx_set"
+title: "System::Collections::Generic::BaseDictionary::idx_set طريقة"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::idx_set. دالة ضبط المفتاح. تعدل أو تنشئ عنصرًا في C++."
+description: "System::Collections::Generic::BaseDictionary::idx_set طريقة. دالة ضبط ذات مفتاح. تعدل أو تنشئ عنصرًا في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections.generic/basedictionary/idx_set/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/basedictionary/idx_set/
 ## BaseDictionary::idx_set method
 
 
-دالة الضبط بالمفتاح. تعدل أو تنشئ العنصر.
+دالة الضبط بمفتاح. تعدل أو تنشئ العنصر.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key, mapped_t value) override
@@ -19,8 +19,8 @@ void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const key_t\& | المفتاح لتعيين القيمة عنده. |
-| قيمة | mapped_t | القيمة التي سيتم ضبطها. |
+| key | const key_t\& | المفتاح لتعيين القيمة عنده. |
+| القيمة | mapped_t | القيمة المراد ضبطها. |
 
 ## انظر أيضًا
 

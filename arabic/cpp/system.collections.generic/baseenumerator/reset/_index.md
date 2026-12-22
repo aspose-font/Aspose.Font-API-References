@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseEnumerator::Reset طريقة"
-linktitle: "إعادة تعيين"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseEnumerator::Reset طريقة. يعيد ضبط العداد للسماح بإعادة تعداد العناصر في C++."
+description: "System::Collections::Generic::BaseEnumerator::Reset طريقة. يعيد ضبط المُعدِّد للسماح بإعادة تعداد العناصر في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections.generic/baseenumerator/reset/

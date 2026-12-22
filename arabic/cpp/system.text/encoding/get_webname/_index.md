@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_WebName"
+title: "System::Text::Encoding::get_WebName طريقة"
 linktitle: "get_WebName"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_WebName. يحصل على اسم الترميز المتوافق مع IANA في C++."
+description: "System::Text::Encoding::get_WebName طريقة. يحصل على اسم الترميز المتوافق مع IANA في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.text/encoding/get_webname/

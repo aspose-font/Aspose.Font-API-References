@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Reflection::AssemblyName::set_Name"
+title: "System::Reflection::AssemblyName::set_Name طريقة"
 linktitle: "set_Name"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::AssemblyName::set_Name. تعيين اسم التجميع في C++."
+description: "System::Reflection::AssemblyName::set_Name طريقة. يحدد اسم التجميع في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.reflection/assemblyname/set_name/

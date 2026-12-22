@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::TypeInfo::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::TypeInfo::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TypeInfo::GetHashCode. تُرجع رمز تجزئة مرتبط بهذه المثيلة في C++."
 type: docs
-weight: 3600
+weight: 3800
 url: /ar/cpp/system/typeinfo/gethashcode/
 ---
 ## TypeInfo::GetHashCode method
 
 
-يرجع قيمة تجزئة (hash code) مرتبطة بهذه المثيلة.
+يعيد رمز تجزئة مرتبط بهذه المثيلة.
 
 ```cpp
 int System::TypeInfo::GetHashCode() const

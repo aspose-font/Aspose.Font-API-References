@@ -2,7 +2,7 @@
 title: "طريقة System::IO::StringWriter::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StringWriter::get_Encoding. تُرجِع الترميز المستخدم حاليًا في C++."
+description: "طريقة System::IO::StringWriter::get_Encoding. تُرجع الترميز المستخدم حالياً في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/stringwriter/get_encoding/

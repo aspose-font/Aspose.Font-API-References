@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::ToString"
+title: "System::Security::SecurityElement::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::ToString. تحول العلامة إلى سلسلة في C++."
+description: "System::Security::SecurityElement::ToString طريقة. يحول العلامة إلى سلسلة في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.security/securityelement/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/tostring/
 ## SecurityElement::ToString method
 
 
-يحوّل العلامة إلى سلسلة.
+يحوّل الوسم إلى سلسلة.
 
 ```cpp
 String System::Security::SecurityElement::ToString() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::UnixEpoch حقل"
+title: "حقل System::DateTime::UnixEpoch"
 linktitle: "UnixEpoch"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::UnixEpoch حقل. نسخة من فئة DateTime تمثل بداية حقبة يونكس (1970.01.01 00:00:00) في C++."
+description: "حقل System::DateTime::UnixEpoch. نسخة من فئة DateTime تمثل بداية حقبة Unix (1970.01.01 00:00:00) في C++."
 type: docs
 weight: 8200
 url: /ar/cpp/system/datetime/unixepoch/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/unixepoch/
 ## UnixEpoch field
 
 
-نسخة من فئة [DateTime](../) تمثل بداية حقبة يونكس (1970.01.01 00:00:00).
+نسخة من فئة [DateTime](../) تمثل بداية حقبة Unix (1970.01.01 00:00:00).
 
 ```cpp
 static const DateTime System::DateTime::UnixEpoch

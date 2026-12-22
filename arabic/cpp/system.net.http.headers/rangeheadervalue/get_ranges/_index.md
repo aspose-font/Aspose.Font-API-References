@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeHeaderValue::get_Ranges طريقة"
 linktitle: "get_Ranges"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::get_Ranges طريقة. يُرجِع مجموعة النطاقات في C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::get_Ranges طريقة. يرجع مجموعة النطاقات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/rangeheadervalue/get_ranges/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/rangeheadervalue/get_ranges/
 ## RangeHeaderValue::get_Ranges method
 
 
-يرجع مجموعة النطاقات.
+يعيد مجموعة النطاقات.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<RangeItemHeaderValue>>> System::Net::Http::Headers::RangeHeaderValue::get_Ranges()

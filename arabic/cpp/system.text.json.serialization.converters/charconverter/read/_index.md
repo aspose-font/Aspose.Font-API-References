@@ -1,0 +1,27 @@
+---
+title: "طريقة System::Text::Json::Serialization::Converters::CharConverter::Read"
+linktitle: "قراءة"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة Read لفئة System::Text::Json::Serialization::Converters::CharConverter في C++."
+type: docs
+weight: 200
+url: /ar/cpp/system.text.json.serialization.converters/charconverter/read/
+---
+## CharConverter::Read method
+
+
+
+
+```cpp
+char16_t System::Text::Json::Serialization::Converters::CharConverter::Read(Utf8JsonReader &reader, const System::TypeInfo &typeToConvert, System::SharedPtr<JsonSerializerOptions> options) override
+```
+
+## انظر أيضًا
+
+* Class [Utf8JsonReader](../../../system.text.json/utf8jsonreader/)
+* Class [TypeInfo](../../../system/typeinfo/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [JsonSerializerOptions](../../../system.text.json/jsonserializeroptions/)
+* Class [CharConverter](../)
+* Namespace [System::Text::Json::Serialization::Converters](../../)
+* Library [Aspose.Font for C++](../../../)

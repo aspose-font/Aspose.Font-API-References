@@ -1,8 +1,8 @@
 ---
-title: "فئة System::DynamicWeakPtr::Reference"
+title: "System::DynamicWeakPtr::Reference فئة"
 linktitle: "Reference"
 second_title: "Aspose.Font لـ C++"
-description: "فئة System::DynamicWeakPtr::Reference. فئة مرجعية تضمن استدعاء DynamicWeakPtr::Apply. تُستخدم إذا تم تمرير DynamicWeakPtr كمعامل مرجع SmartPtr إلى دالة قد تُعيد تعيينه في C++."
+description: "System::DynamicWeakPtr::Reference فئة. فئة مرجعية تضمن استدعاء DynamicWeakPtr::Apply. تُستخدم إذا تم تمرير DynamicWeakPtr كمعامل مرجع SmartPtr إلى دالة قد تقوم بتعيينه في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/dynamicweakptr/reference/
@@ -20,9 +20,9 @@ class Reference
 
 | طريقة | الوصف |
 | --- | --- |
-| [operator DynamicWeakPtr_ &](./operatordynamicweakptr_&/)() const | عامل التحويل. يسمح باستخدام [Reference](./) في السياقات التي يُحتاج فيها إلى [DynamicWeakPtr_](../dynamicweakptr_/). |
-| [Reference](./reference/)(DynamicWeakPtr_\&) | ينشئ مرجع المؤشر الذكي. |
-| [Reference](./reference/)(Reference\&&) | يبني مرجع المؤشر الذكي بنقل. |
+| [operator DynamicWeakPtr_ &](./operatordynamicweakptr_&/)() const | عامل التحويل. يسمح باستخدام [Reference](./) في السياقات التي يلزم فيها [DynamicWeakPtr_](../dynamicweakptr_/). |
+| [Reference](./reference/)(DynamicWeakPtr_\&) | ينشئ مرجعًا لمؤشر ذكي. |
+| [Reference](./reference/)(Reference\&&) | يبني مرجع مؤشر ذكي بنقل. |
 | [~Reference](./~reference/)() | يدمر المرجع. يضمن استدعاء Apply() على المؤشر الذكي المشار إليه. |
 ## انظر أيضًا
 

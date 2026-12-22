@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath طريقة"
+title: "طريقة System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath"
 linktitle: "~GraphicsPath"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath طريقة. المُدمِّر في C++."
+description: "طريقة System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/~graphicspath/

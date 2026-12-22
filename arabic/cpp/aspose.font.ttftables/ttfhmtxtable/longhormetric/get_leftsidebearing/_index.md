@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing طريقة"
 linktitle: "get_LeftSideBearing"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing. يحصل على قيمة التحمل الجانبي الأيسر في C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing طريقة. يسترجع قيمة المسافة الجانبية اليسرى في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearing/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/get_leftsidebearin
 ## LongHorMetric::get_LeftSideBearing method
 
 
-يحصل على قيمة التحمل الجانبي الأيسر.
+يسترجع قيمة المحاذاة الجانبية اليسرى.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::get_LeftSideBearing() const

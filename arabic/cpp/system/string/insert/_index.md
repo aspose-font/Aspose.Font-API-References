@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/insert/
 ## String::Insert method
 
 
-يدرج الجزء الفرعي في الموضع المحدد.
+يدرج المقطع الفرعي في الموضع المحدد.
 
 ```cpp
 String System::String::Insert(int startIndex, const String &value) const
@@ -19,8 +19,8 @@ String System::String::Insert(int startIndex, const String &value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| startIndex | int | الفهرس في هذه السلسلة للبدء بالإدراج منه. |
-| قيمة | const String\& | سلسلة الإدراج. |
+| startIndex | int | [Index](../../index/) في هذه السلسلة للبدء بالإدراج من. |
+| القيمة | const String\& | سلسلة الإدراج. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ String System::String::Insert(int startIndex, const String &value) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

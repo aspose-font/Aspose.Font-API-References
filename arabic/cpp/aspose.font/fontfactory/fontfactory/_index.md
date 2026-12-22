@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::FontFactory::FontFactory"
+title: "Aspose::Font::FontFactory::FontFactory منشئ"
 linktitle: "FontFactory"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::FontFactory::FontFactory. المنشئ في C++."
+description: "Aspose::Font::FontFactory::FontFactory منشئ. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/fontfactory/fontfactory/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontfactory/fontfactory/
 ## FontFactory::FontFactory constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 Aspose::Font::FontFactory::FontFactory()

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle"
 linktitle: "set_ParameterStyle"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle طريقة. يحدد قيمة تشير إلى ما إذا كانت المعلمات محصورة داخل عنصر XML واحد تحت عنصر ''Body'' في C++."
+description: "طريقة System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle. تعيين قيمة تشير إلى ما إذا كانت المعلمات محصورة داخل عنصر XML واحد تحت عنصر ''Body'' في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_parameterstyle/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Paramete
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SoapParameterStyle | القيمة التي يجب تعيينها. |
+| القيمة | SoapParameterStyle | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

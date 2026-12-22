@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::crend طريقة"
+title: "طريقة System::Collections::Generic::List::crend"
 linktitle: "crend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::crend طريقة. يحصل على مكرر عكسي لعنصر غير موجود مؤهل بالثبات قبل بداية المجموعة في C++."
+description: "طريقة System::Collections::Generic::List::crend. تحصل على مكرر عكسي لعنصر غير موجود مؤهل بالثابت قبل بداية المجموعة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.generic/list/crend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/crend/
 ## List::crend method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود مؤهل كـ const قبل بداية المجموعة.
+يحصل على مكرّر عكسي لعنصر غير موجود مؤهل كـ const قبل بداية المجموعة.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crend() const noex
 
 ### ReturnValue
 
-مكرر عكسي يشير إلى العنصر النظري المؤهل بالثبات الذي يسبق العنصر الأول في القائمة (الأخير في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر النظري المؤهل بالثابت الذي يسبق العنصر الأول في القائمة (الأخير في الاتجاه العكسي).
 
 ## انظر أيضًا
 

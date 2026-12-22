@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::SortedSet::SortedSet"
+title: "System::Collections::Generic::SortedSet::SortedSet منشئ"
 linktitle: "SortedSet"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::SortedSet::SortedSet. معلومات RTTI في C++."
+description: "System::Collections::Generic::SortedSet::SortedSet منشئ. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sortedset/sortedset/
@@ -28,7 +28,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet()
 ## SortedSet::SortedSet(const SharedPtr\<IComparer\<T\>\>\&) constructor
 
 
-ينشئ مجموعة فارغة تستخدم مُقارن المساواة المحدد.
+ينشئ مجموعة فارغة تستخدم المقارن المتساوي المحدد.
 
 ```cpp
 System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<T>> &comparer)
@@ -37,7 +37,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IComparer\<T\>\>\& | كائن [Comparer](../../comparer/) للربط مع [SortedSet](../). |
+| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) كائن للربط مع [SortedSet](../). |
 
 ## انظر أيضًا
 

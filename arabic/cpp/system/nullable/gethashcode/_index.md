@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Nullable::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::GetHashCode. تُرجع رمز تجزئة للكائن الحالي في C++."
+description: "طريقة System::Nullable::GetHashCode . تُرجع رمز تجزئة للكائن الحالي في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/nullable/gethashcode/

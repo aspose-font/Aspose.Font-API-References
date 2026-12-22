@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ForEach طريقة"
+title: "طريقة System::Collections::Generic::List::ForEach"
 linktitle: "ForEach"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::ForEach طريقة. يطبق الإجراء على جميع العناصر في القائمة في C++."
+description: "طريقة System::Collections::Generic::List::ForEach. تُطبق الإجراء على جميع العناصر في القائمة في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.collections.generic/list/foreach/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::ForEach(System::Action<T> action)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| action | System::Action\<T\> | [Action](../../../system/action/) للتطبيق |
+| action | System::Action\<T\> | [Action](../../../system/action/) للتطبيق. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedList::IndexOfKey"
+title: "System::Collections::Generic::SortedList::IndexOfKey طريقة"
 linktitle: "IndexOfKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::SortedList::IndexOfKey. تبحث عن مفتاح محدد في C++."
+description: "System::Collections::Generic::SortedList::IndexOfKey طريقة. يبحث عن مفتاح محدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/sortedlist/indexofkey/
@@ -19,11 +19,11 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfKey(TKey key)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | TKey | المفتاح للبحث عنه. |
+| key | TKey | المفتاح للبحث عنه. |
 
 ### ReturnValue
 
-فهرس المفتاح المحدد أو -1 إذا لم يتم العثور عليه.
+فهرس المفتاح المحدد أو -1 إذا لم يُعثر عليه.
 
 ## انظر أيضًا
 

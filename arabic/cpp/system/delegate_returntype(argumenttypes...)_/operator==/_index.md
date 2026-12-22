@@ -23,7 +23,7 @@ bool System::Delegate<ReturnType(ArgumentTypes...)>::operator==(const Delegate &
 
 ### ReturnValue
 
-صحيح إذا كان كلا المفوضين يشيران إلى نفس الكيان، وإلا - خطأ
+صحيح إذا كان كلا المندوبين يشيران إلى نفس الكيان، وإلا - خطأ
 
 ## انظر أيضًا
 

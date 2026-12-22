@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::TypeInfo::BoxedValue::BoxedValue"
+title: "System::TypeInfo::BoxedValue::BoxedValue منشئ"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::TypeInfo::BoxedValue::BoxedValue. يملأ اسم النوع المناسب في C++."
+description: "System::TypeInfo::BoxedValue::BoxedValue منشئ. يملأ اسم النوع المناسب في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/typeinfo/boxedvalue/boxedvalue/

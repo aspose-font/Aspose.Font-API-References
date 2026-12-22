@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::SupportsType"
 linktitle: "SupportsType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::SupportsType. تحدد ما إذا كان المحلل يدعم أنواعًا أخرى غير Stream فقط في C++."
+description: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::SupportsType. تحدد ما إذا كان المحلّل يدعم أنواعًا أخرى غير Stream في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
 ## XmlPreloadedResolver::SupportsType method
 
 
-يحدد ما إذا كان المحلّل يدعم أنواعًا أخرى غير Stream فقط.
+يحدد ما إذا كان المحلل يدعم أنواعًا أخرى غير Stream فقط.
 
 ```cpp
 bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> absoluteUri, const TypeInfo &type) override
@@ -19,7 +19,7 @@ bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> a
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | معرف URI المطلق للتحقق منه. |
+| absoluteUri | SharedPtr\<Uri\> | عنوان URI المطلق للتحقق منه. |
 | نوع | const TypeInfo\& | النوع المراد إرجاعه. |
 
 ### ReturnValue

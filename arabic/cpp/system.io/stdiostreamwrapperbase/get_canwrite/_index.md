@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::STDIOStreamWrapperBase::get_CanWrite"
+title: "System::IO::STDIOStreamWrapperBase::get_CanWrite method"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::STDIOStreamWrapperBase::get_CanWrite. تحدد ما إذا كان التدفق يدعم الكتابة في C++."
+description: "System::IO::STDIOStreamWrapperBase::get_CanWrite method. يحدد ما إذا كان التدفق يدعم الكتابة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/stdiostreamwrapperbase/get_canwrite/

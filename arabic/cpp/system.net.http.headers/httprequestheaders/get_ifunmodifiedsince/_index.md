@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince طريقة"
 linktitle: "get_IfUnmodifiedSince"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince method. يحصل على قيمة رأس ''If-Unmodified-Since'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince طريقة. يحصل على قيمة رأس ''If-Unmodified-Since'' في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifunmodifiedsince/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifunmodifiedsince/
 ## HttpRequestHeaders::get_IfUnmodifiedSince method
 
 
-يحصل على قيمة رأس 'If-Unmodified-Since'.
+يحصل على قيمة من رأس 'If-Unmodified-Since'.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate طريقة"
 linktitle: "set_ModificationDate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate طريقة. يضبط تاريخ تعديل الملف في C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ModificationDate طريقة. يحدد تاريخ تعديل الملف في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/set_modificationdate/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Modification
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
+| القيمة | Nullable\<DateTimeOffset\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

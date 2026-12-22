@@ -1,5 +1,5 @@
 ---
-title: "System::TimeZoneInfo::ConvertTime طريقة"
+title: "طريقة System::TimeZoneInfo::ConvertTime"
 linktitle: "ConvertTime"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZoneInfo::ConvertTime. تحويل الوقت إلى الوقت في منطقة زمنية محددة في C++."
@@ -20,11 +20,11 @@ static DateTimeOffset System::TimeZoneInfo::ConvertTime(const DateTimeOffset &da
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time_offset | const DateTimeOffset\& | التاريخ والوقت للتحويل. |
-| destination_time_zone | const TimeZoneInfoPtr\& | منطقة الوجهة الزمنية. |
+| destination_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 
@@ -46,11 +46,11 @@ static DateTime System::TimeZoneInfo::ConvertTime(DateTime date_time, const Time
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| destination_time_zone | const TimeZoneInfoPtr\& | منطقة الوجهة الزمنية. |
+| destination_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 
@@ -72,12 +72,12 @@ static DateTime System::TimeZoneInfo::ConvertTime(DateTime date_time, const Time
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | date_time | DateTime | التاريخ والوقت للتحويل. |
-| source_time_zone | const TimeZoneInfoPtr\& | منطقة المصدر الزمنية. |
-| destination_time_zone | const TimeZoneInfoPtr\& | منطقة الوجهة الزمنية. |
+| source_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية المصدر. |
+| destination_time_zone | const TimeZoneInfoPtr\& | منطقة زمنية الوجهة. |
 
 ### ReturnValue
 
-التاريخ والوقت المحوَّل.
+التاريخ والوقت المحولين.
 
 ## انظر أيضًا
 

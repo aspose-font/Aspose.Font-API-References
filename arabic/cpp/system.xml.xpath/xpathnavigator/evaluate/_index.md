@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Evaluate طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::Evaluate"
 linktitle: "Evaluate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::Evaluate طريقة. يقيم XPathExpression ويعيد النتيجة ذات النوع في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::Evaluate. تقوم بتقييم XPathExpression وتُرجع النتيجة ذات النوع في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.xml.xpath/xpathnavigator/evaluate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/evaluate/
 ## XPathNavigator::Evaluate(SharedPtr\<XPathExpression\>) method
 
 
-يقيم [XPathExpression](../../xpathexpression/) ويعيد النتيجة ذات النوع.
+تُقيم [XPathExpression](../../xpathexpression/) وتُرجع النتيجة ذات النوع.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr<XPathExpression> expr)
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | [XPathExpression](../../xpathexpression/) يمكن تقييمه. |
+| expr | SharedPtr\<XPathExpression\> | تعبير [XPathExpression](../../xpathexpression/) يمكن تقييمه. |
 
 ### ReturnValue
 
-نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). هذا يتطابق مع كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
+نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). يتم تحويلها إلى كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 ## XPathNavigator::Evaluate(SharedPtr\<XPathExpression\>, SharedPtr\<XPathNodeIterator\>) method
 
 
-يستخدم السياق المقدم لتقييم [XPathExpression](../../xpathexpression/)، ويعيد النتيجة ذات النوع.
+يستخدم السياق المقدم لتقييم [XPathExpression](../../xpathexpression/)، ويُرجع النتيجة ذات النوع.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr<XPathExpression> expr, SharedPtr<XPathNodeIterator> context)
@@ -45,17 +44,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | [XPathExpression](../../xpathexpression/) يمكن تقييمه. |
-| context | SharedPtr\<XPathNodeIterator\> | [XPathNodeIterator](../../xpathnodeiterator/) يشير إلى مجموعة العقد المختارة التي سيُجرى عليها التقييم. |
+| expr | SharedPtr\<XPathExpression\> | تعبير [XPathExpression](../../xpathexpression/) يمكن تقييمه. |
+| context | SharedPtr\<XPathNodeIterator\> | ‏[XPathNodeIterator](../../xpathnodeiterator/) يشير إلى مجموعة العقد المحددة التي سيُجرى عليها التقييم. |
 
 ### ReturnValue
 
-نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). هذا يتطابق مع كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
+نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). يتم تحويلها إلى كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
 * Class [XPathNavigator](../)
@@ -64,7 +62,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 ## XPathNavigator::Evaluate(String) method
 
 
-يقيم التعبير [XPath](../../) المحدد ويعيد النتيجة ذات النوع.
+يقيم التعبير [XPath](../../) المحدد ويُرجع النتيجة ذات النوع.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xpath)
@@ -77,12 +75,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 ### ReturnValue
 
-نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). هذا يتطابق مع كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
+نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). يتم تحويلها إلى كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -90,7 +87,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 ## XPathNavigator::Evaluate(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-يقيم التعبير [XPath](../../) المحدد ويعيد النتيجة ذات النوع، باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات النطاق في تعبير [XPath](../../).
+يقيم التعبير [XPath](../../) المحدد ويُرجع النتيجة ذات النوع، باستخدام كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات النطاق في تعبير [XPath](../../).
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -104,12 +101,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 ### ReturnValue
 
-نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). هذا يتطابق مع كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
+نتيجة التعبير ([Boolean](../../../system/boolean/)، رقم، سلسلة، أو مجموعة عقد). يتم تحويلها إلى كائنات [Boolean](../../../system/boolean/)، [Double](../../../system/double/)، [String](../../../system/string/)، أو [XPathNodeIterator](../../xpathnodeiterator/) على التوالي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

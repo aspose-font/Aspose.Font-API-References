@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards طريقة"
 linktitle: "get_MaxForwards"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards طريقة. يحصل على قيمة عنوان ''Max-Forwards'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards طريقة. يحصل على قيمة رأس ''Max-Forwards'' في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_maxforwards/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_maxforwards/
 ## HttpRequestHeaders::get_MaxForwards method
 
 
-يحصل على قيمة رأس 'Max-Forwards'.
+يحصل على قيمة من رأس 'Max-Forwards'.
 
 ```cpp
 Nullable<int32_t> System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards()
@@ -19,7 +19,7 @@ Nullable<int32_t> System::Net::Http::Headers::HttpRequestHeaders::get_MaxForward
 
 ### ReturnValue
 
-قيمة لعنوان 'Max-Forwards'.
+قيمة رأس ''Max-Forwards''.
 
 ## انظر أيضًا
 

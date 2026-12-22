@@ -19,12 +19,11 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetEntryAssembl
 
 ### ReturnValue
 
-مؤشر إلى إدخال aseembly.
+مؤشر إلى التجميع الرئيسي.
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

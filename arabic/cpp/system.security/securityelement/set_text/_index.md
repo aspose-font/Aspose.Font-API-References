@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::set_Text طريقة"
+title: "طريقة System::Security::SecurityElement::set_Text"
 linktitle: "set_Text"
 second_title: "Aspose.Font لـ C++"
-description: "System::Security::SecurityElement::set_Text طريقة. يضبط النص الداخلي للعلامة في C++."
+description: "طريقة System::Security::SecurityElement::set_Text. تُعيّن النص الداخلي للعلامة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.security/securityelement/set_text/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.security/securityelement/set_text/
 ## SecurityElement::set_Text method
 
 
-يضبط النص الداخلي للعلامة.
+يضبط النص الداخلي للوسم.
 
 ```cpp
 void System::Security::SecurityElement::set_Text(const String &value)
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Text(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | النص الداخلي للعلامة. |
+| القيمة | const String\& | نص داخل العلامة. |
 
 ## انظر أيضًا
 

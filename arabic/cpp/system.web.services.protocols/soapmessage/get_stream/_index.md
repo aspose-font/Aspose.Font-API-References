@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_Stream طريقة"
+title: "System::Web::Services::Protocols::SoapMessage::get_Stream method"
 linktitle: "get_Stream"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_Stream طريقة. يحصل على الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Stream method. يحصل على الدفق الذي يحتوي على بيانات رسالة SOAP في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.web.services.protocols/soapmessage/get_stream/

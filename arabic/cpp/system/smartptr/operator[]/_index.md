@@ -2,7 +2,7 @@
 title: "System::SmartPtr::operator[] طريقة"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "System::SmartPtr::operator[] طريقة. موصل لعناصر المصفوفة. يتم التجميع فقط إذا كان SmartPtr_ نوعًا متخصصًا من System::Array في C++."
+description: "طريقة System::SmartPtr::operator[] . مُستخرج لعناصر المصفوفة. يتم تجميعه فقط إذا كان SmartPtr_ متخصصًا من System::Array في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/smartptr/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/operator[]/
 ## SmartPtr::operator[] method
 
 
-موصل لعناصر المصفوفة. يتم التجميع فقط إذا كان [SmartPtr_](../smartptr_/) نوعًا متخصصًا من [System::Array](../../array/).
+مستخرج لعناصر المصفوفة. يتم تجميعه فقط إذا كان [SmartPtr_](../smartptr_/) متخصصًا من [System::Array](../../array/).
 
 ```cpp
 template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<const SmartPtr_ *>(), std::declval<IdxType>())) System::SmartPtr<T>::operator[](IdxType idx) const
@@ -23,7 +23,7 @@ template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | IdxType | فهرس في المصفوفة. |
+| idx | IdxType | [Index](../../index/) في المصفوفة. |
 
 ### ReturnValue
 

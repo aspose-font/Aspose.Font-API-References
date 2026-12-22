@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap::Namespace"
-linktitle: "مساحة الاسم"
+title: "System::Web::Services::Soap::Namespace حقل"
+linktitle: "نطاق الاسم"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap::Namespace. قيمة السمة ''xmlns:soap'' في C++."
+description: "System::Web::Services::Soap::Namespace حقل. قيمة السمة ''xmlns:soap'' في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.web.services/soap/namespace/

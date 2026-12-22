@@ -19,7 +19,7 @@ virtual SharedPtr<System::Object> System::Collections::IListImplRefType<T>::idx_
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر |
+| المؤشر | int | فهرس العنصر |
 | وهمي | int | معامل وهمي للمساعدة في حل الغموض |
 
 ## انظر أيضًا

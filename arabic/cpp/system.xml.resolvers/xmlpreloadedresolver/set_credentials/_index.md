@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials طريقة"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials. تُعيّن بيانات الاعتماد المستخدمة لمصادقة Net::WebRequest الأساسية في C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials طريقة. تُحدد الاعتمادات المستخدمة للمصادقة على الـ Net::WebRequest الأساسي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
 ## XmlPreloadedResolver::set_Credentials method
 
 
-تُعيّن بيانات الاعتماد المستخدمة لمصادقة [Net::WebRequest](../../../system.net/webrequest/) الأساسية.
+تُحدد الاعتمادات المستخدمة للمصادقة على الـ [Net::WebRequest](../../../system.net/webrequest/) الأساسي.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override
@@ -19,7 +19,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials(SharedPtr<Net
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | SharedPtr\<Net::ICredentials\> | القيمة التي سيتم تعيينها. |
+| القيمة | SharedPtr\<Net::ICredentials\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

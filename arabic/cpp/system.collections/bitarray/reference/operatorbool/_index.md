@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator bool طريقة"
+title: "طريقة System::Collections::BitArray::Reference::operator bool."
 linktitle: "operator bool"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::BitArray::Reference::operator bool طريقة. يحول القيمة المرجعية إلى bool في C++."
+description: "طريقة System::Collections::BitArray::Reference::operator bool. يحول القيمة المرجعية إلى bool في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections/bitarray/reference/operatorbool/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/reference/operatorbool/
 ## Reference::operator bool method
 
 
-يحول القيمة المرجعية إلى bool.
+تحول القيمة المرجعية إلى bool.
 
 ```cpp
 System::Collections::BitArray::Reference::operator bool() const
@@ -19,7 +19,7 @@ System::Collections::BitArray::Reference::operator bool() const
 
 ### ReturnValue
 
-صحيح إذا كان البت غير صفر، خطأ بخلاف ذلك.
+true إذا كان البت غير صفر، false غير ذلك.
 
 ## انظر أيضًا
 

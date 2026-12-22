@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::IsBoxedEnum طريقة"
+title: "طريقة System::BoxedValueBase::IsBoxedEnum"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font لـ C++"
-description: "System::BoxedValueBase::IsBoxedEnum طريقة. تحدد ما إذا كان الكائن الحالي يمثل قيمة مُعبأة من نوع تعداد في C++."
+description: "طريقة System::BoxedValueBase::IsBoxedEnum. تحدد ما إذا كان الكائن الحالي يمثل قيمة معبأة من نوع تعداد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/boxedvaluebase/isboxedenum/
@@ -19,7 +19,7 @@ virtual bool System::BoxedValueBase::IsBoxedEnum()=0
 
 ### ReturnValue
 
-صحيح إذا كان الكائن الحالي يمثل قيمة مُعبأة من نوع تعداد، وإلا - خطأ
+صحيح إذا كان الكائن الحالي يمثل قيمة معبأة من نوع تعداد، وإلا - خطأ
 
 ## انظر أيضًا
 

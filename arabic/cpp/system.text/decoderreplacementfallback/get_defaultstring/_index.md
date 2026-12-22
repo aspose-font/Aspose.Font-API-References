@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::get_DefaultString method"
+title: "طريقة System::Text::DecoderReplacementFallback::get_DefaultString"
 linktitle: "get_DefaultString"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderReplacementFallback::get_DefaultString method. يحصل على سلسلة الاستبدال في C++."
+description: "طريقة System::Text::DecoderReplacementFallback::get_DefaultString. يحصل على سلسلة الاستبدال في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/decoderreplacementfallback/get_defaultstring/

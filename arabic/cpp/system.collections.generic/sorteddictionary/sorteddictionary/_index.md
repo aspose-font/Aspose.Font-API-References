@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::SortedDictionary مُنشئ"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedDictionary::SortedDictionary مُنشئ. يُنشئ قاموسًا فارغًا في C++."
+description: "System::Collections::Generic::SortedDictionary::SortedDictionary مُنشئ. ينشئ قاموسًا فارغًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/sorteddictionary/sorteddictionary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sorteddictionary/sorteddictionary/
 ## SortedDictionary::SortedDictionary() constructor
 
 
-ينشئ قاموسًا فارغًا.
+يبني قاموساً فارغاً.
 
 ```cpp
 System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary()
@@ -24,7 +24,7 @@ System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary()
 ## SortedDictionary::SortedDictionary(const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) constructor
 
 
-ينشئ قاموسًا فارغًا.
+يبني قاموساً فارغاً.
 
 ```cpp
 System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary(const SharedPtr<IComparer<typename BasePointerType<TKey>::type>> &comparer)

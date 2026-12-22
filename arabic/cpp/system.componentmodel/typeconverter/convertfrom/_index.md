@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::TypeConverter::ConvertFrom"
+title: "System::ComponentModel::TypeConverter::ConvertFrom طريقة"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::TypeConverter::ConvertFrom. يحول الكائنات في C++."
+description: "System::ComponentModel::TypeConverter::ConvertFrom طريقة. يحول الكائنات في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.componentmodel/typeconverter/convertfrom/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/typeconverter/convertfrom/
 ## TypeConverter::ConvertFrom(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-يحول الكائنات.
+يقوم بتحويل الكائنات.
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value)
@@ -20,12 +20,12 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
-| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة عند تحويل الكائنات. |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للتحويل. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 ## TypeConverter::ConvertFrom(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::String\&) method
 
 
-يحول السلسلة إلى كائن.
+يقوم بتحويل السلسلة إلى كائن.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::String &value)
@@ -49,12 +49,12 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
-| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة عند تحويل الكائنات. |
-| قيمة | const System::String\& | القيمة للتحويل. |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
+| القيمة | const System::String\& | قيمة للتحويل. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -69,7 +69,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 ## TypeConverter::ConvertFrom(const System::SharedPtr\<System::Object\>\&) method
 
 
-يحول الكائنات.
+يقوم بتحويل الكائنات.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<System::Object> &value)
@@ -82,7 +82,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

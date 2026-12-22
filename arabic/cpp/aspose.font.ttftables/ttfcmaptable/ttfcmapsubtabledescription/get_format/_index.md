@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format طريقة"
 linktitle: "get_Format"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format. يحصل على تنسيق الجدول الفرعي في C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format طريقة. يحصل على تنسيق الجدول الفرعي في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_format/

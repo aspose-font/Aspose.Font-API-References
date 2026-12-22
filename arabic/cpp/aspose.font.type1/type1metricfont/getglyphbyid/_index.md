@@ -1,29 +1,29 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById طريقة"
+title: "طريقة Aspose::Font::Type1::Type1MetricFont::GetGlyphById"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById طريقة. يرجع الحرف حسب معرف الحرف. غير مدعوم لنوع Type1MetricFont في C++."
+description: "طريقة Aspose::Font::Type1::Type1MetricFont::GetGlyphById. يُرجِع الحرف بناءً على معرف الحرف. غير مدعوم لنوع Type1MetricFont في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.type1/type1metricfont/getglyphbyid/
 ---
-## Type1MetricFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1MetricFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-يرجع الحرف حسب معرف الحرف. غير مدعوم لنوع [Type1MetricFont](../).
+يُرجِع الحرف بناءً على معرف الحرف. غير مدعوم لنوع [Type1MetricFont](../).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 
@@ -33,23 +33,23 @@ System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphB
 * Class [Type1MetricFont](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1MetricFont::GetGlyphById(System::String) method
+## Type1MetricFont::GetGlyphById(const System::String\&) method
 
 
-يرجع الحرف حسب معرف الحرف. غير مدعوم لنوع [Type1MetricFont](../).
+يُرجِع الحرف بناءً على معرف الحرف. غير مدعوم لنوع [Type1MetricFont](../).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::String id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::String &id) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعرّف | System::String | معرف الحرف. |
+| id | const System::String\& | معرف الرمز. |
 
 ### ReturnValue
 
-الحرف.
+الرمز.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Directory::SetLastWriteTime"
+title: "System::IO::Directory::SetLastWriteTime طريقة"
 linktitle: "SetLastWriteTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::SetLastWriteTime. تقوم بتعيين وقت الكتابة الأخير للكيان المحدد كوقت محلي في C++."
+description: "System::IO::Directory::SetLastWriteTime طريقة. يضبط وقت الكتابة الأخير للكيان المحدد كوقت محلي في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.io/directory/setlastwritetime/

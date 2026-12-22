@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Windows::Forms::Control::ControlCollection::Contains"
+title: "System::Windows::Forms::Control::ControlCollection::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Windows::Forms::Control::ControlCollection::Contains. يتحقق مما إذا كان عنصر التحكم المحدد موجودًا في المجموعة في C++."
+description: "System::Windows::Forms::Control::ControlCollection::Contains طريقة. يتحقق مما إذا كان عنصر التحكم المحدد موجودًا في المجموعة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.windows.forms/control/controlcollection/contains/

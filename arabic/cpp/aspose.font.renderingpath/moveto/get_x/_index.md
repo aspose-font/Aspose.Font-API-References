@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::MoveTo::get_X"
+title: "Aspose::Font::RenderingPath::MoveTo::get_X طريقة"
 linktitle: "get_X"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::MoveTo::get_X. يحصل على الإحداثي x في C++."
+description: "Aspose::Font::RenderingPath::MoveTo::get_X طريقة. يحصل على الإحداثي x في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.renderingpath/moveto/get_x/

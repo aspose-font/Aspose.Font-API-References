@@ -2,7 +2,7 @@
 title: "طريقة System::Windows::Forms::IButtonControl::NotifyDefault"
 linktitle: "NotifyDefault"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Windows::Forms::IButtonControl::NotifyDefault. يجعل العنصر التحكم افتراضيًا أو غير افتراضي في C++."
+description: "طريقة System::Windows::Forms::IButtonControl::NotifyDefault. يجعل عنصر التحكم افتراضيًا أو غير افتراضي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.windows.forms/ibuttoncontrol/notifydefault/

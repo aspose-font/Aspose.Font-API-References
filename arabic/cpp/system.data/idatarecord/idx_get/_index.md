@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::idx_get طريقة"
+title: "طريقة System::Data::IDataRecord::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::IDataRecord::idx_get طريقة. يحصل على القيمة عند الفهرس المحدد في C++."
+description: "طريقة System::Data::IDataRecord::idx_get. يحصل على القيمة عند الفهرس المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data/idatarecord/idx_get/
@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | const int32_t | الفهرس للحصول على قيمة الحقل عند. |
+| index | const int32_t | [الفهرس](../../../system/index/) للحصول على قيمة الحقل عند. |
 
 ### ReturnValue
 
-قيمة الحقل المعبأة.
+قيمة الحقل المغلف.
 
 ## انظر أيضًا
 

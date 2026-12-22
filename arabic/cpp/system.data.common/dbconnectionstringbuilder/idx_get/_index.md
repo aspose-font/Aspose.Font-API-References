@@ -19,11 +19,11 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كلمة مفتاح | String | اسم الخاصية. |
+| الكلمة المفتاحية | سلسلة | اسم الخاصية. |
 
 ### ReturnValue
 
-القيمة المعبأة للخاصية المسماة.
+القيمة المغلفة للخاصية المسماة.
 ## ملاحظات
 
 

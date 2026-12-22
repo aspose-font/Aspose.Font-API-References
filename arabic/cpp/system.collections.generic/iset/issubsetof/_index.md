@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::ISet<T>::IsSubsetOf(IEnumerablePtr ot
 
 ### ReturnValue
 
-صحيح إذا كانت جميع العناصر في المجموعة الحالية موجودة في **other**، وإلا خطأ.
+صحيح إذا كانت جميع العناصر في المجموعة الحالية موجودة في **other**، وإلا يكون خاطئًا.
 
 ## انظر أيضًا
 

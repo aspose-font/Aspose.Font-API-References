@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::WeakReference<>::set_Target"
+title: "System::WeakReference<>::set_Target طريقة"
 linktitle: "set_Target"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::WeakReference<>::set_Target. تعيين الكائن (الهدف) المشار إليه بواسطة كائن WeakReference الحالي في C++."
+description: "System::WeakReference<>::set_Target طريقة. يضبط الكائن (الهدف) المشار إليه بواسطة كائن WeakReference الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/weakreference__/set_target/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/weakreference__/set_target/
 ## WeakReference<>::set_Target method
 
 
-تعيين الكائن (الهدف) المشار إليه بواسطة كائن [WeakReference](../../weakreference/) الحالي.
+يضبط الكائن (الهدف) المشار إليه بواسطة كائن [WeakReference](../../weakreference/) الحالي.
 
 ```cpp
 void System::WeakReference<>::set_Target(const SmartPtr<Object> &data)
@@ -19,7 +19,7 @@ void System::WeakReference<>::set_Target(const SmartPtr<Object> &data)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | const SmartPtr\<Object\>\& | [Object](../../object/) للتعيين. |
+| data | const SmartPtr\<Object\>\& | [Object](../../object/) لتعيينه. |
 
 ## انظر أيضًا
 

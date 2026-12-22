@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::STDIOStreamWrapperBase::get_CanRead"
+title: "System::IO::STDIOStreamWrapperBase::get_CanRead طريقة"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::STDIOStreamWrapperBase::get_CanRead. تحدد ما إذا كان الدفق يدعم القراءة في C++."
+description: "System::IO::STDIOStreamWrapperBase::get_CanRead طريقة. يحدد ما إذا كان التدفق يدعم القراءة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/stdiostreamwrapperbase/get_canread/

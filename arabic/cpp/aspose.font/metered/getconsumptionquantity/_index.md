@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::Metered::GetConsumptionQuantity"
+title: "Aspose::Font::Metered::GetConsumptionQuantity طريقة"
 linktitle: "GetConsumptionQuantity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::Metered::GetConsumptionQuantity. تحصل على حجم ملف الاستهلاك في C++."
+description: "Aspose::Font::Metered::GetConsumptionQuantity طريقة. يحصل على حجم ملف الاستهلاك في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/metered/getconsumptionquantity/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue مُنشئ"
+title: "منشئ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue. يُنشئ مثلاً جديداً في C++."
+description: "منشئ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -19,8 +19,8 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| protocolVersion | String | إصدار البروتوكول. |
-| receivedBy | String | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من قبله. |
+| protocolVersion | سلسلة | إصدار البروتوكول. |
+| receivedBy | سلسلة | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من خلاله. |
 
 ## انظر أيضًا
 
@@ -40,9 +40,9 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| protocolVersion | String | إصدار البروتوكول. |
-| receivedBy | String | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من قبله. |
-| protocolName | String | اسم البروتوكول. |
+| protocolVersion | سلسلة | إصدار البروتوكول. |
+| receivedBy | سلسلة | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من خلاله. |
+| protocolName | سلسلة | اسم البروتوكول. |
 
 ## انظر أيضًا
 
@@ -62,10 +62,10 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| protocolVersion | String | إصدار البروتوكول. |
-| receivedBy | String | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من قبله. |
-| protocolName | String | اسم البروتوكول. |
-| تعليق | String | التعليق. |
+| protocolVersion | سلسلة | إصدار البروتوكول. |
+| receivedBy | سلسلة | المضيف والمنفذ الذي تم استلام الطلب أو الاستجابة من خلاله. |
+| protocolName | سلسلة | اسم البروتوكول. |
+| comment | سلسلة | التعليق. |
 
 ## انظر أيضًا
 

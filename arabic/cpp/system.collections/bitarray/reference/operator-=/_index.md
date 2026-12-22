@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator-= طريقة"
+title: "طريقة System::Collections::BitArray::Reference::operator-="
 linktitle: "operator-="
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::BitArray::Reference::operator-= طريقة. عامل الإسناد للطرح في C++."
+description: "طريقة System::Collections::BitArray::Reference::operator-=. عامل إسناد الطرح -= في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections/bitarray/reference/operator-=/
@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator-=(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | المعامل RHS. |
+| القيمة | bool | المعامل RHS. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Reference & System::Collections::BitArray::Reference::operator-=(bool value)
 
 ## انظر أيضًا
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

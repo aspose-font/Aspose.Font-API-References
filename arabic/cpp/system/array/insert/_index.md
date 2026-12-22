@@ -2,7 +2,7 @@
 title: "System::Array::Insert method"
 linktitle: "إدراج"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::Insert. غير مدعومة لأن المصفوفة التي يمثلها الكائن الحالي للقراءة فقط في C++."
+description: "System::Array::Insert method. غير مدعوم لأن المصفوفة التي يمثلها الكائن الحالي للقراءة فقط في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system/array/insert/

@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/get_supportsdaylightsavingtime/
 ## TimeZoneInfo::get_SupportsDaylightSavingTime method
 
 
-يحصل على علامة تشير إلى ما إذا كانت المنطقة الزمنية لديها قواعد التوقيت الصيفي.
+يحصل على علامة تشير ما إذا كانت المنطقة الزمنية لديها قواعد التوقيت الصيفي.
 
 ```cpp
 bool System::TimeZoneInfo::get_SupportsDaylightSavingTime() const

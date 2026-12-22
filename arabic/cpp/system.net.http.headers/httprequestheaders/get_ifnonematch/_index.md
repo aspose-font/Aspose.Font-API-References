@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch method"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch"
 linktitle: "get_IfNoneMatch"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch method. تُرجع قيمة رأس ''If-None-Match'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch. تُرجع قيمة رأس ''If-None-Match'' في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifnonematch/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifnonematch/
 ## HttpRequestHeaders::get_IfNoneMatch method
 
 
-يعيد قيمة رأس 'If-None-Match'.
+يرجع قيمة من رأس 'If-None-Match'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<EntityTagHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<EntityTagHeaderVal
 
 ### ReturnValue
 
-قيمة رأس 'If-None-Match'.
+قيمة رأس ''If-None-Match''.
 
 ## انظر أيضًا
 

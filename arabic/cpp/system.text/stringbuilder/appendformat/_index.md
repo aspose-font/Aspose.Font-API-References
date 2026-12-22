@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::AppendFormat طريقة"
+title: "طريقة System::Text::StringBuilder::AppendFormat"
 linktitle: "AppendFormat"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::StringBuilder::AppendFormat طريقة. يضيف السلسلة المُنسقة إلى المُنشئ في C++."
+description: "طريقة System::Text::StringBuilder::AppendFormat. تُضيف السلسلة المُنسقة إلى المُنشئ في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/stringbuilder/appendformat/
@@ -23,17 +23,16 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fp | const SharedPtr\<IFormatProvider\>\& | مُزوّد التنسيق؛ مُهمل. |
+| fp | const SharedPtr\<IFormatProvider\>\& | مُزود التنسيق؛ مُهمل. |
 | صيغة | const String\& | سلسلة التنسيق. |
 | args | const TArgs\&... | الوسائط لإدراجها في مواضع سلسلة التنسيق. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFormatProvider](../../../system/iformatprovider/)
 * Class [String](../../../system/string/)
@@ -61,11 +60,10 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

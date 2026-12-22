@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Width طريقة"
+title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Width method"
 linktitle: "set_Width"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Width طريقة. يحدد عرض السهم الممثّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::AdjustableArrowCap::set_Width. تحدد عرض السهم الممثل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/set_width/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::AdjustableArrowCap::set_Width(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد تعيينها |
+| القيمة | float | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

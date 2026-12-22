@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_LastWriteTimeUtc method"
+title: "طريقة System::IO::FileSystemInfo::get_LastWriteTimeUtc"
 linktitle: "get_LastWriteTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::get_LastWriteTimeUtc method. يُرجِع وقت الكتابة الأخير للكيان الممثل بواسطة الكائن الحالي كوقت UTC في C++."
+description: "طريقة System::IO::FileSystemInfo::get_LastWriteTimeUtc. تُرجِع وقت الكتابة الأخير للكيان الممثَّل بواسطة الكائن الحالي كوقت UTC في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.io/filesysteminfo/get_lastwritetimeutc/

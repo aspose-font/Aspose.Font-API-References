@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_SharedMaxAge طريقة"
 linktitle: "set_SharedMaxAge"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_SharedMaxAge طريقة. يضبط قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه ''max-age'' في رأس ''Cache-Control'' أو رأس ''Expires'' لذاكرة تخزين مؤقت مشتركة في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_SharedMaxAge طريقة. يضبط قيمة العمر الأقصى المشترك بالثواني التي تتجاوز توجيه ''max-age'' في رأس ''Cache-Control'' أو رأس ''Expires'' لذاكرة مؤقتة مشتركة في C++."
 type: docs
 weight: 3200
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_sharedmaxage/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_sharedmaxage/
 ## CacheControlHeaderValue::set_SharedMaxAge method
 
 
-يضبط قيمة العمر الأقصى المشتركة بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control'. أو رأس 'Expires' لذاكرة مؤقتة مشتركة.
+يضبط قيمة العمر الأقصى المشتركة بالثواني التي تتجاوز توجيه 'max-age' في رأس 'Cache-Control' أو رأس 'Expires' لذاكرة مؤقتة مشتركة.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_SharedMaxAge(Nullable<TimeSpan> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_SharedMaxAge(Nulla
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<TimeSpan\> | العمر الأقصى المشترك الذي يجب تعيينه. |
+| القيمة | Nullable\<TimeSpan\> | العمر الأقصى المشترك الذي يجب ضبطه. |
 
 ## انظر أيضًا
 

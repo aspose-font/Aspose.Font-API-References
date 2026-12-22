@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddYears طريقة"
+title: "طريقة System::DateTimeOffset::AddYears"
 linktitle: "AddYears"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::AddYears طريقة. يضيف عددًا محددًا من السنوات إلى كائن DateTimeOffset في C++."
+description: "طريقة System::DateTimeOffset::AddYears. تُضيف عددًا محددًا من السنوات إلى كائن DateTimeOffset في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/datetimeoffset/addyears/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/addyears/
 ## DateTimeOffset::AddYears method
 
 
-يضيف عددًا محددًا من السنوات إلى كائن [DateTimeOffset](../).
+تُضيف عددًا محددًا من السنوات إلى كائن [DateTimeOffset](../).
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::AddYears(int years) const
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::AddYears(int years) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

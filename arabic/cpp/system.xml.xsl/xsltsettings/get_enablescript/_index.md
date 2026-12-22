@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::Xsl::XsltSettings::get_EnableScript"
+title: "System::Xml::Xsl::XsltSettings::get_EnableScript method"
 linktitle: "get_EnableScript"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XsltSettings::get_EnableScript. تُرجع قيمة تشير إلى ما إذا كان يجب تمكين الدعم لكتل السكريبت المدمجة في C++."
+description: "System::Xml::Xsl::XsltSettings::get_EnableScript method. يُرجِع قيمة تشير إلى ما إذا كان تم تمكين دعم الكتل البرمجية المدمجة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xsl/xsltsettings/get_enablescript/

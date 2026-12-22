@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::ToBinary"
+title: "System::DateTime::ToBinary طريقة"
 linktitle: "ToBinary"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTime::ToBinary. تسلسل الكائن الحالي في C++."
+description: "System::DateTime::ToBinary طريقة. تقوم بتسلسل الكائن الحالي في C++."
 type: docs
 weight: 4300
 url: /ar/cpp/system/datetime/tobinary/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/tobinary/
 ## DateTime::ToBinary method
 
 
-يسلسل الكائن الحالي.
+يقوم بتسلسل الكائن الحالي.
 
 ```cpp
 int64_t System::DateTime::ToBinary() const
@@ -19,7 +19,7 @@ int64_t System::DateTime::ToBinary() const
 
 ### ReturnValue
 
-قيمة عدد صحيح غير موقع 64‑بت تمثل الكائن الحالي.
+قيمة عدد صحيح غير موقع 64-بت تمثل الكائن الحالي.
 
 ## انظر أيضًا
 

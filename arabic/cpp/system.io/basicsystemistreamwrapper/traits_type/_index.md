@@ -1,8 +1,8 @@
 ---
-title: "typedef System::IO::BasicSystemIStreamWrapper::traits_type"
+title: "تعريف النوع System::IO::BasicSystemIStreamWrapper::traits_type"
 linktitle: "traits_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام typedef System::IO::BasicSystemIStreamWrapper::traits_type لفئة System::IO::BasicSystemIStreamWrapper في C++."
+description: "كيفية استخدام تعريف النوع System::IO::BasicSystemIStreamWrapper::traits_type في فئة System::IO::BasicSystemIStreamWrapper بلغة C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/basicsystemistreamwrapper/traits_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicsystemistreamwrapper/traits_type/
 
 
 ```cpp
-using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::traits_type =  Traits
+using System::IO::BasicSystemIStreamWrapper< Elem, Traits >::traits_type = Traits
 ```
 
 ## انظر أيضًا

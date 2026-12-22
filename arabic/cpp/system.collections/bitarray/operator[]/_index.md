@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::operator[] method"
+title: "طريقة System::Collections::BitArray::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::operator[] method. دالة وصول في C++."
+description: "طريقة System::Collections::BitArray::operator[]. دالة وصول في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.collections/bitarray/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/operator[]/
 ## BitArray::operator[] method
 
 
-دالة وصول.
+دالة الوصول.
 
 ```cpp
 Reference System::Collections::BitArray::operator[](int index)
@@ -19,7 +19,7 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس البت للوصول إليه. |
+| index | int | [الفهرس](../../../system/index/) للبت للوصول إليه. |
 
 ### ReturnValue
 

@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidText(const String &text)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| text | const String\& | [النص](../../../system.text/) للاختبار. |
+| text | const String\& | [Text](../../../system.text/) للاختبار. |
 
 ### ReturnValue
 
-صحيح إذا كان النص صالحًا، خطأ إذا لم يكن كذلك.
+صحيح إذا كان النص صالحًا، خطأً خلاف ذلك.
 
 ## انظر أيضًا
 

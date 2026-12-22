@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::Enumerator فئة"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::Dictionary::Enumerator class"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Dictionary::Enumerator فئة. عداد يسمح بالتنقل عبر القاموس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم أبدًا بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو أخطاء التأكيد. احرص دائمًا على تغليف هذه الفئة في مؤشر System::SmartPtr واستخدام هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
+description: "System::Collections::Generic::Dictionary::Enumerator class. المُعدِّد الذي يسمح بالتنقل عبر القاموس. يجب تخصيص كائنات هذه الفئة فقط باستخدام الدالة System::MakeObject(). لا تقم بإنشاء نسخة من هذا النوع على المكدس أو باستخدام المشغل new، حيث سيؤدي ذلك إلى أخطاء وقت التشغيل أو فشل في التأكيد. دائمًا قم بلف هذه الفئة في مؤشر System::SmartPtr واستخدم هذا المؤشر لتمريره إلى الدوال كمعامل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/dictionary/enumerator/
@@ -21,7 +21,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 | طريقة | الوصف |
 | --- | --- |
 | [CloneIterator](./cloneiterator/)() const override | معلومات RTTI. |
-| [Enumerator](./enumerator/)(Ptr) | ينشئ مُعدِّد. |
+| [Enumerator](./enumerator/)(Ptr) | ينشئ المُعدِّد. |
 ## انظر أيضًا
 
 * Class [SimpleEnumerator](../../simpleenumerator/)

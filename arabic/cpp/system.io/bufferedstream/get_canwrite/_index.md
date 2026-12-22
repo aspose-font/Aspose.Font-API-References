@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BufferedStream::get_CanWrite طريقة"
+title: "طريقة System::IO::BufferedStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BufferedStream::get_CanWrite طريقة. يحدّد ما إذا كان يمكن كتابة التدفق في C++."
+description: "طريقة System::IO::BufferedStream::get_CanWrite. تحدد ما إذا كان الدفق قابلًا للكتابة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/bufferedstream/get_canwrite/

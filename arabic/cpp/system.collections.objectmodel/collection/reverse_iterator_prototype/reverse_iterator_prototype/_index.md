@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype منشئ"
+title: "منشئ System::Collections::ObjectModel::Collection::reverse_iterator_prototype::reverse_iterator_prototype"
 linktitle: "reverse_iterator_prototype"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ reverse_iterator_prototype لفئة System::Collections::ObjectModel::Collection::reverse_iterator_prototype في C++."
+description: "كيفية استخدام منشئ reverse_iterator_prototype للفئة System::Collections::ObjectModel::Collection::reverse_iterator_prototype في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.objectmodel/collection/reverse_iterator_prototype/reverse_iterator_prototype/

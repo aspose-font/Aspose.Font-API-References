@@ -2,7 +2,7 @@
 title: "طريقة System::EnumValues::GetValues"
 linktitle: "GetValues"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValues::GetValues. تُرجِع مصفوفة تحتوي على جميع قيم التعداد E في C++."
+description: "طريقة System::EnumValues::GetValues. تُرجع مصفوفة تحتوي على جميع قيم التعداد E في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/enumvalues/getvalues/

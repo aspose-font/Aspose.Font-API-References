@@ -2,7 +2,7 @@
 title: "طريقة System::SmartPtr::get_Mode"
 linktitle: "get_Mode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::get_Mode. تحصل على وضع المؤشر في C++."
+description: "طريقة System::SmartPtr::get_Mode. يحصل على وضع المؤشر في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/smartptr/get_mode/

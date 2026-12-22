@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::SecurityElement::Equal"
+title: "System::Security::SecurityElement::Equal طريقة"
 linktitle: "Equal"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::SecurityElement::Equal. يتحقق من مساواة المعاملات في C++."
+description: "System::Security::SecurityElement::Equal طريقة. يتحقق من مساواة المعلمات في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.security/securityelement/equal/
@@ -23,11 +23,10 @@ bool System::Security::SecurityElement::Equal(SecurityElement other)
 
 ### ReturnValue
 
-صحيح إذا كانت العلامات متطابقة، خطأ إذا لم تكن كذلك.
+صحيح إذا كانت العلامات مطابقة، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

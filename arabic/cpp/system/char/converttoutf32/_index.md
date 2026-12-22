@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ConvertToUtf32 method"
+title: "طريقة System::Char::ConvertToUtf32"
 linktitle: "ConvertToUtf32"
 second_title: "Aspose.Font لـ C++"
-description: "System::Char::ConvertToUtf32 method. يحول زوج UTF-16 البديل المحدد إلى وحدة رمز UTF-32 في C++."
+description: "طريقة System::Char::ConvertToUtf32. يحول زوج UTF-16 البديل المحدد إلى وحدة شفرة UTF-32 في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/char/converttoutf32/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/converttoutf32/
 ## Char::ConvertToUtf32(char_t, char_t) method
 
 
-يحوّل الزوج البديل UTF-16 المحدد إلى وحدة شفرة UTF-32.
+يحوّل الزوج البديل UTF-16 المحدد إلى وحدة رمز UTF-32.
 
 ```cpp
 static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogate)
@@ -24,7 +24,7 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 
 ### ReturnValue
 
-وحدة رمز UTF-32 ناتجة عن التحويل
+وحدة شفرة UTF-32 ناتجة عن التحويل
 
 ## انظر أيضًا
 
@@ -34,7 +34,7 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 ## Char::ConvertToUtf32(const String\&, int) method
 
 
-يحوّل قيمة حرف مشفر بـ UTF-16 أو زوج بديل في موقع محدد داخل سلسلة إلى وحدة شفرة UTF-32.
+يحوّل قيمة حرف مشفر بـ UTF-16 أو زوج بديل في موضع محدد داخل سلسلة إلى وحدة رمز UTF-32.
 
 ```cpp
 static int System::Char::ConvertToUtf32(const String &s, int index)
@@ -44,11 +44,11 @@ static int System::Char::ConvertToUtf32(const String &s, int index)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | سلسلة تحتوي على حرف أو زوج بديل |
-| الفهرس | int | موضع الفهرس للحرف أو الزوج البديل في الـ string المحدد |
+| المؤشر | int | موضع الفهرس للحرف أو الزوج البديل في السلسلة المحددة |
 
 ### ReturnValue
 
-وحدة رمز UTF-32 ناتجة عن التحويل
+وحدة شفرة UTF-32 ناتجة عن التحويل
 
 ## انظر أيضًا
 

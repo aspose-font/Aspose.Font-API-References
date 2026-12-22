@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في المجموعة في C++."
+description: "طريقة System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains. تتحقق مما إذا كان العنصر موجودًا في المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/string_/contains/

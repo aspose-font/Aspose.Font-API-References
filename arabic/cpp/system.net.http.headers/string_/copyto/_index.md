@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::CopyTo طريقة"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CopyTo في فئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
+description: "كيفية استخدام طريقة CopyTo لفئة System::Net::Http::Headers::HttpHeaderValueCollection< System::String > في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/string_/copyto/

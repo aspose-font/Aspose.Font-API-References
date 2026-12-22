@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::AsReadOnly طريقة"
+title: "طريقة System::Collections::Generic::List::AsReadOnly"
 linktitle: "AsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::AsReadOnly طريقة. يحصل على مرجع للقراءة فقط لهذه المجموعة في C++."
+description: "طريقة System::Collections::Generic::List::AsReadOnly. يحصل على مرجع للقراءة فقط لهذه المجموعة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/list/asreadonly/

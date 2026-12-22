@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::CopyTo طريقة"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::CopyTo طريقة. ينسخ محتويات المجموعة إلى عناصر المصفوفة الموجودة في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::CopyTo. ينسخ محتويات المجموعة إلى عناصر مصفوفة موجودة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.windows.forms/control/controlcollection/copyto/

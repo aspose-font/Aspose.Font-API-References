@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::ContainsValue"
+title: "System::Collections::Generic::BaseDictionary::ContainsValue طريقة"
 linktitle: "ContainsValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::ContainsValue. يتحقق مما إذا كانت القيمة موجودة في القاموس. يستخدم العامل == لمقارنة القيم في C++."
+description: "System::Collections::Generic::BaseDictionary::ContainsValue طريقة. يتحقق مما إذا كانت القيمة موجودة في القاموس. يستخدم العامل == لمقارنة القيم في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/basedictionary/containsvalue/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseDictionary<Map>::ContainsValue(const mapp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const mapped_t\& | القيمة المراد البحث عنها. |
+| القيمة | const mapped_t\& | القيمة المراد البحث عنها. |
 
 ### ReturnValue
 
-true إذا وُجدت القيمة، false خلاف ذلك.
+صحيح إذا وُجدت القيمة، خطأ إذا لم تُوجد.
 
 ## انظر أيضًا
 

@@ -1,10 +1,10 @@
 ---
-title: "System::String::Concat طريقة"
+title: "طريقة System::String::Concat"
 linktitle: "Concat"
 second_title: "Aspose.Font لـ C++"
-description: "System::String::Concat طريقة. يجمع السلاسل في C++."
+description: "طريقة System::String::Concat. تُدمج السلاسل في C++."
 type: docs
-weight: 6400
+weight: 6500
 url: /ar/cpp/system/string/concat/
 ---
 ## String::Concat(const ArrayPtr\<String\>\&) method
@@ -19,7 +19,7 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأجزاء | const ArrayPtr\<String\>\& | السلاسل للجمع. |
+| الأجزاء | const ArrayPtr\\<String\\>\\& | السلاسل المراد دمجها. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -44,8 +43,8 @@ static String System::String::Concat(const String &str0, const String &str1)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str0 | const String\& | السلسلة الأولى للجمع. |
-| str1 | const String\& | السلسلة الثانية للجمع. |
+| str0 | const String\& | السلسلة الأولى للدمج. |
+| str1 | const String\& | السلسلة الثانية للدمج. |
 
 ### ReturnValue
 
@@ -53,7 +52,6 @@ static String System::String::Concat(const String &str0, const String &str1)
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,9 +67,9 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str0 | const String\& | السلسلة الأولى للجمع. |
-| str1 | const String\& | السلسلة الثانية للجمع. |
-| str2 | const String\& | السلسلة الثالثة للجمع. |
+| str0 | const String\& | السلسلة الأولى للدمج. |
+| str1 | const String\& | السلسلة الثانية للدمج. |
+| str2 | const String\& | السلسلة الثالثة للدمج. |
 
 ### ReturnValue
 
@@ -79,7 +77,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,10 +92,10 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str0 | const String\& | السلسلة الأولى للجمع. |
-| str1 | const String\& | السلسلة الثانية للجمع. |
-| str2 | const String\& | السلسلة الثالثة للجمع. |
-| str3 | const String\& | السلسلة الرابعة للجمع. |
+| str0 | const String\& | السلسلة الأولى للدمج. |
+| str1 | const String\& | السلسلة الثانية للدمج. |
+| str2 | const String\& | السلسلة الثالثة للدمج. |
+| str3 | const String\& | السلسلة الرابعة للدمج. |
 
 ### ReturnValue
 
@@ -106,7 +103,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

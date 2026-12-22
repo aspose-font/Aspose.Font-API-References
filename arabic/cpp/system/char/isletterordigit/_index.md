@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Char::IsLetterOrDigit"
+title: "System::Char::IsLetterOrDigit طريقة"
 linktitle: "IsLetterOrDigit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsLetterOrDigit. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف يونيكود أو رقم عشري في C++."
+description: "System::Char::IsLetterOrDigit طريقة. يحدد ما إذا كان الحرف المحدد مصنفًا كحرف يونيكود أو رقم عشري في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/char/isletterordigit/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/isletterordigit/
 ## Char::IsLetterOrDigit(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد يُصنَّف كحرف يونيكود أو رقم عشري.
+يحدد ما إذا كان الحرف المحدد يُصنّف كحرف Unicode أو رقم عشري.
 
 ```cpp
 static bool System::Char::IsLetterOrDigit(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsLetterOrDigit(char_t c)
 ## Char::IsLetterOrDigit(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف في الفهرس المحدد في المخزن المؤقت للحروف المحدد يُصنَّف كحرف يونيكود أو رقم عشري.
+يحدد ما إذا كان الحرف في الفهرس المحدد داخل مخزن الأحرف المحدد يُصنّف كحرف Unicode أو رقم عشري.
 
 ```cpp
 static bool System::Char::IsLetterOrDigit(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsLetterOrDigit(const char_t *str, int idx)
 
 ### ReturnValue
 
-صحيح إذا كان الحرف عند الفهرس المحدد حرف يونيكود أو رقم عشري، وإلا - خطأ
+صحيح إذا كان الحرف في الفهرس المحدد حرف يونيكود أو رقم عشري، وإلا - خطأ
 
 ## انظر أيضًا
 

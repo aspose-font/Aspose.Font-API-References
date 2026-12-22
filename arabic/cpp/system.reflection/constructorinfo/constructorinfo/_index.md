@@ -2,7 +2,7 @@
 title: "منشئ System::Reflection::ConstructorInfo::ConstructorInfo"
 linktitle: "ConstructorInfo"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Reflection::ConstructorInfo::ConstructorInfo. يهيئ نسخة جديدة من فئة ConstructorInfo لمنشئ بدون معلمات في C++."
+description: "منشئ System::Reflection::ConstructorInfo::ConstructorInfo. يهيئ مثيلاً جديداً من الفئة ConstructorInfo للمنشئ بدون معلمات في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.reflection/constructorinfo/constructorinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/constructorinfo/constructorinfo/
 ## ConstructorInfo::ConstructorInfo constructor
 
 
-يُهيئ نسخة جديدة من فئة [ConstructorInfo](../) لمنشئ بدون معلمات.
+يهيئ مثيلاً جديداً من الفئة [ConstructorInfo](../) للمنشئ بدون معلمات.
 
 ```cpp
 System::Reflection::ConstructorInfo::ConstructorInfo(const String &full_name, std::function<System::Object::ptr()> default_constructor)
@@ -20,7 +20,7 @@ System::Reflection::ConstructorInfo::ConstructorInfo(const String &full_name, st
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | full_name | const String\& | اسم المنشئ |
-| default_constructor | std::function\<System::Object::ptr()> | مؤشر دالة إلى المُنشئ |
+| default_constructor | std::function\<System::Object::ptr()> | مؤشر دالة إلى المنشئ |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString طريقة"
+title: "طريقة System::Net::Http::Headers::HttpHeaders::GetHeaderString"
 linktitle: "GetHeaderString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::GetHeaderString. تُرجع تمثيلًا نصيًا للقيم حسب اسم الرأس المحدد في C++."
+description: "طريقة System::Net::Http::Headers::HttpHeaders::GetHeaderString. تُرجع تمثيلاً نصيًا للقيم حسب اسم الرأس المحدد في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http.headers/httpheaders/getheaderstring/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| headerName | String | اسم الرأس. |
+| headerName | سلسلة | اسم الرأس. |
 | استبعاد | System::SharedPtr\<Object\> | قيمة الرأس التي يجب استبعادها. |
 
 ### ReturnValue
@@ -54,7 +54,6 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

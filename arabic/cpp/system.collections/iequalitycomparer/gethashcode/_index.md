@@ -1,6 +1,6 @@
 ---
-title: "طريقة System::Collections::IEqualityComparer::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Collections::IEqualityComparer::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::IEqualityComparer::GetHashCode. يحصل على قيمة التجزئة لكائن ما في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-يحصل على قيمة التجزئة لكائن ما.
+يحصل على رمز التجزئة لكائن ما.
 
 ```cpp
 virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<Object> &obj) const =0
@@ -28,7 +28,6 @@ virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

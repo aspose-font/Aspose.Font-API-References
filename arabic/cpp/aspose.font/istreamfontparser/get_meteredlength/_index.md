@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::IStreamFontParser::get_MeteredLength"
 linktitle: "get_MeteredLength"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة get_MeteredLength من الفئة Aspose::Font::IStreamFontParser في C++."
+description: "كيفية استخدام طريقة get_MeteredLength من فئة Aspose::Font::IStreamFontParser في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font/istreamfontparser/get_meteredlength/

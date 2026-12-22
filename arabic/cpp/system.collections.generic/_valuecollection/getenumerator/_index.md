@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::GetEnumerator طريقة"
+title: "System::Collections::Generic::_ValueCollection::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_ValueCollection::GetEnumerator طريقة. يسترجع المُعدِّد المتنقل عبر القيم في C++."
+description: "System::Collections::Generic::_ValueCollection::GetEnumerator method. يحصل على مكرّر يتنقل عبر القيم في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/_valuecollection/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<IEnumerator<TValue>> System::Collections::Generic::_ValueCollection<Di
 
 ### ReturnValue
 
-مؤشر إلى المُعدد الذي تم إنشاؤه حديثًا.
+مؤشر إلى المُعدِّد الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

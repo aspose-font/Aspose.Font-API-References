@@ -2,7 +2,7 @@
 title: "System::DateTime::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::operator= method. يعيّن القيمة التي يمثلها مثيل DateTime المحدد إلى الكائن الحالي في C++."
+description: "System::DateTime::operator= method. يعيّن القيمة التي يمثلها كائن DateTime المحدد إلى الكائن الحالي في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system/datetime/operator=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetime/operator=/
 ## DateTime::operator= method
 
 
-يعيّن القيمة التي يمثلها مثيل [DateTime](../) المحدد إلى الكائن الحالي.
+يعيّن القيمة التي يمثلها كائن [DateTime](../) المحدد إلى الكائن الحالي.
 
 ```cpp
 DateTime & System::DateTime::operator=(const DateTime &dt)=default
@@ -19,7 +19,7 @@ DateTime & System::DateTime::operator=(const DateTime &dt)=default
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dt | const DateTime\& | مثيل من فئة [DateTime](../) لنسخ قيمة التاريخ والوقت الممثلة منه |
+| dt | const DateTime\& | نسخة من فئة [DateTime](../) لنسخ قيمة التاريخ والوقت الممثلة منها |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTime & System::DateTime::operator=(const DateTime &dt)=default
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

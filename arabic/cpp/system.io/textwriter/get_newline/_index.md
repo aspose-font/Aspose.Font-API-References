@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/textwriter/get_newline/
 ## TextWriter::get_NewLine() method
 
 
-يعيد سلسلة محدد سطر.
+يعيد سلسلة فاصل سطر.
 
 ```cpp
 String System::IO::TextWriter::get_NewLine()
@@ -25,7 +25,7 @@ String System::IO::TextWriter::get_NewLine()
 ## TextWriter::get_NewLine() const method
 
 
-يعيد سلسلة محدد سطر.
+يعيد سلسلة فاصل سطر.
 
 ```cpp
 virtual System::String System::IO::TextWriter::get_NewLine() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ThisType typedef"
+title: "typedef System::Collections::Generic::ICollection::ThisType"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::ThisType typedef. اسم نوع المجموعة في C++."
+description: "typedef System::Collections::Generic::ICollection::ThisType. اسم نوع المجموعة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/icollection/thistype/

@@ -2,7 +2,7 @@
 title: "طريقة System::Data::Common::DbConnectionStringBuilder::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::Common::DbConnectionStringBuilder::idx_set. يضبط القيمة المسماة في C++."
+description: "طريقة System::Data::Common::DbConnectionStringBuilder::idx_set. تقوم بتعيين القيمة المسماة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data.common/dbconnectionstringbuilder/idx_set/
@@ -19,8 +19,8 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_set(Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كلمة مفتاح | String | اسم الخاصية. |
-| قيمة | Object::ptr | القيمة المعبأة للخاصية المسماة. |
+| الكلمة المفتاحية | سلسلة | اسم الخاصية. |
+| القيمة | Object::ptr | القيمة المغلفة للخاصية المسماة. |
 
 ## انظر أيضًا
 

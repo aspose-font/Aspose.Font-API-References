@@ -1,8 +1,8 @@
 ---
-title: "حقل System::DateTime::MinTicks"
+title: "System::DateTime::MinTicks حقل"
 linktitle: "MinTicks"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::DateTime::MinTicks. الحد الأدنى لعدد الـ ticks التي يمكن لكائن من فئة DateTime تمثيلها في C++."
+description: "System::DateTime::MinTicks حقل. الحد الأدنى لعدد الـ ticks التي يمكن لكائن من فئة DateTime تمثيلها في C++."
 type: docs
 weight: 7400
 url: /ar/cpp/system/datetime/minticks/

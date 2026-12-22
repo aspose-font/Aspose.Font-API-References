@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IList::idx_set"
+title: "System::Collections::Generic::IList::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IList::idx_set. يضبط العنصر عند الفهرس المحدد في C++."
+description: "System::Collections::Generic::IList::idx_set method. يضبط العنصر عند الفهرس المحدد في C++."
 type: docs
-weight: 300
+weight: 400
 url: /ar/cpp/system.collections.generic/ilist/idx_set/
 ---
 ## IList::idx_set method
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::idx_set(int index, T value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس العنصر لتعيينه. |
-| قيمة | T | القيمة لتعيينها للعنصر المحدد. |
+| index | int | [Index](../../../system/index/) للعنصر لتعيينه. |
+| القيمة | T | القيمة لتعيينها إلى العنصر المحدد. |
 
 ## انظر أيضًا
 

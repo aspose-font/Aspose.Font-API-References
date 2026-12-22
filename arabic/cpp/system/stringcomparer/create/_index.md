@@ -2,7 +2,7 @@
 title: "طريقة System::StringComparer::Create"
 linktitle: "Create"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::StringComparer::Create. تُنشئ مقارنًا خاصًا بالثقافة في C++."
+description: "طريقة System::StringComparer::Create. تنشئ مقارنًا خاصًا بالثقافة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/stringcomparer/create/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/stringcomparer/create/
 ## StringComparer::Create method
 
 
-ينشئ مُقارنًا خاصًا بالثقافة.
+ينشئ مُقارنًا مخصصًا للثقافة.
 
 ```cpp
 static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<System::Globalization::CultureInfo> &culture, bool ignoreCase)

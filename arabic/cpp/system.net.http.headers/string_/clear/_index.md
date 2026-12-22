@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear طريقة"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear طريقة. يحذف جميع العناصر من المجموعة في C++."
 type: docs

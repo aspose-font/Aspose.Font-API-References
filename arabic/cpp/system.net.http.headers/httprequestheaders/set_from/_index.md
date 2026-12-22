@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_From طريقة"
 linktitle: "set_From"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_From طريقة. يضبط قيمة رأس ''From'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_From طريقة. يحدد قيمة رأس ''From'' في C++."
 type: docs
 weight: 3900
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_from/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_From(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

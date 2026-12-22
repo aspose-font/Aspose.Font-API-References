@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::LinkedListNode::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedListNode::get_Value. يحصل على القيمة المخزنة في C++."
+description: "طريقة System::Collections::Generic::LinkedListNode::get_Value. تحصل على القيمة المخزنة في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/linkedlistnode/get_value/

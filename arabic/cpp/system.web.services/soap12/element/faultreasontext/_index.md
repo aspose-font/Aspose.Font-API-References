@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap12::Element::FaultReasonText"
+title: "System::Web::Services::Soap12::Element::FaultReasonText حقل"
 linktitle: "FaultReasonText"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap12::Element::FaultReasonText. التمثيل النصي لاسم العنصر ''Text'' في C++."
+description: "System::Web::Services::Soap12::Element::FaultReasonText حقل. تمثيل السلسلة لاسم العنصر ''Text'' في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.web.services/soap12/element/faultreasontext/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/element/faultreasontext/
 ## FaultReasonText field
 
 
-التمثيل النصي لاسم العنصر '[Text](../../../../system.text/)' .
+تمثيل السلسلة لاسم العنصر '[Text](../../../../system.text/)' .
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultReasonText

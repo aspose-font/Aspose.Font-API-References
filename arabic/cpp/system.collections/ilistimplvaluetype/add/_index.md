@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::IListImplValueType::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::IListImplValueType::Add. يضيف العنصر إلى نهاية القائمة في C++."
+description: "طريقة System::Collections::IListImplValueType::Add. تُضيف العنصر إلى نهاية القائمة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections/ilistimplvaluetype/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistimplvaluetype/add/
 ## IListImplValueType::Add method
 
 
-يضيف العنصر إلى نهاية القائمة.
+يضيف عنصرًا إلى نهاية القائمة.
 
 ```cpp
 int System::Collections::IListImplValueType<T>::Add(SharedPtr<System::Object> item) override

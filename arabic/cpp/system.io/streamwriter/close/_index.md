@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Close طريقة"
+title: "System::IO::StreamWriter::Close method"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::StreamWriter::Close طريقة. يغلق الدفق ويحرر الموارد المكتسبة في C++."
+description: "System::IO::StreamWriter::Close method. يغلق الدفق ويحرّر الموارد المكتسبة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/streamwriter/close/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/streamwriter/close/
 ## StreamWriter::Close method
 
 
-يغلق الدفق ويحرر الموارد المكتسبة.
+يغلق الدفق ويحرّر الموارد المكتسبة.
 
 ```cpp
 void System::IO::StreamWriter::Close() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor"
+title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute منشئ"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor. ينشئ مثلاً جديداً في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute منشئ. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -33,7 +33,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الارتباط. |
+| name | سلسلة | اسم الربط. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الارتباط. |
-| ns | String | مساحة الاسم المرتبطة بالارتباط. |
+| name | سلسلة | اسم الربط. |
+| ns | سلسلة | مساحة الاسم المرتبطة بالربط. |
 
 ## انظر أيضًا
 
@@ -74,9 +74,9 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الارتباط. |
-| ns | String | مساحة الاسم المرتبطة بالارتباط. |
-| location | String | الموقع حيث تم تعريف الربط. |
+| name | سلسلة | اسم الربط. |
+| ns | سلسلة | مساحة الاسم المرتبطة بالربط. |
+| الموقع | سلسلة | الموقع حيث يتم تعريف الربط. |
 
 ## انظر أيضًا
 

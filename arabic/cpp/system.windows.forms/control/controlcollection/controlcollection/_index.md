@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::ControlCollection منشئ"
+title: "منشئ System::Windows::Forms::Control::ControlCollection::ControlCollection"
 linktitle: "ControlCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::ControlCollection منشئ. المنشئ في C++."
+description: "منشئ System::Windows::Forms::Control::ControlCollection::ControlCollection. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.windows.forms/control/controlcollection/controlcollection/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/controlcollection/
 ## ControlCollection::ControlCollection constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Windows::Forms::Control::ControlCollection::ControlCollection(const System::SharedPtr<Control> &owner)

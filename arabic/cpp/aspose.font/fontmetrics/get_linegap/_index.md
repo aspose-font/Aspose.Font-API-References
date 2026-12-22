@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::get_LineGap"
+title: "Aspose::Font::FontMetrics::get_LineGap طريقة"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::get_LineGap. يحصل على قيمة LineGap في C++."
+description: "Aspose::Font::FontMetrics::get_LineGap طريقة. يحصل على قيمة LineGap في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font/fontmetrics/get_linegap/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontmetrics/get_linegap/
 ## FontMetrics::get_LineGap method
 
 
-يحصل على قيمة الفجوة بين السطور.
+يحصل على قيمة LineGap.
 
 ```cpp
 double Aspose::Font::FontMetrics::get_LineGap() override

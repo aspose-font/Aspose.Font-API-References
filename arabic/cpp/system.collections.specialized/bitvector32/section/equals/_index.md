@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.specialized/bitvector32/section/equals/
 ## Section::Equals method
 
 
-يحدد ما إذا كان الكائن المحدد هو نفسه الحالي.
+يحدد ما إذا كان الكائن المحدد هو نفسه الكائن الحالي.
 
 ```cpp
 bool System::Collections::Specialized::BitVector32::Section::Equals(const BitVector32::Section &obj)
@@ -23,7 +23,7 @@ bool System::Collections::Specialized::BitVector32::Section::Equals(const BitVec
 
 ### ReturnValue
 
-صحيح إذا كانت الكائنات متساوية، وإلا - خطأ
+صحيح إذا كان الكائنان متساويين، وإلا - خطأ
 
 ## انظر أيضًا
 

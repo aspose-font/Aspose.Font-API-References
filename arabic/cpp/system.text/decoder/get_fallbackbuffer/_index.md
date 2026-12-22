@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Decoder::get_FallbackBuffer"
+title: "System::Text::Decoder::get_FallbackBuffer طريقة"
 linktitle: "get_FallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Decoder::get_FallbackBuffer. يحصل على مخزن الاحتياطي في C++."
+description: "System::Text::Decoder::get_FallbackBuffer طريقة. يحصل على مخزن الاحتياطي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.text/decoder/get_fallbackbuffer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoder/get_fallbackbuffer/
 ## Decoder::get_FallbackBuffer method
 
 
-يحصل على مخزن الفشل الاحتياطي.
+يحصل على مخزن الاحتياطي.
 
 ```cpp
 DecoderFallbackBufferPtr System::Text::Decoder::get_FallbackBuffer() const

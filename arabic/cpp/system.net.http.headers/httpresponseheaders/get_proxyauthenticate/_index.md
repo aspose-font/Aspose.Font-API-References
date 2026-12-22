@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_proxyauthenticate/
 ## HttpResponseHeaders::get_ProxyAuthenticate method
 
 
-يرجع قيمة رأس 'Proxy-Authenticate'.
+يعيد قيمة رأس 'Proxy-Authenticate'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<AuthenticationHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate()

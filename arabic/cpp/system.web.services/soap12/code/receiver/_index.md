@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::Receiver حقل"
 linktitle: "Receiver"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap12::Code::Receiver حقل. التمثيل النصي لـ ''Receiver'' رمز SOAP الإصدار 1.2 في C++."
+description: "System::Web::Services::Soap12::Code::Receiver حقل. التمثيل النصي للرمز ''Receiver'' من SOAP الإصدار 1.2 في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services/soap12/code/receiver/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap12/code/receiver/
 ## Receiver field
 
 
-التمثيل النصي للرمز 'Receiver' في SOAP الإصدار 1.2.
+التمثيل النصي لرمز SOAP الإصدار 1.2 'Receiver'
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::Receiver

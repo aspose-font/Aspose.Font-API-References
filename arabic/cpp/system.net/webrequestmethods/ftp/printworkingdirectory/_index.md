@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory حقل"
 linktitle: "PrintWorkingDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory حقل. تمثيل السلسلة للطريقة ''PWD'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::PrintWorkingDirectory حقل. التمثيل النصي للطريقة ''PWD'' لبروتوكول FTP في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net/webrequestmethods/ftp/printworkingdirectory/

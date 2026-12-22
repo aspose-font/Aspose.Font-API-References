@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::RemoveByKey طريقة"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::RemoveByKey"
 linktitle: "RemoveByKey"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::RemoveByKey طريقة. يزيل التحكم من المجموعة في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::RemoveByKey. يزيل التحكم من المجموعة في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.windows.forms/control/controlcollection/removebykey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/removebykey/
 ## ControlCollection::RemoveByKey method
 
 
-يزيل التحكم من المجموعة.
+يزيل عنصر التحكم من المجموعة.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::RemoveByKey(System::String key)

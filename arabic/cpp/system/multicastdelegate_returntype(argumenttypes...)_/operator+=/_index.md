@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+= طريقة"
+title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+="
 linktitle: "operator+="
 second_title: "Aspose.Font لـ C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+= طريقة. يضيف المفوض المحدد إلى المجموعة في C++."
+description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+=. تُضيف المفوض المحدد إلى المجموعة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator+=/
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | Callback | المفوض لإضافته إلى المجموعة |
+| دالة رد الاتصال | استدعاء رد | المفوض لإضافته إلى المجموعة |
 
 ### ReturnValue
 

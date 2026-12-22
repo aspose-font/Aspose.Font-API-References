@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/element/element/
 ## Element::Element constructor
 
 
-المنشئ الافتراضي محذوف.
+تم حذف المنشئ الافتراضي.
 
 ```cpp
 System::Web::Services::Soap::Element::Element()=delete

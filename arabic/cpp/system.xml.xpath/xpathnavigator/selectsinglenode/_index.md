@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::SelectSingleNode"
+title: "System::Xml::XPath::XPathNavigator::SelectSingleNode طريقة"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::SelectSingleNode. تحدد عقدة واحدة في XPathNavigator باستخدام كائن XPathExpression المحدد في C++."
+description: "System::Xml::XPath::XPathNavigator::SelectSingleNode طريقة. يحدد عقدة واحدة في الـ XPathNavigator باستخدام كائن الـ XPathExpression المحدد في C++."
 type: docs
 weight: 7500
 url: /ar/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
 ## XPathNavigator::SelectSingleNode(SharedPtr\<XPathExpression\>) method
 
 
-تحدد عقدة واحدة في [XPathNavigator](../) باستخدام كائن [XPathExpression](../../xpathexpression/) المحدد.
+يحدد عقدة واحدة في الـ [XPathNavigator](../) باستخدام كائن الـ [XPathExpression](../../xpathexpression/) المحدد.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(SharedPtr<XPathExpression> expression)
@@ -19,11 +19,11 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| expression | SharedPtr\<XPathExpression\> | كائن [XPathExpression](../../xpathexpression/) يحتوي على استعلام [XPath](../../) المترجم. |
+| expression | SharedPtr\<XPathExpression\> | كائن [XPathExpression](../../xpathexpression/) يحتوي على استعلام الـ [XPath](../../) المجمّع. |
 
 ### ReturnValue
 
-كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام [XPath](../../) المحدد؛ وإلا **nullptr** إذا لم تكن هناك نتائج للاستعلام.
+كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام الـ [XPath](../../) المحدد؛ وإلا **nullptr** إذا لم تكن هناك نتائج للاستعلام.
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 ## XPathNavigator::SelectSingleNode(String) method
 
 
-تحدد عقدة واحدة في [XPathNavigator](../) باستخدام استعلام [XPath](../../) المحدد.
+يختار عقدة واحدة في [XPathNavigator](../) باستخدام استعلام [XPath](../../) المحدد.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath)
@@ -45,11 +45,11 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xpath | String | [String](../../../system/string/) يمثل تعبيرًا [XPath](../../). |
+| xpath | String | [String](../../../system/string/) تمثّل تعبيرًا [XPath](../../). |
 
 ### ReturnValue
 
-كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام [XPath](../../) المحدد؛ وإلا **nullptr** إذا لم تكن هناك نتائج للاستعلام.
+كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام [XPath](../../) المحدد؛ وإلا، **nullptr** إذا لم توجد نتائج للاستعلام.
 
 ## انظر أيضًا
 
@@ -62,7 +62,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 ## XPathNavigator::SelectSingleNode(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-تحدد عقدة واحدة في كائن [XPathNavigator](../) باستخدام استعلام [XPath](../../) المحدد مع كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات مساحة الاسم.
+يختار عقدة واحدة في كائن [XPathNavigator](../) باستخدام استعلام [XPath](../../) المحدد مع كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المحدد لحل بادئات النطاق.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -71,12 +71,12 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xpath | String | [String](../../../system/string/) يمثل تعبيرًا [XPath](../../). |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المستخدم لحل بادئات مساحة الاسم في استعلام [XPath](../../). |
+| xpath | String | [String](../../../system/string/) تمثّل تعبيرًا [XPath](../../). |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) المستخدم لحل بادئات النطاق في استعلام [XPath](../../). |
 
 ### ReturnValue
 
-كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام [XPath](../../) المحدد؛ وإلا **nullptr** إذا لم تكن هناك نتائج للاستعلام.
+كائن [XPathNavigator](../) يحتوي على أول عقدة مطابقة لاستعلام الـ [XPath](../../) المحدد؛ وإلا **nullptr** إذا لم تكن هناك نتائج للاستعلام.
 
 ## انظر أيضًا
 

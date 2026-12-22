@@ -2,7 +2,7 @@
 title: "طريقة Aspose::Font::MeteredCountService::GetAndResetCredit"
 linktitle: "GetAndResetCredit"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::MeteredCountService::GetAndResetCredit. الحصول على وإعادة تعيين رصيد استهلاك العميل في C++."
+description: "طريقة Aspose::Font::MeteredCountService::GetAndResetCredit. الحصول على وإعادة ضبط رصيد استهلاك العميل في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font/meteredcountservice/getandresetcredit/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/meteredcountservice/getandresetcredit/
 ## MeteredCountService::GetAndResetCredit method
 
 
-احصل على رصيد استهلاك العميل وأعد تعيينه.
+احصل وأعد ضبط رصيد استهلاك العميل.
 
 ```cpp
 int64_t Aspose::Font::MeteredCountService::GetAndResetCredit()

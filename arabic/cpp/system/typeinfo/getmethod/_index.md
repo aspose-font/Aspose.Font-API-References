@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::TypeInfo::GetMethod"
+title: "System::TypeInfo::GetMethod طريقة"
 linktitle: "GetMethod"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::GetMethod. يحصل على طريقة بالاسم المحدد في C++."
+description: "System::TypeInfo::GetMethod طريقة. يعيد طريقة بالاسم المحدد في C++."
 type: docs
-weight: 3900
+weight: 4100
 url: /ar/cpp/system/typeinfo/getmethod/
 ---
 ## TypeInfo::GetMethod method

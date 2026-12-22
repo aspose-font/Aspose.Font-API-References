@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::List::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::List::Remove. يزيل أول نسخة من العنصر المحدد من القائمة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/remove/
 ## List::Remove method
 
 
-يزيل النسخة الأولى من العنصر المحدد من القائمة.
+يزيل أول نسخة من العنصر المحدد من القائمة.
 
 ```cpp
 bool System::Collections::Generic::List<T>::Remove(const T &item) override
@@ -23,7 +23,7 @@ bool System::Collections::Generic::List<T>::Remove(const T &item) override
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر وإزالته، وإلا خاطئ.
+صحيح إذا تم العثور على العنصر وإزالته، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

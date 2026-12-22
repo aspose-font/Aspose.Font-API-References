@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::Clone. تنشئ نسخة من الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::Clone. إنشاء نسخة من الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/clone/
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Drawing::Drawing2D::PathGradientBrush::Clone()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [PathGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

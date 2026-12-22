@@ -1,16 +1,16 @@
 ---
-title: "System::Text::StringBuilder::Replace method"
-linktitle: "استبدال"
+title: "System::Text::StringBuilder::Replace طريقة"
+linktitle: "Replace"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::StringBuilder::Replace method. يستبدل الحرف عبر المُنشئ في C++."
+description: "System::Text::StringBuilder::Replace طريقة. يستبدل الحرف عبر المُنشئ في C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /ar/cpp/system.text/stringbuilder/replace/
 ---
 ## StringBuilder::Replace(char_t, char_t) method
 
 
-يستبدل حرفًا عبر المُنشئ.
+يستبدل الحرف عبر المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newChar)
@@ -20,22 +20,21 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | oldChar | char_t | الحرف المراد استبداله. |
-| newChar | char_t | الحرف البديل. |
+| newChar | char_t | حرف الاستبدال. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Replace(char_t, char_t, int, int) method
 
 
-يستبدل حرفًا عبر نطاق المُنشئ.
+يستبدل الحرف عبر نطاق المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newChar, int startIndex, int count)
@@ -45,24 +44,23 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | oldChar | char_t | الحرف المراد استبداله. |
-| newChar | char_t | الحرف البديل. |
-| startIndex | int | موضع بداية نطاق الاستبدال في المُنشئ. |
-| count | int | طول نطاق الاستبدال في المُنشئ. |
+| newChar | char_t | حرف الاستبدال. |
+| startIndex | int | موضع بداية نطاق الاستبدال للمنشئ. |
+| عدد | int | طول نطاق الاستبدال للمنشئ. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Replace(const String\&, const String\&) method
 
 
-يستبدل سلسلة فرعية عبر المُنشئ.
+يستبدل الجزء الفرعي عبر المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, const String &newString)
@@ -76,11 +74,10 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -88,7 +85,7 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 ## StringBuilder::Replace(const String\&, const String\&, int, int) method
 
 
-يستبدل سلسلة فرعية عبر نطاق المُنشئ.
+يستبدل الجزء الفرعي عبر نطاق المُنشئ.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, const String &newString, int position, int count)
@@ -99,16 +96,15 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 | --- | --- | --- |
 | oldString | const String\& | [String](../../../system/string/) للاستبدال. |
 | newString | const String\& | سلسلة الاستبدال. |
-| الموضع | int | موضع بداية نطاق الاستبدال في المُنشئ. |
-| count | int | طول نطاق الاستبدال في المُنشئ. |
+| الموضع | int | موضع بداية نطاق الاستبدال للمنشئ. |
+| عدد | int | طول نطاق الاستبدال للمنشئ. |
 
 ### ReturnValue
 
-هذا المؤشر.
+المؤشر this.
 
 ## انظر أيضًا
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

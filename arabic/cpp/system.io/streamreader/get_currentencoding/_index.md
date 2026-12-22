@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::StreamReader::get_CurrentEncoding"
+title: "System::IO::StreamReader::get_CurrentEncoding طريقة"
 linktitle: "get_CurrentEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StreamReader::get_CurrentEncoding. تُرجع الترميز المستخدم حاليًا في C++."
+description: "System::IO::StreamReader::get_CurrentEncoding طريقة. تُرجع الترميز المستخدم حاليًا في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/streamreader/get_currentencoding/

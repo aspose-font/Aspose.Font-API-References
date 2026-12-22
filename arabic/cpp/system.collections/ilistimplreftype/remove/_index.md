@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::IListImplRefType::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::IListImplRefType::Remove. يزيل أول نسخة من العنصر المحدد من القائمة في C++."
+description: "طريقة System::Collections::IListImplRefType::Remove. تُزيل أول نسخة من العنصر المحدد من القائمة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections/ilistimplreftype/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistimplreftype/remove/
 ## IListImplRefType::Remove method
 
 
-يزيل النسخة الأولى من العنصر المحدد من القائمة.
+يزيل أول نسخة من العنصر المحدد من القائمة.
 
 ```cpp
 virtual void System::Collections::IListImplRefType<T>::Remove(SharedPtr<System::Object> item) override

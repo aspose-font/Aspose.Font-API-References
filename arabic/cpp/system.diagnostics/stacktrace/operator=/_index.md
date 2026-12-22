@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::StackTrace::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackTrace::operator= . لا يمكن الإسناد في C++."
+description: "طريقة System::Diagnostics::StackTrace::operator=. لا يمكن الإسناد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.diagnostics/stacktrace/operator=/
@@ -18,7 +18,6 @@ const StackTrace & System::Diagnostics::StackTrace::operator=(const StackTrace &
 
 ## انظر أيضًا
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

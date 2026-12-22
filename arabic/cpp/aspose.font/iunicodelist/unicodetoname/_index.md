@@ -2,7 +2,7 @@
 title: "Aspose::Font::IUnicodeList::UnicodeToName طريقة"
 linktitle: "UnicodeToName"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة UnicodeToName في فئة Aspose::Font::IUnicodeList بلغة C++."
+description: "كيفية استخدام طريقة UnicodeToName في فئة Aspose::Font::IUnicodeList في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/iunicodelist/unicodetoname/

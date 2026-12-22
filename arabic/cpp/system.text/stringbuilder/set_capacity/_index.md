@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Text::StringBuilder::set_Capacity"
+title: "System::Text::StringBuilder::set_Capacity طريقة"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::StringBuilder::set_Capacity. تعيين السعة الحالية لباني السلسلة في C++."
+description: "System::Text::StringBuilder::set_Capacity طريقة. يضبط السعة الحالية لباني السلسلة في C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /ar/cpp/system.text/stringbuilder/set_capacity/
 ---
 ## StringBuilder::set_Capacity method

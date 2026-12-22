@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistimplvaluetype/insert/
 ## IListImplValueType::Insert method
 
 
-يدرج العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
+يدخل العنصر في الموضع المحدد، مع إزاحة العناصر الأخرى.
 
 ```cpp
 virtual void System::Collections::IListImplValueType<T>::Insert(int index, System::SharedPtr<System::Object> value) override
@@ -19,8 +19,8 @@ virtual void System::Collections::IListImplValueType<T>::Insert(int index, Syste
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس لإدراج العناصر عنده. |
-| قيمة | System::SharedPtr\<System::Object\> | العنصر لإدراجه عند الفهرس المحدد. |
+| index | int | [الفهرس](../../../system/index/) لإدراج العناصر عليه. |
+| القيمة | System::SharedPtr\<System::Object\> | العنصر لإدراجه في الفهرس المحدد. |
 
 ## انظر أيضًا
 

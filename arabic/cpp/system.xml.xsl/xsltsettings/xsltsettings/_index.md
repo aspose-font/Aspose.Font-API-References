@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Xml::Xsl::XsltSettings::XsltSettings"
+title: "System::Xml::Xsl::XsltSettings::XsltSettings constructor"
 linktitle: "XsltSettings"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Xml::Xsl::XsltSettings::XsltSettings. يهيئ مثيلاً جديداً من الفئة XsltSettings بالإعدادات الافتراضية في C++."
+description: "System::Xml::Xsl::XsltSettings::XsltSettings constructor. يهيئ نسخة جديدة من فئة XsltSettings بالإعدادات الافتراضية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.xsl/xsltsettings/xsltsettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xsltsettings/xsltsettings/
 ## XsltSettings::XsltSettings() constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XsltSettings](../) بالإعدادات الافتراضية.
+يهيئ نسخة جديدة من الفئة [XsltSettings](../) بالإعدادات الافتراضية.
 
 ```cpp
 System::Xml::Xsl::XsltSettings::XsltSettings()
@@ -24,7 +24,7 @@ System::Xml::Xsl::XsltSettings::XsltSettings()
 ## XsltSettings::XsltSettings(bool, bool) constructor
 
 
-يهيئ مثيلاً جديداً من الفئة [XsltSettings](../) بالإعدادات المحددة.
+يهيئ نسخة جديدة من الفئة [XsltSettings](../) بالإعدادات المحددة.
 
 ```cpp
 System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool enableScript)
@@ -33,8 +33,8 @@ System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool e
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| enableDocumentFunction | bool | **true** لتمكين الدعم لدالة XSLT **document()**؛ وإلا **false**. |
-| enableScript | bool | **true** لتمكين الدعم لكتل السكريبت المدمجة؛ وإلا **false**. |
+| enableDocumentFunction | bool | **true** لتمكين دعم دالة XSLT **document()**؛ وإلا، **false**. |
+| enableScript | bool | **true** لتمكين دعم الكتل البرمجية المدمجة؛ وإلا، **false**. |
 
 ## انظر أيضًا
 

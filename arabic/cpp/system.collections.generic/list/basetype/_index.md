@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::Collections::Generic::List::BaseType"
+title: "System::Collections::Generic::List::BaseType تعريف نوع"
 linktitle: "BaseType"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف النوع System::Collections::Generic::List::BaseType. نوع الواجهة في C++."
+description: "System::Collections::Generic::List::BaseType تعريف نوع. نوع الواجهة في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system.collections.generic/list/basetype/

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseSet::begin"
+title: "System::Collections::Generic::BaseSet::begin طريقة"
 linktitle: "begin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseSet::begin. يحصل على مكرر للعنصر الأول من المجموعة المؤهلة كـ const في C++."
+description: "System::Collections::Generic::BaseSet::begin طريقة. يحصل على المؤشر إلى العنصر الأول من المجموعة المؤهلة بالثابت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/baseset/begin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/baseset/begin/
 ## BaseSet::begin method
 
 
-يحصل على مكرر للعنصر الأول في المجموعة المؤهلة بـ const.
+يحصل على مكرّر للعنصر الأول في المجموعة المؤهلة بـ const.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::begin() const no
 
 ### ReturnValue
 
-مكرر يشير إلى العنصر الأول في النسخة المؤهلة كـ const من مجموعة الهاش.
+مؤشر يشير إلى العنصر الأول في النسخة المؤهلة بالثابت من مجموعة التجزئة.
 
 ## انظر أيضًا
 

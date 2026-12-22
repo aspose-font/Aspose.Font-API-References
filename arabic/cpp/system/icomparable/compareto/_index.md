@@ -1,8 +1,8 @@
 ---
-title: "System::IComparable::CompareTo طريقة"
+title: "طريقة System::IComparable::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::IComparable::CompareTo طريقة. يقارن الكائن الحالي بالكائن المحدد في C++."
+description: "طريقة System::IComparable::CompareTo. تقارن الكائن الحالي مع الكائن المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/icomparable/compareto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/icomparable/compareto/
 ## IComparable::CompareTo method
 
 
-يقارن الكائن الحالي مع الكائن المحدد.
+يقارن الكائن الحالي بالكائن المحدد.
 
 ```cpp
 virtual int System::IComparable<T>::CompareTo(T other)=0
@@ -23,7 +23,7 @@ virtual int System::IComparable<T>::CompareTo(T other)=0
 
 ### ReturnValue
 
-عدد سالب إذا كان الكائن الحالي يسبق الكائن المحدد في ترتيب الفرز؛ 0 إذا كانت الكائنات المتقارنة متساوية؛ عدد موجب إذا كان الكائن الحالي يتبع الكائن المحدد في ترتيب الفرز
+عدد سالب إذا كان الكائن الحالي يسبق الكائن المحدد في ترتيب الفرز؛ 0 إذا كان الكائنان المتقارنان متساويين؛ عدد موجب إذا كان الكائن الحالي يتبع الكائن المحدد في ترتيب الفرز
 
 ## انظر أيضًا
 

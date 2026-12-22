@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_parameter
 ## ContentDispositionHeaderValue::get_Parameters method
 
 
-يرجع مجموعة المعلمات لرأس 'Content-Disposition'.
+يعيد مجموعة المعلمات لرأس 'Content-Disposition'.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueHeaderValue>>> System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters()

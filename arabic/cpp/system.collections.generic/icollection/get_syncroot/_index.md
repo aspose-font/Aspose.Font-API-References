@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::get_SyncRoot"
 linktitle: "get_SyncRoot"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::get_SyncRoot method. يحصل على الكائن الذي يتم مزامنة المجموعة من خلاله في C++."
+description: "طريقة System::Collections::Generic::ICollection::get_SyncRoot. تحصل على الكائن الذي تُزامن من خلاله المجموعة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.collections.generic/icollection/get_syncroot/
@@ -19,7 +19,6 @@ SharedPtr<Object> System::Collections::Generic::ICollection<T>::get_SyncRoot() c
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

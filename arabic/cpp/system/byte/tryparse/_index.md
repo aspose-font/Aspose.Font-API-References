@@ -46,7 +46,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ باستخدام معلومات التنسيق المقدمة ونمط الرقم.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, uint8_t &result)
@@ -55,10 +55,10 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| الأنماط | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles تحدد النمط المسموح به لتمثيل السلسلة للعدد. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| styles | Globalization::NumberStyles | تركيبة بتية من قيم تعداد NumberStyles التي تحدد النمط المسموح به لتمثيل العدد على شكل نص. |
 | المزود | const SharedPtr\<IFormatProvider\>\& | مؤشر إلى كائن يحتوي على معلومات تنسيق السلسلة. |
-| result | uint8_t\& | المرجع إلى متغيّر عدد صحيح غير موقع 8‑بت حيث يُوضع نتيجة التحويل. |
+| result | uint8_t\& | المرجع إلى متغيّر عدد صحيح غير موقع 8‑بت حيث يتم وضع نتيجة التحويل. |
 
 ### ReturnValue
 
@@ -92,7 +92,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, uint8_t\&) method
 
 
-يحوّل السلسلة المحددة التي تحتوي على تمثيل عدد إلى عدد صحيح غير موقع 8‑بت مكافئ.
+يحوّل السلسلة المحددة التي تحتوي على تمثيل نصي لعدد إلى عدد صحيح غير موقع 8‑بت مكافئ.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, uint8_t &result)
@@ -101,8 +101,8 @@ static bool System::Byte::TryParse(const String &value, uint8_t &result)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة للتحويل. |
-| result | uint8_t\& | المرجع إلى متغيّر عدد صحيح غير موقع 8‑بت حيث يُوضع نتيجة التحويل. |
+| القيمة | const String\& | السلسلة للتحويل. |
+| result | uint8_t\& | المرجع إلى متغيّر عدد صحيح غير موقع 8‑بت حيث يتم وضع نتيجة التحويل. |
 
 ### ReturnValue
 

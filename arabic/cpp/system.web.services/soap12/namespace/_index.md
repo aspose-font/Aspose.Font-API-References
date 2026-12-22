@@ -1,6 +1,6 @@
 ---
 title: "حقل System::Web::Services::Soap12::Namespace"
-linktitle: "مساحة الاسم"
+linktitle: "نطاق الاسم"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Web::Services::Soap12::Namespace. قيمة السمة ''xmlns:soapenv'' في C++."
 type: docs

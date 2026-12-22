@@ -4,13 +4,13 @@ linktitle: "Null"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::String::Null. سلسلة Null في C++."
 type: docs
-weight: 7500
+weight: 7600
 url: /ar/cpp/system/string/null/
 ---
 ## Null field
 
 
-سلسلة null.
+سلسلة فارغة (null).
 
 ```cpp
 static const String System::String::Null

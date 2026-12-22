@@ -2,7 +2,7 @@
 title: "طريقة System::IO::UnmanagedMemoryStream::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::UnmanagedMemoryStream::Flush method. لا يفعل شيئًا في C++."
+description: "طريقة System::IO::UnmanagedMemoryStream::Flush. لا تقوم بأي شيء في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/unmanagedmemorystream/flush/

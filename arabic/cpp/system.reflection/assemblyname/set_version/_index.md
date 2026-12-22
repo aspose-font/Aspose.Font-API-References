@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Reflection::AssemblyName::set_Version"
+title: "System::Reflection::AssemblyName::set_Version طريقة"
 linktitle: "set_Version"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::AssemblyName::set_Version. تعيين نسخة التجميع في C++."
+description: "System::Reflection::AssemblyName::set_Version طريقة. يحدد إصدار التجميع في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.reflection/assemblyname/set_version/
@@ -19,7 +19,7 @@ void System::Reflection::AssemblyName::set_Version(const Version &version)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| version | const Version\& | نسخة [Assembly](../../assembly/). |
+| version | const Version\& | إصدار [Assembly](../../assembly/). |
 
 ## انظر أيضًا
 

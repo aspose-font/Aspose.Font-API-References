@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::RenderingPath::ClosePath::ClosePath"
+title: "Aspose::Font::RenderingPath::ClosePath::ClosePath مُنشئ"
 linktitle: "ClosePath"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::RenderingPath::ClosePath::ClosePath. يُهيئ كائن ClosePath جديد في C++."
+description: "Aspose::Font::RenderingPath::ClosePath::ClosePath مُنشئ. يهيئ كائن ClosePath جديد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.renderingpath/closepath/closepath/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/closepath/closepath/
 ## ClosePath::ClosePath constructor
 
 
-يُهيئ كائن [ClosePath](../) جديد.
+يهيئ كائنًا جديدًا من [ClosePath](../).
 
 ```cpp
 Aspose::Font::RenderingPath::ClosePath::ClosePath(double x, double y)

@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToChar method"
+title: "System::BitConverter::ToChar طريقة"
 linktitle: "ToChar"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BitConverter::ToChar. تُحوِّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t في C++."
+description: "System::BitConverter::ToChar طريقة. يحول بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/bitconverter/tochar/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/bitconverter/tochar/
 ## BitConverter::ToChar(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t.
+يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &valu
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &valu
 ## BitConverter::ToChar(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-يقوم بتحويل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t.
+يحوّل بايتين من المصفوفة المحددة بدءًا من الفهرس المحدد إلى قيمة char_t.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
-| startIndex | int | الفهرس في المصفوفة الذي يبدأ منه أخذ البايتات للتحويل |
+| القيمة | const System::Details::ArrayView\<uint8_t\>\& | ArrayView التي تحتوي على بايتات للتحويل |
+| startIndex | int | [Index](../../index/) في المصفوفة الذي يبدأ عنده أخذ البايتات للتحويل |
 
 ### ReturnValue
 

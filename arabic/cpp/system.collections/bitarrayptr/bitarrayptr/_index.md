@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarrayptr/bitarrayptr/
 ## BitArrayPtr::BitArrayPtr() constructor
 
 
-يُهيئ مؤشرًا فارغًا.
+يقوم بتهيئة المؤشر الفارغ.
 
 ```cpp
 System::Collections::BitArrayPtr::BitArrayPtr()

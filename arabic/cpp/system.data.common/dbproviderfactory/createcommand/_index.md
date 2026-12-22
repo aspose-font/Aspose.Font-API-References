@@ -19,7 +19,7 @@ virtual SharedPtr<DbCommand> System::Data::Common::DbProviderFactory::CreateComm
 
 ### ReturnValue
 
-أمر فارغ لقاعدة البيانات يغطيه هذا الموفر.
+أمر فارغ إلى قاعدة البيانات مغطى بهذا الموفر.
 ## ملاحظات
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length طريقة"
+title: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length طريقة. يحصل على طول جسم الكيان في C++."
+description: "طريقة System::Net::Http::Headers::ContentRangeHeaderValue::get_Length. تحصّل على طول جسم الكيان في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/get_length/

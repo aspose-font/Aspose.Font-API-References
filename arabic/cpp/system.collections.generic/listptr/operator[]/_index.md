@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ListPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::ListPtr::operator[] . مُدخل في C++."
+description: "طريقة System::Collections::Generic::ListPtr::operator[]. مُستخرج في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections.generic/listptr/operator[]/
@@ -19,11 +19,11 @@ std::vector<T>::reference System::Collections::Generic::ListPtr<T>::operator[](i
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int | الفهرس للوصول إلى العنصر منه. |
+| idx | int | [Index](../../../system/index/) للوصول إلى العنصر من. |
 
 ### ReturnValue
 
-مرجع إلى العنصر المحدد.
+إشارة إلى العنصر المحدد.
 
 ## انظر أيضًا
 
@@ -42,11 +42,11 @@ std::vector<T>::const_reference System::Collections::Generic::ListPtr<T>::operat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int | الفهرس للوصول إلى العنصر منه. |
+| idx | int | [Index](../../../system/index/) للوصول إلى العنصر من. |
 
 ### ReturnValue
 
-مرجع ثابت إلى العنصر المحدد.
+إشارة ثابتة إلى العنصر المحدد.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Stream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::get_Position. تُرجع الموضع الحالي للمجرى في C++."
+description: "طريقة System::IO::Stream::get_Position. تُرجع الموضع الحالي للتدفق في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.io/stream/get_position/
@@ -19,7 +19,7 @@ virtual int64_t System::IO::Stream::get_Position() const =0
 
 ### ReturnValue
 
-الموقع الحالي للتدفق.
+الموضع الحالي للتدفق.
 
 ## انظر أيضًا
 

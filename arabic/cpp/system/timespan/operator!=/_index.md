@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeSpan::operator!="
+title: "System::TimeSpan::operator!= طريقة"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator!= لفئة System::TimeSpan في C++."
@@ -24,7 +24,7 @@ bool System::TimeSpan::operator!=(std::nullptr_t) const
 ## TimeSpan::operator!=(TimeSpan) const method
 
 
-يحدد ما إذا كان الفاصل الزمني الممثل بواسطة الكائن الحالي ليس مساويًا للفاصل الزمني الممثل بواسطة الكائن المحدد.
+يحدد ما إذا كان الفاصل الزمني الممثّل بواسطة الكائن الحالي غير مساوي للفاصل الزمني الممثّل بواسطة الكائن المحدد.
 
 ```cpp
 bool System::TimeSpan::operator!=(TimeSpan value) const
@@ -41,7 +41,6 @@ bool System::TimeSpan::operator!=(TimeSpan value) const
 
 ## انظر أيضًا
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

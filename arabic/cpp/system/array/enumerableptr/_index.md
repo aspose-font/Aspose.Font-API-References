@@ -1,10 +1,10 @@
 ---
-title: "System::Array::EnumerablePtr تعريف نوع"
+title: "System::Array::EnumerablePtr typedef"
 linktitle: "EnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::EnumerablePtr تعريف نوع. اسم مستعار لنوع المؤشر المشترك الذي يشير إلى كائن IEnumerable يحتوي على عناصر من النوع T في C++."
+description: "System::Array::EnumerablePtr typedef. اسم مستعار لنوع المؤشر المشترك الذي يشير إلى كائن IEnumerable يحتوي على عناصر من النوع T في C++."
 type: docs
-weight: 6200
+weight: 6400
 url: /ar/cpp/system/array/enumerableptr/
 ---
 ## EnumerablePtr typedef

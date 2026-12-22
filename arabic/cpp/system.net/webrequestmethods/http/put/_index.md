@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Put حقل"
-linktitle: "Put"
+linktitle: "وضع"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::Put حقل. تمثيل السلسلة للطريقة ''PUT'' لبروتوكول HTTP في C++."
+description: "System::Net::WebRequestMethods::Http::Put حقل. تمثيل السلسلة للطريقة ''PUT'' في HTTP بلغة C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net/webrequestmethods/http/put/

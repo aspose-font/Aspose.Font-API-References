@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::CustomLineCap::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::CustomLineCap::Dispose. تُفرج عن جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::CustomLineCap::Dispose. يحرّر جميع موارد نظام التشغيل التي حصل عليها الكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.drawing2d/customlinecap/dispose/

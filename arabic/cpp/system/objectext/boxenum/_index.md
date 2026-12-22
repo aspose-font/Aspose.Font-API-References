@@ -2,7 +2,7 @@
 title: "System::ObjectExt::BoxEnum طريقة"
 linktitle: "BoxEnum"
 second_title: "Aspose.Font لـ C++"
-description: "System::ObjectExt::BoxEnum طريقة. يغلف أنواع التعداد لتُنقل كـ Object في C++."
+description: "System::ObjectExt::BoxEnum طريقة. تُعبئ أنواع الـ enum لتُنشر كـ Object في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/objectext/boxenum/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/objectext/boxenum/
 ## ObjectExt::BoxEnum method
 
 
-يغلف أنواع التعداد لتُنقل كـ [Object](../../object/).
+تُعبئ أنواع الـ enum لتُنشر كـ [Object](../../object/).
 
 ```cpp
 template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::BoxEnum(T enumValue)
@@ -19,15 +19,15 @@ template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::
 
 | معامل | الوصف |
 | --- | --- |
-| T | [Enum](../../enum/) نوع للتغليف. |
+| T | نوع [Enum](../../enum/) لتعبئته. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| enumValue | T | [Enum](../../enum/) قيمة للتغليف. |
+| enumValue | T | قيمة [Enum](../../enum/) لتعبئتها. |
 
 ### ReturnValue
 
-قيمة تعداد مُغَلَّفة.
+قيمة enum مُعبأة.
 
 ## انظر أيضًا
 

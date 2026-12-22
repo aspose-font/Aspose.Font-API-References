@@ -1,6 +1,6 @@
 ---
 title: "System::Text::Encoding::Clone طريقة"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "System::Text::Encoding::Clone طريقة. يستنسخ كائن الترميز في C++."
 type: docs
@@ -24,7 +24,6 @@ virtual SharedPtr<Object> System::Text::Encoding::Clone()
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

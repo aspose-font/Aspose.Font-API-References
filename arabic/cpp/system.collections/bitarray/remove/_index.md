@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::Remove"
-linktitle: "Remove"
+title: "System::Collections::BitArray::Remove method"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::Remove. تُعيد أول ظهور للقيمة المحددة. غير مُنفذة في C++."
+description: "System::Collections::BitArray::Remove method. يُرجع أول ظهور للقيمة المحددة. غير مُنفَّذ في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.collections/bitarray/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/remove/
 ## BitArray::Remove method
 
 
-يعيد أول ظهور للقيمة المحددة. غير مُنفّذة.
+يرجع أول حدوث للقيمة المحددة. غير مُنفّذ.
 
 ```cpp
 bool System::Collections::BitArray::Remove(const bool &item) override
@@ -23,7 +23,7 @@ bool System::Collections::BitArray::Remove(const bool &item) override
 
 ### ReturnValue
 
-صحيح إذا تم العثور على القيمة وإزالتها، خطأ خلاف ذلك.
+true إذا تم العثور على القيمة وإزالتها، false خلاف ذلك.
 
 ## انظر أيضًا
 

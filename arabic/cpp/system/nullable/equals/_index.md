@@ -2,7 +2,7 @@
 title: "طريقة System::Nullable::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Nullable::Equals. تحدد ما إذا كانت القيمة الممثلة بواسطة الكائن الحالي مساوية للقيمة الممثلة بواسطة كائن Nullable المحدد في C++."
+description: "طريقة System::Nullable::Equals . تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي مساوية للقيمة التي يمثلها كائن Nullable المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/nullable/equals/

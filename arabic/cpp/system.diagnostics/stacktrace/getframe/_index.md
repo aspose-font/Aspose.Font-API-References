@@ -19,7 +19,7 @@ virtual SharedPtr<StackFrame> System::Diagnostics::StackTrace::GetFrame(uint32_t
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | uint32_t | فهرس إطار المكدس، يجب أن يكون بين 0 و FrameCount-1. |
+| المؤشر | uint32_t | فهرس إطار المكدس، يجب أن يكون بين 0 و FrameCount-1. |
 
 ### ReturnValue
 

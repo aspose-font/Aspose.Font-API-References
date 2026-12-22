@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue منشئ"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue مُنشئ"
 linktitle: "NameValueWithParametersHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue منشئ. ينشئ مثيلاً جديداً في C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue مُنشئ. ينشئ نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/namevaluewithparametersheadervalue/namevaluewithparametersheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
+| name | سلسلة | اسم الرأس. |
 
 ## انظر أيضًا
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 

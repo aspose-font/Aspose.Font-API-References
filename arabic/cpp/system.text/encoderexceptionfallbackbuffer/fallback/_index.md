@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Text::EncoderExceptionFallbackBuffer::Fallback"
-linktitle: "Fallback"
+linktitle: "العودة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Text::EncoderExceptionFallbackBuffer::Fallback. يتعامل مع فشل الترميز في C++."
 type: docs
@@ -19,12 +19,12 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charUnknown | char_t | أحرف غير معروفة؛ تم تجاهلها. |
-| الفهرس | int | إزاحة أحرف غير معروفة؛ تم تجاهلها. |
+| charUnknown | char_t | أحرف غير معروفة؛ تم التجاهل. |
+| المؤشر | int | إزاحة الأحرف غير المعروفة؛ تم التجاهل. |
 
 ### ReturnValue
 
-لا يُعيد أبدًا فعليًا، بل يرمي استثناءً بدلاً من ذلك.
+لا يعود أبداً فعلياً، بل يرمي استثناءً بدلاً من ذلك.
 
 ## انظر أيضًا
 
@@ -43,13 +43,13 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charUnknownHigh | char_t | الجزء العالي من زوج البديل الذي تسبب في الخطأ. |
-| charUnknownLow | char_t | الجزء المنخفض من زوج البديل الذي تسبب في الخطأ. |
-| الفهرس | int | إزاحة حرف غير معروف؛ تم تجاهلها. |
+| charUnknownHigh | char_t | الجزء العالي من زوج الاستبدال الذي تسبب في الخطأ. |
+| charUnknownLow | char_t | الجزء المنخفض من زوج الاستبدال الذي تسبب في الخطأ. |
+| المؤشر | int | إزاحة الحرف غير المعروف؛ تم التجاهل. |
 
 ### ReturnValue
 
-لا يُعيد أبدًا فعليًا، بل يرمي استثناءً بدلاً من ذلك.
+لا يعود أبداً فعلياً، بل يرمي استثناءً بدلاً من ذلك.
 
 ## انظر أيضًا
 

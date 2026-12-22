@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::DateTimeOffset::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::GetHashCode. يحصل على رمز التجزئة لكائن DateTimeOffset الحالي في C++."
+description: "طريقة System::DateTimeOffset::GetHashCode. يحصل على قيمة التجزئة للكائن DateTimeOffset الحالي في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system/datetimeoffset/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/gethashcode/
 ## DateTimeOffset::GetHashCode method
 
 
-يحصل على رمز التجزئة لكائن [DateTimeOffset](../) الحالي.
+يحصل على قيمة التجزئة للكائن [DateTimeOffset](../) الحالي.
 
 ```cpp
 int System::DateTimeOffset::GetHashCode() const

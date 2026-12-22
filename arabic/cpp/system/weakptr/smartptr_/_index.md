@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::WeakPtr::SmartPtr_"
+title: "System::WeakPtr::SmartPtr_ تعريف نوع"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::WeakPtr::SmartPtr_. اسم مستعار للفئة SmartPtr المقابلة في C++."
+description: "System::WeakPtr::SmartPtr_ تعريف نوع. اسم مستعار للفئة SmartPtr المقابلة في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/weakptr/smartptr_/

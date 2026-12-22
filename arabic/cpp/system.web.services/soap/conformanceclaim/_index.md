@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::ConformanceClaim حقل"
+title: "حقل System::Web::Services::Soap::ConformanceClaim"
 linktitle: "ConformanceClaim"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::ConformanceClaim حقل. قيمة السمة ''xmlns:wsi'' في C++."
+description: "حقل System::Web::Services::Soap::ConformanceClaim. قيمة السمة ''xmlns:wsi'' في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.web.services/soap/conformanceclaim/

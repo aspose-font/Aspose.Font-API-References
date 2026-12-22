@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds طريقة"
+title: "طريقة Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds طريقة. يرجع جميع معرفات الحروف المتاحة في الخط. غير مدعوم لنوع Type1MetricFont في C++."
+description: "طريقة Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds. يُرجِع جميع معرفات الحروف المتاحة في الخط. غير مدعوم لنوع Type1MetricFont في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.type1/type1metricfont/getallglyphids/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1metricfont/getallglyphids/
 ## Type1MetricFont::GetAllGlyphIds method
 
 
-يرجع جميع معرفات الحروف المتاحة في [Font](../../../aspose.font/font/). غير مدعوم لنوع [Type1MetricFont](../).
+يُرجِع جميع معرفات الحروف المتاحة في [Font](../../../aspose.font/font/). غير مدعوم لنوع [Type1MetricFont](../).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1M
 
 ### ReturnValue
 
-جميع معرفات الرموز، المتوفرة في [Font](../../../aspose.font/font/).
+جميع معرفات الرموز المتاحة في [Font](../../../aspose.font/font/).
 
 ## انظر أيضًا
 

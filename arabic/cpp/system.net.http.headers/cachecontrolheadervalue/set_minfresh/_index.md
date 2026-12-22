@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_minfresh/
 ## CacheControlHeaderValue::set_MinFresh method
 
 
-يضبط القيمة التي تحدد عمر الصلاحية.
+يضبط القيمة التي تحدد مدة صلاحية المحتوى.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh(Nullable<TimeSpan> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh(Nullable<
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<TimeSpan\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<TimeSpan\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Encoding::DecodeToGid طريقة"
+title: "طريقة Aspose::Font::Type1::Type1Encoding::DecodeToGid"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1Encoding::DecodeToGid طريقة. يحول Gid إلى unicode. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. على سبيل المثال: Type1''s id هو اسم الشكل، مثال على الفئة (GlyphStringId). TTF''s id هو فهرس عدد صحيح، مثال على الفئة (GlyphUInt32Id) في C++."
+description: "طريقة Aspose::Font::Type1::Type1Encoding::DecodeToGid. يحول Gid إلى Unicode. معرف الشكل هو رقم فريد لشكل، يعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم الشكل، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.type1/type1encoding/decodetogid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1encoding/decodetogid/
 ## Type1Encoding::DecodeToGid method
 
 
-يحول Gid إلى unicode. معرف الشكل هو رقم فريد للشكل، يعتمد على نوع الخط. على سبيل المثال: [Type1](../../)'s id هو اسم الشكل، مثال على الفئة ([GlyphStringId](../)) . TTF's id هو فهرس عدد صحيح، مثال على الفئة ([GlyphUInt32Id](../)) .
+يحول Gid إلى Unicode. معرف الشكل هو رقم فريد لشكل، يعتمد على نوع الخط. على سبيل المثال: معرف [Type1](../../) هو اسم الشكل، وهو مثال على الفئة ([GlyphStringId](../)). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGid(uint32_t charCode) override
@@ -19,11 +19,11 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToG
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل له. |
+| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الشكل المرتبط برمز الحرف الممرَّر.
+معرف الشكل المتعلق برمز الحرف الممرَّر.
 
 ## انظر أيضًا
 

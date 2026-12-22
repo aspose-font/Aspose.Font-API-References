@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::_ValueList::idx_get"
+title: "System::Collections::Generic::_ValueList::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::_ValueList::idx_get. يحصل على القيمة في الموضع المحدد في C++."
+description: "System::Collections::Generic::_ValueList::idx_get method. يحصل على القيمة في الموضع المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/_valuelist/idx_get/
@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | الفهرس للحصول على القيمة منه. |
+| index | int | [Index](../../../system/index/) للحصول على القيمة من. |
 
 ### ReturnValue
 

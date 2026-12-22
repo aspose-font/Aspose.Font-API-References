@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToUnixTimeSeconds طريقة"
+title: "طريقة System::DateTimeOffset::ToUnixTimeSeconds"
 linktitle: "ToUnixTimeSeconds"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::ToUnixTimeSeconds طريقة. يحصل على عدد الثواني المنقضية منذ بداية حقبة Unix في C++."
+description: "System::DateTimeOffset::ToUnixTimeSeconds method. يحصل على الثواني المنقضية منذ بداية حقبة Unix في C++."
 type: docs
 weight: 4800
 url: /ar/cpp/system/datetimeoffset/tounixtimeseconds/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/tounixtimeseconds/
 ## DateTimeOffset::ToUnixTimeSeconds method
 
 
-يحصل على الثواني المنقضية منذ بداية حقبة يونكس.
+يحصل على الثواني المنقضية منذ بداية حقبة Unix.
 
 ```cpp
 int64_t System::DateTimeOffset::ToUnixTimeSeconds() const

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::CurveTo::Transform طريقة"
-linktitle: "تحويل"
+linktitle: "Transform"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::RenderingPath::Transform طريقة. يحول الإحداثيات باستخدام مصفوفة التحويل في C++."
+description: "Aspose::Font::RenderingPath::CurveTo::Transform طريقة. يحول الإحداثيات باستخدام مصفوفة التحويل في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.renderingpath/curveto/transform/
@@ -13,13 +13,13 @@ url: /ar/cpp/aspose.font.renderingpath/curveto/transform/
 يحوّل الإحداثيات باستخدام مصفوفة التحويل.
 
 ```cpp
-void Aspose::Font::RenderingPath::CurveTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::CurveTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | System::SharedPtr\<TransformationMatrix\> | مصفوفة التحويل. |
+| المصفوفة | const System::SharedPtr\<TransformationMatrix\>\& | مصفوفة التحويل. |
 
 ## انظر أيضًا
 

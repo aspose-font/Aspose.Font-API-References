@@ -2,7 +2,7 @@
 title: "طريقة System::String::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::Contains. يتحقق مما إذا كانت السلسلة تحتوي على الحرف المعطى في C++."
+description: "طريقة System::String::Contains. تتحقق مما إذا كانت السلسلة تحتوي على الحرف المعطى في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/string/contains/
@@ -19,7 +19,7 @@ bool System::String::Contains(char16_t value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char16_t | البحث عن الحرف. |
+| القيمة | char16_t | البحث عن الحرف. |
 
 ### ReturnValue
 
@@ -50,7 +50,6 @@ bool System::String::Contains(const String &str) const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

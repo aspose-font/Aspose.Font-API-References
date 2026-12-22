@@ -10,7 +10,7 @@ url: /ar/cpp/system/boxedvalue/getunsignedlonglongvalue/
 ## BoxedValue::GetUnsignedLongLongValue method
 
 
-يرجع القيمة الرقمية للكائن المُغَلَّف إذا كان يمكن تحويله، وإلا صفر.
+يعيد القيمة الرقمية للكائن المُغَلَّف إذا كان يمكن تحويله، وإلا يعيد صفر.
 
 ```cpp
 uint64_t System::BoxedValue<T>::GetUnsignedLongLongValue() const override

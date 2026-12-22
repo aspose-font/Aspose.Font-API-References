@@ -33,7 +33,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const map_t &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| خريطة | const map_t\& | خريطة لنسخ البيانات منها. |
+| map | const map_t\& | الخريطة لنسخ البيانات منها. |
 
 ## انظر أيضًا
 
@@ -75,7 +75,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | القاموس المصدر. |
-| comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) كائن للاستخدام. |
+| comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) الكائن للاستخدام. |
 
 ## انظر أيضًا
 
@@ -109,7 +109,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 ## Dictionary::Dictionary(int) constructor
 
 
-تجاوز الذي يتCorrespond إلى إنشاء قاموس مُخصص مسبقًا؛ لا يقوم بأي تخصيص فعليًا.
+الإصدار الزائد الذي يتطابق مع إنشاء قاموس مُخصص مسبقًا؛ لا يقوم بأي تخصيص فعليًا.
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)

@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak()
 
 ### ReturnValue
 
-قيمة تُشير إلى ما إذا كانت النسخة الحالية مُصَدِّقًا ضعيفًا.
+قيمة تشير إلى ما إذا كان المثيل الحالي مُصَدِّقًا ضعيفًا.
 
 ## انظر أيضًا
 

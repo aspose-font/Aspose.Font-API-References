@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::UnboxToNullable طريقة"
+title: "طريقة System::ObjectExt::UnboxToNullable"
 linktitle: "UnboxToNullable"
 second_title: "Aspose.Font لـ C++"
-description: "System::ObjectExt::UnboxToNullable طريقة. يفتح تغليف الكائن إلى نوع قابل للإلغاء في C++."
+description: "طريقة System::ObjectExt::UnboxToNullable. تُزيل التغليف عن الكائن إلى نوع قابل للفراغ في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system/objectext/unboxtonullable/
 ---
 ## ObjectExt::UnboxToNullable method
 
 
-يفك تعبئة الكائن إلى نوع قابل للإلغاء.
+يفك تغليف الكائن إلى نوع قابل للفرغ.
 
 ```cpp
 template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const SmartPtr<Object> &obj, bool safe=true)
@@ -24,11 +24,11 @@ template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const Sm
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | obj | const SmartPtr\<Object\>\& | [Object](../../object/) للفك. |
-| آمن | bool | إذا كان true، أعد nullptr عند الفشل، وإلا ارمِ InvalidCastException. |
+| آمن | bool | إذا كان true، يُعيد nullptr عند الفشل، وإلا يرمي InvalidCastException. |
 
 ### ReturnValue
 
-قيمة قابلة للإلغاء غير مغلفة (قد تكون null).
+قيمة غير معبأة قابلة للفراغ (قد تكون null).
 
 ## انظر أيضًا
 

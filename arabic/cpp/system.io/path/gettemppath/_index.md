@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::GetTempPath"
+title: "System::IO::Path::GetTempPath طريقة"
 linktitle: "GetTempPath"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::GetTempPath. تُرجع مسار الدليل المؤقت للمستخدم الحالي في C++."
+description: "System::IO::Path::GetTempPath طريقة. تُرجِع مسار الدليل المؤقت للمستخدم الحالي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.io/path/gettemppath/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::RemoveRange طريقة"
+title: "طريقة System::Collections::Generic::List::RemoveRange"
 linktitle: "RemoveRange"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::RemoveRange طريقة. يزيل جزءًا من القائمة في C++."
+description: "طريقة System::Collections::Generic::List::RemoveRange. يزيل جزءًا من القائمة في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.collections.generic/list/removerange/
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::RemoveRange(int index, int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | موضع بداية الجزء. |
-| count | int | عدد العناصر التي سيتم إزالتها. |
+| المؤشر | int | موضع بداية الجزء. |
+| عدد | int | عدد العناصر التي سيتم إزالتها. |
 
 ## انظر أيضًا
 

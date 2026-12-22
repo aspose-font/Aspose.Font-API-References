@@ -19,7 +19,7 @@ static bool System::Guid::TryParse(const String &input, Guid &g)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | const String\& | السلسلة المراد تحويلها |
+| الإدخال | const String\& | السلسلة للتحويل |
 | g | Guid\& | إخراج كائن [Guid](../) إذا نجح. |
 
 ### ReturnValue
@@ -29,7 +29,6 @@ static bool System::Guid::TryParse(const String &input, Guid &g)
 ## انظر أيضًا
 
 * Class [String](../../string/)
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::get_IsSingleByte"
+title: "System::Text::Encoding::get_IsSingleByte طريقة"
 linktitle: "get_IsSingleByte"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::get_IsSingleByte. تتحقق مما إذا كان الترميز بايتًا واحدًا في C++."
+description: "System::Text::Encoding::get_IsSingleByte طريقة. يتحقق مما إذا كان الترميز بايتًا واحدًا في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.text/encoding/get_issinglebyte/

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetUtcOffset طريقة"
+title: "طريقة System::TimeZoneInfo::GetUtcOffset"
 linktitle: "GetUtcOffset"
 second_title: "Aspose.Font لـ C++"
-description: "System::TimeZoneInfo::GetUtcOffset طريقة. يحسب الفرق بين الوقت في هذه المنطقة الزمنية ومنطقة التوقيت العالمي UTC لتاريخ ووقت محددين في C++."
+description: "طريقة System::TimeZoneInfo::GetUtcOffset. يحسب الفرق بين الوقت في هذه المنطقة الزمنية ومنطقة UTC لتاريخ ووقت محددين في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system/timezoneinfo/getutcoffset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/getutcoffset/
 ## TimeZoneInfo::GetUtcOffset(const DateTimeOffset\&) const method
 
 
-يحسب الفرق بين الوقت في هذه المنطقة الزمنية والمنطقة الزمنية UTC لتاريخ ووقت محددين.
+يحسب الفرق بين الوقت في هذه المنطقة الزمنية ومنطقة UTC لتاريخ ووقت محددين.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffset(const DateTimeOffset &date_time_offset) const
@@ -35,7 +35,7 @@ TimeSpan System::TimeZoneInfo::GetUtcOffset(const DateTimeOffset &date_time_offs
 ## TimeZoneInfo::GetUtcOffset(DateTime) const method
 
 
-يحسب الفرق بين الوقت في هذه المنطقة الزمنية والمنطقة الزمنية UTC لتاريخ ووقت محددين.
+يحسب الفرق بين الوقت في هذه المنطقة الزمنية ومنطقة UTC لتاريخ ووقت محددين.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffset(DateTime date_time) const

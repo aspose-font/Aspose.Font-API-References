@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Reset طريقة"
-linktitle: "إعادة تعيين"
+title: "System::Drawing::Drawing2D::Matrix::Reset method"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::Matrix::Reset. تعيد ضبط المصفوفة التي يمثلها الكائن الحالي بحيث تصبح مصفوفة هوية في C++."
+description: "System::Drawing::Drawing2D::Matrix::Reset method. يعيد تعيين المصفوفة الممثلة بالكائن الحالي لتصبح مصفوفة هوية في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.drawing2d/matrix/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/reset/
 ## Matrix::Reset method
 
 
-يعيد تعيين المصفوفة الممثلة بواسطة الكائن الحالي لتصبح مصفوفة هوية.
+يعيد ضبط المصفوفة التي يمثلها الكائن الحالي لتصبح مصفوفة هوية.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Reset()

@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::ICollection::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ICollection::operator= method. عامل الإسناد بالنقل في C++."
+description: "طريقة System::Collections::Generic::ICollection::operator=. عامل الإسناد بالنقل في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.collections.generic/icollection/operator=/
@@ -24,7 +24,6 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICol
 ## انظر أيضًا
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::operator=(ICollection\&&) method
@@ -43,7 +42,6 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollectio
 
 ## انظر أيضًا
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

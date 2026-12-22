@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::Parse method"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::Parse method. يحول سلسلة مُمرَّرة إلى مثيل من فئة ViaHeaderValue في C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::Parse method. يحول سلسلة مُمرَّرة إلى كائن من فئة ViaHeaderValue في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/viaheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/viaheadervalue/parse/
 ## ViaHeaderValue::Parse method
 
 
-يحوِّل سلسلة مُمرَّرة إلى مثيل من الفئة [ViaHeaderValue](../).
+يحول سلسلة مُمرَّرة إلى كائن من الفئة [ViaHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<ViaHeaderValue> System::Net::Http::Headers::ViaHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<ViaHeaderValue> System::Net::Http::Headers::ViaHeaderVa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-مثال من الفئة [ViaHeaderValue](../).
+كائن من الفئة [ViaHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ViaHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

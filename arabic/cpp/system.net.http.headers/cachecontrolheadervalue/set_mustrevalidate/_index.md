@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate طريقة"
 linktitle: "set_MustRevalidate"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate method. يحدد القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate طريقة. يضبط القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_mustrevalidate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_mustrevalidate/
 ## CacheControlHeaderValue::set_MustRevalidate method
 
 
-يضبط القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من صحة إدخال الذاكرة المؤقتة عندما يصبح قديمًا.
+يضبط القيمة التي تحدد ما إذا كان الخادم يتطلب إعادة التحقق من إدخال الذاكرة المؤقتة عندما يصبح قديمًا.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate(bool value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MustRevalidate(boo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

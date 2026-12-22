@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformPoints طريقة"
+title: "طريقة System::Drawing::Drawing2D::Matrix::TransformPoints"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformPoints طريقة. يطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة في C++."
+description: "طريقة System::Drawing::Drawing2D::Matrix::TransformPoints. تُطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.drawing.drawing2d/matrix/transformpoints/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/transformpoints/
 ## Matrix::TransformPoints(const ArrayPtr\<Point\>\&) method
 
 
-يطبق التحويل الهندسي المحدد بالمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &pts)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط التي سيتم تحويلها |
+| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &
 ## Matrix::TransformPoints(const ArrayPtr\<PointF\>\&) method
 
 
-يطبق التحويل الهندسي المحدد بالمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> &pts)
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<PointF\>\& | مصفوفة تحتوي على النقاط التي سيتم تحويلها |
+| pts | const ArrayPtr\\<PointF\\>\\& | مصفوفة تحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> 
 ## Matrix::TransformPoints(const System::Details::ArrayView\<Point\>\&) method
 
 
-يطبق التحويل الهندسي المحدد بالمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::ArrayView<Point> &pts)
@@ -61,7 +61,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط التي سيتم تحويلها |
+| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 ## Matrix::TransformPoints(const System::Details::ArrayView\<PointF\>\&) method
 
 
-يطبق التحويل الهندسي المحدد بالمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق التحويل الهندسي المحدد بالمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::ArrayView<PointF> &pts)
@@ -81,7 +81,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على النقاط التي سيتم تحويلها |
+| pts | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 

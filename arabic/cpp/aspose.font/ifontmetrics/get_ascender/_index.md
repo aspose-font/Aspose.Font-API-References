@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::get_Ascender"
+title: "Aspose::Font::IFontMetrics::get_Ascender طريقة"
 linktitle: "get_Ascender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::get_Ascender. يحصل على قيمة الصاعد للخط بوحدات الخط في C++."
+description: "Aspose::Font::IFontMetrics::get_Ascender طريقة. يحصل على قيمة الصاعد للخط بوحدات الخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifontmetrics/get_ascender/

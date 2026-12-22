@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale طريقة"
 linktitle: "set_MaxStale"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale. تعيين القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية الصلاحية في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale طريقة. يحدد القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية الصلاحية في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxstale/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxstale/
 ## CacheControlHeaderValue::set_MaxStale method
 
 
-يضبط القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية.
+يضبط القيمة التي تحدد ما إذا كان العميل سيقبل الاستجابات المنتهية الصلاحية.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale(bool value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale(bool valu
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

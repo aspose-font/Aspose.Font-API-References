@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::NameValueHeaderValue::get_Value"
+title: "System::Net::Http::Headers::NameValueHeaderValue::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::NameValueHeaderValue::get_Value. يحصل على قيمة النسخة الحالية في C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::get_Value method. يحصل على قيمة المثال الحالي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/namevalueheadervalue/get_value/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/namevalueheadervalue/get_value/
 ## NameValueHeaderValue::get_Value method
 
 
-يحصل على قيمة النسخة الحالية.
+الحصول على قيمة النسخة الحالية.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::get_Value()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::get_Value()
 
 ### ReturnValue
 
-قيمة النسخة الحالية.
+قيمة المثال الحالي.
 
 ## انظر أيضًا
 

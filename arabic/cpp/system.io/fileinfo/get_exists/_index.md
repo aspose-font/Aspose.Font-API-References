@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::get_Exists طريقة"
 linktitle: "get_Exists"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::get_Exists طريقة. تُرجع قيمة تشير إلى ما إذا كان الملف موجودًا في C++."
+description: "طريقة System::IO::FileInfo::get_Exists. تُرجع قيمة تُشير إلى ما إذا كان الملف موجودًا في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/fileinfo/get_exists/

@@ -1,16 +1,16 @@
 ---
-title: "System::Text::StringBuilder::set_Length method"
+title: "System::Text::StringBuilder::set_Length طريقة"
 linktitle: "set_Length"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::StringBuilder::set_Length method. يقص أو يمدد مُنشئ السلسلة إلى الطول المحدد في C++."
+description: "System::Text::StringBuilder::set_Length طريقة. يقتطع أو يمدّ مُنشئ السلسلة إلى الطول المحدد في C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ar/cpp/system.text/stringbuilder/set_length/
 ---
 ## StringBuilder::set_Length method
 
 
-يقص أو يمد مُنشئ السلسلة إلى الطول المحدد.
+يقص أو يمدد مُنشئ السلسلة إلى الطول المحدد.
 
 ```cpp
 void System::Text::StringBuilder::set_Length(int len)

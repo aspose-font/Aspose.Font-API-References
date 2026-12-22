@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::FaultString حقل"
-linktitle: "FaultString"
+linktitle: "نص الخطأ"
 second_title: "Aspose.Font لـ C++"
 description: "System::Web::Services::Soap::Element::FaultString حقل. تمثيل السلسلة لاسم العنصر ''faultstring'' في C++."
 type: docs

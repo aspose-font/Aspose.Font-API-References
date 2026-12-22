@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::~TextWriter method"
+title: "System::IO::TextWriter::~TextWriter طريقة"
 linktitle: "~TextWriter"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::TextWriter::~TextWriter method. المدمر في C++."
+description: "System::IO::TextWriter::~TextWriter طريقة. المُدمّر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/textwriter/~textwriter/

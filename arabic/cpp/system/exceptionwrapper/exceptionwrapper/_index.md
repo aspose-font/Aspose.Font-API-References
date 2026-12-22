@@ -1,8 +1,8 @@
 ---
-title: "منشئ ExceptionWrapper في System::ExceptionWrapper"
+title: "منشئ System::ExceptionWrapper::ExceptionWrapper"
 linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ExceptionWrapper::ExceptionWrapper. منشئ يمرّر المعلمات إلى منشئي فئة Exception وينشئ مؤشرًا ذكيًا يحتفظ بنسخة جديدة من فئة Exception في C++."
+description: "منشئ System::ExceptionWrapper::ExceptionWrapper. المنشئ الذي يمرّر المعاملات إلى منشئي فئة Exception وينشئ مؤشرًا ذكيًا يحمل نسخة جديدة من فئة Exception في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/exceptionwrapper/exceptionwrapper/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/exceptionwrapper/exceptionwrapper/
 ## ExceptionWrapper::ExceptionWrapper(Args\&&...) constructor
 
 
-منشئ يمرّر المعلمات إلى منشئي فئة [Exception](../../exception/) وينشئ مؤشرًا ذكيًا يحتفظ بنسخة جديدة من فئة [Exception](../../exception/).
+منشئ يمرّر المعلمات إلى مُنشئات فئة [Exception](../../exception/) ويُنشئ مؤشرًا ذكيًا يحتفظ بنسخة جديدة من فئة [Exception](../../exception/).
 
 ```cpp
 template<typename ...,typename> System::ExceptionWrapper<T>::ExceptionWrapper(Args &&...args)
@@ -58,7 +58,6 @@ System::ExceptionWrapper<T>::ExceptionWrapper(const ExceptionWrapper &other)
 ## انظر أيضًا
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::ExceptionWrapper(ExceptionWrapper\&&) constructor
@@ -73,18 +72,17 @@ System::ExceptionWrapper<T>::ExceptionWrapper(ExceptionWrapper &&other) noexcept
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | ExceptionWrapper\&& | مثال آخر من فئة المغلف الذي يجب نقله. |
+| أخرى | ExceptionWrapper\&& | مثال آخر من فئة المغلف يجب نقله. |
 
 ## انظر أيضًا
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::ExceptionWrapper(std::nullptr_t) constructor
 
 
-ينشئ نسخة فارغة (null) من فئة [ExceptionWrapper](../) التي لا تمثل أي استثناء.
+ينشئ نسخة فارغة من فئة [ExceptionWrapper](../) التي لا تمثل أي استثناء.
 
 ```cpp
 System::ExceptionWrapper<T>::ExceptionWrapper(std::nullptr_t)

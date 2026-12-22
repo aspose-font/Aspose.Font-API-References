@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::BoxedValue::is"
+title: "System::BoxedValue::is طريقة"
 linktitle: "هو"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BoxedValue::is. تحدد ما إذا كان نوع القيمة المعبأة التي يمثلها الكائن الحالي هو **V** في C++."
+description: "System::BoxedValue::is طريقة. يحدد ما إذا كان نوع القيمة المعبأة التي يمثلها الكائن الحالي هو V في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system/boxedvalue/is/

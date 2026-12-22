@@ -2,7 +2,7 @@
 title: "طريقة System::IO::BasicSTDIOStreamWrapper::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSTDIOStreamWrapper::operator=. عامل إسناد النسخ. محذوف في C++."
+description: "طريقة System::IO::BasicSTDIOStreamWrapper::operator= . عامل إسناد نسخة. محذوف في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/basicstdiostreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDIOStreamWrapper & System::IO::BasicSTDIOStreamWrapper<T, typename>::oper
 
 ## انظر أيضًا
 
-* Class [BasicSTDIOStreamWrapper](../)
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

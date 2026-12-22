@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors"
 linktitle: "set_SurroundColors"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors. تُعيّن الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا PathGradientBrush في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors. تعيين الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا PathGradientBrush في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
 ## PathGradientBrush::set_SurroundColors method
 
 
-تُعيّن الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا [PathGradientBrush](../).
+تعيين الألوان التي تتطابق مع النقاط في المسار الذي يملأه هذا [PathGradientBrush](../).
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const ArrayPtr<Color> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const Arr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const ArrayPtr\<Color\>\& | مصفوفة من الألوان لتعيينها |
+| القيمة | const ArrayPtr\<Color\>\& | مصفوفة من الألوان لتعيينها |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method"
 linktitle: "نوع"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type. تُرجع مرجعًا إلى كائن [TypeInfo](../../typeinfo/) الذي يمثل معلومات نوع فئة MulticastDelegate في C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method. يعيد مرجعًا إلى كائن TypeInfo الذي يمثل معلومات نوع فئة MulticastDelegate في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/type/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/multicastdelegate_returntype(argumenttypes...)_/type/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method
 
 
-تُرجع مرجعًا إلى كائن [TypeInfo](../../typeinfo/) الذي يمثل معلومات نوع فئة MulticastDelegate.
+يعيد مرجعًا إلى كائن [TypeInfo](../../typeinfo/) الذي يمثل معلومات نوع فئة MulticastDelegate.
 
 ```cpp
 static const TypeInfo & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::Type()

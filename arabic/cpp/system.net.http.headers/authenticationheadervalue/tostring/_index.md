@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::ToString"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::ToString طريقة"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/authenticationheadervalue/tostring/
 ## AuthenticationHeaderValue::ToString method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 virtual String System::Net::Http::Headers::AuthenticationHeaderValue::ToString() const override

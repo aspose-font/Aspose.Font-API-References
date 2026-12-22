@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Flush طريقة"
+title: "System::IO::BinaryWriter::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryWriter::Flush طريقة. يفرغ دفق الإخراج في C++."
+description: "طريقة System::IO::BinaryWriter::Flush. تقوم بتفريغ دفق الإخراج في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/binarywriter/flush/

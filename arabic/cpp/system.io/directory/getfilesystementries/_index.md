@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Directory::GetFileSystemEntries"
 linktitle: "GetFileSystemEntries"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::GetFileSystemEntries. يبحث عن الملفات والأدلة التي تُطابق معايير البحث المحددة إما في الدليل المحدد أو في شجرة الدليل الكاملة المتجذرة في الدليل المحدد في C++."
+description: "طريقة System::IO::Directory::GetFileSystemEntries. تبحث عن الملفات والأدلة التي تُلبي معايير البحث المحددة إما في الدليل المحدد أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.io/directory/getfilesystementries/
@@ -20,7 +20,7 @@ static ArrayPtr<String> System::IO::Directory::GetFileSystemEntries(const String
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | مسار | const String\& | المسار الكامل أو النسبي إلى الدليل المراد البحث فيه |
-| searchPattern | const String\& | نمط الاسم للملفات والأدلة المراد البحث عنها |
+| searchPattern | const String\& | نمط اسم الملفات والأدلة للبحث عنها |
 | searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل المحدد فقط أو في شجرة الأدلة الكاملة المتجذرة في الدليل المحدد |
 
 ### ReturnValue

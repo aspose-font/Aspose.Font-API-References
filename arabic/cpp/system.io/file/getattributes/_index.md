@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::File::GetAttributes"
+title: "System::IO::File::GetAttributes method"
 linktitle: "GetAttributes"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::File::GetAttributes. تُرجع خصائص الكيان المحدد في C++."
+description: "System::IO::File::GetAttributes method. يُرجِع خصائص الكيان المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/file/getattributes/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/getattributes/
 ## File::GetAttributes method
 
 
-يعيد سمات الكيان المحدد.
+يعيد خصائص الكيان المحدد.
 
 ```cpp
 static FileAttributes System::IO::File::GetAttributes(const String &path)
@@ -19,7 +19,7 @@ static FileAttributes System::IO::File::GetAttributes(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الكيان الذي تُرجع خصائصه |
+| مسار | const String\& | مسار الكيان الذي تُرجَع خصائصه |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "طريقة System::SmartPtr::IsAliasingPtr"
 linktitle: "IsAliasingPtr"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::SmartPtr::IsAliasingPtr. تتحقق مما إذا كان المؤشر يشير إلى كائن آخر غير المملوك (تم إنشاؤه بواسطة مُنشئ aliasing) في C++."
+description: "طريقة System::SmartPtr::IsAliasingPtr. تتحقق مما إذا كان المؤشر يشير إلى كائن آخر غير المملوك (تم إنشاؤه بواسطة مُنشئ التسمية المستعارة) في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system/smartptr/isaliasingptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptr/isaliasingptr/
 ## SmartPtr::IsAliasingPtr method
 
 
-يتحقق مما إذا كان المؤشر يشير إلى كائن آخر غير المملوك (تم إنشاؤه بواسطة مُنشئ التسمية المستعارة).
+يتحقق مما إذا كان المؤشر يشير إلى كائن آخر غير المملوك (تم إنشاؤه بواسطة مُنشئ aliasing).
 
 ```cpp
 bool System::SmartPtr<T>::IsAliasingPtr() const
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsAliasingPtr() const
 
 ### ReturnValue
 
-صحيح إذا كان للمؤشر اختلاف بين الكائن المشير إليه والكائن المملوك، وإلا خطأ.
+صحيح إذا كان للمؤشر اختلاف بين الكائن المشار إليه والكائن المملوك، وإلا خطأ.
 
 ## انظر أيضًا
 

@@ -28,7 +28,6 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

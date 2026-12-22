@@ -2,7 +2,7 @@
 title: "حقل System::Uri::UriSchemeMailto"
 linktitle: "UriSchemeMailto"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Uri::UriSchemeMailto. يحدد أن الـ Uri هو عنوان بريد إلكتروني ويتم الوصول إليه عبر بروتوكول النقل البريدي البسيط (Simple Mail Transport Protocol) في C++."
+description: "حقل System::Uri::UriSchemeMailto. يحدد أن الـ Uri هو عنوان بريد إلكتروني ويتم الوصول إليه عبر Simple Mail Transport Protocol في C++."
 type: docs
 weight: 5200
 url: /ar/cpp/system/uri/urischememailto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/urischememailto/
 ## UriSchemeMailto field
 
 
-يحدد أن الـ [Uri](../) هو عنوان بريد إلكتروني ويتم الوصول إليه عبر بروتوكول النقل البريدي البسيط.
+يحدد أن الـ [Uri](../) هو عنوان بريد إلكتروني ويتم الوصول إليه عبر Simple Mail Transport Protocol.
 
 ```cpp
 static const String System::Uri::UriSchemeMailto

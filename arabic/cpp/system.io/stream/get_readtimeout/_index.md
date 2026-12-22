@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Stream::get_ReadTimeout"
 linktitle: "get_ReadTimeout"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Stream::get_ReadTimeout. يحصل على قيمة، بالميليثانية، تحدد المدة التي سيحاول فيها التيار القراءة قبل انتهاء المهلة في C++."
+description: "طريقة System::IO::Stream::get_ReadTimeout. تحصل على قيمة، بالميلي ثانية، تحدد المدة التي سيحاول فيها الدفق القراءة قبل انتهاء المهلة في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/stream/get_readtimeout/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stream/get_readtimeout/
 ## Stream::get_ReadTimeout method
 
 
-يحصل على قيمة، بالميليثانية، تحدد مدة محاولة التدفق للقراءة قبل انتهاء المهلة.
+يحصل على قيمة، بالمللي ثانية، تحدد المدة التي سيحاول فيها التدفق القراءة قبل انتهاء المهلة.
 
 ```cpp
 virtual int System::IO::Stream::get_ReadTimeout() const
@@ -19,7 +19,7 @@ virtual int System::IO::Stream::get_ReadTimeout() const
 
 ### ReturnValue
 
-قيمة بالمليثانية تحدد المدة التي سيحاول فيها التدفق القراءة قبل انتهاء المهلة.
+قيمة بالمليثانية تحدد المدة التي سيحاول فيها الدفق القراءة قبل انتهاء المهلة.
 
 ## انظر أيضًا
 

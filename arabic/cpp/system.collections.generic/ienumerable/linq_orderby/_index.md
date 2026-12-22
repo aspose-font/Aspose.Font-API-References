@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy method"
 linktitle: "LINQ_OrderBy"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة LINQ_OrderBy من فئة System::Collections::Generic::IEnumerable في C++."
+description: "كيفية استخدام طريقة LINQ_OrderBy في فئة System::Collections::Generic::IEnumerable في C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /ar/cpp/system.collections.generic/ienumerable/linq_orderby/
 ---
 ## IEnumerable::LINQ_OrderBy(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderBy(const Func\<T, Key\>\&) method
 
 
-يرتب عناصر التسلسل بترتيب تصاعدي وفقًا لقيم المفاتيح التي يختارها keySelector.
+يرتب عناصر التسلسل بترتيب تصاعدي وفقًا لقيم المفاتيح التي يحددها keySelector.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderBy(const Func<T, Key> &keySelector)
@@ -36,11 +36,11 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 | معامل | الوصف |
 | --- | --- |
-| keySelector | دالة لاستخراج المفتاح من عنصر. |
+| keySelector | دالة لاستخراج مفتاح من عنصر. |
 
 ### ReturnValue
 
-IOrderedEnumerable الذي يتم فرز عناصره وفقًا لمفتاح
+IOrderedEnumerable الذي يتم فيه ترتيب العناصر وفقًا لمفتاح
 
 ## انظر أيضًا
 

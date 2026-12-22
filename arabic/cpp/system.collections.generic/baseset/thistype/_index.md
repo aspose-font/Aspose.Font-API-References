@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::ThisType typedef"
+title: "System::Collections::Generic::BaseSet::ThisType تعريف نوع"
 linktitle: "ThisType"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseSet::ThisType typedef. النوع الذاتي في C++."
+description: "System::Collections::Generic::BaseSet::ThisType تعريف نوع. النوع الذاتي في C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /ar/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
@@ -13,7 +13,7 @@ url: /ar/cpp/system.collections.generic/baseset/thistype/
 النوع الذاتي.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
 ## انظر أيضًا

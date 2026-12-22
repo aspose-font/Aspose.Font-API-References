@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontsubset/set_subsetname/
 ## IFontSubset::set_SubsetName method
 
 
-اسم المجموعة. إذا تم تعيينه، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة.
+اسم المجموعة الفرعية. إذا تم تحديده، يستبدل اسم الخط الأصلي. وإلا سيُستخدم اسم الخط الأصلي كاسم للمجموعة الفرعية.
 
 ```cpp
 virtual void Aspose::Font::IFontSubset::set_SubsetName(System::String value)=0

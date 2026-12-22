@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::Ptr typedef"
+title: "System::IO::TextWriter::Ptr تعريف نوع"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::TextWriter::Ptr typedef. اسم مستعار لمؤشر مشترك إلى هذه الفئة في C++."
+description: "System::IO::TextWriter::Ptr تعريف نوع. اسم مستعار لمؤشر مشترك إلى هذا الصف في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/textwriter/ptr/

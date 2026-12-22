@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::ClosePath::get_Y"
+title: "Aspose::Font::RenderingPath::ClosePath::get_Y طريقة"
 linktitle: "get_Y"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::ClosePath::get_Y. تحصل على إحداثي y في C++."
+description: "Aspose::Font::RenderingPath::ClosePath::get_Y طريقة. يحصل على الإحداثي y في C++."
 type: docs
 weight: 600
 url: /ar/cpp/aspose.font.renderingpath/closepath/get_y/

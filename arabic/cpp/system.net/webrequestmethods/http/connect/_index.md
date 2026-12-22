@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::WebRequestMethods::Http::Connect"
-linktitle: "Connect"
+title: "System::Net::WebRequestMethods::Http::Connect حقل"
+linktitle: "الاتصال"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::WebRequestMethods::Http::Connect. تمثيل النص لطريقة ''CONNECT'' في HTTP بلغة C++."
+description: "System::Net::WebRequestMethods::Http::Connect حقل. تمثيل السلسلة للطريقة ''CONNECT'' في HTTP بلغة C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webrequestmethods/http/connect/

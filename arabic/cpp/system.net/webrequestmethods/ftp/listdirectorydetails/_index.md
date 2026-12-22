@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::ListDirectoryDetails حقل"
 linktitle: "ListDirectoryDetails"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::ListDirectoryDetails حقل. تمثيل السلسلة للطريقة ''LIST'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::ListDirectoryDetails حقل. التمثيل النصي للطريقة ''LIST'' لبروتوكول FTP في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net/webrequestmethods/ftp/listdirectorydetails/

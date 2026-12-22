@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::Version حقل"
-linktitle: "الإصدار"
+title: "حقل Aspose::Font::AssemblyConstants::Version"
+linktitle: "Version"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::AssemblyConstants::Version حقل. إصدار التجميع في C++."
+description: "حقل Aspose::Font::AssemblyConstants::Version. إصدار التجميع في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font/assemblyconstants/version/

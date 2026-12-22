@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Contains طريقة"
+title: "System::Collections::Generic::LinkedList::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
+description: "System::Collections::Generic::LinkedList::Contains method. يتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.collections.generic/linkedlist/contains/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | const T\& | العنصر للبحث عنه. |
+| element | const T\& | العنصر للبحث عنه. |
 
 ### ReturnValue
 
-صحيح إذا تم العثور على **element**، خطأ خلاف ذلك.
+صحيح إذا تم العثور على **element**، وإلا خطأ.
 
 ## انظر أيضًا
 

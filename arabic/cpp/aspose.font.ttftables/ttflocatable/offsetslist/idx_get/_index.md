@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get"
+title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get. يحصل على الإزاحة حسب الفهرس في C++."
+description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get طريقة. يسترجع الإزاحة حسب الفهرس في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttflocatable/offsetslist/idx_get/
@@ -19,7 +19,7 @@ uint32_t Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get(int32_t ind
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | فهرس الإزاحة. |
+| المؤشر | int32_t | فهرس الإزاحة. |
 
 ## انظر أيضًا
 

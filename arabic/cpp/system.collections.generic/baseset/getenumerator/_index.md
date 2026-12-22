@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseSet::GetEnumerator"
+title: "System::Collections::Generic::BaseSet::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseSet::GetEnumerator. ينشئ المُعدِّد في C++."
+description: "System::Collections::Generic::BaseSet::GetEnumerator طريقة. ينشئ عدادًا في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/baseset/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/baseset/getenumerator/
 ## BaseSet::GetEnumerator method
 
 
-ينشئ مُعدِّد.
+ينشئ المُعدِّد.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::BaseSet<T, SET_T>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::BaseSet<T, SET_T>::GetEnumerator() 
 
 ### ReturnValue
 
-عداد تم إنشاؤه حديثًا.
+العداد الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

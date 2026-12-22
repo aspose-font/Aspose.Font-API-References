@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::Contains"
+title: "System::Collections::Generic::List::Contains طريقة"
 linktitle: "Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::Contains. تتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
+description: "System::Collections::Generic::List::Contains طريقة. يتحقق مما إذا كان العنصر موجودًا في القائمة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/list/contains/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::List<T>::Contains(const T &item) const overri
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر، خطأ إذا لم يُعثر عليه.
+صحيح إذا تم العثور على العنصر، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

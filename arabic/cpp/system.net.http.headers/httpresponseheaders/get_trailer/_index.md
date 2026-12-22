@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer طريقة"
+title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Trailer"
 linktitle: "get_Trailer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer طريقة. يرجع قيمة رأس ''Trailer'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_Trailer. إرجاع قيمة رأس ''Trailer'' في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_trailer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_trailer/
 ## HttpResponseHeaders::get_Trailer method
 
 
-يعيد قيمة رأس 'Trailer'.
+يرجع قيمة من رأس 'Trailer'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers::HttpResponseHeaders::get_Trailer()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ### ReturnValue
 
-قيمة رأس 'Trailer'.
+قيمة رأس ''Trailer''.
 
 ## انظر أيضًا
 

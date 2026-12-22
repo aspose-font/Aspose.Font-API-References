@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::BaseSet::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseSet::CopyTo. ينسخ محتويات الهاش إلى عناصر المصفوفة الموجودة في C++."
+description: "طريقة System::Collections::Generic::BaseSet::CopyTo. ينسخ محتويات التجزئة إلى عناصر المصفوفة الموجودة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections.generic/baseset/copyto/
@@ -19,8 +19,8 @@ void System::Collections::Generic::BaseSet<T, SET_T>::CopyTo(ArrayPtr<T> arr, in
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| arr | ArrayPtr\<T\> | مصفوفة الوجهة. |
-| الفهرس | int | فهرس بداية مصفوفة الوجهة. |
+| arr | ArrayPtr\<T\> | المصفوفة الوجهة. |
+| المؤشر | int | فهرس بداية المصفوفة الوجهة. |
 
 ## انظر أيضًا
 

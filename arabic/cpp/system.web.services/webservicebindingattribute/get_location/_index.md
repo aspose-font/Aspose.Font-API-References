@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_Location method"
+title: "System::Web::Services::WebServiceBindingAttribute::get_Location طريقة"
 linktitle: "get_Location"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Location method. معلومات RTTI في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Location طريقة. معلومات RTTI في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services/webservicebindingattribute/get_location/
@@ -19,11 +19,11 @@ String System::Web::Services::WebServiceBindingAttribute::get_Location()
 
 ### ReturnValue
 
-الموقع حيث تم تعريف الربط.
+الموقع حيث يتم تعريف الربط.
 ## ملاحظات
 
 
-يحصل على الموقع حيث تم تعريف الربط.
+يحصل على الموقع حيث يتم تعريف الربط.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

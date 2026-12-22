@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_IsLocal طريقة"
+title: "طريقة System::Xml::Xsl::IXsltContextVariable::get_IsLocal"
 linktitle: "get_IsLocal"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_IsLocal طريقة. يعيد قيمة تشير إلى ما إذا كان المتغير محليًا في C++."
+description: "طريقة System::Xml::Xsl::IXsltContextVariable::get_IsLocal. تُرجع قيمة تشير إلى ما إذا كان المتغيّر محليًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xsl/ixsltcontextvariable/get_islocal/

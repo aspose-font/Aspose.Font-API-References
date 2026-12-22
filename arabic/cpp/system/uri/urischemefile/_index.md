@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Uri::UriSchemeFile"
+title: "System::Uri::UriSchemeFile حقل"
 linktitle: "UriSchemeFile"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Uri::UriSchemeFile. يحدد أن الـ Uri هو مؤشر إلى ملف في C++."
+description: "System::Uri::UriSchemeFile حقل. يحدد أن الـ Uri هو مؤشر إلى ملف في C++."
 type: docs
 weight: 4700
 url: /ar/cpp/system/uri/urischemefile/

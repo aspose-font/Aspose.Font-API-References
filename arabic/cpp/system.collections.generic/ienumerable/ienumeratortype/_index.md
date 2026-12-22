@@ -1,10 +1,10 @@
 ---
-title: "تعريف النوع System::Collections::Generic::IEnumerable::IEnumeratorType"
+title: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef"
 linktitle: "IEnumeratorType"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف النوع System::Collections::Generic::IEnumerable::IEnumeratorType. معلومات RTTI في C++."
+description: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef. معلومات RTTI في C++."
 type: docs
-weight: 3700
+weight: 4500
 url: /ar/cpp/system.collections.generic/ienumerable/ienumeratortype/
 ---
 ## IEnumeratorType typedef

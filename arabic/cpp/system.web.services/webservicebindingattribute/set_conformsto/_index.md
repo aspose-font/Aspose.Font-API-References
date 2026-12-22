@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo method"
+title: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo طريقة"
 linktitle: "set_ConformsTo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo method. يحدد مواصفة WSI في C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo طريقة. يضبط مواصفة WSI في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.web.services/webservicebindingattribute/set_conformsto/
@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_ConformsTo(System::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<WsiProfiles\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<WsiProfiles\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

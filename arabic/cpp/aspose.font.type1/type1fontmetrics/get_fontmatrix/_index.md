@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix طريقة. يحصل على مصفوفة تحويل الخط في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix. يحصل على مصفوفة تحويل الخط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_fontmatrix/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_fontmatrix/
 ## Type1FontMetrics::get_FontMatrix method
 
 
-يحصل على مصفوفة تحويل [Font](../../../aspose.font/font/).
+يحصل على مصفوفة تحويل [الخط](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<TransformationMatrix> Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix() override

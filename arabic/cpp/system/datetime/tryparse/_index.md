@@ -2,7 +2,7 @@
 title: "طريقة System::DateTime::TryParse"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة TryParse من فئة System::DateTime في C++."
+description: "كيفية استخدام طريقة TryParse لفئة System::DateTime في C++."
 type: docs
 weight: 6900
 url: /ar/cpp/system/datetime/tryparse/
@@ -23,7 +23,6 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -42,13 +41,12 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-تحوّل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ باستخدام معلومات تنسيق محددة للثقافة والنمط.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن [DateTime](../) المكافئ باستخدام معلومات تنسيق خاصة بالثقافة المحددة والنمط.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -73,13 +71,12 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatP
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, DateTime\&) method
 
 
-يحول تمثيل السلسلة المحدد لقيمة التاريخ والوقت إلى كائن [DateTime](../) المكافئ.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, DateTime &result)
@@ -99,7 +96,6 @@ static bool System::DateTime::TryParse(const String &s, DateTime &result)
 
 * Class [String](../../string/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, std::nullptr_t, Globalization::DateTimeStyles, DateTime\&) method
@@ -115,7 +111,6 @@ static bool System::DateTime::TryParse(const String &s, std::nullptr_t, Globaliz
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

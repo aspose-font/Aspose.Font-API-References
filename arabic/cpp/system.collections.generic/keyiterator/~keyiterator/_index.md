@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::KeyIterator::~KeyIterator"
+title: "System::Collections::Generic::KeyIterator::~KeyIterator طريقة"
 linktitle: "~KeyIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::KeyIterator::~KeyIterator. المُدمّر في C++."
+description: "System::Collections::Generic::KeyIterator::~KeyIterator طريقة. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/keyiterator/~keyiterator/

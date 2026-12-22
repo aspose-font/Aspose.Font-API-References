@@ -2,7 +2,7 @@
 title: "طريقة System::GC::GetTotalMemory"
 linktitle: "GetTotalMemory"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::GC::GetTotalMemory. تُرجع عدد البايتات من الذاكرة الخاصة المُخصصة حاليًا من قبل العملية الحالية في C++."
+description: "طريقة System::GC::GetTotalMemory. تُرجع عدد البايتات من الذاكرة الخاصة التي تم تخصيصها حاليًا بواسطة العملية الحالية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/gc/gettotalmemory/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/gc/gettotalmemory/
 ## GC::GetTotalMemory method
 
 
-يعيد عدد البايتات من الذاكرة الخاصة التي تم تخصيصها حاليًا بواسطة العملية الحالية.
+يرجع عدد البايتات من الذاكرة الخاصة المخصصة حاليًا من قبل العملية الحالية.
 
 ```cpp
 static int64_t System::GC::GetTotalMemory(bool force_full_collection)
@@ -23,7 +23,7 @@ static int64_t System::GC::GetTotalMemory(bool force_full_collection)
 
 ### ReturnValue
 
-عدد البايتات من الذاكرة الخاصة المُخصصة حاليًا من قبل العملية الحالية.
+عدد البايتات من الذاكرة الخاصة التي تم تخصيصها حاليًا بواسطة العملية الحالية.
 
 ## انظر أيضًا
 

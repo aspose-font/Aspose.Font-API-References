@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::set_OuterXml طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::set_OuterXml"
 linktitle: "set_OuterXml"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::set_OuterXml طريقة. يضبط الترميز الذي يمثل وسوم الفتح والإغلاق للعقدة الحالية وعقدها الفرعية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::set_OuterXml. تُحدد الترميز الذي يمثل وسوم الفتح والإغلاق للعقدة الحالية وعقدها الفرعية في C++."
 type: docs
 weight: 7700
 url: /ar/cpp/system.xml.xpath/xpathnavigator/set_outerxml/
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::set_OuterXml(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي سيتم تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Directory::SetLastAccessTime"
+title: "System::IO::Directory::SetLastAccessTime طريقة"
 linktitle: "SetLastAccessTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::SetLastAccessTime. تقوم بتعيين وقت الوصول الأخير للكيان المحدد كوقت محلي في C++."
+description: "System::IO::Directory::SetLastAccessTime طريقة. تُعيّن وقت الوصول الأخير للكيان المحدد كوقت محلي في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.io/directory/setlastaccesstime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/directory/setlastaccesstime/
 ## Directory::SetLastAccessTime method
 
 
-يضبط وقت الوصول الأخير للكيان المحدد كوقت محلي.
+يضبط وقت آخر وصول للكيان المحدد كوقت محلي.
 
 ```cpp
 static void System::IO::Directory::SetLastAccessTime(const String &path, DateTime date)
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetLastAccessTime(const String &path, DateTim
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي سيتم تعيين وقت الوصول الأخير له |
+| مسار | const String\& | الكيان الذي يُراد تعيين وقت وصوله الأخير |
 | date | DateTime | كائن [DateTime](../../../system/datetime/) يمثل الوقت الذي سيتم تعيينه كوقت محلي |
 
 ## انظر أيضًا

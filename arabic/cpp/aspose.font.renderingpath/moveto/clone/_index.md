@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::MoveTo::Clone"
-linktitle: "استنساخ"
+title: "Aspose::Font::RenderingPath::MoveTo::Clone طريقة"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::MoveTo::Clone. ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي في C++."
+description: "Aspose::Font::RenderingPath::MoveTo::Clone طريقة. ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.renderingpath/moveto/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/moveto/clone/
 ## MoveTo::Clone method
 
 
-ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي.
+ينشئ كائنًا جديدًا نسخة من المثيل الحالي.
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::MoveTo::Clone() override
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::MoveTo::Clone() o
 
 ### ReturnValue
 
-كائن جديد يكون نسخة من هذا المثيل.
+كائن جديد هو نسخة من هذا المثيل.
 
 ## انظر أيضًا
 

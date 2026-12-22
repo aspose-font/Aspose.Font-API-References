@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::MoveTo::CompareTo"
+title: "Aspose::Font::RenderingPath::MoveTo::CompareTo طريقة"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة CompareTo لفئة Aspose::Font::RenderingPath::MoveTo في C++."
+description: "كيفية استخدام طريقة CompareTo في فئة Aspose::Font::RenderingPath::MoveTo في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.renderingpath/moveto/compareto/

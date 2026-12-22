@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform طريقة"
+title: "طريقة System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform طريقة. يترجم التحول الهندسي المحلي بالأبعاد المحددة بالترتيب المحدد في C++."
+description: "طريقة System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform. تُترجم التحويل الهندسي المحلي بالأبعاد المحددة بالترتيب المحدد في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/translatetransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathgradientbrush/translatetransform/
 ## PathGradientBrush::TranslateTransform method
 
 
-ينقل التحويل الهندسي المحلي بالأبعاد المحددة وفق الترتيب المحدد.
+ينقل التحول الهندسي المحلي بالأبعاد المحددة وفق الترتيب المحدد.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform(float dx, float dy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -21,7 +21,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::TranslateTransform(float dx,
 | --- | --- | --- |
 | dx | float | قيمة الإزاحة في x |
 | dy | float | قيمة الإزاحة في y |
-| ترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
+| الترتيب | Drawing2D::MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

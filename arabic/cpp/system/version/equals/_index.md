@@ -10,7 +10,7 @@ url: /ar/cpp/system/version/equals/
 ## Version::Equals method
 
 
-يحدد ما إذا كانت أرقام الإصدارات الممثلة بواسطة الكائنين الحالي والمحدد متساوية.
+يحدد ما إذا كانت أرقام الإصدارات التي تمثّلها الكائنات الحالية والمحددة متساوية.
 
 ```cpp
 bool System::Version::Equals(const Version &ver) const
@@ -19,15 +19,14 @@ bool System::Version::Equals(const Version &ver) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ver | const Version\& | كائن [Version](../) للمقارنة مع الكائن الحالي |
+| ver | const Version\& | كائن [Version](../) لمقارنة الكائن الحالي به |
 
 ### ReturnValue
 
-صحيح إذا كانت أرقام الإصدارات الممثلة بواسطة الكائن الحالي والكائن المحدد متساوية، وإلا - خطأ
+صحيح إذا كانت أرقام الإصدارات التي يمثلها الكائن الحالي والكائن المحدد متساوية، وإلا - خطأ
 
 ## انظر أيضًا
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

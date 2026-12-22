@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::ComponentModel::BackgroundWorker::BackgroundWorker"
+title: "System::ComponentModel::BackgroundWorker::BackgroundWorker constructor"
 linktitle: "BackgroundWorker"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::ComponentModel::BackgroundWorker::BackgroundWorker. معلومات RTTI في C++."
+description: "System::ComponentModel::BackgroundWorker::BackgroundWorker constructor. معلومات RTTI في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.componentmodel/backgroundworker/backgroundworker/
@@ -19,7 +19,7 @@ System::ComponentModel::BackgroundWorker::BackgroundWorker()
 ## ملاحظات
 
 
-المُنشئ.
+منشئ.
 ## انظر أيضًا
 
 * Class [BackgroundWorker](../)

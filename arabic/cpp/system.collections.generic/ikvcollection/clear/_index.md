@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::IKVCollection::Clear"
-linktitle: "Clear"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IKVCollection::Clear. يحذف جميع العناصر من الحاوية في C++."
 type: docs

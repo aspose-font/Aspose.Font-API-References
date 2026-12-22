@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::BitConverter::Int64BitsToDouble"
+title: "System::BitConverter::Int64BitsToDouble method"
 linktitle: "Int64BitsToDouble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BitConverter::Int64BitsToDouble. تُرجع قيمة عددية عائمة ذات دقة مزدوجة تكون قيمتها مكافئة للقيمة في C++."
+description: "طريقة System::BitConverter::Int64BitsToDouble. تُرجع قيمة نقطية ذات دقة مزدوجة تكون قيمتها مكافئة للقيمة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/bitconverter/int64bitstodouble/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/bitconverter/int64bitstodouble/
 ## BitConverter::Int64BitsToDouble method
 
 
-يرجع قيمة عدد عائم بدقة مزدوجة تكون قيمتها مكافئة للقيمة.
+يعيد قيمة عدد عائم ذات دقة مزدوجة تكون قيمتها مساوية للقيمة.
 
 ```cpp
 static double System::BitConverter::Int64BitsToDouble(int64_t value)
@@ -19,7 +19,7 @@ static double System::BitConverter::Int64BitsToDouble(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | قيمة عدد صحيح 64‑بت يكون تمثيله الثنائي مساويًا لتمثيل القيمة المحددة |
+| القيمة | int64_t | قيمة عدد صحيح 64‑بت تكون تمثيلها الثنائي مساويًا لتمثيل القيمة المحددة |
 
 ### ReturnValue
 

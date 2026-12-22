@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::TryGetBuffer طريقة"
 linktitle: "TryGetBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::TryGetBuffer طريقة. تُرجِع مصفوفة من البايتات غير الموقَّعة التي تم إنشاء هذا الدفق منها في C++."
+description: "System::IO::MemoryStream::TryGetBuffer طريقة. يُرجع مصفوفة البايتات غير الموقعة التي تم إنشاء هذا الدفق منها في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.io/memorystream/trygetbuffer/
@@ -19,11 +19,11 @@ bool System::IO::MemoryStream::TryGetBuffer(ArraySegment<uint8_t> &buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | ArraySegment\\<uint8_t\\>\\& | مصفوفة بايت - معلمة إخراج. عندما تُعيد هذه الطريقة true، تُعيد مقطع مصفوفة البايت التي تم إنشاء هذا الدفق منها؛ عندما تُعيد false، تُضبط هذه المعلمة على القيمة الافتراضية. |
+| الذاكرة المؤقتة | ArraySegment\<uint8_t\>\& | مصفوفة بايت - معلمة إخراج. عندما تُعيد هذه الطريقة true، يكون مقطع مصفوفة البايتات الذي تم إنشاء هذا الدفق منه؛ عندما تُعيد false، تُضبط هذه المعلمة إلى القيمة الافتراضية. |
 
 ### ReturnValue
 
-True إذا نجحت عملية التحويل.
+صحيح إذا نجحت عملية التحويل.
 
 ## انظر أيضًا
 

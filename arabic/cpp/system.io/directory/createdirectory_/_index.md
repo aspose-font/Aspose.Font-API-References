@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Directory::CreateDirectory_"
 linktitle: "CreateDirectory_"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Directory::CreateDirectory_ . ينشئ جميع الأدلة في المسار المحدد إذا لم تكن موجودة في C++."
+description: "طريقة System::IO::Directory::CreateDirectory_ . تُنشئ جميع الأدلة في المسار المحدد إذا لم تكن موجودة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/directory/createdirectory_/

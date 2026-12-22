@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Security::Permissions::SecurityPermission::IsUnrestricted"
+title: "System::Security::Permissions::SecurityPermission::IsUnrestricted method"
 linktitle: "IsUnrestricted"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Security::Permissions::SecurityPermission::IsUnrestricted. يتحقق مما إذا كان الإذن غير مقيد في C++."
+description: "System::Security::Permissions::SecurityPermission::IsUnrestricted method. يتحقق مما إذا كان الإذن غير مقيد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.security.permissions/securitypermission/isunrestricted/

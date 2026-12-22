@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::GetAllGlyphIds method"
+title: "Aspose::Font::Font::GetAllGlyphIds طريقة"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Font::GetAllGlyphIds method. يعيد جميع معرفات الحروف المتوفرة في الخط. معرف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرف Type1 هو اسم حرف، وهو مثال على فئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على فئة (GlyphUInt32Id) في C++."
+description: "Aspose::Font::Font::GetAllGlyphIds طريقة. يرجع جميع glyph ids، المتوفرة في Font. glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف Type1'' هو اسم glyph، مثال من الفئة (GlyphStringId). معرف TTF'' هو فهرس int، مثال من الفئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/aspose.font/font/getallglyphids/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/font/getallglyphids/
 ## Font::GetAllGlyphIds method
 
 
-يعيد جميع معرفات الحروف المتوفرة في [Font](../). معرف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرف [Type1](../../../aspose.font.type1/) هو اسم حرف، وهو مثال على فئة ([GlyphStringId](../)). معرف TTF هو فهرس عدد صحيح، وهو مثال على فئة ([GlyphUInt32Id](../)).
+يرجع جميع glyph ids، المتوفرة في [Font](../). glyph id هو رقم فريد لحرف، يعتمد على نوع الخط. على سبيل المثال: معرف [Type1](../../../aspose.font.type1/)'s id هو اسم glyph، مثال من الفئة ([GlyphStringId](../)). معرف TTF هو فهرس int، مثال من الفئة ([GlyphUInt32Id](../)).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetAllGlyphIds() override=0
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetAllG
 
 ### ReturnValue
 
-معرفات الرموز.
+معرفات القوالب.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::BaseDictionary::idx_get"
+title: "System::Collections::Generic::BaseDictionary::idx_get طريقة"
 linktitle: "idx_get"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::BaseDictionary::idx_get. دالة جلب بالقيمة المفتاحية في C++."
+description: "طريقة System::Collections::Generic::BaseDictionary::idx_get. دالة الحصول على القيم حسب المفتاح في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.generic/basedictionary/idx_get/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/basedictionary/idx_get/
 ## BaseDictionary::idx_get method
 
 
-دالة الحصول بالمفتاح.
+دالة الحصول بمفتاح.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t &key) const override
@@ -19,7 +19,7 @@ mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const key_t\& | المفتاح للحصول على القيمة عنده. |
+| key | const key_t\& | المفتاح للحصول على القيمة عند. |
 
 ### ReturnValue
 

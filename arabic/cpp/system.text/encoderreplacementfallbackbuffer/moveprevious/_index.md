@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallbackBuffer::MovePrevious طريقة"
+title: "طريقة System::Text::EncoderReplacementFallbackBuffer::MovePrevious"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::MovePrevious طريقة. ينقل إلى الحرف السابق في C++."
+description: "طريقة System::Text::EncoderReplacementFallbackBuffer::MovePrevious. تنتقل إلى الحرف السابق في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/moveprevious/

@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerable::virtualizeEndIterator"
+title: "System::Collections::Generic::IEnumerable::virtualizeEndIterator method"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IEnumerable::virtualizeEndIterator. تحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
 type: docs
-weight: 3500
+weight: 4300
 url: /ar/cpp/system.collections.generic/ienumerable/virtualizeenditerator/
 ---
 ## IEnumerable::virtualizeEndIterator method
@@ -19,7 +19,7 @@ virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::vir
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

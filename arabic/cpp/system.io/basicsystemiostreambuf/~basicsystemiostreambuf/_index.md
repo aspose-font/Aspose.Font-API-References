@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf"
+title: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf طريقة"
 linktitle: "~BasicSystemIOStreamBuf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf. المُدمّر في C++."
+description: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf طريقة. المُدمّر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/basicsystemiostreambuf/~basicsystemiostreambuf/

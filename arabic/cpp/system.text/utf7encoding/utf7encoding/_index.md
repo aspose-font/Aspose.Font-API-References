@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf7encoding/utf7encoding/
 ## UTF7Encoding::UTF7Encoding() constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF7Encoding::UTF7Encoding()
@@ -24,7 +24,7 @@ System::Text::UTF7Encoding::UTF7Encoding()
 ## UTF7Encoding::UTF7Encoding(bool) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::UTF7Encoding::UTF7Encoding(bool allow_optionals)
@@ -33,7 +33,7 @@ System::Text::UTF7Encoding::UTF7Encoding(bool allow_optionals)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| allow_optionals | bool | ما إذا كان يجب ترميز (false) الأحرف التي يُسمح بتركها غير مُشفّرة أو تركها كما هي (true). |
+| allow_optionals | bool | ما إذا كان يجب ترميز (false) الأحرف المسموح لها بالبقاء غير مُرمّزة أو تركها كما هي (true). |
 
 ## انظر أيضًا
 

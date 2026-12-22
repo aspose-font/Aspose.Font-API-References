@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_Extension method"
+title: "System::IO::FileSystemInfo::get_Extension طريقة"
 linktitle: "get_Extension"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::FileSystemInfo::get_Extension. تُرجع امتداد الملف المُمَثَّل بواسطة الكائن الحالي في C++."
+description: "System::IO::FileSystemInfo::get_Extension طريقة. تُرجع امتداد الملف المُمَثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/filesysteminfo/get_extension/

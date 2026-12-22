@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_CreationTimeUtc طريقة"
+title: "طريقة System::IO::FileSystemInfo::set_CreationTimeUtc"
 linktitle: "set_CreationTimeUtc"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileSystemInfo::set_CreationTimeUtc طريقة. يضبط وقت الإنشاء للكيان الممثَّل بواسطة الكائن الحالي كوقت UTC في C++."
+description: "طريقة System::IO::FileSystemInfo::set_CreationTimeUtc. تُعيّن وقت الإنشاء للكيان الممثَّل بواسطة الكائن الحالي كوقت UTC في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.io/filesysteminfo/set_creationtimeutc/

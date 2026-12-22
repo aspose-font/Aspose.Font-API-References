@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Close method"
+title: "System::IO::StringReader::Close طريقة"
 linktitle: "Close"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::StringReader::Close. تغلق الدفق في C++."
+description: "System::IO::StringReader::Close طريقة. يغلق الدفق في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/stringreader/close/

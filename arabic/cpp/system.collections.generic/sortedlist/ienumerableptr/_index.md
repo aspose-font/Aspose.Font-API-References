@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::IEnumerablePtr تعريف نوع"
+title: "System::Collections::Generic::SortedList::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::IEnumerablePtr typedef. مجموعة من نفس نوع الأزواج في C++."
+description: "System::Collections::Generic::SortedList::IEnumerablePtr typedef. مجموعة من أزواج من نفس النوع في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.collections.generic/sortedlist/ienumerableptr/

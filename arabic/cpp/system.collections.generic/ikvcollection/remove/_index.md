@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::IKVCollection::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::IKVCollection::Remove. يزيل العنصر من الحاوية في C++."
 type: docs
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Remove(const T &ite
 
 ### ReturnValue
 
-صحيح إذا تم العثور على العنصر وإزالته، وإلا خاطئ.
+صحيح إذا تم العثور على العنصر وإزالته، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

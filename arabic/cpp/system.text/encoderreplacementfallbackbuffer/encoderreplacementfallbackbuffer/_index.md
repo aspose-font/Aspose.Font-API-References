@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer منشئ"
+title: "منشئ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer"
 linktitle: "EncoderReplacementFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer منشئ. منشئ في C++."
+description: "منشئ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/encoderreplacementfallbackbuffer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderreplacementfallbackbuffer/encoderreplacementfall
 ## EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer(const EncoderReplacementFallbackPtr &fallback)
@@ -19,7 +19,7 @@ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العودة الاحتياطية | const EncoderReplacementFallbackPtr\& | العودة الاحتياطية للحصول على المعلومات من. |
+| العودة | const EncoderReplacementFallbackPtr\& | العودة للحصول على المعلومات من. |
 
 ## انظر أيضًا
 

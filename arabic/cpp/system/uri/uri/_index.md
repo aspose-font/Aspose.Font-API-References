@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Uri::Uri"
+title: "System::Uri::Uri منشئ"
 linktitle: "Uri"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Uri::Uri. يُنشئ كائن Uri من الـ URIs الأساسية والنسبية المحددة في C++."
+description: "System::Uri::Uri منشئ. يُنشئ كائن Uri من القاعدة والـ URIs النسبية المحددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/uri/uri/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/uri/
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) constructor
 
 
-ينشئ كائن [Uri](../) من الـ URI الأساسي والـ URIs النسبية المحددة.
+ينشئ كائن [Uri](../) من القاعدة المحددة و URI النسبي.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUri)
@@ -19,20 +19,19 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseUri | const SharedPtr\<Uri\>\& | الـ URI الأساسي |
-| relativeUri | const SharedPtr\<Uri\>\& | الـ URI النسبي الذي يُضاف إلى الـ URI الأساسي |
+| baseUri | const SharedPtr\<Uri\>\& | URI القاعدة |
+| relativeUri | const SharedPtr\<Uri\>\& | URI النسبي الذي يُضاف إلى URI القاعدة |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&) constructor
 
 
-ينشئ كائن [Uri](../) من الـ URI الأساسي والـ URIs النسبية المحددة.
+ينشئ كائن [Uri](../) من القاعدة المحددة و URI النسبي.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
@@ -41,13 +40,12 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseUri | const SharedPtr\<Uri\>\& | الـ URI الأساسي |
-| relativeUri | const String\& | الـ URI النسبي الذي يُضاف إلى الـ URI الأساسي |
+| baseUri | const SharedPtr\<Uri\>\& | URI القاعدة |
+| relativeUri | const String\& | URI النسبي الذي يُضاف إلى URI القاعدة |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -55,7 +53,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&, bool) constructor
 
 
-يُنشئ كائن [Uri](../) من الكائن [Uri](../) المحدد الذي يمثل الـ URI الأساسي وتمثيل السلسلة للـ URI النسبي؛ تُحدِّد إحدى الوسائط ما إذا كان يجب تهجئة الـ URI.
+ينشئ كائن [Uri](../) من كائن [Uri](../) المحدد الذي يمثل عنوان URI الأساسي وتمثيل السلسلة للـ URI النسبي؛ يُحدِّد وسيط ما إذا كان يجب هروب الـ URI.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool dontEscape)
@@ -64,14 +62,13 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| baseUri | const SharedPtr\<Uri\>\& | الـ URI الأساسي |
-| relativeUri | const String\& | الـ URI النسبي الذي يُضاف إلى الـ URI الأساسي |
-| dontEscape | bool | يحدد ما إذا كان يجب عدم تهجئة الـ URI |
+| baseUri | const SharedPtr\<Uri\>\& | URI القاعدة |
+| relativeUri | const String\& | URI النسبي الذي يُضاف إلى URI القاعدة |
+| dontEscape | bool | يحدد ما إذا كان يجب عدم هروب الـ URI |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 ## Uri::Uri(const String\&) constructor
 
 
-يُنشئ كائن [Uri](../) يمثل الـ URI المحدد.
+ينشئ كائن [Uri](../) يمثل الـ URI المحدد.
 
 ```cpp
 System::Uri::Uri(const String &uriString)
@@ -88,7 +85,7 @@ System::Uri::Uri(const String &uriString)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uriString | const String\& | سلسلة الـ URI التي سيتم تمثيلها بواسطة الكائن الجاري إنشاؤه |
+| uriString | const String\& | سلسلة URI التي سيُمثلها الكائن الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -99,7 +96,7 @@ System::Uri::Uri(const String &uriString)
 ## Uri::Uri(const String\&, bool) constructor
 
 
-يُنشئ كائن [Uri](../) يمثل الـ URI المحدد؛ تُحدِّر إحدى الوسائط ما إذا كان يجب تهجئة الـ URI.
+ينشئ كائن [Uri](../) يمثل الـ URI المحدد؛ يُحدِّد وسيط ما إذا كان يجب هروب الـ URI.
 
 ```cpp
 System::Uri::Uri(const String &uriString, bool dontEscape)
@@ -108,8 +105,8 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uriString | const String\& | سلسلة الـ URI التي سيتم تمثيلها بواسطة الكائن الجاري إنشاؤه |
-| dontEscape | bool | يحدد ما إذا كان يجب عدم تهجئة الـ URI |
+| uriString | const String\& | سلسلة URI التي سيُمثلها الكائن الجاري إنشاؤه |
+| dontEscape | bool | يحدد ما إذا كان يجب عدم هروب الـ URI |
 
 ## انظر أيضًا
 
@@ -120,7 +117,7 @@ System::Uri::Uri(const String &uriString, bool dontEscape)
 ## Uri::Uri(const String\&, UriKind) constructor
 
 
-ينشئ كائن [Uri](../) يمثل الـ URI المحدد؛ معلمة تحدد نوع الـ URI.
+ينشئ كائن [Uri](../) يمثل URI المحدد؛ يُحدِّد معامل نوع URI.
 
 ```cpp
 System::Uri::Uri(const String &uriString, UriKind uriKind)
@@ -129,8 +126,8 @@ System::Uri::Uri(const String &uriString, UriKind uriKind)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| uriString | const String\& | سلسلة الـ URI التي سيتم تمثيلها بواسطة الكائن الجاري إنشاؤه |
-| uriKind | UriKind | يحدد نوع الـ URI |
+| uriString | const String\& | سلسلة URI التي سيُمثلها الكائن الجاري إنشاؤه |
+| uriKind | UriKind | يحدد نوع URI |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::GetGlyphBBox"
+title: "Aspose::Font::FontMetrics::GetGlyphBBox طريقة"
 linktitle: "GetGlyphBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::GetGlyphBBox. تُرجع BBox للحرف. تُرجع FontBBox إذا لم يُحدد BBox للحرف. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط المحدد في C++."
+description: "Aspose::Font::FontMetrics::GetGlyphBBox طريقة. يرجع BBox للرمز. يرجع FontBBox إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font/fontmetrics/getglyphbbox/
@@ -10,20 +10,20 @@ url: /ar/cpp/aspose.font/fontmetrics/getglyphbbox/
 ## FontMetrics::GetGlyphBBox method
 
 
-تُرجع BBox للحرف. تُرجع [FontBBox](../../fontbbox/) إذا لم يُحدد BBox للحرف. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط المحدد.
+يرجع BBox للرمز. يرجع [FontBBox](../../fontbbox/) إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط.
 
 ```cpp
-System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | معرف الحرف. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | معرف الرمز. |
 
 ### ReturnValue
 
-BBox الحرف.
+BBox للرمز.
 
 ## انظر أيضًا
 

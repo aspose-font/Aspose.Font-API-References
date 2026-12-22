@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MinValue حقل"
-linktitle: "القيمة الصغرى"
+title: "حقل System::DateTimeOffset::MinValue"
+linktitle: "MinValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::MinValue حقل. يحصل على أقدم قيمة DateTimeOffset في C++."
+description: "حقل System::DateTimeOffset::MinValue. يحصل على أقدم قيمة DateTimeOffset في C++."
 type: docs
 weight: 6300
 url: /ar/cpp/system/datetimeoffset/minvalue/

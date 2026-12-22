@@ -2,7 +2,7 @@
 title: "طريقة System::IO::BinaryReader::ReadInt32"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BinaryReader::ReadInt32. تقرأ 4 بايتات من تدفق الإدخال وتعيدها كقيمة عدد صحيح 32‑بت في C++."
+description: "طريقة System::IO::BinaryReader::ReadInt32. تقرأ 4 بايتات من تدفق الإدخال وتعيدها كقيمة عددية صحيحة 32‑بت في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.io/binaryreader/readint32/
@@ -19,7 +19,7 @@ virtual int System::IO::BinaryReader::ReadInt32()
 
 ### ReturnValue
 
-قيمة عدد صحيح 132‑بت تم قراءتها
+قيمة عددية صحيحة 132‑بت تم قراءتها
 
 ## انظر أيضًا
 

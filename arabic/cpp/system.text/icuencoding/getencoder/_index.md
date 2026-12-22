@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::ICUEncoding::GetEncoder"
+title: "System::Text::ICUEncoding::GetEncoder طريقة"
 linktitle: "GetEncoder"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::ICUEncoding::GetEncoder. الحصول على مشفر يوجه الطلبات إلى هذا الكائن في C++."
+description: "System::Text::ICUEncoding::GetEncoder طريقة. احصل على مشفر يوجه الطلبات إلى هذا الكائن في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.text/icuencoding/getencoder/

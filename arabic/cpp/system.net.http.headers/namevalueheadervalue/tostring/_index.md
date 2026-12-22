@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/namevalueheadervalue/tostring/
 ## NameValueHeaderValue::ToString() const method
 
 
-تمثيل لطريقة C# [Object.ToString()](../../../system/object/tostring/) . يتيح تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../../system/object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::ToString() const override
@@ -30,7 +30,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::ToString() const overri
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool) method
 
 
-يعيد تمثيلًا نصيًا لمجموعة كائنات فئة NameValueHeaderValue.
+إرجاع تمثيل نصي لمجموعة نسخ الفئة NameValueHeaderValue-class.
 
 ```cpp
 static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator)
@@ -39,13 +39,13 @@ static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيم | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | مجموعة كائنات فئة NameValueHeaderValue. |
+| قِيَم | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | مجموعة مثيلات الفئة NameValueHeaderValue. |
 | فاصل | char16_t | فاصل نصي. |
-| leadingSeparator | bool | القيمة التي تشير إلى ما إذا كان يجب إضافة الفاصل النصي قبل العنصر الأول في المجموعة. |
+| leadingSeparator | bool | القيمة التي تشير إلى ما إذا كان يجب إضافة فاصل النص قبل العنصر الأول في المجموعة. |
 
 ### ReturnValue
 
-تمثيل نصي لمجموعة كائنات فئة NameValueHeaderValue.
+تمثيل نصي لمجموعة مثيلات فئة NameValueHeaderValue.
 
 ## انظر أيضًا
 
@@ -53,13 +53,12 @@ static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System:
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
 * Class [NameValueHeaderValue](../)
-* Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
 ## NameValueHeaderValue::ToString(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>, char16_t, bool, System::SharedPtr\<Text::StringBuilder\>) method
 
 
-يعيد تمثيلًا نصيًا لمجموعة كائنات فئة NameValueHeaderValue.
+إرجاع تمثيل نصي لمجموعة نسخ الفئة NameValueHeaderValue-class.
 
 ```cpp
 static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::SharedPtr<ObjectCollection<System::SharedPtr<NameValueHeaderValue>>> values, char16_t separator, bool leadingSeparator, System::SharedPtr<Text::StringBuilder> destination)
@@ -68,16 +67,15 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيم | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | مجموعة كائنات فئة NameValueHeaderValue. |
+| قِيَم | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | مجموعة مثيلات الفئة NameValueHeaderValue. |
 | فاصل | char16_t | فاصل نصي. |
-| leadingSeparator | bool | القيمة التي تشير إلى ما إذا كان يجب إضافة الفاصل النصي قبل العنصر الأول في المجموعة. |
-| destination | System::SharedPtr\<Text::StringBuilder\> | كائن سيتم تعيين تمثيل نصي له. |
+| leadingSeparator | bool | القيمة التي تشير إلى ما إذا كان يجب إضافة فاصل النص قبل العنصر الأول في المجموعة. |
+| الوجهة | System::SharedPtr\<Text::StringBuilder\> | مثال سيُعيّن إليه تمثيل نصي. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [StringBuilder](../../../system.text/stringbuilder/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "الطريقة System::Diagnostics::PerformanceCounter::NextValue"
+title: "System::Diagnostics::PerformanceCounter::NextValue طريقة"
 linktitle: "NextValue"
 second_title: "Aspose.Font لـ C++"
-description: "الطريقة System::Diagnostics::PerformanceCounter::NextValue. يحصل على القيمة المقاسة التالية في C++."
+description: "طريقة System::Diagnostics::PerformanceCounter::NextValue. يحصل على القيمة المقاسة التالية في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.diagnostics/performancecounter/nextvalue/

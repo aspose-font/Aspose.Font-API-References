@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::get_Position طريقة"
+title: "طريقة System::IO::UnmanagedMemoryStream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::UnmanagedMemoryStream::get_Position طريقة. تُرجع الموضع الحالي للتدفق في C++."
+description: "طريقة System::IO::UnmanagedMemoryStream::get_Position. تُرجع الموضع الحالي للدفق في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.io/unmanagedmemorystream/get_position/

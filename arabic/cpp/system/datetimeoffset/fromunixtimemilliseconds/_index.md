@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTimeOffset::FromUnixTimeMilliseconds"
+title: "System::DateTimeOffset::FromUnixTimeMilliseconds طريقة"
 linktitle: "FromUnixTimeMilliseconds"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::FromUnixTimeMilliseconds. تحويل وقت Unix إلى كائن DateTimeOffset في C++."
+description: "System::DateTimeOffset::FromUnixTimeMilliseconds طريقة. تحويل وقت يونكس إلى كائن DateTimeOffset في C++."
 type: docs
 weight: 5100
 url: /ar/cpp/system/datetimeoffset/fromunixtimemilliseconds/
@@ -19,15 +19,14 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeMilliseconds(int64_t m
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ميليثواني | int64_t | وقت Unix (عدد المللي ثانية المنقضية منذ 1970-01-01). |
+| ملليثواني | int64_t | وقت يونكس (عدد الملليثواني المنقضية منذ 1970-01-01). |
 
 ### ReturnValue
 
-التاريخ والوقت مع إزاحة صفر.
+التاريخ والوقت مع إزاحة صفرية.
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

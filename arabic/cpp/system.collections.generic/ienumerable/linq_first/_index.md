@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_First method"
+title: "طريقة System::Collections::Generic::IEnumerable::LINQ_First"
 linktitle: "LINQ_First"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_First method. يعيد العنصر الأول من تسلسل في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_First. تُرجع العنصر الأول من تسلسل في C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /ar/cpp/system.collections.generic/ienumerable/linq_first/
 ---
 ## IEnumerable::LINQ_First() method
 
 
-يعيد العنصر الأول في التسلسل.
+يعيد العنصر الأول في تسلسل.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_First()
@@ -29,7 +29,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_First()
 ## IEnumerable::LINQ_First(const Func\<T, bool\>\&) method
 
 
-يعيد العنصر الأول في التسلسل الذي يفي بالشرط المحدد.
+يعيد العنصر الأول في تسلسل الذي يحقق الشرط المحدد.
 
 ```cpp
 T System::Collections::Generic::IEnumerable<T>::LINQ_First(const Func<T, bool> &predicate)
@@ -38,7 +38,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_First(const Func<T, bool> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| predicate | const Func\<T, bool\>\& | دالة لاختبار كل عنصر وفق شرط. |
+| دالة شرطية | const Func\<T, bool\>\& | دالة لاختبار كل عنصر وفق شرط. |
 
 ### ReturnValue
 

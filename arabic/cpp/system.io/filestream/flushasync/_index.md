@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/filestream/flushasync/
 ## FileStream::FlushAsync method
 
 
-يمسح بشكل غير متزامن جميع المخازن المؤقتة لهذا الدفق، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
+يمسح جميع المخازن المؤقتة لهذا التدفق بشكل غير متزامن، مما يؤدي إلى كتابة أي بيانات مخزنة مؤقتًا إلى الجهاز الأساسي، ويراقب طلبات الإلغاء.
 
 ```cpp
 TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &cancellationToken) override
@@ -19,11 +19,11 @@ TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\& | الرمز المميز لمراقبة طلبات الإلغاء. |
+| cancellationToken | const Threading::CancellationToken\& | الرمز لمراقبة طلبات الإلغاء. |
 
 ### ReturnValue
 
-مهمة تمثل عملية المسح غير المتزامنة.
+مهمة تمثل عملية التفريغ غير المتزامنة.
 
 ## انظر أيضًا
 

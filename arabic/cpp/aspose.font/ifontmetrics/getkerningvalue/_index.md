@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::GetKerningValue"
+title: "Aspose::Font::IFontMetrics::GetKerningValue طريقة"
 linktitle: "GetKerningValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::GetKerningValue. تُعيد قيمة التباعد بين الأحرف للزوج الرمزي في C++."
+description: "Aspose::Font::IFontMetrics::GetKerningValue طريقة. يرجع قيمة التتبع لزوج الرموز في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/aspose.font/ifontmetrics/getkerningvalue/
@@ -10,21 +10,21 @@ url: /ar/cpp/aspose.font/ifontmetrics/getkerningvalue/
 ## IFontMetrics::GetKerningValue method
 
 
-يرجع قيمة التباعد بين الشكلين.
+يرجع قيمة kerning للزوج من glyphs.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId)=0
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | الرمز الأول في الزوج. |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | حجم [Font](../../font/). |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | الرمز الأول في الزوج. |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../font/) حجم. |
 
 ### ReturnValue
 
-قيمة kerning.
+قيمة التباعد.
 
 ## انظر أيضًا
 

@@ -19,12 +19,12 @@ int System::String::FastToAscii(char buffer[], int buffer_size) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | char | مخزن لتخزين السلسلة الناتجة. |
+| الذاكرة المؤقتة | char | مخزن لتخزين السلسلة الناتجة. |
 | buffer_size | int | حجم [Buffer](../../buffer/). |
 
 ### ReturnValue
 
-طول السلسلة الناتجة أو -1 إذا لم تكن [String](../) سلسلة ASCII.
+طول السلسلة الناتجة أو -1 إذا كان [String](../) ليس سلسلة ASCII.
 
 ## انظر أيضًا
 

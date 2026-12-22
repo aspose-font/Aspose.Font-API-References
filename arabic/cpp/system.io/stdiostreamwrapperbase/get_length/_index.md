@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::STDIOStreamWrapperBase::get_Length"
+title: "System::IO::STDIOStreamWrapperBase::get_Length طريقة"
 linktitle: "get_Length"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::STDIOStreamWrapperBase::get_Length. تُرجع طول التدفق في C++."
+description: "System::IO::STDIOStreamWrapperBase::get_Length طريقة. تُرجع طول التدفق في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/stdiostreamwrapperbase/get_length/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stdiostreamwrapperbase/get_length/
 ## STDIOStreamWrapperBase::get_Length method
 
 
-يعيد طول الدفق.
+يرجع طول الدفق.
 
 ```cpp
 virtual int64_t System::IO::STDIOStreamWrapperBase<T, typename>::get_Length() const override

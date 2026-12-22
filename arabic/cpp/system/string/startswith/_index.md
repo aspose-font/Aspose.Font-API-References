@@ -2,9 +2,9 @@
 title: "طريقة System::String::StartsWith"
 linktitle: "StartsWith"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::StartsWith. تتحقق مما إذا كانت السلسلة تبدأ بالمقاطع المحددة في C++."
+description: "طريقة System::String::StartsWith. تتحقق مما إذا كانت السلسلة تبدأ بالمقطع الفرعي المحدد في C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ar/cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::StartsWith(const String &value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة البحث. |
+| القيمة | const String\& | سلسلة البحث. |
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة تبدأ بالمقاطع المحددة، خطأ خلاف ذلك.
+صحيح إذا بدأت السلسلة بالمقطع الفرعي المحدد، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,17 +42,16 @@ bool System::String::StartsWith(const String &value, bool ignoreCase, const Shar
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة البحث. |
+| القيمة | const String\& | سلسلة البحث. |
 | ignoreCase | bool | يحدد ما إذا كان المقارنة غير حساسة لحالة الأحرف. |
-| الثقافة | const SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة أثناء إجراء مقارنة السلسلة. |
+| الثقافة | const SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة أثناء إجراء مقارنة السلاسل. |
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة تبدأ بالمقاطع المحددة، خطأ خلاف ذلك.
+صحيح إذا بدأت السلسلة بالمقطع الفرعي المحدد، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -71,16 +69,15 @@ bool System::String::StartsWith(const String &value, System::StringComparison co
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة البحث. |
-| comparisonType | System::StringComparison | وضع [Comparison](../../comparison/)، راجع [System::StringComparison](../../stringcomparison/) للتفاصيل. |
+| القيمة | const String\& | سلسلة البحث. |
+| comparisonType | System::StringComparison | وضع [Comparison](../../comparison/) ، انظر إلى [System::StringComparison](../../stringcomparison/) للتفاصيل. |
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة تبدأ بالمقاطع المحددة، خطأ خلاف ذلك.
+صحيح إذا بدأت السلسلة بالمقطع الفرعي المحدد، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

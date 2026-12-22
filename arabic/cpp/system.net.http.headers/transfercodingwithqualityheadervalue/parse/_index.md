@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse طريقة"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse طريقة. يحول سلسلة مُمرَّرة إلى نسخة من الفئة TransferCodingWithQualityHeaderValue في C++."
+description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse طريقة. يحول سلسلة مُمرَّرة إلى نسخة من فئة TransferCodingWithQualityHeaderValue في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
 ## TransferCodingWithQualityHeaderValue::Parse method
 
 
-يقوم بتحويل سلسلة مُمرَّرة إلى كائن من الفئة [TransferCodingWithQualityHeaderValue](../).
+يحول سلسلة مُمرَّرة إلى نسخة من الفئة [TransferCodingWithQualityHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-كائن من الفئة [TransferCodingWithQualityHeaderValue](../).
+نسخة من الفئة [TransferCodingWithQualityHeaderValue](../).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

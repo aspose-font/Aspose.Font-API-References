@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::UTF7Encoding::GetByteCount"
+title: "System::Text::UTF7Encoding::GetByteCount طريقة"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::UTF7Encoding::GetByteCount. احصل على عدد الأحرف المطلوبة لترميز مخزن أحرف في C++."
+description: "System::Text::UTF7Encoding::GetByteCount طريقة. احصل على عدد الأحرف اللازمة لتشفير مخزن مؤقت من الأحرف في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.text/utf7encoding/getbytecount/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/utf7encoding/getbytecount/
 ## UTF7Encoding::GetByteCount(ArrayPtr\<char_t\>) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
@@ -34,7 +34,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
 ## UTF7Encoding::GetByteCount(ArrayPtr\<char_t\>, int, int) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int index, int count)
@@ -44,8 +44,8 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | مخزن الأحرف. |
-| الفهرس | int | بدء القطعة. |
-| count | int | حجم القطعة. |
+| المؤشر | int | بداية القطعة. |
+| عدد | int | حجم الجزء. |
 
 ### ReturnValue
 
@@ -60,7 +60,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 ## UTF7Encoding::GetByteCount(const char_t *, int) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 int System::Text::UTF7Encoding::GetByteCount(const char_t *chars, int count) override
@@ -108,7 +108,7 @@ virtual int System::Text::Encoding::GetByteCount(const String &s)
 ## UTF7Encoding::GetByteCount(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -118,8 +118,8 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | chars | const System::Details::StackArray\<char_t, N\>\& | مخزن الأحرف. |
-| الفهرس | int | بدء القطعة. |
-| count | int | حجم القطعة. |
+| المؤشر | int | بداية القطعة. |
+| عدد | int | حجم الجزء. |
 
 ### ReturnValue
 
@@ -133,7 +133,7 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 ## UTF7Encoding::GetByteCount(System::Details::ArrayView\<char_t\>, int, int) method
 
 
-احصل على عدد الأحرف المطلوبة لترميز مخزن الأحرف.
+احصل على عدد الأحرف اللازمة لترميز مخزن الأحرف.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char_t> chars, int index, int count)
@@ -143,8 +143,8 @@ virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | chars | System::Details::ArrayView\<char_t\> | مخزن الأحرف. |
-| الفهرس | int | بدء القطعة. |
-| count | int | حجم القطعة. |
+| المؤشر | int | بداية القطعة. |
+| عدد | int | حجم الجزء. |
 
 ### ReturnValue
 

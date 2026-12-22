@@ -2,7 +2,7 @@
 title: "طريقة System::Version::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Version::CompareTo. تقارن الإصدارات الممثلة بواسطة الكائن الحالي والكائن المحدد في C++."
+description: "طريقة System::Version::CompareTo. تقارن الإصدارات التي يمثلها الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/version/compareto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/version/compareto/
 ## Version::CompareTo method
 
 
-يقارن الإصدارات الممثلة بواسطة الكائن الحالي والكائن المحدد.
+يقارن الإصدارات التي تمثّلها الكائن الحالي والكائن المحدد.
 
 ```cpp
 int System::Version::CompareTo(const Version &ver) const
@@ -27,7 +27,6 @@ int System::Version::CompareTo(const Version &ver) const
 
 ## انظر أيضًا
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

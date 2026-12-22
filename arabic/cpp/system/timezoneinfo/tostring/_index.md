@@ -2,7 +2,7 @@
 title: "طريقة System::TimeZoneInfo::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::ToString. تماثل طريقة C# Object.ToString(). تمكّن من تحويل الكائنات المخصصة إلى سلسلة في C++."
+description: "طريقة System::TimeZoneInfo::ToString. نظير طريقة C# Object.ToString(). يتيح تحويل الكائنات المخصصة إلى سلسلة في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system/timezoneinfo/tostring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/tostring/
 ## TimeZoneInfo::ToString method
 
 
-تماثل طريقة C# [Object.ToString()](../../object/tostring/). تمكّن من تحويل الكائنات المخصصة إلى سلسلة.
+نظير طريقة C# [Object.ToString()](../../object/tostring/). يتيح تحويل الكائنات المخصصة إلى سلسلة.
 
 ```cpp
 String System::TimeZoneInfo::ToString() const override

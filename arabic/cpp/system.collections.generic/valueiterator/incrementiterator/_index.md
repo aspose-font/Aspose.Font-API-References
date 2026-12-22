@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::IncrementIterator طريقة"
+title: "System::Collections::Generic::ValueIterator::IncrementIterator method"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ValueIterator::IncrementIterator طريقة. يحرك المؤشر خطوة إلى الأمام في C++."
+description: "System::Collections::Generic::ValueIterator::IncrementIterator method. يحرك المؤشر خطوة إلى الأمام في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/valueiterator/incrementiterator/

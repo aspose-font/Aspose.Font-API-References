@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy method"
+title: "طريقة System::Collections::Generic::DictionaryIterator::ShiftIteratorBy"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::DictionaryIterator::ShiftIteratorBy method. يحرك المؤشر بعدد الخطوات المحدد في C++."
+description: "طريقة System::Collections::Generic::DictionaryIterator::ShiftIteratorBy. يحرك المكرر بعدد الخطوات المحددة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.collections.generic/dictionaryiterator/shiftiteratorby/
@@ -19,7 +19,7 @@ void System::Collections::Generic::DictionaryIterator<Dict>::ShiftIteratorBy(std
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | std::ptrdiff_t | عدد الخطوات التي يتحرك بها المؤشر. |
+| الإزاحة | std::ptrdiff_t | عدد الخطوات التي يتحرك بها المؤشر. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Char::ToLower"
 linktitle: "ToLower"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::ToLower. تحول الحرف المحدد إلى حالة صغيرة في C++."
+description: "طريقة System::Char::ToLower. يحول الحرف المحدد إلى حالة صغيرة في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system/char/tolower/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/tolower/
 ## Char::ToLower(char_t) method
 
 
-يحوّل الحرف المحدد إلى حرف صغير.
+يحوّل الحرف المحدد إلى حالة صغيرة.
 
 ```cpp
 static char_t System::Char::ToLower(char_t c)
@@ -19,11 +19,11 @@ static char_t System::Char::ToLower(char_t c)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف للتحويل |
+| c | char_t | الحرف المراد تحويله |
 
 ### ReturnValue
 
-الحرف المحدد بالحالة الصغيرة إذا كان الحرف المحدد حرفًا كبيرًا، وإلا - الحرف المحدد
+الحرف المحدد بحالة صغيرة إذا كان الحرف المحدد حرفًا كبيرًا، وإلا - الحرف المحدد
 
 ## انظر أيضًا
 
@@ -33,7 +33,7 @@ static char_t System::Char::ToLower(char_t c)
 ## Char::ToLower(char_t, const SharedPtr\<Globalization::CultureInfo\>\&) method
 
 
-يحوّل الحرف المحدد إلى حرف صغير.
+يحوّل الحرف المحدد إلى حالة صغيرة.
 
 ```cpp
 static char_t System::Char::ToLower(char_t c, const SharedPtr<Globalization::CultureInfo> &culture)
@@ -42,12 +42,12 @@ static char_t System::Char::ToLower(char_t c, const SharedPtr<Globalization::Cul
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| c | char_t | الحرف للتحويل |
+| c | char_t | الحرف المراد تحويله |
 | الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | كائن يوفّر قواعد حالة الأحرف الخاصة بالثقافة. |
 
 ### ReturnValue
 
-الحرف المحدد بالحالة الصغيرة إذا كان الحرف المحدد حرفًا كبيرًا، وإلا - الحرف المحدد
+الحرف المحدد بحالة صغيرة إذا كان الحرف المحدد حرفًا كبيرًا، وإلا - الحرف المحدد
 
 ## انظر أيضًا
 

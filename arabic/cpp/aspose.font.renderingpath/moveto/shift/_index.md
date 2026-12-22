@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::MoveTo::Shift"
+title: "Aspose::Font::RenderingPath::MoveTo::Shift طريقة"
 linktitle: "Shift"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::MoveTo::Shift. تقوم بإزاحة بالإحداثيات x و y في C++."
+description: "Aspose::Font::RenderingPath::MoveTo::Shift طريقة. ينفذ إزاحة بواسطة إحداثيات x و y في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font.renderingpath/moveto/shift/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/moveto/shift/
 ## MoveTo::Shift method
 
 
-ينفذ إزاحة بواسطة إحداثيات x و y.
+ينفّذ إزاحة بواسطة إحداثيات x و y.
 
 ```cpp
 void Aspose::Font::RenderingPath::MoveTo::Shift(double dx, double dy) override

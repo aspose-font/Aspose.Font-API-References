@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::MultiLanguageString::MultiLanguageString"
+title: "Aspose::Font::MultiLanguageString::MultiLanguageString منشئ"
 linktitle: "MultiLanguageString"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::MultiLanguageString::MultiLanguageString. ينشئ سلسلة متعددة اللغات فارغة في C++."
+description: "Aspose::Font::MultiLanguageString::MultiLanguageString منشئ. ينشئ سلسلة متعددة اللغات فارغة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/multilanguagestring/multilanguagestring/

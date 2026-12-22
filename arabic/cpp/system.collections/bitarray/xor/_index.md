@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::Xor"
+title: "System::Collections::BitArray::Xor method"
 linktitle: "Xor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::Xor. تحسب ''xor'' البتية بين مجموعتين من البتات في C++."
+description: "System::Collections::BitArray::Xor method. يحسب ''xor'' البتّي بين مجموعتي BitSets في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.collections/bitarray/xor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/xor/
 ## BitArray::Xor method
 
 
-يحسب العملية الثنائية 'xor' بين مجموعتي BitSets.
+يحسب 'xor' البتية بين مجموعتين من BitSets.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::Xor(const BitArrayPtr &value)
@@ -19,7 +19,7 @@ BitArrayPtr System::Collections::BitArray::Xor(const BitArrayPtr &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const BitArrayPtr\& | المعامل RHS. |
+| القيمة | const BitArrayPtr\& | المعامل RHS. |
 
 ### ReturnValue
 

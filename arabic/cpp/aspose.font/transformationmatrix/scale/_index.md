@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::TransformationMatrix::Scale طريقة"
-linktitle: "تحجيم"
+linktitle: "Scale"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TransformationMatrix::Scale طريقة. يقوم بتوسيع x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y; y1 = B*x + D*y في C++."
+description: "Aspose::Font::TransformationMatrix::Scale طريقة. يقوم بتكبير x و y باستخدام مصفوفة التحويل: x1 = A*x + C*y; y1 = B*x + D*y في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/aspose.font/transformationmatrix/scale/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEncoding::UnicodeToGid طريقة"
+title: "طريقة Aspose::Font::IFontEncoding::UnicodeToGid"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontEncoding::UnicodeToGid طريقة. يقوم بفك تشفير Unicode ويعيد معرف الشكل. معرف الشكل هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: Type1''s هو اسم شكل، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id) في C++."
+description: "طريقة Aspose::Font::IFontEncoding::UnicodeToGid. تقوم بفك ترميز يونيكود وتعيد معرّف الحرف. معرّف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرّف Type1 هو اسم الحرف، وهو مثال على فئة (GlyphStringId). ومعرّف TTF هو فهرس عدد صحيح، وهو مثال على فئة (GlyphUInt32Id) في C++."
 type: docs
 weight: 500
 url: /ar/cpp/aspose.font/ifontencoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontencoding/unicodetogid/
 ## IFontEncoding::UnicodeToGid method
 
 
-يقوم بفك تشفير Unicode ويعيد معرف الشكل. معرف الشكل هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: [Type1](../../../aspose.font.type1/)'s هو اسم شكل، وهو مثال على الفئة ([GlyphStringId](../)). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ([GlyphUInt32Id](../)).
+يفك ترميز يونيكود ويعيد معرّف الحرف. معرّف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرّف [Type1](../../../aspose.font.type1/) هو اسم الحرف، وهو مثال على فئة ([GlyphStringId](../)). ومعرّف TTF هو فهرس عدد صحيح، وهو مثال على فئة ([GlyphUInt32Id](../)).
 
 ```cpp
 virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::UnicodeToGid(uint32_t unicode)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::UnicodeT
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | uint32_t | يونيكود للحصول على معرف الشكل له. |
+| unicode | uint32_t | Unicode للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الشكل المرتبط بيونيكود الممرَّر.
+معرف الشكل المتعلق بـ Unicode الممرَّة.
 
 ## انظر أيضًا
 

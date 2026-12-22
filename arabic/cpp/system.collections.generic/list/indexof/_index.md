@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::IndexOf"
+title: "System::Collections::Generic::List::IndexOf طريقة"
 linktitle: "IndexOf"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::IndexOf. تحصل على الفهرس الأول للعنصر المحدد في C++."
+description: "System::Collections::Generic::List::IndexOf طريقة. يحصل على الفهرس الأول للعنصر المحدد في C++."
 type: docs
 weight: 3100
 url: /ar/cpp/system.collections.generic/list/indexof/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item) const override
 
 ### ReturnValue
 
-فهرس أول ظهور للعنصر المحدد أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of first occurance of specified item or -1 if not found.
 
 ## انظر أيضًا
 
@@ -43,11 +43,11 @@ int System::Collections::Generic::List<T>::IndexOf(const T &item, int index) con
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | item | const T\& | العنصر المراد البحث عنه. |
-| الفهرس | int | الفهرس للبدء بالبحث عنده. |
+| index | int | [Index](../../../system/index/) لبدء البحث عند. |
 
 ### ReturnValue
 
-فهرس أول نسخة من العنصر المحدد أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of first instance of specified item or -1 if not found.
 
 ## انظر أيضًا
 

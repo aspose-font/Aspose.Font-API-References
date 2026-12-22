@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::BitArray::virtualizeEndIterator"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::virtualizeEndIterator. يحصل على تنفيذ مؤشر النهاية للحاوية الحالية في C++."
+description: "طريقة System::Collections::BitArray::virtualizeEndIterator. تحصل على تنفيذ iterator النهائي للحاوية الحالية في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.collections/bitarray/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<bool> * System::Collections::BitArray::
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

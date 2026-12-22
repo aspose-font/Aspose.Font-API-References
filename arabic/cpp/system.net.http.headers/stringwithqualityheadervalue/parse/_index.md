@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::Parse"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse طريقة"
 linktitle: "تحليل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::StringWithQualityHeaderValue::Parse. تحول السلسلة المُمرَّرة إلى نسخة من فئة StringWithQualityHeaderValue في C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse طريقة. يحول السلسلة المُمرَّرة إلى نسخة من الفئة StringWithQualityHeaderValue في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
 ## StringWithQualityHeaderValue::Parse method
 
 
-تحول السلسلة المُمرَّرة إلى نسخة من الفئة [StringWithQualityHeaderValue](../).
+يحوّل السلسلة المُمرَّرة إلى نسخة من الفئة [StringWithQualityHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<StringWithQualityHeaderValue> System::Net::Http::Headers::StringWithQualityHeaderValue::Parse(String input)
@@ -19,16 +19,15 @@ static System::SharedPtr<StringWithQualityHeaderValue> System::Net::Http::Header
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
 
 ### ReturnValue
 
-مثيل من الفئة [RangeHeaderValue](../../rangeheadervalue/).
+نسخة من الفئة [RangeHeaderValue](../../rangeheadervalue/).
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

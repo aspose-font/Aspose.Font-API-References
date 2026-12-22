@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Http::Http المنشئ"
+title: "System::Net::WebRequestMethods::Http::Http منشئ"
 linktitle: "Http"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::Http المنشئ. المنشئ الافتراضي المحذوف في C++."
+description: "System::Net::WebRequestMethods::Http::Http منشئ. المُنشئ الافتراضي المحذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net/webrequestmethods/http/http/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net/webrequestmethods/http/http/
 ## Http::Http constructor
 
 
-المنشئ الافتراضي المحذوف.
+البناء الافتراضي المحذوف.
 
 ```cpp
 System::Net::WebRequestMethods::Http::Http()=delete

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::virtualizeEndConstIterator طريقة"
+title: "طريقة System::Collections::Generic::Queue::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::virtualizeEndConstIterator طريقة. يحصل على تنفيذ مؤشر النهاية الثابت للحاوية الحالية في C++."
+description: "طريقة System::Collections::Generic::Queue::virtualizeEndConstIterator. تحصل على تنفيذ مؤشر النهاية الثابت للحاوية الحالية في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.collections.generic/queue/virtualizeendconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Queu
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

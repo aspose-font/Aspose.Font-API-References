@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Windows::Forms::Control::ControlCollection::GetEnumerator. يحصل على المُعدِّد للتنقل عبر المجموعة في C++."
+description: "System::Windows::Forms::Control::ControlCollection::GetEnumerator طريقة. يحصل على المُعدد للتنقل عبر المجموعة في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.windows.forms/control/controlcollection/getenumerator/

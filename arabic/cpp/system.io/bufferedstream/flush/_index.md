@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BufferedStream::Flush"
+title: "System::IO::BufferedStream::Flush طريقة"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BufferedStream::Flush. يكتب محتوى المخزن إلى الدفق الأساسي في C++."
+description: "System::IO::BufferedStream::Flush طريقة. يكتب محتوى المخزن إلى الدفق الأساسي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/bufferedstream/flush/

@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::Generic::IDictionary::ContainsKey"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IDictionary::ContainsKey. تتحقق مما إذا كان الحاوية تحتوي على المفتاح في C++."
+description: "طريقة System::Collections::Generic::IDictionary::ContainsKey. يتحقق مما إذا كان الحاوية تحتوي على المفتاح في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/idictionary/containskey/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/idictionary/containskey/
 ## IDictionary::ContainsKey method
 
 
-يتحقق مما إذا كانت الحاوية تحتوي على المفتاح.
+يتحقق مما إذا كان الحاوية تحتوي على المفتاح.
 
 ```cpp
 virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKey(const TKey &key) const =0
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح للبحث عنه. |
+| key | const TKey\& | المفتاح للبحث عنه. |
 
 ### ReturnValue
 

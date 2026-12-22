@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformVectors طريقة"
+title: "طريقة System::Drawing::Drawing2D::Matrix::TransformVectors"
 linktitle: "TransformVectors"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformVectors طريقة. يطبق فقط مكونات التحجيم والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة في C++."
+description: "طريقة System::Drawing::Drawing2D::Matrix::TransformVectors. تُطبق فقط مكونات التحجيم والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.drawing.drawing2d/matrix/transformvectors/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/matrix/transformvectors/
 ## Matrix::TransformVectors(const ArrayPtr\<Point\>\&) method
 
 
-يطبق فقط مكونات التحجيم والدوران للمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق فقط مكونات المقياس والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<Point> &pts)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<Point> 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط التي سيتم تحويلها |
+| pts | const ArrayPtr\<Point\>\& | مصفوفة تحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<Point> 
 ## Matrix::TransformVectors(const ArrayPtr\<PointF\>\&) method
 
 
-يطبق فقط مكونات التحجيم والدوران للمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق فقط مكونات المقياس والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<PointF> &pts)
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<PointF>
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const ArrayPtr\<PointF\>\& | مصفوفة تحتوي على النقاط التي سيتم تحويلها |
+| pts | const ArrayPtr\\<PointF\\>\\& | مصفوفة تحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<PointF>
 ## Matrix::TransformVectors(const System::Details::ArrayView\<Point\>\&) method
 
 
-يطبق فقط مكونات التحجيم والدوران للمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق فقط مكونات المقياس والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details::ArrayView<Point> &pts)
@@ -61,7 +61,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط التي سيتم تحويلها |
+| pts | const System::Details::ArrayView\<Point\>\& | عرض مصفوفة يحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 ## Matrix::TransformVectors(const System::Details::ArrayView\<PointF\>\&) method
 
 
-يطبق فقط مكونات التحجيم والدوران للمصفوفة الممثلة بواسطة الكائن الحالي على النقاط المحددة.
+يطبق فقط مكونات المقياس والدوران للمصفوفة التي يمثلها الكائن الحالي على النقاط المحددة.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details::ArrayView<PointF> &pts)
@@ -81,7 +81,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على النقاط التي سيتم تحويلها |
+| pts | const System::Details::ArrayView\<PointF\>\& | عرض مصفوفة يحتوي على النقاط المراد تحويلها |
 
 ## انظر أيضًا
 

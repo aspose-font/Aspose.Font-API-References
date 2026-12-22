@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataSet::get_Relations طريقة"
+title: "طريقة System::Data::DataSet::get_Relations"
 linktitle: "get_Relations"
 second_title: "Aspose.Font لـ C++"
-description: "System::Data::DataSet::get_Relations طريقة. يحصل على العلاقات بين الجداول في مجموعة البيانات في C++."
+description: "طريقة System::Data::DataSet::get_Relations. يحصل على العلاقات بين الجداول في مجموعة البيانات في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.data/dataset/get_relations/

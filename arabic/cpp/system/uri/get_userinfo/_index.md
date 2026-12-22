@@ -2,7 +2,7 @@
 title: "طريقة System::Uri::get_UserInfo"
 linktitle: "get_UserInfo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::get_UserInfo. تُرجِع اسم المستخدم، كلمة المرور ومعلومات مستخدم أخرى مرتبطة بالـ URI الممثَّل بواسطة الكائن الحالي في C++."
+description: "طريقة System::Uri::get_UserInfo. تُرجع اسم المستخدم، كلمة المرور ومعلومات مستخدم أخرى مرتبطة بالـ URI الممثلة بواسطة الكائن الحالي في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system/uri/get_userinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/get_userinfo/
 ## Uri::get_UserInfo method
 
 
-يعيد اسم المستخدم، كلمة المرور ومعلومات مستخدم أخرى مرتبطة بـ URI الممثَّل بواسطة الكائن الحالي.
+يرجع اسم مستخدم وكلمة مرور ومعلومات مستخدم أخرى مرتبطة بـ URI الممثل بواسطة الكائن الحالي.
 
 ```cpp
 String System::Uri::get_UserInfo() const

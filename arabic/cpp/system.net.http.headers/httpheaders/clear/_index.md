@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::Clear"
-linktitle: "Clear"
+title: "System::Net::Http::Headers::HttpHeaders::Clear method"
+linktitle: "مسح"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::Clear. تُزيل جميع العناصر من المجموعة في C++."
+description: "System::Net::Http::Headers::HttpHeaders::Clear method. يزيل جميع العناصر من المجموعة في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net.http.headers/httpheaders/clear/

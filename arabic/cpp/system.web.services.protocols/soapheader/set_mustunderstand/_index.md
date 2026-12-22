@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::set_MustUnderstand طريقة"
+title: "طريقة System::Web::Services::Protocols::SoapHeader::set_MustUnderstand"
 linktitle: "set_MustUnderstand"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_MustUnderstand طريقة. يحدد قيمة تشير إلى ما إذا كان يجب فهم رأس SOAP في C++."
+description: "طريقة System::Web::Services::Protocols::SoapHeader::set_MustUnderstand. تعيين قيمة تشير إلى ما إذا كان يجب فهم رأس SOAP في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.web.services.protocols/soapheader/set_mustunderstand/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_MustUnderstand(bool value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

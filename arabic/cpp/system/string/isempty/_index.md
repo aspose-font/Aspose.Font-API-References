@@ -10,7 +10,7 @@ url: /ar/cpp/system/string/isempty/
 ## String::IsEmpty method
 
 
-يتحقق مما إذا كانت السلسلة غير null وفارغة.
+يتحقق مما إذا كانت السلسلة غير فارغة وغير null.
 
 ```cpp
 bool System::String::IsEmpty() const
@@ -19,7 +19,7 @@ bool System::String::IsEmpty() const
 
 ### ReturnValue
 
-صحيح إذا كانت السلسلة فارغة وغير فارغة، وإلا خطأ.
+صحيح إذا كانت السلسلة فارغة وغير فارغة، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

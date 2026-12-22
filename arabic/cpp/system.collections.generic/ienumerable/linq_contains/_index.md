@@ -1,10 +1,10 @@
 ---
-title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Contains"
+title: "System::Collections::Generic::IEnumerable::LINQ_Contains طريقة"
 linktitle: "LINQ_Contains"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Contains. تحدد ما إذا كانت السلسلة تحتوي على قيمة محددة في C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Contains طريقة. يحدد ما إذا كانت السلسلة تحتوي على قيمة محددة في C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ar/cpp/system.collections.generic/ienumerable/linq_contains/
 ---
 ## IEnumerable::LINQ_Contains method
@@ -19,11 +19,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Contains(T value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | T | القيمة التي يجب البحث عنها في السلسلة. |
+| القيمة | T | القيمة التي يجب العثور عليها في السلسلة. |
 
 ### ReturnValue
 
-true إذا كانت السلسلة تحتوي على القيمة المحددة، وإلا false.
+صحيح إذا كانت السلسلة تحتوي على القيمة المحددة، وإلا خاطئ.
 
 ## انظر أيضًا
 

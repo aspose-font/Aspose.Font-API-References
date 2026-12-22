@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::AppendChild طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::AppendChild"
 linktitle: "AppendChild"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::AppendChild طريقة. تُرجع كائن XmlWriter يُستخدم لإنشاء عقدة أو أكثر جديدة كأبناء في نهاية قائمة الأبناء للعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::AppendChild. تُرجع كائن XmlWriter يُستخدم لإنشاء عقدة أو أكثر جديدة كطفل في نهاية قائمة العقد الفرعية للعقدة الحالية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.xml.xpath/xpathnavigator/appendchild/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/appendchild/
 ## XPathNavigator::AppendChild() method
 
 
-تُرجع كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة أو أكثر جديدة كأبناء في نهاية قائمة الأبناء للعقدة الحالية.
+تُرجع كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقدة أو أكثر جديدة كطفل في نهاية قائمة العقد الفرعية للعقدة الحالية.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::AppendChild()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::AppendChild()
 
 ### ReturnValue
 
-كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقد أبنية جديدة في نهاية قائمة الأبناء للعقدة الحالية.
+كائن [XmlWriter](../../../system.xml/xmlwriter/) يُستخدم لإنشاء عقد فرعية جديدة في نهاية قائمة العقد الفرعية للعقدة الحالية.
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::AppendChild()
 ## XPathNavigator::AppendChild(SharedPtr\<XmlReader\>) method
 
 
-ينشئ عقدة ابن جديدة في نهاية قائمة الأبناء للعقدة الحالية باستخدام محتويات XML لكائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
+ينشئ عقدة فرعية جديدة في نهاية قائمة العقد الفرعية للعقدة الحالية باستخدام محتويات XML لكائن [XmlReader](../../../system.xml/xmlreader/) المحدد.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader> newChild)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضّح على بيانات XML للعقدة الابن الجديدة. |
+| newChild | SharedPtr\<XmlReader\> | كائن [XmlReader](../../../system.xml/xmlreader/) موضع على بيانات XML للعقدة الفرعية الجديدة. |
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader
 ## XPathNavigator::AppendChild(SharedPtr\<XPathNavigator\>) method
 
 
-ينشئ عقدة فرعية جديدة في نهاية قائمة العقد الفرعية للعقدة الحالية باستخدام العقد الموجودة في الـ [XPathNavigator](../) المحدد.
+ينشئ عقدة فرعية جديدة في نهاية قائمة العقد الفرعية للعقدة الحالية باستخدام العقد الموجودة في [XPathNavigator](../) المحدد.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavigator> newChild)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضعه على العقدة التي ستُضاف كعقدة فرعية جديدة. |
+| newChild | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضع على العقدة التي ستُضاف كعقدة فرعية جديدة. |
 
 ## انظر أيضًا
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(String newChild)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| newChild | String | سلسلة بيانات XML للعقدة الفرعية الجديدة. |
+| newChild | سلسلة | سلسلة بيانات XML للعقدة الفرعية الجديدة. |
 
 ## انظر أيضًا
 

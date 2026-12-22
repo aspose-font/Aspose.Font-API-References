@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding طريقة"
 linktitle: "get_TransferEncoding"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding. تُرجع قيمة رأس ''Transfer-Encoding'' في C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding طريقة. يرجع قيمة رأس ''Transfer-Encoding'' في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_transferencoding/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_transferencoding/
 ## HttpResponseHeaders::get_TransferEncoding method
 
 
-يعيد قيمة رأس 'Transfer-Encoding'.
+يرجع قيمة من رأس 'Transfer-Encoding'.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<TransferCodingHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<TransferCodingHead
 
 ### ReturnValue
 
-قيمة رأس 'Transfer-Encoding'.
+قيمة من رأس 'Transfer-Encoding'.
 
 ## انظر أيضًا
 

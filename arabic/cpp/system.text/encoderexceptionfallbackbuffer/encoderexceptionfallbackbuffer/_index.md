@@ -2,7 +2,7 @@
 title: "منشئ System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer. منشئ في C++."
+description: "منشئ System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/encoderexceptionfallbackbuffer/encoderexceptionfallbackbuffer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoderexceptionfallbackbuffer/encoderexceptionfallback
 ## EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer()

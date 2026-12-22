@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::Collections::Generic::_KeyCollection::Enumerator::Enumerator"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::_KeyCollection::Enumerator::Enumerator. ينشئ عداد المفاتيح للقاموس المحدد في C++."
+description: "منشئ System::Collections::Generic::_KeyCollection::Enumerator::Enumerator. ينشئ عداد مفاتيح للقاموس المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/_keycollection/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::_KeyCollection<Dict>::Enumerator::Enumerator(const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) للمرجع. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) للإشارة إليه. |
 
 ## انظر أيضًا
 

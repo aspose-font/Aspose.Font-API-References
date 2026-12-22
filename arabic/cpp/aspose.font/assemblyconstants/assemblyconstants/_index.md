@@ -2,7 +2,7 @@
 title: "منشئ Aspose::Font::AssemblyConstants::AssemblyConstants"
 linktitle: "AssemblyConstants"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ AssemblyConstants في فئة Aspose::Font::AssemblyConstants في C++."
+description: "كيفية استخدام منشئ AssemblyConstants من الفئة Aspose::Font::AssemblyConstants في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/assemblyconstants/assemblyconstants/

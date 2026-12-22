@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::UriBuilder::ToString"
+title: "System::UriBuilder::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::UriBuilder::ToString . تُرجع تمثيل السلسلة للـ URI الذي تم إنشاؤه بواسطة الكائن الحالي في C++."
+description: "System::UriBuilder::ToString method. يُرجِع التمثيل النصي للـ URI الذي تم إنشاؤه بواسطة الكائن الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system/uribuilder/tostring/

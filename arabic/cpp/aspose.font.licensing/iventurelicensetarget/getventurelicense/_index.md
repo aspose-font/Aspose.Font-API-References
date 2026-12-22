@@ -1,5 +1,5 @@
 ---
-title: "طريقة Aspose::Font::Licensing::IVentureLicenseTarget::GetVentureLicense"
+title: "Aspose::Font::Licensing::IVentureLicenseTarget::GetVentureLicense method"
 linktitle: "GetVentureLicense"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة GetVentureLicense في فئة Aspose::Font::Licensing::IVentureLicenseTarget بلغة C++."

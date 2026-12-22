@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::Flush طريقة"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::MemoryStream::Flush طريقة. لا تقوم بأي شيء في C++."
+description: "System::IO::MemoryStream::Flush طريقة. لا يفعل شيئًا في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.io/memorystream/flush/

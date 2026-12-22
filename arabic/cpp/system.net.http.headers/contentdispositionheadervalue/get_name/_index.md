@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/contentdispositionheadervalue/get_name/
 ## ContentDispositionHeaderValue::get_Name method
 
 
-يحصل على اسم لجزء من محتوى الجسم.
+يحصل على اسم لجزء من جسم المحتوى.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_Name()

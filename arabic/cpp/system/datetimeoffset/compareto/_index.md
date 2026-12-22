@@ -2,7 +2,7 @@
 title: "طريقة System::DateTimeOffset::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::CompareTo. تقارن كائنين من نوع DateTimeOffset في C++."
+description: "طريقة System::DateTimeOffset::CompareTo. يقارن كائنين DateTimeOffset في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/datetimeoffset/compareto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/compareto/
 ## DateTimeOffset::CompareTo(const DateTimeOffset\&) const method
 
 
-تقارن كائنين من نوع [DateTimeOffset](../).
+يقارن كائنين [DateTimeOffset](../).
 
 ```cpp
 int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
@@ -28,13 +28,12 @@ int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
 ## انظر أيضًا
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::CompareTo(const SharedPtr\<Object\>\&) const method
 
 
-تقارن كائنين من نوع [DateTimeOffset](../).
+يقارن كائنين [DateTimeOffset](../).
 
 ```cpp
 int System::DateTimeOffset::CompareTo(const SharedPtr<Object> &obj) const

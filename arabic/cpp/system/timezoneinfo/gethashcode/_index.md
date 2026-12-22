@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::TimeZoneInfo::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Array::GetSizeTLength"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TimeZoneInfo::GetHashCode. نظير طريقة C# Object.GetHashCode(). تمكّن من تجزئة الكائنات المخصصة في C++."
+description: "GetSizeTLength"
 type: docs
 weight: 2300
 url: /ar/cpp/system/timezoneinfo/gethashcode/
@@ -19,7 +19,7 @@ int System::TimeZoneInfo::GetHashCode() const override
 
 ### ReturnValue
 
-قيمة رمز التجزئة كما يحسبها الفئة المقابلة.
+قيمة رمز التجزئة كما تم حسابها بواسطة الفئة المقابلة.
 
 ## انظر أيضًا
 

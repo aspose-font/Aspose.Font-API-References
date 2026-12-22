@@ -2,7 +2,7 @@
 title: "تعداد Aspose::Font::FontEnvironment::ParsingStrictness"
 linktitle: "ParsingStrictness"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::FontEnvironment::ParsingStrictness تعداد. أنواع صرامة التحليل في C++."
+description: "تعداد Aspose::Font::FontEnvironment::ParsingStrictness. أنواع صرامة التحليل في C++."
 type: docs
 weight: 700
 url: /ar/cpp/aspose.font/fontenvironment/parsingstrictness/

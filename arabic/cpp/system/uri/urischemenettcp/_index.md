@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Uri::UriSchemeNetTcp"
+title: "System::Uri::UriSchemeNetTcp حقل"
 linktitle: "UriSchemeNetTcp"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Uri::UriSchemeNetTcp. يحدد أن Uri يتم الوصول إليه عبر مخطط NetTcp المستخدم من قبل Windows Communication Foundation في C++."
+description: "System::Uri::UriSchemeNetTcp حقل. يحدد أن الـ Uri يتم الوصول إليه عبر مخطط NetTcp المستخدم من قبل Windows Communication Foundation في C++."
 type: docs
 weight: 5400
 url: /ar/cpp/system/uri/urischemenettcp/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/urischemenettcp/
 ## UriSchemeNetTcp field
 
 
-يحدد أن [Uri](../) يتم الوصول إليه عبر مخطط NetTcp المستخدم من قبل [Windows](../../../system.windows/) Communication Foundation.
+يحدد أن الـ [Uri](../) يتم الوصول إليه عبر مخطط NetTcp المستخدم من قبل [Windows](../../../system.windows/) Communication Foundation.
 
 ```cpp
 static const String System::Uri::UriSchemeNetTcp

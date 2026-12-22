@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Net::WebRequestMethods::Ftp::Rename"
+title: "حقل Rename في System::Net::WebRequestMethods::Ftp"
 linktitle: "Rename"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Net::WebRequestMethods::Ftp::Rename. التمثيل النصي للطريقة ''RENAME'' في FTP في C++."
+description: "حقل Rename في System::Net::WebRequestMethods::Ftp. تمثيل السلسلة للطريقة ''RENAME'' الخاصة بـ FTP في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.net/webrequestmethods/ftp/rename/

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf"
+title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf منشئ"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf. يُنشئ نسخة جديدة من BasicSystemIOStreamBuf في C++."
+description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf منشئ. يُنشئ نسخة جديدة من BasicSystemIOStreamBuf في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
@@ -33,11 +33,10 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) ليتم نقلها |
+| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) لتنقُل |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const B
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -70,7 +68,7 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 | --- | --- | --- |
 | str | const SharedPtr\<Stream\>\& | مؤشر ذكي إلى الدفق |
 | mode | SystemIOStreamWrappingMode | وضع التغليف |
-| locale | const std::locale\& | الإعداد الإقليمي لـ [Stream](../../stream/) |
+| locale | const std::locale\& | [Stream](../../stream/)'s الإعداد المحلي |
 
 ## انظر أيضًا
 

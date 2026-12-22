@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Guid::Empty"
+title: "System::Guid::Empty حقل"
 linktitle: "فارغ"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Guid::Empty. يمثل GUID له قيمة 0 في C++."
+description: "System::Guid::Empty حقل. يمثل GUID له قيمة 0 في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system/guid/empty/

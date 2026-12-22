@@ -2,7 +2,7 @@
 title: "طريقة System::Version::get_Revision"
 linktitle: "get_Revision"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Version::get_Revision. تُرجع رقم المراجعة في C++."
+description: "طريقة System::Version::get_Revision. تُرجِع رقم المراجعة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system/version/get_revision/

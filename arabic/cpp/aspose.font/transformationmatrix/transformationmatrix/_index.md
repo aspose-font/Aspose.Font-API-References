@@ -1,8 +1,8 @@
 ---
-title: "منشئ Aspose::Font::TransformationMatrix::TransformationMatrix"
+title: "Aspose::Font::TransformationMatrix::TransformationMatrix منشئ"
 linktitle: "TransformationMatrix"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ Aspose::Font::TransformationMatrix::TransformationMatrix. ينشئ مصفوفة تحويل قياسية 1 إلى 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] في C++."
+description: "Aspose::Font::TransformationMatrix::TransformationMatrix منشئ. ينشئ مصفوفة تحويل قياسية 1 إلى 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/transformationmatrix/transformationmatrix/
@@ -24,7 +24,7 @@ Aspose::Font::TransformationMatrix::TransformationMatrix()
 ## TransformationMatrix::TransformationMatrix(const System::ArrayPtr\<double\>\&) constructor
 
 
-يقبل مصفوفة تحويل بالتمثيل المصفوفي التالي: [ A B C D TX TY ].
+يقبل مصفوفة تحويل بالتمثيل الصفيفي التالي: [ A B C D TX TY ].
 
 ```cpp
 Aspose::Font::TransformationMatrix::TransformationMatrix(const System::ArrayPtr<double> &matrixArray)
@@ -53,7 +53,7 @@ Aspose::Font::TransformationMatrix::TransformationMatrix(double a, double b, dou
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أ | double | A. |
+| a | double | A. |
 | b | double | B. |
 | c | double | C. |
 | d | double | D. |

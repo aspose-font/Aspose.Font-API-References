@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/meteredcountservice/increasecredit/
 ## MeteredCountService::IncreaseCredit(int64_t) method
 
 
-زيادة رصيد استهلاك العميل، ومحاولة رفع.
+زيادة رصيد استهلاك العميل، ومحاولة الرفع.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
@@ -19,7 +19,7 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رصيد | int64_t | الرصيد المُزاد |
+| رصيد | int64_t | رصيد مُزاد |
 
 ## انظر أيضًا
 
@@ -38,8 +38,8 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit, bool isSe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رصيد | int64_t | الرصيد المُزاد |
-| isSend | bool | ما إذا كان سيتم تحميل البيانات |
+| رصيد | int64_t | رصيد مُزاد |
+| isSend | bool | ما إذا تم رفع البيانات |
 
 ## انظر أيضًا
 

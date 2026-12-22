@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::ParseExact طريقة"
+title: "طريقة System::DateTime::ParseExact"
 linktitle: "ParseExact"
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة ParseExact من فئة System::DateTime في C++."
@@ -18,7 +18,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 ## DateTime::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ باستخدام الصيغ المحددة ومعلومات تنسيق خاصة بالثقافة والنمط. يجب أن يتطابق تنسيق تمثيل السلسلة مع واحد أو أكثر من الصيغ المحددة تمامًا. يُطلق استثناءً إذا فشل التحويل.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) مكافئ باستخدام الصيغ المحددة ومعلومات الصيغة الخاصة بالثقافة والنمط. يجب أن يتطابق تنسيق تمثيل السلسلة مع واحد أو أكثر من الصيغ المحددة بدقة. يطرح استثناءً إذا فشل التحويل.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -60,7 +58,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | s | const String\& | تمثيل السلسلة لقيمة تاريخ ووقت للتحويل. |
-| الصيغ | const ArrayPtr\<String\>\& | المصفوفة من صيغ السلاسل. |
+| الصيغ | const ArrayPtr\\<String\\>\\& | مصفوفة صيغ السلاسل. |
 | provider | const SharedPtr\<IFormatProvider\>\& | الكائن [IFormatProvider](../../iformatprovider/) الذي يوفر معلومات تنسيق خاصة بالثقافة. |
 | styles | Globalization::DateTimeStyles | تركيبة بتية من قيم التعداد التي توفر معلومات إضافية حول **s**، حول عناصر النمط التي قد تكون موجودة في **s**، أو حول التحويل من **s** إلى كائن [DateTime](../). |
 
@@ -70,7 +68,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
@@ -108,7 +104,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 ## DateTime::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) المكافئ باستخدام الصيغة المحددة ومعلومات تنسيق خاصة بالثقافة. يجب أن يتطابق تنسيق تمثيل السلسلة مع الصيغة المحددة تمامًا. يُطلق استثناءً إذا فشل التحويل.
+يقوم بتحويل تمثيل السلسلة المحدد لقيمة تاريخ ووقت إلى كائن [DateTime](../) مكافئ باستخدام الصيغة المحددة ومعلومات الصيغة الخاصة بالثقافة. يجب أن يتطابق تنسيق تمثيل السلسلة مع الصيغة المحددة بدقة. يطرح استثناءً إذا فشل التحويل.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -158,7 +152,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## انظر أيضًا
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

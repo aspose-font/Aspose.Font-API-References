@@ -1,16 +1,16 @@
 ---
-title: "System::ObjectExt::UnknownToObject طريقة"
+title: "طريقة System::ObjectExt::UnknownToObject"
 linktitle: "UnknownToObject"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::UnknownToObject. يحول النوع غير المعروف إلى Object، مع معالجة كل من نوع المؤشر الذكي وحالات النوع القيمي في C++."
+description: "طريقة System::ObjectExt::UnknownToObject. يحول النوع غير المعروف إلى Object، مع معالجة كل من حالات نوع المؤشر الذكي والنوع القيمي في C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ar/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method
 
 
-يحول النوع غير المعروف إلى [Object](../../object/)، مع معالجة كل من نوع المؤشر الذكي وحالات النوع القيمي.
+يحوّل النوع غير المعروف إلى [Object](../../object/)، مع معالجة كل من حالات نوع المؤشر الذكي والنوع القيمي.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(const T &obj)
@@ -27,7 +27,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 
 ### ReturnValue
 
-المؤشر الذكي إلى [Object](../../object/) يكون إما مؤشرًا محولًا أو قيمةً مُغَلَّفة.
+المؤشر الذكي إلى [Object](../../object/) يكون إما مؤشرًا محوَّلًا أو قيمةً معبأة.
 
 ## انظر أيضًا
 
@@ -39,7 +39,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 ## ObjectExt::UnknownToObject(T) method
 
 
-يحول النوع غير المعروف إلى [Object](../../object/)، مع معالجة كل من نوع المؤشر الذكي وحالات النوع القيمي.
+يحوّل النوع غير المعروف إلى [Object](../../object/)، مع معالجة كل من حالات نوع المؤشر الذكي والنوع القيمي.
 
 ```cpp
 template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(T obj)
@@ -56,7 +56,7 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPt
 
 ### ReturnValue
 
-المؤشر الذكي إلى [Object](../../object/) يكون إما مؤشرًا محولًا أو قيمةً مُغَلَّفة.
+المؤشر الذكي إلى [Object](../../object/) يكون إما مؤشرًا محوَّلًا أو قيمةً معبأة.
 
 ## انظر أيضًا
 

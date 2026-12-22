@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::CollectionBase::ListImpl::Remove طريقة"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::CollectionBase::ListImpl::Remove طريقة. يزيل أول ظهور لعنصر محدد من المجموعة في C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::CollectionBase<T>::ListImpl::Remove(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | العنصر المراد إزالته من المجموعة. |
+| القيمة | const T\& | العنصر المراد إزالته من المجموعة. |
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::ValueType::Equals"
 linktitle: "يساوي"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ValueType::Equals. تدعم مقارنة نوع القيمة ونوع المرجع في C++."
+description: "طريقة System::ValueType::Equals. تدعم مقارنة الأنواع القيمة والأنواع المرجعية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/valuetype/equals/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/valuetype/equals/
 ## ValueType::Equals method
 
 
-يدعم مقارنة نوع القيمة ونوع المرجع.
+يدعم مقارنة الأنواع القيمية والأنواع المرجعية.
 
 ```cpp
 static bool System::ValueType::Equals(const SharedPtr<Object> &o)
@@ -19,11 +19,11 @@ static bool System::ValueType::Equals(const SharedPtr<Object> &o)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| o | const SharedPtr\<Object\>\& | كائن نوع مرجعي للمقارنة معه. |
+| o | const SharedPtr\<Object\>\& | كائن من النوع المرجعي للمقارنة به. |
 
 ### ReturnValue
 
-صحيح إذا اعتُبرت الكائنات متساوية، خطأ خلاف ذلك.
+صحيح إذا تم اعتبار الكائنات متساوية، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

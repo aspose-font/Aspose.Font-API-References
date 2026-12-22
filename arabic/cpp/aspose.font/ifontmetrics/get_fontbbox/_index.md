@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFontMetrics::get_FontBBox"
+title: "Aspose::Font::IFontMetrics::get_FontBBox method"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFontMetrics::get_FontBBox. يحصل على صندوق حدود الخط في C++."
+description: "Aspose::Font::IFontMetrics::get_FontBBox method. يحصل على صندوق حدود الخط في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/ifontmetrics/get_fontbbox/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontmetrics/get_fontbbox/
 ## IFontMetrics::get_FontBBox method
 
 
-يحصل على صندوق حدود [Font](../../font/).
+يحصل على صندوق حدود الـ [Font](../../font/).
 
 ```cpp
 virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::get_FontBBox()=0

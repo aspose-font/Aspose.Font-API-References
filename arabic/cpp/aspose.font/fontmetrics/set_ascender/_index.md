@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::set_Ascender"
+title: "Aspose::Font::FontMetrics::set_Ascender طريقة"
 linktitle: "set_Ascender"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::set_Ascender. يحصل على قيمة Ascender في C++."
+description: "Aspose::Font::FontMetrics::set_Ascender طريقة. يحصل على قيمة Ascender في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/aspose.font/fontmetrics/set_ascender/

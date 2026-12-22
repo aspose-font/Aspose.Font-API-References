@@ -2,7 +2,7 @@
 title: "طريقة System::Decimal::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Decimal::CompareTo. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من أو مساوية أو أكبر من القيمة التي يمثلها الكائن المحدد في C++."
+description: "طريقة System::Decimal::CompareTo. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أقل من أو مساوية أو أكبر من القيمة التي يمثلها الكائن المحدد في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/decimal/compareto/
@@ -27,7 +27,6 @@ int System::Decimal::CompareTo(const Decimal &d) const
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

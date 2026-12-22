@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial طريقة"
 linktitle: "GetHeaderStringWithoutSpecial"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial طريقة. يُرجِع تمثيلًا نصيًا للمجموعة الحالية دون \"قيمة خاصة\" في C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial طريقة. يعيد تمثيل نصي للمجموعة الحالية بدون \"قيمة خاصة\" في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/httpheadervaluecollection/getheaderstringwithoutspecial/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::HttpHeaderValueCollection<T>::GetHeaderString
 
 ### ReturnValue
 
-تمثيل نصي للمجموعة الحالية دون "قيمة خاصة".
+تمثيل نصي للمجموعة الحالية بدون "قيمة خاصة".
 
 ## انظر أيضًا
 

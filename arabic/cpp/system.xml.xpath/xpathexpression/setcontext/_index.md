@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathExpression::SetContext"
+title: "System::Xml::XPath::XPathExpression::SetContext طريقة"
 linktitle: "SetContext"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathExpression::SetContext. عند تجاوزها في فئة مشتقة، تحدد كائن IXmlNamespaceResolver لاستخدامه في حل المسافات الاسمية في C++."
+description: "System::Xml::XPath::XPathExpression::SetContext طريقة. عندما يتم تجاوزها في فئة مشتقة، تحدد كائن IXmlNamespaceResolver لاستخدامه في حل المسافات الاسمية في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.xml.xpath/xpathexpression/setcontext/
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | كائن ينفّذ واجهة [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) لاستخدامها في حل مساحة الأسماء. |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | كائن ينفّذ واجهة [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) للاستخدام في حل المسافات الاسمية. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 ## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
 
 
-عند تجاوزها في فئة مشتقة، تحدد كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) لاستخدامه في حل مساحة الأسماء.
+عند تجاوزها في فئة مشتقة، تحدد كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) لاستخدامه في حل المسافات الاسمية.
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamesp
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| nsManager | SharedPtr\<XmlNamespaceManager\> | كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) لاستخدامه في حل مساحة الأسماء. |
+| nsManager | SharedPtr\<XmlNamespaceManager\> | كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) للاستخدام في حل المسافات الاسمية. |
 
 ## انظر أيضًا
 

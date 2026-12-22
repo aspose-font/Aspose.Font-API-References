@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::Flatten طريقة"
-linktitle: "تسطيح"
+linktitle: "تسوية"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Flatten طريقة. يقوم بتسطيح كل منحنى في المسار عن طريق تحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسطيح 0.25 في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Flatten method. يقوم بتسوية كل منحنى في المسار عن طريق تحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسوية 0.25 في C++."
 type: docs
 weight: 2100
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/flatten/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/flatten/
 ## GraphicsPath::Flatten() method
 
 
-يقوم بتسوية كل منحنى في المسار عن طريق تحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسوية 0.25.
+يسطح كل منحنى في المسار بتحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسطيح 0.25.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten()
@@ -24,7 +24,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten()
 ## GraphicsPath::Flatten(const MatrixPtr\&) method
 
 
-يقوم بتسوية كل منحنى في المسار عن طريق تحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسوية 0.25.
+يسطح كل منحنى في المسار بتحويله إلى سلسلة من الخطوط المتصلة. يتم استخدام قيمة التسطيح 0.25.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
@@ -33,7 +33,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const MatrixPtr\& | مصفوفة التحويل لتطبيقها على المسار قبل التسطيح |
+| المصفوفة | const MatrixPtr\& | مصفوفة التحويل لتطبيقها على المسار قبل التسوية |
 
 ## انظر أيضًا
 
@@ -44,7 +44,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix)
 ## GraphicsPath::Flatten(const MatrixPtr\&, float) method
 
 
-يقوم بتسوية كل منحنى في المسار عن طريق تحويله إلى سلسلة من الخطوط المتصلة.
+يسطح كل منحنى في المسار بتحويله إلى سلسلة من الخطوط المتصلة.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix, float flatness)
@@ -53,8 +53,8 @@ void System::Drawing::Drawing2D::GraphicsPath::Flatten(const MatrixPtr &matrix, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const MatrixPtr\& | مصفوفة التحويل لتطبيقها على المسار قبل التسطيح |
-| التسطيح | float | يحدد الحد الأقصى للخطأ المسموح بين المنحنى وتقريبه المسطح. |
+| المصفوفة | const MatrixPtr\& | مصفوفة التحويل لتطبيقها على المسار قبل التسوية |
+| السطوية | float | يحدد الحد الأقصى للخطأ المسموح بين المنحنى وتقريبه المسطح |
 
 ## انظر أيضًا
 

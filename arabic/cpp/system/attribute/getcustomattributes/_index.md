@@ -19,7 +19,7 @@ static ArrayPtr<Object::ptr> System::Attribute::GetCustomAttributes(const TypeIn
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نوع | const TypeInfo\& | سمات النوع التي يجب استرجاعها |
+| نوع | const TypeInfo\& | السمات التي يجب استرجاعها للنوع |
 
 ### ReturnValue
 

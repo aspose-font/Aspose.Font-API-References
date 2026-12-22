@@ -10,17 +10,17 @@ url: /ar/cpp/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
 ## HelpersFactory::GetFontCharactersMerger method
 
 
-ينشئ مثيل [IFontCharactersMerger](../../ifontcharactersmerger/) .
+ينشئ مثيل [IFontCharactersMerger](../../ifontcharactersmerger/).
 
 ```cpp
-static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(System::SharedPtr<Ttf::TtfFont> font1, System::SharedPtr<Ttf::TtfFont> font2)
+static System::SharedPtr<IFontCharactersMerger> Aspose::Font::TtfHelpers::HelpersFactory::GetFontCharactersMerger(const System::SharedPtr<Ttf::TtfFont> &font1, const System::SharedPtr<Ttf::TtfFont> &font2)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| font1 | System::SharedPtr\<Ttf::TtfFont\> | الخط الأول للدمج، سيُعتبر هذا الخط كخط أساسي |
-| font2 | System::SharedPtr\<Ttf::TtfFont\> | الخط الثاني للدمج |
+| font1 | const System::SharedPtr\<Ttf::TtfFont\>\& | الخط الأول للدمج، سيُعتبر هذا الخط هو الخط الأساسي |
+| font2 | const System::SharedPtr\<Ttf::TtfFont\>\& | الخط الثاني للدمج |
 
 ### ReturnValue
 

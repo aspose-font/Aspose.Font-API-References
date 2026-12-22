@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper"
+title: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper منشئ"
 linktitle: "BasicSTDIStreamWrapper"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper. منشئ نسخة. تم حذفها في C++."
+description: "System::IO::BasicSTDIStreamWrapper::BasicSTDIStreamWrapper منشئ. منشئ نسخة. محذوف في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/basicstdistreamwrapper/basicstdistreamwrapper/
@@ -19,7 +19,6 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const Ba
 ## انظر أيضًا
 
 * Class [BasicSTDIStreamWrapper](../)
-* Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIStreamWrapper::BasicSTDIStreamWrapper(std::basic_istream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
@@ -34,7 +33,7 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::bas
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | std::basic_istream\<char_type, traits_type\>\& | المرجع إلى التدفق |
+| str | std::basic_istream\<char_type, traits_type\>\& | المرجع إلى الدفق |
 | mode | STDIOStreamWrappingMode | وضع التغليف |
 
 ## انظر أيضًا

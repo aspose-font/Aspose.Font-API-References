@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeEndConstIterator طريقة"
+title: "System::Array::virtualizeEndConstIterator method"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Array::virtualizeEndConstIterator. يحصل على تنفيذ end const iterator للحاوية الحالية في C++."
+description: "طريقة System::Array::virtualizeEndConstIterator. يحصل على تنفيذ مؤشر النهاية الثابت للمحفظة الحالية في C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ar/cpp/system/array/virtualizeendconstiterator/
 ---
 ## Array::virtualizeEndConstIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeEndCon
 
 ### ReturnValue
 
-مؤشر إلى كائن نواة المؤشر الذي تم إنشاؤه حديثًا.
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
 
 ## انظر أيضًا
 

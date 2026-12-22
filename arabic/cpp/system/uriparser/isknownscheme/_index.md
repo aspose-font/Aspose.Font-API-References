@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::UriParser::IsKnownScheme"
+title: "System::UriParser::IsKnownScheme طريقة"
 linktitle: "IsKnownScheme"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::UriParser::IsKnownScheme. تشير إلى ما إذا كان المحلل لمخطط معين مسجلاً في C++."
+description: "System::UriParser::IsKnownScheme طريقة. يشير إلى ما إذا كان المحلل لمخطط مسجلًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/uriparser/isknownscheme/

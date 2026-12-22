@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::Flush طريقة"
+title: "طريقة System::IO::TextWriter::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::TextWriter::Flush. تقوم بتفريغ محتوى المخزن المؤقت إلى الدفق الأساسي في C++."
+description: "طريقة System::IO::TextWriter::Flush. يفرغ محتوى الذاكرة المؤقتة إلى الدفق الأساسي في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.io/textwriter/flush/

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::GetRange طريقة"
+title: "طريقة System::Collections::Generic::List::GetRange"
 linktitle: "GetRange"
 second_title: "Aspose.Font لـ C++"
 description: "System::Collections::Generic::List::GetRange طريقة. ينشئ شريحة من القائمة في C++."
@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int | فهرس بداية النطاق. |
-| count | int | حجم النطاق. |
+| index | int | [Range](../../../system/range/) فهرس البداية. |
+| count | int | حجم [Range](../../../system/range/). |
 
 ### ReturnValue
 

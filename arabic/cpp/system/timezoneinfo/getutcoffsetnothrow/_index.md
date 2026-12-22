@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/getutcoffsetnothrow/
 ## TimeZoneInfo::GetUtcOffsetNoThrow method
 
 
-يحسب الفرق بين الوقت في هذه المنطقة الزمنية والمنطقة الزمنية UTC لتاريخ ووقت محددين. للاستخدام الداخلي فقط.
+يحسب الفرق بين الوقت في هذه المنطقة الزمنية ومنطقة توقيت UTC لتاريخ ووقت محددين. للاستخدام الداخلي فقط.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffsetNoThrow(DateTime date_time) const

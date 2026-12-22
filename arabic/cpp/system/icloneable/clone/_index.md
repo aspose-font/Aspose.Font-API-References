@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::ICloneable::Clone"
-linktitle: "استنساخ"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::ICloneable::Clone. معلومات RTTI في C++."
 type: docs

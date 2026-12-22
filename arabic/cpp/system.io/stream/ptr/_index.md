@@ -1,8 +1,8 @@
 ---
-title: "تعريف نوع System::IO::Stream::Ptr"
+title: "System::IO::Stream::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف نوع System::IO::Stream::Ptr. اسم مستعار لمؤشر مشترك إلى هذه الفئة في C++."
+description: "System::IO::Stream::Ptr typedef. اسم مستعار لمؤشر مشترك إلى هذه الفئة في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system.io/stream/ptr/

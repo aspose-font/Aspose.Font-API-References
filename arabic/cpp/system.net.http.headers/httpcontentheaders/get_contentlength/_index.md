@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLength طريقة"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_ContentLength. تحصل على قيمة رأس ''Content-Length'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLength طريقة. يحصل على قيمة رأس ''Content-Length'' في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_contentlength/

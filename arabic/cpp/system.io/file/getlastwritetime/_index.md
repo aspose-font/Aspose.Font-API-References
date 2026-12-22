@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/getlastwritetime/
 ## File::GetLastWriteTime method
 
 
-يعيد وقت الكتابة الأخير للكيان المحدد كوقت محلي.
+يعيد وقت آخر كتابة للكيان المحدد بالتوقيت المحلي.
 
 ```cpp
 static DateTime System::IO::File::GetLastWriteTime(const String &path)
@@ -19,7 +19,7 @@ static DateTime System::IO::File::GetLastWriteTime(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | الكيان الذي يُراد استرجاع وقت الكتابة الأخير له |
+| مسار | const String\& | الكيان الذي يُراد استرجاع وقت كتابته الأخير |
 
 ### ReturnValue
 

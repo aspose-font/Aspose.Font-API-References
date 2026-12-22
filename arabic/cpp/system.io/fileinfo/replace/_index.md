@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::Replace طريقة"
-linktitle: "استبدال"
+title: "طريقة System::IO::FileInfo::Replace"
+linktitle: "Replace"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::Replace طريقة. يستبدل محتويات ملف الوجهة المحدد بالملف الذي تمثله كائن FileInfo الحالي ويُنشئ نسخة احتياطية من الملف المستبدل في C++."
+description: "طريقة System::IO::FileInfo::Replace. تستبدل محتويات ملف الوجهة المحدد بالملف المُمَثَّل بواسطة كائن FileInfo الحالي وتُنشئ نسخة احتياطية من الملف المستبدل في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.io/fileinfo/replace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/fileinfo/replace/
 ## FileInfo::Replace(const String\&, const String\&) method
 
 
-يستبدل محتويات ملف الوجهة المحدد بالملف الذي تمثله كائن [FileInfo](../) الحالي ويُنشئ نسخة احتياطية من الملف المستبدل.
+تستبدل محتويات ملف الوجهة المحدد بالملف المُمَثَّل بواسطة كائن [FileInfo](../) الحالي وتُنشئ نسخة احتياطية من الملف المستبدل.
 
 ```cpp
 FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, const String &destinationBackupFileName)
@@ -24,7 +24,7 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 ### ReturnValue
 
-كائن FileInfor يمثل الملف المشار إليه بواسطة **destinationFileName**
+كائن FileInfor يُمثِّل الملف المشار إليه بواسطة **destinationFileName**
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 ## FileInfo::Replace(const String\&, const String\&, bool) method
 
 
-يستبدل محتويات ملف الوجهة المحدد بالملف الذي تمثله كائن [FileInfo](../) الحالي ويُنشئ نسخة احتياطية من الملف المستبدل.
+تستبدل محتويات ملف الوجهة المحدد بالملف المُمَثَّل بواسطة كائن [FileInfo](../) الحالي وتُنشئ نسخة احتياطية من الملف المستبدل.
 
 ```cpp
 FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, const String &destinationBackupFileName, bool ignoreMetadataErrors)
@@ -51,7 +51,7 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 ### ReturnValue
 
-كائن FileInfor يمثل الملف المشار إليه بواسطة **destinationFileName**
+كائن FileInfor يُمثِّل الملف المشار إليه بواسطة **destinationFileName**
 
 ## انظر أيضًا
 

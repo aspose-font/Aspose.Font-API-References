@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMetho
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| action | String | قيمة السمة 'SOAPAction'. |
+| action | سلسلة | قيمة السمة 'SOAPAction'. |
 
 ## انظر أيضًا
 

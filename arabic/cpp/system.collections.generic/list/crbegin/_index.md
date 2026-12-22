@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::List::crbegin"
+title: "System::Collections::Generic::List::crbegin طريقة"
 linktitle: "crbegin"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::List::crbegin. تحصل على مكرّر عكسي إلى العنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي) في C++."
+description: "System::Collections::Generic::List::crbegin طريقة. يحصل على مكرر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في العكس) في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections.generic/list/crbegin/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/list/crbegin/
 ## List::crbegin method
 
 
-يحصل على مكرر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
+يحصل على مكرّر عكسي للعنصر الأخير المؤهل كـ const في المجموعة (الأول في الاتجاه العكسي).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const no
 
 ### ReturnValue
 
-مكرّر عكسي يشير إلى العنصر الأخير المؤهل كـ const في القائمة (الأول في الاتجاه العكسي).
+مكرر عكسي يشير إلى العنصر الأخير المؤهل كـ const في القائمة (الأول في الاتجاه العكسي).
 
 ## انظر أيضًا
 

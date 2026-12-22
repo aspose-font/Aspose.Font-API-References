@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator- طريقة"
+title: "طريقة System::DateTimeOffset::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::operator- طريقة. تُرجع نسخة من فئة TimeSpan التي تمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي والكائن المحدد في C++."
+description: "طريقة System::DateTimeOffset::operator- . تُرجع كائنًا من فئة TimeSpan يمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي والكائن المحدد في C++."
 type: docs
 weight: 3500
 url: /ar/cpp/system/datetimeoffset/operator-/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/operator-/
 ## DateTimeOffset::operator-(const DateTimeOffset\&) const method
 
 
-تُرجع نسخة من فئة [TimeSpan](../../timespan/) التي تمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي والكائن المحدد.
+تُرجع كائنًا من فئة [TimeSpan](../../timespan/) يمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي والكائن المحدد.
 
 ```cpp
 TimeSpan System::DateTimeOffset::operator-(const DateTimeOffset &other) const
@@ -19,23 +19,22 @@ TimeSpan System::DateTimeOffset::operator-(const DateTimeOffset &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | نسخة من فئة [DateTime](../../datetime/) التي تحدد أحد طرفي الفاصل الزمني الذي سيُحسب |
+| other | const DateTimeOffset\& | كائن من فئة [DateTime](../../datetime/) يحدد أحد طرفي الفاصل الزمني الذي سيُحسب |
 
 ### ReturnValue
 
-نسخة من فئة [TimeSpan](../../timespan/) تمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي و **other**.
+كائن من فئة [TimeSpan](../../timespan/) يمثل الفاصل الزمني بين قيم التاريخ والوقت التي يمثلها الكائن الحالي و **other**.
 
 ## انظر أيضًا
 
 * Class [TimeSpan](../../timespan/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::operator-(TimeSpan) const method
 
 
-تُرجع نسخة جديدة من فئة [DateTimeOffset](../) التي تمثل قيمة التاريخ والوقت الناتجة عن طرح الفاصل الزمني المحدد من القيمة التي يمثلها الكائن الحالي.
+تُرجع كائنًا جديدًا من فئة [DateTimeOffset](../) يمثل قيمة التاريخ والوقت الناتجة عن طرح الفاصل الزمني المحدد من القيمة التي يمثلها الكائن الحالي.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::operator-(TimeSpan value) const
@@ -44,15 +43,14 @@ DateTimeOffset System::DateTimeOffset::operator-(TimeSpan value) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | TimeSpan | فاصل زمني للطرح |
+| القيمة | TimeSpan | فاصل زمني للطرح |
 
 ### ReturnValue
 
-نسخة جديدة من فئة [DateTimeOffset](../) التي تمثل قيمة التاريخ والوقت الناتجة عن طرح **value** من القيمة التي يمثلها الكائن الحالي.
+كائن جديد من فئة [DateTimeOffset](../) يمثل قيمة التاريخ والوقت الناتجة عن طرح **value** من القيمة التي يمثلها الكائن الحالي.
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

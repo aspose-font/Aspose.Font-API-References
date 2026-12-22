@@ -1,5 +1,5 @@
 ---
-title: "System::Nullable::get_HasValue طريقة"
+title: "طريقة System::Nullable::get_HasValue"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Nullable::get_HasValue. تحدد ما إذا كان الكائن الحالي يمثل أي قيمة في C++."

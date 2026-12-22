@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_StdVW طريقة"
+title: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_StdVW"
 linktitle: "get_StdVW"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_StdVW طريقة. يحصل على قيمة StdVW في C++."
+description: "طريقة Aspose::Font::Type1::Type1FontMetrics::get_StdVW. يحصل على قيمة StdVW في C++."
 type: docs
 weight: 800
 url: /ar/cpp/aspose.font.type1/type1fontmetrics/get_stdvw/

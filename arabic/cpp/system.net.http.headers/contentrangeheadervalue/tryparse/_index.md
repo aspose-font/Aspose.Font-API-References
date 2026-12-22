@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::TryParse طريقة"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة ContentRangeHeaderValue في C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة ContentRangeHeaderValue في C++."
 type: docs
 weight: 1400
 url: /ar/cpp/system.net.http.headers/contentrangeheadervalue/tryparse/
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::ContentRangeHeaderValue::TryParse(String
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<ContentRangeHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<ContentRangeHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::ContentRangeHeaderValue::TryParse(String
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentRangeHeaderValue](../)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

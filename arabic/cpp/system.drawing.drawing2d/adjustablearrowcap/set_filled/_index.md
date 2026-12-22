@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Filled طريقة"
 linktitle: "set_Filled"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Filled طريقة. يحدد قيمة تحدد ما إذا كان السهم الممثل بواسطة الكائن الحالي مملوءًا في C++."
+description: "طريقة System::Drawing::Drawing2D::AdjustableArrowCap::set_Filled. يحدد قيمة تحدد ما إذا كان السهم الممثل بواسطة الكائن الحالي مملوءًا في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.drawing.drawing2d/adjustablearrowcap/set_filled/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::AdjustableArrowCap::set_Filled(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد تعيينها |
+| القيمة | bool | القيمة المراد تعيينها |
 
 ## انظر أيضًا
 

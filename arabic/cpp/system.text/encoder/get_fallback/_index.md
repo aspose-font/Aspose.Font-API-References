@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::get_Fallback طريقة"
+title: "طريقة System::Text::Encoder::get_Fallback"
 linktitle: "get_Fallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::Encoder::get_Fallback طريقة. يحصل على الاحتياطي لمعالجة الأخطاء في C++."
+description: "طريقة System::Text::Encoder::get_Fallback. يحصل على معالجة الأخطاء الاحتياطية في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/encoder/get_fallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/encoder/get_fallback/
 ## Encoder::get_Fallback method
 
 
-يحصل على الفشل الاحتياطي لمعالجة الأخطاء.
+يحصل على آلية احتياطية لمعالجة الأخطاء.
 
 ```cpp
 EncoderFallbackPtr System::Text::Encoder::get_Fallback() const
@@ -19,7 +19,7 @@ EncoderFallbackPtr System::Text::Encoder::get_Fallback() const
 
 ### ReturnValue
 
-كائن الاحتياطي.
+كائن العودة.
 
 ## انظر أيضًا
 

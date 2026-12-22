@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Cast طريقة"
+title: "طريقة System::Collections::Generic::IEnumerable::LINQ_Cast"
 linktitle: "LINQ_Cast"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Cast طريقة. يحول العناصر إلى النوع المحدد في C++."
+description: "طريقة System::Collections::Generic::IEnumerable::LINQ_Cast. تقوم بتحويل العناصر إلى النوع المحدد في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.collections.generic/ienumerable/linq_cast/
 ---
 ## IEnumerable::LINQ_Cast() method
 
 
-يحوّل العناصر إلى النوع المحدد.
+يحوِّل العناصر إلى النوع المحدد.
 
 ```cpp
 template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collections::Generic::IEnumerable<T>::LINQ_Cast()
@@ -19,11 +19,11 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | معامل | الوصف |
 | --- | --- |
-| ResultType | النوع الذي يُحوَّل إليه عناصر التسلسل. |
+| ResultType | النوع الذي سيتم تحويل عناصر التسلسل إليه. |
 
 ### ReturnValue
 
-قائمة [IEnumerable](../) تحتوي على عناصر التسلسل محوَّلة إلى ResultType.
+[IEnumerable](../) يحتوي على عناصر التسلسل التي تم تحويلها إلى ResultType.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::get_Count طريقة"
+title: "طريقة System::Collections::Generic::Queue::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::Queue::get_Count طريقة. يحصل على عدد العناصر في الطابور في C++."
+description: "طريقة System::Collections::Generic::Queue::get_Count. تحصل على عدد العناصر في الطابور في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/queue/get_count/

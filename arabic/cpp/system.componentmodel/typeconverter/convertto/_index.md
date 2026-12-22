@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::TypeConverter::ConvertTo"
+title: "System::ComponentModel::TypeConverter::ConvertTo طريقة"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::TypeConverter::ConvertTo. يحول الكائن إلى نوع محدد في C++."
+description: "System::ComponentModel::TypeConverter::ConvertTo طريقة. يحول الكائن إلى نوع محدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.componentmodel/typeconverter/convertto/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/typeconverter/convertto/
 ## TypeConverter::ConvertTo(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-يحول الكائن إلى نوع محدد.
+يقوم بتحويل الكائن إلى نوع محدد.
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)
@@ -20,13 +20,13 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
-| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة المستخدمة عند تحويل الكائنات. |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للتحويل. |
 | destinationType | const System::TypeInfo\& | نوع للتحويل إليه. |
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -41,7 +41,7 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 ## TypeConverter::ConvertTo(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-يحول الكائن إلى نوع محدد.
+يقوم بتحويل الكائن إلى نوع محدد.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)
@@ -55,7 +55,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

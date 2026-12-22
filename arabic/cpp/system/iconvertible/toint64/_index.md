@@ -2,7 +2,7 @@
 title: "طريقة System::IConvertible::ToInt64"
 linktitle: "ToInt64"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IConvertible::ToInt64. تقوم بتحويل قيمة هذا الكائن إلى عدد صحيح موقع 64‑بت مكافئ باستخدام معلومات تنسيق محددة حسب الثقافة في C++."
+description: "طريقة System::IConvertible::ToInt64. يحول قيمة هذا الكائن إلى عدد صحيح موقّع 64-بت مكافئ باستخدام معلومات التنسيق المحددة للثقافة في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system/iconvertible/toint64/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iconvertible/toint64/
 ## IConvertible::ToInt64 method
 
 
-يحول قيمة هذا الكائن إلى عدد صحيح موقع 64‑bit مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
+يحوّل قيمة هذا المثيل إلى عدد صحيح موقع 64‑bit مكافئ باستخدام معلومات التنسيق الخاصة بالثقافة المحددة.
 
 ```cpp
 virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,11 +19,11 @@ virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ لواجهة [System::IFormatProvider](../../iformatprovider/) التي تزود بمعلومات التنسيق الخاصة بالثقافة. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | تنفيذ واجهة [System::IFormatProvider](../../iformatprovider/) الذي يوفّر معلومات تنسيق خاصة بالثقافة. |
 
 ### ReturnValue
 
-عدد صحيح موقع 64‑بت مكافئ لقيمة هذا الكائن.
+عدد صحيح موقّع 64-بت مكافئ لقيمة هذا الكائن.
 
 ## انظر أيضًا
 

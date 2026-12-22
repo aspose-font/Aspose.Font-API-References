@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::UriShim::HexUnescape"
+title: "System::UriShim::HexUnescape طريقة"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::UriShim::HexUnescape. تُحوّل الحرف من صيغة سداسية عشرية مُهربة في C++."
+description: "System::UriShim::HexUnescape طريقة. يحول الحرف من الشكل السداسي العشري المُهرب في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/urishim/hexunescape/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/urishim/hexunescape/
 ## UriShim::HexUnescape method
 
 
-يحوّل الحرف من الشكل السداسي العشري المُهَرَّب.
+يحوّل الحرف من صيغة سداسية عشرية مُهربة.
 
 ```cpp
 static char16_t System::UriShim::HexUnescape(const String &pattern, int32_t &index)
@@ -19,12 +19,12 @@ static char16_t System::UriShim::HexUnescape(const String &pattern, int32_t &ind
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| pattern | const String\& | [String](../../string/) لقراءة الصيغة السداسية العشرية المُهربة من. |
-| الفهرس | int32_t\& | الإزاحة في السلسلة المعطاة. |
+| pattern | const String\& | [String](../../string/) لقراءة الشكل السداسي العشري المُهرب من. |
+| المؤشر | int32_t\& | الإزاحة في السلسلة المعطاة. |
 
 ### ReturnValue
 
-الحرف المُفكّك.
+الحرف المفكك.
 
 ## انظر أيضًا
 

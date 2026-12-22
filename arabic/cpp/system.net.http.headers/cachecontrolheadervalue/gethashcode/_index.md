@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode. نظير طريقة C# Object.GetHashCode(). يتيح تجزئة الكائنات المخصصة في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode طريقة. نظير طريقة C# Object.GetHashCode(). يتيح تجزئة الكائنات المخصصة في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/gethashcode/
 ## CacheControlHeaderValue::GetHashCode method
 
 
-نظير طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/) . يتيح تجزئة الكائنات المخصصة.
+تماثل طريقة C# [Object.GetHashCode()](../../../system/object/gethashcode/). تمكّن من تجزئة الكائنات المخصصة.
 
 ```cpp
 int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetHashCode() const
 
 ### ReturnValue
 
-قيمة رمز التجزئة كما يحسبها الفئة المقابلة.
+قيمة رمز التجزئة كما تم حسابها بواسطة الفئة المقابلة.
 
 ## انظر أيضًا
 

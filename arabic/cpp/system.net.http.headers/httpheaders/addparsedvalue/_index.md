@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::AddParsedValue"
+title: "System::Net::Http::Headers::HttpHeaders::AddParsedValue method"
 linktitle: "AddParsedValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::AddParsedValue. تحصل على رأس حسب الاسم المحدد وتضيف قيمة محللة إلى الرأس في C++."
+description: "System::Net::Http::Headers::HttpHeaders::AddParsedValue method. يحصل على رأس حسب الاسم المحدد ويضيف قيمة مُحللة إلى الرأس في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.net.http.headers/httpheaders/addparsedvalue/
@@ -19,14 +19,13 @@ void System::Net::Http::Headers::HttpHeaders::AddParsedValue(String name, System
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | System::SharedPtr\<Object\> | القيمة التي يجب إضافتها. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | System::SharedPtr\<Object\> | القيمة التي يجب إضافتها. |
 
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

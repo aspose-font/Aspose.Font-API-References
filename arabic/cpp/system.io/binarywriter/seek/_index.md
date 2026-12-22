@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Seek طريقة"
-linktitle: "تحريك"
+title: "System::IO::BinaryWriter::Seek method"
+linktitle: "Seek"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryWriter::Seek طريقة. يحدد موضع الدفق الممثل بواسطة الكائن الحالي في C++."
+description: "طريقة System::IO::BinaryWriter::Seek. تحدد موضع الدفق الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/binarywriter/seek/
@@ -19,8 +19,8 @@ int64_t System::IO::BinaryWriter::Seek(int offset, System::IO::SeekOrigin origin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | int | الإزاحة بالبايت بالنسبة إلى موضع محدد بواسطة **origin** |
-| origin | System::IO::SeekOrigin | يحدد الموضع الذي تُحسب منه الإزاحة والاتجاه الذي تُحسب إليه. |
+| الإزاحة | int | الإزاحة بالبايت نسبةً إلى موضع محدد بواسطة **origin** |
+| origin | System::IO::SeekOrigin | يحدد الموضع الذي يُحسب منه الإزاحة والاتجاه الذي تُحسب نحوه الإزاحة |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::Generic::BaseSet::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::Generic::BaseSet::Remove. يزيل العنصر من المجموعة في C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Remove(const T &item) over
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| item | const T\& | العنصر الذي سيُزال. |
+| item | const T\& | العنصر المراد إزالته. |
 
 ### ReturnValue
 

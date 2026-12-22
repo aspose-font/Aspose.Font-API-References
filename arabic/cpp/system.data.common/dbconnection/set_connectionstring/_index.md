@@ -2,7 +2,7 @@
 title: "طريقة System::Data::Common::DbConnection::set_ConnectionString"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Data::Common::DbConnection::set_ConnectionString. يضبط معلومات الاتصال (مثل الخادم والمنفذ) في C++."
+description: "طريقة System::Data::Common::DbConnection::set_ConnectionString. تقوم بتعيين معلومات الاتصال (مثل الخادم والمنفذ) في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.data.common/dbconnection/set_connectionstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.common/dbconnection/set_connectionstring/
 ## DbConnection::set_ConnectionString method
 
 
-يضبط معلومات الاتصال (مثال: الخادم والمنفذ).
+يضبط معلومات الاتصال (مثل الخادم والمنفذ).
 
 ```cpp
 virtual void System::Data::Common::DbConnection::set_ConnectionString(String value) const =0
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbConnection::set_ConnectionString(String val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | سلسلة الاتصال. |
+| القيمة | سلسلة | سلسلة الاتصال. |
 
 ## انظر أيضًا
 

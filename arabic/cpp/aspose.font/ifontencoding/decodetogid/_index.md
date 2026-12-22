@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEncoding::DecodeToGid طريقة"
+title: "طريقة Aspose::Font::IFontEncoding::DecodeToGid"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::IFontEncoding::DecodeToGid طريقة. يقوم بفك تشفير رمز حرف ويعيد معرف الشكل. معرف الشكل هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: Type1''s هو اسم شكل، وهو مثال على الفئة (GlyphStringId). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة (GlyphUInt32Id). ملاحظة: رمز الحرف ليس بالضرورة Unicode. رمز الحرف هو فهرس حرف في \"جدول\" ترميز الخط Font في C++."
+description: "طريقة Aspose::Font::IFontEncoding::DecodeToGid. تقوم بفك ترميز رمز حرف وتعيد معرّف الحرف. معرّف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرّف Type1 هو اسم الحرف، وهو مثال على فئة (GlyphStringId). ومعرّف TTF هو فهرس عدد صحيح، وهو مثال على فئة (GlyphUInt32Id). ملاحظة: رمز الحرف ليس بالضرورة يونيكود. رمز الحرف هو فهرس حرف في \\\"جدول\\\" ترميز الخط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font/ifontencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/ifontencoding/decodetogid/
 ## IFontEncoding::DecodeToGid method
 
 
-يقوم بفك تشفير رمز حرف ويعيد معرف الشكل. معرف الشكل هو رقم فريد للشكل، ويعتمد على نوع الخط. على سبيل المثال: [Type1](../../../aspose.font.type1/)'s هو اسم شكل، وهو مثال على الفئة ([GlyphStringId](../)). معرف TTF هو فهرس عدد صحيح، وهو مثال على الفئة ([GlyphUInt32Id](../)). ملاحظة: رمز الحرف ليس بالضرورة Unicode. رمز الحرف هو فهرس حرف في ترميز [Font](../../font/) \"جدول\".
+يفك ترميز رمز حرف ويعيد معرّف الحرف. معرّف الحرف هو رقم فريد لكل حرف، ويعتمد على نوع الخط. على سبيل المثال: معرّف [Type1](../../../aspose.font.type1/) هو اسم الحرف، وهو مثال على فئة ([GlyphStringId](../)). ومعرّف TTF هو فهرس عدد صحيح، وهو مثال على فئة ([GlyphUInt32Id](../)). ملاحظة: رمز الحرف ليس بالضرورة يونيكود. رمز الحرف هو فهرس حرف في ترميز [Font](../../font/) \"الجدول\".
 
 ```cpp
 virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGid(uint32_t charCode)=0
@@ -19,11 +19,11 @@ virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeTo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل له. |
+| charCode | uint32_t | رمز الحرف للحصول على معرف الشكل. |
 
 ### ReturnValue
 
-معرف الحرف المتعلق بـ charCode الممرَّر.
+معرف الشكل المتعلق بـ charCode الممرَّر.
 
 ## انظر أيضًا
 

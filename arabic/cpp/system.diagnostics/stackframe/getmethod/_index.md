@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::GetMethod"
+title: "System::Diagnostics::StackFrame::GetMethod طريقة"
 linktitle: "GetMethod"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::GetMethod. يسترجع معلومات الطريقة في C++."
+description: "System::Diagnostics::StackFrame::GetMethod طريقة. يحصل على معلومات الطريقة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.diagnostics/stackframe/getmethod/

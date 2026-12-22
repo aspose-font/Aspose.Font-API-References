@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback constructor"
+title: "منشئ System::Text::DecoderReplacementFallback::DecoderReplacementFallback"
 linktitle: "DecoderReplacementFallback"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback constructor. مُنشئ يستخدم سلسلة الاستبدال الافتراضية \"?\" في C++."
+description: "منشئ System::Text::DecoderReplacementFallback::DecoderReplacementFallback. المنشئ الذي يستخدم سلسلة الاستبدال الافتراضية \"?\" في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
 ## DecoderReplacementFallback::DecoderReplacementFallback() constructor
 
 
-منشئ يستخدم سلسلة الاستبدال "?" الافتراضية.
+منشئ يستخدم سلسلة الاستبدال الافتراضية \"?\".
 
 ```cpp
 System::Text::DecoderReplacementFallback::DecoderReplacementFallback()
@@ -24,7 +24,7 @@ System::Text::DecoderReplacementFallback::DecoderReplacementFallback()
 ## DecoderReplacementFallback::DecoderReplacementFallback(const String\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::DecoderReplacementFallback::DecoderReplacementFallback(const String &replacement_)

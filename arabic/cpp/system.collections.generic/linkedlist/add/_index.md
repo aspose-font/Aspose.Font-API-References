@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::LinkedList::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::LinkedList::Add. تُضيف العنصر إلى نهاية القائمة في C++."
+description: "طريقة System::Collections::Generic::LinkedList::Add. يضيف العنصر إلى نهاية القائمة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/linkedlist/add/
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::Add(const T &element) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | const T\& | العنصر لإضافته إلى القائمة. |
+| element | const T\& | العنصر لإضافته إلى القائمة. |
 
 ## انظر أيضًا
 

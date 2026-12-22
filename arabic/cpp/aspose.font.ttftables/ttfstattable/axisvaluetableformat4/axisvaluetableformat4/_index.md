@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 constructor"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 منشئ"
 linktitle: "AxisValueTableFormat4"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 constructor. مُنشئ بلغة C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 منشئ. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/axisvaluetableformat4/
@@ -10,18 +10,18 @@ url: /ar/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/axisvaluet
 ## AxisValueTableFormat4::AxisValueTableFormat4 constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
-Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> axisValues)
+Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, const System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> &axisValues)
 ```
 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأعلام | uint16_t | الأعلام |
-| valueNameId | uint16_t | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
-| axisValues | System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\> | مصفوفة من سجلات [AxisValue](../../axisvalue/) التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم. |
+| valueNameId | uint16_t | معرف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisValues | const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\& | مصفوفة من سجلات [AxisValue](../../axisvalue/) التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم. |
 
 ## انظر أيضًا
 

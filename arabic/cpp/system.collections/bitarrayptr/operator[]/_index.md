@@ -2,7 +2,7 @@
 title: "طريقة System::Collections::BitArrayPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArrayPtr::operator[] . موصل البت في C++."
+description: "طريقة System::Collections::BitArrayPtr::operator[]. موصل البت في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/bitarrayptr/operator[]/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarrayptr/operator[]/
 ## BitArrayPtr::operator[] method
 
 
-مُستخرج البت.
+مستخرج البت.
 
 ```cpp
 BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
@@ -19,7 +19,7 @@ BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| idx | int | الفهرس للعنوان. |
+| idx | int | [Index](../../../system/index/) للعنوان. |
 
 ### ReturnValue
 

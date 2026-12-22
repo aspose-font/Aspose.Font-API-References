@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::get_Current method"
+title: "System::Collections::Generic::LinkedList::Enumerator::get_Current طريقة"
 linktitle: "get_Current"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::get_Current method. يحصل على العنصر الحالي في C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::get_Current طريقة. يحصل على العنصر الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/linkedlist/enumerator/get_current/
@@ -19,7 +19,7 @@ MakeConstRef_t<T> System::Collections::Generic::LinkedList<T>::Enumerator::get_C
 
 ### ReturnValue
 
-العنصر الذي يشير إليه المُعدِّ.
+العنصر الذي يشير إليه العداد.
 
 ## انظر أيضًا
 

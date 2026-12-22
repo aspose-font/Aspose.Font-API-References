@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingInfo::EncodingInfo منشئ"
+title: "منشئ System::Text::EncodingInfo::EncodingInfo"
 linktitle: "EncodingInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::EncodingInfo::EncodingInfo منشئ. منشئ في C++."
+description: "منشئ System::Text::EncodingInfo::EncodingInfo. منشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/encodinginfo/encodinginfo/
@@ -20,7 +20,7 @@ System::Text::EncodingInfo::EncodingInfo(int codepage, const String &name, const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | codepage | int | [Windows](../../../system.windows/) معرف صفحة الترميز. |
-| name | const String\& | [Encoding](../../encoding/) الاسم المختصر (ويب). |
+| name | const String\& | [Encoding](../../encoding/) اسم قصير (ويب). |
 | display_name | const String\& | الاسم الكامل للترميز المحلي (يدعم فقط الإنجليزية). |
 
 ## انظر أيضًا

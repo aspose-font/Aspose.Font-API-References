@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Xml::XPath::XPathNavigator::get_NodeType"
+title: "System::Xml::XPath::XPathNavigator::get_NodeType طريقة"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::XPath::XPathNavigator::get_NodeType. عندما يتم تجاوزها في فئة مشتقة، تحصل على XPathNodeType للعقدة الحالية في C++."
+description: "System::Xml::XPath::XPathNavigator::get_NodeType طريقة. عند تجاوزها في فئة مشتقة، يحصل على الـ XPathNodeType للعقدة الحالية في C++."
 type: docs
 weight: 2400
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
 ## XPathNavigator::get_NodeType method
 
 
-عندما يتم تجاوزها في فئة مشتقة، يحصل على [XPathNodeType](../../xpathnodetype/) للعقدة الحالية.
+عند تجاوزها في فئة مشتقة، يحصل على الـ [XPathNodeType](../../xpathnodetype/) للعقدة الحالية.
 
 ```cpp
 virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0
@@ -19,7 +19,7 @@ virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0
 
 ### ReturnValue
 
-إحدى قيم [XPathNodeType](../../xpathnodetype/) التي تمثل العقدة الحالية.
+إحدى قيم الـ [XPathNodeType](../../xpathnodetype/) التي تمثل العقدة الحالية.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::Enumerator::Enumerator constructor"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::SortedList::Enumerator::Enumerator منشئ"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedList::Enumerator::Enumerator constructor. ينشئ عدادًا يتنقل عبر القاموس المحدد في C++."
+description: "System::Collections::Generic::SortedList::Enumerator::Enumerator منشئ. ينشئ عدادًا يتنقل عبر القاموس المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sortedlist/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedlist/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ مُعدِّداً يتنقل عبر القاموس المحدد.
+ينشئ مُعدِّد يتنقل عبر قاموس محدد.
 
 ```cpp
 System::Collections::Generic::SortedList<TKey, TValue>::Enumerator::Enumerator(const Ptr &dict)

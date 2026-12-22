@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::KeyValuePair::KeyValuePair"
+title: "System::Collections::Generic::KeyValuePair::KeyValuePair constructor"
 linktitle: "KeyValuePair"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::KeyValuePair::KeyValuePair. مُهيئ زوج مفتاح-قيمة فارغ في C++."
+description: "System::Collections::Generic::KeyValuePair::KeyValuePair constructor. مُهيئ زوج مفتاح-قيمة فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/keyvaluepair/keyvaluepair/
@@ -48,7 +48,7 @@ template<typename OtherK,typename OtherV> System::Collections::Generic::KeyValue
 ## KeyValuePair::KeyValuePair(const TKey\&, const TValue\&) constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair(const TKey &key, const TValue &value)
@@ -57,8 +57,8 @@ System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair(const TKe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح. |
-| قيمة | const TValue\& | القيمة. |
+| key | const TKey\& | المفتاح. |
+| القيمة | const TValue\& | القيمة. |
 
 ## انظر أيضًا
 

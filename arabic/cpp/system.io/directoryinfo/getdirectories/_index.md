@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::DirectoryInfo::GetDirectories"
+title: "System::IO::DirectoryInfo::GetDirectories طريقة"
 linktitle: "GetDirectories"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::DirectoryInfo::GetDirectories. تُرجع مصفوفة تحتوي على مؤشرات مشتركة إلى كائنات DirectoryInfo تمثل جميع الأدلة الموجودة في الدليل الذي يمثله الكائن الحالي في C++."
+description: "System::IO::DirectoryInfo::GetDirectories طريقة. تُرجع مصفوفة تحتوي على مؤشرات مشتركة إلى كائنات DirectoryInfo تمثل جميع الأدلة الموجودة في الدليل الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/system.io/directoryinfo/getdirectories/
@@ -26,7 +26,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories()
 ## DirectoryInfo::GetDirectories(const String\&) method
 
 
-يبحث عن الأدلة التي تلبي معايير البحث المحددة في الدليل الذي تمثله الكائن الحالي.
+يبحث عن الأدلة التي تلبي معايير البحث المحددة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern)
@@ -35,11 +35,11 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للمجلدات التي يتم البحث عنها |
+| searchPattern | const String\& | نمط اسم الأدلة المراد البحث عنها |
 
 ### ReturnValue
 
-مصفوفة من المؤشرات المشتركة إلى كائنات [DirectoryInfo](../) تمثل المجلدات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
+مصفوفة من المؤشرات المشتركة إلى كائنات [DirectoryInfo](../) تمثل الأدلة التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
 
 ## انظر أيضًا
 
@@ -52,7 +52,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 ## DirectoryInfo::GetDirectories(const String\&, SearchOption) method
 
 
-يبحث عن الأدلة التي تلبي معايير البحث المحددة إما في الدليل الذي تمثله الكائن الحالي أو في شجرة الأدلة الكاملة التي جذورها الدليل الذي تمثله الكائن الحالي.
+يبحث عن الأدلة التي تلبي معايير البحث المحددة إما في الدليل الممثل بواسطة الكائن الحالي أو في شجرة الأدلة الكاملة المتجذرة في الدليل الممثل بواسطة الكائن الحالي.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern, SearchOption searchOption)
@@ -61,12 +61,12 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| searchPattern | const String\& | نمط الاسم للمجلدات التي يتم البحث عنها |
-| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في المجلد الممثل بالكائن الحالي فقط أو في شجرة المجلدات الكاملة المتجذرة في المجلد الممثل بالكائن الحالي |
+| searchPattern | const String\& | نمط اسم الأدلة المراد البحث عنها |
+| searchOption | SearchOption | يحدد ما إذا كان يجب إجراء البحث في الدليل الذي يمثله الكائن الحالي فقط أم في شجرة الأدلة بالكامل المتجذرة في الدليل الذي يمثله الكائن الحالي |
 
 ### ReturnValue
 
-مصفوفة من المؤشرات المشتركة إلى كائنات [DirectoryInfo](../) تمثل المجلدات التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
+مصفوفة من المؤشرات المشتركة إلى كائنات [DirectoryInfo](../) تمثل الأدلة التي تم العثور عليها والتي تتطابق أسماؤها مع **searchPattern**
 
 ## انظر أيضًا
 

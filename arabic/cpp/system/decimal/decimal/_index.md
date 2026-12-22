@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Decimal::Decimal"
+title: "System::Decimal::Decimal constructor"
 linktitle: "Decimal"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Decimal::Decimal. يُنشئ نسخة تمثل الصفر في C++."
+description: "System::Decimal::Decimal constructor. يُنشئ نسخة تمثل الصفر في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/decimal/decimal/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/decimal/decimal/
 ## Decimal::Decimal() constructor
 
 
-ينشئ نسخة تمثل 0.
+ينشئ نسخة تمثل الصفر.
 
 ```cpp
 System::Decimal::Decimal()
@@ -24,7 +24,7 @@ System::Decimal::Decimal()
 ## Decimal::Decimal(const ArrayPtr\<int32_t\>\&) constructor
 
 
-ينشئ نسخة من فئة [Decimal](../) من مصفوفة أعداد صحيحة تحتوي على تمثيل ثنائي.
+يقوم بإنشاء نسخة من فئة [Decimal](../) من مصفوفة أعداد صحيحة تحتوي على تمثيل ثنائي.
 
 ```cpp
 System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
@@ -58,7 +58,6 @@ System::Decimal::Decimal(const Decimal &d)
 ## انظر أيضًا
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::Decimal(const number_type\&) constructor
@@ -73,7 +72,7 @@ System::Decimal::Decimal(const number_type &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const number_type\& | مرجع ثابت للقيمة التي سيُمثَّلها الكائن الجاري إنشاؤه |
+| القيمة | const number_type\& | مرجع ثابت إلى القيمة التي سيتم تمثيلها بواسطة الكائن الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -84,7 +83,7 @@ System::Decimal::Decimal(const number_type &value)
 ## Decimal::Decimal(const std::string\&) constructor
 
 
-ينشئ نسخة تمثل قيمة تم تحديد تمثيلها النصي كنسخة من فئة std::string.
+ينشئ نسخة تمثل قيمة يكون تمثيلها النصي محددًا كنسخة من فئة std::string.
 
 ```cpp
 System::Decimal::Decimal(const std::string &str)
@@ -107,7 +106,7 @@ System::Decimal::Decimal(double d)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | double | قيمة عددية عائمة ذات دقة مزدوجة لتمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| d | double | القيمة النقطية ذات الدقة المزدوجة التي سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -126,7 +125,7 @@ System::Decimal::Decimal(float f)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| f | float | قيمة عددية عائمة ذات دقة أحادية لتمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| f | float | القيمة النقطية ذات الدقة المفردة التي سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -145,9 +144,9 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| lo | int32_t | الـ 32 بت الأدنى للقيمة |
-| منتصف | int32_t | الـ 32 بت المتوسطة للقيمة |
-| مرحبًا | int32_t | الـ 32 بت العليا للقيمة |
+| lo | int32_t | الـ 32 بت الأقل للقيمة |
+| mid | int32_t | الـ 32 بت الوسطى للقيمة |
+| hi | int32_t | الـ 32 بت العليا للقيمة |
 | isNegative | bool | يحدد ما إذا كانت القيمة سلبية |
 | مقياس | uint8_t | قوة من 10 تتراوح بين 0 و 28 |
 
@@ -235,7 +234,7 @@ System::Decimal::Decimal(std::int8_t i)
 ## Decimal::Decimal(std::nullptr_t) constructor
 
 
-دائمًا يرمي استثناء ArgumentNullException.
+دائمًا يطرح استثناء ArgumentNullException.
 
 ```cpp
 System::Decimal::Decimal(std::nullptr_t bits)
@@ -258,7 +257,7 @@ System::Decimal::Decimal(std::uint16_t i)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| i | std::uint16_t | قيمة عدد صحيح غير موقّع 16‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| i | std::uint16_t | قيمة عدد صحيح غير موقع 16‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -277,7 +276,7 @@ System::Decimal::Decimal(std::uint32_t i)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| i | std::uint32_t | قيمة عدد صحيح غير موقّع 32‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| i | std::uint32_t | قيمة عدد صحيح غير موقع 32‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -296,7 +295,7 @@ System::Decimal::Decimal(std::uint64_t i)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| i | std::uint64_t | قيمة عدد صحيح غير موقّع 64‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| i | std::uint64_t | قيمة عدد صحيح غير موقع 64‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 
@@ -315,7 +314,7 @@ System::Decimal::Decimal(std::uint8_t i)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| i | std::uint8_t | قيمة عدد صحيح غير موقّع 8‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
+| i | std::uint8_t | قيمة عدد صحيح غير موقع 8‑بت سيتم تمثيلها بواسطة كائن [Decimal](../) الجاري إنشاؤه |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::FindIndex طريقة"
+title: "طريقة System::Collections::Generic::List::FindIndex"
 linktitle: "FindIndex"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::List::FindIndex طريقة. يبحث عن عنصر يطابق شرطًا محددًا في C++."
+description: "طريقة System::Collections::Generic::List::FindIndex. يبحث عن عنصر يطابق شرطًا محددًا في C++."
 type: docs
 weight: 2200
 url: /ar/cpp/system.collections.generic/list/findindex/
@@ -19,13 +19,13 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| startIndex | int | الفهرس للبدء بالبحث منه. |
-| count | int | عدد العناصر التي سيتم البحث خلالها. |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| startIndex | int | [Index](../../../system/index/) للبدء بالبحث من. |
+| عدد | int | عدد العناصر التي سيتم البحث خلالها. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 
-فهرس العنصر المطابق أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## انظر أيضًا
 
@@ -45,12 +45,12 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| startIndex | int | الفهرس للبدء بالبحث منه. |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| startIndex | int | [Index](../../../system/index/) للبدء بالبحث من. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 
-فهرس العنصر المطابق أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## انظر أيضًا
 
@@ -70,11 +70,11 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) للتحقق من العناصر باستخدام. |
 
 ### ReturnValue
 
-فهرس العنصر المطابق أو -1 إذا لم يُعثر عليه.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## انظر أيضًا
 

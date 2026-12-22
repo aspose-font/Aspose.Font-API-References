@@ -1,6 +1,6 @@
 ---
 title: "حقل System::Byte::MaxValue"
-linktitle: "القيمة القصوى"
+linktitle: "MaxValue"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::Byte::MaxValue. أكبر قيمة ممكنة في C++."
 type: docs

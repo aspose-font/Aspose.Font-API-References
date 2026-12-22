@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::Matrix::~Matrix"
+title: "System::Drawing::Drawing2D::Matrix::~Matrix طريقة"
 linktitle: "~Matrix"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::Matrix::~Matrix. المُدمّر في C++."
+description: "System::Drawing::Drawing2D::Matrix::~Matrix طريقة. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/matrix/~matrix/

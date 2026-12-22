@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::_ValueCollection::Enumerator::Enumerator"
-linktitle: "المُعدِّد"
+title: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator منشئ"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator constructor. ينشئ عداد القيم للقاموس المحدد في C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator منشئ. ينشئ عداد القيم للقاموس المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/_valuecollection/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/_valuecollection/enumerator/enumerator/
 ## Enumerator::Enumerator constructor
 
 
-ينشئ مُعدِّد قيم للقاموس المحدد.
+ينشئ مكرّر القيم للقاموس المحدد.
 
 ```cpp
 System::Collections::Generic::_ValueCollection<Dict>::Enumerator::Enumerator(const typename Dict::Ptr &dict)
@@ -19,7 +19,7 @@ System::Collections::Generic::_ValueCollection<Dict>::Enumerator::Enumerator(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) للمرجع. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) للإشارة إليه. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Reflection::AssemblyName::get_Version"
+title: "System::Reflection::AssemblyName::get_Version طريقة"
 linktitle: "get_Version"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Reflection::AssemblyName::get_Version. الحصول على نسخة التجميع في C++."
+description: "System::Reflection::AssemblyName::get_Version طريقة. يحصل على إصدار التجميع في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.reflection/assemblyname/get_version/

@@ -2,7 +2,7 @@
 title: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::Delegate"
 linktitle: "Delegate"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::Delegate. المُنشئ الافتراضي. ينشئ كائن delegate لا يشير إلى أي شيء في C++."
+description: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::Delegate. مُنشئ افتراضي. يُنشئ كائن الـ Delegate الذي لا يشير إلى أي شيء في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate() method
 
 
-المنشئ الافتراضي. يُنشئ كائن التفويض الذي لا يشير إلى أي شيء.
+المنشئ الافتراضي. ينشئ كائن التفويض الذي لا يشير إلى أي شيء.
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate()=default
@@ -38,7 +38,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(const Delegate &)=defau
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(Delegate\&&) method
 
 
-منشئ النسخ المتنقل. يأخذ ملكية الكيان الذي يشير إليه التفويض المحدد.
+منشئ النسخ المتحرك. يأخذ ملكية الكيان الذي يشير إليه التفويض المحدد.
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
@@ -57,7 +57,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(int, T\&) method
 
 
-منشئ. يُنشئ تفويضًا من كائن الدالة المحدد.
+منشئ. ينشئ تفويضًا من كائن الدالة المحدد.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int functor_tag, T &functor)
@@ -66,12 +66,12 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع كائن الدالة الذي يقبله المُنشئ كوسيط |
+| T | نوع كائن الدالة الذي يقبله المُنشئ كمعامل |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| functor_tag | int | قيمة عددية وهمية؛ يُستخدم هذا الوسيط لحل الغموض |
-| functor | T\& | كائن دالة سيشير إليه المفوض الجديد المُنشأ |
+| functor_tag | int | قيمة عددية وهمية؛ يُستخدم هذا المعامل لحل الغموض |
+| functor | T\& | كائن دالة سيشير إليه المفوض الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -81,7 +81,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(long, T\&&) method
 
 
-منشئ متحرك. يُنشئ تفويضًا من كائن الدالة المحدد.
+منشئ متحرك. ينشئ تفويضًا من كائن الدالة المحدد.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long functor_tag, T &&functor)
@@ -90,12 +90,12 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع كائن الدالة الذي يقبله المُنشئ كوسيط |
+| T | نوع كائن الدالة الذي يقبله المُنشئ كمعامل |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| functor_tag | long | قيمة عددية وهمية؛ يُستخدم هذا الوسيط لحل الغموض |
-| functor | T\&& | كائن دالة سيشير إليه المفوض الجديد المُنشأ |
+| functor_tag | long | قيمة عددية وهمية؛ يُستخدم هذا المعامل لحل الغموض |
+| functor | T\&& | كائن دالة سيشير إليه المفوض الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -105,7 +105,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*, ClassType *) method
 
 
-منشئ. يُنشئ تفويضًا يشير إلى الطريقة غير الثابتة المحددة للكائن المحدد.
+منشئ. ينشئ تفويضًا يشير إلى الطريقة غير الثابتة المحددة للكائن المحدد.
 
 ```cpp
 template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*member, ClassType *obj)
@@ -114,13 +114,13 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 
 | معامل | الوصف |
 | --- | --- |
-| MemberType | نوع الطريقة غير الساكنة التي يقبلها المُنشئ كمعامل |
-| ClassType | نوع الكائن الذي يقبله المُنشئ كمعامل |
+| MemberType | نوع الطريقة غير الساكنة التي يقبلها المُنشئ كوسيطة |
+| ClassType | نوع الكائن الذي يقبله المُنشئ كوسيطة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عضو | MemberType ClassType::* | مؤشر إلى الطريقة غير الساكنة التي سيشير إليها المفوض الجديد المُنشأ |
-| obj | ClassType * | مؤشر إلى طريقة عضو كائن سيشير إليها المفوض الجديد المُنشأ |
+| عضو | MemberType ClassType::* | مؤشر إلى الطريقة غير الساكنة التي سيشير إليها المفوض الذي تم إنشاؤه حديثًا |
+| obj | ClassType * | مؤشر إلى طريقة عضو كائن سيشير إليها المفوض الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -130,7 +130,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*, const SharedPtr\<ClassType\>\&) method
 
 
-منشئ. يُنشئ تفويضًا يشير إلى الطريقة غير الثابتة المحددة للكائن المحدد.
+منشئ. ينشئ تفويضًا يشير إلى الطريقة غير الثابتة المحددة للكائن المحدد.
 
 ```cpp
 template<class MemberType,class MemberClass,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*member, const SharedPtr<ClassType> &obj)
@@ -139,13 +139,13 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 
 | معامل | الوصف |
 | --- | --- |
-| MemberType | نوع الطريقة غير الساكنة التي يقبلها المُنشئ كمعامل |
-| ClassType | نوع الكائن الذي يقبله المُنشئ كمعامل |
+| MemberType | نوع الطريقة غير الساكنة التي يقبلها المُنشئ كوسيطة |
+| ClassType | نوع الكائن الذي يقبله المُنشئ كوسيطة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عضو | MemberType MemberClass::* | مؤشر إلى الطريقة غير الساكنة التي سيشير إليها المفوض الجديد المُنشأ |
-| obj | const SharedPtr\<ClassType\>\& | مؤشر مشترك إلى طريقة عضو كائن سيشير إليها المفوض الجديد المُنشأ |
+| عضو | MemberType MemberClass::* | مؤشر إلى الطريقة غير الساكنة التي سيشير إليها المفوض الذي تم إنشاؤه حديثًا |
+| obj | const SharedPtr\<ClassType\>\& | مؤشر مشترك إلى طريقة عضو كائن سيشير إليها المفوض الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -156,7 +156,7 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(std::function\<R(Args...)>) method
 
 
-يُنشئ كائن تفويض يشير إلى كائن دالة std::function.
+ينشئ كائن تفويض يشير إلى كائن دالة std::function.
 
 ```cpp
 template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(std::function<R(Args...)> f)
@@ -165,12 +165,12 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 
 | معامل | الوصف |
 | --- | --- |
-| R | نوع القيمة المرجعة لكائن الدالة الذي يقبله المُنشئ كمعامل |
-| المعاملات | قائمة المعاملات لكائن الدالة الذي يقبله المُنشئ كمعامل |
+| R | نوع القيمة المرجعة لكائن الدالة الذي يقبله المُنشئ كوسيطة |
+| Args | قائمة الوسائط لكائن الدالة الذي يقبله المُنشئ كوسيطة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| f | std::function\<R(Args...)> | كائن دالة سيُشير إليه كائن المفوض الجديد المُنشأ |
+| f | std::function\<R(Args...)> | كائن دالة سيشير إليه كائن المفوض الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -180,7 +180,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) method
 
 
-منشئ. يُنشئ تفويضًا من المؤشر المحدد إلى كائن الدالة الذي تم إنشاؤه بواسطة std::bind().
+منشئ. ينشئ تفويضًا من المؤشر المحدد إلى كائن الدالة الذي تم إنشاؤه بواسطة std::bind().
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<std::is_bind_expression<T>::value>::type *=0)
@@ -189,11 +189,11 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | معامل | الوصف |
 | --- | --- |
-| ال | نوع كائن الدالة الذي يولده std::bind() والذي يقبله المُنشئ كمعامل |
+| ال | نوع كائن الدالة الذي يولده std::bind() والذي يقبله المُنشئ كوسيطة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دالة | T | مؤشر إلى "تعبير bind" - مؤشر دالة تم إنشاؤه بواسطة std::bind() - سيُشير إليه كائن Delegate الجديد المُنشأ |
+| function | T | مؤشر إلى "bind expression" - مؤشر دالة يولده std::bind() - سيشير إليه كائن Delegate الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 
@@ -203,7 +203,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) method
 
 
-منشئ. يُنشئ كائن تفويض من المؤشر المحدد إلى دالة حرة أو طريقة ثابتة.
+منشئ. ينشئ كائن تفويض من المؤشر المحدد إلى دالة حرة أو طريقة ثابتة.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<!std::is_bind_expression<T>::value &&std::is_pointer<T>::value &&std::is_function<typename std::remove_pointer<T>::type>::value>::type *=0)
@@ -212,11 +212,11 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | معامل | الوصف |
 | --- | --- |
-| ال | نوع مؤشر الدالة أو الطريقة الساكنة الذي يقبله المُنشئ كمعامل |
+| ال | نوع مؤشر الدالة أو الطريقة الساكنة الذي يقبله المُنشئ كوسيطة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دالة | T | مؤشر إلى دالة أو طريقة ساكنة سيُشير إليها كائن Delegate الجديد المُنشأ |
+| function | T | مؤشر إلى دالة أو طريقة ساكنة سيشير إليه كائن Delegate الذي تم إنشاؤه حديثًا |
 
 ## انظر أيضًا
 

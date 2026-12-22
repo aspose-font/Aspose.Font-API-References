@@ -2,7 +2,7 @@
 title: "منشئ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer"
 linktitle: "DecoderReplacementFallbackBuffer"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer منشئ. المنشئ في C++."
+description: "منشئ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer. المنشئ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.text/decoderreplacementfallbackbuffer/decoderreplacementfallbackbuffer/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/decoderreplacementfallbackbuffer/decoderreplacementfall
 ## DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer constructor
 
 
-المُنشئ.
+منشئ.
 
 ```cpp
 System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer(const DecoderReplacementFallbackPtr &fallback)
@@ -19,7 +19,7 @@ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العودة الاحتياطية | const DecoderReplacementFallbackPtr\& | العودة الاحتياطية للحصول على المعلومات من. |
+| العودة | const DecoderReplacementFallbackPtr\& | العودة للحصول على المعلومات من. |
 
 ## انظر أيضًا
 

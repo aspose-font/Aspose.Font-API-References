@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::WeakReference< T >::operator=="
+title: "System::WeakReference< T >::operator== طريقة"
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::WeakReference< T >::operator==. تقارن الكائن المشار إليه مع نسخة أخرى من فئة WeakReference في C++."
+description: "System::WeakReference< T >::operator== طريقة. يقارن الكائن المشار إليه مع نسخة أخرى من فئة WeakReference في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/weakreference_t_/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/weakreference_t_/operator==/
 ## WeakReference< T >::operator==(const WeakReference\<T\>\&) const method
 
 
-تقارن الكائن المشار إليه مع نسخة أخرى من فئة [WeakReference](../../weakreference/).
+يقارن الكائن المشار إليه مع نسخة أخرى من فئة [WeakReference](../../weakreference/).
 
 ```cpp
 bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
@@ -19,7 +19,7 @@ bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const WeakReference\<T\>\& | [Object](../../object/) مقارنة بـ. |
+| other | const WeakReference\<T\>\& | [Object](../../object/) قارن بـ. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
 
 ## انظر أيضًا
 
-* Class [WeakReference](../../weakreference/)
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::WeakReference<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-صحيح إذا كان الكائن المشار إليه فارغًا (null)، خطأ خلاف ذلك.
+صحيح إذا كان الكائن المشار إليه فارغًا، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

@@ -1,25 +1,25 @@
 ---
-title: "System::ObjectExt::UnknownIsNull method"
+title: "طريقة System::ObjectExt::UnknownIsNull"
 linktitle: "UnknownIsNull"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::UnknownIsNull. تتحقق مما إذا كان كائن من نوع غير معروف هو nullptr. تحميل زائد للأنواع غير العددية في C++."
+description: "طريقة System::ObjectExt::UnknownIsNull. يتحقق مما إذا كان كائن من نوع غير معروف هو nullptr. إصدار محمل للأنواع العددية في C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ar/cpp/system/objectext/unknownisnull/
 ---
 ## ObjectExt::UnknownIsNull(T) method
 
 
-يتحقق مما إذا كان كائن النوع غير المعروف يساوي nullptr. تحميل زائد للأنواع غير العددية.
+يتحقق مما إذا كان كائن النوع غير المعروف هو nullptr. تحميل زائد للأنواع العددية.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
+template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | [Object](../../object/) نوع. |
+| T | نوع [Object](../../object/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::typ
 
 ### ReturnValue
 
-صحيح إذا كان 'obj == nullptr' صحيحًا، وإلا خطأ.
+دائمًا يعيد false.
 
 ## انظر أيضًا
 
@@ -37,16 +37,16 @@ template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::typ
 ## ObjectExt::UnknownIsNull(T) method
 
 
-يتحقق مما إذا كان كائن النوع غير المعروف يساوي nullptr. تحميل زائد للأنواع العددية.
+يتحقق مما إذا كان كائن النوع غير المعروف هو nullptr. تحميل زائد للأنواع غير العددية.
 
 ```cpp
-template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
+template<typename T> static std::enable_if<!std::is_scalar<T>::value, bool>::type System::ObjectExt::UnknownIsNull(T obj)
 ```
 
 
 | معامل | الوصف |
 | --- | --- |
-| T | [Object](../../object/) نوع. |
+| T | نوع [Object](../../object/). |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ template<typename T> static std::enable_if<std::is_scalar<T>::value, bool>::type
 
 ### ReturnValue
 
-دائمًا تُعيد false.
+صحيح إذا كان 'obj == nullptr' صحيحًا، خطأً خلاف ذلك.
 
 ## انظر أيضًا
 

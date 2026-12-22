@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| استدعاء رد | Callback | المفوض لإزالته من المجموعة |
+| دالة رد الاتصال | استدعاء رد | المفوض لإزالته من المجموعة |
 
 ### ReturnValue
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Sort طريقة"
-linktitle: "فرز"
+title: "طريقة System::Array::Sort"
+linktitle: "ترتيب"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Sort طريقة. تقوم بفرز مصفوفتين إحداهما تحتوي على المفاتيح والأخرى على العناصر المقابلة، بناءً على قيم المصفوفة التي تحتوي على المفاتيح، حيث يتم مقارنة عناصرها باستخدام operator< في C++."
+description: "طريقة System::Array::Sort. تقوم بترتيب مصفوفتين إحداهما تحتوي على **keys** والأخرى - العناصر المقابلة، استنادًا إلى قيم المصفوفة التي تحتوي على **keys**، حيث يتم مقارنة العناصر باستخدام operator< في C++."
 type: docs
-weight: 5800
+weight: 6000
 url: /ar/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
 
 
-يرتب مصفوفتين إحداهما تحتوي على المفاتيح والأخرى على العناصر المقابلة، بناءً على قيم المصفوفة التي تحتوي على المفاتيح، حيث يتم مقارنة عناصرها باستخدام operator<.
+يرتب مصفوفتين إحداهما تحتوي على المفاتيح والأخرى على العناصر المقابلة، استنادًا إلى قيم المصفوفة التي تحتوي على المفاتيح، حيث يتم مقارنة عناصرها باستخدام operator<.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items)
@@ -25,7 +25,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | keys | const ArrayPtr\<TKey\>\& | [Array](../) التي تحتوي على قيم المفاتيح |
-| items | const ArrayPtr\<TValue\>\& | [Array](../) التي تحتوي على العناصر التي تم ربطها بقيم المفاتيح في مصفوفة **keys** |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) التي تحتوي على العناصر المرتبطة بقيم المفاتيح في مصفوفة **keys** |
 
 ## انظر أيضًا
 
@@ -36,7 +36,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&, int, int) method
 
 
-يرتب مصفوفتين إحداهما تحتوي على المفاتيح والأخرى على العناصر المقابلة، بناءً على قيم المصفوفة التي تحتوي على المفاتيح، حيث يتم مقارنة عناصرها باستخدام المقارن الافتراضي.
+يرتب مصفوفتين إحداهما تحتوي على المفاتيح والأخرى على العناصر المقابلة، استنادًا إلى قيم المصفوفة التي تحتوي على المفاتيح، حيث يتم مقارنة عناصرها باستخدام المقارن الافتراضي.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items, int index, int length)
@@ -51,9 +51,9 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | keys | const ArrayPtr\<TKey\>\& | [Array](../) التي تحتوي على قيم المفاتيح |
-| items | const ArrayPtr\<TValue\>\& | [Array](../) التي تحتوي على العناصر التي تم ربطها بقيم المفاتيح في مصفوفة **keys** |
-| الفهرس | int | الفهرس الذي يحدد بداية النطاق للفرز |
-| الطول | int | عدد العناصر في النطاق المراد فرزه |
+| items | const ArrayPtr\<TValue\>\& | [Array](../) التي تحتوي على العناصر المرتبطة بقيم المفاتيح في مصفوفة **keys** |
+| المؤشر | int | الفهرس الذي يحدد بداية النطاق المراد ترتيبه |
+| الطول | int | عدد العناصر في النطاق المراد ترتيبه |
 
 ## انظر أيضًا
 
@@ -122,6 +122,22 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+يرتب العناصر في المصفوفة المحددة باستخدام المقارنة المحددة.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Array::Sort(const ArrayPtr\<Type\>\&, int, int) method
 
 
@@ -135,8 +151,8 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | المصفوفة المستهدفة |
-| startIndex | int | الفهرس الذي يحدد بداية النطاق المراد فرزه |
-| count | int | حجم النطاق المراد فرزه |
+| startIndex | int | الفهرس الذي يحدد بداية نطاق العناصر المراد ترتيبه |
+| عدد | int | حجم نطاق العناصر المراد ترتيبه |
 
 ## انظر أيضًا
 

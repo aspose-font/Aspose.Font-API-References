@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddCurve method"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddCurve طريقة"
 linktitle: "AddCurve"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddCurve method. يضيف المنحنى المحدد إلى المسار الممثل بواسطة الكائن الحالي في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddCurve طريقة. يضيف المنحنى المحدد إلى المسار الممثل بالكائن الحالي في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/addcurve/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| points | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 
@@ -41,10 +41,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
-| إزاحة | int | فهرس النقطة في **points** التي تُستخدم كنقطة بداية للمنحنى |
+| points | const ArrayPtr\<Point\>\& | النقاط التي تحدد المنحنى |
+| الإزاحة | int | الفهرس للنقطة في **points** التي تُستخدم كنقطة بدء للمنحنى |
 | number_of_segments | int | عدد المقاطع المستخدمة لرسم المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 
@@ -65,8 +65,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<PointF\>\& | النقاط التي تحدد المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| points | const ArrayPtr\\<PointF\\>\\& | النقاط التي تحدد المنحنى |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 
@@ -87,10 +87,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| النقاط | const ArrayPtr\<PointF\>\& | النقاط التي تحدد المنحنى |
-| إزاحة | int | فهرس النقطة في **points** التي تُستخدم كنقطة بداية للمنحنى |
+| points | const ArrayPtr\\<PointF\\>\\& | النقاط التي تحدد المنحنى |
+| الإزاحة | int | الفهرس للنقطة في **points** التي تُستخدم كنقطة بدء للمنحنى |
 | number_of_segments | int | عدد المقاطع المستخدمة لرسم المنحنى |
-| توتر | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
+| الشد | float | يحدد مقدار انحناء المنحنى بين نقاط التحكم |
 
 ## انظر أيضًا
 

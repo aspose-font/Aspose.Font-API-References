@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Linq::IOrderedEnumerable::IOrderedEnumerable"
+title: "System::Linq::IOrderedEnumerable::IOrderedEnumerable constructor"
 linktitle: "IOrderedEnumerable"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ IOrderedEnumerable من الفئة System::Linq::IOrderedEnumerable في C++."
+description: "كيفية استخدام مُنشئ IOrderedEnumerable لفئة System::Linq::IOrderedEnumerable في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.linq/iorderedenumerable/iorderedenumerable/

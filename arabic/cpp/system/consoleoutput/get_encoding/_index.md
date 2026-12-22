@@ -10,7 +10,7 @@ url: /ar/cpp/system/consoleoutput/get_encoding/
 ## ConsoleOutput::get_Encoding method
 
 
-دائمًا ما يرجع ترميز ASCII.
+دائمًا ما تُعيد ترميز ASCII.
 
 ```cpp
 SharedPtr<System::Text::Encoding> System::ConsoleOutput::get_Encoding() override

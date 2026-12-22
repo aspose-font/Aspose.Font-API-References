@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Add طريقة"
-linktitle: "Add"
+title: "طريقة System::Collections::IListImplRefType::Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IListImplRefType::Add طريقة. يضيف العنصر إلى نهاية القائمة في C++."
+description: "طريقة System::Collections::IListImplRefType::Add. تضيف العنصر إلى نهاية القائمة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections/ilistimplreftype/add/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilistimplreftype/add/
 ## IListImplRefType::Add method
 
 
-يضيف العنصر إلى نهاية القائمة.
+يضيف عنصرًا إلى نهاية القائمة.
 
 ```cpp
 virtual int System::Collections::IListImplRefType<T>::Add(SharedPtr<System::Object> item) override

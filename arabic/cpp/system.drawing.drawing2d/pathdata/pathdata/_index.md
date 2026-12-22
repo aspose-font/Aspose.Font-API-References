@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::PathData منشئ"
+title: "System::Drawing::Drawing2D::PathData::PathData constructor"
 linktitle: "PathData"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathData::PathData منشئ. ينشئ كائن PathData فارغ في C++."
+description: "System::Drawing::Drawing2D::PathData::PathData constructor. يُنشئ كائن PathData فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/pathdata/pathdata/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathdata/pathdata/
 ## PathData::PathData constructor
 
 
-ينشئ كائن [PathData](../) فارغ.
+يُنشئ كائنًا فارغًا من [PathData](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathData::PathData()

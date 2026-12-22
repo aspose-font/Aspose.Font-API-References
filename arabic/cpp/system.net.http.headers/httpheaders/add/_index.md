@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::Add"
-linktitle: "Add"
+title: "System::Net::Http::Headers::HttpHeaders::Add method"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::Add. تتحقق من زوج الاسم-القيمة الجديد وتضيفه إلى المجموعة الحالية في C++."
+description: "System::Net::Http::Headers::HttpHeaders::Add method. يتحقق من زوج الاسم-القيمة الجديد ويضيفه إلى المجموعة الحالية في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/httpheaders/add/
@@ -19,8 +19,8 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| قيمة | String | قيمة الرأس. |
+| name | سلسلة | اسم الرأس. |
+| القيمة | سلسلة | قيمة الرأس. |
 
 ## انظر أيضًا
 
@@ -40,8 +40,8 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | اسم الرأس. |
-| القيم | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | قيم الرأس. |
+| name | سلسلة | اسم الرأس. |
+| قِيَم | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | قيم الرأس. |
 
 ## انظر أيضًا
 

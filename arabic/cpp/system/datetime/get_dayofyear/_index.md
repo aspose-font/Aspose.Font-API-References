@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::DateTime::get_DayOfYear"
+title: "System::DateTime::get_DayOfYear طريقة"
 linktitle: "get_DayOfYear"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::get_DayOfYear طريقة. تُرجع الرقم الترتيبي لليوم في السنة التي يمثلها الكائن الحالي في C++."
+description: "System::DateTime::get_DayOfYear طريقة. إرجاع الرقم الترتيبي لليوم في السنة الذي يمثله الكائن الحالي في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system/datetime/get_dayofyear/

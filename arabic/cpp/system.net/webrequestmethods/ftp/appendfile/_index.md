@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::AppendFile حقل"
 linktitle: "AppendFile"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::AppendFile حقل. تمثيل النص لسلسلة الطريقة ''APPE'' لبروتوكول FTP في C++."
+description: "System::Net::WebRequestMethods::Ftp::AppendFile حقل. التمثيل النصي للطريقة ''APPE'' لبروتوكول FTP في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net/webrequestmethods/ftp/appendfile/

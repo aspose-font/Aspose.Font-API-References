@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag طريقة"
+title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_ETag"
 linktitle: "get_ETag"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag طريقة. يحصل على قيمة رأس ''ETag'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_ETag. الحصول على قيمة رأس ''ETag'' في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_etag/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_etag/
 ## HttpResponseHeaders::get_ETag method
 
 
-يحصل على قيمة رأس 'ETag'.
+يحصل على قيمة عنوان 'ETag'.
 
 ```cpp
 System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_ETag()

@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::ConsoleOutput::Write"
-linktitle: "Write"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ConsoleOutput::Write. تُخرج تمثيل السلسلة للقيمة bool المحددة إلى تدفق الإخراج الممثل بالكائن الحالي في C++."
+description: "طريقة System::ConsoleOutput::Write. تُخرج تمثيل السلسلة للقيمة bool المحددة إلى تدفق الإخراج الممثَّل بواسطة الكائن الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system/consoleoutput/write/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/consoleoutput/write/
 ## ConsoleOutput::Write(bool) method
 
 
-يخرج تمثيل السلسلة للقيمة البوليانية المحددة إلى تدفق الإخراج الممثّل بواسطة الكائن الحالي.
+يُخرج تمثيل السلسلة للقيمة المنطقية المحددة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(bool value) override
@@ -19,7 +19,7 @@ void System::ConsoleOutput::Write(bool value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد إخراجها |
+| القيمة | bool | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -29,7 +29,7 @@ void System::ConsoleOutput::Write(bool value) override
 ## ConsoleOutput::Write(char_t) method
 
 
-يخرج القيمة الحرفية المحددة إلى تدفق الإخراج الممثّل بواسطة الكائن الحالي.
+يُخرج القيمة الحرفية المحددة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(char_t value) override
@@ -38,7 +38,7 @@ void System::ConsoleOutput::Write(char_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | القيمة المراد إخراجها |
+| القيمة | char_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -48,7 +48,7 @@ void System::ConsoleOutput::Write(char_t value) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&) method
 
 
-يُخرج تمثيل النص للمصفوفة الأحرف المحددة إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة للمصفوفة الحرفية المحددة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
@@ -57,7 +57,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-يُخرج تمثيل النص لنطاق القيم للمصفوفة الأحرف المحددة إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لنطاق القيم من المصفوفة الحرفية المحددة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -77,9 +77,9 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على القيم المراد إخراجها |
-| الفهرس | int32_t | الفهرس الذي يبدأ عنده نطاق العناصر المراد إخراجها |
-| count | int32_t | عدد العناصر في نطاق العناصر المراد إخراجها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على القيم المراد إخراجها |
+| المؤشر | int32_t | الفهرس الذي يبدأ عنده نطاق العناصر المراد إخراجها |
+| عدد | int32_t | عدد العناصر في نطاق العناصر المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -104,7 +104,7 @@ void System::ConsoleOutput::Write(const char *)=delete
 ## ConsoleOutput::Write(const char_t *) method
 
 
-يُخرج السلسلة النصية C المحددة إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج السلسلة c-string المحددة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const char_t *value) override
@@ -113,7 +113,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char_t * | سلسلة c-string المراد إخراجها |
+| القيمة | const char_t * | سلسلة c-string المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -123,7 +123,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 ## ConsoleOutput::Write(const SharedPtr\<Object\>\&) method
 
 
-يخرج تمثيل السلسلة للكائن المحدد إلى تدفق الإخراج الممثّل بواسطة الكائن الحالي.
+يُخرج تمثيل السلسلة للكائن المحدد إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
@@ -132,7 +132,7 @@ void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Object\>\& | الكائن المراد إخراجه |
+| القيمة | const SharedPtr\<Object\>\& | الكائن المراد إخراجه |
 
 ## انظر أيضًا
 
@@ -144,7 +144,7 @@ void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
 ## ConsoleOutput::Write(const String\&) method
 
 
-يُخرج كائن النص المحدد إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج الكائن السلسلي المحدد إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const String &value) override
@@ -153,7 +153,7 @@ void System::ConsoleOutput::Write(const String &value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | كائن السلسلة المراد إخراجه |
+| القيمة | const String\& | كائن السلسلة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -164,7 +164,7 @@ void System::ConsoleOutput::Write(const String &value) override
 ## ConsoleOutput::Write(const TypeInfo\&) method
 
 
-يُخرج تمثيل السلسلة للكائن [TypeInfo](../../typeinfo/) المحدد إلى تدفق الإخراج الممثل بالكائن الحالي.
+يُخرج تمثيل السلسلة للكائن [TypeInfo](../../typeinfo/) المحدد إلى تدفق الإخراج الممثَّل بواسطة الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(const TypeInfo &value) override
@@ -184,7 +184,7 @@ void System::ConsoleOutput::Write(const TypeInfo &value) override
 ## ConsoleOutput::Write(Decimal) method
 
 
-يُخرج تمثيل السلسلة لقيمة [Decimal](../../decimal/) إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة [Decimal](../../decimal/) إلى تدفق الإخراج الممثَّل بواسطة الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(Decimal value) override
@@ -193,7 +193,7 @@ void System::ConsoleOutput::Write(Decimal value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Decimal | القيمة المراد إخراجها |
+| القيمة | Decimal | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -204,7 +204,7 @@ void System::ConsoleOutput::Write(Decimal value) override
 ## ConsoleOutput::Write(double) method
 
 
-يخرج تمثيل السلسلة لقيمة نقطية مزدوجة الدقة إلى تدفق الإخراج الممثّل بواسطة الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد عائم مزدوج الدقة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(double value) override
@@ -213,7 +213,7 @@ void System::ConsoleOutput::Write(double value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد إخراجها |
+| القيمة | double | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -223,7 +223,7 @@ void System::ConsoleOutput::Write(double value) override
 ## ConsoleOutput::Write(float) method
 
 
-يُخرج تمثيل النص لقيمة عدد عائم بدقة مفردة إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد عائم أحادي الدقة إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(float value) override
@@ -232,7 +232,7 @@ void System::ConsoleOutput::Write(float value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد إخراجها |
+| القيمة | float | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -242,7 +242,7 @@ void System::ConsoleOutput::Write(float value) override
 ## ConsoleOutput::Write(int32_t) method
 
 
-يُخرج تمثيل النص لقيمة عدد صحيح 32‑بت إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح 32-بت إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(int32_t value) override
@@ -251,7 +251,7 @@ void System::ConsoleOutput::Write(int32_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int32_t | القيمة المراد إخراجها |
+| القيمة | int32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -261,7 +261,7 @@ void System::ConsoleOutput::Write(int32_t value) override
 ## ConsoleOutput::Write(int64_t) method
 
 
-يُخرج تمثيل النص لقيمة عدد صحيح 64‑بت إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح 64-بت إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(int64_t value) override
@@ -270,7 +270,7 @@ void System::ConsoleOutput::Write(int64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد إخراجها |
+| القيمة | int64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -280,7 +280,7 @@ void System::ConsoleOutput::Write(int64_t value) override
 ## ConsoleOutput::Write(uint32_t) method
 
 
-يُخرج تمثيل النص لقيمة عدد صحيح غير موقع 32‑بت إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح غير موقع 32-بت إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(uint32_t value) override
@@ -289,7 +289,7 @@ void System::ConsoleOutput::Write(uint32_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد إخراجها |
+| القيمة | uint32_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 
@@ -299,7 +299,7 @@ void System::ConsoleOutput::Write(uint32_t value) override
 ## ConsoleOutput::Write(uint64_t) method
 
 
-يُخرج تمثيل النص لقيمة عدد صحيح غير موقع 64‑بت إلى تدفق الإخراج الذي يمثله الكائن الحالي.
+يُخرج تمثيل السلسلة لقيمة عدد صحيح غير موقع 64-بت إلى تدفق الإخراج الذي تمثله الكائن الحالي.
 
 ```cpp
 void System::ConsoleOutput::Write(uint64_t value) override
@@ -308,7 +308,7 @@ void System::ConsoleOutput::Write(uint64_t value) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد إخراجها |
+| القيمة | uint64_t | القيمة المراد إخراجها |
 
 ## انظر أيضًا
 

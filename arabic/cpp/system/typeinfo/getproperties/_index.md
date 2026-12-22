@@ -2,15 +2,15 @@
 title: "طريقة System::TypeInfo::GetProperties"
 linktitle: "GetProperties"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::TypeInfo::GetProperties. تُرجع جميع الخصائص العامة للنّوع الحالي في C++."
+description: "طريقة System::TypeInfo::GetProperties. تُرجع جميع الخصائص العامة للنوع الحالي في C++."
 type: docs
-weight: 4000
+weight: 4300
 url: /ar/cpp/system/typeinfo/getproperties/
 ---
 ## TypeInfo::GetProperties() const method
 
 
-يرجع جميع الخصائص العامة للـ Type الحالي.
+يعيد جميع الخصائص العامة للنوع الحالي.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetPrope
 ## TypeInfo::GetProperties(System::Reflection::BindingFlags) const method
 
 
-يبحث عن خصائص الـ Type الحالي، باستخدام قيود الربط المحددة.
+يبحث عن الخصائص للنوع الحالي، باستخدام قيود الربط المحددة.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties(System::Reflection::BindingFlags bindingAttr) const

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator== طريقة"
+title: "طريقة System::DateTimeOffset::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::operator== طريقة. يحدد ما إذا كان الكائن الحالي وكائن DateTimeOffset المحدد يمثلان نفس قيمة التاريخ والوقت في C++."
+description: "طريقة System::DateTimeOffset::operator==. تحدد ما إذا كان الكائن الحالي وكائن DateTimeOffset المحدد يمثلان نفس قيمة التاريخ والوقت في C++."
 type: docs
 weight: 3800
 url: /ar/cpp/system/datetimeoffset/operator==/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/operator==/
 ## DateTimeOffset::operator==(const DateTimeOffset\&) const method
 
 
-يحدد ما إذا كان الكائن الحالي وكائن [DateTimeOffset](../) المحدد يمثلان نفس قيمة التاريخ والوقت.
+تحدد ما إذا كان الكائن الحالي وكائن [DateTimeOffset](../) المحدد يمثلان نفس قيمة التاريخ والوقت.
 
 ```cpp
 bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
@@ -19,7 +19,7 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | الكائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
+| other | const DateTimeOffset\& | كائن [DateTimeOffset](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

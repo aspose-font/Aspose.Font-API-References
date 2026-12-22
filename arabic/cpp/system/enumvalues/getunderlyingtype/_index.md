@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::EnumValues::GetUnderlyingType"
+title: "System::EnumValues::GetUnderlyingType طريقة"
 linktitle: "GetUnderlyingType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::EnumValues::GetUnderlyingType. تُرجع النوع الأساسي للتعداد المحدد في C++."
+description: "System::EnumValues::GetUnderlyingType طريقة. يُرجع النوع الأساسي للتعداد المحدد في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system/enumvalues/getunderlyingtype/

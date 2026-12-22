@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::FileInfo مُنشئ"
+title: "منشئ System::IO::FileInfo::FileInfo"
 linktitle: "FileInfo"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::FileInfo::FileInfo مُنشئ. يُنشئ نسخة جديدة من فئة FileInfo التي تمثل الملف المحدد في C++."
+description: "منشئ System::IO::FileInfo::FileInfo. ينشئ نسخة جديدة من الفئة FileInfo التي تمثل الملف المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/fileinfo/fileinfo/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/fileinfo/fileinfo/
 ## FileInfo::FileInfo constructor
 
 
-يُنشئ نسخة جديدة من الفئة [FileInfo](../) التي تمثل الملف المحدد.
+ينشئ نسخة جديدة من الفئة [FileInfo](../) التي تمثل الملف المحدد.
 
 ```cpp
 System::IO::FileInfo::FileInfo(const String &path)
@@ -19,7 +19,7 @@ System::IO::FileInfo::FileInfo(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف |
+| مسار | const String\& | المسار إلى الملف |
 
 ## انظر أيضًا
 

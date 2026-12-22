@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadByte طريقة"
+title: "طريقة System::IO::BinaryReader::ReadByte"
 linktitle: "ReadByte"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::BinaryReader::ReadByte طريقة. يقرأ بايتًا واحدًا من تدفق الإدخال في C++."
+description: "طريقة System::IO::BinaryReader::ReadByte. تقرأ بايت واحد من تدفق الإدخال في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/binaryreader/readbyte/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::get_PostscriptNames طريقة"
+title: "طريقة Aspose::Font::Type1::Type1Font::get_PostscriptNames"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::Type1::Type1Font::get_PostscriptNames طريقة. يحصل على أسماء الخط Postscript في C++."
+description: "طريقة Aspose::Font::Type1::Type1Font::get_PostscriptNames. يحصل على أسماء الخط Postscript في C++."
 type: docs
 weight: 1200
 url: /ar/cpp/aspose.font.type1/type1font/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.type1/type1font/get_postscriptnames/
 ## Type1Font::get_PostscriptNames method
 
 
-يحصل على أسماء postscript [Font](../../../aspose.font/font/) .
+يحصل على أسماء [Font](../../../aspose.font/font/) Postscript.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Type1::Type1Font::get_PostscriptNames() override

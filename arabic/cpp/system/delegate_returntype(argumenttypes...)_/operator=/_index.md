@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::operator= "
+title: "طريقة System::Delegate< ReturnType(ArgumentTypes...)>::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
 description: "كيفية استخدام طريقة operator= لفئة System::Delegate< ReturnType(ArgumentTypes...)> في C++."
@@ -24,7 +24,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::operator=(Delegate\&&) method
 
 
-عامل الإسناد المتنقل. يأخذ ملكية الكيان الذي يشير إليه التفويض المحدد.
+عامل الإسناد المتحرك. يأخذ ملكية الكيان الذي يشير إليه التفويض المحدد.
 
 ```cpp
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&o) noexcept

@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::SimpleEnumerator::SimpleEnumerator"
+title: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator منشئ"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::SimpleEnumerator::SimpleEnumerator. ينشئ مكررًا بسيطًا في C++."
+description: "منشئ System::Collections::Generic::SimpleEnumerator::SimpleEnumerator. ينشئ مكرّر بسيط في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/simpleenumerator/simpleenumerator/
@@ -19,8 +19,8 @@ System::Collections::Generic::SimpleEnumerator<Container, Element>::SimpleEnumer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المالك | Object::ptr | كائن المالك للاحتفاظ به أثناء بقاء المكرر. |
-| cont | Container\& | مرجع الحاوية. |
+| المالك | Object::ptr | كائن المالك للاحتفاظ به بينما يعيش المكرّر. |
+| المحتوى | الحاوية\& | مرجع الحاوية. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::BasicSystemIOStreamWrapper::AssignRV"
+title: "System::IO::BasicSystemIOStreamWrapper::AssignRV طريقة"
 linktitle: "AssignRV"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::BasicSystemIOStreamWrapper::AssignRV. تُستخدم في منشئ النقل ومُعامل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء swap() في C++."
+description: "System::IO::BasicSystemIOStreamWrapper::AssignRV طريقة. تُستخدم في مُنشئ النقل ومُعامل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء swap() في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.io/basicsystemiostreamwrapper/assignrv/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/basicsystemiostreamwrapper/assignrv/
 ## BasicSystemIOStreamWrapper::AssignRV method
 
 
-تُستخدم في منشئ النقل ومشغل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء [swap()](../swap/).
+تُستخدم في مُنشئ النقل ومُعامل الإسناد بالنقل لإعادة تعيين المؤشرات واستدعاء [swap()](../swap/).
 
 ```cpp
 void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIOStreamWrapper &&right)
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::AssignRV(BasicSystemI
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| يمين | BasicSystemIOStreamWrapper\&& | مرجع قيمة مضافة إلى الكائن ليتم تبديله |
+| يمين | BasicSystemIOStreamWrapper\&& | مرجع قيمة منقولة إلى الكائن لتبديله |
 
 ## انظر أيضًا
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

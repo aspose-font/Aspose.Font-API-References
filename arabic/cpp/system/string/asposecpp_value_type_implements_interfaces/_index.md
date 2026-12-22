@@ -2,7 +2,7 @@
 title: "طريقة System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES"
 linktitle: "ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES. السلسلة هي نوع قيمة على جانب C++ والذي يطبق ضمنيًا (بدون وراثة) بعض الواجهات في C++."
+description: "طريقة System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES. السلسلة هي نوع قيمة على جانب C++ والذي يطبق ضمنيًا (دون وراثة) بعض الواجهات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/string/asposecpp_value_type_implements_interfaces/

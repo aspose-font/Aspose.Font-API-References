@@ -2,7 +2,7 @@
 title: "طريقة System::Xml::Xsl::XslCompiledTransform::Load"
 linktitle: "تحميل"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Xml::Xsl::XslCompiledTransform::Load. تُجمع ورقة الأنماط الموجودة في كائن IXPathNavigable في C++."
+description: "طريقة System::Xml::Xsl::XslCompiledTransform::Load. تقوم بتجميع ورقة الأنماط الموجودة في كائن IXPathNavigable في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.xml.xsl/xslcompiledtransform/load/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xslcompiledtransform/load/
 ## XslCompiledTransform::Load(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&) method
 
 
-يقوم بتجميع ورقة الأنماط الموجودة في كائن IXPathNavigable.
+يقوم بتجميع ورقة النمط الموجودة في كائن IXPathNavigable.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::XPath::IXPathNavigable> &stylesheet)
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً ما يكون [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 ## XslCompiledTransform::Load(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, SharedPtr\<XsltSettings\>, SharedPtr\<XmlResolver\>) method
 
 
-يُجمع ورقة الأنماط XSLT الموجودة في IXPathNavigable. الـ [XmlResolver](../../../system.xml/xmlresolver/) يحل أي عناصر XSLT **import** أو **include** وتحدد إعدادات XSLT الأذونات لورقة الأنماط.
+يقوم بتجميع ورقة الأنماط XSLT الموجودة في IXPathNavigable. الـ [XmlResolver](../../../system.xml/xmlresolver/) يحل أي عناصر XSLT **import** أو **include** وإعدادات XSLT تحدد الأذونات لورقة الأنماط.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::XPath::IXPathNavigable> &stylesheet, SharedPtr<XsltSettings> settings, SharedPtr<XmlResolver> stylesheetResolver)
@@ -40,9 +40,9 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | كائن يطبق واجهة IXPathNavigable. يمكن أن يكون إما [XmlNode](../../../system.xml/xmlnode/) (عادةً ما يكون [XmlDocument](../../../system.xml/xmldocument/))، أو XPathDocument يحتوي على ورقة الأنماط. |
 | settings | SharedPtr\<XsltSettings\> | الـ [XsltSettings](../../xsltsettings/) لتطبيقها على ورقة الأنماط. إذا كان هذا **nullptr**، يتم تطبيق إعداد [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | SharedPtr\<XmlResolver\> | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل أي أوراق أنماط مُشار إليها في عناصر XSLT **import** و **include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. |
+| stylesheetResolver | SharedPtr\<XmlResolver\> | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل أي أوراق أنماط مشار إليها في عناصر XSLT **import** و **include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. |
 
 ## انظر أيضًا
 
@@ -77,7 +77,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 ## XslCompiledTransform::Load(const SharedPtr\<XmlReader\>\&, const SharedPtr\<XsltSettings\>\&, const SharedPtr\<XmlResolver\>\&) method
 
 
-يقوم بتجميع ورقة الأنماط XSLT الموجودة في [XmlReader](../../../system.xml/xmlreader/). يقوم [XmlResolver](../../../system.xml/xmlresolver/) بحل أي عناصر **import** أو **include** في XSLT وتحدد إعدادات XSLT الأذونات لورقة الأنماط.
+يقوم بتجميع ورقة الأنماط XSLT الموجودة في [XmlReader](../../../system.xml/xmlreader/). الـ [XmlResolver](../../../system.xml/xmlresolver/) يحل أي عناصر XSLT **import** أو **include** وإعدادات XSLT تحدد الأذونات لورقة الأنماط.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &stylesheet, const SharedPtr<XsltSettings> &settings, const SharedPtr<XmlResolver> &stylesheetResolver)
@@ -88,7 +88,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) الذي يحتوي على ورقة الأنماط. |
 | settings | const SharedPtr\<XsltSettings\>\& | الـ [XsltSettings](../../xsltsettings/) لتطبيقها على ورقة الأنماط. إذا كان هذا **nullptr**، يتم تطبيق إعداد [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل أي أوراق أنماط مُشار إليها في عناصر XSLT **import** و **include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. |
+| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل أي أوراق أنماط مشار إليها في عناصر XSLT **import** و **include**. إذا كان هذا **nullptr**، لن يتم حل الموارد الخارجية. |
 
 ## انظر أيضًا
 
@@ -102,7 +102,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 ## XslCompiledTransform::Load(const String\&) method
 
 
-يقوم بتحميل وتجميع ورقة الأنماط الموجودة في عنوان URI المحدد.
+يقوم بتحميل وتجميع ورقة النمط الموجودة في عنوان الـ URI المحدد.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri)
@@ -111,7 +111,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheetUri | const String\& | معرّف URI لورقة الأنماط. |
+| stylesheetUri | const String\& | معرف URI لورقة الأنماط. |
 
 ## انظر أيضًا
 
@@ -122,7 +122,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri)
 ## XslCompiledTransform::Load(const String\&, const SharedPtr\<XsltSettings\>\&, const SharedPtr\<XmlResolver\>\&) method
 
 
-يقوم بتحميل وتجميع ورقة الأنماط XSLT المحددة بواسطة URI. يقوم [XmlResolver](../../../system.xml/xmlresolver/) بحل أي عناصر **import** أو **include** في XSLT وتحدد إعدادات XSLT الأذونات لورقة الأنماط.
+يقوم بتحميل وتجميع ورقة الأنماط XSLT المحددة بواسطة URI. الـ [XmlResolver](../../../system.xml/xmlresolver/) يحل أي عناصر XSLT **import** أو **include** وإعدادات XSLT تحدد الأذونات لورقة الأنماط.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri, const SharedPtr<XsltSettings> &settings, const SharedPtr<XmlResolver> &stylesheetResolver)
@@ -131,9 +131,9 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri, c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| stylesheetUri | const String\& | معرّف URI لورقة الأنماط. |
+| stylesheetUri | const String\& | معرف URI لورقة الأنماط. |
 | settings | const SharedPtr\<XsltSettings\>\& | الـ [XsltSettings](../../xsltsettings/) لتطبيقها على ورقة الأنماط. إذا كان هذا **nullptr**، يتم تطبيق إعداد [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل URI لورقة الأنماط وأي أوراق أنماط مُشار إليها في عناصر **import** و **include** في XSLT. |
+| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | الـ [XmlResolver](../../../system.xml/xmlresolver/) المستخدم لحل URI لورقة الأنماط وأي أوراق أنماط مشار إليها في عناصر XSLT **import** و **include**. |
 
 ## انظر أيضًا
 

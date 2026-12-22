@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::operator!="
+title: "System::Collections::BitArray::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::operator!=. عامل مقارنة بتية في C++."
+description: "System::Collections::BitArray::operator!= method. عامل مقارنة بتّي في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system.collections/bitarray/operator!=/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/operator!=/
 ## BitArray::operator!= method
 
 
-عامل مقارنة بتية.
+عامل مقارنة بت.
 
 ```cpp
 bool System::Collections::BitArray::operator!=(const BitArray &other) const
@@ -23,11 +23,10 @@ bool System::Collections::BitArray::operator!=(const BitArray &other) const
 
 ### ReturnValue
 
-خطأ إذا كانت الأحجام وجميع البتات متطابقة، صحيح خلاف ذلك.
+false إذا كانت الأحجام وجميع البتات متطابقة، true خلاف ذلك.
 
 ## انظر أيضًا
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

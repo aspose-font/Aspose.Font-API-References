@@ -10,7 +10,7 @@ url: /ar/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_password/
 ## SqlConnectionStringBuilder::set_Password method
 
 
-يضبط كلمة المرور التي ستُستخدم للاتصال بقاعدة البيانات.
+يضبط كلمة المرور المستخدمة للاتصال بقاعدة البيانات.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const String &value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const Str
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | سلسلة كلمة المرور. |
+| القيمة | const String\& | سلسلة كلمة المرور. |
 
 ## انظر أيضًا
 

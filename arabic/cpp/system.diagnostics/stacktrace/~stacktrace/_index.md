@@ -2,7 +2,7 @@
 title: "طريقة System::Diagnostics::StackTrace::~StackTrace"
 linktitle: "~StackTrace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackTrace::~StackTrace. المُدمّر في C++."
+description: "طريقة System::Diagnostics::StackTrace::~StackTrace. المدمر في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.diagnostics/stacktrace/~stacktrace/

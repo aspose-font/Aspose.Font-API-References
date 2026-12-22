@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEqualityComparer::GetHashCode طريقة"
-linktitle: "احصل على رمز التجزئة"
+title: "طريقة System::Collections::Generic::IEqualityComparer::GetHashCode"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEqualityComparer::GetHashCode طريقة. يحصل على قيمة التجزئة لكائن ما في C++."
+description: "طريقة System::Collections::Generic::IEqualityComparer::GetHashCode. تحصل على قيمة التجزئة لكائن ما في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.collections.generic/iequalitycomparer/gethashcode/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-يحصل على قيمة التجزئة لكائن ما.
+يحصل على رمز التجزئة لكائن ما.
 
 ```cpp
 virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T obj) const =0

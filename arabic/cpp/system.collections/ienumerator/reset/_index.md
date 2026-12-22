@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumerator::Reset طريقة"
-linktitle: "إعادة تعيين"
+title: "طريقة System::Collections::IEnumerator::Reset"
+linktitle: "Reset"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::IEnumerator::Reset طريقة. يعيد المُعدِّد إلى الموضع قبل العنصر الأول في C++."
+description: "طريقة System::Collections::IEnumerator::Reset. يعيد ضبط المُعدِّ إلى الموضع قبل العنصر الأول في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.collections/ienumerator/reset/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ienumerator/reset/
 ## IEnumerator::Reset method
 
 
-يعيد ضبط العداد إلى الموضع قبل العنصر الأول.
+يعيد عداد التكرار إلى الموضع قبل العنصر الأول.
 
 ```cpp
 virtual void System::Collections::IEnumerator::Reset()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince طريقة"
 linktitle: "set_IfModifiedSince"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince طريقة. يضبط قيمة رأس ''If-Modified-Since'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince طريقة. يحدد قيمة رأس ''If-Modified-Since'' في C++."
 type: docs
 weight: 4100
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_ifmodifiedsince/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince(Nullabl
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Nullable\<DateTimeOffset\> | القيمة التي يجب تعيينها. |
+| القيمة | Nullable\<DateTimeOffset\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::EndRead طريقة"
+title: "System::IO::Stream::EndRead method"
 linktitle: "EndRead"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Stream::EndRead طريقة. ينتظر حتى تكتمل عملية القراءة غير المتزامنة المحددة في C++."
+description: "System::IO::Stream::EndRead method. ينتظر حتى تكتمل عملية القراءة غير المتزامنة المحددة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/stream/endread/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/stream/endread/
 ## Stream::EndRead method
 
 
-ينتظر حتى يكتمل عملية القراءة غير المتزامنة المحددة.
+ينتظر حتى تكتمل عملية القراءة غير المتزامنة المحددة.
 
 ```cpp
 virtual int System::IO::Stream::EndRead(System::SharedPtr<System::IAsyncResult> asyncResult)
@@ -23,7 +23,7 @@ virtual int System::IO::Stream::EndRead(System::SharedPtr<System::IAsyncResult> 
 
 ### ReturnValue
 
-عدد البايتات المقروءة أثناء عملية القراءة الممثلة بـ **asyncResult**
+عدد البايتات التي تم قراءتها أثناء عملية القراءة الممثلة بـ **asyncResult**
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "حقل System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname"
+title: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname حقل"
 linktitle: "UpgradeEnvelopeQname"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname. التمثيل النصي لاسم السمة ''qname'' في C++."
+description: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname حقل. تمثيل السلسلة لاسم السمة ''qname'' في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.web.services/soap12/attribute/upgradeenvelopeqname/

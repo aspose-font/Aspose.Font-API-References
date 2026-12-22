@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings method"
+title: "طريقة System::Xml::Xsl::XslCompiledTransform::get_OutputSettings"
 linktitle: "get_OutputSettings"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings method. يُرجع كائن XmlWriterSettings يحتوي على معلومات الإخراج المستمدة من عنصر xsl:output في ورقة الأنماط بلغة C++."
+description: "طريقة System::Xml::Xsl::XslCompiledTransform::get_OutputSettings. تُرجع كائن XmlWriterSettings يحتوي على معلومات الإخراج المستمدة من عنصر xsl:output لورقة الأنماط في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
 ## XslCompiledTransform::get_OutputSettings method
 
 
-يرجع كائنًا من نوع [XmlWriterSettings](../../../system.xml/xmlwritersettings/) يحتوي على معلومات الإخراج المستمدة من عنصر **xsl:output** في ورقة الأنماط.
+يرجع كائن [XmlWriterSettings](../../../system.xml/xmlwritersettings/) يحتوي على معلومات الإخراج المستمدة من عنصر **xsl:output** لورقة الأنماط.
 
 ```cpp
 SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputSettings()
@@ -19,7 +19,7 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-كائن [XmlWriterSettings](../../../system.xml/xmlwritersettings/) للقراءة فقط يحتوي على معلومات الإخراج المستمدة من عنصر **xsl:output** في ورقة الأنماط. يمكن أن تكون هذه القيمة **nullptr**.
+كائن [XmlWriterSettings](../../../system.xml/xmlwritersettings/) للقراءة فقط يحتوي على معلومات الإخراج المستمدة من عنصر **xsl:output** لورقة الأنماط. يمكن أن تكون هذه القيمة **nullptr**.
 
 ## انظر أيضًا
 

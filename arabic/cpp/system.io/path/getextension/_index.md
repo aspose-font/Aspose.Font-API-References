@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::GetExtension"
+title: "System::IO::Path::GetExtension method"
 linktitle: "GetExtension"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::GetExtension. تُرجِع امتداد الملف المشار إليه بالمسار المحدد في C++."
+description: "System::IO::Path::GetExtension method. يعيد امتداد الملف المشار إليه بالمسار المحدد في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.io/path/getextension/

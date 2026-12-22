@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue منشئ"
+title: "منشئ System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue"
 linktitle: "MediaTypeHeaderValue"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue منشئ. ينشئ نسخة جديدة في C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue منشئ. ينشئ مثلاً جديداً في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/mediatypeheadervalue/mediatypeheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue(String me
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mediaType | String | تمثيل نصي لقيمة رأس نوع الوسائط. |
+| mediaType | سلسلة | تمثيل نصي لقيمة رأس نوع الوسائط. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ComponentModel::TypeConverter::ConvertToInvariantString"
+title: "System::ComponentModel::TypeConverter::ConvertToInvariantString طريقة"
 linktitle: "ConvertToInvariantString"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ComponentModel::TypeConverter::ConvertToInvariantString. يحول الكائن إلى سلسلة ثابتة في C++."
+description: "System::ComponentModel::TypeConverter::ConvertToInvariantString طريقة. يحول الكائن إلى سلسلة ثابتة في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.componentmodel/typeconverter/converttoinvariantstring/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.componentmodel/typeconverter/converttoinvariantstring/
 ## TypeConverter::ConvertToInvariantString(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-يحوّل الكائن إلى سلسلة ثابتة.
+يقوم بتحويل كائن إلى سلسلة ثابتة.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Object> &value)
@@ -24,7 +24,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 ## TypeConverter::ConvertToInvariantString(const System::SharedPtr\<System::Object\>\&) method
 
 
-يحوّل الكائن إلى سلسلة ثابتة.
+يقوم بتحويل كائن إلى سلسلة ثابتة.
 
 ```cpp
 System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(const System::SharedPtr<System::Object> &value)
@@ -51,7 +51,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 
 ### ReturnValue
 
-الكائن المحول.
+الكائن المحوَّل.
 
 ## انظر أيضًا
 

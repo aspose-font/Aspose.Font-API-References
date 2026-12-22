@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::Ptr typedef"
+title: "تعريف النوع System::Collections::CollectionBase::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::CollectionBase::Ptr typedef. اسم مستعار للمؤشر المشترك إلى نسخة من هذه الفئة في C++."
+description: "تعريف النوع System::Collections::CollectionBase::Ptr. اسم مستعار للمؤشر المشترك إلى نسخة من هذه الفئة في C++."
 type: docs
 weight: 800
 url: /ar/cpp/system.collections/collectionbase/ptr/
@@ -10,10 +10,10 @@ url: /ar/cpp/system.collections/collectionbase/ptr/
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Collections::CollectionBase< T >::Ptr =  SharedPtr<CollectionBase>
+using System::Collections::CollectionBase< T >::Ptr = SharedPtr<CollectionBase>
 ```
 
 ## انظر أيضًا

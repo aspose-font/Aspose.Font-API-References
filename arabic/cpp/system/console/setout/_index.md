@@ -4,13 +4,13 @@ linktitle: "SetOut"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Console::SetOut. تُعيّن الكائن المحدد إلى خاصية Out الخاصة بالفئة في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system/console/setout/
 ---
 ## Console::SetOut method
 
 
-يُعيّن الكائن المحدد إلى خاصية Out في الفئة.
+يعين الكائن المحدد إلى خاصية Out الخاصة بالفئة.
 
 ```cpp
 static void System::Console::SetOut(const SharedPtr<System::IO::TextWriter> &value)
@@ -19,7 +19,7 @@ static void System::Console::SetOut(const SharedPtr<System::IO::TextWriter> &val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<System::IO::TextWriter\>\& | كائن TextWrite لتعيينه إلى خاصية Out |
+| القيمة | const SharedPtr\<System::IO::TextWriter\>\& | كائن TextWrite لتعيينه إلى خاصية Out |
 
 ## انظر أيضًا
 

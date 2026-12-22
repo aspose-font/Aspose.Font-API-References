@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince طريقة"
 linktitle: "get_IfModifiedSince"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince. يحصل على قيمة رأس ''If-Modified-Since'' في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/get_ifmodifiedsince/
 ## HttpRequestHeaders::get_IfModifiedSince method
 
 
-يحصل على قيمة رأس 'If-Modified-Since'.
+يحصل على قيمة من رأس 'If-Modified-Since'.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince()
@@ -19,7 +19,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_IfM
 
 ### ReturnValue
 
-قيمة رأس 'If-Modified-Since'.
+قيمة لرأس 'If-Modified-Since'.
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform طريقة"
 linktitle: "set_NoTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform. تعيين القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة أو الوكيل عدم تغيير أي جزء من جسم الكيان في C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform طريقة. يحدد القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة أو الوكيل عدم تغيير أي جزء من جسم الكيان في C++."
 type: docs
 weight: 2700
 url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_notransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/cachecontrolheadervalue/set_notransform/
 ## CacheControlHeaderValue::set_NoTransform method
 
 
-يضبط القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة أو الوكيل عدم تغيير أي جزء من جسم الكيان.
+يضبط القيمة التي تحدد ما إذا كان يجب على الذاكرة المؤقتة أو الوكيل عدم تعديل أي جزء من جسم الكيان.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform(bool value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_NoTransform(bool v
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة التي يجب تعيينها. |
+| القيمة | bool | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

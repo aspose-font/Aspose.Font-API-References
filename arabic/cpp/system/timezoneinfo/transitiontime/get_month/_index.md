@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezoneinfo/transitiontime/get_month/
 ## TransitionTime::get_Month method
 
 
-يعيد الرقم الترتيبي للشهر من السنة الذي يحدث فيه تغيير الوقت.
+يرجع الرقم الترتيبي للشهر من السنة الذي يحدث فيه تغيير الوقت.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Month() const

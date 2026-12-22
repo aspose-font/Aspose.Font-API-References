@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-دائمًا يُعيد قيمة نائب لأنه لا يتم تخزين أي شيء فعليًا.
+دائمًا يُعيد قيمة نائب لأن لا شيء مخزن فعليًا.
 
 ## انظر أيضًا
 

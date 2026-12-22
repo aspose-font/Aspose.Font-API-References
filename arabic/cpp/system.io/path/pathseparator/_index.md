@@ -1,8 +1,8 @@
 ---
-title: "حقل System::IO::Path::PathSeparator"
+title: "System::IO::Path::PathSeparator حقل"
 linktitle: "PathSeparator"
 second_title: "Aspose.Font لـ C++"
-description: "حقل System::IO::Path::PathSeparator . حرف فاصل يُستخدم لفصل سلاسل المسارات في متغيرات البيئة في C++."
+description: "System::IO::Path::PathSeparator حقل. حرف فاصل يُستخدم لفصل سلاسل المسارات في متغيرات البيئة في C++."
 type: docs
 weight: 2300
 url: /ar/cpp/system.io/path/pathseparator/

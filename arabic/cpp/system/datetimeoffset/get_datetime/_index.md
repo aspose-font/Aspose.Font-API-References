@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_DateTime طريقة"
 linktitle: "get_DateTime"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::DateTimeOffset::get_DateTime. يسترجع قيمة DateTime في C++."
+description: "System::DateTimeOffset::get_DateTime طريقة. يحصل على قيمة DateTime في C++."
 type: docs
 weight: 1500
 url: /ar/cpp/system/datetimeoffset/get_datetime/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/datetimeoffset/get_datetime/
 ## DateTimeOffset::get_DateTime method
 
 
-يسترجع قيمة [DateTime](../../datetime/).
+يحصل على قيمة [DateTime](../../datetime/).
 
 ```cpp
 DateTime System::DateTimeOffset::get_DateTime() const

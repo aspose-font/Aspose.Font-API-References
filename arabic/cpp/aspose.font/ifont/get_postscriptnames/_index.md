@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::IFont::get_PostscriptNames"
+title: "Aspose::Font::IFont::get_PostscriptNames طريقة"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::IFont::get_PostscriptNames. يحصل على أسماء الخط Postscript في C++."
+description: "Aspose::Font::IFont::get_PostscriptNames طريقة. يحصل على أسماء الخط Postscript في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/aspose.font/ifont/get_postscriptnames/

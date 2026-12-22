@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | إذا كان true، يتم استخدام الصدفة لتنفيذ العملية، وإلا يكون false. |
+| القيمة | bool | إذا كان true، يتم استخدام الصدفة لتنفيذ العملية، وإلا false. |
 
 ## انظر أيضًا
 

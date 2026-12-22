@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Host طريقة"
+title: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Host"
 linktitle: "set_Host"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Host طريقة. تعيين قيمة رأس ''Host'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpRequestHeaders::set_Host. تعيّن قيمة رأس ''Host'' في C++."
 type: docs
 weight: 4000
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_host/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Host(String value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

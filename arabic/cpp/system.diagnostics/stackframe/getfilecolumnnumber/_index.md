@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Diagnostics::StackFrame::GetFileColumnNumber"
+title: "System::Diagnostics::StackFrame::GetFileColumnNumber طريقة"
 linktitle: "GetFileColumnNumber"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Diagnostics::StackFrame::GetFileColumnNumber. يحصل على رقم العمود في C++."
+description: "System::Diagnostics::StackFrame::GetFileColumnNumber طريقة. يحصل على رقم العمود في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.diagnostics/stackframe/getfilecolumnnumber/

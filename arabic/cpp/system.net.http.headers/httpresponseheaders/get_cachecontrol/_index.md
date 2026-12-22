@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl"
 linktitle: "get_CacheControl"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl. يحصل على قيمة رأس ''Cache-Control'' في C++."
+description: "طريقة System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl. تحصل على قيمة رأس ''Cache-Control'' في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/get_cachecontrol/

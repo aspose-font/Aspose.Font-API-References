@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::WebClientProtocol::get_Credentials"
+title: "System::Text::EncoderFallbackBuffer::get_Credentials طريقة"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::WebClientProtocol::get_Credentials. تحصل على معلومات المصادقة في C++."
+description: "System::Text::EncoderFallbackBuffer::get_Credentials طريقة. يحصل على معلومات المصادقة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services.protocols/webclientprotocol/get_credentials/

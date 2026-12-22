@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::HashSetPtr::HashSetPtr"
+title: "System::Collections::Generic::HashSetPtr::HashSetPtr منشئ"
 linktitle: "HashSetPtr"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::HashSetPtr::HashSetPtr. منشئ مؤشر فارغ في C++."
+description: "System::Collections::Generic::HashSetPtr::HashSetPtr منشئ. منشئ مؤشر فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/hashsetptr/hashsetptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/hashsetptr/hashsetptr/
 ## HashSetPtr::HashSetPtr() constructor
 
 
-منشئ مؤشر فارغ.
+منشئ المؤشر الفارغ.
 
 ```cpp
 System::Collections::Generic::HashSetPtr<T>::HashSetPtr()

@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Remove method"
-linktitle: "Remove"
+title: "طريقة System::Array::Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Array::Remove method. غير مدعوم لأن المصفوفة التي يمثلها الكائن الحالي للقراءة فقط في C++."
+description: "طريقة System::Array::Remove. غير مدعومة لأن المصفوفة التي يمثلها الكائن الحالي للقراءة فقط في C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /ar/cpp/system/array/remove/
 ---
 ## Array::Remove method

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::KeyCollection تعريف نوع"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::BaseDictionary::KeyCollection تعريف نوع. تأكد من أننا نستخدم المخصص الصحيح مع نوع التخزين الأساسي في C++."
+description: "System::Collections::Generic::BaseDictionary::KeyCollection تعريف نوع. تأكد من استخدام المخصص الصحيح مع نوع التخزين الأساسي في C++."
 type: docs
 weight: 2900
 url: /ar/cpp/system.collections.generic/basedictionary/keycollection/

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation طريقة"
 linktitle: "get_ContentLocation"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation. تحصل على قيمة رأس ''Content-Location'' في C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLocation طريقة. يحصل على قيمة رأس ''Content-Location'' في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.net.http.headers/httpcontentheaders/get_contentlocation/

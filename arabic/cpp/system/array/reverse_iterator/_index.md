@@ -1,16 +1,16 @@
 ---
-title: "تعريف typedef System::Array::reverse_iterator"
+title: "System::Array::reverse_iterator typedef"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font لـ C++"
-description: "typedef System::Array::reverse_iterator. نوع مكرّر عكسي في C++."
+description: "System::Array::reverse_iterator typedef. نوع المكرّر العكسي في C++."
 type: docs
-weight: 6500
+weight: 6700
 url: /ar/cpp/system/array/reverse_iterator/
 ---
 ## reverse_iterator typedef
 
 
-نوع المكرر العكسي.
+نوع المكرِّر العكسي.
 
 ```cpp
 typedef vector_t::reverse_iterator System::Array< T >::reverse_iterator

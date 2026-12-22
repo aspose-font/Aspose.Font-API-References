@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::Collections::Generic::QueuePtr::QueuePtr"
+title: "System::Collections::Generic::QueuePtr::QueuePtr منشئ"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::QueuePtr::QueuePtr. ينشئ مؤشرًا فارغًا في C++."
+description: "System::Collections::Generic::QueuePtr::QueuePtr منشئ. ينشئ مؤشرًا فارغًا في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/queueptr/queueptr/
@@ -24,7 +24,7 @@ System::Collections::Generic::QueuePtr<T>::QueuePtr()
 ## QueuePtr::QueuePtr(const SharedPtr\<Queue\<T\>\>\&) constructor
 
 
-يبني مؤشرًا إلى طابور محدد.
+ينشئ مؤشرًا إلى طابور محدد.
 
 ```cpp
 System::Collections::Generic::QueuePtr<T>::QueuePtr(const SharedPtr<Queue<T>> &obj)
@@ -33,7 +33,7 @@ System::Collections::Generic::QueuePtr<T>::QueuePtr(const SharedPtr<Queue<T>> &o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) للإشارة إلى. |
+| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) للتوجيه إلى. |
 
 ## انظر أيضًا
 

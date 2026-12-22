@@ -19,7 +19,7 @@ virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-عدد الأحرف التي سيتم قراءتها أو 0 إذا لم تُستدعَ طريقة العودة الاحتياطية بعد.
+عدد الأحرف التي سيتم قراءتها أو 0 إذا لم يتم استدعاء طريقة Fallback بعد.
 
 ## انظر أيضًا
 

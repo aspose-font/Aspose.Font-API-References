@@ -23,7 +23,7 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action
 ## ملاحظات
 
 
-يحصل على قيمة الخاصية 'SOAPAction'.
+يحصل على قيمة سمة 'SOAPAction'.
 ## انظر أيضًا
 
 * Class [String](../../../system/string/)

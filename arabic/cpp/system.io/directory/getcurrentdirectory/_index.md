@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetCurrentDirectory طريقة"
 linktitle: "GetCurrentDirectory"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Directory::GetCurrentDirectory طريقة. تُرجع الاسم الكامل (بما في ذلك المسار) للدليل الحالي في C++."
+description: "System::IO::Directory::GetCurrentDirectory method. تُرجع الاسم الكامل (بما في ذلك المسار) للدليل الحالي في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/directory/getcurrentdirectory/

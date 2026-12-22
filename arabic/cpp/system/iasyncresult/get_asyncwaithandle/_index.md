@@ -2,7 +2,7 @@
 title: "طريقة System::IAsyncResult::get_AsyncWaitHandle"
 linktitle: "get_AsyncWaitHandle"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IAsyncResult::get_AsyncWaitHandle. تُرجع نسخة من WaitHandle يمكن استخدامها للانتظار حتى اكتمال العملية غير المتزامنة في C++."
+description: "طريقة System::IAsyncResult::get_AsyncWaitHandle. تُرجِع نسخة من WaitHandle يمكن استخدامها للانتظار حتى اكتمال العملية غير المتزامنة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/iasyncresult/get_asyncwaithandle/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/iasyncresult/get_asyncwaithandle/
 ## IAsyncResult::get_AsyncWaitHandle method
 
 
-يرجع مثيلًا من WaitHandle يمكن استخدامه للانتظار حتى اكتمال العملية غير المتزامنة.
+يعيد مثالًا من فئة WaitHandle يمكن استخدامه للانتظار حتى إكمال العملية غير المتزامنة.
 
 ```cpp
 virtual SharedPtr<System::Threading::WaitHandle> System::IAsyncResult::get_AsyncWaitHandle()=0

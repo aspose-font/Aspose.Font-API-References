@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::IKVCollection::get_IsReadOnly"
+title: "System::Collections::Generic::IKVCollection::get_IsReadOnly طريقة"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IKVCollection::get_IsReadOnly. تتحقق مما إذا كان الحاوية للقراءة فقط في C++."
+description: "System::Collections::Generic::IKVCollection::get_IsReadOnly طريقة. يتحقق مما إذا كانت الحاوية للقراءة فقط في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/ikvcollection/get_isreadonly/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::get_IsReadOnly() co
 
 ### ReturnValue
 
-صحيح إذا كان الحاوية للقراءة فقط، خطأ خلاف ذلك.
+صحيح إذا كانت الحاوية للقراءة فقط، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

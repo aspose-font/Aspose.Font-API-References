@@ -2,7 +2,7 @@
 title: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::TryParse"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::TryParse. محاولة تحويل سلسلة مُمرَّرة إلى نسخة من فئة AuthenticationHeaderValue في C++."
+description: "طريقة System::Net::Http::Headers::AuthenticationHeaderValue::TryParse. تحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة AuthenticationHeaderValue في C++."
 type: docs
 weight: 1000
 url: /ar/cpp/system.net.http.headers/authenticationheadervalue/tryparse/
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<AuthenticationHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<AuthenticationHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::AuthenticationHeaderValue::TryParse(Stri
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AuthenticationHeaderValue](../)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

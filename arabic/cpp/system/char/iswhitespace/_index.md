@@ -2,7 +2,7 @@
 title: "طريقة System::Char::IsWhiteSpace"
 linktitle: "IsWhiteSpace"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Char::IsWhiteSpace. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف مساحة بيضاء في C++."
+description: "طريقة System::Char::IsWhiteSpace. تحدد ما إذا كان الحرف المحدد مصنفًا كحرف مسافة بيضاء في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system/char/iswhitespace/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/char/iswhitespace/
 ## Char::IsWhiteSpace(char_t) method
 
 
-يحدد ما إذا كان الحرف المحدد مصنّفًا كحرف مساحة بيضاء.
+يحدد ما إذا كان الحرف المحدد مصنّفًا كحرف مسافة بيضاء.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(char_t c)
@@ -33,7 +33,7 @@ static bool System::Char::IsWhiteSpace(char_t c)
 ## Char::IsWhiteSpace(const char_t *, int) method
 
 
-يحدد ما إذا كان الحرف الموجود في الفهرس المحدد في المخزن المؤقت للحروف المحدد مصنّفًا كحرف مساحة بيضاء.
+يحدد ما إذا كان الحرف الموجود في الفهرس المحدد داخل المخزن المؤقت المحدد مصنّفًا كحرف مسافة بيضاء.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
@@ -57,7 +57,7 @@ static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
 ## Char::IsWhiteSpace(const String\&, int) method
 
 
-يحدد ما إذا كان الحرف الموجود في الفهرس المحدد في السلسلة المحددة مصنّفًا كحرف مساحة بيضاء.
+يحدد ما إذا كان الحرف الموجود في الفهرس المحدد داخل السلسلة المحددة مصنّفًا كحرف مسافة بيضاء.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const String &str, int index)
@@ -66,8 +66,8 @@ static bool System::Char::IsWhiteSpace(const String &str, int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | const String\& | سلسلة نصية |
-| الفهرس | int | فهرس يبدأ من الصفر في السلسلة المحددة |
+| str | const String\& | سلسلة |
+| المؤشر | int | فهرس يبدأ من الصفر في السلسلة المحددة |
 
 ### ReturnValue
 

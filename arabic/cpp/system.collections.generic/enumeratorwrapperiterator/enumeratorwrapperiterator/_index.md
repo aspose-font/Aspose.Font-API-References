@@ -2,7 +2,7 @@
 title: "منشئ System::Collections::Generic::EnumeratorWrapperIterator::EnumeratorWrapperIterator"
 linktitle: "EnumeratorWrapperIterator"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام منشئ EnumeratorWrapperIterator من فئة System::Collections::Generic::EnumeratorWrapperIterator في C++."
+description: "كيفية استخدام منشئ EnumeratorWrapperIterator لفئة System::Collections::Generic::EnumeratorWrapperIterator في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/enumeratorwrapperiterator/enumeratorwrapperiterator/

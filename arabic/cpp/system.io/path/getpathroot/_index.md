@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetPathRoot method"
+title: "System::IO::Path::GetPathRoot طريقة"
 linktitle: "GetPathRoot"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::Path::GetPathRoot method. تُرجع الدليل الجذر للمسار المحدد في C++."
+description: "System::IO::Path::GetPathRoot طريقة. يُرجِع الدليل الجذر للمسار المحدد في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system.io/path/getpathroot/

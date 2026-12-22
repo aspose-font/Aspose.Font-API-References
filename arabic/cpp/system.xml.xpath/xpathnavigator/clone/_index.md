@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Clone طريقة"
-linktitle: "استنساخ"
+title: "طريقة System::Xml::XPath::XPathNavigator::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::Clone طريقة. عندما يتم تجاوزها في فئة مشتقة، تنشئ XPathNavigator جديدة موضوعة على نفس العقدة مثل هذا XPathNavigator في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::Clone. عند تجاوزها في فئة مشتقة، تُنشئ XPathNavigator جديدًا موضعًا على نفس العقدة مثل هذا الـ XPathNavigator في C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.xml.xpath/xpathnavigator/clone/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/clone/
 ## XPathNavigator::Clone method
 
 
-عندما يتم تجاوزها في فئة مشتقة، تنشئ [XPathNavigator](../) جديدة موضوعة على نفس العقدة مثل هذا [XPathNavigator](../).
+عند تجاوزها في فئة مشتقة، تُنشئ [XPathNavigator](../) جديدًا موضعًا على نفس العقدة مثل هذا الـ [XPathNavigator](../).
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::Clone()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::Clone()=0
 
 ### ReturnValue
 
-جديد [XPathNavigator](../) موضع على نفس العقدة مثل هذا [XPathNavigator](../).
+[XPathNavigator](../) جديد موضعًا على نفس العقدة مثل هذا الـ [XPathNavigator](../).
 
 ## انظر أيضًا
 

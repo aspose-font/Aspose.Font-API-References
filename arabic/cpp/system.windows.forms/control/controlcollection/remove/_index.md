@@ -1,8 +1,8 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Remove طريقة"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::Remove طريقة. يزيل التحكم من المجموعة في C++."
+description: "System::Windows::Forms::Control::ControlCollection::Remove طريقة. يزيل عنصر التحكم من المجموعة في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.windows.forms/control/controlcollection/remove/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/remove/
 ## ControlCollection::Remove method
 
 
-يزيل التحكم من المجموعة.
+يزيل عنصر التحكم من المجموعة.
 
 ```cpp
 virtual bool System::Windows::Forms::Control::ControlCollection::Remove(const System::SharedPtr<Control> &value) override

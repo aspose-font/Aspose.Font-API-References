@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Object::operator= "
+title: "طريقة System::Object::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Object::operator= . عامل الإسناد. لا ينسخ أي شيء فعليًا، بل يهيئ كائنًا جديدًا ويسمح بإنشاء نسخ من الفئات الفرعية في C++."
+description: "طريقة System::Object::operator=. عامل الإسناد. لا ينسخ شيئًا فعليًا، بل يهيئ كائنًا جديدًا ويسمح بإنشاء نسخ فرعية من الفئات في C++."
 type: docs
 weight: 1100
 url: /ar/cpp/system/object/operator=/
@@ -23,7 +23,6 @@ Object & System::Object::operator=(Object const &x)
 
 ## انظر أيضًا
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

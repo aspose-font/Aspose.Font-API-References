@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform. يقوم بتغيير مقياس مصفوفة التحويل الخاصة بالكائن الحالي في C++."
+description: "طريقة System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform. تُقوّم مصفوفة التحويل للكيان الحالي في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/scaletransform/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/scaletransform/
 ## LinearGradientBrush::ScaleTransform method
 
 
-يقوم بتغيير حجم مصفوفة تحويل الكائن الحالي.
+يقوم بتغيير حجم مصفوفة التحويل الخاصة بالكائن الحالي.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform(float sx, float sy, MatrixOrder order=MatrixOrder::Prepend)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform(float sx, f
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sx | float | القيمة التي يُستخدم لتكبير المصفوفة في اتجاه المحور س |
-| sy | float | القيمة التي يُستخدم لتكبير المصفوفة في اتجاه المحور ص |
-| ترتيب | MatrixOrder | يحدد ترتيب العملية |
+| sx | float | القيمة التي يتم بموجبها تكبير المصفوفة في اتجاه المحور x |
+| sy | float | القيمة التي يتم بموجبها تكبير المصفوفة في اتجاه المحور y |
+| الترتيب | MatrixOrder | يحدد ترتيب العملية |
 
 ## انظر أيضًا
 

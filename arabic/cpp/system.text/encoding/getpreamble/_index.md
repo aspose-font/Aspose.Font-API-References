@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Text::Encoding::GetPreamble"
+title: "System::Text::Encoding::GetPreamble طريقة"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Text::Encoding::GetPreamble. تُرجع تسلسلًا من البايتات التي تُشير إلى الترميز (مثال: BOM) في C++."
+description: "طريقة System::Text::Encoding::GetPreamble. تُرجع تسلسلًا من البايتات يحدد الترميز (مثل BOM) في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.text/encoding/getpreamble/

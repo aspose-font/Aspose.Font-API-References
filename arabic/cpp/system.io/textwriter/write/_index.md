@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::Write method"
-linktitle: "Write"
+title: "System::IO::TextWriter::Write طريقة"
+linktitle: "كتابة"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::TextWriter::Write method. يكتب تمثيل السلسلة للقيمة المنطقية المحددة إلى الدفق في C++."
+description: "System::IO::TextWriter::Write طريقة. يكتب تمثيل السلسلة للقيمة المنطقية المحددة إلى الدفق في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.io/textwriter/write/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/textwriter/write/
 ## TextWriter::Write(bool) method
 
 
-يكتب تمثيل السلسلة للقيمة المنطقية المحددة إلى الدفق.
+يكتب تمثيل السلسلة للقيمة البوليانية المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(bool value)
@@ -19,7 +19,7 @@ virtual void System::IO::TextWriter::Write(bool value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | bool | القيمة المراد كتابتها |
+| القيمة | bool | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -38,7 +38,7 @@ virtual void System::IO::TextWriter::Write(char_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | char_t | القيمة المراد كتابتها |
+| القيمة | char_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -57,7 +57,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -68,7 +68,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 ## TextWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-يكتب النطاق الفرعي المحدد من أحرف UTF-16 من المصفوفة الحرفية المحددة إلى الدفق.
+يكتب النطاق الفرعي المحدد من أحرف UTF-16 من مصفوفة الأحرف المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -77,9 +77,9 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
-| الفهرس | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** الذي يبدأ منه النطاق الفرعي للكتابة |
-| count | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يحدد أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
+| الذاكرة المؤقتة | const ArrayPtr\<char_t\>\& | المصفوفة التي تحتوي على الأحرف المراد كتابتها |
+| المؤشر | int32_t | فهرس يبدأ من الصفر للعنصر في **buffer** حيث يبدأ النطاق الفرعي للكتابة |
+| عدد | int32_t | عدد الأحرف في النطاق الفرعي للكتابة؛ -1 يعني أن النطاق الفرعي ينتهي حيث تنتهي مصفوفة **buffer** |
 
 ## انظر أيضًا
 
@@ -90,7 +90,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 ## TextWriter::Write(const char_t *) method
 
 
-يكتب السلسلة c-string المحددة إلى الدفق.
+يكتب السلسلة c المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const char_t *value)
@@ -99,7 +99,7 @@ virtual void System::IO::TextWriter::Write(const char_t *value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const char_t * | سلسلة c-string المراد كتابتها |
+| القيمة | const char_t * | سلسلة c-string للكتابة |
 
 ## انظر أيضًا
 
@@ -118,19 +118,18 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const SharedPtr\<Object\>\& | الكائن المراد كتابته |
+| القيمة | const SharedPtr\<Object\>\& | الكائن المراد كتابته |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::Write(const String\&, const TArgs\&...) method
 
 
-يكتب القيم المحددة المنسقة وفقًا للتنسيق المحدد إلى الدفق.
+يكتب القيم المحددة منسقة وفقًا للتنسيق المحدد إلى الدفق.
 
 ```cpp
 template<class...> void System::IO::TextWriter::Write(const String &format, const TArgs &... args)
@@ -139,12 +138,12 @@ template<class...> void System::IO::TextWriter::Write(const String &format, cons
 
 | معامل | الوصف |
 | --- | --- |
-| TArgs | قائمة أنواع القيم المراد كتابتها |
+| TArgs | قائمة أنواع القيم للكتابة |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | صيغة | const String\& | تنسيق السلسلة |
-| args | const TArgs\&... | القيم المراد كتابتها |
+| args | const TArgs\&... | القيم للكتابة |
 
 ## انظر أيضًا
 
@@ -164,7 +163,7 @@ virtual void System::IO::TextWriter::Write(const String &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const String\& | السلسلة المراد كتابتها |
+| القيمة | const String\& | السلسلة للكتابة |
 
 ## انظر أيضًا
 
@@ -184,7 +183,7 @@ virtual void System::IO::TextWriter::Write(const TypeInfo &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const TypeInfo\& | الكائن المراد كتابته |
+| القيمة | const TypeInfo\& | الكائن المراد كتابته |
 
 ## انظر أيضًا
 
@@ -204,7 +203,7 @@ virtual void System::IO::TextWriter::Write(Decimal value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | Decimal | الكائن المراد كتابته |
+| القيمة | Decimal | الكائن المراد كتابته |
 
 ## انظر أيضًا
 
@@ -224,7 +223,7 @@ virtual void System::IO::TextWriter::Write(double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | double | القيمة المراد كتابتها |
+| القيمة | double | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -243,7 +242,7 @@ virtual void System::IO::TextWriter::Write(float value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | float | القيمة المراد كتابتها |
+| القيمة | float | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -253,7 +252,7 @@ virtual void System::IO::TextWriter::Write(float value)
 ## TextWriter::Write(int) method
 
 
-يكتب تمثيل السلسلة للقيمة الصحيحة ذات 32 بت المحددة إلى الدفق.
+يكتب تمثيل السلسلة للقيمة الصحيحة 32-بت المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int value)
@@ -262,7 +261,7 @@ virtual void System::IO::TextWriter::Write(int value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int | القيمة المراد كتابتها |
+| القيمة | int | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -272,7 +271,7 @@ virtual void System::IO::TextWriter::Write(int value)
 ## TextWriter::Write(int64_t) method
 
 
-يكتب تمثيل السلسلة للقيمة الصحيحة ذات 64 بت المحددة إلى الدفق.
+يكتب تمثيل السلسلة للقيمة الصحيحة 64-بت المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int64_t value)
@@ -281,7 +280,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | int64_t | القيمة المراد كتابتها |
+| القيمة | int64_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -291,7 +290,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 ## TextWriter::Write(uint32_t) method
 
 
-يكتب تمثيل السلسلة للقيمة الصحيحة غير الموقعة ذات 32 بت المحددة إلى الدفق.
+يكتب تمثيل السلسلة للقيمة الصحيحة غير الموقعة 32-بت المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint32_t value)
@@ -300,7 +299,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint32_t | القيمة المراد كتابتها |
+| القيمة | uint32_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 
@@ -310,7 +309,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 ## TextWriter::Write(uint64_t) method
 
 
-يكتب تمثيل السلسلة للقيمة الصحيحة غير الموقعة ذات 64 بت المحددة إلى الدفق.
+يكتب تمثيل السلسلة للقيمة الصحيحة غير الموقعة 64-بت المحددة إلى الدفق.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint64_t value)
@@ -319,7 +318,7 @@ virtual void System::IO::TextWriter::Write(uint64_t value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | uint64_t | القيمة المراد كتابتها |
+| القيمة | uint64_t | القيمة المراد كتابتها |
 
 ## انظر أيضًا
 

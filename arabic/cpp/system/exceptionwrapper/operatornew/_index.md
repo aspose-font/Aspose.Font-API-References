@@ -1,8 +1,8 @@
 ---
-title: "طريقة operator new في System::ExceptionWrapper"
+title: "طريقة System::ExceptionWrapper::operator new"
 linktitle: "operator new"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة operator new في فئة System::ExceptionWrapper بلغة C++."
+description: "كيفية استخدام طريقة operator new لفئة System::ExceptionWrapper في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system/exceptionwrapper/operatornew/

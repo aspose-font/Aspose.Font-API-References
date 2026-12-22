@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::TryParse طريقة"
 linktitle: "TryParse"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى مثيل من فئة RetryConditionHeaderValue في C++."
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::TryParse طريقة. يحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة RetryConditionHeaderValue في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.net.http.headers/retryconditionheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/retryconditionheadervalue/tryparse/
 ## RetryConditionHeaderValue::TryParse method
 
 
-يحاول تحويل سلسلة مُمرَّرة إلى مثيل من الفئة [RetryConditionHeaderValue](../).
+يحاول تحويل سلسلة مُمرَّرة إلى نسخة من الفئة [RetryConditionHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(String input, System::SharedPtr<RetryConditionHeaderValue> &parsedValue)
@@ -19,8 +19,8 @@ static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(Stri
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الإدخال | String | سلسلة للتحليل. |
-| parsedValue | System::SharedPtr\<RetryConditionHeaderValue\>\& | نسخة حيث سيتم تعيين كائن مُحلَّل. |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<RetryConditionHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(Stri
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Latin1Encoding::LATIN1_CODE_PAGE حقل"
+title: "حقل System::Text::Latin1Encoding::LATIN1_CODE_PAGE"
 linktitle: "LATIN1_CODE_PAGE"
 second_title: "Aspose.Font لـ C++"
-description: "System::Text::Latin1Encoding::LATIN1_CODE_PAGE حقل. صفحة الترميز في C++."
+description: "حقل System::Text::Latin1Encoding::LATIN1_CODE_PAGE. صفحة الترميز في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.text/latin1encoding/latin1_code_page/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.text/latin1encoding/latin1_code_page/
 ## LATIN1_CODE_PAGE field
 
 
-صفحة الرموز.
+صفحة الترميز.
 
 ```cpp
 static int System::Text::Latin1Encoding::LATIN1_CODE_PAGE

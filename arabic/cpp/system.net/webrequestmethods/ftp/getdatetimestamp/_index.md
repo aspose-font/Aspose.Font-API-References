@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp::GetDateTimestamp حقل"
+title: "حقل GetDateTimestamp في System::Net::WebRequestMethods::Ftp"
 linktitle: "GetDateTimestamp"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Ftp::GetDateTimestamp حقل. تمثيل النص لسلسلة الطريقة ''MDTM'' لبروتوكول FTP في C++."
+description: "حقل GetDateTimestamp في System::Net::WebRequestMethods::Ftp. تمثيل السلسلة للطريقة ''MDTM'' الخاصة بـ FTP في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.net/webrequestmethods/ftp/getdatetimestamp/

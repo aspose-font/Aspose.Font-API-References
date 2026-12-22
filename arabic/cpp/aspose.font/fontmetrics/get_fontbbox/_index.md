@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::FontMetrics::get_FontBBox"
+title: "Aspose::Font::FontMetrics::get_FontBBox طريقة"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::FontMetrics::get_FontBBox. يحصل على قيمة FontBBox في C++."
+description: "Aspose::Font::FontMetrics::get_FontBBox طريقة. يحصل على قيمة FontBBox في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font/fontmetrics/get_fontbbox/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontmetrics/get_fontbbox/
 ## FontMetrics::get_FontBBox method
 
 
-يحصل على قيمة [FontBBox](../../fontbbox/).
+يحصل على قيمة [FontBBox](../../fontbbox/)
 
 ```cpp
 System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::get_FontBBox() override

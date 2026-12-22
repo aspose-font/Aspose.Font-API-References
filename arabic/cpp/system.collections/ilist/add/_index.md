@@ -1,6 +1,6 @@
 ---
 title: "طريقة System::Collections::IList::Add"
-linktitle: "Add"
+linktitle: "إضافة"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Collections::IList::Add. يضيف العنصر إلى نهاية القائمة في C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/ilist/add/
 ## IList::Add method
 
 
-يضيف عنصرًا إلى نهاية القائمة.
+يضيف العنصر إلى نهاية القائمة.
 
 ```cpp
 virtual int System::Collections::IList::Add(SharedPtr<System::Object> item)=0

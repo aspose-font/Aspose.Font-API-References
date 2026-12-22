@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::get_Points طريقة"
+title: "System::Drawing::Drawing2D::PathData::get_Points method"
 linktitle: "get_Points"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::PathData::get_Points طريقة. تُرجِع مصفوفة تحتوي على النقاط التي تُكوّن مسارًا في C++."
+description: "System::Drawing::Drawing2D::PathData::get_Points method. يُرجِع مصفوفة تحتوي على النقاط التي تُكوّن مسارًا في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.drawing.drawing2d/pathdata/get_points/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/pathdata/get_points/
 ## PathData::get_Points method
 
 
-يرجع مصفوفة تحتوي على النقاط التي تشكل مساراً.
+يعيد مصفوفة تحتوي على النقاط التي تشكل مسارًا.
 
 ```cpp
 ArrayPtr<PointF> System::Drawing::Drawing2D::PathData::get_Points()

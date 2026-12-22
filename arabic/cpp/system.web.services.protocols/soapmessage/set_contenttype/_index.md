@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapMessage::set_ContentType"
+title: "System::Web::Services::Protocols::SoapMessage::set_ContentType method"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::set_ContentType. تقوم بتعيين قيمة رأس ''Content-Type'' في C++."
+description: "System::Web::Services::Protocols::SoapMessage::set_ContentType method. يضبط قيمة رأس ''Content-Type'' في C++."
 type: docs
 weight: 2000
 url: /ar/cpp/system.web.services.protocols/soapmessage/set_contenttype/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::set_ContentType(String value
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | String | القيمة التي يجب تعيينها. |
+| القيمة | سلسلة | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

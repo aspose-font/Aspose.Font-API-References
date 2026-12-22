@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Web::Services::Protocols::SoapMessage::GetInParameterValue"
+title: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue method"
 linktitle: "GetInParameterValue"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Web::Services::Protocols::SoapMessage::GetInParameterValue. تقوم بالحصول على قيمة المعامل الإدخالي عند الفهرس المحدد في C++."
+description: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue method. يسترجع قيمة المعامل الإدخالي عند الفهرس المحدد في C++."
 type: docs
 weight: 1600
 url: /ar/cpp/system.web.services.protocols/soapmessage/getinparametervalue/
@@ -19,7 +19,7 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetInPa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الفهرس | int32_t | فهرس المعامل الإدخالي. |
+| المؤشر | int32_t | فهرس المعامل الإدخالي. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetInPa
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

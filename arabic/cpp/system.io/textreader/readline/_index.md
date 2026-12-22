@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::TextReader::ReadLine"
+title: "System::IO::TextReader::ReadLine method"
 linktitle: "ReadLine"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::TextReader::ReadLine. تقرأ الأحرف من الدفق حتى نهاية السطر الحالي في C++."
+description: "System::IO::TextReader::ReadLine method. يقرأ الأحرف من التدفق حتى نهاية السطر الحالي في C++."
 type: docs
 weight: 600
 url: /ar/cpp/system.io/textreader/readline/

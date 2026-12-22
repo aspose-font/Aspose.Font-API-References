@@ -2,7 +2,7 @@
 title: "طريقة System::IFormattable::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام طريقة ToString من الفئة System::IFormattable في C++."
+description: "كيفية استخدام طريقة ToString للفئة System::IFormattable في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/iformattable/tostring/

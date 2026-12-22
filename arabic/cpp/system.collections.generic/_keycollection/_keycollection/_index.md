@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::_KeyCollection منشئ"
+title: "منشئ System::Collections::Generic::_KeyCollection::_KeyCollection"
 linktitle: "_KeyCollection"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::_KeyCollection::_KeyCollection منشئ. يهيئ المجموعة التي تشير إلى القاموس المحدد في C++."
+description: "منشئ System::Collections::Generic::_KeyCollection::_KeyCollection. يهيئ المجموعة التي تشير إلى القاموس المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/_keycollection/_keycollection/
@@ -19,7 +19,7 @@ System::Collections::Generic::_KeyCollection<Dict>::_KeyCollection(const typenam
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) للإشارة إلى. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) للإشارة. |
 
 ## انظر أيضًا
 

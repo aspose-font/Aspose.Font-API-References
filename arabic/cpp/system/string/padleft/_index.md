@@ -1,16 +1,16 @@
 ---
-title: "طريقة System::String::PadLeft"
+title: "System::String::PadLeft طريقة"
 linktitle: "PadLeft"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::String::PadLeft. يضيف حشوًا على اليسار للسلسلة الأصلية في C++."
+description: "System::String::PadLeft طريقة. يضيف حشوة على اليسار من السلسلة الأصلية في C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /ar/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
 
 
-يضيف حشوًا على يسار السلسلة الأصلية.
+يضيف حشوة على يسار السلسلة الأصلية.
 
 ```cpp
 String System::String::PadLeft(int totalWidth, char_t c=u' ') const
@@ -19,7 +19,7 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| totalWidth | int | عدد أحرف الحشوة التي سيتم إدراجها. |
+| totalWidth | int | عدد أحرف الحشوة لإدراجها. |
 | c | char_t | حرف الحشوة. |
 
 ### ReturnValue
@@ -28,7 +28,6 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 ## انظر أيضًا
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

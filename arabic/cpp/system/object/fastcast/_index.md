@@ -19,7 +19,7 @@ virtual bool System::Object::FastCast(const Details::FastRttiBase &helper, void 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مساعد | const Details::FastRttiBase\& | هيكل FastRttiBase متخصص بنوع مطلوب. |
+| مساعد | const Details::FastRttiBase\& | بنية FastRttiBase مخصصة بنوع مطلوب. |
 | out_ptr | void ** | مؤشر إلى النوع المطلوب إذا كان التحويل متاحًا. |
 
 ### ReturnValue

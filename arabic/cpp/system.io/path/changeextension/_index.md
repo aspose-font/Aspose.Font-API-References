@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Path::ChangeExtension"
 linktitle: "ChangeExtension"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::ChangeExtension. تغيّر الامتداد في مسار الملف المحدد في C++."
+description: "طريقة System::IO::Path::ChangeExtension. تغير الامتداد في مسار الملف المحدد في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.io/path/changeextension/

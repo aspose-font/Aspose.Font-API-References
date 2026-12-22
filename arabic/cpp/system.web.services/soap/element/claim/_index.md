@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::Claim حقل"
 linktitle: "Claim"
 second_title: "Aspose.Font لـ C++"
-description: "System::Web::Services::Soap::Element::Claim حقل. تمثيل السلسلة لاسم العنصر ''Claim'' في C++."
+description: "System::Web::Services::Soap::Element::Claim حقل. تمثيل النص لسمة ''Claim'' في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.web.services/soap/element/claim/

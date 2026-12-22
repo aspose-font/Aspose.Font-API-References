@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Head حقل"
-linktitle: "Head"
+linktitle: "رأس"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::WebRequestMethods::Http::Head حقل. تمثيل السلسلة للطريقة ''HEAD'' لبروتوكول HTTP في C++."
+description: "System::Net::WebRequestMethods::Http::Head حقل. تمثيل السلسلة للطريقة ''HEAD'' في HTTP بلغة C++."
 type: docs
 weight: 400
 url: /ar/cpp/system.net/webrequestmethods/http/head/

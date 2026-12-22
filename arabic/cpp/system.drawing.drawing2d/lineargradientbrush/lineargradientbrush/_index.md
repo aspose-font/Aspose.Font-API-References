@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ## LinearGradientBrush::LinearGradientBrush(const Point\&, const Point\&, const Color\&, const Color\&) constructor
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point &point1, const Point &point2, const Color &color1, const Color &color2)
@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point1 | const Point\& | نقطة البداية للتدرج |
-| point2 | const Point\& | نقطة النهاية للتدرج |
+| point1 | const Point\& | نقطة البداية للتدرّج |
+| point2 | const Point\& | نقطة النهاية للتدرّج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
 
@@ -43,14 +43,14 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| point1 | const PointF\& | نقطة البداية للتدرج |
-| point2 | const PointF\& | نقطة النهاية للتدرج |
+| point1 | const PointF\& | نقطة البداية للتدرّج |
+| point2 | const PointF\& | نقطة النهاية للتدرّج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
 ## ملاحظات
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 ## انظر أيضًا
 
 * Class [PointF](../../../system.drawing/pointf/)
@@ -61,7 +61,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, float, bool) constructor
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -70,10 +70,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | مستطيل حدودي للتدرج |
+| rect | const Rectangle\& | مستطيل يحد التدرج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
-| زاوية | float | زاوية خط توجيه التدرج؛ تُقاس بالدرجات باتجاه عقارب الساعة من المحور السيني |
+| زاوية | float | زاوية خط توجيه التدرج؛ تُقاس بالدرجات باتجاه عقارب الساعة من محور x |
 | isAngleScaleable | bool | يحدد ما إذا كانت زاوية التدرج تتأثر بالتحويل المرتبط بالفرشاة |
 
 ## انظر أيضًا
@@ -86,7 +86,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -95,7 +95,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const Rectangle\& | مستطيل حدودي للتدرج |
+| rect | const Rectangle\& | مستطيل يحد التدرج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
 | linearGradientMode | LinearGradientMode | اتجاه التدرج |
@@ -111,7 +111,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, float, bool) constructor
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -120,10 +120,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const RectangleF\& | مستطيل حدودي للتدرج |
+| rect | const RectangleF\& | مستطيل يحد التدرج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
-| زاوية | float | زاوية خط توجيه التدرج؛ تُقاس بالدرجات باتجاه عقارب الساعة من المحور السيني |
+| زاوية | float | زاوية خط توجيه التدرج؛ تُقاس بالدرجات باتجاه عقارب الساعة من محور x |
 | isAngleScaleable | bool | يحدد ما إذا كانت زاوية التدرج تتأثر بالتحويل المرتبط بالفرشاة |
 
 ## انظر أيضًا
@@ -136,7 +136,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-ينشئ مثيلاً جديدًا من [LinearGradientBrush](../).
+يُنشئ نسخة جديدة من [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -145,7 +145,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| rect | const RectangleF\& | مستطيل حدودي للتدرج |
+| rect | const RectangleF\& | مستطيل يحد التدرج |
 | color1 | const Color\& | لون البداية للتدرج |
 | color2 | const Color\& | لون النهاية للتدرج |
 | linearGradientMode | LinearGradientMode | اتجاه التدرج |

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders منشئ"
+title: "منشئ System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders"
 linktitle: "HttpResponseHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders منشئ. ينشئ نسخة جديدة في C++."
+description: "منشئ System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders. إنشاء نسخة جديدة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.net.http.headers/httpresponseheaders/httpresponseheaders/

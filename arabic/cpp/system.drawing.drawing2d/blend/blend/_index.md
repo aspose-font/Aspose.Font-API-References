@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::Blend constructor"
+title: "منشئ System::Drawing::Drawing2D::Blend::Blend"
 linktitle: "Blend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Drawing::Drawing2D::Blend::Blend constructor. ينشئ مثيلاً جديداً من فئة Blend في C++."
+description: "منشئ System::Drawing::Drawing2D::Blend::Blend. ينشئ مثيلاً جديداً لفئة Blend في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.drawing.drawing2d/blend/blend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/blend/blend/
 ## Blend::Blend() constructor
 
 
-ينشئ مثيلاً جديداً من فئة [Blend](../).
+ينشئ مثيلاً جديداً لفئة [Blend](../).
 
 ```cpp
 System::Drawing::Drawing2D::Blend::Blend()
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::Blend::Blend()
 ## Blend::Blend(int) constructor
 
 
-ينشئ مثيلاً جديداً من فئة [Blend](../).
+ينشئ مثيلاً جديداً لفئة [Blend](../).
 
 ```cpp
 System::Drawing::Drawing2D::Blend::Blend(int count)
@@ -33,7 +33,7 @@ System::Drawing::Drawing2D::Blend::Blend(int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| count | int | عدد العناصر في مصفوفات Factors و Positions. |
+| عدد | int | عدد العناصر في مصفوفات Factors و Positions. |
 
 ## انظر أيضًا
 

@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Net::Http::Headers::HttpHeaders::AddHeaders"
+title: "System::Net::Http::Headers::HttpHeaders::AddHeaders طريقة"
 linktitle: "AddHeaders"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Net::Http::Headers::HttpHeaders::AddHeaders. تقوم بدمج نسخة الفئة HttpHeaders المحددة مع النسخة الحالية في C++."
+description: "System::Net::Http::Headers::HttpHeaders::AddHeaders طريقة. يدمج المثال المحدد من فئة HttpHeaders مع الحالي في C++."
 type: docs
 weight: 200
 url: /ar/cpp/system.net.http.headers/httpheaders/addheaders/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httpheaders/addheaders/
 ## HttpHeaders::AddHeaders method
 
 
-يقوم بدمج كائن فئة HttpHeaders المحدد مع الكائن الحالي.
+يقوم بدمج مثيل HttpHeaders-class المحدد مع المثيل الحالي.
 
 ```cpp
 virtual void System::Net::Http::Headers::HttpHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders)
@@ -19,12 +19,11 @@ virtual void System::Net::Http::Headers::HttpHeaders::AddHeaders(System::SharedP
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sourceHeaders | System::SharedPtr\<HttpHeaders\> | كائن HttpHeaders-class الذي ستُضاف منه الرؤوس. |
+| sourceHeaders | System::SharedPtr\<HttpHeaders\> | مثيل HttpHeaders-class الذي ستُضاف منه الرؤوس. |
 
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

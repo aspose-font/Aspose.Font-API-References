@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadLines طريقة"
+title: "طريقة System::IO::File::ReadLines"
 linktitle: "ReadLines"
 second_title: "Aspose.Font لـ C++"
-description: "System::IO::File::ReadLines طريقة. يقرأ محتوى الملف النصي المحدد سطرًا بسطر باستخدام الترميز المحدد للأحرف ويعيد مجموعة قابلة للتعداد من السلاسل، كل منها يمثل سطرًا واحدًا من محتوى الملف في C++."
+description: "طريقة System::IO::File::ReadLines. تقرأ محتوى ملف النص المحدد سطرًا بسطر باستخدام ترميز الأحرف المحدد وتعيد مجموعة قابلة للتعداد من السلاسل، كل منها يمثل سطرًا واحدًا من محتوى الملف في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.io/file/readlines/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.io/file/readlines/
 ## File::ReadLines method
 
 
-يقرأ محتوى ملف النص المحدد سطرًا بسطر باستخدام الترميز الأحرف المحدد ويعيد مجموعة قابلة للتعداد من السلاسل، كل منها يمثل سطرًا واحدًا من محتوى الملف.
+يقرأ محتوى الملف النصي المحدد سطرًا بسطر باستخدام ترميز الأحرف المحدد ويعيد مجموعة قابلة للتعداد من السلاسل، كل منها يمثل سطرًا واحدًا من محتوى الملف.
 
 ```cpp
 static SharedPtr<Collections::Generic::IEnumerable<String>> System::IO::File::ReadLines(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -19,8 +19,8 @@ static SharedPtr<Collections::Generic::IEnumerable<String>> System::IO::File::Re
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار الملف الذي سيتم قراءته |
-| encoding | const EncodingPtr\& | ترميز الأحرف الذي سيُستخدم |
+| مسار | const String\& | مسار الملف للقراءة |
+| encoding | const EncodingPtr\& | ترميز الأحرف المستخدم |
 
 ### ReturnValue
 

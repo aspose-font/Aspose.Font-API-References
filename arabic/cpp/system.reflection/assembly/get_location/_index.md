@@ -10,7 +10,7 @@ url: /ar/cpp/system.reflection/assembly/get_location/
 ## Assembly::get_Location method
 
 
-يحصل على موقع التجميع. غير مُنفَّذ.
+يحصل على موقع التجميع. غير مُنفّذ.
 
 ```cpp
 virtual String System::Reflection::Assembly::get_Location() const

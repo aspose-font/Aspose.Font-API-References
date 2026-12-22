@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::BitArray::And method"
+title: "طريقة System::Collections::BitArray::And"
 linktitle: "و"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::BitArray::And method. تحسب العملية الثنائية ''and'' بين مجموعتين من البتات في C++."
+description: "طريقة System::Collections::BitArray::And. تحسب العملية البتية ''and'' بين مجموعتين من البتات في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.collections/bitarray/and/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections/bitarray/and/
 ## BitArray::And method
 
 
-يحسب العملية البتية 'and' بين مجموعتين من BitSets.
+يحسب العملية البتية "and" بين مجموعتين من BitSets.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
@@ -19,11 +19,11 @@ BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const BitArrayPtr\& | المعامل RHS. |
+| القيمة | const BitArrayPtr\& | المعامل RHS. |
 
 ### ReturnValue
 
-نتيجة العملية الثنائية 'and'.
+نتيجة العملية البتية 'and'.
 
 ## انظر أيضًا
 

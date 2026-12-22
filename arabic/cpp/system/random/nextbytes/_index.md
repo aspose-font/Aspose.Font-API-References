@@ -10,7 +10,7 @@ url: /ar/cpp/system/random/nextbytes/
 ## Random::NextBytes method
 
 
-يملأ عناصر المصفوفة المحددة من البايتات بأعداد عشوائية.
+يملأ عناصر مصفوفة البايتات المحددة بأرقام عشوائية.
 
 ```cpp
 virtual void System::Random::NextBytes(const ArrayPtr<uint8_t> &buffer)
@@ -19,7 +19,7 @@ virtual void System::Random::NextBytes(const ArrayPtr<uint8_t> &buffer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | المصفوفة التي سيتم ملؤها |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | المصفوفة التي سيتم ملؤها |
 
 ## انظر أيضًا
 

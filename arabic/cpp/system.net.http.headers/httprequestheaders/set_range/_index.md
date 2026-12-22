@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Range طريقة"
 linktitle: "set_Range"
 second_title: "Aspose.Font لـ C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range طريقة. يضبط قيمة رأس ''Range'' في C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range طريقة. يحدد قيمة رأس ''Range'' في C++."
 type: docs
 weight: 4600
 url: /ar/cpp/system.net.http.headers/httprequestheaders/set_range/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-يضبط قيمة رأس 'Range'.
+يحدد قيمة رأس '[Range](../../../system/range/)' .
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<RangeHeaderValue\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<RangeHeaderValue\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

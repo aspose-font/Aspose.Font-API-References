@@ -2,7 +2,7 @@
 title: "System::DateTime::get_Millisecond method"
 linktitle: "get_Millisecond"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTime::get_Millisecond method. تُرجع مكوّن المللي ثانية لقيمة التاريخ والوقت التي يمثلها الكائن الحالي في C++."
+description: "System::DateTime::get_Millisecond method. يُرجع مكوّن الملليثانية من قيمة التاريخ والوقت التي يمثلها الكائن الحالي في C++."
 type: docs
 weight: 1900
 url: /ar/cpp/system/datetime/get_millisecond/

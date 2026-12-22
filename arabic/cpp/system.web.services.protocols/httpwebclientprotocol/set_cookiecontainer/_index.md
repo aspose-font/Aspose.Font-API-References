@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContaine
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::SharedPtr\<System::Net::CookieContainer\> | القيمة التي يجب تعيينها. |
+| القيمة | System::SharedPtr\<System::Net::CookieContainer\> | القيمة التي يجب تعيينها. |
 
 ## انظر أيضًا
 

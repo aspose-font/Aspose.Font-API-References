@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSupersetOf طريقة"
+title: "طريقة System::Collections::Generic::ISet::IsSupersetOf"
 linktitle: "IsSupersetOf"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::ISet::IsSupersetOf طريقة. يتحقق مما إذا كانت المجموعة الحالية مجموعة فوقية للوعاء الآخر في C++."
+description: "طريقة System::Collections::Generic::ISet::IsSupersetOf. يتحقق مما إذا كانت المجموعة الحالية مجموعة شاملة لحاوية أخرى في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/iset/issupersetof/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::IsSupersetOf(IEnumerablePtr 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| أخرى | IEnumerablePtr | مجموعة فرعية للتحقق مقابلها. |
+| أخرى | IEnumerablePtr | المجموعة الفرعية للتحقق منها. |
 
 ### ReturnValue
 
-صحيح إذا كان جميع العناصر في **other** موجودة في المجموعة، خطأ خلاف ذلك.
+صحيح إذا كانت جميع العناصر في **other** موجودة في المجموعة، وإلا خاطئ.
 
 ## انظر أيضًا
 

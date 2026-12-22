@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Drawing::Drawing2D::GraphicsPath::Reverse"
-linktitle: "Reverse"
+title: "System::Drawing::Drawing2D::GraphicsPath::Reverse طريقة"
+linktitle: "عكس"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::GraphicsPath::Reverse. تعكس ترتيب النقاط في مصفوفة PathPoints لهذا GraphicsPath في C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Reverse طريقة. يعكس ترتيب النقاط في مصفوفة PathPoints لهذا GraphicsPath في C++."
 type: docs
 weight: 3300
 url: /ar/cpp/system.drawing.drawing2d/graphicspath/reverse/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/graphicspath/reverse/
 ## GraphicsPath::Reverse method
 
 
-تعكس ترتيب النقاط في مصفوفة PathPoints لهذا [GraphicsPath](../).
+يعكس ترتيب النقاط في مصفوفة PathPoints لهذا [GraphicsPath](../).
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Reverse()

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToOffset طريقة"
+title: "طريقة System::DateTimeOffset::ToOffset"
 linktitle: "ToOffset"
 second_title: "Aspose.Font لـ C++"
-description: "System::DateTimeOffset::ToOffset طريقة. يستبدل إزاحة الكائن الحالي بالإزاحة المحددة في C++."
+description: "طريقة System::DateTimeOffset::ToOffset. تستبدل إزاحة الكائن الحالي بالإزاحة المحددة في C++."
 type: docs
 weight: 4400
 url: /ar/cpp/system/datetimeoffset/tooffset/
@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| إزاحة | TimeSpan | إزاحة UTC. |
+| الإزاحة | TimeSpan | إزاحة UTC. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 ## انظر أيضًا
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

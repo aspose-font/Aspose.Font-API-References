@@ -1,8 +1,8 @@
 ---
 title: "منشئ System::Collections::Generic::List::Enumerator::Enumerator"
-linktitle: "المُعدِّد"
+linktitle: "Enumerator"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::Collections::Generic::List::Enumerator::Enumerator. ينشئ عدّادًا يتنقل عبر قائمة محددة في C++."
+description: "منشئ System::Collections::Generic::List::Enumerator::Enumerator. ينشئ عدادًا يتكرر عبر قائمة محددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/list/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::List<T>::Enumerator::Enumerator(const ThisPtr &dat
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| data | const ThisPtr\& | [List](../../) للتكرار عبر |
+| data | const ThisPtr\& | [List](../../) للتكرار عبر. |
 
 ## انظر أيضًا
 

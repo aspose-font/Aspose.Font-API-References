@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_Prefix طريقة"
+title: "طريقة System::Xml::XPath::XPathNavigator::get_Prefix"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font لـ C++"
-description: "System::Xml::XPath::XPathNavigator::get_Prefix طريقة. عند تجاوزها في فئة مشتقة، تحصل على بادئة المجال المرتبطة بالعقدة الحالية في C++."
+description: "طريقة System::Xml::XPath::XPathNavigator::get_Prefix. عند تجاوزها في فئة مشتقة، تحصل على بادئة مساحة الاسم المرتبطة بالعقدة الحالية في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.xml.xpath/xpathnavigator/get_prefix/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/get_prefix/
 ## XPathNavigator::get_Prefix method
 
 
-عند تجاوزها في فئة مشتقة، تحصل على بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
+عند تجاوزها في فئة مشتقة، يحصل على بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_Prefix()=0
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_Prefix()=0
 
 ### ReturnValue
 
-سلسلة [String](../../../system/string/) تحتوي على بادئة المجال المرتبطة بالعقدة الحالية.
+[String](../../../system/string/) يحتوي على بادئة مساحة الاسم المرتبطة بالعقدة الحالية.
 
 ## انظر أيضًا
 

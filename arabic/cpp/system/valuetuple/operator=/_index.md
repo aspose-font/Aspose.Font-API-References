@@ -2,15 +2,15 @@
 title: "طريقة System::ValueTuple::operator="
 linktitle: "operator="
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ValueTuple::operator=. تفكّك الكائن إلى هذا الـ value tuple في C++."
+description: "طريقة System::ValueTuple::operator= . تقوم بتفكيك الكائن إلى هذا الـ value tuple في C++."
 type: docs
-weight: 600
+weight: 800
 url: /ar/cpp/system/valuetuple/operator=/
 ---
 ## ValueTuple::operator=(const SharedPtr\<T\>\&) method
 
 
-يفكك الكائن إلى هذا الزوج القيمي.
+يفكّك الكائن إلى هذا الـ value tuple.
 
 ```cpp
 template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const SharedPtr<T> &deconstructiblePtr)
@@ -23,7 +23,6 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 
 ## انظر أيضًا
 
-* Class [ValueTuple](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -39,7 +38,6 @@ template<typename ...> ValueTuple & System::ValueTuple<Args>::operator=(const Va
 
 ## انظر أيضًا
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

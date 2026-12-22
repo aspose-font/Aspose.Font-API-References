@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders طريقة"
 linktitle: "get_PrivateHeaders"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::Net::Http::Headers::CacheControlHeaderValue::get_PrivateHeaders. يحصل على مجموعة أسماء الحقول في توجيه ''private'' في رأس ''Cache-Control'' في C++."

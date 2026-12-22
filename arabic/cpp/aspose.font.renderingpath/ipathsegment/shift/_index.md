@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::RenderingPath::IPathSegment::Shift"
+title: "Aspose::Font::RenderingPath::IPathSegment::Shift طريقة"
 linktitle: "Shift"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::RenderingPath::IPathSegment::Shift. تقوم بإزاحة بالإحداثيات x و y في C++."
+description: "Aspose::Font::RenderingPath::IPathSegment::Shift طريقة. يقوم بإزاحة بالإحداثيات x و y في C++."
 type: docs
 weight: 300
 url: /ar/cpp/aspose.font.renderingpath/ipathsegment/shift/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font.renderingpath/ipathsegment/shift/
 ## IPathSegment::Shift method
 
 
-ينفذ إزاحة بواسطة إحداثيات x و y.
+ينفّذ إزاحة بواسطة إحداثيات x و y.
 
 ```cpp
 virtual void Aspose::Font::RenderingPath::IPathSegment::Shift(double dx, double dy)=0

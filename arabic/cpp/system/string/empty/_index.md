@@ -4,7 +4,7 @@ linktitle: "فارغ"
 second_title: "Aspose.Font لـ C++"
 description: "حقل System::String::Empty. سلسلة فارغة في C++."
 type: docs
-weight: 7400
+weight: 7500
 url: /ar/cpp/system/string/empty/
 ---
 ## Empty field

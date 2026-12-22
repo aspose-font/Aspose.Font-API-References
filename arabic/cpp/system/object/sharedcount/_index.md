@@ -10,7 +10,7 @@ url: /ar/cpp/system/object/sharedcount/
 ## Object::SharedCount method
 
 
-يحصل على القيمة الحالية لعداد الإشارة المشتركة.
+يحصل على القيمة الحالية لعداد المرجع المشترك.
 
 ```cpp
 int System::Object::SharedCount() const

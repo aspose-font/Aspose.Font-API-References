@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Data::DataRow::idx_get(const int32_t c
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس العمود | const int32_t | العمود الذي يتم جلب البيانات منه. |
+| columnIndex | const int32_t | العمود للحصول على البيانات منه. |
 
 ### ReturnValue
 
@@ -27,7 +27,7 @@ System::SharedPtr<System::Object> System::Data::DataRow::idx_get(const int32_t c
 ## ملاحظات
 
 
-يحصل على الكائن في فهرس العمود المحدد.
+يحصل على الكائن عند فهرس العمود المحدد.
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

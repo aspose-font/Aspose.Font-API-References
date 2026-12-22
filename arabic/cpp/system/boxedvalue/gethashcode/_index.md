@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::BoxedValue::GetHashCode"
-linktitle: "احصل على رمز التجزئة"
+title: "System::BoxedValue::GetHashCode طريقة"
+linktitle: "احصل_على_رمز_التجزئة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::BoxedValue::GetHashCode. تُرجع رمز تجزئة للكائن الحالي في C++."
+description: "System::BoxedValue::GetHashCode طريقة. تُرجِع رمز تجزئة للكائن الحالي في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system/boxedvalue/gethashcode/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSetPtr::SortedSetPtr منشئ"
+title: "System::Collections::Generic::SortedSetPtr::SortedSetPtr مُنشئ"
 linktitle: "SortedSetPtr"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::SortedSetPtr::SortedSetPtr منشئ. منشئ مؤشر فارغ في C++."
+description: "System::Collections::Generic::SortedSetPtr::SortedSetPtr مُنشئ. مُنشئ مؤشر فارغ في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system.collections.generic/sortedsetptr/sortedsetptr/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedsetptr/sortedsetptr/
 ## SortedSetPtr::SortedSetPtr() constructor
 
 
-منشئ مؤشر فارغ.
+منشئ المؤشر الفارغ.
 
 ```cpp
 System::Collections::Generic::SortedSetPtr<T>::SortedSetPtr()

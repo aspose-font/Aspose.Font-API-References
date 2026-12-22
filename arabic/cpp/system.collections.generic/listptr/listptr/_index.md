@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/listptr/listptr/
 ## ListPtr::ListPtr(const SharedPtr\<List\<T\>\>\&) constructor
 
 
-يُهيئ مؤشرًا إلى القائمة المحددة.
+يقوم بتهيئة مؤشر إلى القائمة المحددة.
 
 ```cpp
 System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
@@ -19,7 +19,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) للإشارة إليه. |
+| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) للإشارة إلى. |
 
 ## انظر أيضًا
 
@@ -31,7 +31,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 ## ListPtr::ListPtr(std::nullptr_t) constructor
 
 
-يُهيئ مؤشرًا فارغًا.
+يقوم بتهيئة مؤشر فارغ.
 
 ```cpp
 System::Collections::Generic::ListPtr<T>::ListPtr(std::nullptr_t=nullptr)

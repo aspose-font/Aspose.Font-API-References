@@ -19,7 +19,7 @@ static int System::Text::ASCIIEncoding::ASCII_CODE_PAGE
 ## ملاحظات
 
 
-الرقم السحري المستخدم بواسطة [Windows](../../../system.windows/) لـ \"ASCII\".
+الرقم السحري المستخدم من قبل [Windows](../../../system.windows/) لـ "ASCII".
 ## انظر أيضًا
 
 * Class [ASCIIEncoding](../)

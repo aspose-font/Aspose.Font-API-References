@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::IEnumerable::GetEnumerator طريقة. يحصل على المُعدِّد في C++."
+description: "System::Collections::Generic::IEnumerable::GetEnumerator طريقة. يحصل على المُعدِّر في C++."
 type: docs
 weight: 500
 url: /ar/cpp/system.collections.generic/ienumerable/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/ienumerable/getenumerator/
 ## IEnumerable::GetEnumerator method
 
 
-يحصل على المُعدِّد.
+يحصل على المُعدِّد.
 
 ```cpp
 virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IEnumerable<T>::GetEnumerator()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IEnumerable<T>::
 
 ### ReturnValue
 
-مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا ويمكن استخدامه للتنقل عبر الكائن المتفاعل.
+مؤشر إلى كائن المُعدِّد الذي تم إنشاؤه حديثًا والذي يمكن استخدامه للتنقل عبر الكائن المتفاعل.
 
 ## انظر أيضًا
 

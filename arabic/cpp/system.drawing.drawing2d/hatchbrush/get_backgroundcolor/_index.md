@@ -2,7 +2,7 @@
 title: "طريقة System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor"
 linktitle: "get_BackgroundColor"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor. تُرجع قيمة تشير إلى لون الخلفية لهذه الفرشاة في C++."
+description: "طريقة System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor. تُرجع قيمة تشير إلى لون background لهذه الفرشاة في C++."
 type: docs
 weight: 300
 url: /ar/cpp/system.drawing.drawing2d/hatchbrush/get_backgroundcolor/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.drawing.drawing2d/hatchbrush/get_backgroundcolor/
 ## HatchBrush::get_BackgroundColor method
 
 
-يعيد قيمة تشير إلى اللون الخلفي لهذه الفرشاة.
+يرجع قيمة تشير إلى لون الخلفية لهذه الفرشاة.
 
 ```cpp
 Color System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor() const

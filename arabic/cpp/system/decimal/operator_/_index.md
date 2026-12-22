@@ -19,7 +19,7 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) الذي يمثل المضاعف |
+| d | const Decimal\& | الكائن [Decimal](../) الذي يمثل المضاعف |
 
 ### ReturnValue
 
@@ -28,22 +28,21 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 ## انظر أيضًا
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 العنوان: طريقة System::Decimal::operator<
-عنوان الرابط: operator<
-العنوان_الثاني: Aspose.Font for C++
-الوصف: 'طريقة System::Decimal::operator<. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن المحدد في C++.'
+linktitle: operator<
+العنوان الثانوي: Aspose.Font for C++
+الوصف: 'طريقة System::Decimal::operator<. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن المحدد في C++.','الوزن: 2300
 النوع: docs
-الوزن: 2300
 الرابط: /cpp/system/decimal/operator_/
+عنوان URL: /cpp/system/decimal/operator_/
 ---
 ## Decimal::operator< method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها الكائن المحدد.
+يحدد ما إذا كانت القيمة الممثلة للكيان الحالي أقل من القيمة الممثلة للكيان المحدد.
 
 ```cpp
 bool System::Decimal::operator<(const Decimal &d) const
@@ -52,31 +51,30 @@ bool System::Decimal::operator<(const Decimal &d) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) للمقارنة مع الكائن الحالي |
+| d | const Decimal\& | الكائن [Decimal](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
-صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أصغر من القيمة التي يمثلها **d**، وإلا - خطأ
+صحيح إذا كانت القيمة التي يمثلها الكائن الحالي أقل من القيمة التي يمثلها **d**، وإلا - خطأ
 
 ## انظر أيضًا
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-العنوان: طريقة System::Decimal::operator>
-عنوان_الرابط: operator>
-العنوان_الثاني: Aspose.Font for C++
-الوصف: 'طريقة System::Decimal::operator>. تحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أكبر من القيمة التي يمثلها الكائن المحدد في C++.'
+العنوان: System::Decimal::operator> method
+linktitle: operator>
+العنوان الثانوي: Aspose.Font for C++
+الوصف: 'System::Decimal::operator> method. يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أكبر من القيمة التي يمثلها الكائن المحدد في C++.'
 النوع: docs
 الوزن: 2700
-الرابط: /cpp/system/decimal/operator_/
+عنوان URL: /cpp/system/decimal/operator_/
 ---
 ## Decimal::operator> method
 
 
-يحدد ما إذا كانت القيمة التي يمثلها الكائن الحالي أكبر من القيمة التي يمثلها الكائن المحدد.
+يحدد ما إذا كانت القيمة الممثلة للكيان الحالي أكبر من القيمة الممثلة للكيان المحدد.
 
 ```cpp
 bool System::Decimal::operator>(const Decimal &d) const
@@ -85,7 +83,7 @@ bool System::Decimal::operator>(const Decimal &d) const
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| d | const Decimal\& | كائن [Decimal](../) للمقارنة مع الكائن الحالي |
+| d | const Decimal\& | الكائن [Decimal](../) للمقارنة مع الكائن الحالي |
 
 ### ReturnValue
 
@@ -93,7 +91,6 @@ bool System::Decimal::operator>(const Decimal &d) const
 
 ## انظر أيضًا
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

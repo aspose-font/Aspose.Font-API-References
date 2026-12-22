@@ -1,5 +1,5 @@
 ---
-title: "طريقة System::TimeZone::GetDaylightChanges"
+title: "System::TimeZone::GetDaylightChanges طريقة"
 linktitle: "GetDaylightChanges"
 second_title: "Aspose.Font لـ C++"
 description: "طريقة System::TimeZone::GetDaylightChanges. تُرجع فترة التوقيت الصيفي لسنة معينة في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system/timezone/getdaylightchanges/
 ## TimeZone::GetDaylightChanges method
 
 
-يرجع فترة التوقيت الصيفي لسنة معينة.
+يعيد فترة توقيت الصيف لسنة معينة.
 
 ```cpp
 virtual Globalization::DaylightTimePtr System::TimeZone::GetDaylightChanges(int32_t year)=0

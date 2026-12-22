@@ -1,5 +1,5 @@
 ---
-title: "فئة System::Web::Services::Soap::Attribute"
+title: "System::Web::Services::Soap::Attribute class"
 linktitle: "Attribute"
 second_title: "Aspose.Font لـ C++"
 description: "فئة System::Web::Services::Soap::Attribute. تحتوي على أسماء سمات SOAP في C++."
@@ -10,7 +10,7 @@ url: /ar/cpp/system.web.services/soap/attribute/
 ## Attribute class
 
 
-تحتوي على أسماء سمات SOAP.
+يحتوي على أسماء سمات SOAP.
 
 ```cpp
 class Attribute
@@ -20,7 +20,7 @@ class Attribute
 
 | طريقة | الوصف |
 | --- | --- |
-| [Attribute](./attribute/)() | المنشئ الافتراضي محذوف. |
+| [Attribute](./attribute/)() | تم حذف المنشئ الافتراضي. |
 ## الحقول
 
 | حقل | الوصف |

@@ -19,11 +19,11 @@ int System::Text::UTF7Encoding::GetMaxByteCount(int char_count) override
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| char_count | int | عدد الأحرف المراد ترميزها. |
+| char_count | int | عدد الأحرف المطلوب ترميزها. |
 
 ### ReturnValue
 
-عدد البايتات الكافية لترميز أي سلسلة بطول أحرف محدد.
+عدد البايتات الكافية لتشفير أي سلسلة بطول حرف معين.
 
 ## انظر أيضًا
 

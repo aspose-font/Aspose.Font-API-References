@@ -10,7 +10,7 @@ url: /ar/cpp/system/smartptrinfo/smartptrinfo/
 ## SmartPtrInfo::SmartPtrInfo() constructor
 
 
-ينشئ كائن [SmartPtrInfo](../) فارغ.
+يُنشئ كائن [SmartPtrInfo](../) فارغ.
 
 ```cpp
 System::SmartPtrInfo::SmartPtrInfo()
@@ -24,7 +24,7 @@ System::SmartPtrInfo::SmartPtrInfo()
 ## SmartPtrInfo::SmartPtrInfo(const SmartPtr\<T\>\&) constructor
 
 
-ينشئ كائن [SmartPtrInfo](../) مع معلومات عن مؤشر ذكي محدد.
+يُنشئ كائن [SmartPtrInfo](../) يحتوي على معلومات حول مؤشر ذكي محدد.
 
 ```cpp
 template<typename T> System::SmartPtrInfo::SmartPtrInfo(const SmartPtr<T> &ptr)
@@ -33,11 +33,11 @@ template<typename T> System::SmartPtrInfo::SmartPtrInfo(const SmartPtr<T> &ptr)
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع المؤشر إليه. |
+| T | نوع العنصر المشار إليه. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| ptr | const SmartPtr\\<T\\>\\& | مؤشر ذكي لإنشاء معلومات له. |
+| ptr | const SmartPtr\<T\>\& | المؤشر الذكي لإنشاء معلومات له. |
 
 ## انظر أيضًا
 

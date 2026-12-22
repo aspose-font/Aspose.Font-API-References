@@ -1,8 +1,8 @@
 ---
-title: "تعريف النوع System::IO::BasicSystemIOStreamBuf::int_type"
+title: "System::IO::BasicSystemIOStreamBuf::int_type تعريف النوع"
 linktitle: "int_type"
 second_title: "Aspose.Font لـ C++"
-description: "كيفية استخدام تعريف النوع System::IO::BasicSystemIOStreamBuf::int_type في فئة System::IO::BasicSystemIOStreamBuf بلغة C++."
+description: "كيفية استخدام تعريف النوع System::IO::BasicSystemIOStreamBuf::int_type لفئة System::IO::BasicSystemIOStreamBuf في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.io/basicsystemiostreambuf/int_type/
@@ -13,7 +13,7 @@ url: /ar/cpp/system.io/basicsystemiostreambuf/int_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type =  typename traits_type::int_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type = typename traits_type::int_type
 ```
 
 ## انظر أيضًا

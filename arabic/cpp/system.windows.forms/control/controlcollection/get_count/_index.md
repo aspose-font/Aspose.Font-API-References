@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::get_Count طريقة"
+title: "طريقة System::Windows::Forms::Control::ControlCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font لـ C++"
-description: "System::Windows::Forms::Control::ControlCollection::get_Count طريقة. يحصل على عدد عناصر التحكم في المجموعة في C++."
+description: "طريقة System::Windows::Forms::Control::ControlCollection::get_Count. يحصل على عدد التحكمات في المجموعة في C++."
 type: docs
 weight: 900
 url: /ar/cpp/system.windows.forms/control/controlcollection/get_count/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.windows.forms/control/controlcollection/get_count/
 ## ControlCollection::get_Count method
 
 
-يحصل على عدد التحكمات في المجموعة.
+يحصل على عدد عناصر التحكم في المجموعة.
 
 ```cpp
 int System::Windows::Forms::Control::ControlCollection::get_Count() const override

@@ -1,19 +1,19 @@
 ---
-title: "تعريف النوع System::Xml::Xsl::XsltArgumentList::Ptr"
+title: "System::Xml::Xsl::XsltArgumentList::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font لـ C++"
-description: "تعريف النوع System::Xml::Xsl::XsltArgumentList::Ptr. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
+description: "System::Xml::Xsl::XsltArgumentList::Ptr typedef. اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة في C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ar/cpp/system.xml.xsl/xsltargumentlist/ptr/
 ---
 ## Ptr typedef
 
 
-اسم مستعار لمؤشر مشترك إلى نسخة من هذه الفئة.
+اسم مستعار لمؤشر مشترك إلى مثيل من هذه الفئة.
 
 ```cpp
-using System::Xml::Xsl::XsltArgumentList::Ptr =  SharedPtr<XsltArgumentList>
+using System::Xml::Xsl::XsltArgumentList::Ptr = SharedPtr<XsltArgumentList>
 ```
 
 ## انظر أيضًا

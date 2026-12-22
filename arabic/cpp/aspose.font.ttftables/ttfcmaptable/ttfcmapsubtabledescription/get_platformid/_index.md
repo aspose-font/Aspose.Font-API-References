@@ -1,8 +1,8 @@
 ---
-title: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId طريقة"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId. يحصل على معرف المنصة في C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId طريقة. يحصل على معرف المنصة في C++."
 type: docs
 weight: 200
 url: /ar/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformid/

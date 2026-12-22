@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::Collections::Generic::SortedList::GetEnumerator"
+title: "System::Collections::Generic::SortedList::GetEnumerator طريقة"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::SortedList::GetEnumerator. يحصل على المُعدِّد الذي يتنقل عبر القائمة الحالية في C++."
+description: "System::Collections::Generic::SortedList::GetEnumerator طريقة. يحصل على مُعدِّد يتنقل عبر القائمة الحالية في C++."
 type: docs
 weight: 700
 url: /ar/cpp/system.collections.generic/sortedlist/getenumerator/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/sortedlist/getenumerator/
 ## SortedList::GetEnumerator method
 
 
-يحصل على المكرّر الذي يتنقل عبر القائمة الحالية.
+يحصل على المكرّر الذي يتجول عبر القائمة الحالية.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumer
 
 ### ReturnValue
 
-مؤشر إلى المُعدِّد الذي تم إنشاؤه حديثًا ويتنقل عبر القائمة الحالية.
+مؤشر إلى المُعدِّد الذي تم إنشاؤه حديثًا ويتنقل عبر القائمة الحالية.
 
 ## انظر أيضًا
 

@@ -2,7 +2,7 @@
 title: "طريقة System::Uri::MakeRelative"
 linktitle: "MakeRelative"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Uri::MakeRelative. تحدد الفرق بين مثالي Uri في C++."
+description: "طريقة System::Uri::MakeRelative. تحدد الفرق بين مثلي Uri في C++."
 type: docs
 weight: 3000
 url: /ar/cpp/system/uri/makerelative/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/uri/makerelative/
 ## Uri::MakeRelative method
 
 
-تحدد الفرق بين مثالي [Uri](../).
+تحدد الفرق بين مثلي [Uri](../).
 
 ```cpp
 String System::Uri::MakeRelative(const SharedPtr<Uri> &toUri)
@@ -19,7 +19,7 @@ String System::Uri::MakeRelative(const SharedPtr<Uri> &toUri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| toUri | const SharedPtr\<Uri\>\& | معرف URI للمقارنة مع الـ URI الحالي |
+| toUri | const SharedPtr\<Uri\>\& | الـ URI للمقارنة مع الـ URI الحالي |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ String System::Uri::MakeRelative(const SharedPtr<Uri> &toUri)
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

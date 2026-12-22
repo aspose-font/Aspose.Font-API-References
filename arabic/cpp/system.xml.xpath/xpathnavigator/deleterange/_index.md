@@ -10,7 +10,7 @@ url: /ar/cpp/system.xml.xpath/xpathnavigator/deleterange/
 ## XPathNavigator::DeleteRange method
 
 
-يحذف نطاقًا من العقد الشقيقة من العقدة الحالية إلى العقدة المحددة.
+يحذف مجموعة من العقد الشقيقة من العقدة الحالية إلى العقدة المحددة.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::DeleteRange(SharedPtr<XPathNavigator> lastSiblingToDelete)
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::DeleteRange(SharedPtr<XPathNavi
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | كائن [XPathNavigator](../) موضعه على آخر عقدة شقيقة في النطاق المراد حذفه. |
+| lastSiblingToDelete | SharedPtr\<XPathNavigator\> | ‏[XPathNavigator](../) موضع على العقدة الشقيقة الأخيرة في النطاق المراد حذفه. |
 
 ## انظر أيضًا
 

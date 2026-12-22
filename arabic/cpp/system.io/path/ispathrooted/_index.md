@@ -2,7 +2,7 @@
 title: "طريقة System::IO::Path::IsPathRooted"
 linktitle: "IsPathRooted"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::IsPathRooted . تحدد ما إذا كان المسار المحدد يحتوي على جذر في C++."
+description: "طريقة System::IO::Path::IsPathRooted. تحدد ما إذا كان المسار المحدد يحتوي على جذر في C++."
 type: docs
 weight: 1700
 url: /ar/cpp/system.io/path/ispathrooted/
@@ -19,7 +19,7 @@ static bool System::IO::Path::IsPathRooted(const String &path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مسار | const String\& | مسار للتحقق منه |
+| مسار | const String\& | مسار للتحقق |
 
 ### ReturnValue
 

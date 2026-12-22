@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5(System::Arra
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | System::ArrayPtr\<uint8_t\> | القيمة التي سيتم تعيينها. |
+| القيمة | System::ArrayPtr\<uint8_t\> | القيمة التي سيتم تعيينها. |
 
 ## انظر أيضًا
 

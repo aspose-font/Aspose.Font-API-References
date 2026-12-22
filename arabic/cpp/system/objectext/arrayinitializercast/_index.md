@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::ObjectExt::ArrayInitializerCast"
+title: "System::ObjectExt::ArrayInitializerCast طريقة"
 linktitle: "ArrayInitializerCast"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::ObjectExt::ArrayInitializerCast. يحول القيم الأساسية للمصفوفة (التي يقوم C# بتحويلها ضمنيًا لكن C++ يبدو أنه لا يفعل ذلك) في C++."
+description: "System::ObjectExt::ArrayInitializerCast طريقة. تُحوِّل القيم الأساسية للمصفوفة (التي يقوم C# بتحويلها ضمنيًا لكن C++ يبدو أنه لا يفعل ذلك) في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/objectext/arrayinitializercast/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/objectext/arrayinitializercast/
 ## ObjectExt::ArrayInitializerCast method
 
 
-تحول القيم الأساسية للمصفوفة (التي يقوم C# بتحويلها ضمنيًا لكن C++ يبدو أنه لا يفعل ذلك).
+يحوّل القيم الأساسية للمصفوفة (التي يقوم C# بتحويلها ضمنيًا لكن C++ يبدو أنه لا يفعل ذلك).
 
 ```cpp
 template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To>::value), std::array<To, sizeof...(From)>>::type System::ObjectExt::ArrayInitializerCast(From ...args)
@@ -19,12 +19,12 @@ template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To
 
 | معامل | الوصف |
 | --- | --- |
-| إلى | النوع الهدف. |
+| إلى | نوع الهدف. |
 | From | أنواع المصدر. |
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| args | من ... | القيم للتحويل وإدراجها في المصفوفة الهدف. |
+| args | من ... | القيم التي سيتم تحويلها ودفعها إلى المصفوفة الهدف. |
 
 ### ReturnValue
 

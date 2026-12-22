@@ -1,8 +1,8 @@
 ---
-title: "طريقة System::IO::Path::NormalizePath"
+title: "System::IO::Path::NormalizePath طريقة"
 linktitle: "NormalizePath"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::IO::Path::NormalizePath . تقوم بتطبيع المسار المحدد في C++."
+description: "System::IO::Path::NormalizePath طريقة. يقوم بتطبيع المسار المحدد في C++."
 type: docs
 weight: 1800
 url: /ar/cpp/system.io/path/normalizepath/
@@ -23,7 +23,7 @@ static String System::IO::Path::NormalizePath(const String &path)
 
 ### ReturnValue
 
-المسار المُطبع
+المسار المُعَدَّل
 
 ## انظر أيضًا
 

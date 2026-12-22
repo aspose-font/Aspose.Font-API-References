@@ -1,8 +1,8 @@
 ---
-title: "منشئ System::DefaultBoxedValue::DefaultBoxedValue"
+title: "System::DefaultBoxedValue::DefaultBoxedValue منشئ"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font لـ C++"
-description: "منشئ System::DefaultBoxedValue::DefaultBoxedValue. يُنشئ نسخة جديدة من فئة DefaultBoxedValue التي تمثل القيمة المحددة في C++."
+description: "System::DefaultBoxedValue::DefaultBoxedValue منشئ. ينشئ مثيلاً جديداً من فئة DefaultBoxedValue التي تمثل القيمة المحددة في C++."
 type: docs
 weight: 100
 url: /ar/cpp/system/defaultboxedvalue/defaultboxedvalue/
@@ -10,7 +10,7 @@ url: /ar/cpp/system/defaultboxedvalue/defaultboxedvalue/
 ## DefaultBoxedValue::DefaultBoxedValue constructor
 
 
-يُنشئ نسخة جديدة من فئة [DefaultBoxedValue](../) التي تمثل القيمة المحددة.
+ينشئ مثيلاً جديداً من فئة [DefaultBoxedValue](../) التي تمثل القيمة المحددة.
 
 ```cpp
 System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
@@ -19,7 +19,7 @@ System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| قيمة | const T\& | القيمة لتعبئتها |
+| القيمة | const T\& | القيمة التي سيتم تعبئتها |
 
 ## انظر أيضًا
 

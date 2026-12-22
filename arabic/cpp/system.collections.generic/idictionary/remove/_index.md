@@ -1,8 +1,8 @@
 ---
 title: "طريقة System::Collections::Generic::IDictionary::Remove"
-linktitle: "Remove"
+linktitle: "إزالة"
 second_title: "Aspose.Font لـ C++"
-description: "طريقة System::Collections::Generic::IDictionary::Remove. تزيل المفتاح من الحاوية في C++."
+description: "طريقة System::Collections::Generic::IDictionary::Remove. يزيل المفتاح من الحاوية في C++."
 type: docs
 weight: 1300
 url: /ar/cpp/system.collections.generic/idictionary/remove/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المفتاح | const TKey\& | المفتاح للإزالة. |
+| key | const TKey\& | المفتاح للإزالة. |
 
 ### ReturnValue
 
-صحيح إذا تم العثور على المفتاح وإزالته، وإلا خطأ.
+صحيح إذا تم العثور على المفتاح وإزالته، خطأ خلاف ذلك.
 
 ## انظر أيضًا
 

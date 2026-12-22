@@ -19,7 +19,7 @@ System::SharedPtr<TransformationMatrix> Aspose::Font::TransformationMatrix::Mult
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مصفوفة | const System::SharedPtr\<TransformationMatrix\>\& | مصفوفة التحويل للضرب معها. |
+| المصفوفة | const System::SharedPtr\<TransformationMatrix\>\& | مصفوفة التحويل للضرب معها. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ System::SharedPtr<TransformationMatrix> Aspose::Font::TransformationMatrix::Mult
 ## انظر أيضًا
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransformationMatrix](../)
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

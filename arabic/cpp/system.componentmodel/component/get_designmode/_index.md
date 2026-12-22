@@ -19,7 +19,7 @@ bool System::ComponentModel::Component::get_DesignMode()
 
 ### ReturnValue
 
-دائمًا تُعيد false.
+دائمًا يعيد false.
 
 ## انظر أيضًا
 

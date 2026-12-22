@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::rend method"
+title: "System::Collections::Generic::LinkedList::rend طريقة"
 linktitle: "rend"
 second_title: "Aspose.Font لـ C++"
-description: "System::Collections::Generic::LinkedList::rend method. يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة بالثابت في C++."
+description: "System::Collections::Generic::LinkedList::rend طريقة. يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة بالثابت في C++."
 type: docs
 weight: 2600
 url: /ar/cpp/system.collections.generic/linkedlist/rend/
@@ -10,7 +10,7 @@ url: /ar/cpp/system.collections.generic/linkedlist/rend/
 ## LinkedList::rend() const method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة كـ const.
+يحصل على مكرّر عكسي لعنصر غير موجود قبل بداية المجموعة المؤهلة كـ const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rend() const noexcept
@@ -30,7 +30,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rend() const
 ## LinkedList::rend() method
 
 
-يحصل على مكرر عكسي لعنصر غير موجود قبل بداية المجموعة.
+يحصل على مكرّر عكسي لعنصر غير موجود قبل بداية المجموعة.
 
 ```cpp
 reverse_iterator System::Collections::Generic::LinkedList<T>::rend() noexcept

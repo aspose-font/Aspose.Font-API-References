@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings طريقة"
+title: "طريقة Aspose::Font::FontEnvironment::get_FontSpecificEncodings"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font لـ C++"
-description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings طريقة. يخزن الترميزات المحددة للخطوط التي تدرك المستهلك. على سبيل المثال، تستخدم مستندات PDF ترميزات Adobe Symbol و ZapfDingbats المحددة في C++."
+description: "طريقة Aspose::Font::FontEnvironment::get_FontSpecificEncodings. يخزن الترميزات المحددة للخطوط التي تدرك المستهلك. على سبيل المثال، تستخدم مستندات PDF ترميزات محددة لـ Adobe Symbol وZapfDingbats في C++."
 type: docs
 weight: 400
 url: /ar/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
@@ -10,7 +10,7 @@ url: /ar/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
 ## FontEnvironment::get_FontSpecificEncodings method
 
 
-يخزن الترميزات المحددة للخطوط الموجهة للمستهلك. على سبيل المثال، تستخدم مستندات PDF ترميزات خاصة بـ Adobe Symbol وZapfDingbats.
+يخزن الترميزات المحددة للخطوط المستهلكة. على سبيل المثال، تستخدم مستندات PDF ترميزات Adobe Symbol وZapfDingbats المحددة.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Type1::FontSpecificEncodings> Aspose::Font::FontEnvironment::get_FontSpecificEncodings() const
