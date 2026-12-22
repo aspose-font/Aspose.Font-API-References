@@ -4,7 +4,7 @@ linktitle: "System::Security::Authentication"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Security::Authentication en C++."
 type: docs
-weight: 5900
+weight: 6400
 url: /fr/cpp/system.security.authentication/
 ---
 

@@ -4,7 +4,7 @@ linktitle: "System::Data::Common"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Data::Common en C++."
 type: docs
-weight: 3400
+weight: 3800
 url: /fr/cpp/system.data.common/
 ---
 

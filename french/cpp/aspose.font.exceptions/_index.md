@@ -2,9 +2,9 @@
 title: "Espace de noms Aspose::Font::Exceptions"
 linktitle: "Aspose::Font::Exceptions"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser l'espace de noms Aspose::Font::Exceptions en C++."
+description: "Comment utiliser l’espace de noms Aspose::Font::Exceptions en C++."
 type: docs
-weight: 600
+weight: 700
 url: /fr/cpp/aspose.font.exceptions/
 ---
 

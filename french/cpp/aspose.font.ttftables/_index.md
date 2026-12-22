@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TtfTables espace de noms"
+title: "Espace de noms Aspose::Font::TtfTables"
 linktitle: "Aspose::Font::TtfTables"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::TtfTables en C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /fr/cpp/aspose.font.ttftables/
 ---
 
@@ -14,11 +14,11 @@ url: /fr/cpp/aspose.font.ttftables/
 
 | Classe | Description |
 | --- | --- |
-| [TtfCffTable](./ttfcfftable/) | Représente la table "cff" du fichier TTF [Font](../aspose.font/font/). |
-| [TtfCMapTable](./ttfcmaptable/) | Représente la table "cmap" du fichier TTF [Font](../aspose.font/font/). |
-| [TtfCvtTable](./ttfcvttable/) | Représente la table de valeurs de contrôle (CVT) du fichier TTF [Font](../aspose.font/font/). |
-| [TtfFpgmTable](./ttffpgmtable/) | Représente la table "fpgm" du fichier TTF [Font](../aspose.font/font/). |
-| [TtfGaspTable](./ttfgasptable/) | Représente la table "gasp" du fichier TTF [Font](../aspose.font/font/). |
+| [TtfCffTable](./ttfcfftable/) | Représente la table "cff" du fichier [Font](../aspose.font/font/) TTF. |
+| [TtfCMapTable](./ttfcmaptable/) | Représente la table "cmap" du fichier [Font](../aspose.font/font/) TTF. |
+| [TtfCvtTable](./ttfcvttable/) | Représente la Control Value Table (CVT) du fichier [Font](../aspose.font/font/) TTF. |
+| [TtfFpgmTable](./ttffpgmtable/) | Représente la table "fpgm" du fichier [Font](../aspose.font/font/) TTF. |
+| [TtfGaspTable](./ttfgasptable/) | Représente la table "gasp" du fichier [Font](../aspose.font/font/) TTF. |
 | [TtfGlyfTable](./ttfglyftable/) | Représente la table "glyf" du fichier TTF [Font](../aspose.font/font/). |
 | [TtfHeadTable](./ttfheadtable/) | Représente la table "head" du fichier TTF [Font](../aspose.font/font/). |
 | [TtfHheaTable](./ttfhheatable/) | Représente la table "hhea" du fichier TTF [Font](../aspose.font/font/). |
@@ -30,7 +30,7 @@ url: /fr/cpp/aspose.font.ttftables/
 | [TtfOs2Table](./ttfos2table/) | Représente la table "OS/2" du fichier TTF [Font](../aspose.font/font/). |
 | [TtfPostTable](./ttfposttable/) | Représente la table "post" du fichier TTF [Font](../aspose.font/font/). |
 | [TtfPrepTable](./ttfpreptable/) | Représente la table "prep" du fichier TTF [Font](../aspose.font/font/). |
-| [TtfStatTable](./ttfstattable/) | Représente la table Style Attributes Table(STAT) de la police OpenType. |
+| [TtfStatTable](./ttfstattable/) | Représente la table des attributs de style (STAT) de la police OpenType. |
 | [TtfTableBase](./ttftablebase/) | Représente la définition de la table TTF. |
 | [TtfTableRepository](./ttftablerepository/) | Représente le référentiel des tables TTF. |
 | [TtfVheaTable](./ttfvheatable/) | Représente la table "vhea" du fichier TTF [Font](../aspose.font/font/). |

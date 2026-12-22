@@ -14,7 +14,7 @@ url: /fr/cpp/aspose.font.cff/
 
 | Classe | Description |
 | --- | --- |
-| [CffEncoding](./cffencoding/) | Représente l'encodage CFF [Font](../aspose.font/font/). |
+| [CffEncoding](./cffencoding/) | Représente le codage CFF [Font](../aspose.font/font/). |
 | [CffFont](./cfffont/) | Représente le format Compact [Font](../aspose.font/font/) (CFF). |
 | [CffFontMetrics](./cfffontmetrics/) | Représente les métriques CFF [Font](../aspose.font/font/). |
 | [CffFontsSettings](./cfffontssettings/) | Fournit des paramètres communs aux polices CFF. |
