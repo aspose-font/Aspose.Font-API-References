@@ -13,13 +13,13 @@ url: /cpp/aspose.font/ifontmetrics/getglyphbbox/
 Returns glyph BBox.
 
 ```cpp
-virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | glyph identifier |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | glyph identifier |
 
 ### ReturnValue
 

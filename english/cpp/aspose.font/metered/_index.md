@@ -23,7 +23,7 @@ class Metered : public System::Object
 | static [GetConsumptionCredit](./getconsumptioncredit/)() | Gets consumption credit. |
 | static [GetConsumptionQuantity](./getconsumptionquantity/)() | Gets consumption file size. |
 | [Metered](./metered/)() | Initializes a new instance of this class. |
-| [SetMeteredKey](./setmeteredkey/)(System::String, System::String) | Sets metered public and private key. |
+| [SetMeteredKey](./setmeteredkey/)(const System::String\&, const System::String\&) | Sets metered public and private key. |
 ## See Also
 
 * Class [Object](../../system/object/)

@@ -13,14 +13,14 @@ url: /cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
 Gets instance of [FontCharactersMerger](../) class.
 
 ```cpp
-System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(System::SharedPtr<Font> primaryFont, System::SharedPtr<Font> secondaryFont, FontType outType)
+System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(const System::SharedPtr<Font> &primaryFont, const System::SharedPtr<Font> &secondaryFont, FontType outType)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| primaryFont | System::SharedPtr\<Font\> | Primary font to take glyphs from |
-| secondaryFont | System::SharedPtr\<Font\> | Secondary font to take glyphs from |
+| primaryFont | const System::SharedPtr\<Font\>\& | Primary font to take glyphs from |
+| secondaryFont | const System::SharedPtr\<Font\>\& | Secondary font to take glyphs from |
 | outType | FontType | The format of the output merged font. |
 
 ### ReturnValue

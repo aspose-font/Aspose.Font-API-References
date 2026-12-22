@@ -20,8 +20,8 @@ class CompressionUtils : public System::Object
 
 | Method | Description |
 | --- | --- |
-| static [DecodeByBrotli](./decodebybrotli/)(System::ArrayPtr\<uint8_t\>) | Decompresses the given Brotli-compressed byte array. |
-| static [EncodeByBrotli](./encodebybrotli/)(System::ArrayPtr\<uint8_t\>) | Compresses the given byte array using the **Brotli** algorithm. |
+| static [DecodeByBrotli](./decodebybrotli/)(const System::ArrayPtr\<uint8_t\>\&) | Decompresses the given Brotli-compressed byte array. |
+| static [EncodeByBrotli](./encodebybrotli/)(const System::ArrayPtr\<uint8_t\>\&) | Compresses the given byte array using the **Brotli** algorithm. |
 ## See Also
 
 * Class [Object](../../system/object/)

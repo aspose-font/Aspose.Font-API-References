@@ -13,13 +13,13 @@ url: /cpp/aspose.font.utils/compressionutils/encodebybrotli/
 Compresses the given byte array using the **Brotli** algorithm.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | The input buffer to compress. |
+| buff | const System::ArrayPtr\<uint8_t\>\& | The input buffer to compress. |
 
 ### ReturnValue
 

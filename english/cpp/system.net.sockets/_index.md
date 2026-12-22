@@ -4,7 +4,7 @@ linktitle: System::Net::Sockets
 second_title: Aspose.Font for C++
 description: 'How to use System::Net::Sockets namespace in C++.'
 type: docs
-weight: 5200
+weight: 5600
 url: /cpp/system.net.sockets/
 ---
 

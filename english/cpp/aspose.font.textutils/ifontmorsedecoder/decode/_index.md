@@ -7,20 +7,20 @@ type: docs
 weight: 100
 url: /cpp/aspose.font.textutils/ifontmorsedecoder/decode/
 ---
-## IFontMorseDecoder::Decode(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseDecoder::Decode(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) method
 
 
 Deciphers Morse code and draws result in PNG-format.
 
 ```cpp
-virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseDecoder::Decode(System::String morseText, System::SharedPtr<IFont> font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::SharedPtr<System::IO::Stream> Aspose::Font::TextUtils::IFontMorseDecoder::Decode(const System::String &morseText, const System::SharedPtr<IFont> &font, double fontSize, Renderers::RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| morseText | System::String | Text encoded by Morse code, ie text like "... --- ..."(SOS) |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) to take glyphs related to decoded text from |
+| morseText | const System::String\& | Text encoded by Morse code, ie text like "... --- ..."(SOS) |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) to take glyphs related to decoded text from |
 | fontSize | double | [Font](../../../aspose.font/font/) size |
 | lineSpacingType | Renderers::RenderingUtils::LineSpacingType | Type of line spacing. Number of pixels or percent of font height |
 | lineSpacingValue | int32_t | Value of line spacing |
@@ -44,20 +44,20 @@ Decoded text in PNG-format as stream of bytes
 * Class [IFontMorseDecoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontMorseDecoder::Decode(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) method
+## IFontMorseDecoder::Decode(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) method
 
 
 Deciphers Morse code into glyphs of the specified font.
 
 ```cpp
-virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseDecoder::Decode(System::String morseText, System::SharedPtr<IFont> font, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::TextUtils::IFontMorseDecoder::Decode(const System::String &morseText, const System::SharedPtr<IFont> &font, MorseAlphabets alphabet=Aspose::Font::TextUtils::MorseAlphabets::Latin, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| morseText | System::String | Text encoded by Morse code, ie text like "... --- ..."(SOS) |
-| font | System::SharedPtr\<IFont\> | [Font](../../../aspose.font/font/) to take glyphs related to decoded text from |
+| morseText | const System::String\& | Text encoded by Morse code, ie text like "... --- ..."(SOS) |
+| font | const System::SharedPtr\<IFont\>\& | [Font](../../../aspose.font/font/) to take glyphs related to decoded text from |
 | alphabet | MorseAlphabets | Alphabet of Morse code |
 | inputSeparator | char16_t | Symbol used to separate words in encoded text |
 | outputSeparator | char16_t | Symbol used to separate words in decoded text |

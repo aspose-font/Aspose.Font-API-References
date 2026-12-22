@@ -13,13 +13,13 @@ url: /cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
 Initialize key expansion.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(System::ArrayPtr<uint8_t> key)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(const System::ArrayPtr<uint8_t> &key)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| key | System::ArrayPtr\<uint8_t\> | The key value. |
+| key | const System::ArrayPtr\<uint8_t\>\& | The key value. |
 
 ## See Also
 

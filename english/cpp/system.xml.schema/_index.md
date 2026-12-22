@@ -4,7 +4,7 @@ linktitle: System::Xml::Schema
 second_title: Aspose.Font for C++
 description: 'How to use System::Xml::Schema namespace in C++.'
 type: docs
-weight: 8000
+weight: 9200
 url: /cpp/system.xml.schema/
 ---
 

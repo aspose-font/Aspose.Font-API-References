@@ -13,13 +13,13 @@ url: /cpp/aspose.font.ttf/ttffont/getglyphsfortext/
 Get glyphs representation for text.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | Input text. |
+| text | const System::String\& | Input text. |
 
 ### ReturnValue
 

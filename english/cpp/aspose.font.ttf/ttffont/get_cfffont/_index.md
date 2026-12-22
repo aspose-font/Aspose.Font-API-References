@@ -19,7 +19,6 @@ virtual System::SharedPtr<Font> Aspose::Font::Ttf::TtfFont::get_CffFont()
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)

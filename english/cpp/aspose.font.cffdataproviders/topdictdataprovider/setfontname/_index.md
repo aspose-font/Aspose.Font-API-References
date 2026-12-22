@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontname/
 Sets string value for the FontName field and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | Value for the FontName field |
+| value | const System::String\& | Value for the FontName field |
 
 ### ReturnValue
 

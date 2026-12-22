@@ -7,20 +7,20 @@ type: docs
 weight: 100
 url: /cpp/aspose.font.renderers/renderingutils/drawtext/
 ---
-## RenderingUtils::DrawText(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double) method
+## RenderingUtils::DrawText(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double) method
 
 
 [Rendering](../../../aspose.font.rendering/) text in BitMap. Return result in PNG-format as stream of bytes.
 
 ```cpp
-static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(System::SharedPtr<Font> font, System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> glyphIds, double fontSize)
+static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(const System::SharedPtr<Font> &font, const System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> &glyphIds, double fontSize)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<Font\> | [Font](../../../aspose.font/font/) |
-| glyphIds | System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\> | Text represented as array of glyph identifiers |
+| font | const System::SharedPtr\<Font\>\& | [Font](../../../aspose.font/font/) |
+| glyphIds | const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\& | Text represented as array of glyph identifiers |
 | fontSize | double | [Font](../../../aspose.font/font/) size |
 
 ### ReturnValue
@@ -37,20 +37,20 @@ Image in PNG format as stream of bytes
 * Class [RenderingUtils](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## RenderingUtils::DrawText(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double, RenderingUtils::LineSpacingType, int32_t, int32_t) method
+## RenderingUtils::DrawText(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) method
 
 
 [Rendering](../../../aspose.font.rendering/) text in BitMap. Return result in PNG-format as stream of bytes.
 
 ```cpp
-static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(System::SharedPtr<Font> font, System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> glyphIds, double fontSize, RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth)
+static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(const System::SharedPtr<Font> &font, const System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> &glyphIds, double fontSize, RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<Font\> | [Font](../../../aspose.font/font/) |
-| glyphIds | System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\> | Text represented as array of glyph identifiers |
+| font | const System::SharedPtr\<Font\>\& | [Font](../../../aspose.font/font/) |
+| glyphIds | const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\& | Text represented as array of glyph identifiers |
 | fontSize | double | [Font](../../../aspose.font/font/) size |
 | lineSpacingType | RenderingUtils::LineSpacingType | Type of line spacing. Number of pixels or percent of font height |
 | lineSpacingValue | int32_t | Value of line spacing |
@@ -71,20 +71,20 @@ Image in PNG format as stream of bytes
 * Class [RenderingUtils](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## RenderingUtils::DrawText(System::SharedPtr\<Font\>, System::String, double) method
+## RenderingUtils::DrawText(const System::SharedPtr\<Font\>\&, const System::String\&, double) method
 
 
 [Rendering](../../../aspose.font.rendering/) text in BitMap. Return result in PNG-format as stream of bytes.
 
 ```cpp
-static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(System::SharedPtr<Font> font, System::String text, double fontSize)
+static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(const System::SharedPtr<Font> &font, const System::String &text, double fontSize)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<Font\> | [Font](../../../aspose.font/font/) |
-| text | System::String | Text |
+| font | const System::SharedPtr\<Font\>\& | [Font](../../../aspose.font/font/) |
+| text | const System::String\& | Text |
 | fontSize | double | [Font](../../../aspose.font/font/) size |
 
 ### ReturnValue
@@ -100,20 +100,20 @@ Image in PNG format as stream of bytes
 * Class [RenderingUtils](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## RenderingUtils::DrawText(System::SharedPtr\<Font\>, System::String, double, RenderingUtils::LineSpacingType, int32_t, int32_t) method
+## RenderingUtils::DrawText(const System::SharedPtr\<Font\>\&, const System::String\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) method
 
 
 [Rendering](../../../aspose.font.rendering/) text in BitMap. Return result in PNG-format as stream of bytes.
 
 ```cpp
-static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(System::SharedPtr<Font> font, System::String text, double fontSize, RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth)
+static System::SharedPtr<System::IO::Stream> Aspose::Font::Renderers::RenderingUtils::DrawText(const System::SharedPtr<Font> &font, const System::String &text, double fontSize, RenderingUtils::LineSpacingType lineSpacingType, int32_t lineSpacingValue, int32_t maxWidth)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<Font\> | [Font](../../../aspose.font/font/) |
-| text | System::String | Text |
+| font | const System::SharedPtr\<Font\>\& | [Font](../../../aspose.font/font/) |
+| text | const System::String\& | Text |
 | fontSize | double | [Font](../../../aspose.font/font/) size |
 | lineSpacingType | RenderingUtils::LineSpacingType | Type of line spacing. Number of pixels or percent of font height |
 | lineSpacingValue | int32_t | Value of line spacing |

@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cff/cfffontmetrics/measurestring/
 Measures string and returns string width.
 
 ```cpp
-double Aspose::Font::Cff::CffFontMetrics::MeasureString(System::String unicode, double fontSize) override
+double Aspose::Font::Cff::CffFontMetrics::MeasureString(const System::String &unicode, double fontSize) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| unicode | System::String | Unicode string. |
+| unicode | const System::String\& | Unicode string. |
 | fontSize | double | [Font](../../../aspose.font/font/) size. |
 
 ### ReturnValue

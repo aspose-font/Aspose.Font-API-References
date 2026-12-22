@@ -13,7 +13,7 @@ url: /cpp/aspose.font.exceptions/fontexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontException =  System::ExceptionWrapper<Details_FontException>
+using Aspose::Font::Exceptions::FontException = System::ExceptionWrapper<Details_FontException>
 ```
 
 ## See Also

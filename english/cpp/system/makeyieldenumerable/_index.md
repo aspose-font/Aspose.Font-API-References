@@ -4,7 +4,7 @@ linktitle: MakeYieldEnumerable
 second_title: Aspose.Font for C++
 description: 'System::MakeYieldEnumerable method. Creates an IEnumerable from a yield function in C++.'
 type: docs
-weight: 25400
+weight: 27400
 url: /cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method

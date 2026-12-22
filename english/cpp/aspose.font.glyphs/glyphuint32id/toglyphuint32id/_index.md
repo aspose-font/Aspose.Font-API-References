@@ -25,6 +25,5 @@ this
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphUInt32Id](../)
-* Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -4,7 +4,7 @@ linktitle: MakeAsync
 second_title: Aspose.Font for C++
 description: 'How to use MakeAsync method of  class in C++.'
 type: docs
-weight: 24400
+weight: 26200
 url: /cpp/system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction\&) method

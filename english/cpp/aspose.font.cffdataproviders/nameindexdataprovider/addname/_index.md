@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/nameindexdataprovider/addname/
 Adds a font name to the Name INDEX structure. Use this method with caution because each font name in the CFF Name INDEX structure must have a corresponding DICT structure in the Top DICT index according to the CFF specification.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::AddName(System::String name)=0
+virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::AddName(const System::String &name)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | [Font](../../../aspose.font/font/) name |
+| name | const System::String\& | [Font](../../../aspose.font/font/) name |
 
 ## See Also
 

@@ -13,7 +13,7 @@ url: /cpp/aspose.font.ttftables/ttfnametable/addname/
 Adds entry into the table. String data category to add is specified by *name*  parameter.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfNameTable::AddName(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId, int32_t platformSpecificId, int32_t languageId, System::String name)
+void Aspose::Font::TtfTables::TtfNameTable::AddName(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId, int32_t platformSpecificId, int32_t languageId, const System::String &name)
 ```
 
 
@@ -23,7 +23,7 @@ void Aspose::Font::TtfTables::TtfNameTable::AddName(TtfNameTable::NameId nameId,
 | platformId | TtfNameTable::PlatformId | Platform identifier |
 | platformSpecificId | int32_t | Platform-specific encoding identifier. Please, use value from one of such enumerations - [UnicodePlatformSpecificId](../unicodeplatformspecificid/), [MacPlatformSpecificId](../macplatformspecificid/), [MSPlatformSpecificId](../msplatformspecificid/). What enumeration to use is defined by context (*platformId*  parameter) |
 | languageId | int32_t | Language identifier. Please, use value from [MSLanguageId](../mslanguageid/) or [MacLanguageId](../maclanguageid/) enumerations depend from context, defined by *platformId*  parameter. |
-| name | System::String | Actual string data |
+| name | const System::String\& | Actual string data |
 
 ## See Also
 

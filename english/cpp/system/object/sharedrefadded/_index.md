@@ -28,6 +28,5 @@ Implementation.
 ## See Also
 
 * Class [Object](../)
-* Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -34,9 +34,14 @@ class MeteredCountService : public System::Object
 
 | Field | Description |
 | --- | --- |
+| [LastServerInternalErrorTime](./lastserverinternalerrortime/) |  |
+| [LastUploadFailTime](./lastuploadfailtime/) |  |
 | static [MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL](./max_server_internal_error_time_interval/) |  |
 | static [MAX_UPLOAD_FAIL_RESET_NUMBER](./max_upload_fail_reset_number/) |  |
 | static [MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL](./max_upload_fail_reset_time_interval/) |  |
+| [ServerInternalErrorLock](./serverinternalerrorlock/) |  |
+| [UploadFailLock](./uploadfaillock/) |  |
+| [UploadFailNumber](./uploadfailnumber/) |  |
 ## See Also
 
 * Class [Object](../../system/object/)

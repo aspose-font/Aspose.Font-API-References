@@ -4,7 +4,7 @@ linktitle: operator=
 second_title: Aspose.Font for C++
 description: 'System::String::operator= method. Assignment operator in C++.'
 type: docs
-weight: 3100
+weight: 3200
 url: /cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -28,7 +28,6 @@ Self reference.
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator=(String\&&) method
@@ -51,7 +50,6 @@ Self reference.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

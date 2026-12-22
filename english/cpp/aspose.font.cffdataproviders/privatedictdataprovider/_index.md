@@ -40,20 +40,20 @@ class PrivateDictDataProvider : public System::Object
 | [set_BlueFuzz](./set_bluefuzz/)(int32_t) | Gets/sets BlueFuzz. |
 | [set_BlueScale](./set_bluescale/)(double) | Gets/sets BlueScale. |
 | [set_BlueShift](./set_blueshift/)(int32_t) | Gets/sets BlueShift. |
-| [set_BlueValues](./set_bluevalues/)(System::ArrayPtr\<int32_t\>) | Gets/sets BlueValues. |
+| [set_BlueValues](./set_bluevalues/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets BlueValues. |
 | [set_DefaultWidthX](./set_defaultwidthx/)(int32_t) | Gets/sets defaultWidthX. |
 | [set_ExpansionFactor](./set_expansionfactor/)(double) | Gets/sets ExpansionFactor. |
-| [set_FamilyBlues](./set_familyblues/)(System::ArrayPtr\<int32_t\>) | Gets/sets FamilyBlues. |
-| [set_FamilyOtherBlues](./set_familyotherblues/)(System::ArrayPtr\<int32_t\>) | Gets/sets FamilyOtherBlues. |
+| [set_FamilyBlues](./set_familyblues/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets FamilyBlues. |
+| [set_FamilyOtherBlues](./set_familyotherblues/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets FamilyOtherBlues. |
 | [set_ForceBold](./set_forcebold/)(bool) | Gets/sets ForceBold. |
 | [set_InitialRandomSeed](./set_initialrandomseed/)(int32_t) | Gets/sets initialRandomSeed. |
 | [set_LanguageGroup](./set_languagegroup/)(int32_t) | Gets/sets LanguageGroup. |
 | [set_NominalWidthX](./set_nominalwidthx/)(int32_t) | Gets/sets nominalWidthX. |
-| [set_OtherBlues](./set_otherblues/)(System::ArrayPtr\<int32_t\>) | Gets/sets OtherBlues. |
+| [set_OtherBlues](./set_otherblues/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets OtherBlues. |
 | [set_StdHW](./set_stdhw/)(int32_t) | Gets/sets StdHW. |
 | [set_StdVW](./set_stdvw/)(int32_t) | Gets/sets StdVW. |
-| [set_StemSnapH](./set_stemsnaph/)(System::ArrayPtr\<int32_t\>) | Gets/sets StemSnapH. |
-| [set_StemSnapV](./set_stemsnapv/)(System::ArrayPtr\<int32_t\>) | Gets/sets StemSnapV. |
+| [set_StemSnapH](./set_stemsnaph/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets StemSnapH. |
+| [set_StemSnapV](./set_stemsnapv/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets StemSnapV. |
 ## See Also
 
 * Class [Object](../../system/object/)

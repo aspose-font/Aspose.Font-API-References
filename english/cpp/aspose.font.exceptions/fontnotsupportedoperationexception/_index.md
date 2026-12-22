@@ -13,7 +13,7 @@ url: /cpp/aspose.font.exceptions/fontnotsupportedoperationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontNotSupportedOperationException =  System::ExceptionWrapper<Details_FontNotSupportedOperationException>
+using Aspose::Font::Exceptions::FontNotSupportedOperationException = System::ExceptionWrapper<Details_FontNotSupportedOperationException>
 ```
 
 ## See Also

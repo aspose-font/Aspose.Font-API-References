@@ -32,19 +32,19 @@ class FontMetrics : public Aspose::Font::IFontMetrics
 | [get_UnitsPerEM](./get_unitsperem/)() override | Gets UnitsPerEM value. |
 | [GetAscender](./getascender/)(double) override | Returns ascender for specific [Font](../font/) size. |
 | [GetDescender](./getdescender/)(double) override | Returns descender for specific [Font](../font/) size. |
-| [GetGlyphBBox](./getglyphbbox/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Returns glyph BBox. Returns [FontBBox](../fontbbox/) if BBox was not defined for the glyph. May be overridden by specific font encoding inheritors. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Returns glyph width. May be overridden by specific font encoding inheritors. |
-| [GetKerningValue](./getkerningvalue/)(System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::GlyphId\>) override | Returns kerning value for the glyph pair. |
+| [GetGlyphBBox](./getglyphbbox/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Returns glyph BBox. Returns [FontBBox](../fontbbox/) if BBox was not defined for the glyph. May be overridden by specific font encoding inheritors. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Returns glyph width. May be overridden by specific font encoding inheritors. |
+| [GetKerningValue](./getkerningvalue/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Returns kerning value for the glyph pair. |
 | [GetTypoAscender](./gettypoascender/)(double) override | Returns descender for specific [Font](../font/) size. |
 | [GetTypoDescender](./gettypodescender/)(double) override | Returns descender for specific [Font](../font/) size. |
 | [GetTypoLineGap](./gettypolinegap/)(double) override | Returns line gap for specific [Font](../font/) size. |
-| virtual [MeasureString](./measurestring/)(System::String, double) | Measures string and returns string width. |
+| virtual [MeasureString](./measurestring/)(const System::String\&, double) | Measures string and returns string width. |
 | [set_Ascender](./set_ascender/)(double) override | Gets Ascender value. |
 | [set_Descender](./set_descender/)(double) override | Gets Descender value. |
 | [set_TypoAscender](./set_typoascender/)(double) override | Gets TypoAscender value. |
 | [set_TypoDescender](./set_typodescender/)(double) override | Gets TypoDescender value. |
 | [set_UnitsPerEM](./set_unitsperem/)(uint32_t) override | Gets UnitsPerEM value. |
-| virtual [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) | Sets glyph width. |
+| virtual [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) | Sets glyph width. |
 ## See Also
 
 * Class [IFontMetrics](../ifontmetrics/)

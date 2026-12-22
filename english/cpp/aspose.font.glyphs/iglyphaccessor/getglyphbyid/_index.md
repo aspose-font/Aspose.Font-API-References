@@ -13,13 +13,13 @@ url: /cpp/aspose.font.glyphs/iglyphaccessor/getglyphbyid/
 Returns glyph by glyph id. [Glyph](../../glyph/) id is a unique number for a glyph, which is font type dependent. [GlyphId](../../glyphid/) - derived object. For example: [Type1](../../../aspose.font.type1/)'s id is a glyph name, instance of ([GlyphStringId](../../glyphstringid/)) class. TTF's id is an int index, instance of ([GlyphUInt32Id](../../glyphuint32id/)) class.
 
 ```cpp
-virtual System::SharedPtr<Glyph> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById(System::SharedPtr<GlyphId> id)=0
+virtual System::SharedPtr<Glyph> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById(const System::SharedPtr<GlyphId> &id)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::SharedPtr\<GlyphId\> | glyph ID. |
+| id | const System::SharedPtr\<GlyphId\>\& | glyph ID. |
 
 ### ReturnValue
 

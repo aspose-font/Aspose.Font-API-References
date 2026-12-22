@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
 Sets string in the CFF String Index structure at the specified index.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(System::String value, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(const System::String &value, int32_t index)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | String value |
+| value | const System::String\& | String value |
 | index | int32_t | Index of string, index means ordinal number in CFF INDEX structure, not SID |
 
 ## See Also

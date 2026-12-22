@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setversion/
 Sets string value for the version field(operator) and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersion(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | String value for the version field(operator) |
+| value | const System::String\& | String value for the version field(operator) |
 
 ### ReturnValue
 

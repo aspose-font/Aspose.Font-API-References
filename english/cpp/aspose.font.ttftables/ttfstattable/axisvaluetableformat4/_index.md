@@ -20,7 +20,7 @@ class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 
 | Method | Description |
 | --- | --- |
-| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>) | Constructor. |
+| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\&) | Constructor. |
 | [get_AxisValues](./get_axisvalues/)() | Array of [AxisValue](../axisvalue/) records that provide the combination of axis values, one for each contributing axis. |
 ## See Also
 

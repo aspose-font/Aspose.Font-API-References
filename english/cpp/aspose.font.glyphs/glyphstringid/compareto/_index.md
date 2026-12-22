@@ -19,7 +19,6 @@ int32_t Aspose::Font::Glyphs::GlyphStringId::CompareTo(System::SharedPtr<GlyphId
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphId](../../glyphid/)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

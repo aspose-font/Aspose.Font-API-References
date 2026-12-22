@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_copyright/
 Gets/sets Copyright.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(const System::String &value)
 ```
 
 ## See Also

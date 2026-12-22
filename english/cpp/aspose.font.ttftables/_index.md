@@ -4,7 +4,7 @@ linktitle: Aspose::Font::TtfTables
 second_title: Aspose.Font for C++
 description: 'How to use Aspose::Font::TtfTables namespace in C++.'
 type: docs
-weight: 2100
+weight: 2300
 url: /cpp/aspose.font.ttftables/
 ---
 

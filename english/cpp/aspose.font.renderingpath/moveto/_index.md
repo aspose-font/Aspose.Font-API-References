@@ -27,7 +27,7 @@ class MoveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y](./get_y/)() const | Gets coordinate y. |
 | [MoveTo](./moveto/)(double, double) | Initializes new [MoveTo](./) object. |
 | [Shift](./shift/)(double, double) override | Performs shift by x and y coordinates. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Transforms coordinates with the transformation matrix. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Transforms coordinates with the transformation matrix. |
 ## See Also
 
 * Class [IPathSegment](../ipathsegment/)

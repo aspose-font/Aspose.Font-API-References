@@ -20,7 +20,7 @@ class CompositeGlyphComponent : public System::Object
 
 | Method | Description |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
 | [get_Glyph](./get_glyph/)() const | Gets the component glyph. |
 | [get_Matrix](./get_matrix/)() const | Gets the component transformation matrix. |
 ## See Also

@@ -4,7 +4,7 @@ linktitle: System::Resources
 second_title: Aspose.Font for C++
 description: 'How to use System::Resources namespace in C++.'
 type: docs
-weight: 5400
+weight: 5900
 url: /cpp/system.resources/
 ---
 

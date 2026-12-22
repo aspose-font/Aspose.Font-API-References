@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
 Gets/sets PostScript.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(const System::String &value)
 ```
 
 ## See Also

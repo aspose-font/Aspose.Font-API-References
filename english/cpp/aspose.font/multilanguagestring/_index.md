@@ -20,8 +20,8 @@ class MultiLanguageString : public System::Object
 
 | Method | Description |
 | --- | --- |
-| [AddLanguageString](./addlanguagestring/)(System::String, int32_t) | Adds string of specific language. |
-| [ContainsString](./containsstring/)(System::String) | Returns true if the string is present inside all the language strings. |
+| [AddLanguageString](./addlanguagestring/)(const System::String\&, int32_t) | Adds string of specific language. |
+| [ContainsString](./containsstring/)(const System::String\&) | Returns true if the string is present inside all the language strings. |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Returns true if objects are considered equal. |
 | [get_IsEmpty](./get_isempty/)() | True, if [MultiLanguageString](./) don't have strings of languages. |
 | [GetAllLanguageIds](./getalllanguageids/)() | Gets language identifiers for all strings or empty array if no strings are presents. |
