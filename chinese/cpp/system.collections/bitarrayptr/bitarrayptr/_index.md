@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/bitarrayptr/bitarrayptr/
 System::Collections::BitArrayPtr::BitArrayPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BitArrayPtr](../)
 * Namespace [System::Collections](../../)
@@ -35,7 +35,7 @@ System::Collections::BitArrayPtr::BitArrayPtr(const SharedPtr<BitArray> &obj)
 | --- | --- | --- |
 | obj | const SharedPtr\<BitArray\>\& | 要转换的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [BitArray](../../bitarray/)

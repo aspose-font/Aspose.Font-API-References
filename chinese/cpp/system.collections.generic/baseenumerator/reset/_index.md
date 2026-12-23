@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/baseenumerator/reset/
 void System::Collections::Generic::BaseEnumerator<Container, Element>::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

@@ -19,10 +19,10 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 迭代器 | const typename Dict::map_t::const_iterator\& | 用于保存的迭代器。 |
+| 迭代器 | const typename Dict::map_t::const_iterator\& | 用于持有的迭代器。 |
 | end | const typename Dict::map_t::const_iterator\& | 指向容器末尾的迭代器。 |
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)
@@ -41,9 +41,8 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(Dicti
 | --- | --- | --- |
 | 其他 | DictionaryIterator\&& | 用于移动数据的迭代器。 |
 
-## 另见
+## 另请参阅
 
-* Class [DictionaryIterator](../)
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,10 +58,10 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(typen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 迭代器 | typename Dict::map_t::const_iterator\&& | 用于保存的迭代器。 |
+| 迭代器 | typename Dict::map_t::const_iterator\&& | 用于持有的迭代器。 |
 | end | typename Dict::map_t::const_iterator\&& | 指向容器末尾的迭代器。 |
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)

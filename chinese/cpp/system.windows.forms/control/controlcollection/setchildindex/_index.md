@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::SetChildIndex 方法"
 linktitle: "SetChildIndex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::SetChildIndex 方法。在 C++ 中将控件移动到新位置。"
+description: "System::Windows::Forms::Control::ControlCollection::SetChildIndex 方法。 在 C++ 中将控件移动到新位置。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.windows.forms/control/controlcollection/setchildindex/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/setchildindex/
 virtual void System::Windows::Forms::Control::ControlCollection::SetChildIndex(const System::SharedPtr<Control> &child, int newIndex)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

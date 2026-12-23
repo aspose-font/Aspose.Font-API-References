@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_nameid/
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_NameId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameRecord](../)
 * Class [TtfNameTable](../../)

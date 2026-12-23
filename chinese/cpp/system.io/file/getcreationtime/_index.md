@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/file/getcreationtime/
 ## File::GetCreationTime method
 
 
-以本地时间返回指定实体的创建时间。
+返回指定实体的创建时间（本地时间）。
 
 ```cpp
 static DateTime System::IO::File::GetCreationTime(const String &path)
@@ -19,13 +19,13 @@ static DateTime System::IO::File::GetCreationTime(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要检索创建时间的实体 |
+| path | const String\& | 要检索其创建时间的实体 |
 
 ### ReturnValue
 
 一个表示指定实体的创建时间（本地时间）的 [DateTime](../../../system/datetime/) 对象
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)

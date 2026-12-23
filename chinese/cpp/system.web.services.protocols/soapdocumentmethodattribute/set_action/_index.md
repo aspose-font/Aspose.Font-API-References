@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action 方法"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action method"
 linktitle: "set_Action"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action 方法。设置 ''SOAPAction'' 属性的值（C++）。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action method. 在 C++ 中设置 ''SOAPAction'' 属性的值。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_action/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action(S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapDocumentMethodAttribute](../)

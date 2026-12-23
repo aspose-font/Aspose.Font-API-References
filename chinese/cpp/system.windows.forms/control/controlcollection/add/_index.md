@@ -1,8 +1,8 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::Add 方法。在 C++ 中将控件添加到集合。"
+description: "System::Windows::Forms::Control::ControlCollection::Add 方法。 在 C++ 中将控件添加到集合中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.windows.forms/control/controlcollection/add/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/add/
 virtual void System::Windows::Forms::Control::ControlCollection::Add(const System::SharedPtr<Control> &value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

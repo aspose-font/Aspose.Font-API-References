@@ -25,7 +25,7 @@ int System::Text::UnicodeEncoding::GetMaxByteCount(int char_count) override
 
 足以编码任意给定字符长度字符串的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)

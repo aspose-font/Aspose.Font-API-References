@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFiles method"
+title: "System::IO::DirectoryInfo::GetFiles 方法"
 linktitle: "GetFiles"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::DirectoryInfo::GetFiles method. 返回一个数组，包含指向 FileInfo 对象的共享指针，这些对象表示当前对象表示的目录中所有文件（C++）。"
+description: "System::IO::DirectoryInfo::GetFiles 方法。返回一个数组，包含指向 FileInfo 对象的共享指针，这些对象表示当前对象所表示的目录中所有目录。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/directoryinfo/getfiles/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/directoryinfo/getfiles/
 ## DirectoryInfo::GetFiles() method
 
 
-返回一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示当前对象表示的目录中所有目录。
+返回一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示当前对象所表示的目录中所有目录。
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
@@ -35,13 +35,13 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| searchPattern | const String\& | 用于搜索的文件名称模式 |
+| searchPattern | const String\& | 要搜索的文件的名称模式 |
 
 ### ReturnValue
 
-一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到文件
+一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的找到的文件。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
@@ -61,14 +61,14 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| searchPattern | const String\& | 用于搜索的文件名称模式 |
-| searchOption | SearchOption | 指定搜索是仅在当前对象表示的目录中进行，还是在以该目录为根的整个目录树中进行 |
+| searchPattern | const String\& | 要搜索的文件的名称模式 |
+| searchOption | SearchOption | 指定搜索是仅在当前对象所表示的目录中进行，还是在以该目录为根的整个目录树中进行。 |
 
 ### ReturnValue
 
-一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到文件
+一个数组，包含指向 [FileInfo](../../fileinfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的找到的文件。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)

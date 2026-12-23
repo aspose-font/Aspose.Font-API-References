@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/valuetype/
 typedef T System::Collections::Generic::List< T >::ValueType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

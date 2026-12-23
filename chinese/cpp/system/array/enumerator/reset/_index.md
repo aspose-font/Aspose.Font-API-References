@@ -2,7 +2,7 @@
 title: "System::Array::Enumerator::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::Enumerator::Reset 方法。重置 C++ 中当前元素''的索引。"
+description: "System::Array::Enumerator::Reset 方法。重置 C++ 中当前元素的索引。"
 type: docs
 weight: 500
 url: /zh/cpp/system/array/enumerator/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/enumerator/reset/
 virtual void System::Array<T>::Enumerator::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [Array](../../)

@@ -2,7 +2,7 @@
 title: "System::ComponentModel::TypeConverter::ConvertFromInvariantString 方法"
 linktitle: "ConvertFromInvariantString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::TypeConverter::ConvertFromInvariantString 方法。将不变字符串转换为 C++ 中的对象。"
+description: "System::ComponentModel::TypeConverter::ConvertFromInvariantString 方法。将不变字符串转换为对象（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.componentmodel/typeconverter/convertfrominvariantstring/
@@ -26,7 +26,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -53,7 +53,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

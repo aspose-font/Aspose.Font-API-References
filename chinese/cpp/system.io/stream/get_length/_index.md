@@ -21,7 +21,7 @@ virtual int64_t System::IO::Stream::get_Length() const =0
 
 流的字节长度。
 
-## 另见
+## 另请参阅
 
 * Class [Stream](../)
 * Namespace [System::IO](../../)

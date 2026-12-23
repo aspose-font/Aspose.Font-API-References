@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_string/
 System::String Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_String() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../../system/string/)
 * Class [NameRecord](../)

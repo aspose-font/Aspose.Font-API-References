@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextVariable::get_VariableType 方法"
 linktitle: "get_VariableType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType 方法。返回表示变量在 C++ 中的 XML 路径语言（XPath）类型的 XPathResultType。"
+description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType 方法。返回在 C++ 中表示变量的 XML 路径语言 (XPath) 类型的 XPathResultType。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/
@@ -19,9 +19,9 @@ virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextVariab
 
 ### ReturnValue
 
-表示变量的 [XPath](../../../system.xml.xpath/) 类型的 XPathResultType。
+XPathResultType 表示变量的 [XPath](../../../system.xml.xpath/) 类型。
 
-## 另见
+## 另请参阅
 
 * Enum [XPathResultType](../../../system.xml.xpath/xpathresulttype/)
 * Class [IXsltContextVariable](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::AsReadOnly 方法"
 linktitle: "AsReadOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::AsReadOnly 方法. 获取此集合的只读引用（在 C++ 中）。"
+description: "System::Collections::Generic::List::AsReadOnly 方法。获取此集合的只读引用（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.generic/list/asreadonly/
@@ -19,9 +19,9 @@ SharedPtr<System::Collections::ObjectModel::ReadOnlyCollection<T>> System::Colle
 
 ### ReturnValue
 
-新创建的当前列表的只读包装器。
+在当前列表上新创建的只读包装器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ReadOnlyCollection](../../../system.collections.objectmodel/readonlycollection/)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::DictionaryPtr::DictionaryPtr 构造函数"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DictionaryPtr::DictionaryPtr 构造函数。在 C++ 中初始化为空指针。"
+description: "System::Collections::Generic::DictionaryPtr::DictionaryPtr 构造函数。初始化 C++ 中的空指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/dictionaryptr/dictionaryptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionaryptr/dictionaryptr/
 System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -35,7 +35,7 @@ System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr(const SharedPtr
 | --- | --- | --- |
 | obj | const SharedPtr\<Dictionary\<T, V\>\>\& | 用于转换的指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../dictionary/)

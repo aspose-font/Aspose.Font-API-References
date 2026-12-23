@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/stack/valuetype/
 typedef T System::Collections::Generic::Stack< T >::ValueType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stack](../)
 * Namespace [System::Collections::Generic](../../)

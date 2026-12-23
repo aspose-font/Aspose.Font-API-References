@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials method"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials 方法。获取一个值，指示 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials method. 获取一个指示在 C++ 中 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性的值。"
 type: docs
 weight: 900
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_usedefaultcredentials/
@@ -21,7 +21,7 @@ bool System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredenti
 
 指示 'Credential' 属性是否等于 'DefaultCredentials' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [WebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

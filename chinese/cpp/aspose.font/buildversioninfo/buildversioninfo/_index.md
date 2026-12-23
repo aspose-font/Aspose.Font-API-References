@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/buildversioninfo/buildversioninfo/
 Aspose::Font::BuildVersionInfo::BuildVersionInfo()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BuildVersionInfo](../)
 * Namespace [Aspose::Font](../../)

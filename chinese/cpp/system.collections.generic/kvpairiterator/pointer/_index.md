@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/kvpairiterator/pointer/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::pointer =  value_type *
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::pointer = value_type *
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)

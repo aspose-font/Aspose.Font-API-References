@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ListPtr::ListPtr 构造函数"
 linktitle: "ListPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ListPtr::ListPtr 构造函数。 在 C++ 中将指针初始化为指定的列表。"
+description: "System::Collections::Generic::ListPtr::ListPtr 构造函数。初始化指向 C++ 中指定列表的指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/listptr/listptr/
@@ -21,7 +21,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 | --- | --- | --- |
 | obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) 用于指向。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../list/)
@@ -37,7 +37,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 System::Collections::Generic::ListPtr<T>::ListPtr(std::nullptr_t=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ListPtr](../)
 * Namespace [System::Collections::Generic](../../)

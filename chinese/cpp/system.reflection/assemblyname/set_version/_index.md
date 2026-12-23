@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyName::set_Version 方法"
 linktitle: "set_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::AssemblyName::set_Version 方法。设置程序集版本（在 C++ 中）。"
+description: "System::Reflection::AssemblyName::set_Version 方法。用于在 C++ 中设置程序集版本。"
 type: docs
 weight: 500
 url: /zh/cpp/system.reflection/assemblyname/set_version/
@@ -21,7 +21,7 @@ void System::Reflection::AssemblyName::set_Version(const Version &version)
 | --- | --- | --- |
 | version | const Version\& | [Assembly](../../assembly/) 版本。 |
 
-## 另见
+## 另请参阅
 
 * Class [Version](../../../system/version/)
 * Class [AssemblyName](../)

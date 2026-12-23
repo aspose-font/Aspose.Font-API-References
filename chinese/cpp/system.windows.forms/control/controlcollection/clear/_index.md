@@ -10,13 +10,13 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/clear/
 ## ControlCollection::Clear method
 
 
-删除集合中的所有控件。
+从集合中删除所有控件。
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ControlCollection](../)
 * Class [Control](../../)

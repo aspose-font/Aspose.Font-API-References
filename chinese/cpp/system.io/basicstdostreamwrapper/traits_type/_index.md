@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/traits_type/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::traits_type =  typename BaseType::traits_type
+using System::IO::BasicSTDOStreamWrapper< T, typename >::traits_type = typename BaseType::traits_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

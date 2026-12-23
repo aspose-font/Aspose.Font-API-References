@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::BitArray::Remove 方法。返回指定值的第一次出现。未在 C++ 中实现。"
 type: docs
@@ -19,13 +19,13 @@ bool System::Collections::BitArray::Remove(const bool &item) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const bool\& | 要删除的值。 |
+| item | const bool\& | 要移除的值。 |
 
 ### ReturnValue
 
-如果找到并删除值则为 true，否则为 false。
+如果找到并移除值则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

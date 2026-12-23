@@ -21,7 +21,7 @@ IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::Get
 
 指向新创建的枚举器的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumeratorPtr](../ienumeratorptr/)
 * Class [SortedDictionary](../)

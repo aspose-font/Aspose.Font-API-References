@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags 方法"
 linktitle: "get_Flags"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags 方法。获取 C++ 中轴值表的 flags 字段。"
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags 方法。获取 C++ 中轴值表的标志字段。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AxisValueTableBase](../)
 * Class [TtfStatTable](../../)

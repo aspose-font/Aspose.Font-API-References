@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplValueType::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplValueType::get_Count 方法。ICollection.get_Count() 方法实现 获取 C++ 中集合的元素数量。"
+description: "System::Collections::IListImplValueType::get_Count 方法。 ICollection.get_Count() 方法的实现，在 C++ 中获取集合中元素的数量。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections/ilistimplvaluetype/get_count/
@@ -21,7 +21,7 @@ virtual int System::Collections::IListImplValueType<T>::get_Count() const overri
 
 元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [IListImplValueType](../)
 * Namespace [System::Collections](../../)

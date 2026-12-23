@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplRefType::idx_get 方法。获取 C++ 中指定索引处的元素。"
+description: "System::Collections::IListImplRefType::idx_get 方法。获取在 C++ 中指定索引处的元素。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections/ilistimplreftype/idx_get/
@@ -22,7 +22,7 @@ virtual SharedPtr<System::Object> System::Collections::IListImplRefType<T>::idx_
 | 索引 | int | 元素的索引 |
 | 虚拟 | int | 用于帮助消除歧义的虚假参数 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

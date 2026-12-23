@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/longvermetric/
 Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::LongVerMetric()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LongVerMetric](../)
 * Class [TtfVmtxTable](../../)

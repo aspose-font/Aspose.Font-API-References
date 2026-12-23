@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::Discover method"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover method"
 linktitle: "Discover"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::Discover method. 在 C++ 中将当前实例绑定到 XML Web 服务。"
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover method. 在 C++ 中将当前实例绑定到 XML Web 服务。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/discover/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/discover/
 void System::Web::Services::Protocols::SoapHttpClientProtocol::Discover()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SoapHttpClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

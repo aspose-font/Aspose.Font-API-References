@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials 方法"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials 方法。 在 C++ 中获取身份验证信息。"
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials 方法。获取 C++ 中的身份验证信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_credentials/
@@ -21,7 +21,7 @@ System::SharedPtr<Net::ICredentials> System::Web::Services::Protocols::WebClient
 
 身份验证信息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../../system.net/icredentials/)

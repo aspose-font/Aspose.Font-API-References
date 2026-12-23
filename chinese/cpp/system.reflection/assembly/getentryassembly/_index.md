@@ -1,5 +1,5 @@
 ---
-title: "System::Reflection::Assembly::GetEntryAssembly 方法"
+title: "System::Reflection::Assembly::GetEntryAssembly method"
 linktitle: "GetEntryAssembly"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Reflection::Assembly::GetEntryAssembly 方法。获取 C++ 中的入口程序集。"
@@ -19,12 +19,11 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetEntryAssembl
 
 ### ReturnValue
 
-指向入口程序集的指针。
+指向入口 aseembly 的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

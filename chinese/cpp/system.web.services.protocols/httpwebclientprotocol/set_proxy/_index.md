@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy 方法"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy 方法。设置代理信息，使用 C++。"
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy 方法。设置 C++ 中的代理信息。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/set_proxy/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy(System::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Net::IWebProxy\> | 必须设置的值。 |
+| value | System::SharedPtr\<Net::IWebProxy\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../../system.net/iwebproxy/)

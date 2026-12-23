@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId 方法"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId 方法。获取平台特定编码 ID（C++）。"
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId 方法。获取 C++ 中平台特定的编码 ID。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformspecificid/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_p
 ## TtfCMapSubtableDescription::get_PlatformSpecificId method
 
 
-获取平台特定编码 ID。
+获取平台特定的编码 ID。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfCMapSubtableDescription](../)
 * Class [TtfCMapTable](../../)

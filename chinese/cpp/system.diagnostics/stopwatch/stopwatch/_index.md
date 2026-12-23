@@ -20,7 +20,7 @@ System::Diagnostics::Stopwatch::Stopwatch()
 
 
 构造 [Stopwatch](../) 对象。
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

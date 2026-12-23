@@ -10,15 +10,14 @@ url: /zh/cpp/system.diagnostics/stacktrace/operator=/
 ## StackTrace::operator= method
 
 
-不允许赋值。
+未分配。
 
 ```cpp
 const StackTrace & System::Diagnostics::StackTrace::operator=(const StackTrace &) const =delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

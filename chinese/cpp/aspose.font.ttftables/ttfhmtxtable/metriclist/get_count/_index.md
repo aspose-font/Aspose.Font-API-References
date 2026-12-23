@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/get_count/
 int32_t Aspose::Font::TtfTables::TtfHmtxTable::MetricList::get_Count()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MetricList](../)
 * Class [TtfHmtxTable](../../)

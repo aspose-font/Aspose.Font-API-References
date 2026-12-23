@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::get_WorkingSet64 方法"
 linktitle: "get_WorkingSet64"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Process::get_WorkingSet64 方法。获取 C++ 中进程内存工作集大小。"
+description: "System::Diagnostics::Process::get_WorkingSet64 方法。获取进程内存工作集大小（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.diagnostics/process/get_workingset64/
@@ -21,7 +21,7 @@ int64_t System::Diagnostics::Process::get_WorkingSet64() const
 
 [Process](../) memory working set size.
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)

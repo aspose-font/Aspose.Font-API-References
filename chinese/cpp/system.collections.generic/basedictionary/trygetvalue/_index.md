@@ -19,14 +19,14 @@ bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const key_t\& | 要查找的键。 |
-| 值 | mapped_t\& | 用于存放找到的值的引用。 |
+| key | const key_t\& | 要查找的键。 |
+| value | mapped_t\& | 用于存储找到的值的引用。 |
 
 ### ReturnValue
 
-如果找到值则为 true 并已检索，否则为 false。
+如果找到并检索到值则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

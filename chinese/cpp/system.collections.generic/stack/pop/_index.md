@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Stack::Pop 方法"
 linktitle: "Pop"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Stack::Pop 方法。获取 C++ 中栈顶的元素。"
+description: "System::Collections::Generic::Stack::Pop 方法。获取栈顶元素（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/stack/pop/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/stack/pop/
 ## Stack::Pop method
 
 
-获取栈顶元素。
+从堆栈顶部获取元素。
 
 ```cpp
 T System::Collections::Generic::Stack<T>::Pop()
@@ -21,7 +21,7 @@ T System::Collections::Generic::Stack<T>::Pop()
 
 已弹出的元素。
 
-## 另见
+## 另请参阅
 
 * Class [Stack](../)
 * Namespace [System::Collections::Generic](../../)

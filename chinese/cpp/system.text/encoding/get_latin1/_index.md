@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_Latin1 方法"
 linktitle: "get_Latin1"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_Latin1 方法。获取 Latin1 编码。仅供内部使用，适用于 C++。"
+description: "System::Text::Encoding::get_Latin1 方法。获取 Latin1 编码。仅供 C++ 内部使用。"
 type: docs
 weight: 3500
 url: /zh/cpp/system.text/encoding/get_latin1/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoding/get_latin1/
 static EncodingPtr System::Text::Encoding::get_Latin1()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [Encoding](../)

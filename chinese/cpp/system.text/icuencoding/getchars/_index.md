@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetChars 方法"
+title: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer 方法"
 linktitle: "GetChars"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetChars 方法。获取在 C++ 中从解码字节缓冲区得到的字符。"
+description: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer 方法。获取在 C++ 中对字节缓冲区解码后产生的字符。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text/icuencoding/getchars/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/icuencoding/getchars/
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>) method
 
 
-获取对字节缓冲区进行解码后产生的字符。
+获取对字节缓冲区解码后产生的字符。
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes)
@@ -25,7 +25,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 [Buffer](../../../system/buffer/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -34,7 +34,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-获取对字节缓冲区进行解码后产生的字符。
+获取对字节缓冲区解码后产生的字符。
 
 ```cpp
 virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index, int byte_count, ArrayPtr<char_t> chars, int char_index)
@@ -46,14 +46,14 @@ virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_i
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) 用于读取字节。 |
 | byte_index | int | 输入缓冲区偏移量。 |
 | byte_count | int | 输入缓冲区大小。 |
-| chars | ArrayPtr\<char_t\> | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| chars | ArrayPtr\<char_t\> | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | char_index | int | 输出缓冲区偏移量。 |
 
 ### ReturnValue
 
-写入的字符数。
+已写入字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -62,7 +62,7 @@ virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_i
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>, int, int) method
 
 
-获取对字节缓冲区进行解码后产生的字符。
+获取对字节缓冲区解码后产生的字符。
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -79,7 +79,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 
 [Buffer](../../../system/buffer/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -88,7 +88,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## ICUEncoding::GetChars(const uint8_t *, int, char_t *, int) method
 
 
-获取对字节缓冲区进行解码后产生的字符。
+获取对字节缓冲区解码后产生的字符。
 
 ```cpp
 int System::Text::ICUEncoding::GetChars(const uint8_t *bytes, int byte_count, char_t *chars, int char_count) override
@@ -99,14 +99,14 @@ int System::Text::ICUEncoding::GetChars(const uint8_t *bytes, int byte_count, ch
 | --- | --- | --- |
 | bytes | const uint8_t * | [Buffer](../../../system/buffer/) 用于读取字节。 |
 | byte_count | int | 输入缓冲区大小。 |
-| chars | char_t * | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| chars | char_t * | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | char_count | int | 输出缓冲区大小。 |
 
 ### ReturnValue
 
-写入的字符数。
+已写入字符数。
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)

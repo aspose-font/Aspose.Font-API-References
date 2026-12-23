@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedSet::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedSet::BaseType typedef。C++ 中的别名类型。"
+description: "System::Collections::Generic::SortedSet::BaseType typedef. C++ 中的基类类型。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/sortedset/basetype/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/sortedset/basetype/
 Vase 类型。
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::BaseType =  BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::SortedSet< T >::BaseType = BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedSet](../)
 * Namespace [System::Collections::Generic](../../)

@@ -19,9 +19,9 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Password(const Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 密码字符串。 |
+| value | const String\& | 密码字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SqlConnectionStringBuilder](../)

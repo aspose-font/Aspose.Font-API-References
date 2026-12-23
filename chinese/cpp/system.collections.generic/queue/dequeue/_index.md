@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::Queue::Dequeue 方法"
-linktitle: "出队"
+linktitle: "Dequeue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Queue::Dequeue 方法。 在 C++ 中从队列的开头获取项。"
+description: "System::Collections::Generic::Queue::Dequeue 方法。 在 C++ 中从队列的开头获取项目。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/queue/dequeue/
@@ -19,9 +19,9 @@ T System::Collections::Generic::Queue<T>::Dequeue()
 
 ### ReturnValue
 
-弹出的项。
+已弹出项。
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

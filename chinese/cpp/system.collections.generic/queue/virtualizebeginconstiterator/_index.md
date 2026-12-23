@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::virtualizeBeginConstIterator 方法"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Queue::virtualizeBeginConstIterator 方法。获取当前容器在 C++ 中的常量开始迭代器实现。"
+description: "System::Collections::Generic::Queue::virtualizeBeginConstIterator 方法。获取当前容器在 C++ 中的 begin const 迭代器的实现。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections.generic/queue/virtualizebeginconstiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Queu
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

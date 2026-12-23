@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/memorystream/get_capacity/
 int System::IO::MemoryStream::get_Capacity()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

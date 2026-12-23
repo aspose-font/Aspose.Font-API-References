@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_Length 方法"
+title: "System::IO::STDIOStreamWrapperBase::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::STDIOStreamWrapperBase::get_Length 方法。返回流在 C++ 中的长度。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/stdiostreamwrapperbase/get_length/
 virtual int64_t System::IO::STDIOStreamWrapperBase<T, typename>::get_Length() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)

@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemiostreambuf/int_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type =  typename traits_type::int_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type = typename traits_type::int_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)

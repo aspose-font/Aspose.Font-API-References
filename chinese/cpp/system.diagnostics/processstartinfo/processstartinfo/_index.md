@@ -10,13 +10,13 @@ url: /zh/cpp/system.diagnostics/processstartinfo/processstartinfo/
 ## ProcessStartInfo::ProcessStartInfo() constructor
 
 
-创建空的启动信息对象。
+创建空的 start info 对象。
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)
@@ -24,7 +24,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
 ## ProcessStartInfo::ProcessStartInfo(const String\&) constructor
 
 
-创建启动信息对象。
+创建 start info 对象。
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
@@ -35,7 +35,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
 | --- | --- | --- |
 | fileName | const String\& | 文件名或路径。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)
@@ -44,7 +44,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
 ## ProcessStartInfo::ProcessStartInfo(const String\&, const String\&) constructor
 
 
-创建启动信息对象。
+创建 start info 对象。
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, const String &arguments)
@@ -56,7 +56,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, 
 | fileName | const String\& | 文件名或路径。 |
 | arguments | const String\& | [Process](../../process/) 参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

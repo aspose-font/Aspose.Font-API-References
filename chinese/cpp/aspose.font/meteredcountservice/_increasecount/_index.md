@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredcountservice/_increasecount/
 void Aspose::Font::MeteredCountService::_IncreaseCount(System::Decimal count, bool isSend)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [MeteredCountService](../)

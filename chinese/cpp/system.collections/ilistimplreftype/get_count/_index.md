@@ -21,7 +21,7 @@ virtual int System::Collections::IListImplRefType<T>::get_Count() const override
 
 元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [IListImplRefType](../)
 * Namespace [System::Collections](../../)

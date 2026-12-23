@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<TKey> * System::Collections::Generic::_
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [TKey](../tkey/)
 * Class [_KeyCollection](../)

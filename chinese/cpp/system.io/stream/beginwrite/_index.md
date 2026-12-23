@@ -20,16 +20,16 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | System::ArrayPtr\<uint8_t\> | 包含待写入数据的缓冲区 |
-| offset | int | 在 **buffer** 中的 0 基偏移，指示写入数据的起始位置 |
+| offset | int | 在 **buffer** 中的基于 0 的偏移量，指示写入数据的起始位置 |
 | count | int | 要写入的字节数 |
-| 回调 | System::AsyncCallback | 操作完成时要调用的回调函数 |
+| callback | System::AsyncCallback | 操作完成时将被调用的回调函数 |
 | state | System::SharedPtr\<System::Object\> | 用户提供的数据，用于唯一标识每个异步写入操作 |
 
 ### ReturnValue
 
-一个 [IAsyncResult](../../../system/iasyncresult/) 对象，表示已启动的异步写入操作
+表示已启动的异步写入操作的 [IAsyncResult](../../../system/iasyncresult/) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)

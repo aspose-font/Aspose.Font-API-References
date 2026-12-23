@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::ClearContent 方法"
 linktitle: "ClearContent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::ClearContent 方法。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::ClearContent 方法. 在 C++ 中未实现。"
 type: docs
 weight: 500
 url: /zh/cpp/system.web/httpresponse/clearcontent/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/clearcontent/
 void System::Web::HttpResponse::ClearContent()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponse](../)
 * Namespace [System::Web](../../)

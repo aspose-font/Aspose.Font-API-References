@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::File::UploadFile 字段"
 linktitle: "UploadFile"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequestMethods::File::UploadFile 字段。C++ 中 FILE 的 ''PUT'' 方法的字符串表示形式。"
+description: "System::Net::WebRequestMethods::File::UploadFile 字段。FILE 在 C++ 中 ''PUT'' 方法的字符串表示。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/webrequestmethods/file/uploadfile/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/webrequestmethods/file/uploadfile/
 ## UploadFile field
 
 
-FILE 的 'PUT' 方法的字符串表示形式。
+FILE 的 'PUT' 方法的字符串表示。
 
 ```cpp
 static const String System::Net::WebRequestMethods::File::UploadFile
 ```
 
-## 另见
+## 另请参阅
 
 * Class [File](../)
 * Class [WebRequestMethods](../../)

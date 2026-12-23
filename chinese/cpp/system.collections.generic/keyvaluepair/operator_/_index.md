@@ -19,15 +19,14 @@ bool System::Collections::Generic::KeyValuePair<TKey, TValue>::operator<(const K
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| kvp | const KeyValuePair\\& | 虚拟参数。 |
+| kvp | const KeyValuePair\& | 虚拟参数。 |
 
 ### ReturnValue
 
 始终返回 false。
 
-## 另见
+## 另请参阅
 
-* Class [KeyValuePair](../)
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

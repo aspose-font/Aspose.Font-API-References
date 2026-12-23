@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/queue/queue/
 System::Collections::Generic::Queue<T>::Queue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)
@@ -35,7 +35,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 | --- | --- | --- |
 | 项 | const SharedPtr\<IEnumerable\<T\>\>\& | 用于复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../../ienumerable/)
@@ -54,9 +54,9 @@ System::Collections::Generic::Queue<T>::Queue(int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| capacity | int | 要保留的元素数量。 |
+| 容量 | int | 要预留的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

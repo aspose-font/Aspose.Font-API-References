@@ -21,7 +21,7 @@ bool System::Web::Services::Protocols::SoapMessage::get_IsSoap12()
 
 一个值，指示是否使用 SOAP 版本 1.2。
 
-## 另见
+## 另请参阅
 
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

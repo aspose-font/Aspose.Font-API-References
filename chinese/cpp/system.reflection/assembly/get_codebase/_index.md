@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_CodeBase 方法"
+title: "System::Reflection::Assembly::get_CodeBase method"
 linktitle: "get_CodeBase"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::get_CodeBase 方法。获取当前程序集的目录。C++ 中的支持有限。"
+description: "System::Reflection::Assembly::get_CodeBase method. 获取当前程序集的目录。C++ 中的支持有限。"
 type: docs
 weight: 200
 url: /zh/cpp/system.reflection/assembly/get_codebase/
@@ -21,7 +21,7 @@ virtual String System::Reflection::Assembly::get_CodeBase() const
 
 包含程序集的目录路径。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Assembly](../)

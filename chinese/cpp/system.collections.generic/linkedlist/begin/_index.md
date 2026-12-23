@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::begin 方法"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::begin 方法。获取指向 const 限定集合中第一个元素的迭代器（在 C++ 中）。"
+description: "System::Collections::Generic::LinkedList::begin 方法。在 C++ 中获取指向 const 限定集合中第一个元素的迭代器。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/linkedlist/begin/
@@ -21,7 +21,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexce
 
 指向 const 限定的链表实例中第一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [LinkedList](../)
@@ -41,7 +41,7 @@ iterator System::Collections::Generic::LinkedList<T>::begin() noexcept
 
 指向链表中第一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [LinkedList](../)

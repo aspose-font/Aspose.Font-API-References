@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::HttpResponse 构造函数"
 linktitle: "HttpResponse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::HttpResponse 构造函数。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::HttpResponse 构造函数. 在 C++ 中未实现。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web/httpresponse/httpresponse/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/httpresponse/
 System::Web::HttpResponse::HttpResponse(const System::SharedPtr<System::IO::TextWriter> &writer)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)

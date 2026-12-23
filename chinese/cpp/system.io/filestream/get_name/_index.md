@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filestream/get_name/
 String System::IO::FileStream::get_Name() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileStream](../)

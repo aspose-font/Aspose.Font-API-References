@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::BitVector32::Section::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::BitVector32::Section::Equals 方法。确定指定的对象是否与当前对象相同（C++）。"
+description: "System::Collections::Specialized::BitVector32::Section::Equals 方法。确定指定的对象是否与 C++ 中的当前对象相同。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.specialized/bitvector32/section/equals/
@@ -19,13 +19,13 @@ bool System::Collections::Specialized::BitVector32::Section::Equals(const BitVec
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const BitVector32::Section\& | 要比较的对象 |
+| obj | const BitVector32::Section\& | 待比较的对象 |
 
 ### ReturnValue
 
 如果对象相等则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Section](../)
 * Class [Section](../)

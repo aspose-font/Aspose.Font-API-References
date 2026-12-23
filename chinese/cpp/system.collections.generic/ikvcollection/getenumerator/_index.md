@@ -24,7 +24,7 @@ virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IKVCollection<T>
 
 
 获取容器的枚举器。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

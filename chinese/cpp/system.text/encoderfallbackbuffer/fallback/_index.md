@@ -1,8 +1,8 @@
 ---
 title: "System::Text::EncoderFallbackBuffer::Fallback 方法"
-linktitle: "Fallback"
+linktitle: "回退"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderFallbackBuffer::Fallback 方法。在 C++ 中实现实际的回退过程。"
+description: "System::Text::EncoderFallbackBuffer::Fallback 方法。实现 C++ 中的实际回退过程。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -20,13 +20,13 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | charUnknown | char_t | 字符编码器编码失败。 |
-| 索引 | int | 触发错误的字符索引。 |
+| index | int | 触发错误的字符的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
-如果缓冲区处理未知字符则为 true，若忽略它们则为 false。
+如果缓冲区处理未知字符则为 true，否则如果忽略它们则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderFallbackBuffer](../)
 * Namespace [System::Text](../../)
@@ -45,13 +45,13 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 | --- | --- | --- |
 | charUnknownHigh | char_t | 触发错误的代理对的高位部分。 |
 | charUnknownLow | char_t | 触发错误的代理对的低位部分。 |
-| 索引 | int | 触发错误的字符索引。 |
+| index | int | 触发错误的字符的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
-如果缓冲区处理未知字符则为 true，若忽略它们则为 false。
+如果缓冲区处理未知字符则为 true，否则如果忽略它们则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderFallbackBuffer](../)
 * Namespace [System::Text](../../)

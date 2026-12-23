@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message 方法"
+title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message method"
 linktitle: "get_Message"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message 方法。返回 C++ 中 xsl:message 元素的内容。"
+description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message 方法。 在 C++ 中返回 xsl:message 元素的内容。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.xsl/xsltmessageencounteredeventargs/get_message/
@@ -21,7 +21,7 @@ virtual String System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message()=
 
 **xsl:message** 元素的内容。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XsltMessageEncounteredEventArgs](../)

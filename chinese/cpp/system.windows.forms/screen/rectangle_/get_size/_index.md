@@ -19,9 +19,9 @@ System::Drawing::Size System::Windows::Forms::Screen::Rectangle_::get_Size() con
 
 ### ReturnValue
 
-尺寸对象。
+Size 对象。
 
-## 另见
+## 另请参阅
 
 * Class [Size](../../../../system.drawing/size/)
 * Class [Rectangle_](../)

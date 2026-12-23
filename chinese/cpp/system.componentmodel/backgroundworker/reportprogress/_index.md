@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::ReportProgress method"
+title: "System::ComponentModel::BackgroundWorker::ReportProgress 方法"
 linktitle: "ReportProgress"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::BackgroundWorker::ReportProgress method. 在 C++ 中引发 System::ComponentModel::BackgroundWorker::ProgressChanged 事件。"
+description: "System::ComponentModel::BackgroundWorker::ReportProgress 方法。在 C++ 中引发 System::ComponentModel::BackgroundWorker::ProgressChanged 事件。"
 type: docs
 weight: 400
 url: /zh/cpp/system.componentmodel/backgroundworker/reportprogress/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.componentmodel/backgroundworker/reportprogress/
 ## BackgroundWorker::ReportProgress(int) method
 
 
-引发 **System::ComponentModel::BackgroundWorker::ProgressChanged** 事件。
+引发 [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) 事件。
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress)
@@ -21,7 +21,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 | --- | --- | --- |
 | percentProgress | int | 后台操作已完成的百分比，范围从 0 到 100。 |
 
-## 另见
+## 另请参阅
 
 * Class [BackgroundWorker](../)
 * Namespace [System::ComponentModel](../../)
@@ -29,7 +29,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 ## BackgroundWorker::ReportProgress(int, const System::SharedPtr\<System::Object\>\&) method
 
 
-使用 userState 对象引发 **System::ComponentModel::BackgroundWorker::ProgressChanged** 事件。
+使用 userState 对象引发 [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) 事件。
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress, const System::SharedPtr<System::Object> &userState)
@@ -41,7 +41,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 | percentProgress | int | 后台操作已完成的百分比，范围从 0 到 100。 |
 | userState | const System::SharedPtr\<System::Object\>\& | 传递给 System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object) 的状态对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

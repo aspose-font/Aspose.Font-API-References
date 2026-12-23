@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/map_t/
 typedef std::unordered_map<TKey, TValue, EqualityComparerHashAdapter<TKey>, EqualityComparerAdapter<TKey>, ASPOSE_MAP_ALLOCATOR_TYPE(TKey, TValue)> System::Collections::Generic::Dictionary< TKey, TValue >::map_t
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

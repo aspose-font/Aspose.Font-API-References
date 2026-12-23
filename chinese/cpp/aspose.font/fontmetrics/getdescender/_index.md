@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::GetDescender 方法"
 linktitle: "GetDescender"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontMetrics::GetDescender 方法。返回特定字体大小的 descender（C++）。"
+description: "Aspose::Font::FontMetrics::GetDescender 方法。返回 C++ 中特定字体大小的 descender。"
 type: docs
 weight: 1200
 url: /zh/cpp/aspose.font/fontmetrics/getdescender/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font/fontmetrics/getdescender/
 ## FontMetrics::GetDescender method
 
 
-返回特定 [Font](../../font/) 大小的下沉值。
+返回特定 [Font](../../font/) 大小的下倾线。
 
 ```cpp
 double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
@@ -23,9 +23,9 @@ double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
 
 ### ReturnValue
 
-下沉值。
+下倾线值。
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

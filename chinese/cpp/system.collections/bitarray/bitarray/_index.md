@@ -21,9 +21,8 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 | --- | --- | --- |
 | 位 | const BitArray\& | 用于复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,9 +38,9 @@ System::Collections::BitArray::BitArray(const BitArrayPtr &array)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| array | const BitArrayPtr\& | 用于复制数据的[BitArray](../) 。 |
+| array | const BitArrayPtr\& | 从 [BitArray](../) 复制数据。 |
 
-## 另见
+## 另请参阅
 
 * Class [BitArrayPtr](../../bitarrayptr/)
 * Class [BitArray](../)
@@ -61,7 +60,7 @@ System::Collections::BitArray::BitArray(const bitset &bits)
 | --- | --- | --- |
 | 位 | const bitset\& | 用于复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [bitset](../bitset/)
 * Class [BitArray](../)
@@ -81,7 +80,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<bool> &values)
 | --- | --- | --- |
 | 值 | const System::ArrayPtr\<bool\>\& | 用于逐元素复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BitArray](../)
@@ -101,7 +100,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<int> &values)
 | --- | --- | --- |
 | 值 | const System::ArrayPtr\<int\>\& | 用于按位复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BitArray](../)
@@ -121,7 +120,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 | --- | --- | --- |
 | 字节 | const System::ArrayPtr\<uint8_t\>\& | 用于按位复制数据的容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BitArray](../)
@@ -142,7 +141,7 @@ System::Collections::BitArray::BitArray(int length, bool defaultValue=false)
 | 长度 | int | 要填充的元素数量。 |
 | defaultValue | bool | 填充值。 |
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

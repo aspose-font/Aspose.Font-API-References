@@ -19,13 +19,13 @@ virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 用于获取元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于获取元素。 |
 
 ### ReturnValue
 
 指定位置的元素。
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

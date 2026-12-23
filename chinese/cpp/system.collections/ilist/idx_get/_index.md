@@ -19,7 +19,7 @@ virtual SharedPtr<System::Object> System::Collections::IList::idx_get(int index,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 项的索引。 |
+| 索引 | int | 项索引。 |
 | 虚拟 | int | 用于消歧的虚假参数。 |
 
 ### ReturnValue
@@ -29,7 +29,7 @@ virtual SharedPtr<System::Object> System::Collections::IList::idx_get(int index,
 
 
 获取指定索引处的项。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

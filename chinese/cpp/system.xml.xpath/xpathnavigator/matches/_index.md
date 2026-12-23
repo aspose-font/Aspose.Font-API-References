@@ -25,7 +25,7 @@ virtual bool System::Xml::XPath::XPathNavigator::Matches(SharedPtr<XPathExpressi
 
 **true** if the current node matches the [XPathExpression](../../xpathexpression/); otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathExpression](../../xpathexpression/)
@@ -50,7 +50,7 @@ virtual bool System::Xml::XPath::XPathNavigator::Matches(String xpath)
 
 **true** if the current node matches the specified [XPath](../../) expression; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

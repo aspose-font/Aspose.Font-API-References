@@ -1,8 +1,8 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::ControlCollection 构造函数"
-linktitle: "控件集合"
+linktitle: "ControlCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::ControlCollection 构造函数。C++ 中的构造函数。"
+description: "System::Windows::Forms::Control::ControlCollection::ControlCollection 构造函数。 在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.windows.forms/control/controlcollection/controlcollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/controlcollection/
 System::Windows::Forms::Control::ControlCollection::ControlCollection(const System::SharedPtr<Control> &owner)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/icuencoder/~icuencoder/
 System::Text::ICUEncoder::~ICUEncoder()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoder](../)
 * Namespace [System::Text](../../)

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::MeteredBillingService::instance 字段"
-linktitle: "实例"
+linktitle: "instance"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::MeteredBillingService 类的 instance 字段。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredbillingservice/instance/
 static System::SharedPtr<MeteredBillingService> Aspose::Font::MeteredBillingService::instance
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)

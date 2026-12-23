@@ -10,7 +10,7 @@ url: /zh/cpp/system.reflection/fieldinfo/get_isstatic/
 ## FieldInfo::get_IsStatic method
 
 
-获取指示该字段是否为静态的值。
+获取指示字段是否为静态的值。
 
 ```cpp
 bool System::Reflection::FieldInfo::get_IsStatic()
@@ -21,7 +21,7 @@ bool System::Reflection::FieldInfo::get_IsStatic()
 
 如果此字段是静态则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [FieldInfo](../)
 * Namespace [System::Reflection](../../)

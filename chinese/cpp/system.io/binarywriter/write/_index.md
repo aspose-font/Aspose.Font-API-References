@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Write 方法"
-linktitle: "Write"
+title: "System::IO::BinaryWriter::Write method"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BinaryWriter::Write 方法。向输出流写入单个字节：如果值为 ''true'' 则写入 0，若值为 ''false'' 则写入 1（C++）。"
+description: "System::IO::BinaryWriter::Write 方法。向输出流写入单个字节，若值为 ''true'' 则写入 0，若值为 ''false'' 则写入 1（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.io/binarywriter/write/
@@ -19,9 +19,9 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 指定写入输出流的字节值的布尔值 |
+| value | bool | 指定写入输出流的字节值的布尔值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -38,9 +38,9 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char16_t | 要写入的值 |
+| value | char16_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -58,10 +58,10 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 包含要写入字符的数组 |
-| 索引 | int | 在 **buffer** 中子范围写入开始位置的基于 0 的索引 |
+| 索引 | int | 在 **buffer** 中子范围写入开始位置的 0 基索引 |
 | count | int | 要写入的子范围中的字符数；-1 表示子范围在 **buffer** 数组结束处结束 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BinaryWriter](../)
@@ -80,10 +80,10 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | 包含要写入字节的数组 |
-| 索引 | int | 在 **buffer** 中子范围写入开始位置的基于 0 的索引 |
-| count | int | 要写入的子范围的元素数量；-1 表示子范围在 **buffer** 数组结束处结束 |
+| 索引 | int | 在 **buffer** 中子范围写入开始位置的 0 基索引 |
+| count | int | 要写入的子范围中的元素数量；-1 表示子范围在 **buffer** 数组结束处结束 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BinaryWriter](../)
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-将当前编码下的长度前缀字符串写入输出流。
+使用当前编码将长度前缀字符串写入输出流。
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -101,9 +101,9 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const char_t * | 要写入的 C 字符串 |
+| value | const char_t * | 要写入的 C 字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -120,9 +120,9 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const Decimal\& | 要写入的值 |
+| value | const Decimal\& | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [BinaryWriter](../)
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-将当前编码下的长度前缀字符串写入输出流。
+使用当前编码将长度前缀字符串写入输出流。
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -140,9 +140,9 @@ virtual void System::IO::BinaryWriter::Write(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要写入的字符串 |
+| value | const String\& | 要写入的字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [BinaryWriter](../)
@@ -160,9 +160,9 @@ virtual void System::IO::BinaryWriter::Write(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 要写入的值 |
+| value | double | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -179,9 +179,9 @@ virtual void System::IO::BinaryWriter::Write(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要写入的值 |
+| value | float | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -198,9 +198,9 @@ virtual void System::IO::BinaryWriter::Write(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 要写入的值 |
+| value | int | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -217,9 +217,9 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int16_t | 要写入的值 |
+| value | int16_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -236,9 +236,28 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要写入的值 |
+| value | int64_t | 要写入的值 |
 
-## 另见
+## 另请参阅
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+将指定的有符号 8 位整数值写入输出流。
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| value | int8_t | 要写入的值 |
+
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -255,9 +274,9 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint16_t | 要写入的值 |
+| value | uint16_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -274,9 +293,9 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint32_t | 要写入的值 |
+| value | uint32_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -293,9 +312,9 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint64_t | 要写入的值 |
+| value | uint64_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
@@ -312,9 +331,9 @@ virtual void System::IO::BinaryWriter::Write(uint8_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint8_t | 要写入的值 |
+| value | uint8_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stacktrace/stacktrace/
 System::Diagnostics::StackTrace::StackTrace()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
@@ -35,7 +35,7 @@ System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
 | --- | --- | --- |
 | isFileInfoNeeded | bool | 若为 True 则捕获文件名、行号和列号；否则为 false |
 
-## 另见
+## 另请参阅
 
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
@@ -43,15 +43,14 @@ System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
 ## StackTrace::StackTrace(const StackTrace\&) constructor
 
 
-不支持复制。
+不允许复制。
 
 ```cpp
 System::Diagnostics::StackTrace::StackTrace(const StackTrace &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

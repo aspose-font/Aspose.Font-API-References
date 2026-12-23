@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Comparer::get_Default 方法"
 linktitle: "get_Default"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Comparer::get_Default 方法。返回针对泛型参数指定的类型的默认排序比较器，在 C++ 中。"
+description: "System::Collections::Generic::Comparer::get_Default 方法。返回针对泛型参数指定类型的默认排序比较器（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/comparer/get_default/
@@ -19,9 +19,9 @@ static SharedPtr<IComparer<T>> System::Collections::Generic::Comparer<T>::get_De
 
 ### ReturnValue
 
-一个继承自 [System.Collections.Generic.Comparer](../) 并作为类型 T 的排序比较器的对象。
+一个对象继承 [System.Collections.Generic.Comparer](../) 并作为类型 T 的排序比较器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)

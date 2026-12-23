@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapmessage/get_headers/
 ## SoapMessage::get_Headers method
 
 
-返回 SOAP 标头的集合。
+返回 SOAP 头的集合。
 
 ```cpp
 System::SharedPtr<SoapHeaderCollection> System::Web::Services::Protocols::SoapMessage::get_Headers()
@@ -21,7 +21,7 @@ System::SharedPtr<SoapHeaderCollection> System::Web::Services::Protocols::SoapMe
 
 SOAP 标头的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SoapHeaderCollection](../../soapheadercollection/)

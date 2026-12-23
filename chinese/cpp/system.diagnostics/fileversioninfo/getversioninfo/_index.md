@@ -21,7 +21,7 @@ static SharedPtr<System::Diagnostics::FileVersionInfo> System::Diagnostics::File
 | --- | --- | --- |
 | fileName | const String\& | 获取信息的文件路径。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FileVersionInfo](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/progresschangedeventargs/get_userstate/
 System::SharedPtr<System::Object> System::ComponentModel::ProgressChangedEventArgs::get_UserState() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

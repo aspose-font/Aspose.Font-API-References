@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator 类"
-linktitle: "枚举器"
+title: "System::Collections::Generic::LinkedList::Enumerator class"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::Enumerator 类。 用于在 C++ 中遍历链表的枚举器。"
+description: "System::Collections::Generic::LinkedList::Enumerator class. 用于遍历链表的枚举器（C++）。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.collections.generic/linkedlist/enumerator/
@@ -23,8 +23,8 @@ class Enumerator : public virtual System::Object,
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<LinkedList\<T\>\>\&) | 创建枚举器。 |
 | [get_Current](./get_current/)() const override | 获取当前元素。 |
-| [MoveNext](./movenext/)() override | 指向下一个元素的枚举器（如果存在）。 |
-## 另见
+| [MoveNext](./movenext/)() override | 将枚举器指向下一个元素（如果存在）。 |
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [IEnumerator](../../ienumerator/)

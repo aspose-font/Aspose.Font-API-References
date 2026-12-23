@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues 方法"
 linktitle: "UpdateHeaderValues"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues 方法。更新 C++ 中 SOAP 标头的内部集合。"
+description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues 方法。更新 C++ 中 SOAP 头的内部集合。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.web.services.protocols/soapmessage/updateheadervalues/
@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | 用于获取 SOAP 标头的对象。 |
-| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | 一个标头集合，用于更新内部集合。 |
+| 目标 | System::SharedPtr\<Object\> | 获取 SOAP 标头的对象。 |
+| headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | 用于更新内部集合的一组头部。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

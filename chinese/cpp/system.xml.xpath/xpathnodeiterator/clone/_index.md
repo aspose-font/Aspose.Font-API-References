@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XPath::XPathNodeIterator::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNodeIterator::Clone 方法。当在派生类中重写时，返回此 XPathNodeIterator 对象的克隆（C++）。"
+description: "System::Xml::XPath::XPathNodeIterator::Clone 方法。当在派生类中重写时，返回此 XPathNodeIterator 对象在 C++ 中的克隆。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.xpath/xpathnodeiterator/clone/
@@ -21,10 +21,9 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNodeIterator::Clon
 
 一个新的 [XPathNodeIterator](../) 对象，是此 [XPathNodeIterator](../) 对象的克隆。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XPathNodeIterator](../)
 * Class [XPathNodeIterator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm 方法"
 linktitle: "get_DigestAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm 方法。获取在 C++ 中用于签名的哈希算法。"
+description: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm 方法。获取用于签名的哈希算法（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography.pkcs/cmssigner/get_digestalgorithm/
@@ -21,7 +21,7 @@ SharedPtr<Oid> System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgori
 
 [Oid](../../../system.security.cryptography/oid/) algorithm pointer.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../../system.security.cryptography/oid/)

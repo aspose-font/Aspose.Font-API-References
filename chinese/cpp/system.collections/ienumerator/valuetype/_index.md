@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IEnumerator::ValueType typedef。C++ 中的 RTTI 信息。"
+description: "System::Collections::IEnumerator::ValueType typedef。RTTI 信息（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections/ienumerator/valuetype/
@@ -13,14 +13,14 @@ url: /zh/cpp/system.collections/ienumerator/valuetype/
 RTTI 信息。
 
 ```cpp
-using System::Collections::IEnumerator::ValueType =  SharedPtr<System::Object>
+using System::Collections::IEnumerator::ValueType = SharedPtr<System::Object>
 ```
 
 ## 备注
 
 
 值类型。
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections](../../)

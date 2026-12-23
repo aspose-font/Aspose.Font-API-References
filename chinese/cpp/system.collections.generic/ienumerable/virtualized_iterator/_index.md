@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef"
 linktitle: "virtualized_iterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef. C++ 中的内部迭代器基类型。"
+description: "System::Collections::Generic::IEnumerable::virtualized_iterator typedef。C++ 中的内部迭代器基类型。"
 type: docs
-weight: 4000
+weight: 4800
 url: /zh/cpp/system.collections.generic/ienumerable/virtualized_iterator/
 ---
 ## virtualized_iterator typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/ienumerable/virtualized_iterator/
 内部迭代器基类型。
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::virtualized_iterator =  System::Details::VirtualizedIteratorBase<T>
+using System::Collections::Generic::IEnumerable< T >::virtualized_iterator = System::Details::VirtualizedIteratorBase<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)

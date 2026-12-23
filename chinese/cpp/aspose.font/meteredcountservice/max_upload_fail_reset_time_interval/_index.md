@@ -4,7 +4,7 @@ linktitle: "MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::MeteredCountService 类的 MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL 字段。"
 type: docs
-weight: 1100
+weight: 1600
 url: /zh/cpp/aspose.font/meteredcountservice/max_upload_fail_reset_time_interval/
 ---
 ## MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL field
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredcountservice/max_upload_fail_reset_time_interval
 static const int64_t Aspose::Font::MeteredCountService::MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)

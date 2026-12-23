@@ -21,7 +21,7 @@ void System::Collections::Generic::BaseKVCollection<Dict, KV>::SetTemplateWeakPt
 | --- | --- | --- |
 | 参数 | uint32_t | 未使用的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

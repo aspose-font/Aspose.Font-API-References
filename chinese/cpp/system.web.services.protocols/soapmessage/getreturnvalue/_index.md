@@ -19,12 +19,11 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetRetu
 
 ### ReturnValue
 
-XML [Web](../../../system.web/) 服务方法的返回值。
+该 XML [Web](../../../system.web/) 服务方法的返回值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

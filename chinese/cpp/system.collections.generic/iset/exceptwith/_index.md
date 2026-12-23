@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::ExceptWith method"
+title: "System::Collections::Generic::ISet::ExceptWith 方法"
 linktitle: "ExceptWith"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ISet::ExceptWith 方法。移除一组元素（C++）。"
+description: "System::Collections::Generic::ISet::ExceptWith 方法。移除 C++ 中的一组元素。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/iset/exceptwith/
@@ -21,7 +21,7 @@ virtual void System::Collections::Generic::ISet<T>::ExceptWith(IEnumerablePtr ot
 | --- | --- | --- |
 | 其他 | IEnumerablePtr | 要移除的元素。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumerablePtr](../ienumerableptr/)
 * Class [ISet](../)

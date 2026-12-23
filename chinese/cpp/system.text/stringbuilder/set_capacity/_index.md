@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::set_Capacity 方法"
+title: "System::Text::StringBuilder::set_Capacity method"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::set_Capacity 方法。设置 C++ 中字符串生成器的当前容量。"
+description: "System::Text::StringBuilder::set_Capacity method. 在 C++ 中设置字符串生成器的当前容量。"
 type: docs
-weight: 1600
+weight: 1700
 url: /zh/cpp/system.text/stringbuilder/set_capacity/
 ---
 ## StringBuilder::set_Capacity method
@@ -19,9 +19,9 @@ void System::Text::StringBuilder::set_Capacity(int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| capacity | int | 当前实例分配的内存中可容纳的最大字符数。 |
+| 容量 | int | 当前实例分配的内存中可容纳的最大字符数。 |
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

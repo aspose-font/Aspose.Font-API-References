@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::OpenRead method"
+title: "System::IO::FileInfo::OpenRead 方法"
 linktitle: "OpenRead"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileInfo::OpenRead 方法。以仅读取模式打开当前对象表示的文件，使用 ''Open'' 模式并共享读取访问（C++）。"
+description: "System::IO::FileInfo::OpenRead 方法。以仅读取模式打开当前对象所表示的文件，使用 ''Open'' 模式并共享读取访问（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.io/fileinfo/openread/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/fileinfo/openread/
 ## FileInfo::OpenRead method
 
 
-以“Open”模式以共享读取方式，仅打开当前对象表示的文件进行读取。
+以 'Open' 模式并共享读取访问，打开当前对象表示的文件，仅供读取。
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::OpenRead()
@@ -21,7 +21,7 @@ FileStreamPtr System::IO::FileInfo::OpenRead()
 
 一个与已打开文件关联的 [FileStream](../../filestream/) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [FileStreamPtr](../../../system/filestreamptr/)
 * Class [FileInfo](../)

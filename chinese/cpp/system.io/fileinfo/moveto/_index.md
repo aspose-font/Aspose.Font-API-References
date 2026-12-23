@@ -21,7 +21,7 @@ void System::IO::FileInfo::MoveTo(const String &destFileName)
 | --- | --- | --- |
 | destFileName | const String\& | 目标文件名 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileInfo](../)

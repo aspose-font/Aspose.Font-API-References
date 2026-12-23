@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Routing
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SoapServiceRoutingStyle | 必须设置的值。 |
+| value | SoapServiceRoutingStyle | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapServiceRoutingStyle](../../soapserviceroutingstyle/)
 * Class [SoapDocumentServiceAttribute](../)

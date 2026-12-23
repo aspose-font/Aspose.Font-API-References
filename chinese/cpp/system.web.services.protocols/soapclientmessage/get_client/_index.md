@@ -21,7 +21,7 @@ System::SharedPtr<SoapHttpClientProtocol> System::Web::Services::Protocols::Soap
 
 客户端代理类的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SoapHttpClientProtocol](../../soaphttpclientprotocol/)

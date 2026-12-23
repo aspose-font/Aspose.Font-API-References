@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::idx_get 方法。实现 IList 方法。C++ 中不支持。"
+description: "System::Collections::Generic::_ValueCollection::idx_get 方法。实现 IList 方法。C++ 中不受支持。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/_valuecollection/idx_get/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/_valuecollection/idx_get/
 TValue System::Collections::Generic::_ValueCollection<Dict>::idx_get(int index) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TValue](../tvalue/)
 * Class [_ValueCollection](../)

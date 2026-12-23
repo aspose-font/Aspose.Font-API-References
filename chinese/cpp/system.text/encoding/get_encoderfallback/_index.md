@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_EncoderFallback 方法"
 linktitle: "get_EncoderFallback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_EncoderFallback 方法。在 C++ 中获取编码器回退。"
+description: "System::Text::Encoding::get_EncoderFallback 方法。获取 C++ 中的编码器回退。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text/encoding/get_encoderfallback/
@@ -21,7 +21,7 @@ const EncoderFallbackPtr System::Text::Encoding::get_EncoderFallback() const
 
 [Encoder](../../encoder/) fallback object.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackPtr](../../../system/encoderfallbackptr/)
 * Class [Encoding](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedlist/map_t/
 typedef Detail::FlatMap<TKey, TValue, ComparerAdapter<TKey> > System::Collections::Generic::SortedList< TKey, TValue >::map_t
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

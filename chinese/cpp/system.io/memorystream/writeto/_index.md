@@ -21,7 +21,7 @@ virtual void System::IO::MemoryStream::WriteTo(SharedPtr<Stream> stream)
 | --- | --- | --- |
 | 流 | SharedPtr\<Stream\> | 要写入的流 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)

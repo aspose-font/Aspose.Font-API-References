@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpcontext/get_request/
 System::SharedPtr<HttpRequest> System::Web::HttpContext::get_Request()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContext](../)

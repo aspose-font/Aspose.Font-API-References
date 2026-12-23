@@ -2,7 +2,7 @@
 title: "System::IO::DirectoryInfo::GetFileSystemInfos 方法"
 linktitle: "GetFileSystemInfos"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::DirectoryInfo::GetFileSystemInfos 方法。返回一个数组，包含指向 FileSystemInfo 对象的共享指针，这些对象表示当前对象所表示目录中所有的文件和子目录（C++）。"
+description: "System::IO::DirectoryInfo::GetFileSystemInfos 方法。返回一个数组，包含指向 FileSystemInfo 对象的共享指针，这些对象表示当前对象所代表目录中的所有文件和目录（C++）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.io/directoryinfo/getfilesysteminfos/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/directoryinfo/getfilesysteminfos/
 ## DirectoryInfo::GetFileSystemInfos() method
 
 
-返回一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示当前对象所表示目录中所有的文件和子目录。
+返回一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示当前对象所代表目录中的所有文件和目录。
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
@@ -39,9 +39,9 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 ### ReturnValue
 
-一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到文件和目录。
+一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到的文件和目录。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
@@ -62,13 +62,13 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | searchPattern | const String\& | 要搜索的文件和目录的名称模式 |
-| searchOption | SearchOption | 指定搜索是仅在当前对象表示的目录中进行，还是在以该目录为根的整个目录树中进行 |
+| searchOption | SearchOption | 指定搜索是仅在当前对象所表示的目录中进行，还是在以该目录为根的整个目录树中进行。 |
 
 ### ReturnValue
 
-一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到文件和目录。
+一个数组，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到的文件和目录。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)

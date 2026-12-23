@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedlisthelper/get_values/
 SharedPtr<IList<TValue>> System::Collections::Generic::SortedListHelper<TKey, TValue>::get_Values() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../ilist/)

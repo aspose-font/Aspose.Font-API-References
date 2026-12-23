@@ -20,7 +20,7 @@ System::ComponentModel::TypeConverter::TypeConverter()
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [TypeConverter](../)
 * Namespace [System::ComponentModel](../../)

@@ -2,7 +2,7 @@
 title: "System::IO::File::ReadAllLines 方法"
 linktitle: "ReadAllLines"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::File::ReadAllLines 方法。使用指定的字符编码在 C++ 中逐行读取指定文本文件的内容到字符串数组。"
+description: "System::IO::File::ReadAllLines 方法。逐行读取指定文本文件的内容，并使用指定的字符编码在 C++ 中将其存入字符串数组。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.io/file/readalllines/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/file/readalllines/
 ## File::ReadAllLines method
 
 
-使用指定的字符编码逐行读取指定文本文件的内容到字符串数组中。
+使用指定的字符编码，将指定文本文件的内容逐行读取到字符串数组中。
 
 ```cpp
 static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -19,14 +19,14 @@ static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要读取的文件路径 |
+| path | const String\& | 要读取的文件路径 |
 | encoding | const EncodingPtr\& | 要使用的字符编码 |
 
 ### ReturnValue
 
-一个字符串数组，每个元素表示指定文件中的单独一行
+一个字符串数组，其中每个元素表示指定文件中的单行
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

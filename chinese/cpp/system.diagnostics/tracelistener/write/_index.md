@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::TraceListener::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Diagnostics::TraceListener::Write 方法。C++ 中的 RTTI 信息。"
 type: docs
@@ -24,7 +24,7 @@ virtual void System::Diagnostics::TraceListener::Write(System::String message)
 
 
 将消息写入调试器。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TraceListener](../)

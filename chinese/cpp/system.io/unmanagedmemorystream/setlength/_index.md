@@ -17,7 +17,7 @@ virtual void System::IO::UnmanagedMemoryStream::SetLength(int64_t value) overrid
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

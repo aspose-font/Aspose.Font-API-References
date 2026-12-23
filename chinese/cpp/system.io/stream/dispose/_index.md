@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/stream/dispose/
 void System::IO::Stream::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stream](../)
 * Namespace [System::IO](../../)

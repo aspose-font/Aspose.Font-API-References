@@ -19,9 +19,9 @@ System::Text::ICUEncoder::ICUEncoder(ICUEncoding *encoding)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| encoding | ICUEncoding * | [Encoding](../../encoding/) 用于复制参数的来源。 |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) 用于复制参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../../icuencoding/)
 * Class [ICUEncoder](../)

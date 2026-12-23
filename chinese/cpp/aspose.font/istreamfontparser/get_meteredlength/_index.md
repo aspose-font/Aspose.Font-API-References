@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/istreamfontparser/get_meteredlength/
 virtual int64_t Aspose::Font::IStreamFontParser::get_MeteredLength()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IStreamFontParser](../)
 * Namespace [Aspose::Font](../../)

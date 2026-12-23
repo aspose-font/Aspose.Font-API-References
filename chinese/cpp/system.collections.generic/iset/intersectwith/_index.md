@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ISet::IntersectWith 方法"
 linktitle: "IntersectWith"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ISet::IntersectWith 方法。移除在不同容器中不存在的元素（在 C++ 中）。"
+description: "System::Collections::Generic::ISet::IntersectWith 方法。移除在不同容器中不存在的元素（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/iset/intersectwith/
@@ -21,7 +21,7 @@ virtual void System::Collections::Generic::ISet<T>::IntersectWith(IEnumerablePtr
 | --- | --- | --- |
 | 其他 | IEnumerablePtr | 要保留的元素（如果存在）。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumerablePtr](../ienumerableptr/)
 * Class [ISet](../)

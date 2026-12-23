@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Stopwatch::get_IsRunning 方法"
 linktitle: "get_IsRunning"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Stopwatch::get_IsRunning 方法。检查秒表是否在 C++ 中运行。"
+description: "System::Diagnostics::Stopwatch::get_IsRunning 方法。检查秒表在 C++ 中是否正在运行。"
 type: docs
 weight: 600
 url: /zh/cpp/system.diagnostics/stopwatch/get_isrunning/
@@ -21,7 +21,7 @@ bool System::Diagnostics::Stopwatch::get_IsRunning() const
 
 如果当前正在测量时间则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

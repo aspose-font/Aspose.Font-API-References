@@ -21,7 +21,7 @@ bool System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsComp
 
 始终返回 false，表示操作尚未完成。
 
-## 另见
+## 另请参阅
 
 * Class [YieldAwaiter](../)
 * Class [YieldAwaitable](../../)

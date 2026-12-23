@@ -21,7 +21,7 @@ virtual const SharedPtr<System::Object> & System::Collections::IEnumeratorImplVa
 
 当前引用的元素副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

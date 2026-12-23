@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseDictionary::Clear 方法。删除 C++ 中的所有元素。"
+description: "System::Collections::Generic::BaseDictionary::Clear 方法。在 C++ 中删除所有元素。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/basedictionary/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/basedictionary/clear/
 void System::Collections::Generic::BaseDictionary<Map>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

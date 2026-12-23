@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetDecoder 方法"
 linktitle: "GetDecoder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetDecoder 方法. 获取一个在 C++ 中将请求转发到此对象的解码器。"
+description: "System::Text::ICUEncoding::GetDecoder 方法。获取一个将请求转发到此对象的解码器（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text/icuencoding/getdecoder/
@@ -21,7 +21,7 @@ DecoderPtr System::Text::ICUEncoding::GetDecoder() override
 
 新创建的解码器。
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderPtr](../../../system/decoderptr/)
 * Class [ICUEncoding](../)

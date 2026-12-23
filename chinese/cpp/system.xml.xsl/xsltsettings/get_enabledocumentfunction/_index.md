@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction method"
+title: "System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction 方法"
 linktitle: "get_EnableDocumentFunction"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction 方法。返回一个值，指示是否在 C++ 中启用对 XSLT document() 函数的支持。"
@@ -21,7 +21,7 @@ bool System::Xml::Xsl::XsltSettings::get_EnableDocumentFunction()
 
 **true** to support the XSLT **document()** function; otherwise, **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)

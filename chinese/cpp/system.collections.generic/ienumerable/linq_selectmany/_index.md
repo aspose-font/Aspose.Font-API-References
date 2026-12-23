@@ -4,7 +4,7 @@ linktitle: "LINQ_SelectMany"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Collections::Generic::IEnumerable 类的 LINQ_SelectMany 方法。"
 type: docs
-weight: 2700
+weight: 2900
 url: /zh/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerable/linq_selectmany/
 template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Generic::IEnumerable<T>::LINQ_SelectMany(const Func<Source, SharedPtr<IEnumerable<Result>>> &selector)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)
@@ -27,7 +27,7 @@ template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Ge
 ## IEnumerable::LINQ_SelectMany(const Func\<T, SharedPtr\<IEnumerable\<ResultType\>\>\>\&) method
 
 
-投影序列的每个元素并将生成的序列合并为一个序列。
+对序列的每个元素进行投影，并将产生的序列合并为一个序列。
 
 ```cpp
 template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collections::Generic::IEnumerable<T>::LINQ_SelectMany(const Func<T, SharedPtr<IEnumerable<ResultType>>> &selector)
@@ -36,7 +36,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | 参数 | 描述 |
 | --- | --- |
-| ResultType | 由 **selector** 返回的值的类型。 |
+| ResultType | 返回 **selector** 的值的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -44,9 +44,9 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-一个 [IEnumerable](../) ，其中包含对输入序列中每个元素调用一对多投影函数后的结果。
+一个包含对输入序列每个元素调用一对多投影函数结果的 [IEnumerable](../)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)

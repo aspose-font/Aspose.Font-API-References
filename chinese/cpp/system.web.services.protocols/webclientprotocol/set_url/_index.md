@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Url(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的 URL。 |
+| value | 字符串 | 必须设置的 URL。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebClientProtocol](../)

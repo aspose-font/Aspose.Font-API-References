@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::SoapHeader 构造函数"
 linktitle: "SoapHeader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeader::SoapHeader 构造函数。构造一个新的实例（C++）。"
+description: "System::Web::Services::Protocols::SoapHeader::SoapHeader 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web.services.protocols/soapheader/soapheader/
@@ -21,7 +21,7 @@ System::Web::Services::Protocols::SoapHeader::SoapHeader(System::SharedPtr<Xml::
 | --- | --- | --- |
 | elem | System::SharedPtr\<Xml::XmlElement\> | 用于初始化新实例的 XML 元素。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

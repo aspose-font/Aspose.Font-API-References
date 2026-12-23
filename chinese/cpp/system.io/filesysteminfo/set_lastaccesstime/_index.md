@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_LastAccessTime 方法"
 linktitle: "set_LastAccessTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileSystemInfo::set_LastAccessTime 方法。将当前对象表示的实体的最后访问时间设置为 C++ 中的本地时间。"
+description: "System::IO::FileSystemInfo::set_LastAccessTime 方法。设置当前对象所表示实体的最后访问时间（本地时间），使用 C++。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.io/filesysteminfo/set_lastaccesstime/
@@ -21,7 +21,7 @@ void System::IO::FileSystemInfo::set_LastAccessTime(DateTime value)
 | --- | --- | --- |
 | value | DateTime | 一个表示要设置为本地时间的时间的 [DateTime](../../../system/datetime/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [FileSystemInfo](../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Invalidatable::Invalidate 方法"
-linktitle: "使失效"
+linktitle: "失效"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Invalidatable::Invalidate 方法。更改当前状态，使所有先前创建的跟踪器在 C++ 中失效。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/invalidatable/invalidate/
 void System::Collections::Invalidatable::Invalidate()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Invalidatable](../)
 * Namespace [System::Collections](../../)

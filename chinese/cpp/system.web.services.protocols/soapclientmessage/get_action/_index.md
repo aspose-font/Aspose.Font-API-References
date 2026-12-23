@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_Action 方法"
 linktitle: "get_Action"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Action 方法。返回在 C++ 中 ''SOAPAction'' 属性的值。"
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Action 方法。返回 C++ 中 ''SOAPAction'' 属性的值。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services.protocols/soapclientmessage/get_action/
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::SoapClientMessage::get_Action() overrid
 
 'SOAPAction' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapClientMessage](../)

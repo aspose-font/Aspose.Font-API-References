@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::set_D 方法"
 linktitle: "set_D"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TransformationMatrix::set_D 方法。在 C++ 中设置 D 变换矩阵值。"
+description: "Aspose::Font::TransformationMatrix::set_D 方法。设置 D 变换矩阵值，在 C++ 中。"
 type: docs
 weight: 1400
 url: /zh/cpp/aspose.font/transformationmatrix/set_d/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/transformationmatrix/set_d/
 void Aspose::Font::TransformationMatrix::set_D(double value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)

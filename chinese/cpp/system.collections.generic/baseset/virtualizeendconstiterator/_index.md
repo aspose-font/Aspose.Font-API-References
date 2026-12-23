@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator 方法"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的 end const 迭代器实现。"
+description: "System::Collections::Generic::BaseSet::virtualizeEndConstIterator 方法。获取当前容器的 end const 迭代器的实现（在 C++ 中）。"
 type: docs
-weight: 1700
+weight: 1800
 url: /zh/cpp/system.collections.generic/baseset/virtualizeendconstiterator/
 ---
 ## BaseSet::virtualizeEndConstIterator method
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Base
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname 字段"
 linktitle: "UpgradeEnvelopeQname"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname 字段。C++ 中 ''qname'' 属性名的字符串表示。"
+description: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname 字段。 在 C++ 中 ''qname'' 属性名的字符串表示。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services/soap12/attribute/upgradeenvelopeqname/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services/soap12/attribute/upgradeenvelopeqname/
 static const String System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Attribute](../)
 * Class [Soap12](../../)

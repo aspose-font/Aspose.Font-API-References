@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::AddHeader 方法"
 linktitle: "AddHeader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::AddHeader 方法。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::AddHeader 方法. 在 C++ 中未实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web/httpresponse/addheader/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/addheader/
 void System::Web::HttpResponse::AddHeader(const String &name, const String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpResponse](../)

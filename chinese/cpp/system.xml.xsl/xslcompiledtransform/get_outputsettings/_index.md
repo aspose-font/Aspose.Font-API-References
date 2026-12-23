@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings method"
+title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings 方法"
 linktitle: "get_OutputSettings"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings 方法。返回一个 XmlWriterSettings 对象，其中包含从样式表的 xsl:output 元素派生的输出信息（C++）。"
+description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings 方法。返回一个 XmlWriterSettings 对象，其中包含从样式表的 **xsl:output** 元素派生的输出信息（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
@@ -19,9 +19,9 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-一个只读的 [XmlWriterSettings](../../../system.xml/xmlwritersettings/) 对象，其中包含从样式表的 **xsl:output** 元素派生的输出信息。该值可以为 **nullptr**。
+只读的 [XmlWriterSettings](../../../system.xml/xmlwritersettings/) 对象，其中包含从样式表的 **xsl:output** 元素派生的输出信息。该值可以为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriterSettings](../../../system.xml/xmlwritersettings/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime method"
+title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime 方法"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime 方法。当在派生类中重写时，以 C++ 获取该项目的值作为 DateTime。"
+description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime 方法。 当在派生类中重写时，获取该项的值为 C++ 中的 DateTime。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
 ## XPathItem::get_ValueAsDateTime method
 
 
-当在派生类中重写时，以 [DateTime](../../../system/datetime/) 获取该项目的值。
+当在派生类中重写时，获取该项的值为 [DateTime](../../../system/datetime/)。
 
 ```cpp
 virtual DateTime System::Xml::XPath::XPathItem::get_ValueAsDateTime()=0
@@ -19,9 +19,9 @@ virtual DateTime System::Xml::XPath::XPathItem::get_ValueAsDateTime()=0
 
 ### ReturnValue
 
-该项目的值为 [DateTime](../../../system/datetime/)。
+该项的值为 [DateTime](../../../system/datetime/)。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [XPathItem](../)

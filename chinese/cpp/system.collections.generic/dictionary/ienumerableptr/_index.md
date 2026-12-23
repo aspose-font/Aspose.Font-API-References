@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef. C++ 中指向可枚举接口的指针。"
+description: "System::Collections::Generic::Dictionary::IEnumerablePtr typedef。C++ 中指向可枚举接口的指针。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/dictionary/ienumerableptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/ienumerableptr/
 typedef SharedPtr< IEnumerable<KVPair> > System::Collections::Generic::Dictionary< TKey, TValue >::IEnumerablePtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

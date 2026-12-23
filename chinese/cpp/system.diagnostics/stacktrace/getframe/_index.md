@@ -25,7 +25,7 @@ virtual SharedPtr<StackFrame> System::Diagnostics::StackTrace::GetFrame(uint32_t
 
 可用的堆栈帧。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StackFrame](../../stackframe/)

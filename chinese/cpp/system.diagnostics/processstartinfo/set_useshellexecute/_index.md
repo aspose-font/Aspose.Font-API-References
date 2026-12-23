@@ -19,9 +19,9 @@ void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则使用 shell 来执行进程；否则不使用。 |
+| value | bool | 如果为 true，则使用 shell 执行进程；否则不使用。 |
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

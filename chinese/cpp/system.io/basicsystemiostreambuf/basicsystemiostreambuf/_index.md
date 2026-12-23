@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf 构造函数"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf 构造函数。构造一个新的 BasicSystemIOStreamBuf 实例（在 C++ 中）。"
+description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf 构造函数。 在 C++ 中构造一个新的 BasicSystemIOStreamBuf 实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
@@ -33,11 +33,10 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) 待移动 |
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,9 +49,8 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const BasicSystemIOStreamBuf &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,10 +67,10 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | const SharedPtr\<Stream\>\& | 指向流的智能指针 |
-| mode | SystemIOStreamWrappingMode | 包装模式 |
+| 模式 | SystemIOStreamWrappingMode | 包装模式 |
 | locale | const std::locale\& | [Stream](../../stream/) 的区域设置 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)

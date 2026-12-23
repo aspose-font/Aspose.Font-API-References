@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::CancelEventArgs::CancelEventArgs constructor"
+title: "System::ComponentModel::CancelEventArgs::CancelEventArgs 构造函数"
 linktitle: "CancelEventArgs"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ComponentModel::CancelEventArgs::CancelEventArgs 构造函数。构造函数；在 C++ 中将 Cancel 属性设置为 false。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/canceleventargs/canceleventargs/
 System::ComponentModel::CancelEventArgs::CancelEventArgs()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CancelEventArgs](../)
 * Namespace [System::ComponentModel](../../)
@@ -38,7 +38,7 @@ System::ComponentModel::CancelEventArgs::CancelEventArgs(bool cancel)
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [CancelEventArgs](../)
 * Namespace [System::ComponentModel](../../)

@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetCharCount 方法"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetCharCount 方法. 获取在 C++ 中解码字节缓冲区所需的字符数。"
+description: "System::Text::ICUEncoding::GetCharCount 方法。获取在 C++ 中解码字节缓冲区所需的字符数。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/icuencoding/getcharcount/
@@ -25,7 +25,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -51,7 +51,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -76,7 +76,7 @@ int System::Text::ICUEncoding::GetCharCount(const uint8_t *bytes, int count) ove
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)

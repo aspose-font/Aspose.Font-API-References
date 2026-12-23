@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName method"
 linktitle: "get_ConnectionGroupName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName 方法。获取连接组的名称，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName method. 获取在 C++ 中连接组的名称。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_connectiongroupname/
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupN
 
 连接组的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebClientProtocol](../)

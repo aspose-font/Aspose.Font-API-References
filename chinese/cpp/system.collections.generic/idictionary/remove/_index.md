@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::IDictionary::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IDictionary::Remove 方法。 在 C++ 中从容器中移除键。"
+description: "System::Collections::Generic::IDictionary::Remove 方法。从容器中移除键（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/idictionary/remove/
@@ -19,13 +19,13 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 要移除的键。 |
+| key | const TKey\& | 要移除的键。 |
 
 ### ReturnValue
 
 如果找到并移除键则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)

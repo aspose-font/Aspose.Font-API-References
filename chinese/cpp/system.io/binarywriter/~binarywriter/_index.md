@@ -1,5 +1,5 @@
 ---
-title: "System::IO::BinaryWriter::~BinaryWriter 方法"
+title: "System::IO::BinaryWriter::~BinaryWriter method"
 linktitle: "~BinaryWriter"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::BinaryWriter::~BinaryWriter 方法。C++ 中的析构函数。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binarywriter/~binarywriter/
 System::IO::BinaryWriter::~BinaryWriter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)

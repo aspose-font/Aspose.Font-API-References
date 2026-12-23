@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings 方法"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings 方法。存储针对消费方感知字体的特定编码。例如，PDF 文档在 C++ 中使用 Adobe Symbol 和 ZapfDingbats 特定编码。"
+description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings 方法。存储针对消费者感知字体的特定编码。例如，PDF 文档在 C++ 中使用 Adobe Symbol 和 ZapfDingbats 特定编码。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
 System::SharedPtr<Aspose::Font::Type1::FontSpecificEncodings> Aspose::Font::FontEnvironment::get_FontSpecificEncodings() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontSpecificEncodings](../../../aspose.font.type1/fontspecificencodings/)

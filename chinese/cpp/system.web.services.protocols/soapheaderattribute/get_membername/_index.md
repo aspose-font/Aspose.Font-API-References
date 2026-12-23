@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName 方法"
 linktitle: "get_MemberName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName 方法。获取用于在 C++ 中接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。"
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName 方法。获取用于在 C++ 中接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services.protocols/soapheaderattribute/get_membername/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapheaderattribute/get_membername/
 ## SoapHeaderAttribute::get_MemberName method
 
 
-获取用于接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。
+获取用于接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName()
@@ -19,9 +19,9 @@ String System::Web::Services::Protocols::SoapHeaderAttribute::get_MemberName()
 
 ### ReturnValue
 
-用于接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。
+用于接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapHeaderAttribute](../)

@@ -2,7 +2,7 @@
 title: "System::Text::ICUDecoder::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUDecoder::Reset 方法。将内部变量设置为 C++ 中的初始状态。"
+description: "System::Text::ICUDecoder::Reset 方法。在 C++ 中将内部变量设置为初始状态。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text/icudecoder/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/icudecoder/reset/
 virtual void System::Text::ICUDecoder::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUDecoder](../)
 * Namespace [System::Text](../../)

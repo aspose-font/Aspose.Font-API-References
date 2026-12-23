@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredcountservice/_increasecredit/
 void Aspose::Font::MeteredCountService::_IncreaseCredit(int64_t credit, bool isSend)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)

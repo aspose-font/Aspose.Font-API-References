@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredcountservice/flush/
 void Aspose::Font::MeteredCountService::Flush()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)

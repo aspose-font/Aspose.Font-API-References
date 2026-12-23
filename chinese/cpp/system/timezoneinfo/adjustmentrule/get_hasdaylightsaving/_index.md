@@ -1,5 +1,5 @@
 ---
-title: "System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving 方法"
+title: "System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving method"
 linktitle: "get_HasDaylightSaving"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving 方法。仅供内部使用（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/adjustmentrule/get_hasdaylightsaving/
 bool System::TimeZoneInfo::AdjustmentRule::get_HasDaylightSaving() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AdjustmentRule](../)
 * Class [TimeZoneInfo](../../)

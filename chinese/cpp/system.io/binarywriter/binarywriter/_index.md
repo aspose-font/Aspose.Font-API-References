@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::BinaryWriter 构造函数"
+title: "System::IO::BinaryWriter::BinaryWriter constructor"
 linktitle: "BinaryWriter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BinaryWriter::BinaryWriter 构造函数。构造一个 BinaryWriter 类的实例，该实例使用指定的编码将数据写入指定的流（C++）。"
+description: "System::IO::BinaryWriter::BinaryWriter 构造函数。构造一个 BinaryWriter 类的实例，该实例使用指定的编码将数据写入指定的流（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/binarywriter/binarywriter/
@@ -21,9 +21,9 @@ System::IO::BinaryWriter::BinaryWriter(const StreamPtr &stream, const EncodingPt
 | --- | --- | --- |
 | 流 | const StreamPtr\& | 输出流 |
 | encoding | const EncodingPtr\& | 要使用的编码 |
-| leaveopen | bool | 指定在当前对象被释放后，流 **stream** 是否应保持打开状态（true）或关闭（false） |
+| leaveopen | bool | 指定在当前对象已释放后，流 **stream** 是否应保持打开状态（true）或关闭（false） |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [EncodingPtr](../../../system/encodingptr/)

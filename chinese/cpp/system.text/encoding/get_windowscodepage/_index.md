@@ -19,9 +19,9 @@ virtual int System::Text::Encoding::get_WindowsCodePage()
 
 ### ReturnValue
 
-代码页 ID。
+代码页标识符。
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

@@ -20,13 +20,13 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -47,13 +47,13 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

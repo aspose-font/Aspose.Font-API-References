@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IKVCollection::get_IsReadOnly 方法"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IKVCollection::get_IsReadOnly 方法。检查容器在 C++ 中是否为只读。"
+description: "System::Collections::Generic::IKVCollection::get_IsReadOnly 方法。检查容器在 C++ 中是否只读。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/ikvcollection/get_isreadonly/
@@ -19,9 +19,9 @@ virtual bool System::Collections::Generic::IKVCollection<T>::get_IsReadOnly() co
 
 ### ReturnValue
 
-如果容器是只读则为 true，否则为 false。
+如果容器只读则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

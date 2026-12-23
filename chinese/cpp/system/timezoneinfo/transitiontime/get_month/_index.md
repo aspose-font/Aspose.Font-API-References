@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::TransitionTime::get_Month 方法"
 linktitle: "get_Month"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::TransitionTime::get_Month 方法。返回在 C++ 中时间变更发生的月份的序号。"
+description: "System::TimeZoneInfo::TransitionTime::get_Month 方法。返回时间更改发生的年份中月份的序号（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system/timezoneinfo/transitiontime/get_month/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/transitiontime/get_month/
 int System::TimeZoneInfo::TransitionTime::get_Month() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)

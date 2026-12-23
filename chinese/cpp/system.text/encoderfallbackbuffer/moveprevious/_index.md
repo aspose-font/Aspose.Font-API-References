@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallbackBuffer::MovePrevious 方法"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderFallbackBuffer::MovePrevious 方法。在 C++ 中如果可能，将缓冲区位置向后移动一步。"
+description: "System::Text::EncoderFallbackBuffer::MovePrevious 方法。若可能，在 C++ 中将缓冲区位置向后移动一步。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/encoderfallbackbuffer/moveprevious/
@@ -21,7 +21,7 @@ virtual bool System::Text::EncoderFallbackBuffer::MovePrevious()=0
 
 如果已向后移动一步则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderFallbackBuffer](../)
 * Namespace [System::Text](../../)

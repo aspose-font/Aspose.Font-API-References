@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::get_ReflectedType 方法"
 linktitle: "get_ReflectedType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::MemberInfo::get_ReflectedType 方法。获取在 C++ 中的反射类型。"
+description: "System::Reflection::MemberInfo::get_ReflectedType 方法。获取 C++ 中的反射类型。"
 type: docs
 weight: 600
 url: /zh/cpp/system.reflection/memberinfo/get_reflectedtype/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.reflection/memberinfo/get_reflectedtype/
 ## MemberInfo::get_ReflectedType method
 
 
-获取反射类型的类型。
+获取反射的类型。
 
 ```cpp
 TypeInfo System::Reflection::MemberInfo::get_ReflectedType() const
@@ -21,7 +21,7 @@ TypeInfo System::Reflection::MemberInfo::get_ReflectedType() const
 
 反射类型信息。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [MemberInfo](../)

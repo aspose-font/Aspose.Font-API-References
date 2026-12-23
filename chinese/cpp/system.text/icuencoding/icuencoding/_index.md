@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::ICUEncoding 构造函数"
 linktitle: "ICUEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::ICUEncoding 构造函数. C++ 中的构造函数。"
+description: "System::Text::ICUEncoding::ICUEncoding 构造函数。C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/icuencoding/icuencoding/
@@ -19,9 +19,9 @@ System::Text::ICUEncoding::ICUEncoding(const Details::EncodingInfoInternal *enco
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| encoding_info | const Details::EncodingInfoInternal * | [Encoding](../../encoding/) 内部信息。 |
+| encoding_info | const Details::EncodingInfoInternal * | [Encoding](../../encoding/) 的内部信息。 |
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)

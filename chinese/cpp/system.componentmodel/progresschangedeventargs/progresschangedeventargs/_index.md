@@ -22,7 +22,7 @@ System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs(int p
 | progressPercentage | int | 已完成的异步任务的百分比。 |
 | userState | System::SharedPtr\<System::Object\> | 唯一的用户状态。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

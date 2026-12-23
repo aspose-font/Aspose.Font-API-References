@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator 构造函数"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator 构造函数。创建指定字典的值枚举器（C++）。"
+description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator 构造函数。在 C++ 中为指定的字典创建值枚举器。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/_valuecollection/enumerator/enumerator/
@@ -19,9 +19,9 @@ System::Collections::Generic::_ValueCollection<Dict>::Enumerator::Enumerator(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) 用于引用。 |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../../dictionary/) 用于参考。 |
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [_ValueCollection](../../)

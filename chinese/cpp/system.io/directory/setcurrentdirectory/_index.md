@@ -19,9 +19,9 @@ static void System::IO::Directory::SetCurrentDirectory(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 用于设为当前的目录路径 |
+| path | const String\& | 要设为当前的目录路径 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Directory](../)

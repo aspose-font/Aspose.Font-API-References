@@ -1,6 +1,6 @@
 ---
 title: "System::ComponentModel::TypeDescriptor::GetConverter 方法"
-linktitle: "获取转换器"
+linktitle: "GetConverter"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ComponentModel::TypeDescriptor::GetConverter 方法。C++ 中的 RTTI 信息。"
 type: docs
@@ -20,7 +20,7 @@ static System::SharedPtr<TypeConverter> System::ComponentModel::TypeDescriptor::
 
 
 获取特定类型的转换器；未实现。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TypeConverter](../../typeconverter/)

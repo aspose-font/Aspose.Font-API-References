@@ -1,10 +1,10 @@
 ---
 title: "System::Text::StringBuilder::Replace 方法"
-linktitle: "替换"
+linktitle: "Replace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::Replace 方法。替换 C++ 中通过构建器的字符。"
+description: "System::Text::StringBuilder::Replace 方法。替换构建器中的字符（C++）。"
 type: docs
-weight: 1500
+weight: 1600
 url: /zh/cpp/system.text/stringbuilder/replace/
 ---
 ## StringBuilder::Replace(char_t, char_t) method
@@ -26,9 +26,8 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,9 +52,8 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,16 +69,15 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oldString | const String\& | 用于替换的 [String](../../../system/string/)。 |
+| oldString | const String\& | [String](../../../system/string/) 用于替换。 |
 | newString | const String\& | 替换字符串。 |
 
 ### ReturnValue
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -97,7 +94,7 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oldString | const String\& | 用于替换的 [String](../../../system/string/)。 |
+| oldString | const String\& | [String](../../../system/string/) 用于替换。 |
 | newString | const String\& | 替换字符串。 |
 | 位置 | int | 构建器的替换范围起始位置。 |
 | count | int | 构建器的替换范围长度。 |
@@ -106,9 +103,8 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

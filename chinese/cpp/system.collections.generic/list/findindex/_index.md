@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::FindIndex 方法"
 linktitle: "FindIndex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::FindIndex 方法. 在 C++ 中查找符合特定谓词的元素。"
+description: "System::Collections::Generic::List::FindIndex 方法。 在 C++ 中查找符合特定谓词的元素。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.collections.generic/list/findindex/
@@ -19,15 +19,15 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startIndex | int | 搜索开始的索引。 |
+| startIndex | int | [Index](../../../system/index/) 用于开始搜索。 |
 | count | int | 要遍历的元素数量。 |
-| match | System::Predicate\<T\> | 用于检查元素的 [Predicate](../../../system/predicate/)。 |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) 用于检查元素。 |
 
 ### ReturnValue
 
-匹配元素的索引，若未找到则为 -1。
+[Index](../../../system/index/) of matching element or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [Predicate](../../../system/predicate/)
 * Class [List](../)
@@ -45,14 +45,14 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startIndex | int | 搜索开始的索引。 |
-| match | System::Predicate\<T\> | 用于检查元素的 [Predicate](../../../system/predicate/)。 |
+| startIndex | int | [Index](../../../system/index/) 用于开始搜索。 |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) 用于检查元素。 |
 
 ### ReturnValue
 
-匹配元素的索引，若未找到则为 -1。
+[Index](../../../system/index/) of matching element or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [Predicate](../../../system/predicate/)
 * Class [List](../)
@@ -70,13 +70,13 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | 用于检查元素的 [Predicate](../../../system/predicate/)。 |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) 用于检查元素。 |
 
 ### ReturnValue
 
-匹配元素的索引，若未找到则为 -1。
+[Index](../../../system/index/) of matching element or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [Predicate](../../../system/predicate/)
 * Class [List](../)

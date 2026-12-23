@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/queue/ienumerableptr/
 typedef SharedPtr<IEnumerable<T> > System::Collections::Generic::Queue< T >::IEnumerablePtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

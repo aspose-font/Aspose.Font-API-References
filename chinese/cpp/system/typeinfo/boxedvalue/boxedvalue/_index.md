@@ -2,7 +2,7 @@
 title: "System::TypeInfo::BoxedValue::BoxedValue 构造函数"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::BoxedValue::BoxedValue 构造函数。在 C++ 中填充适当的类型名称。"
+description: "System::TypeInfo::BoxedValue::BoxedValue 构造函数。填充 C++ 中的适当类型名称。"
 type: docs
 weight: 100
 url: /zh/cpp/system/typeinfo/boxedvalue/boxedvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/boxedvalue/boxedvalue/
 System::TypeInfo::BoxedValue<T>::BoxedValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../)
 * Namespace [System](../../../)

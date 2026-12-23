@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifont/get_metrics/
 virtual System::SharedPtr<IFontMetrics> Aspose::Font::IFont::get_Metrics()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontMetrics](../../ifontmetrics/)

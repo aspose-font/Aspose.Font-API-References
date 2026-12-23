@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/unmanagedmemorystream/get_length/
 virtual int64_t System::IO::UnmanagedMemoryStream::get_Length() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

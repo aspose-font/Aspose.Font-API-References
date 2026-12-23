@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::get_TypoAscender 方法"
 linktitle: "get_TypoAscender"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontMetrics::get_TypoAscender 方法。获取 TypoAscender 值（C++）。"
+description: "Aspose::Font::FontMetrics::get_TypoAscender 方法。获取 C++ 中的 TypoAscender 值。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font/fontmetrics/get_typoascender/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontmetrics/get_typoascender/
 double Aspose::Font::FontMetrics::get_TypoAscender() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

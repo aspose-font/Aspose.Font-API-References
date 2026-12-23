@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvalue/get_value/
 float Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_Value() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AxisValue](../)
 * Class [TtfStatTable](../../)

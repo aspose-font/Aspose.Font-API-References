@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::GetAscender 方法"
 linktitle: "GetAscender"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontMetrics::GetAscender 方法。返回特定字体大小的 ascender（在 C++ 中）。"
+description: "Aspose::Font::FontMetrics::GetAscender 方法。返回 C++ 中特定字体大小的 ascender。"
 type: docs
 weight: 1100
 url: /zh/cpp/aspose.font/fontmetrics/getascender/
@@ -25,7 +25,7 @@ double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
 
 上升线值。
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

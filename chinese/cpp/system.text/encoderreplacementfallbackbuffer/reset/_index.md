@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallbackBuffer::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::Reset 方法。将缓冲区重置为初始状态（在调用 Fallback() 之前），在 C++ 中。"
+description: "System::Text::EncoderReplacementFallbackBuffer::Reset 方法。在 C++ 中将缓冲区重置为初始状态（在调用 Fallback() 之前）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text/encoderreplacementfallbackbuffer/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoderreplacementfallbackbuffer/reset/
 virtual void System::Text::EncoderReplacementFallbackBuffer::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

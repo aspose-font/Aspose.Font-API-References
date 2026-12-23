@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::Read method"
-linktitle: "Read"
+title: "System::IO::BasicSTDIOStreamWrapper::Read 方法"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSTDIOStreamWrapper::Read method. 如果包装模式为二进制，则从流中读取指定数量的字节；否则，读取指定数量的字符并将其转换为 uint8_t 类型。将读取的结果写入指定的字节数组（C++）。"
+description: "System::IO::BasicSTDIOStreamWrapper::Read 方法。如果包装模式为二进制，则从流中读取指定数量的字节；否则，读取指定数量的字符并将其转换为 uint8_t 类型。将读取的结果写入 C++ 中指定的字节数组。"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/basicstdiostreamwrapper/read/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/basicstdiostreamwrapper/read/
 ## BasicSTDIOStreamWrapper::Read(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-如果包装模式是二进制，则从流中读取指定数量的字节；否则读取指定数量的字符并将其转换为 uint8_t 类型。将读取的结果写入指定的字节数组。
+如果包装模式为二进制，则从流中读取指定数量的字节；否则读取指定数量的字符并将其转换为 uint8_t 类型。将读取结果写入指定的字节数组。
 
 ```cpp
 virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -27,7 +27,7 @@ virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const Arr
 
 读取的字节数或字符数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BasicSTDIOStreamWrapper](../)
@@ -53,7 +53,7 @@ virtual int32_t System::IO::BasicSTDIOStreamWrapper<T, typename>::Read(const Sys
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)

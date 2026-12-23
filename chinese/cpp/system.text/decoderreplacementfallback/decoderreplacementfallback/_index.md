@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback constructor"
 linktitle: "DecoderReplacementFallback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback 构造函数。该构造函数在 C++ 中使用默认的 \\\"?\\\" 替换字符串。"
+description: "System::Text::DecoderReplacementFallback::DecoderReplacementFallback 构造函数。构造函数在 C++ 中使用默认的 \"?\" 替换字符串。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
 System::Text::DecoderReplacementFallback::DecoderReplacementFallback()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DecoderReplacementFallback](../)
 * Namespace [System::Text](../../)
@@ -35,7 +35,7 @@ System::Text::DecoderReplacementFallback::DecoderReplacementFallback(const Strin
 | --- | --- | --- |
 | replacement_ | const String\& | 替换字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DecoderReplacementFallback](../)

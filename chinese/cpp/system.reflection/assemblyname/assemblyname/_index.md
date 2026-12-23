@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyName::AssemblyName 构造函数"
 linktitle: "AssemblyName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::AssemblyName::AssemblyName 构造函数。C++ 中的构造函数。"
+description: "System::Reflection::AssemblyName::AssemblyName 构造函数。用于在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.reflection/assemblyname/assemblyname/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/assemblyname/assemblyname/
 System::Reflection::AssemblyName::AssemblyName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AssemblyName](../)
 * Namespace [System::Reflection](../../)
@@ -35,7 +35,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name)
 | --- | --- | --- |
 | name | const String\& | [Assembly](../../assembly/) 名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AssemblyName](../)
@@ -56,7 +56,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name, const Version
 | name | const String\& | [Assembly](../../assembly/) 名称。 |
 | version | const Version\& | [Assembly](../../assembly/) 版本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Version](../../../system/version/)

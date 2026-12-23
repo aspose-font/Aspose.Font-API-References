@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::UTF7Encoding::Equals 方法。比较 C++ 中的对象。"
+description: "System::Text::UTF7Encoding::Equals 方法。在 C++ 中与对象进行比较。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/utf7encoding/equals/
@@ -23,12 +23,11 @@ bool System::Text::UTF7Encoding::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-如果 **obj** 是具有相同参数的 [UTF7Encoding](../)，则为 True；否则为 false。
+如果 **obj** 是具有相同参数的 [UTF7Encoding](../)，则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::File::Move 方法"
-linktitle: "移动"
+linktitle: "Move"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::File::Move 方法。将指定的文件移动到 C++ 中的新位置。"
+description: "System::IO::File::Move 方法。将指定文件移动到新位置（在 C++ 中）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.io/file/move/
@@ -22,7 +22,7 @@ static void System::IO::File::Move(const String &sourceFileName, const String &d
 | sourceFileName | const String\& | 要移动的文件 |
 | destFileName | const String\& | 由 **sourceFileName** 引用的文件的新位置 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [File](../)

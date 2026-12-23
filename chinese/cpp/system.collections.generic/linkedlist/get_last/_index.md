@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::get_Last 方法"
 linktitle: "get_Last"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::get_Last 方法。获取指向列表中最后一个元素的指针（在 C++ 中）。"
+description: "System::Collections::Generic::LinkedList::get_Last 方法。获取 C++ 中列表中最后一个元素的指针。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.collections.generic/linkedlist/get_last/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/get_last/
 ## LinkedList::get_Last method
 
 
-获取列表中最后一个元素的指针。
+获取指向列表中最后一个元素的指针。
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::get_Last() const
@@ -21,7 +21,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::get_La
 
 列表中的最后一个元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)

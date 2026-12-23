@@ -1,8 +1,8 @@
 ---
 title: "System::Text::DecoderReplacementFallbackBuffer::Fallback 方法"
-linktitle: "Fallback"
+linktitle: "回退"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::Fallback 方法。处理 C++ 中的解码失败。"
+description: "System::Text::DecoderReplacementFallbackBuffer::Fallback 方法。处理在 C++ 中的解码失败。"
 type: docs
 weight: 200
 url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/fallback/
@@ -24,9 +24,9 @@ virtual bool System::Text::DecoderReplacementFallbackBuffer::Fallback(ArrayPtr<u
 
 ### ReturnValue
 
-如果提供了替换字符串且非空，则为 true；否则为 false。
+如果提供了替换字符串且不为空，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [DecoderReplacementFallbackBuffer](../)

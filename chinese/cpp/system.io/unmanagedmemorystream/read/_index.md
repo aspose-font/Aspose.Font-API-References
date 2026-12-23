@@ -1,6 +1,6 @@
 ---
 title: "System::IO::UnmanagedMemoryStream::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::UnmanagedMemoryStream::Read 方法。读取流中指定数量的字节，并将其写入 C++ 中指定的字节数组。"
 type: docs
@@ -27,7 +27,7 @@ virtual int32_t System::IO::UnmanagedMemoryStream::Read(const ArrayPtr<uint8_t> 
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UnmanagedMemoryStream](../)
@@ -53,7 +53,7 @@ virtual int32_t System::IO::UnmanagedMemoryStream::Read(const System::Details::A
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

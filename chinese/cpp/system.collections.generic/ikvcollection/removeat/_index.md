@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IKVCollection::RemoveAt 方法"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IKVCollection::RemoveAt 方法。在 C++ 中删除指定位置的项目。"
+description: "System::Collections::Generic::IKVCollection::RemoveAt 方法。 在 C++ 中删除指定位置的项目。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.generic/ikvcollection/removeat/
@@ -19,9 +19,9 @@ virtual void System::Collections::Generic::IKVCollection<T>::RemoveAt(int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要删除元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于删除元素的索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

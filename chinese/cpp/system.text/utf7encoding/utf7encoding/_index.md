@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/utf7encoding/utf7encoding/
 System::Text::UTF7Encoding::UTF7Encoding()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
@@ -35,7 +35,7 @@ System::Text::UTF7Encoding::UTF7Encoding(bool allow_optionals)
 | --- | --- | --- |
 | allow_optionals | bool | 是否对允许保持未编码的字符进行编码（false），或保持原样（true）。 |
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

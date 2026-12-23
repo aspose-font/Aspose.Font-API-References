@@ -21,7 +21,7 @@ int32_t System::Collections::Generic::BaseDictionary<Map>::get_Count() const ove
 
 当前持有的元素（键值对）数量。
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplValueType::RemoveAt 方法"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplValueType::RemoveAt 方法。删除 C++ 中指定位置的项。"
+description: "System::Collections::IListImplValueType::RemoveAt 方法。 在 C++ 中删除指定位置的项。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.collections/ilistimplvaluetype/removeat/
@@ -19,9 +19,9 @@ virtual void System::Collections::IListImplValueType<T>::RemoveAt(int index) ove
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要删除项的索引位置。 |
+| index | int | [Index](../../../system/index/) 用于删除项。 |
 
-## 另见
+## 另请参阅
 
 * Class [IListImplValueType](../)
 * Namespace [System::Collections](../../)

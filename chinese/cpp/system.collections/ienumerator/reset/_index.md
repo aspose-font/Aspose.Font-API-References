@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IEnumerator::Reset 方法。将枚举器重置到 C++ 中第一个元素之前的位置。"
+description: "System::Collections::IEnumerator::Reset 方法。将枚举器重置到第一个元素之前的位置（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections/ienumerator/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/ienumerator/reset/
 virtual void System::Collections::IEnumerator::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections](../../)

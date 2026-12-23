@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallbackBuffer::Reset method"
+title: "System::Text::DecoderReplacementFallbackBuffer::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::Reset 方法。将缓冲区在 C++ 中重置为初始状态（在调用 Fallback() 之前）。"
+description: "System::Text::DecoderReplacementFallbackBuffer::Reset 方法。在 C++ 中将缓冲区重置为初始状态（在调用 Fallback() 之前）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/reset/
 virtual void System::Text::DecoderReplacementFallbackBuffer::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DecoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

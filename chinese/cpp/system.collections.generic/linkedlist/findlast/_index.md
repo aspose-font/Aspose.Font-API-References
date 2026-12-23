@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::FindLast method"
+title: "System::Collections::Generic::LinkedList::FindLast 方法"
 linktitle: "FindLast"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::FindLast method. 在列表中执行反向查找元素（C++）。"
+description: "System::Collections::Generic::LinkedList::FindLast 方法。执行在列表中逆向查找元素的操作（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.collections.generic/linkedlist/findlast/
@@ -19,13 +19,13 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::FindLa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 元素 | const T\& | 要查找的元素。 |
+| element | const T\& | 要查找的元素。 |
 
 ### ReturnValue
 
-如果找到 **element**，则返回已找到的节点；否则返回 nullptr。
+如果找到 **element**，则返回已找到的节点，否则返回 nullptr。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)

@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetInvalidPathChars 方法"
 linktitle: "GetInvalidPathChars"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Path::GetInvalidPathChars 方法。返回一个数组，包含 C++ 中路径名称不允许使用的字符。"
+description: "System::IO::Path::GetInvalidPathChars 方法。返回一个包含路径名称中不允许使用的字符的数组（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.io/path/getinvalidpathchars/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/path/getinvalidpathchars/
 ## Path::GetInvalidPathChars method
 
 
-返回一个包含路径名中不允许使用的字符的数组。
+返回一个数组，包含路径名中不允许使用的字符。
 
 ```cpp
 static ArrayPtr<char_t> System::IO::Path::GetInvalidPathChars()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Path](../)

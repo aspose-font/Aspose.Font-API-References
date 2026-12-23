@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate 方法"
 linktitle: "set_TrustServerCertificate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate 方法。确定在 C++ 中连接是否使用受信任的服务器证书进行保护。"
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate 方法。确定连接是否使用受信任的服务器证书进行保护（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercertificate/
@@ -19,9 +19,9 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertifi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则启用受信任的服务器证书；否则禁用它。 |
+| value | bool | 如果为 true，则启用受信任的服务器证书；否则禁用。 |
 
-## 另见
+## 另请参阅
 
 * Class [SqlConnectionStringBuilder](../)
 * Namespace [System::Data::SqlClient](../../)

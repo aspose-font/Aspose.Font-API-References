@@ -25,7 +25,7 @@ int System::Text::UTF7Encoding::GetMaxCharCount(int byte_count) override
 
 足以解码任意给定字符长度字符串的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

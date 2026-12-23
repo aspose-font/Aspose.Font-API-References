@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::Reference::operator bool 方法"
 linktitle: "operator bool"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::Reference::operator bool 方法。将引用的值转换为 C++ 中的 bool 类型。"
+description: "System::Collections::BitArray::Reference::operator bool 方法。将引用的值转换为 bool（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections/bitarray/reference/operatorbool/
@@ -21,7 +21,7 @@ System::Collections::BitArray::Reference::operator bool() const
 
 如果位非零则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Class [BitArray](../../)

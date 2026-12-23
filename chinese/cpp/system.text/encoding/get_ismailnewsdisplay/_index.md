@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_IsMailNewsDisplay 方法"
 linktitle: "get_IsMailNewsDisplay"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_IsMailNewsDisplay 方法。检查编码是否可以在邮件客户端中用于显示内容（C++）。"
+description: "System::Text::Encoding::get_IsMailNewsDisplay 方法。检查在 C++ 中编码是否可以在邮件客户端用于显示内容。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.text/encoding/get_ismailnewsdisplay/
@@ -19,9 +19,9 @@ virtual bool System::Text::Encoding::get_IsMailNewsDisplay()
 
 ### ReturnValue
 
-如果编码可以在邮件客户端中用于显示内容，则为 true；否则为 false。
+如果编码可以在邮件客户端用于显示内容，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

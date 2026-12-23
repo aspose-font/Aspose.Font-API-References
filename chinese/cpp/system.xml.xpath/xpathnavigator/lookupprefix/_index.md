@@ -25,7 +25,7 @@ String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceU
 
 一个包含指定命名空间 URI 所分配的命名空间前缀的 [String](../../../system/string/)；如果未为指定的命名空间 URI 分配前缀，则为 [String::Empty](../../../system/string/empty/)。返回的 [String](../../../system/string/) 已原子化。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

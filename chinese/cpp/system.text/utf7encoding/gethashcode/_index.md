@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/utf7encoding/gethashcode/
 ## UTF7Encoding::GetHashCode method
 
 
-获取编码的哈希码。
+获取编码哈希码。
 
 ```cpp
 int System::Text::UTF7Encoding::GetHashCode() const override
@@ -21,7 +21,7 @@ int System::Text::UTF7Encoding::GetHashCode() const override
 
 哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

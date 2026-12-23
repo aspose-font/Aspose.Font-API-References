@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontEnvironment::ParsingStrictness 枚举"
 linktitle: "ParsingStrictness"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontEnvironment::ParsingStrictness enum. C++ 中的解析严格性类型。"
+description: "Aspose::Font::FontEnvironment::ParsingStrictness 枚举。C++ 中的解析严格性类型。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font/fontenvironment/parsingstrictness/
@@ -23,7 +23,7 @@ enum class ParsingStrictness
 | 严格 | 0 | 指定严格类型。 |
 | 宽容 | 1 | 指定宽容类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [FontEnvironment](../)
 * Namespace [Aspose::Font](../../)

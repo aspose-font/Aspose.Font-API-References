@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::LineTo::get_X 方法"
 linktitle: "get_X"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::LineTo::get_X 方法。获取 C++ 中的 x 坐标。"
+description: "Aspose::Font::RenderingPath::LineTo::get_X 方法。在 C++ 中获取 x 坐标。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.renderingpath/lineto/get_x/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/lineto/get_x/
 double Aspose::Font::RenderingPath::LineTo::get_X() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LineTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

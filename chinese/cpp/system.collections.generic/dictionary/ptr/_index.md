@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::Ptr typedef. C++ 中的指针类型。"
+description: "System::Collections::Generic::Dictionary::Ptr typedef。C++ 中的指针类型。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections.generic/dictionary/ptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/ptr/
 typedef SharedPtr< Dictionary<TKey, TValue> > System::Collections::Generic::Dictionary< TKey, TValue >::Ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

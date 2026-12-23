@@ -19,14 +19,14 @@ virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | 包含用于验证 [XPathNavigator](../) 中 XML 数据的模式的 XmlSchemaSet。 |
+| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | 包含用于验证 [XPathNavigator](../) 中包含的 XML 数据的模式的 XmlSchemaSet。 |
 | validationEventHandler | System::Xml::Schema::ValidationEventHandler | 接收有关模式验证警告和错误信息的 ValidationEventHandler。 |
 
 ### ReturnValue
 
 **true** if no schema validation errors occurred; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../../../system.xml.schema/xmlschemaset/)

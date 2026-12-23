@@ -1,6 +1,6 @@
 ---
 title: "System::IO::File::Encrypt 方法"
-linktitle: "Encrypt"
+linktitle: "加密"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::File::Encrypt 方法。未在 C++ 中实现。"
 type: docs
@@ -17,7 +17,7 @@ static void System::IO::File::Encrypt(const String &path)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [File](../)

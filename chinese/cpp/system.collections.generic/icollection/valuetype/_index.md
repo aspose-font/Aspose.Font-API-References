@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ValueType 类型别名"
+title: "System::Collections::Generic::ICollection::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::ValueType 类型别名。C++ 中的 RTTI 信息。"
+description: "System::Collections::Generic::ICollection::ValueType typedef. C++ 中的 RTTI 信息。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/icollection/valuetype/
@@ -20,7 +20,7 @@ typedef T System::Collections::Generic::ICollection< T >::ValueType
 
 
 值类型名称。
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)

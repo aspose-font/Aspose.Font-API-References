@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/binaryreader/readuint32/
 ## BinaryReader::ReadUInt32 method
 
 
-从输入流读取 4 字节，并将其作为无符号 32 位整数值返回。
+从输入流读取 4 个字节，并将其作为无符号 32 位整数返回。
 
 ```cpp
 virtual uint32_t System::IO::BinaryReader::ReadUInt32()
@@ -21,7 +21,7 @@ virtual uint32_t System::IO::BinaryReader::ReadUInt32()
 
 读取的无符号 32 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

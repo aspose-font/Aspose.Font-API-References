@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontBBox::get_YMax 方法"
 linktitle: "get_YMax"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontBBox::get_YMax 方法。获取在 C++ 中的 YMax 值。"
+description: "Aspose::Font::FontBBox::get_YMax 方法。获取 C++ 中的 YMax 值。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font/fontbbox/get_ymax/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontbbox/get_ymax/
 double Aspose::Font::FontBBox::get_YMax() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontBBox](../)
 * Namespace [Aspose::Font](../../)

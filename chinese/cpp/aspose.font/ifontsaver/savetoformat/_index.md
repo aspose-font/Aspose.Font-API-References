@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSaver::SaveToFormat 方法"
 linktitle: "SaveToFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::IFontSaver::SaveToFormat 方法。将在 C++ 中将 Font 保存为指定的格式。"
+description: "Aspose::Font::IFontSaver::SaveToFormat 方法。在 C++ 中将 Font 保存为指定的格式。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font/ifontsaver/savetoformat/
@@ -13,16 +13,16 @@ url: /zh/cpp/aspose.font/ifontsaver/savetoformat/
 将 [Font](../../font/) 保存为指定的格式。
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::SaveToFormat(System::SharedPtr<System::IO::Stream> stream, FontSavingFormats outFormat)=0
+virtual void Aspose::Font::IFontSaver::SaveToFormat(const System::SharedPtr<System::IO::Stream> &stream, FontSavingFormats outFormat)=0
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | System::SharedPtr\<System::IO::Stream\> | 保存 font 的流 |
+| 流 | const System::SharedPtr\<System::IO::Stream\>\& | 保存字体的流 |
 | outFormat | FontSavingFormats | 所需格式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

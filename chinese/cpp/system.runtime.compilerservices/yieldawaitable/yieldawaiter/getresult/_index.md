@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/getresu
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::GetResult() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [YieldAwaiter](../)
 * Class [YieldAwaitable](../../)

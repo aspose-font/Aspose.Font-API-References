@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerator/ienumerator/
 System::Collections::Generic::IEnumerator<T>::IEnumerator()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

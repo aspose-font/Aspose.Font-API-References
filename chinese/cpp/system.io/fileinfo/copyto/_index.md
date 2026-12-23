@@ -1,5 +1,5 @@
 ---
-title: "System::IO::FileInfo::CopyTo method"
+title: "System::IO::FileInfo::CopyTo 方法"
 linktitle: "CopyTo"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::FileInfo::CopyTo 方法。将当前对象所表示的文件复制到指定位置。如果目标文件已存在，复制将在 C++ 中失败。"
@@ -23,9 +23,9 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName)
 
 ### ReturnValue
 
-表示副本的 [FileInfo](../) 对象
+一个表示复制的 [FileInfo](../) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)
@@ -35,7 +35,7 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName)
 ## FileInfo::CopyTo(const String\&, bool) method
 
 
-将当前对象表示的文件复制到指定位置。参数指定是否应覆盖已存在的目标文件。
+将当前对象表示的文件复制到指定位置。一个参数指示是否应覆盖已存在的目标文件。
 
 ```cpp
 FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwrite)
@@ -45,13 +45,13 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwr
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | destFileName | const String\& | 目标文件名 |
-| 覆盖 | bool | 如果应覆盖已存在的目标文件则为 True，若目标文件已存在且复制应失败则为 false |
+| 覆盖 | bool | 如果应覆盖已存在的目标文件则为 true，如果目标文件已存在且复制应失败则为 false |
 
 ### ReturnValue
 
-表示副本的 [FileInfo](../) 对象
+一个表示复制的 [FileInfo](../) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [FileInfoPtr](../../../system/fileinfoptr/)
 * Class [String](../../../system/string/)

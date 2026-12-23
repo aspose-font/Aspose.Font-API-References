@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion method"
 linktitle: "get_SoapVersion"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion method. 获取 C++ 中的 SOAP 版本。"
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion method. 在 C++ 中获取 SOAP 版本。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/get_soapversion/
@@ -21,7 +21,7 @@ SoapProtocolVersion System::Web::Services::Protocols::SoapHttpClientProtocol::ge
 
 SOAP 版本。
 
-## 另见
+## 另请参阅
 
 * Enum [SoapProtocolVersion](../../soapprotocolversion/)
 * Class [SoapHttpClientProtocol](../)

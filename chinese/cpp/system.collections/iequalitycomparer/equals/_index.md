@@ -24,15 +24,14 @@ virtual bool System::Collections::IEqualityComparer::Equals(const SharedPtr<Obje
 
 ### ReturnValue
 
-如果对象被视为相等则为真，否则为假。
+如果对象被视为相等则为 true，否则为 false。
 ## 备注
 
 
 检查两个对象是否相等。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

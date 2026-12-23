@@ -2,9 +2,9 @@
 title: "System::Text::Encoding::DEFAULT_CODE_PAGE 字段"
 linktitle: "DEFAULT_CODE_PAGE"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::DEFAULT_CODE_PAGE 字段. C++ 中的默认代码页值。"
+description: "System::Text::Encoding::DEFAULT_CODE_PAGE 字段。C++ 中的默认代码页值。"
 type: docs
-weight: 4300
+weight: 4400
 url: /zh/cpp/system.text/encoding/default_code_page/
 ---
 ## DEFAULT_CODE_PAGE field
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoding/default_code_page/
 static int System::Text::Encoding::DEFAULT_CODE_PAGE
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

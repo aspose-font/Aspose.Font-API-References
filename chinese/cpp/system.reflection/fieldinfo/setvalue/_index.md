@@ -2,7 +2,7 @@
 title: "System::Reflection::FieldInfo::SetValue 方法"
 linktitle: "SetValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::FieldInfo::SetValue 方法。将属性值设置到特定对象（在 C++ 中）。"
+description: "System::Reflection::FieldInfo::SetValue 方法。将属性值设置到特定对象中（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.reflection/fieldinfo/setvalue/
@@ -19,10 +19,10 @@ void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Obj
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 用于写入属性的对象。 |
-| 值 | const System::SharedPtr\<System::Object\>\& | 要设置的属性值。 |
+| obj | const System::SharedPtr\<System::Object\>\& | 用于写入属性的 [Object](../../../system/object/)。 |
+| value | const System::SharedPtr\<System::Object\>\& | 要设置的属性值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

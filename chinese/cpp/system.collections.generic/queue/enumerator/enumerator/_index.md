@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Queue::Enumerator::Enumerator 构造函数"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::Queue::Enumerator::Enumerator 构造函数。构造指向特定队列的枚举器（C++）。"
 type: docs
@@ -21,7 +21,7 @@ System::Collections::Generic::Queue<T>::Enumerator::Enumerator(const ThisPtr &da
 | --- | --- | --- |
 | data | const ThisPtr\& | [Queue](../../) 用于指向。 |
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [Queue](../../)

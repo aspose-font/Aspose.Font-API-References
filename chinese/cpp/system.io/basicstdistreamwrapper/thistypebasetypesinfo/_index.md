@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo 类型定义"
+title: "System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo typedef"
 linktitle: "ThisTypeBaseTypesInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 System::IO::BasicSTDIStreamWrapper 类的 System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo 类型定义。"
+description: "如何在 C++ 中使用 System::IO::BasicSTDIStreamWrapper 类的 System::IO::BasicSTDIStreamWrapper::ThisTypeBaseTypesInfo typedef。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.io/basicstdistreamwrapper/thistypebasetypesinfo/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdistreamwrapper/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::BasicSTDIStreamWrapper< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)

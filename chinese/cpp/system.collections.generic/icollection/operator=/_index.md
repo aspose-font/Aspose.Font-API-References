@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::operator= 方法"
+title: "System::Collections::Generic::ICollection::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::operator= 方法。移动赋值运算符（C++）。"
+description: "System::Collections::Generic::ICollection::operator= method. C++ 中的移动赋值运算符。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections.generic/icollection/operator=/
@@ -19,11 +19,10 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICol
 
 ### ReturnValue
 
-对 this 的引用。
+对本身的引用。
 
-## 另见
+## 另请参阅
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,11 +38,10 @@ ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollectio
 
 ### ReturnValue
 
-对 this 的引用。
+对本身的引用。
 
-## 另见
+## 另请参阅
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

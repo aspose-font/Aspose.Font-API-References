@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetTempFileName_ 方法"
 linktitle: "GetTempFileName_"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Path::GetTempFileName_ 方法。创建一个具有唯一名称的新文件，并在 C++ 中返回其完整路径。"
+description: "System::IO::Path::GetTempFileName_ 方法。创建一个具有唯一名称的新文件，并返回其完整路径（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/path/gettempfilename_/
@@ -21,7 +21,7 @@ static String System::IO::Path::GetTempFileName_()
 
 已创建文件的完整路径
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Path](../)

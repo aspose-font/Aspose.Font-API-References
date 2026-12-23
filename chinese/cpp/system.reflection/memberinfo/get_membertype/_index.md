@@ -10,7 +10,7 @@ url: /zh/cpp/system.reflection/memberinfo/get_membertype/
 ## MemberInfo::get_MemberType method
 
 
-获取一个指示成员类型（方法、构造函数、事件等）的 [System::Reflection::MemberTypes](../../membertypes/) 值。
+获取一个指向 [System::Reflection::MemberTypes](../../membertypes/) 的值，指示成员的类型——方法、构造函数、事件等。
 
 ```cpp
 virtual MemberTypes System::Reflection::MemberInfo::get_MemberType() const =0
@@ -21,7 +21,7 @@ virtual MemberTypes System::Reflection::MemberInfo::get_MemberType() const =0
 
 [System::Reflection::MemberTypes](../../membertypes/) value indicating the type of member.
 
-## 另见
+## 另请参阅
 
 * Enum [MemberTypes](../../membertypes/)
 * Class [MemberInfo](../)

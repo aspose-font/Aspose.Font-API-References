@@ -1,6 +1,6 @@
 ---
 title: "System::IO::UnmanagedMemoryStream::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::UnmanagedMemoryStream::Write 方法。未在 C++ 中实现。"
 type: docs
@@ -17,7 +17,7 @@ virtual void System::IO::UnmanagedMemoryStream::Write(const ArrayPtr<uint8_t> &b
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UnmanagedMemoryStream](../)
@@ -33,7 +33,7 @@ virtual void System::IO::UnmanagedMemoryStream::Write(const System::Details::Arr
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/iterator/
 typedef list_t::iterator System::Collections::Generic::LinkedList< T >::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

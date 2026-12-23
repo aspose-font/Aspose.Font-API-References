@@ -19,9 +19,9 @@ virtual System::Xml::XPath::XPathResultType System::Xml::Xsl::IXsltContextFuncti
 
 ### ReturnValue
 
-表示函数返回的 [XPath](../../../system.xml.xpath/) 类型的 XPathResultType。
+一个表示函数返回的 [XPath](../../../system.xml.xpath/) 类型的 XPathResultType。
 
-## 另见
+## 另请参阅
 
 * Enum [XPathResultType](../../../system.xml.xpath/xpathresulttype/)
 * Class [IXsltContextFunction](../)

@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecode 方法"
 linktitle: "UrlDecode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::UrlDecode 方法。对 C++ 中的字节数组解码 URI 片段。"
+description: "System::Web::HttpUtility::UrlDecode 方法。 在 C++ 中从字节数组解码 URI 片段。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web/httputility/urldecode/
@@ -26,7 +26,7 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -56,7 +56,7 @@ static String System::Web::HttpUtility::UrlDecode(const System::ArrayPtr<uint8_t
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -77,13 +77,13 @@ static String System::Web::HttpUtility::UrlDecode(String str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | String | 已编码的 URI 片段。 |
+| str | 字符串 | 已编码的 URI 片段。 |
 
 ### ReturnValue
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpUtility](../)
@@ -101,14 +101,14 @@ static String System::Web::HttpUtility::UrlDecode(String str, System::SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | String | 已编码的 URI 片段。 |
+| str | 字符串 | 已编码的 URI 片段。 |
 | e | System::SharedPtr\<Text::Encoding\> | 要使用的编码。 |
 
 ### ReturnValue
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

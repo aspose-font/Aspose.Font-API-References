@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredbillingservice/_uploadcustomerdata/
 void Aspose::Font::MeteredBillingService::_UploadCustomerData(System::Decimal count, int64_t credit)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [MeteredBillingService](../)

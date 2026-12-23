@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font/ifont/set_fontfamily/
 ## IFont::set_FontFamily method
 
 
-设置 [Font](../../font/) 家族。
+设置 [Font](../../font/) 字体族。
 
 ```cpp
 virtual void Aspose::Font::IFont::set_FontFamily(System::String value)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IFont](../)

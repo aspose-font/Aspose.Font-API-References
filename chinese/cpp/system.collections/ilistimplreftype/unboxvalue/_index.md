@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::UnboxValue 方法"
 linktitle: "UnboxValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplRefType::UnboxValue 方法。将对象值转换为特定类型的引用，在 C++ 中。"
+description: "System::Collections::IListImplRefType::UnboxValue 方法。在 C++ 中将对象值转换为特定类型引用。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections/ilistimplreftype/unboxvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/ilistimplreftype/unboxvalue/
 static System::SharedPtr<T> System::Collections::IListImplRefType<T>::UnboxValue(System::SharedPtr<System::Object> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

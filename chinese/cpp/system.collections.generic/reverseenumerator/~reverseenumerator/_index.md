@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/reverseenumerator/~reverseenumerator/
 virtual System::Collections::Generic::ReverseEnumerator<Container, Element>::~ReverseEnumerator()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReverseEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

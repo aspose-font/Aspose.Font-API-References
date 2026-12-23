@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/hashset/thistype/
 自身类型。
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisType =  System::Collections::Generic::HashSet<T>
+using System::Collections::Generic::HashSet< T >::ThisType = System::Collections::Generic::HashSet<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashSet](../)
 * Namespace [System::Collections::Generic](../../)

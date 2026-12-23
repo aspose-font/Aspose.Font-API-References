@@ -21,12 +21,12 @@ System::ComponentModel::RunWorkerCompletedEventArgs::RunWorkerCompletedEventArgs
 | --- | --- | --- |
 | result | const System::SharedPtr\<System::Object\>\& | 异步操作的结果。 |
 | 错误 | const System::Exception\& | 在异步操作期间发生的任何错误。 |
-| 已取消 | bool | 指示异步操作是否已取消的值。 |
+| 已取消 | bool | 一个值，指示异步操作是否已取消。 |
 ## 备注
 
 
-构造函数
-## 另见
+Constructor
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

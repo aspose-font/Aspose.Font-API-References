@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetCallingAssembly 方法"
+title: "System::Reflection::Assembly::GetCallingAssembly method"
 linktitle: "GetCallingAssembly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::GetCallingAssembly 方法。获取 C++ 中的调用程序集。"
+description: "System::Reflection::Assembly::GetCallingAssembly method. 获取 C++ 中的调用程序集。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.reflection/assembly/getcallingassembly/
@@ -21,10 +21,9 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetCallingAssem
 
 指向调用程序集的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

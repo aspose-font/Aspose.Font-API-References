@@ -19,13 +19,13 @@ static ArrayPtr<uint8_t> System::IO::File::ReadAllBytes(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要读取的文件路径 |
+| path | const String\& | 要读取的文件路径 |
 
 ### ReturnValue
 
-包含文件内容的字节数组
+一个包含文件内容的字节数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

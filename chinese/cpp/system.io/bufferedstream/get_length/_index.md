@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/bufferedstream/get_length/
 virtual int64_t System::IO::BufferedStream::get_Length() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BufferedStream](../)
 * Namespace [System::IO](../../)

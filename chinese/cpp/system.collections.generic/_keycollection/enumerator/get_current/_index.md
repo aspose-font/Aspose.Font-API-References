@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current 方法"
 linktitle: "get_Current"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current 方法。获取当前键（C++）。"
+description: "System::Collections::Generic::_KeyCollection::Enumerator::get_Current 方法。获取 C++ 中的当前键。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/_keycollection/enumerator/get_current/
@@ -21,7 +21,7 @@ MakeConstRef_t<TKey> System::Collections::Generic::_KeyCollection<Dict>::Enumera
 
 当前键。
 
-## 另见
+## 另请参阅
 
 * Typedef [MakeConstRef_t](../../../../system/makeconstref_t/)
 * Typedef [TKey](../../tkey/)

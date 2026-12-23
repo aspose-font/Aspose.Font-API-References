@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/binaryreader/readint16/
 ## BinaryReader::ReadInt16 method
 
 
-从输入流读取 2 字节并将其作为 16 位整数值返回。
+从输入流读取 2 个字节，并将其作为 16 位整数返回。
 
 ```cpp
 virtual int16_t System::IO::BinaryReader::ReadInt16()
@@ -21,7 +21,7 @@ virtual int16_t System::IO::BinaryReader::ReadInt16()
 
 读取的 16 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

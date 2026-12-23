@@ -20,7 +20,7 @@ typedef Detail::BitsetType System::Collections::BitArray::bitset
 
 
 底层数据类型。
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

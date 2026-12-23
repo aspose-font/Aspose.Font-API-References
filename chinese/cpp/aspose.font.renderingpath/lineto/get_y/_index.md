@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::LineTo::get_Y 方法"
 linktitle: "get_Y"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::LineTo::get_Y 方法。获取 C++ 中的 y 坐标。"
+description: "Aspose::Font::RenderingPath::LineTo::get_Y 方法。在 C++ 中获取 y 坐标。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.renderingpath/lineto/get_y/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/lineto/get_y/
 double Aspose::Font::RenderingPath::LineTo::get_Y() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LineTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

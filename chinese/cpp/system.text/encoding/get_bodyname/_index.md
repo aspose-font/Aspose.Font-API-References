@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_BodyName 方法"
 linktitle: "get_BodyName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_BodyName 方法。在 C++ 中获取邮件代理正文兼容的编码名称。"
+description: "System::Text::Encoding::get_BodyName 方法。获取 C++ 中邮件代理正文兼容的编码名称。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/encoding/get_bodyname/
@@ -21,7 +21,7 @@ virtual String System::Text::Encoding::get_BodyName()
 
 编码名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Encoding](../)

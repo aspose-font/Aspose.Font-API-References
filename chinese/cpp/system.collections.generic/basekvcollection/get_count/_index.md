@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseKVCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseKVCollection::get_Count 方法。 获取 C++ 中的元素数量。"
+description: "System::Collections::Generic::BaseKVCollection::get_Count 方法。获取 C++ 中的元素数量。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/basekvcollection/get_count/
@@ -21,7 +21,7 @@ virtual int System::Collections::Generic::BaseKVCollection<Dict, KV>::get_Count(
 
 包装字典中的元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [BaseKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

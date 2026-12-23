@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction 方法"
 linktitle: "set_Direction"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction 方法。设置 C++ 中的 SOAP 头方向。"
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction 方法。设置 C++ 中的 SOAP 标头方向。"
 type: docs
 weight: 500
 url: /zh/cpp/system.web.services.protocols/soapheaderattribute/set_direction/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapheaderattribute/set_direction/
 ## SoapHeaderAttribute::set_Direction method
 
 
-设置 SOAP 标头方向。
+设置 SOAP 头的方向。
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction(SoapHeaderDirection value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_Direction(SoapHe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SoapHeaderDirection | 必须设置的值。 |
+| value | SoapHeaderDirection | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapHeaderAttribute](../)

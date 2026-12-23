@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_Metrics 方法"
 linktitle: "get_Metrics"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Font::get_Metrics 方法。获取 C++ 中的 Font 度量。"
+description: "Aspose::Font::Font::get_Metrics 方法。获取 C++ 中的字体度量。"
 type: docs
 weight: 1200
 url: /zh/cpp/aspose.font/font/get_metrics/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/font/get_metrics/
 System::SharedPtr<IFontMetrics> Aspose::Font::Font::get_Metrics() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontMetrics](../../ifontmetrics/)

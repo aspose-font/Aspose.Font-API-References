@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm 方法"
 linktitle: "set_DigestAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm 方法。设置在 C++ 中用于签名的哈希算法。"
+description: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm 方法。设置用于签名的哈希算法（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography.pkcs/cmssigner/set_digestalgorithm/
@@ -21,7 +21,7 @@ void System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm(const 
 | --- | --- | --- |
 | value | const SharedPtr\<Oid\>\& | [Oid](../../../system.security.cryptography/oid/) 算法指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../../system.security.cryptography/oid/)

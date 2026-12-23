@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font/fontenvironment/get_current/
 static System::SharedPtr<FontEnvironment> Aspose::Font::FontEnvironment::get_Current()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontEnvironment](../)
 * Class [FontEnvironment](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

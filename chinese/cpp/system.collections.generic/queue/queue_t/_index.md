@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::queue_t 类型定义"
+title: "System::Collections::Generic::Queue::queue_t typedef"
 linktitle: "queue_t"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Queue::queue_t 类型定义。 在 C++ 中的 RTTI 信息。"
+description: "System::Collections::Generic::Queue::queue_t typedef. C++ 中的 RTTI 信息。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.collections.generic/queue/queue_t/
@@ -20,7 +20,7 @@ typedef std::list<T, ASPOSE_COLLECTION_ALLOCATOR_TYPE> System::Collections::Gene
 
 
 底层数据类型。
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

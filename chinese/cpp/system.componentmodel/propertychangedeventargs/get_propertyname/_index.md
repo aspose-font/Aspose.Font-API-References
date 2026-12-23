@@ -24,7 +24,7 @@ virtual String System::ComponentModel::PropertyChangedEventArgs::get_PropertyNam
 
 
 获取与事件关联的属性名称。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyChangedEventArgs](../)

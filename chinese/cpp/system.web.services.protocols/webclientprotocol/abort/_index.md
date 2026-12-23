@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::Abort 方法"
-linktitle: "Abort"
+title: "System::Web::Services::Protocols::WebClientProtocol::Abort method"
+linktitle: "中止"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::Abort 方法。取消 C++ 中的请求。"
+description: "System::Web::Services::Protocols::WebClientProtocol::Abort method. 在 C++ 中取消请求。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/abort/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services.protocols/webclientprotocol/abort/
 virtual void System::Web::Services::Protocols::WebClientProtocol::Abort()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

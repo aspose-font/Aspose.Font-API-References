@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/get_encoding/
 virtual SharedPtr<System::Text::Encoding> System::IO::TextWriter::get_Encoding()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetCurrentDirectory 方法"
 linktitle: "GetCurrentDirectory"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Directory::GetCurrentDirectory 方法。返回当前目录的完整名称（包括路径）（C++）。"
+description: "System::IO::Directory::GetCurrentDirectory 方法。返回当前目录的完整名称（包括路径），使用 C++。"
 type: docs
 weight: 900
 url: /zh/cpp/system.io/directory/getcurrentdirectory/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/directory/getcurrentdirectory/
 static String System::IO::Directory::GetCurrentDirectory()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Directory](../)

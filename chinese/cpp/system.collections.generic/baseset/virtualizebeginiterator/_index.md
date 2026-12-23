@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::virtualizeBeginIterator 方法"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator 方法。获取当前容器的 begin 迭代器的实现（C++）。"
+description: "System::Collections::Generic::BaseSet::virtualizeBeginIterator 方法。获取当前容器在 C++ 中的 begin 迭代器实现。"
 type: docs
-weight: 1600
+weight: 1700
 url: /zh/cpp/system.collections.generic/baseset/virtualizebeginiterator/
 ---
 ## BaseSet::virtualizeBeginIterator method
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Base
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

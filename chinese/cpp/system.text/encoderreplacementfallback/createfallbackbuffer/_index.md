@@ -21,7 +21,7 @@ virtual EncoderFallbackBufferPtr System::Text::EncoderReplacementFallback::Creat
 
 新创建的回退缓冲区对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackBufferPtr](../../../system/encoderfallbackbufferptr/)
 * Class [EncoderReplacementFallback](../)

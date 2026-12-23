@@ -21,7 +21,7 @@ int64_t System::Collections::Invalidatable::GetState()
 
 当前状态
 
-## 另见
+## 另请参阅
 
 * Class [Invalidatable](../)
 * Namespace [System::Collections](../../)

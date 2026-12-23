@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::Clear 方法。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::Clear 方法. 在 C++ 中未实现。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web/httpresponse/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/clear/
 void System::Web::HttpResponse::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponse](../)
 * Namespace [System::Web](../../)

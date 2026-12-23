@@ -1,8 +1,8 @@
 ---
 title: "System::Text::DecoderExceptionFallbackBuffer::Fallback 方法"
-linktitle: "Fallback"
+linktitle: "回退"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::Fallback 方法。 在 C++ 中处理解码失败。"
+description: "System::Text::DecoderExceptionFallbackBuffer::Fallback 方法。处理 C++ 中的解码失败。"
 type: docs
 weight: 200
 url: /zh/cpp/system.text/decoderexceptionfallbackbuffer/fallback/
@@ -26,7 +26,7 @@ virtual bool System::Text::DecoderExceptionFallbackBuffer::Fallback(ArrayPtr<uin
 
 从不实际返回，而是抛出异常。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [DecoderExceptionFallbackBuffer](../)

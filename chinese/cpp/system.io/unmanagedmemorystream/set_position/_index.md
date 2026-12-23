@@ -2,7 +2,7 @@
 title: "System::IO::UnmanagedMemoryStream::set_Position 方法"
 linktitle: "set_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::UnmanagedMemoryStream::set_Position 方法。 在 C++ 中设置流的位置。"
+description: "System::IO::UnmanagedMemoryStream::set_Position 方法。在 C++ 中设置流的位置。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.io/unmanagedmemorystream/set_position/
@@ -19,9 +19,9 @@ virtual void System::IO::UnmanagedMemoryStream::set_Position(int64_t value) over
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 用于设置流位置的字节偏移量 |
+| value | int64_t | 用于设置 stream's 位置的字节偏移量 |
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

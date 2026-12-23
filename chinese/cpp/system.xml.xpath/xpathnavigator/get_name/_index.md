@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::get_Name 方法。若在派生类中被重写，则获取当前节点的限定名称（C++）。"
+description: "System::Xml::XPath::XPathNavigator::get_Name 方法。当在派生类中重写时，获取当前节点的限定名称（C++）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.xml.xpath/xpathnavigator/get_name/
@@ -21,7 +21,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_Name()=0
 
 一个包含当前节点的限定 [XPathNavigator::get_Name](./) 的 [String](../../../system/string/)，如果当前节点没有名称（例如文本或注释节点），则为 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

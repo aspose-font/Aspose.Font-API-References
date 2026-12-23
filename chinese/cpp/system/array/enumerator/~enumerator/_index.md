@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/enumerator/~enumerator/
 virtual System::Array<T>::Enumerator::~Enumerator()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [Array](../../)

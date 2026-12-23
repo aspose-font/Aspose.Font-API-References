@@ -19,9 +19,9 @@ void System::Diagnostics::ProcessStartInfo::set_RedirectStandardInput(bool value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则重定向标准输入；否则为 false。 |
+| value | bool | 如果为 true，则重定向标准输入；否则不重定向。 |
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

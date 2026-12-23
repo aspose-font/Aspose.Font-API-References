@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/encoderreplacementfallbackbuffer/moveprevious/
 ## EncoderReplacementFallbackBuffer::MovePrevious method
 
 
-移动到上一个字符。
+移动到前一个字符。
 
 ```cpp
 virtual bool System::Text::EncoderReplacementFallbackBuffer::MovePrevious() override
@@ -21,7 +21,7 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::MovePrevious() over
 
 如果替换字符串中存在前一个字符且后退成功，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

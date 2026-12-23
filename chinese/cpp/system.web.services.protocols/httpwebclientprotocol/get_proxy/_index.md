@@ -21,7 +21,7 @@ System::SharedPtr<Net::IWebProxy> System::Web::Services::Protocols::HttpWebClien
 
 代理信息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../../system.net/iwebproxy/)

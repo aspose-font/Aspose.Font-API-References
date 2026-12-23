@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/transitiontime/get_dayofweek/
 DayOfWeek System::TimeZoneInfo::TransitionTime::get_DayOfWeek() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

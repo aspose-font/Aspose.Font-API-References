@@ -4,13 +4,13 @@ linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::Encoding::Ptr typedef。C++ 中的 RTTI。"
 type: docs
-weight: 4400
+weight: 4500
 url: /zh/cpp/system.text/encoding/ptr/
 ---
 ## Ptr typedef
 
 
-RTTI。
+RTTI.
 
 ```cpp
 typedef System::SharedPtr<Encoding> System::Text::Encoding::Ptr
@@ -20,7 +20,7 @@ typedef System::SharedPtr<Encoding> System::Text::Encoding::Ptr
 
 
 指针类型。
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

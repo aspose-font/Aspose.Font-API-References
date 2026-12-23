@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/bufferedstream/bufferedstream/
 ## BufferedStream::BufferedStream(const SharedPtr\<Stream\>\&) constructor
 
 
-构造一个 [BufferedStream](../) 对象，包装指定的流并使用 4096 字节长的缓冲区。
+构造一个 [BufferedStream](../) 对象，该对象包装指定的流并使用 4096 字节长的缓冲区。
 
 ```cpp
 System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)
@@ -21,7 +21,7 @@ System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)
 | --- | --- | --- |
 | stream | const SharedPtr\<Stream\>\& | 底层的 [Stream](../../stream/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)
@@ -31,7 +31,7 @@ System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream)
 ## BufferedStream::BufferedStream(const SharedPtr\<Stream\>\&, int) constructor
 
 
-构造一个 [BufferedStream](../) 对象，包装指定的流并使用指定大小的缓冲区。
+构造一个 [BufferedStream](../) 对象，该对象包装指定的流并使用指定大小的缓冲区。
 
 ```cpp
 System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream, int bufferSize)
@@ -43,7 +43,7 @@ System::IO::BufferedStream::BufferedStream(const SharedPtr<Stream> &stream, int 
 | stream | const SharedPtr\<Stream\>\& | 底层的 [Stream](../../stream/) 对象 |
 | bufferSize | int | 缓冲区的大小（字节） |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)

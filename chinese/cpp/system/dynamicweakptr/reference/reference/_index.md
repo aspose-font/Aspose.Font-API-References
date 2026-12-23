@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::Reference constructor"
+title: "System::DynamicWeakPtr::Reference::Reference 构造函数"
 linktitle: "Reference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::Reference::Reference constructor。创建 C++ 中的智能指针引用。"
+description: "System::DynamicWeakPtr::Reference::Reference 构造函数。创建智能指针引用（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system/dynamicweakptr/reference/reference/
@@ -19,9 +19,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(DynamicWea
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | DynamicWeakPtr_\& | 对智能指针的原始引用。 |
+| ptr | DynamicWeakPtr_\& | 智能指针的原始引用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../../dynamicweakptr_/)
 * Class [Reference](../)
@@ -40,11 +40,10 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| reference | Reference\&& | [Reference](../) 用于移动。 |
+| reference | Reference\&& | 用于移动的 [Reference](../)。 |
 
-## 另见
+## 另请参阅
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)

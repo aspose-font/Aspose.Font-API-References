@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetMaxByteCount 方法"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetMaxByteCount 方法. 获取在 C++ 中对指定字符数进行编码所需的最大字节数。"
+description: "System::Text::ICUEncoding::GetMaxByteCount 方法。获取在 C++ 中对指定字符数进行编码所需的最大字节数。"
 type: docs
 weight: 800
 url: /zh/cpp/system.text/icuencoding/getmaxbytecount/
@@ -25,7 +25,7 @@ int System::Text::ICUEncoding::GetMaxByteCount(int char_count) override
 
 足以编码任意给定字符长度字符串的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)

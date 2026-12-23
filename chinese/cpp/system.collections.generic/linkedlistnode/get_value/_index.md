@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_Value 方法"
+title: "System::Collections::Generic::LinkedListNode::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::LinkedListNode::get_Value 方法。获取 C++ 中存储的值。"
@@ -21,7 +21,7 @@ T System::Collections::Generic::LinkedListNode<T>::get_Value() const
 
 存储的值。
 
-## 另见
+## 另请参阅
 
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)

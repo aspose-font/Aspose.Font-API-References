@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Flush method"
+title: "System::IO::StreamWriter::Flush 方法"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamWriter::Flush 方法。将缓冲区内容刷新到底层流，然后在 C++ 中刷新底层流。"
+description: "System::IO::StreamWriter::Flush 方法。将缓冲区的内容刷新到底层流，然后刷新底层流（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/streamwriter/flush/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamwriter/flush/
 void System::IO::StreamWriter::Flush() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)

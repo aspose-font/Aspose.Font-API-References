@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::idx_get 方法。 在 C++ 中的索引访问器。"
+description: "System::Windows::Forms::Control::ControlCollection::idx_get 方法。 在 C++ 中的按索引访问器。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.windows.forms/control/controlcollection/idx_get/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/idx_get/
 virtual System::SharedPtr<Control> System::Windows::Forms::Control::ControlCollection::idx_get(int index) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)
@@ -33,7 +33,7 @@ virtual System::SharedPtr<Control> System::Windows::Forms::Control::ControlColle
 virtual System::SharedPtr<Control> System::Windows::Forms::Control::ControlCollection::idx_get(System::String key) const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

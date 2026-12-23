@@ -21,7 +21,7 @@ SharedPtr<System::Collections::Generic::Dictionary<String, String>> System::Diag
 
 [Process](../../process/) environment variables.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../../system.collections.generic/dictionary/)

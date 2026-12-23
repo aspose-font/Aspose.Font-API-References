@@ -19,9 +19,9 @@ ArrayPtr<T> System::Collections::Generic::List<T>::ToArray() const
 
 ### ReturnValue
 
-新创建的数组，包含所有元素的副本。
+新创建的包含所有元素副本的数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [List](../)

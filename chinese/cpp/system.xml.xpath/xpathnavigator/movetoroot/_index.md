@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.xpath/xpathnavigator/movetoroot/
 virtual void System::Xml::XPath::XPathNavigator::MoveToRoot()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)

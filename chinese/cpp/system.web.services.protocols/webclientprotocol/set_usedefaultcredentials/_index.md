@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials method"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials 方法。设置一个值，指示 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials method. 设置一个指示在 C++ 中 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性的值。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_usedefaultcredentials/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_usedefaultcrede
 ## WebClientProtocol::set_UseDefaultCredentials method
 
 
-设置一个值，指示 'Credential' 属性是否等于 'DefaultCredentials' 属性。
+设置一个值，用于指示 'Credential' 属性是否等于 'DefaultCredentials' 属性。
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials(bool value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredenti
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [WebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

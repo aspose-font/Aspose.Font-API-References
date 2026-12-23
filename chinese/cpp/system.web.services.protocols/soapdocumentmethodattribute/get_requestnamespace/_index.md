@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace 方法"
 linktitle: "get_RequestNamespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace 方法。获取与 SOAP 请求关联的命名空间（C++）。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace 方法. 获取与 SOAP 请求关联的命名空间（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_requestnamespace/
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Reques
 
 与 SOAP 请求关联的命名空间。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapDocumentMethodAttribute](../)

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Metered::Metered 构造函数"
-linktitle: "计量"
+linktitle: "Metered"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Metered::Metered 构造函数。初始化此类在 C++ 中的新实例。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/metered/metered/
 Aspose::Font::Metered::Metered()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Metered](../)
 * Namespace [Aspose::Font](../../)

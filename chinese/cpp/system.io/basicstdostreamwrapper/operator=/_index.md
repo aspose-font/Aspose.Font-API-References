@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDOStreamWrapper::operator= 方法"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSTDOStreamWrapper::operator= 方法。复制赋值运算符。在 C++ 中已删除。"
+description: "System::IO::BasicSTDOStreamWrapper::operator= 方法。拷贝赋值运算符。在 C++ 中已删除。"
 type: docs
 weight: 300
 url: /zh/cpp/system.io/basicstdostreamwrapper/operator=/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/operator=/
 BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operator=(const BasicSTDOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

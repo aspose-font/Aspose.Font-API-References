@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::UTF7_CODE_PAGE 字段"
 linktitle: "UTF7_CODE_PAGE"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::UTF7Encoding::UTF7_CODE_PAGE 字段。Windows 在 C++ 中用于 UTF-7 代码页标识的魔数。"
+description: "System::Text::UTF7Encoding::UTF7_CODE_PAGE 字段。用于 Windows 的 UTF-7 代码页标识的魔数（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.text/utf7encoding/utf7_code_page/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/utf7encoding/utf7_code_page/
 static int System::Text::UTF7Encoding::UTF7_CODE_PAGE
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

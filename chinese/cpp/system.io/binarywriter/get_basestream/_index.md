@@ -1,5 +1,5 @@
 ---
-title: "System::IO::BinaryWriter::get_BaseStream 方法"
+title: "System::IO::BinaryWriter::get_BaseStream method"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::BinaryWriter::get_BaseStream 方法。返回 C++ 中的输出流。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binarywriter/get_basestream/
 StreamPtr System::IO::BinaryWriter::get_BaseStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Class [BinaryWriter](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::virtualizeEndConstIterator 方法"
+title: "System::Collections::Generic::Stack::virtualizeEndConstIterator method"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Stack::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的 end const 迭代器的实现。"
+description: "System::Collections::Generic::Stack::virtualizeEndConstIterator method. 获取当前容器在 C++ 中的 end const 迭代器的实现。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.collections.generic/stack/virtualizeendconstiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Stac
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Stack](../)
 * Namespace [System::Collections::Generic](../../)

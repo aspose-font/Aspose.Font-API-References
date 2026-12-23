@@ -21,7 +21,7 @@ virtual System::SharedPtr<NameToCodeMap> Aspose::Font::ISupportsNameAddressing::
 
 名称到代码映射对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NameToCodeMap](../../nametocodemap/)

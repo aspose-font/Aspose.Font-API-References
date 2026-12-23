@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::idx_set 方法"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::idx_set 方法。C++ 中的按索引访问器。"
+description: "System::Windows::Forms::Control::ControlCollection::idx_set 方法。 在 C++ 中的按索引访问器。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.windows.forms/control/controlcollection/idx_set/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/idx_set/
 virtual void System::Windows::Forms::Control::ControlCollection::idx_set(int index, System::SharedPtr<Control> value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)
@@ -33,7 +33,7 @@ virtual void System::Windows::Forms::Control::ControlCollection::idx_set(int ind
 virtual void System::Windows::Forms::Control::ControlCollection::idx_set(System::String key, System::SharedPtr<Control> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../../system/string/)
 * Typedef [SharedPtr](../../../../system/sharedptr/)

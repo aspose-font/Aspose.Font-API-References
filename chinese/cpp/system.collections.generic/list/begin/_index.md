@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::begin 方法"
+title: "System::Collections::Generic::List::begin method"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::begin 方法。获取指向 const 限定集合中第一个元素的迭代器（在 C++ 中）。"
+description: "System::Collections::Generic::List::begin method. 在 C++ 中获取指向 const 限定集合第一个元素的迭代器。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/list/begin/
@@ -21,7 +21,7 @@ const_iterator System::Collections::Generic::List<T>::begin() const noexcept
 
 指向列表 const 限定实例中第一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [List](../)
@@ -41,7 +41,7 @@ iterator System::Collections::Generic::List<T>::begin() noexcept
 
 指向列表中第一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [List](../)

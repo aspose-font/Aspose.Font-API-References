@@ -10,13 +10,13 @@ url: /zh/cpp/system.diagnostics/stopwatch/reset/
 ## Stopwatch::Reset method
 
 
-停止时间测量，并将测量间隔设为零。
+停止时间测量，将测量间隔设为零。
 
 ```cpp
 void System::Diagnostics::Stopwatch::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xsl/ixsltcontextvariable/get_islocal/
 ## IXsltContextVariable::get_IsLocal method
 
 
-返回一个值，指示该变量是否为本地变量。
+返回一个指示变量是否为局部的值。
 
 ```cpp
 virtual bool System::Xml::Xsl::IXsltContextVariable::get_IsLocal()=0
@@ -21,7 +21,7 @@ virtual bool System::Xml::Xsl::IXsltContextVariable::get_IsLocal()=0
 
 **true** if the variable is a local variable in the current context; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

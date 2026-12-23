@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IDictionary::get_Keys 方法"
 linktitle: "get_Keys"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IDictionary::get_Keys 方法。 在 C++ 中访问键集合。"
+description: "System::Collections::Generic::IDictionary::get_Keys 方法。访问 C++ 中的键集合。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/idictionary/get_keys/
@@ -19,12 +19,11 @@ virtual SharedPtr<ICollection<TKey>> System::Collections::Generic::IDictionary<T
 
 ### ReturnValue
 
-指向提供通过 [ICollection](../../icollection/) 接口访问已存储键的接口的指针。
+指向通过 [ICollection](../../icollection/) 接口提供对存储键访问的接口。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

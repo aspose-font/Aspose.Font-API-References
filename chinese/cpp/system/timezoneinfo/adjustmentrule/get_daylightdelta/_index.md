@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta 方法"
 linktitle: "get_DaylightDelta"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta 方法。返回一个 TimeSpan 对象，表示时区形成夏令时所需的时间量（C++）。"
+description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta 方法。返回一个 TimeSpan 对象，表示在 C++ 中形成该时区夏令时所需的时间量。"
 type: docs
 weight: 500
 url: /zh/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/
 ## AdjustmentRule::get_DaylightDelta method
 
 
-返回一个 [TimeSpan](../../../timespan/) 对象，表示时区形成夏令时所需的时间量。
+返回一个 [TimeSpan](../../../timespan/) 对象，表示形成该时区夏令时所需的时间量。
 
 ```cpp
 TimeSpan System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../timespan/)
 * Class [AdjustmentRule](../)

@@ -25,7 +25,7 @@ virtual int System::Text::Encoding::GetMaxByteCount(int char_count)=0
 
 足以编码任意给定字符长度字符串的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

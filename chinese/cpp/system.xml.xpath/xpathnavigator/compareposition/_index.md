@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::ComparePosition method"
+title: "System::Xml::XPath::XPathNavigator::ComparePosition 方法"
 linktitle: "ComparePosition"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::ComparePosition 方法。比较当前 XPathNavigator 与在 C++ 中指定的 XPathNavigator 的位置。"
+description: "System::Xml::XPath::XPathNavigator::ComparePosition 方法。比较 C++ 中当前 XPathNavigator 与指定 XPathNavigator 的位置。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.xpath/xpathnavigator/compareposition/
@@ -23,9 +23,9 @@ virtual XmlNodeOrder System::Xml::XPath::XPathNavigator::ComparePosition(SharedP
 
 ### ReturnValue
 
-一个 [XmlNodeOrder](../../../system.xml/xmlnodeorder/) 值，表示两个 [XPathNavigator](../) 对象的相对位置。
+一个表示两个 [XPathNavigator](../) 对象之间比较位置的 [XmlNodeOrder](../../../system.xml/xmlnodeorder/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeOrder](../../../system.xml/xmlnodeorder/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

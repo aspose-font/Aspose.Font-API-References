@@ -24,7 +24,7 @@ SecurityPermissionFlag System::Security::Permissions::SecurityPermission::get_Fl
 
 
 获取与权限关联的标志。
-## 另见
+## 另请参阅
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)
 * Class [SecurityPermission](../)

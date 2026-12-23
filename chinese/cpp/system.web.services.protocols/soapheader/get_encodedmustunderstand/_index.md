@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapheader/get_encodedmustunderstand/
 ## SoapHeader::get_EncodedMustUnderstand method
 
 
-获取在使用 SOAP 1.1 版本时 'mustUnderstand' 属性的值。
+获取使用 SOAP 1.1 版本时 'mustUnderstand' 属性的值。
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
 
 在使用 SOAP 版本 1.1 时的 'mustUnderstand' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapHeader](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/unicodeencoding/unicodeencoding/
 System::Text::UnicodeEncoding::UnicodeEncoding()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
@@ -33,10 +33,10 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| big_endian | bool | 如果为 true，则使用大端序，否则使用小端序。 |
+| big_endian | bool | 如果为 true，则使用大端；否则使用小端。 |
 | byte_order_mark | bool | 如果为 true，则提供 BOM。 |
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
@@ -53,11 +53,11 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| big_endian | bool | 如果为 true，则使用大端序，否则使用小端序。 |
+| big_endian | bool | 如果为 true，则使用大端；否则使用小端。 |
 | byte_order_mark | bool | 如果为 true，则提供 BOM。 |
 | throw_on_invalid_bytes | bool | 如果为 true，则在遇到无效字节时抛出异常，否则跳过它们。 |
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)

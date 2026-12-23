@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/curveto/get_y2/
 double Aspose::Font::RenderingPath::CurveTo::get_Y2() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CurveTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

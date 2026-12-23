@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/thistypebasetypesinfo/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo =  BaseTypesInfo<BaseType>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisTypeBaseTypesInfo = BaseTypesInfo<BaseType>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

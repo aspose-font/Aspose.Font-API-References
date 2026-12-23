@@ -21,7 +21,7 @@ virtual void System::Diagnostics::TraceListener::WriteLine(System::String messag
 | --- | --- | --- |
 | 消息 | System::String | 要写入的消息。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TraceListener](../)

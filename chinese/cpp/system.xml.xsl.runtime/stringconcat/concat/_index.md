@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::Concat method"
+title: "System::Xml::Xsl::Runtime::StringConcat::Concat 方法"
 linktitle: "Concat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::Concat 方法。在 C++ 中将新字符串连接到结果。"
+description: "System::Xml::Xsl::Runtime::StringConcat::Concat 方法。 在 C++ 中将新字符串连接到结果。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.xsl.runtime/stringconcat/concat/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xsl.runtime/stringconcat/concat/
 ## StringConcat::Concat method
 
 
-将新字符串连接到结果。
+将新字符串连接到结果中。
 
 ```cpp
 void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
@@ -19,9 +19,9 @@ void System::Xml::Xsl::Runtime::StringConcat::Concat(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 一个 **string** 值，用于连接到结果。 |
+| value | const String\& | 一个将被连接到结果的 **string** 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringConcat](../)

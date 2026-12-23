@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper 构造函数"
+title: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper constructor"
 linktitle: "BasicSystemOStreamWrapper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper 构造函数. C++ 中的移动构造函数。"
+description: "System::IO::BasicSystemOStreamWrapper::BasicSystemOStreamWrapper 构造函数。在 C++ 中的移动构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/basicsystemostreamwrapper/basicsystemostreamwrapper/
@@ -19,11 +19,10 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(B
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) 待移动 |
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,9 +35,8 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(B
 System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(const BasicSystemOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,9 +53,9 @@ System::IO::BasicSystemOStreamWrapper<Elem, Traits>::BasicSystemOStreamWrapper(S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | 指向流的指针 |
-| mode | SystemIOStreamWrappingMode | 包装模式 |
+| 模式 | SystemIOStreamWrappingMode | 包装模式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)

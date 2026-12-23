@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::ListImpl::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::CollectionBase::ListImpl::Ptr typedef. 在 C++ 中，指向该类实例的共享指针的别名。"
+description: "System::Collections::CollectionBase::ListImpl::Ptr typedef。此类实例的共享指针别名（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections/collectionbase/listimpl/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections/collectionbase/listimpl/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Collections::CollectionBase< T >::ListImpl::Ptr =  SharedPtr<ListImpl>
+using System::Collections::CollectionBase< T >::ListImpl::Ptr = SharedPtr<ListImpl>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ListImpl](../)
 * Class [CollectionBase](../../)

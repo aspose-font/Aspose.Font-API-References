@@ -21,7 +21,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_Height() const
 
 高度。
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../)
 * Class [Screen](../../)

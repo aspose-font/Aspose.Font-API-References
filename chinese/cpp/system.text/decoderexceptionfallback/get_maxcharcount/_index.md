@@ -21,7 +21,7 @@ virtual int System::Text::DecoderExceptionFallback::get_MaxCharCount() const ove
 
 始终返回 0。
 
-## 另见
+## 另请参阅
 
 * Class [DecoderExceptionFallback](../)
 * Namespace [System::Text](../../)

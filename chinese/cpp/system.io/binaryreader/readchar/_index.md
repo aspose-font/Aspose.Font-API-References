@@ -21,7 +21,7 @@ virtual char_t System::IO::BinaryReader::ReadChar()
 
 读取的字符；如果读取的字符在 UTF-16 编码中由两个代码点表示，则仅返回高位代理项。
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

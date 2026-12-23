@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamWrapper::char_type typedef"
+title: "System::IO::BasicSystemIOStreamWrapper::char_type 类型别名"
 linktitle: "char_type"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 System::IO::BasicSystemIOStreamWrapper 类的 System::IO::BasicSystemIOStreamWrapper::char_type typedef。"
+description: "如何在 C++ 中使用 System::IO::BasicSystemIOStreamWrapper 类的 System::IO::BasicSystemIOStreamWrapper::char_type 类型别名。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/basicsystemiostreamwrapper/char_type/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemiostreamwrapper/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::char_type = Elem
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)

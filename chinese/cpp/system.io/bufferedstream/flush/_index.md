@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/bufferedstream/flush/
 virtual void System::IO::BufferedStream::Flush() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BufferedStream](../)
 * Namespace [System::IO](../../)

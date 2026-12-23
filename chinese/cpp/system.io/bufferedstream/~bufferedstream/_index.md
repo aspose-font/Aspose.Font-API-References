@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/bufferedstream/~bufferedstream/
 virtual System::IO::BufferedStream::~BufferedStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BufferedStream](../)
 * Namespace [System::IO](../../)

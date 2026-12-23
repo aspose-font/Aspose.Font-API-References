@@ -19,9 +19,9 @@ void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| destination | const SharedPtr\<Stream\>\& | [Stream](../) 将复制数据的流。 |
+| destination | const SharedPtr\<Stream\>\& | [Stream](../) 将数据复制到的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../)
@@ -31,7 +31,7 @@ void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination)
 ## Stream::CopyTo(const SharedPtr\<Stream\>\&, int32_t) method
 
 
-将字节复制到指定的流，使用指定的缓冲区大小。
+使用指定的缓冲区大小，将字节复制到指定的流。
 
 ```cpp
 void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination, int32_t buffer_size)
@@ -40,10 +40,10 @@ void System::IO::Stream::CopyTo(const SharedPtr<Stream> &destination, int32_t bu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| destination | const SharedPtr\<Stream\>\& | [Stream](../) 将复制数据的流。 |
+| destination | const SharedPtr\<Stream\>\& | [Stream](../) 将数据复制到的流。 |
 | buffer_size | int32_t | 缓冲区的大小。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../)

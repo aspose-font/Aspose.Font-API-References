@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::get_Count 方法"
+title: "System::Collections::Generic::ICollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::get_Count 方法。获取集合中元素的数量（C++）。"
+description: "System::Collections::Generic::ICollection::get_Count method. 在 C++ 中获取集合中元素的数量。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/icollection/get_count/
@@ -21,7 +21,7 @@ virtual int System::Collections::Generic::ICollection<T>::get_Count() const =0
 
 元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)

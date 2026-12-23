@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/process/get_enableraisingevents/
 bool System::Diagnostics::Process::get_EnableRaisingEvents() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)

@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback 构造函数"
 linktitle: "EncoderReplacementFallback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback 构造函数。该构造函数在 C++ 中使用默认的 \"?\" 替换字符串。"
+description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback 构造函数。使用默认的 \"?\" 替换字符串的构造函数，适用于 C++。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
 System::Text::EncoderReplacementFallback::EncoderReplacementFallback()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallback](../)
 * Namespace [System::Text](../../)
@@ -35,7 +35,7 @@ System::Text::EncoderReplacementFallback::EncoderReplacementFallback(const Strin
 | --- | --- | --- |
 | replacement_ | const String\& | 替换字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [EncoderReplacementFallback](../)

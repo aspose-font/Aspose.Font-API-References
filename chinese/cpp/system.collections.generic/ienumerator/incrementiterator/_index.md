@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerator::IncrementIterator 方法"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerator::IncrementIterator 方法。将迭代器向前移动一步（C++）。"
+description: "System::Collections::Generic::IEnumerator::IncrementIterator 方法。将迭代器在 C++ 中向前移动一步。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/ienumerator/incrementiterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerator/incrementiterator/
 void System::Collections::Generic::IEnumerator<T>::IncrementIterator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

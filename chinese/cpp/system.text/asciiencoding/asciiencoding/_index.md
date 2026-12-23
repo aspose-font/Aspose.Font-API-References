@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/asciiencoding/asciiencoding/
 System::Text::ASCIIEncoding::ASCIIEncoding()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ASCIIEncoding](../)
 * Namespace [System::Text](../../)

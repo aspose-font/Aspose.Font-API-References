@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetDirectories 方法"
 linktitle: "GetDirectories"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Directory::GetDirectories 方法。搜索满足指定搜索条件的目录，可以在指定目录或以指定目录为根的整个目录树中进行（C++）。"
+description: "System::IO::Directory::GetDirectories 方法。在 C++ 中搜索满足指定搜索条件的目录，可在指定目录或以该目录为根的整个目录树中进行。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.io/directory/getdirectories/
@@ -19,15 +19,15 @@ static ArrayPtr<String> System::IO::Directory::GetDirectories(const String &path
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要搜索的目录的完整路径或相对路径 |
-| searchPattern | const String\& | 用于搜索的目录名称模式 |
-| searchOption | SearchOption | 指定搜索是仅在指定目录中进行，还是在以指定目录为根的整个目录树中进行 |
+| path | const String\& | 要搜索的目录的完整或相对路径 |
+| searchPattern | const String\& | 要搜索的目录的名称模式 |
+| searchOption | SearchOption | 指定搜索是仅在指定目录中进行，还是在以该目录为根的整个目录树中进行 |
 
 ### ReturnValue
 
-一个数组，包含名称匹配 **searchPattern** 的已找到目录的完整路径
+一个包含匹配 **searchPattern** 的已找到目录完整路径的数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

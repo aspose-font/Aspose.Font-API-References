@@ -2,7 +2,7 @@
 title: "Aspose::Font::MultiLanguageString::GetStringForLanguageId 方法"
 linktitle: "GetStringForLanguageId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::MultiLanguageString::GetStringForLanguageId 方法。返回与提供的语言标识符对应的字符串（如果找到），否则返回空字符串（在 C++ 中）。"
+description: "Aspose::Font::MultiLanguageString::GetStringForLanguageId 方法。返回与传入的语言标识符对应的字符串（如果找到），否则在 C++ 中返回空字符串。"
 type: docs
 weight: 1000
 url: /zh/cpp/aspose.font/multilanguagestring/getstringforlanguageid/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font/multilanguagestring/getstringforlanguageid/
 ## MultiLanguageString::GetStringForLanguageId method
 
 
-返回与传入的语言标识符对应的字符串（如果找到），否则返回空字符串。
+如果找到，则返回与传入的语言标识符相关的字符串。否则返回空字符串。
 
 ```cpp
 System::String Aspose::Font::MultiLanguageString::GetStringForLanguageId(int32_t languageId)
@@ -23,9 +23,9 @@ System::String Aspose::Font::MultiLanguageString::GetStringForLanguageId(int32_t
 
 ### ReturnValue
 
-与提供的语言标识符对应的字符串（如果找到），否则返回空字符串。
+如果找到，则返回与传入的语言标识符相关的字符串；否则返回空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [MultiLanguageString](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::operator[] 方法"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::operator[] 方法。在 C++ 中的访问器函数。"
+description: "System::Collections::BitArray::operator[] 方法。C++ 中的访问函数。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.collections/bitarray/operator[]/
@@ -19,13 +19,13 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要访问的位索引。 |
+| index | int | [Index](../../../system/index/) 用于访问的位。 |
 
 ### ReturnValue
 
 [Reference](../reference/) allowing operations on referred bit.
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../reference/)
 * Class [BitArray](../)

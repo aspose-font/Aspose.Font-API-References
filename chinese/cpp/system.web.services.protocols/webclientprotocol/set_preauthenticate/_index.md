@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate method"
 linktitle: "set_PreAuthenticate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate 方法。设置一个值，指示是否在 C++ 中启用了预身份验证。"
+description: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate method. 设置一个指示是否在 C++ 中启用预身份验证的值。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_preauthenticate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_preauthenticate
 ## WebClientProtocol::set_PreAuthenticate method
 
 
-设置一个值，指示是否启用了预身份验证。
+设置一个值，指示是否已启用预身份验证。
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate(bool value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate(bo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [WebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

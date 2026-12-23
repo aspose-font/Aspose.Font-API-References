@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/buildversioninfo/get_version/
 static System::String Aspose::Font::BuildVersionInfo::get_Version()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [BuildVersionInfo](../)

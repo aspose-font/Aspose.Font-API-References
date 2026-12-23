@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/collection/reverse_iterator_prototyp
 System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype<U>::reverse_iterator_prototype()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [reverse_iterator_prototype](../)
 * Class [Collection](../../)
@@ -31,7 +31,7 @@ System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype<U>::
 System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype<U>::reverse_iterator_prototype(const SharedPtr<Generic::IList<U>> &list)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [IList](../../../../system.collections.generic/ilist/)

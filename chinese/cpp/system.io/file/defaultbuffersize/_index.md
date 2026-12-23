@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/file/defaultbuffersize/
 ## DefaultBufferSize field
 
 
-从文件读取和写入时缓冲的字节数的默认值。
+在从文件读取和写入时缓冲的字节数的默认值。
 
 ```cpp
 static const int32_t System::IO::File::DefaultBufferSize
 ```
 
-## 另见
+## 另请参阅
 
 * Class [File](../)
 * Namespace [System::IO](../../)

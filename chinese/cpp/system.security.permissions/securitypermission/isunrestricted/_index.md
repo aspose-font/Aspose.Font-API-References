@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.permissions/securitypermission/isunrestricted/
 ## SecurityPermission::IsUnrestricted method
 
 
-检查权限是否为无限制。
+检查权限是否无限制。
 
 ```cpp
 bool System::Security::Permissions::SecurityPermission::IsUnrestricted()
@@ -21,7 +21,7 @@ bool System::Security::Permissions::SecurityPermission::IsUnrestricted()
 
 如果权限不受限制则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SecurityPermission](../)
 * Namespace [System::Security::Permissions](../../)

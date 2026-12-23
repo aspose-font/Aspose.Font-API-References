@@ -4,7 +4,7 @@ linktitle: "IEnumeratorType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef。C++ 中的 RTTI 信息。"
 type: docs
-weight: 3700
+weight: 4500
 url: /zh/cpp/system.collections.generic/ienumerable/ienumeratortype/
 ---
 ## IEnumeratorType typedef
@@ -20,7 +20,7 @@ typedef IEnumerator<T> System::Collections::Generic::IEnumerable< T >::IEnumerat
 
 
 [Enumerator](../../baseset/) type. 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)

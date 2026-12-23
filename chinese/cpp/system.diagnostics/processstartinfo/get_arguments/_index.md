@@ -21,7 +21,7 @@ String System::Diagnostics::ProcessStartInfo::get_Arguments() const
 
 [Process](../../process/) arguments.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

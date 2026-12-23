@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::RenderingPath::SegmentPath::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::RenderingPath::SegmentPath::Clone 方法。克隆 C++ 中的路径。"
 type: docs
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.renderingpath/segmentpath/clone/
 ## SegmentPath::Clone method
 
 
-克隆路径。
+克隆 Path。
 
 ```cpp
 System::SharedPtr<System::Object> Aspose::Font::RenderingPath::SegmentPath::Clone() override
@@ -21,7 +21,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::SegmentPath::Clon
 
 路径的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

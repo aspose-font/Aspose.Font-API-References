@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::data 方法"
 linktitle: "数据"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::data 方法。C++ 中的底层数据结构访问器。"
+description: "System::Collections::Generic::BaseSet::data 方法。C++ 中底层数据结构的访问器。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/baseset/data/
@@ -21,7 +21,7 @@ set_t & System::Collections::Generic::BaseSet<T, SET_T>::data()
 
 对底层数据结构的引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [set_t](../set_t/)
 * Class [BaseSet](../)
@@ -39,9 +39,9 @@ const set_t & System::Collections::Generic::BaseSet<T, SET_T>::data() const
 
 ### ReturnValue
 
-对底层数据结构的 const 引用。
+对底层数据结构的常量引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [set_t](../set_t/)
 * Class [BaseSet](../)

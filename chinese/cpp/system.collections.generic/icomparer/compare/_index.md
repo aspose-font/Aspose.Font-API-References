@@ -24,9 +24,9 @@ virtual int System::Collections::Generic::IComparer<T>::Compare(args_type x, arg
 
 ### ReturnValue
 
-如果 **x** 小于 **y**，则为负值；如果相等，则为零；如果 **x** 大于 **y**，则为正值。
+如果 **x** 小于 **y**，则为负值；如果它们相等，则为零；如果 **x** 大于 **y**，则为正值。
 
-## 另见
+## 另请参阅
 
 * Typedef [args_type](../args_type/)
 * Class [IComparer](../)

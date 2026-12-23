@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIStreamWrapper::traits_type 类型定义"
+title: "System::IO::BasicSTDIStreamWrapper::traits_type typedef"
 linktitle: "traits_type"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 System::IO::BasicSTDIStreamWrapper 类的 System::IO::BasicSTDIStreamWrapper::traits_type 类型定义。"
+description: "如何在 C++ 中使用 System::IO::BasicSTDIStreamWrapper 类的 System::IO::BasicSTDIStreamWrapper::traits_type typedef。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/basicstdistreamwrapper/traits_type/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdistreamwrapper/traits_type/
 
 
 ```cpp
-using System::IO::BasicSTDIStreamWrapper< T, typename >::traits_type =  typename BaseType::traits_type
+using System::IO::BasicSTDIStreamWrapper< T, typename >::traits_type = typename BaseType::traits_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)

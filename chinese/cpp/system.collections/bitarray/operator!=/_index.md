@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::operator!= 方法。位比较运算符（C++）。"
+description: "System::Collections::BitArray::operator!= 方法。C++ 中的按位比较运算符。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.collections/bitarray/operator!=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/bitarray/operator!=/
 ## BitArray::operator!= method
 
 
-按位比较运算符。
+位比较运算符。
 
 ```cpp
 bool System::Collections::BitArray::operator!=(const BitArray &other) const
@@ -23,11 +23,10 @@ bool System::Collections::BitArray::operator!=(const BitArray &other) const
 
 ### ReturnValue
 
-如果大小和所有位匹配则返回 false，否则返回 true。
+如果大小和所有位匹配则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

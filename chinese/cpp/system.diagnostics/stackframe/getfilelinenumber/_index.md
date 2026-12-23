@@ -21,7 +21,7 @@ virtual int System::Diagnostics::StackFrame::GetFileLineNumber()
 
 行号
 
-## 另见
+## 另请参阅
 
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)

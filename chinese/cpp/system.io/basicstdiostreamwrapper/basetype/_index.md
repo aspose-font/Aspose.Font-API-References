@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDIOStreamWrapper::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 System::IO::BasicSTDIOStreamWrapper::BaseType typedef（System::IO::BasicSTDIOStreamWrapper 类）."
+description: "如何在 C++ 中使用 System::IO::BasicSTDIOStreamWrapper 类的 System::IO::BasicSTDIOStreamWrapper::BaseType typedef。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.io/basicstdiostreamwrapper/basetype/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdiostreamwrapper/basetype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseType =  STDIOStreamWrapperBase<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseType = STDIOStreamWrapperBase<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)

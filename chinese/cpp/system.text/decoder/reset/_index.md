@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/decoder/reset/
 virtual void System::Text::Decoder::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decoder](../)
 * Namespace [System::Text](../../)

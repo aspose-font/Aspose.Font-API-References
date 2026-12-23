@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifont/get_fonttype/
 virtual Aspose::Font::FontType Aspose::Font::IFont::get_FontType()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../fonttype/)
 * Class [IFont](../)

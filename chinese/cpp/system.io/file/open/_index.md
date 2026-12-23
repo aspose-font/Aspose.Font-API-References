@@ -2,7 +2,7 @@
 title: "System::IO::File::Open 方法"
 linktitle: "Open"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::File::Open 方法。以指定模式打开指定文件用于读取和写入，并且在 C++ 中不共享。"
+description: "System::IO::File::Open 方法。打开指定文件，以指定模式进行读写，并且在 C++ 中不共享。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.io/file/open/
@@ -19,14 +19,14 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要打开的文件路径 |
-| mode | FileMode | 指定打开文件的模式 |
+| path | const String\& | 要打开的文件路径 |
+| 模式 | FileMode | 指定打开文件的模式 |
 
 ### ReturnValue
 
 一个与已打开文件关联的 [FileStream](../../filestream/) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [FileStreamPtr](../../../system/filestreamptr/)
 * Class [String](../../../system/string/)
@@ -46,8 +46,8 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要打开的文件路径 |
-| mode | FileMode | 指定打开文件的模式 |
+| path | const String\& | 要打开的文件路径 |
+| 模式 | FileMode | 指定打开文件的模式 |
 | 访问 | FileAccess | 请求的访问类型 |
 | share | FileShare | 其他 [FileStream](../../filestream/) 对象对已打开文件的访问类型 |
 
@@ -55,7 +55,7 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 一个与已打开文件关联的 [FileStream](../../filestream/) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [FileStreamPtr](../../../system/filestreamptr/)
 * Class [String](../../../system/string/)

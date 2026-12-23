@@ -19,8 +19,8 @@ static int System::Text::UTF8Encoding::UTF8_CODE_PAGE
 ## 备注
 
 
-由 [Windows](../../../system.windows/) 使用的 UTF-8 代码页标识的魔术数字。
-## 另见
+用于 [Windows](../../../system.windows/) 的 UTF-8 代码页 ID 的魔数。
+## 另请参阅
 
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)

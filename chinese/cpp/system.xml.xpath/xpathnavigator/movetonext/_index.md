@@ -21,7 +21,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
 
 **true** if the [XPathNavigator](../) is successful moving to the next sibling node; otherwise **false** if there are no more siblings or if the [XPathNavigator](../) is currently positioned on an attribute node. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -38,14 +38,14 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 要移动到的下一个兄弟节点的本地名称。 |
-| namespaceURI | String | 要移动到的下一个兄弟节点的命名空间 URI。 |
+| localName | 字符串 | 要移动到的下一个兄弟节点的本地名称。 |
+| namespaceURI | 字符串 | 要移动到的下一个兄弟节点的命名空间 URI。 |
 
 ### ReturnValue
 
 **true** if the [XPathNavigator](../) is successful moving to the next sibling node; **false** if there are no more siblings, or if the [XPathNavigator](../) is currently positioned on an attribute node. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
@@ -69,7 +69,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(XPathNodeType type)
 
 **true** if the [XPathNavigator](../) is successful moving to the next sibling node; otherwise, **false** if there are no more siblings or if the [XPathNavigator](../) is currently positioned on an attribute node. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Enum [XPathNodeType](../../xpathnodetype/)
 * Class [XPathNavigator](../)

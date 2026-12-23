@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredbillingservice/clear/
 static void Aspose::Font::MeteredBillingService::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)

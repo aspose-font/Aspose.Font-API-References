@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::ObjectPtr 类型定义"
+title: "System::Reflection::MemberInfo::ObjectPtr typedef"
 linktitle: "ObjectPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::MemberInfo::ObjectPtr 类型定义。是指向 C++ 中 Object 的共享指针的别名。"
+description: "System::Reflection::MemberInfo::ObjectPtr typedef. 别名，表示 C++ 中指向 Object 的共享指针。"
 type: docs
 weight: 800
 url: /zh/cpp/system.reflection/memberinfo/objectptr/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.reflection/memberinfo/objectptr/
 ## ObjectPtr typedef
 
 
-指向 [Object](../../../system/object/) 的共享指针的别名。
+别名，表示指向 [Object](../../../system/object/) 的共享指针。
 
 ```cpp
 typedef SharedPtr<Object> System::Reflection::MemberInfo::ObjectPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MemberInfo](../)
 * Namespace [System::Reflection](../../)

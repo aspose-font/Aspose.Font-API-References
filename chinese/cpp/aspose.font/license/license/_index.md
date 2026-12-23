@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/license/license/
 Aspose::Font::License::License()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [License](../)
 * Namespace [Aspose::Font](../../)

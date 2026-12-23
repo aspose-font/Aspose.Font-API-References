@@ -19,9 +19,9 @@ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回退 | const EncoderReplacementFallbackPtr\& | 回退以获取信息来源。 |
+| 回退 | const EncoderReplacementFallbackPtr\& | 用于获取信息的回退。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderReplacementFallbackPtr](../../../system/encoderreplacementfallbackptr/)
 * Class [EncoderReplacementFallbackBuffer](../)

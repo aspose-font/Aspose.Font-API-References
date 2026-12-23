@@ -21,7 +21,7 @@ SharedPtr<ProcessStartInfo> System::Diagnostics::Process::get_StartInfo() const
 
 [Object](../../../system/object/) encapsulating process start information.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ProcessStartInfo](../../processstartinfo/)

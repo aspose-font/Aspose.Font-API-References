@@ -21,7 +21,7 @@ int64_t System::Diagnostics::Stopwatch::get_ElapsedMilliseconds() const
 
 一个整数，表示当前实例测量的毫秒总数。
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

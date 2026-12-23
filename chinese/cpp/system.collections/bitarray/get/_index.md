@@ -19,13 +19,13 @@ bool System::Collections::BitArray::Get(int index) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要获取的位索引。 |
+| index | int | 要获取的位的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
 [Boolean](../../../system/boolean/) representation of addressed bit.
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

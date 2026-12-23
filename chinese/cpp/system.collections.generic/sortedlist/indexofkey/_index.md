@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::IndexOfKey 方法"
 linktitle: "IndexOfKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::IndexOfKey 方法。在 C++ 中查找特定键。"
+description: "System::Collections::Generic::SortedList::IndexOfKey 方法. 查找 C++ 中的特定键。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections.generic/sortedlist/indexofkey/
@@ -19,13 +19,13 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfKey(TKey key)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | TKey | 要查找的键。 |
+| key | TKey | 要查找的键。 |
 
 ### ReturnValue
 
-指定键的索引，如果未找到则为 -1。
+指定键的索引，如果未找到则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

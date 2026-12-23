@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::const_reverse_iterator typedef"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::const_reverse_iterator typedef。C++ 中的常量反向迭代器类型。"
+description: "System::Collections::Generic::SortedList::const_reverse_iterator typedef. 常量反向迭代器类型在 C++ 中。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.collections.generic/sortedlist/const_reverse_iterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedlist/const_reverse_iterator/
 typedef map_t::const_reverse_iterator System::Collections::Generic::SortedList< TKey, TValue >::const_reverse_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

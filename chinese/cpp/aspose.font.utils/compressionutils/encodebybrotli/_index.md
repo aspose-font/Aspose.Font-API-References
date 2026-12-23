@@ -13,19 +13,19 @@ url: /zh/cpp/aspose.font.utils/compressionutils/encodebybrotli/
 使用 **Brotli** 算法压缩给定的字节数组。
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | 要压缩的输入缓冲区。 |
+| buff | const System::ArrayPtr\<uint8_t\>\& | 要压缩的输入缓冲区。 |
 
 ### ReturnValue
 
 压缩后的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [CompressionUtils](../)

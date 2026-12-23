@@ -21,8 +21,13 @@ class TypeInternal
 | 方法 | 描述 |
 | --- | --- |
 | [get_FullName](./get_fullname/)() const | 获取类型的完整名称。 |
-| [get_Name](./get_name/)() const | 获取类型的简短名称。 |
-## 另见
+| [get_Name](./get_name/)() const | 获取类型的短名称。 |
+## 字段
+
+| 字段 | 描述 |
+| --- | --- |
+| [MemberInfo](./memberinfo/) | 友元声明。 |
+## 另请参阅
 
 * Class [MemberInfo](../)
 * Namespace [System::Reflection](../../)

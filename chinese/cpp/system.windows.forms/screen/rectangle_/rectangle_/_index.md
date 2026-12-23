@@ -21,10 +21,10 @@ System::Windows::Forms::Screen::Rectangle_::Rectangle_(int x, int y, int width, 
 | --- | --- | --- |
 | x | int | 左侧位置。 |
 | y | int | 顶部位置。 |
-| width | int | 水平尺寸。 |
-| height | int | 垂直尺寸。 |
+| 宽度 | int | 水平尺寸。 |
+| 高度 | int | 垂直尺寸。 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../)
 * Class [Screen](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::IO::FileInfo::Decrypt 方法"
-linktitle: "Decrypt"
+linktitle: "解密"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::FileInfo::Decrypt 方法。未在 C++ 中实现。"
 type: docs
@@ -17,7 +17,7 @@ void System::IO::FileInfo::Decrypt()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [FileInfo](../)
 * Namespace [System::IO](../../)

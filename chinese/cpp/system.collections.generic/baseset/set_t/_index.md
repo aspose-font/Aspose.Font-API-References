@@ -4,7 +4,7 @@ linktitle: "set_t"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::BaseSet::set_t typedef。C++ 中的底层数据类型。"
 type: docs
-weight: 2400
+weight: 2500
 url: /zh/cpp/system.collections.generic/baseset/set_t/
 ---
 ## set_t typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/baseset/set_t/
 底层数据类型。
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::set_t =  SET_T
+using System::Collections::Generic::BaseSet< T, SET_T >::set_t = SET_T
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

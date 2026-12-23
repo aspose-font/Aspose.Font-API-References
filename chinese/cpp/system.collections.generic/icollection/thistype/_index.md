@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ThisType 类型别名"
+title: "System::Collections::Generic::ICollection::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::ThisType 类型别名。集合类型名称（C++）。"
+description: "System::Collections::Generic::ICollection::ThisType typedef. C++ 中的集合类型名称。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.generic/icollection/thistype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/icollection/thistype/
 typedef ICollection<T> System::Collections::Generic::ICollection< T >::ThisType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)

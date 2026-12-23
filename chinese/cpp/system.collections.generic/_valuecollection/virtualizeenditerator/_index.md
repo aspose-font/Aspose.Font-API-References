@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueCollection::virtualizeEndIterator 方法"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::virtualizeEndIterator 方法。获取当前容器在 C++ 中的结束迭代器实现。"
+description: "System::Collections::Generic::_ValueCollection::virtualizeEndIterator 方法。获取当前容器的结束迭代器实现（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections.generic/_valuecollection/virtualizeenditerator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<TValue> * System::Collections::Generic:
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [TValue](../tvalue/)
 * Class [_ValueCollection](../)

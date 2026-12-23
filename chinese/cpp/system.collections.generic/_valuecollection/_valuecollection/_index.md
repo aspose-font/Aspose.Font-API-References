@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueCollection::_ValueCollection 构造函数"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::_ValueCollection 构造函数。初始化引用指定字典的集合（在 C++ 中）。"
+description: "System::Collections::Generic::_ValueCollection::_ValueCollection 构造函数。初始化引用指定字典的集合（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/_valuecollection/_valuecollection/
@@ -21,7 +21,7 @@ System::Collections::Generic::_ValueCollection<Dict>::_ValueCollection(const typ
 | --- | --- | --- |
 | dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) 用于引用。 |
 
-## 另见
+## 另请参阅
 
 * Class [_ValueCollection](../)
 * Namespace [System::Collections::Generic](../../)

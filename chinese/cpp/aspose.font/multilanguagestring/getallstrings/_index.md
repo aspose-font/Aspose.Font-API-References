@@ -2,7 +2,7 @@
 title: "Aspose::Font::MultiLanguageString::GetAllStrings 方法"
 linktitle: "GetAllStrings"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::MultiLanguageString::GetAllStrings 方法。返回所有语言的所有字符串（在 C++ 中）。"
+description: "Aspose::Font::MultiLanguageString::GetAllStrings 方法。返回 C++ 中所有语言的所有字符串。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font/multilanguagestring/getallstrings/
@@ -21,7 +21,7 @@ System::ArrayPtr<System::String> Aspose::Font::MultiLanguageString::GetAllString
 
 所有语言的所有字符串数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

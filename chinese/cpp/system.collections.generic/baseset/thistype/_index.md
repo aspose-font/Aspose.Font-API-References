@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::BaseSet::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::ThisType typedef。C++ 中的自身类型。"
+description: "System::Collections::Generic::BaseSet::ThisType typedef. C++ 中的自身类型。"
 type: docs
-weight: 2600
+weight: 2700
 url: /zh/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/baseset/thistype/
 自身类型。
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

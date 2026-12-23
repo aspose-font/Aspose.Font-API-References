@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/assemblyconstants/platform/
 static const System::String Aspose::Font::AssemblyConstants::Platform
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AssemblyConstants](../)
 * Namespace [Aspose::Font](../../)

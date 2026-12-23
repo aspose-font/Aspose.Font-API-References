@@ -1,8 +1,8 @@
 ---
 title: "System::IO::FileStream::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::Write 方法。将指定字节数组中的指定子范围字节写入 C++ 中的流。"
+description: "System::IO::FileStream::Write 方法。将指定字节数组中的指定子范围字节写入流中，使用 C++。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.io/filestream/write/
@@ -19,11 +19,11 @@ void System::IO::FileStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offs
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | 包含要写入字节的数组。 |
-| offset | int32_t | 在 **buffer** 中子范围写入开始处的 0 基索引。 |
-| count | int32_t | 要写入的子范围中元素的数量。 |
+| buffer | const ArrayPtr\<uint8_t\>\& | 包含要写入的字节的数组。 |
+| offset | int32_t | 在 **buffer** 中子范围写入开始位置的 0 基索引。 |
+| count | int32_t | 要写入的子范围中的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [FileStream](../)
@@ -41,11 +41,11 @@ void System::IO::FileStream::Write(const System::Details::ArrayView<uint8_t> &bu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | 包含待写入字节的数组视图。 |
-| offset | int32_t | 在 **buffer** 中子范围写入开始处的 0 基索引。 |
-| count | int32_t | 要写入的子范围中元素的数量。 |
+| buffer | const System::Details::ArrayView\<uint8_t\>\& | 包含要写入字节的数组视图。 |
+| offset | int32_t | 在 **buffer** 中子范围写入开始位置的 0 基索引。 |
+| count | int32_t | 要写入的子范围中的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::MemoryStream::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::MemoryStream::Read 方法。从流中读取指定数量的字节并写入指定的字节数组（C++）。"
+description: "System::IO::MemoryStream::Read 方法。读取流中指定数量的字节并写入指定的字节数组（C++）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.io/memorystream/read/
@@ -27,7 +27,7 @@ int32_t System::IO::MemoryStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t 
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [MemoryStream](../)
@@ -53,7 +53,7 @@ int32_t System::IO::MemoryStream::Read(const System::Details::ArrayView<uint8_t>
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

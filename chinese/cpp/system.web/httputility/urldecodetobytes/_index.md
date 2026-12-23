@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecodeToBytes 方法"
 linktitle: "UrlDecodeToBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::UrlDecodeToBytes 方法。对 C++ 中的字节字符串解码 URI 片段。"
+description: "System::Web::HttpUtility::UrlDecodeToBytes 方法。 在 C++ 中从字节字符串解码 URI 片段。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web/httputility/urldecodetobytes/
@@ -25,7 +25,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -51,7 +51,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -78,7 +78,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpUtility](../)
@@ -104,7 +104,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 已解码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpUtility](../)

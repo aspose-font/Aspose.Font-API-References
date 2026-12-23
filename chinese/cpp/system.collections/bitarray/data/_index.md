@@ -21,7 +21,7 @@ bitset & System::Collections::BitArray::data()
 
 [Reference](../reference/) to underlying data structure.
 
-## 另见
+## 另请参阅
 
 * Typedef [bitset](../bitset/)
 * Class [BitArray](../)
@@ -39,9 +39,9 @@ const bitset & System::Collections::BitArray::data() const
 
 ### ReturnValue
 
-对底层数据结构的 const 引用。
+对底层数据结构的常量引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [bitset](../bitset/)
 * Class [BitArray](../)

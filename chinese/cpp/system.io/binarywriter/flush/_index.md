@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Flush 方法"
+title: "System::IO::BinaryWriter::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BinaryWriter::Flush 方法。刷新输出流（C++）。"
+description: "System::IO::BinaryWriter::Flush 方法。刷新输出流（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/binarywriter/flush/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binarywriter/flush/
 void System::IO::BinaryWriter::Flush()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)

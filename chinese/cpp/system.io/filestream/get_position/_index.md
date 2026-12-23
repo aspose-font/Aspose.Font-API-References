@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::get_Position 方法"
 linktitle: "get_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::get_Position 方法。返回 C++ 中流的当前位置信息。"
+description: "System::IO::FileStream::get_Position 方法。返回 C++ 中流的当前位置。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.io/filestream/get_position/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filestream/get_position/
 int64_t System::IO::FileStream::get_Position() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

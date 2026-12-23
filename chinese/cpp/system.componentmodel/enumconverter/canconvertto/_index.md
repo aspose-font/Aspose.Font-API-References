@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/enumconverter/canconvertto/
 bool System::ComponentModel::EnumConverter::CanConvertTo(const System::SharedPtr<ITypeDescriptorContext> &context, const System::TypeInfo &destinationType)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ITypeDescriptorContext](../../itypedescriptorcontext/)

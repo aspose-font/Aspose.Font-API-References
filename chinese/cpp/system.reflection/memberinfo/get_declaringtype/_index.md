@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::get_DeclaringType 方法"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::MemberInfo::get_DeclaringType 方法。获取在 C++ 中的声明类型。"
+description: "System::Reflection::MemberInfo::get_DeclaringType 方法。在 C++ 中获取声明类型。"
 type: docs
 weight: 200
 url: /zh/cpp/system.reflection/memberinfo/get_declaringtype/
@@ -21,7 +21,7 @@ TypeInfo System::Reflection::MemberInfo::get_DeclaringType() const
 
 声明类型信息。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [MemberInfo](../)

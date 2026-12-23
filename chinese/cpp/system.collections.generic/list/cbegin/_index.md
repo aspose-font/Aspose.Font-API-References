@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::cbegin 方法"
+title: "System::Collections::Generic::List::cbegin method"
 linktitle: "cbegin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::cbegin 方法。获取集合中第一个 const 限定元素的迭代器，在 C++ 中。"
+description: "System::Collections::Generic::List::cbegin 方法。获取指向集合中第一个 const 限定元素的迭代器，在 C++ 中。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/list/cbegin/
@@ -21,7 +21,7 @@ const_iterator System::Collections::Generic::List<T>::cbegin() const noexcept
 
 指向列表中第一个 const 限定元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [List](../)

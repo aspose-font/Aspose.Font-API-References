@@ -21,7 +21,7 @@ String System::Diagnostics::ProcessStartInfo::get_FileName() const
 
 [Process](../../process/) file name or path.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

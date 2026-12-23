@@ -2,7 +2,7 @@
 title: "System::Text::StringBuilder::Append 方法"
 linktitle: "追加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::Append 方法。将字符添加到 C++ 中的构建器。"
+description: "System::Text::StringBuilder::Append 方法。在 C++ 中向 builder 添加字符。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/stringbuilder/append/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/stringbuilder/append/
 ## StringBuilder::Append(char_t) method
 
 
-向构建器添加字符。
+向 builder 添加字符。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c)
@@ -25,16 +25,15 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(char_t, int) method
 
 
-向构建器添加字符序列。
+向 builder 添加字符。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
@@ -50,16 +49,15 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&) method
 
 
-向构建器添加字符数组。
+向 builder 添加字符数组。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
@@ -74,9 +72,8 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -84,7 +81,7 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-向构建器添加字符数组切片。
+向 builder 添加字符数组切片。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr, int startIndex, int charCount)
@@ -101,9 +98,8 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -111,7 +107,7 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 ## StringBuilder::Append(const SharedPtr\<StringBuilder\>\&) method
 
 
-向构建器添加构建器的内容。
+向 builder 添加 builder 的内容。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilder> &builder)
@@ -120,15 +116,14 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 构建器 | const SharedPtr\\<StringBuilder\\>\\& | 要从中添加内容的构建器。 |
+| builder | const SharedPtr\<StringBuilder\>\& | 用于添加内容的构建器。 |
 
 ### ReturnValue
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -136,7 +131,7 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 ## StringBuilder::Append(const SharedPtr\<T\>\&) method
 
 
-向构建器添加对象的字符串表示。
+向 builder 添加对象的字符串表示。
 
 ```cpp
 template<class T> StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<T> &obj)
@@ -149,15 +144,14 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SharedPtr\<T\>\& | 要序列化并添加的[Object](../../../system/object/)。 |
+| obj | const SharedPtr\<T\>\& | [Object](../../../system/object/) 用于序列化并添加。 |
 
 ### ReturnValue
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -165,7 +159,7 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 ## StringBuilder::Append(const String\&) method
 
 
-向构建器添加字符串。
+向 builder 添加字符串。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str)
@@ -174,15 +168,14 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | const String\& | 要添加的[String](../../../system/string/)。 |
+| str | const String\& | [String](../../../system/string/) 要添加的字符串。 |
 
 ### ReturnValue
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -190,7 +183,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 ## StringBuilder::Append(const String\&, int, int) method
 
 
-向构建器添加字符串切片。
+向 builder 添加字符串切片。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str, int startIndex, int charCount)
@@ -199,7 +192,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | const String\& | 要添加的[String](../../../system/string/)。 |
+| str | const String\& | [String](../../../system/string/) 要添加的字符串。 |
 | startIndex | int | 切片起始索引。 |
 | charCount | int | 切片长度。 |
 
@@ -207,9 +200,8 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -217,7 +209,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 ## StringBuilder::Append(double) method
 
 
-向构建器添加浮点值。
+向 builder 添加浮点值。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(double df)
@@ -232,16 +224,15 @@ StringBuilder * System::Text::StringBuilder::Append(double df)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(E) method
 
 
-向构建器添加枚举值的字符串表示。
+向 builder 添加枚举值的字符串表示。
 
 ```cpp
 template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type System::Text::StringBuilder::Append(E e)
@@ -260,16 +251,15 @@ template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type 
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(float) method
 
 
-向构建器添加浮点值。
+向 builder 添加浮点值。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(float f)
@@ -284,16 +274,15 @@ StringBuilder * System::Text::StringBuilder::Append(float f)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(int) method
 
 
-向构建器添加整数值。
+向 builder 添加整数值。
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(int i)
@@ -308,16 +297,15 @@ StringBuilder * System::Text::StringBuilder::Append(int i)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(T) method
 
 
-向构建器添加算术值。
+向 builder 添加算术值。
 
 ```cpp
 template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder *>::type System::Text::StringBuilder::Append(T value)
@@ -330,15 +318,14 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | T | 要序列化并添加的值。 |
+| value | T | 要序列化并添加的值。 |
 
 ### ReturnValue
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

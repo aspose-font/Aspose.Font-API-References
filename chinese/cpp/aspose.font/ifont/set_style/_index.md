@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifont/set_style/
 virtual void Aspose::Font::IFont::set_Style(System::String value)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IFont](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator 构造函数"
 linktitle: "SimpleEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator 构造函数。在 C++ 中创建简单迭代器。"
+description: "System::Collections::Generic::SimpleEnumerator::SimpleEnumerator 构造函数。创建 C++ 中的简单迭代器。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/simpleenumerator/simpleenumerator/
@@ -22,7 +22,7 @@ System::Collections::Generic::SimpleEnumerator<Container, Element>::SimpleEnumer
 | 所有者 | Object::ptr | 在迭代器存活期间保持的所有者对象。 |
 | cont | Container\& | 容器引用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [SimpleEnumerator](../)

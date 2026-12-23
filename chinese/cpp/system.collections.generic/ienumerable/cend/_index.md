@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::cend 方法"
 linktitle: "cend"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::cend 方法。获取指向集合中最后一个 const 限定元素（如果有）之后的迭代器（在 C++ 中）。"
+description: "System::Collections::Generic::IEnumerable::cend 方法。获取指向集合中最后一个 const 限定元素（如果有）之后的迭代器，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/ienumerable/cend/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/ienumerable/cend/
 ## IEnumerable::cend method
 
 
-获取指向集合中最后一个 const 限定元素之后的位置的迭代器（如果存在）。
+获取指向集合中最后一个 const 限定元素（如果有）之后的迭代器。
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
@@ -19,9 +19,9 @@ const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
 
 ### ReturnValue
 
-指向集合中最后一个 const 限定元素（如果有）之后的迭代器
+一个指向集合中最后一个 const 限定元素（如果有）之后的迭代器
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [IEnumerable](../)

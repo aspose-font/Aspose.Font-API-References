@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Xsl::XslTransform::XslTransform 构造函数"
+title: "System::Xml::Xsl::XslTransform::XslTransform constructor"
 linktitle: "XslTransform"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Xsl::XslTransform::XslTransform 构造函数。初始化 XslTransform 类在 C++ 中的新实例。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.xsl/xsltransform/xsltransform/
 System::Xml::Xsl::XslTransform::XslTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XslTransform](../)
 * Namespace [System::Xml::Xsl](../../)

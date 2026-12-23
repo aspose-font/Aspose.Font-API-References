@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::idx_set 方法"
+title: "System::Text::StringBuilder::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::idx_set 方法。设置 C++ 中指定位置的字符。"
+description: "System::Text::StringBuilder::idx_set method. 在 C++ 中设置指定位置的字符。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system.text/stringbuilder/idx_set/
 ---
 ## StringBuilder::idx_set method
@@ -22,7 +22,7 @@ void System::Text::StringBuilder::idx_set(int index, char_t c)
 | 索引 | int | 构建器中的位置。 |
 | c | char_t | 要设置的字符。 |
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::AddParam method"
+title: "System::Xml::Xsl::XsltArgumentList::AddParam 方法"
 linktitle: "AddParam"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::XsltArgumentList::AddParam 方法。向 XsltArgumentList 添加参数，并在 C++ 中将其与命名空间限定名称关联。"
+description: "System::Xml::Xsl::XsltArgumentList::AddParam 方法。向 XsltArgumentList 添加参数，并将其与命名空间限定名称关联，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.xsl/xsltargumentlist/addparam/
@@ -19,15 +19,14 @@ void System::Xml::Xsl::XsltArgumentList::AddParam(const String &name, const Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 要与参数关联的名称。 |
+| name | const String\& | 要与参数关联的名称。 |
 | namespaceUri | const String\& | 要与参数关联的命名空间 URI。若使用默认命名空间，请指定空字符串。 |
-| parameter | const SharedPtr\<Object\>\& | 要添加到列表中的参数值或对象。 |
+| 参数 | const SharedPtr\<Object\>\& | 要添加到列表中的参数值或对象。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

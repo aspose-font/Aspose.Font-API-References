@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stackframe/~stackframe/
 virtual System::Diagnostics::StackFrame::~StackFrame()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)

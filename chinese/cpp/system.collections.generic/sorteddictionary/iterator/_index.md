@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::iterator 类型别名"
+title: "System::Collections::Generic::SortedDictionary::iterator typedef"
 linktitle: "迭代器"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::iterator 类型别名。C++ 中的迭代器类型。"
+description: "System::Collections::Generic::SortedDictionary::iterator typedef。C++ 中的迭代器类型。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/sorteddictionary/iterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/iterator/
 typedef _BaseType::iterator System::Collections::Generic::SortedDictionary< TKey, TValue >::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedDictionary](../)
 * Namespace [System::Collections::Generic](../../)

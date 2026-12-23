@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement 构造函数"
 linktitle: "WebRequestPrefixElement"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement 构造函数。构造一个新的实例于 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/webrequest/webrequestprefixelement/webrequestprefixelement/
@@ -19,10 +19,10 @@ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| P | String | 前缀。 |
-| C | System::SharedPtr\<IWebRequestCreate\> | 创建 [WebRequest](../../) 类的新实例。 |
+| P | 字符串 | 前缀。 |
+| C | System::SharedPtr\<IWebRequestCreate\> | 创建一个新的 [WebRequest](../../) 类实例。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../../system/string/)
 * Typedef [SharedPtr](../../../../system/sharedptr/)

@@ -21,7 +21,7 @@ static EncodingPtr System::Text::Encoding::get_ASCII()
 
 ASCII 编码。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [Encoding](../)

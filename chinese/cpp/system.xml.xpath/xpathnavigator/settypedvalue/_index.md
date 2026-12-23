@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::SetTypedValue 方法"
 linktitle: "SetTypedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::SetTypedValue 方法。在 C++ 中设置当前节点的类型化值。"
+description: "System::Xml::XPath::XPathNavigator::SetTypedValue 方法。设置当前节点在 C++ 中的类型化值。"
 type: docs
 weight: 7800
 url: /zh/cpp/system.xml.xpath/xpathnavigator/settypedvalue/
@@ -21,10 +21,9 @@ virtual void System::Xml::XPath::XPathNavigator::SetTypedValue(SharedPtr<Object>
 | --- | --- | --- |
 | typedValue | SharedPtr\<Object\> | 节点的新类型化值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

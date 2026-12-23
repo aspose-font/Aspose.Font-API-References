@@ -21,7 +21,7 @@ const TKey & System::Collections::Generic::KeyValuePair<TKey, TValue>::get_Key()
 
 键的常量引用。
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)

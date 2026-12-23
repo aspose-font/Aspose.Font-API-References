@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Attribute::EncodingStyle 字段"
 linktitle: "EncodingStyle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap::Attribute::EncodingStyle 字段. 在 C++ 中 ''encodingStyle'' 属性名称的字符串表示形式."
+description: "System::Web::Services::Soap::Attribute::EncodingStyle 字段。该字符串表示 C++ 中的 ''encodingStyle'' 属性名称。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services/soap/attribute/encodingstyle/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services/soap/attribute/encodingstyle/
 static const String System::Web::Services::Soap::Attribute::EncodingStyle
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Attribute](../)
 * Class [Soap](../../)

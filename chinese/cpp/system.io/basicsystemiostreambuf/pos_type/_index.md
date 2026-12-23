@@ -1,5 +1,5 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::pos_type 类型别名"
+title: "System::IO::BasicSystemIOStreamBuf::pos_type typedef"
 linktitle: "pos_type"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::IO::BasicSystemIOStreamBuf 类的 System::IO::BasicSystemIOStreamBuf::pos_type 类型别名。"
@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemiostreambuf/pos_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type =  typename traits_type::pos_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::pos_type = typename traits_type::pos_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)

@@ -2,7 +2,7 @@
 title: "System::Text::Decoder::GetChars 方法"
 linktitle: "GetChars"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Decoder::GetChars 方法。获取对缓冲区进行解码后在 C++ 中产生的字符。"
+description: "System::Text::Decoder::GetChars 方法。获取在 C++ 中解码缓冲区后产生的字符。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text/decoder/getchars/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/decoder/getchars/
 ## Decoder::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-获取解码缓冲区后得到的字符。
+获取解码缓冲区后产生的字符。
 
 ```cpp
 virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteIndex, int byteCount, ArrayPtr<char_t> chars, int charIndex)
@@ -29,7 +29,7 @@ virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteInd
 
 写入的字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Decoder](../)
@@ -38,7 +38,7 @@ virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteInd
 ## Decoder::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) method
 
 
-获取解码缓冲区后得到的字符。
+获取解码缓冲区后产生的字符。
 
 ```cpp
 virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteIndex, int byteCount, ArrayPtr<char_t> chars, int charIndex, bool flush)
@@ -58,7 +58,7 @@ virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteInd
 
 写入的字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Decoder](../)
@@ -67,7 +67,7 @@ virtual int System::Text::Decoder::GetChars(ArrayPtr<uint8_t> bytes, int byteInd
 ## Decoder::GetChars(const uint8_t *, int, char_t *, int, bool) method
 
 
-获取解码缓冲区后得到的字符。
+获取解码缓冲区后产生的字符。
 
 ```cpp
 virtual int System::Text::Decoder::GetChars(const uint8_t *bytes, int byteCount, char_t *chars, int charCount, bool flush)
@@ -86,7 +86,7 @@ virtual int System::Text::Decoder::GetChars(const uint8_t *bytes, int byteCount,
 
 写入的字符数。
 
-## 另见
+## 另请参阅
 
 * Class [Decoder](../)
 * Namespace [System::Text](../../)

@@ -21,7 +21,7 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message)
 | --- | --- | --- |
 | 消息 | System::String | 要写入的消息。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TraceListener](../)
@@ -40,9 +40,9 @@ virtual void System::Diagnostics::TraceListener::Fail(System::String message, Sy
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 消息 | System::String | 要写入的消息。 |
-| detailMessage | System::String | 要写入的详细消息。 |
+| 详细消息 | System::String | 要写入的详细消息。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TraceListener](../)

@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::get_CanRead 方法"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::MemoryStream::get_CanRead 方法。确定流是否可读取（C++）。"
+description: "System::IO::MemoryStream::get_CanRead 方法。 确定在 C++ 中流是否可读。"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/memorystream/get_canread/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/memorystream/get_canread/
 ## MemoryStream::get_CanRead method
 
 
-确定流是否可读取。
+确定流是否可读。
 
 ```cpp
 bool System::IO::MemoryStream::get_CanRead() const override
@@ -19,9 +19,9 @@ bool System::IO::MemoryStream::get_CanRead() const override
 
 ### ReturnValue
 
-如果流可读取则为 True；否则为 False
+如果流可读则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

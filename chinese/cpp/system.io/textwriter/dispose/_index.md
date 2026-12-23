@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/dispose/
 virtual void System::IO::TextWriter::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)

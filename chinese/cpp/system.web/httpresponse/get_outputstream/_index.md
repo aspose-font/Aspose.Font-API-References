@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::get_OutputStream 方法"
 linktitle: "get_OutputStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::get_OutputStream 方法。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::get_OutputStream 方法. 在 C++ 中未实现。"
 type: docs
 weight: 800
 url: /zh/cpp/system.web/httpresponse/get_outputstream/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/get_outputstream/
 SharedPtr<System::IO::Stream> System::Web::HttpResponse::get_OutputStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

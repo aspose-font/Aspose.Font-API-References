@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::FileInfo 构造函数"
 linktitle: "FileInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileInfo::FileInfo 构造函数。在 C++ 中构造一个表示指定文件的 FileInfo 类的新实例。"
+description: "System::IO::FileInfo::FileInfo 构造函数。构造一个表示指定文件的 FileInfo 类的新实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/fileinfo/fileinfo/
@@ -19,9 +19,9 @@ System::IO::FileInfo::FileInfo(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 文件的路径 |
+| path | const String\& | 文件的路径 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileInfo](../)

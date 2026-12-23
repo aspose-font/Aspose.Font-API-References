@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlEncodeToBytes 方法"
 linktitle: "UrlEncodeToBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::UrlEncodeToBytes 方法。在 C++ 中对 URI 片段进行编码。"
+description: "System::Web::HttpUtility::UrlEncodeToBytes 方法。 在 C++ 中对 URI 片段进行编码。"
 type: docs
 weight: 600
 url: /zh/cpp/system.web/httputility/urlencodetobytes/
@@ -25,7 +25,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -51,7 +51,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -78,7 +78,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpUtility](../)
@@ -104,7 +104,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpUtility](../)

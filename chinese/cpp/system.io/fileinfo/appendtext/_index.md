@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::AppendText method"
+title: "System::IO::FileInfo::AppendText 方法"
 linktitle: "AppendText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileInfo::AppendText 方法。以 UTF-8 编码在 ''Append'' 模式下打开当前对象表示的文件用于写入文本，且不共享（C++）。"
+description: "System::IO::FileInfo::AppendText 方法。以 ''Append'' 模式打开当前对象所表示的文件，使用 UTF-8 编码写入文本，且不共享（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.io/fileinfo/appendtext/
@@ -19,9 +19,9 @@ StreamWriterPtr System::IO::FileInfo::AppendText()
 
 ### ReturnValue
 
-一个指向已打开文件的 [StreamWriter](../../streamwriter/) 对象的共享指针
+一个指向与已打开文件关联的 [StreamWriter](../../streamwriter/) 对象的共享指针
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamWriterPtr](../../../system/streamwriterptr/)
 * Class [FileInfo](../)

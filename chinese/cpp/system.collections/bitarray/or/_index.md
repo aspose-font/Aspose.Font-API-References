@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/bitarray/or/
 ## BitArray::Or method
 
 
-计算两个 BitSet 之间的按位 'or'。
+计算两个 BitSet 之间的位或。
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::Or(const BitArrayPtr &value)
@@ -19,13 +19,13 @@ BitArrayPtr System::Collections::BitArray::Or(const BitArrayPtr &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const BitArrayPtr\& | 右侧操作数。 |
+| value | const BitArrayPtr\& | 右侧操作数。 |
 
 ### ReturnValue
 
-位 'or' 结果。
+位 ''or'' 结果。
 
-## 另见
+## 另请参阅
 
 * Class [BitArrayPtr](../../bitarrayptr/)
 * Class [BitArray](../)

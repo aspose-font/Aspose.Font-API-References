@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filestream/~filestream/
 System::IO::FileStream::~FileStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

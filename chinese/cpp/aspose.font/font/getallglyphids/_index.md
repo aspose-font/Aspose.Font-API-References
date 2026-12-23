@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::GetAllGlyphIds 方法"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Font::GetAllGlyphIds 方法。返回字体中可用的所有字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 (GlyphStringId) 类的实例。TTF 的 ID 是整数索引，属于 C++ 中的 (GlyphUInt32Id) 类的实例。"
+description: "Aspose::Font::Font::GetAllGlyphIds 方法。返回字体中可用的所有字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。例如：Type1 的 ID 是字形名称，属于 (GlyphStringId) 类的实例。TTF 的 ID 是整数索引，属于 (GlyphUInt32Id) 类的实例（在 C++ 中）。"
 type: docs
 weight: 1600
 url: /zh/cpp/aspose.font/font/getallglyphids/
@@ -21,7 +21,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetAllG
 
 字形标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

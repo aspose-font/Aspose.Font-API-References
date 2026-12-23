@@ -19,9 +19,9 @@ System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| memberName | String | 用于接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。 |
+| memberName | 字符串 | 用于接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapHeaderAttribute](../)

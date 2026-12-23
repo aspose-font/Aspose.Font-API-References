@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_Uri 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_Uri method"
 linktitle: "set_Uri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri 方法。设置 XML Web 服务的 URI，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri method. 在 C++ 中设置 XML Web 服务 URI。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_uri/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_uri/
 ## WebClientProtocol::set_Uri method
 
 
-设置 XML [Web](../../../system.web/) 服务的 URI。
+设置 XML [Web](../../../system.web/) 服务 URI。
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_Uri(System::SharedPtr<Uri> uri)
@@ -21,7 +21,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Uri(System::Shared
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | 必须设置的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

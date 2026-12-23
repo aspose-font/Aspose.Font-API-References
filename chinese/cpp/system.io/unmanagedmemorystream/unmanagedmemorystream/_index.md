@@ -2,7 +2,7 @@
 title: "System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream 构造函数"
 linktitle: "UnmanagedMemoryStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream 构造函数。 在 C++ 中构造一个新的 UnmanagedMemoryStream 实例。"
+description: "System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream 构造函数。在 C++ 中构造一个新的 UnmanagedMemoryStream 实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/unmanagedmemorystream/unmanagedmemorystream/
@@ -22,7 +22,7 @@ System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64
 | 指针 | uint8_t * | 指向非托管缓冲区的指针 |
 | 长度 | int64_t | 非托管缓冲区的大小（字节） |
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)
@@ -41,10 +41,10 @@ System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64
 | --- | --- | --- |
 | 指针 | uint8_t * | 指向非托管缓冲区的指针 |
 | 长度 | int64_t | 非托管缓冲区的大小（字节） |
-| capacity | int64_t | 分配给流的内存总量 |
-| 访问 | FileAccess | 指定流应为只读、只写或两者兼有。 |
+| 容量 | int64_t | 分配给流的内存总量 |
+| 访问 | FileAccess | 指定流是只读、只写还是两者兼有 |
 
-## 另见
+## 另请参阅
 
 * Enum [FileAccess](../../fileaccess/)
 * Class [UnmanagedMemoryStream](../)

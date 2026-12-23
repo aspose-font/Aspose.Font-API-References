@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::PrependChild 方法"
 linktitle: "PrependChild"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::PrependChild 方法。返回一个 XmlWriter 对象，用于在当前节点的子节点列表开头创建一个新的子节点，使用 C++。"
+description: "System::Xml::XPath::XPathNavigator::PrependChild 方法。返回一个 XmlWriter 对象，用于在 C++ 中在当前节点的子节点列表开头创建一个新子节点。"
 type: docs
 weight: 6600
 url: /zh/cpp/system.xml.xpath/xpathnavigator/prependchild/
@@ -19,9 +19,9 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
 
 ### ReturnValue
 
-用于在当前节点的子节点列表开头创建新子节点的 [XmlWriter](../../../system.xml/xmlwriter/) 对象。
+一个用于在当前节点的子节点列表开头创建新子节点的 [XmlWriter](../../../system.xml/xmlwriter/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
@@ -31,7 +31,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
 ## XPathNavigator::PrependChild(SharedPtr\<XmlReader\>) method
 
 
-使用指定的 [XmlReader](../../../system.xml/xmlreader/) 对象的 XML 内容，在当前节点的子节点列表开头创建一个新子节点。
+使用指定的 [XmlReader](../../../system.xml/xmlreader/) 对象的 XML 内容，在当前节点的子节点列表开头创建一个新的子节点。
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReader> newChild)
@@ -40,9 +40,9 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReade
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlReader\> | 一个定位在新子节点 XML 数据上的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
+| newChild | SharedPtr\<XmlReader\> | 一个 [XmlReader](../../../system.xml/xmlreader/) 对象，定位于新子节点的 XML 数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReade
 ## XPathNavigator::PrependChild(SharedPtr\<XPathNavigator\>) method
 
 
-使用指定的 [XPathNavigator](../) 对象中的节点，在当前节点的子节点列表开头创建一个新子节点。
+使用指定的 [XPathNavigator](../) 对象中的节点，在当前节点的子节点列表开头创建一个新的子节点。
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNavigator> newChild)
@@ -61,9 +61,9 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNav
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | 一个定位在要添加为新子节点的节点上的 [XPathNavigator](../) 对象。 |
+| newChild | SharedPtr\<XPathNavigator\> | 一个 [XPathNavigator](../) 对象，定位于要添加为新子节点的节点。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)
@@ -82,9 +82,9 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(String newChild)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newChild | String | 新子节点的 XML 数据字符串。 |
+| newChild | 字符串 | 新子节点的 XML 数据字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

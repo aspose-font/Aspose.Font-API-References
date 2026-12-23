@@ -17,7 +17,7 @@ static void System::IO::File::SetLastAccessTime(const String &path, DateTime las
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)

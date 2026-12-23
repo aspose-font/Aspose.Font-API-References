@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::CanConvertFrom 方法"
 linktitle: "CanConvertFrom"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::EnumConverter::CanConvertFrom 方法. 检查类型是否可转换；在 C++ 中未实现。"
+description: "System::ComponentModel::EnumConverter::CanConvertFrom 方法。检查类型是否可转换；在 C++ 中未实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.componentmodel/enumconverter/canconvertfrom/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/enumconverter/canconvertfrom/
 bool System::ComponentModel::EnumConverter::CanConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::TypeInfo &sourceType)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ITypeDescriptorContext](../../itypedescriptorcontext/)

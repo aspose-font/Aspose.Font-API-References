@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::get_PropertyType 方法"
 linktitle: "get_PropertyType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::PropertyInfo::get_PropertyType 方法。获取属性类型（在 C++ 中）。"
+description: "System::Reflection::PropertyInfo::get_PropertyType 方法。获取 C++ 中的属性类型。"
 type: docs
 weight: 300
 url: /zh/cpp/system.reflection/propertyinfo/get_propertytype/
@@ -21,7 +21,7 @@ TypeInfo System::Reflection::PropertyInfo::get_PropertyType()
 
 属性的类型。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [PropertyInfo](../)

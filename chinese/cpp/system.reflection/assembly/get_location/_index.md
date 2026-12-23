@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_Location 方法"
+title: "System::Reflection::Assembly::get_Location method"
 linktitle: "get_Location"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::get_Location 方法。获取程序集位置。此功能在 C++ 中未实现。"
+description: "System::Reflection::Assembly::get_Location method. 获取程序集位置。未在 C++ 中实现。"
 type: docs
 weight: 400
 url: /zh/cpp/system.reflection/assembly/get_location/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/assembly/get_location/
 virtual String System::Reflection::Assembly::get_Location() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Assembly](../)

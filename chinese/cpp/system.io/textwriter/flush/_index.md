@@ -1,5 +1,5 @@
 ---
-title: "System::IO::TextWriter::Flush method"
+title: "System::IO::TextWriter::Flush 方法"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::TextWriter::Flush 方法。将缓冲区的内容刷新到底层流中（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/flush/
 virtual void System::IO::TextWriter::Flush()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)

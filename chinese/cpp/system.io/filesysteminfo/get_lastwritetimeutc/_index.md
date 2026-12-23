@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::get_LastWriteTimeUtc 方法"
 linktitle: "get_LastWriteTimeUtc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileSystemInfo::get_LastWriteTimeUtc 方法。返回当前对象表示的实体的最后写入时间（UTC 时间），在 C++ 中。"
+description: "System::IO::FileSystemInfo::get_LastWriteTimeUtc 方法。返回当前对象所表示实体的最后写入时间（UTC 时间），使用 C++。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.io/filesysteminfo/get_lastwritetimeutc/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filesysteminfo/get_lastwritetimeutc/
 DateTime System::IO::FileSystemInfo::get_LastWriteTimeUtc()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [FileSystemInfo](../)

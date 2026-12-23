@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_EncodingName 方法"
 linktitle: "get_EncodingName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_EncodingName 方法。获取在 C++ 中可读的编码名称。"
+description: "System::Text::Encoding::get_EncodingName 方法。获取 C++ 中可读的编码名称。"
 type: docs
 weight: 700
 url: /zh/cpp/system.text/encoding/get_encodingname/
@@ -21,7 +21,7 @@ virtual String System::Text::Encoding::get_EncodingName()
 
 编码名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Encoding](../)

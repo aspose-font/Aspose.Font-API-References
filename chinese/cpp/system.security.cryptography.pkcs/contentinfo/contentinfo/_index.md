@@ -19,9 +19,9 @@ System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo(const System::Arr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| content | const System::ArrayPtr\<uint8_t\>\& | [数据](../../../system.data/) 用于签名。 |
+| content | const System::ArrayPtr\<uint8_t\>\& | [Data](../../../system.data/) 用于签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ContentInfo](../)

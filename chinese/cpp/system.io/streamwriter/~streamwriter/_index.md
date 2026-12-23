@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamwriter/~streamwriter/
 System::IO::StreamWriter::~StreamWriter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)

@@ -20,7 +20,7 @@ typedef SharedPtr<IEnumerable<T> > System::Collections::Generic::ISet< T >::IEnu
 
 
 用于比较当前集合内容的可枚举类型。
-## 另见
+## 另请参阅
 
 * Class [ISet](../)
 * Namespace [System::Collections::Generic](../../)

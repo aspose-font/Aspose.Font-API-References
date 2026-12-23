@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName 方法"
 linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName 方法。设置连接组的名称，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName 方法。 在 C++ 中设置连接组的名称。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_connectiongroupname/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupNam
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebClientProtocol](../)

@@ -19,13 +19,13 @@ static String System::IO::Path::GetPathRoot(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 用于获取根目录的路径 |
+| path | const String\& | 用于获取根目录的路径 |
 
 ### ReturnValue
 
 **path** 的根目录
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Path](../)

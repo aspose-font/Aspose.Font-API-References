@@ -20,7 +20,7 @@ System::ComponentModel::Component::Component()
 
 
 构造 [Component](../) 对象。
-## 另见
+## 另请参阅
 
 * Class [Component](../)
 * Namespace [System::ComponentModel](../../)

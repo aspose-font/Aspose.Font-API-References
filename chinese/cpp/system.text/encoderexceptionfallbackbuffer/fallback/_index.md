@@ -1,6 +1,6 @@
 ---
 title: "System::Text::EncoderExceptionFallbackBuffer::Fallback 方法"
-linktitle: "Fallback"
+linktitle: "回退"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::EncoderExceptionFallbackBuffer::Fallback 方法。处理 C++ 中的编码失败。"
 type: docs
@@ -26,7 +26,7 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 从不实际返回，而是抛出异常。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)
@@ -51,7 +51,7 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 从不实际返回，而是抛出异常。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)

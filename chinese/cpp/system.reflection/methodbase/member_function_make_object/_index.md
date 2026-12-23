@@ -16,9 +16,8 @@ url: /zh/cpp/system.reflection/methodbase/member_function_make_object/
 System::Reflection::MethodBase::MEMBER_FUNCTION_MAKE_OBJECT(MethodBase, CODEPORTING_ARGS(const String &full_name), CODEPORTING_ARGS(full_name))
 ```
 
-## 另见
+## 另请参阅
 
-* Class [MethodBase](../)
 * Class [String](../../../system/string/)
 * Class [MethodBase](../)
 * Namespace [System::Reflection](../../)

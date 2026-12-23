@@ -21,7 +21,7 @@ void System::Web::Services::Protocols::SoapMessage::SetStage(SoapMessageStage st
 | --- | --- | --- |
 | stage | SoapMessageStage | 必须设置的阶段。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapMessageStage](../../soapmessagestage/)
 * Class [SoapMessage](../)

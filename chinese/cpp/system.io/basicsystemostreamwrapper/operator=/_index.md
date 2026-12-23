@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemOStreamWrapper::operator= 方法"
+title: "System::IO::BasicSystemOStreamWrapper::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemOStreamWrapper::operator= 方法. C++ 中的移动赋值运算符。"
+description: "System::IO::BasicSystemOStreamWrapper::operator= 方法。在 C++ 中的移动赋值运算符。"
 type: docs
 weight: 300
 url: /zh/cpp/system.io/basicsystemostreamwrapper/operator=/
@@ -19,15 +19,14 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemOStreamWrapper\&& | [Object](../../../system/object/) 待移动 |
 
 ### ReturnValue
 
 *this
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,9 +39,8 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>::operator=(const BasicSystemOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Pkcs::SignedCms::Encode 方法"
 linktitle: "Encode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Pkcs::SignedCms::Encode 方法。对 CMS/PKCS #7 消息进行 C++ 编码。"
+description: "System::Security::Cryptography::Pkcs::SignedCms::Encode 方法。对 C++ 中的 CMS/PKCS #7 消息进行编码。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography.pkcs/signedcms/encode/
@@ -21,7 +21,7 @@ System::ArrayPtr<uint8_t> System::Security::Cryptography::Pkcs::SignedCms::Encod
 
 完整的消息已编码为字节形式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SignedCms](../)

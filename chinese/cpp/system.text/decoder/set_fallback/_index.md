@@ -19,9 +19,9 @@ void System::Text::Decoder::set_Fallback(const DecoderFallbackPtr &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const DecoderFallbackPtr\& | 回退对象。 |
+| value | const DecoderFallbackPtr\& | 回退对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackPtr](../../../system/decoderfallbackptr/)
 * Class [Decoder](../)

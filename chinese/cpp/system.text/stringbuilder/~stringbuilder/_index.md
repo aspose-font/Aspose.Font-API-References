@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/stringbuilder/~stringbuilder/
 System::Text::StringBuilder::~StringBuilder()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

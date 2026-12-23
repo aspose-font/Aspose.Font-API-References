@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_List 方法"
+title: "System::Collections::Generic::LinkedListNode::get_List method"
 linktitle: "get_List"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::LinkedListNode::get_List 方法。获取 C++ 中的所属列表。"
@@ -19,9 +19,9 @@ SharedPtr<LinkedList<T>> System::Collections::Generic::LinkedListNode<T>::get_Li
 
 ### ReturnValue
 
-指向所属列表的指针（如果有）或 null。
+指向所属列表的指针（如果存在），否则为 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedList](../../linkedlist/)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xsl/ixsltcontextfunction/get_minargs/
 ## IXsltContextFunction::get_Minargs method
 
 
-返回函数所需的最小参数数量。这使用户能够区分重载函数。
+返回函数的最小参数数量。这使用户能够区分重载函数。
 
 ```cpp
 virtual int32_t System::Xml::Xsl::IXsltContextFunction::get_Minargs()=0
@@ -21,7 +21,7 @@ virtual int32_t System::Xml::Xsl::IXsltContextFunction::get_Minargs()=0
 
 函数的最小参数数量。
 
-## 另见
+## 另请参阅
 
 * Class [IXsltContextFunction](../)
 * Namespace [System::Xml::Xsl](../../)

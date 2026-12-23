@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/bitarray/reference/~reference/
 System::Collections::BitArray::Reference::~Reference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Class [BitArray](../../)

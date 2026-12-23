@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binaryreader/~binaryreader/
 virtual System::IO::BinaryReader::~BinaryReader()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

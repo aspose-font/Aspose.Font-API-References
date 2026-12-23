@@ -19,13 +19,13 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要提取的位索引。 |
+| index | int | 要提取的位的[Index](../../../system/index/)。 |
 
 ### ReturnValue
 
 被引用位的值。
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

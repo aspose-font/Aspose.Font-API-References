@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::CreateFallbackBuffer 方法"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderFallback::CreateFallbackBuffer 方法。获取与回退算法关联的缓冲区（C++）。"
+description: "System::Text::EncoderFallback::CreateFallbackBuffer 方法。获取 C++ 中与回退算法关联的缓冲区。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/encoderfallback/createfallbackbuffer/
@@ -21,7 +21,7 @@ virtual EncoderFallbackBufferPtr System::Text::EncoderFallback::CreateFallbackBu
 
 [Buffer](../../../system/buffer/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackBufferPtr](../../../system/encoderfallbackbufferptr/)
 * Class [EncoderFallback](../)

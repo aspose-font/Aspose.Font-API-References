@@ -2,7 +2,7 @@
 title: "System::Reflection::FieldInfo::GetValue 方法"
 linktitle: "GetValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::FieldInfo::GetValue 方法。获取特定对象的属性值（在 C++ 中）。"
+description: "System::Reflection::FieldInfo::GetValue 方法。获取特定对象中的属性值（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.reflection/fieldinfo/getvalue/
@@ -19,13 +19,13 @@ System::SharedPtr<System::Object> System::Reflection::FieldInfo::GetValue(const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 用于读取属性的对象。 |
+| obj | const System::SharedPtr\<System::Object\>\& | 用于读取属性的 [Object](../../../system/object/)。 |
 
 ### ReturnValue
 
-指定对象的指定属性的值。
+指定对象的指定属性值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

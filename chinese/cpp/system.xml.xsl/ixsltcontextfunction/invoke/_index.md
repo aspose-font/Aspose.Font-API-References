@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextFunction::Invoke 方法"
 linktitle: "Invoke"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::IXsltContextFunction::Invoke 方法。提供在 C++ 中使用给定上下文和参数调用函数的方法。"
+description: "System::Xml::Xsl::IXsltContextFunction::Invoke 方法。提供在 C++ 中使用给定参数和上下文调用函数的方法。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.xsl/ixsltcontextfunction/invoke/
@@ -25,12 +25,11 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextFunction::Invoke(SharedP
 
 ### ReturnValue
 
-一个表示函数返回值的[Object](../../../system/object/)。
+一个表示函数返回值的 [Object](../../../system/object/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)

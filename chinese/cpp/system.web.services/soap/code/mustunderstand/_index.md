@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/code/mustunderstand/
 ## MustUnderstand field
 
 
-‘MustUnderstand’ SOAP 代码的字符串表示。
+'MustUnderstand' SOAP 代码的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::Code::MustUnderstand
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Code](../)
 * Class [Soap](../../)

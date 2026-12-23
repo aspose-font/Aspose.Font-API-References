@@ -19,9 +19,9 @@ void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initiali
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 列表 | std::initializer_list\<typename Map::value_type\> | 要插入到容器中的范围。 |
+| list | std::initializer_list\<typename Map::value_type\> | [Range](../../../system/range/) 用于插入到容器中。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

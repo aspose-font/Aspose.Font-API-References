@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::SetStream 方法"
 linktitle: "SetStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetStream 方法。设置包含 SOAP 消息数据的流（在 C++ 中）。"
+description: "System::Web::Services::Protocols::SoapMessage::SetStream 方法。设置包含 SOAP 消息数据的流（C++）。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.web.services.protocols/soapmessage/setstream/
@@ -21,7 +21,7 @@ void System::Web::Services::Protocols::SoapMessage::SetStream(System::SharedPtr<
 | --- | --- | --- |
 | 流 | System::SharedPtr\<System::IO::Stream\> | 必须设置的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

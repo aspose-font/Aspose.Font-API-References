@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BufferedStream::Read 方法。从底层流读取指定数量的字节并写入指定的字节数组（C++）。"
+description: "System::IO::BufferedStream::Read 方法。读取底层流中指定数量的字节并将它们写入指定的字节数组（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.io/bufferedstream/read/
@@ -27,7 +27,7 @@ virtual int32_t System::IO::BufferedStream::Read(const ArrayPtr<uint8_t> &buffer
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BufferedStream](../)
@@ -53,7 +53,7 @@ virtual int32_t System::IO::BufferedStream::Read(const System::Details::ArrayVie
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [BufferedStream](../)
 * Namespace [System::IO](../../)

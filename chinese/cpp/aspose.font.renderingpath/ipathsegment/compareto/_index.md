@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/ipathsegment/compareto/
 virtual int32_t Aspose::Font::RenderingPath::IPathSegment::CompareTo(System::SharedPtr<IPathSegment> segment)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPathSegment](../)

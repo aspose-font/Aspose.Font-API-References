@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueList::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueList::idx_get 方法。获取指定位置的值（C++）。"
+description: "System::Collections::Generic::_ValueList::idx_get 方法。获取 C++ 中指定位置的值。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/_valuelist/idx_get/
@@ -19,13 +19,13 @@ virtual TValue System::Collections::Generic::_ValueList<Dict>::idx_get(int index
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取值的索引。 |
+| index | int | 用于获取值的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
-复制指定位置的值。
+指定位置处值的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [TValue](../tvalue/)
 * Class [_ValueList](../)

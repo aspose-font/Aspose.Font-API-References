@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::get_Y 方法"
 linktitle: "get_Y"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_Y 方法。获取 C++ 中的顶部位置。"
+description: "System::Windows::Forms::Screen::Rectangle_::get_Y 方法。 在 C++ 中获取顶部位置。"
 type: docs
 weight: 600
 url: /zh/cpp/system.windows.forms/screen/rectangle_/get_y/
@@ -21,7 +21,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_Y() const
 
 Y 坐标。
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../)
 * Class [Screen](../../)

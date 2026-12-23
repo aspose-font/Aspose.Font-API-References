@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::SortedSet 构造函数"
+title: "System::Collections::Generic::SortedSet::SortedSet constructor"
 linktitle: "SortedSet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedSet::SortedSet 构造函数。C++ 中的 RTTI 信息。"
+description: "System::Collections::Generic::SortedSet::SortedSet constructor. C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/sortedset/sortedset/
@@ -20,7 +20,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet()
 
 
 创建空集合。
-## 另见
+## 另请参阅
 
 * Class [SortedSet](../)
 * Namespace [System::Collections::Generic](../../)
@@ -37,9 +37,9 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) 对象，用于关联 [SortedSet](../)。 |
+| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) 用于关联 [SortedSet](../) 的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)
@@ -55,7 +55,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IEnumerable<T>> &items)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../../ienumerable/)
@@ -71,7 +71,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IEnumerabl
 System::Collections::Generic::SortedSet<T>::SortedSet(int capacity)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedSet](../)
 * Namespace [System::Collections::Generic](../../)

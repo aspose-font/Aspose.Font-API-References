@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/bitarray/settemplateweakptr/
 void System::Collections::BitArray::SetTemplateWeakPtr(uint32_t argument) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

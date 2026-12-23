@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font/ifont/get_numglyphs/
 ## IFont::get_NumGlyphs method
 
 
-获取 [Font](../../font/) 的字形数量。
+获取 [Font](../../font/) 中的字形数量。
 
 ```cpp
 virtual int32_t Aspose::Font::IFont::get_NumGlyphs()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IFont](../)
 * Namespace [Aspose::Font](../../)

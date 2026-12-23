@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_Url method"
 linktitle: "get_Url"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Url method. 返回 C++ 中的 XML Web 服务 URL。"
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Url 方法。返回 C++ 中的 XML Web 服务 URL。"
 type: docs
 weight: 600
 url: /zh/cpp/system.web.services.protocols/soapclientmessage/get_url/
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::SoapClientMessage::get_Url() override
 
 XML [Web](../../../system.web/) 服务 URL。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapClientMessage](../)

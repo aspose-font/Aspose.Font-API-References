@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/encoding/get_headername/
 ## Encoding::get_HeaderName method
 
 
-获取邮件代理头兼容的编码名称。
+获取邮件代理头部兼容的编码名称。
 
 ```cpp
 virtual String System::Text::Encoding::get_HeaderName()
@@ -21,7 +21,7 @@ virtual String System::Text::Encoding::get_HeaderName()
 
 编码名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Encoding](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::IncrementIterator method"
+title: "System::Collections::Generic::DictionaryIterator::IncrementIterator 方法"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DictionaryIterator::IncrementIterator method。将迭代器在 C++ 中前进一步。"
+description: "System::Collections::Generic::DictionaryIterator::IncrementIterator 方法。将迭代器向前移动一步（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/dictionaryiterator/incrementiterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionaryiterator/incrementiterator/
 void System::Collections::Generic::DictionaryIterator<Dict>::IncrementIterator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)

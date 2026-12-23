@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/sortedset/thistype/
 自身类型。
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisType =  System::Collections::Generic::SortedSet<T>
+using System::Collections::Generic::SortedSet< T >::ThisType = System::Collections::Generic::SortedSet<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedSet](../)
 * Namespace [System::Collections::Generic](../../)

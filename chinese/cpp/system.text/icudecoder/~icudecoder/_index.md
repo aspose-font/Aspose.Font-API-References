@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/icudecoder/~icudecoder/
 virtual System::Text::ICUDecoder::~ICUDecoder()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUDecoder](../)
 * Namespace [System::Text](../../)

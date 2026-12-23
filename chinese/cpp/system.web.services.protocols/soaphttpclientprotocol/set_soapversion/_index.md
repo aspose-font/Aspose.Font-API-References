@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion method"
 linktitle: "set_SoapVersion"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion method. 设置 C++ 中的 SOAP 版本。"
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion method. 在 C++ 中设置 SOAP 版本。"
 type: docs
 weight: 500
 url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/set_soapversion/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion(S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SoapProtocolVersion | 必须设置的值。 |
+| value | SoapProtocolVersion | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapProtocolVersion](../../soapprotocolversion/)
 * Class [SoapHttpClientProtocol](../)

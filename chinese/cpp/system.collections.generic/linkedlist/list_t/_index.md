@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/list_t/
 typedef std::list<T, typename pointer_mode_t::allocator_type> System::Collections::Generic::LinkedList< T >::list_t
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

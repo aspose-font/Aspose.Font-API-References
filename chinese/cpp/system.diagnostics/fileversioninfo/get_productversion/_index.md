@@ -21,7 +21,7 @@ String System::Diagnostics::FileVersionInfo::get_ProductVersion() const
 
 产品版本字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileVersionInfo](../)

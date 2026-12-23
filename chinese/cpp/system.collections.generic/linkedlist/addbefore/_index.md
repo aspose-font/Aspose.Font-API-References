@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::AddBefore 方法"
 linktitle: "AddBefore"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::AddBefore 方法。在 C++ 中将 newNode 添加到列表节点之前。"
+description: "System::Collections::Generic::LinkedList::AddBefore 方法。在 C++ 中，将 newNode 插入到列表中节点之前。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/linkedlist/addbefore/
@@ -19,10 +19,10 @@ void System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<Link
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | const SharedPtr\<LinkedListNode\<T\>\>\& | 要在其前插入的节点 |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | 要插入之前的节点 |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | 要添加的新节点 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)
@@ -41,14 +41,14 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddBef
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | const SharedPtr\<LinkedListNode\<T\>\>\& | 要在其前插入的节点 |
-| 元素 | const T\& | 要添加的元素 |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | 要插入之前的节点 |
+| element | const T\& | 要添加的元素 |
 
 ### ReturnValue
 
 新节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)

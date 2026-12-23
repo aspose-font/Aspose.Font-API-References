@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::~ValueIterator method"
+title: "System::Collections::Generic::ValueIterator::~ValueIterator 方法"
 linktitle: "~ValueIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ValueIterator::~ValueIterator 方法。C++ 中的析构函数。"
+description: "System::Collections::Generic::ValueIterator::~ValueIterator 方法。 在 C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/valueiterator/~valueiterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/valueiterator/~valueiterator/
 virtual System::Collections::Generic::ValueIterator<Dict>::~ValueIterator()=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)

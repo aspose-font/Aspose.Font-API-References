@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::~TextWriter 方法"
 linktitle: "~TextWriter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::TextWriter::~TextWriter 方法。C++ 中的析构函数。"
+description: "System::IO::TextWriter::~TextWriter 方法。 C++ 中的析构函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/textwriter/~textwriter/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/~textwriter/
 virtual System::IO::TextWriter::~TextWriter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)

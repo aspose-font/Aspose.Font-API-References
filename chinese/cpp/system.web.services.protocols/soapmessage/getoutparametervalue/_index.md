@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue 方法"
 linktitle: "GetOutParameterValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue 方法。获取在 C++ 中指定索引处的输出参数值。"
+description: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue 方法。获取 C++ 中指定索引处的输出参数值。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.web.services.protocols/soapmessage/getoutparametervalue/
@@ -25,10 +25,9 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetOutP
 
 输出参数的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

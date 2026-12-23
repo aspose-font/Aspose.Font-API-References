@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/queue/contains/
 ## Queue::Contains method
 
 
-检查队列是否包含特定元素，使用运算符 == 来比较元素。
+检查队列是否包含特定元素，使用 operator == 比较元素。
 
 ```cpp
 virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) const
@@ -19,13 +19,13 @@ virtual bool System::Collections::Generic::Queue<T>::Contains(const T &item) con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的项。 |
+| item | const T\& | 要查找的项。 |
 
 ### ReturnValue
 
-如果项目存在则为 true，否则为 false。
+如果项存在则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

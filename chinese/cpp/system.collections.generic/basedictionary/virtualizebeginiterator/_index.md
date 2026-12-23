@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<KVPair> * System::Collections::Generic:
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [KVPair](../kvpair/)
 * Class [BaseDictionary](../)

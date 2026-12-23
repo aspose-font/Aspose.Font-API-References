@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/get_enabledecom
 ## HttpWebClientProtocol::get_EnableDecompression method
 
 
-获取一个指示是否已启用解压缩的值。
+获取一个指示是否启用解压缩的值。
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression()
@@ -21,7 +21,7 @@ bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompre
 
 一个指示是否启用解压缩的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

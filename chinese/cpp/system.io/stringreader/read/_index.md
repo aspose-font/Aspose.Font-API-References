@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Read 方法"
-linktitle: "Read"
+title: "System::IO::StringReader::Read method"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StringReader::Read 方法. 在 C++ 中从流读取单个字符。"
+description: "System::IO::StringReader::Read 方法。在 C++ 中读取流中的单个字符。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/stringreader/read/
@@ -21,7 +21,7 @@ virtual int System::IO::StringReader::Read() override
 
 读取的字符，若未读取字符则返回 -1
 
-## 另见
+## 另请参阅
 
 * Class [StringReader](../)
 * Namespace [System::IO](../../)
@@ -29,7 +29,7 @@ virtual int System::IO::StringReader::Read() override
 ## StringReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-从流中读取指定数量的字符到指定的字符数组中，起始位置为指定的索引。
+将指定数量的字符从流读取到指定字符数组中，从指定位置开始。
 
 ```cpp
 virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, int count) override
@@ -38,15 +38,15 @@ virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | 用于写入从流读取的字符的字符数组 |
-| 索引 | int | 在 **buffer** 中的 0 基索引，指示写入的起始位置 |
+| buffer | ArrayPtr\<char_t\> | 用于写入从流中读取的字符的字符数组 |
+| 索引 | int | 在 **buffer** 中的基于 0 的索引，表示写入的起始位置 |
 | count | int | 要从流中读取的字符数 |
 
 ### ReturnValue
 
-从流中读取的字符数
+System::IO::FileSystemInfo::set_LastAccessTimeUtc 方法
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringReader](../)

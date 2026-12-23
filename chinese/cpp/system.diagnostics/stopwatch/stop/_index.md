@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::Stopwatch::Stop 方法"
-linktitle: "Stop"
+linktitle: "停止"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Diagnostics::Stopwatch::Stop 方法。停止 C++ 中的时间测量。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stopwatch/stop/
 void System::Diagnostics::Stopwatch::Stop()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

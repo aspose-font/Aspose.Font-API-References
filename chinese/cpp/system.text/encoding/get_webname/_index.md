@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_WebName 方法"
 linktitle: "get_WebName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_WebName 方法。在 C++ 中获取兼容 IANA 的编码名称。"
+description: "System::Text::Encoding::get_WebName 方法。获取 C++ 中兼容 IANA 的编码名称。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.text/encoding/get_webname/
@@ -21,7 +21,7 @@ virtual String System::Text::Encoding::get_WebName()
 
 编码名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Encoding](../)

@@ -19,13 +19,13 @@ vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 用于获取元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于获取元素。 |
 
 ### ReturnValue
 
 对指定位置元素的引用。
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)
@@ -42,13 +42,13 @@ vector_t::const_reference System::Collections::Generic::List<T>::operator[](int 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 用于获取元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于获取元素。 |
 
 ### ReturnValue
 
 对指定位置元素的常量引用。
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

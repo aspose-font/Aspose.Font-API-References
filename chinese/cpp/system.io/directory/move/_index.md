@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Directory::Move 方法"
-linktitle: "移动"
+linktitle: "Move"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Directory::Move 方法。将指定的实体移动到新位置。如果要移动的实体是目录，则会连同其所有内容一起移动（C++）。"
+description: "System::IO::Directory::Move 方法。将指定实体移动到新位置。如果要移动的实体是目录，则连同其所有内容一起移动，适用于 C++。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.io/directory/move/
@@ -22,7 +22,7 @@ static void System::IO::Directory::Move(const String &sourceDirName, const Strin
 | sourceDirName | const String\& | 要移动的目录或文件 |
 | destDirName | const String\& | **sourceDirName** 的新位置 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Directory](../)

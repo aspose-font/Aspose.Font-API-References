@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration 构造函数"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration 构造函数。创建单例，从而在 C++ 中的执行程序集里注册类型。"
+description: "System::Reflection::AssemblyTypeRegistration::AssemblyTypeRegistration 构造函数。创建单例，从而在 C++ 中将类型注册到执行的程序集。"
 type: docs
 weight: 100
 url: /zh/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/assemblytyperegistration/assemblytyperegistration
 System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AssemblyTypeRegistration](../)
 * Namespace [System::Reflection](../../)
@@ -30,7 +30,7 @@ System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration()
 System::Reflection::AssemblyTypeRegistration<T>::AssemblyTypeRegistration(const SharedPtr<Assembly> &assembly)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Assembly](../../assembly/)

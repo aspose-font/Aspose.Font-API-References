@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/hashset/basetype/
 基类型。
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::BaseType =  BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::HashSet< T >::BaseType = BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashSet](../)
 * Namespace [System::Collections::Generic](../../)

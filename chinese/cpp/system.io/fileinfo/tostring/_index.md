@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/fileinfo/tostring/
 String System::IO::FileInfo::ToString() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileInfo](../)

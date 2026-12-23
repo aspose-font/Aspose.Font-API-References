@@ -19,9 +19,9 @@ void System::Security::Permissions::SecurityPermission::set_Flags(SecurityPermis
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SecurityPermissionFlag | 权限标志。 |
+| value | SecurityPermissionFlag | 权限标志。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)
 * Class [SecurityPermission](../)

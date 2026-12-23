@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::Ptr typedef。 在 C++ 中，这是该类实例的共享指针别名。"
+description: "System::Xml::XPath::XPathNavigator::Ptr typedef。此别名是该类实例的共享指针（C++）。"
 type: docs
 weight: 8400
 url: /zh/cpp/system.xml.xpath/xpathnavigator/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.xpath/xpathnavigator/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XPath::XPathNavigator::Ptr =  SharedPtr<XPathNavigator>
+using System::Xml::XPath::XPathNavigator::Ptr = SharedPtr<XPathNavigator>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)

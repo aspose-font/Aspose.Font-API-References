@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::CreateText method"
+title: "System::IO::FileInfo::CreateText 方法"
 linktitle: "CreateText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileInfo::CreateText 方法。创建一个文件，位置由当前对象所表示的路径指定，并使用 UTF-8 编码以文本模式打开进行写入，且不共享（C++）。"
+description: "System::IO::FileInfo::CreateText 方法。创建一个文件，位置由当前对象所代表的路径指定，并以 UTF-8 编码打开以写入文本，且不共享（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/fileinfo/createtext/
@@ -21,7 +21,7 @@ StreamWriterPtr System::IO::FileInfo::CreateText()
 
 指向与创建的文件关联的 [StreamWriter](../../streamwriter/) 对象的共享指针
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamWriterPtr](../../../system/streamwriterptr/)
 * Class [FileInfo](../)

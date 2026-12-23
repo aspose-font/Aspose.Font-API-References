@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/icudecoder/base/
 typedef Decoder System::Text::ICUDecoder::Base
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUDecoder](../)
 * Namespace [System::Text](../../)

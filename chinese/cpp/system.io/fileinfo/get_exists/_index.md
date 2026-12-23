@@ -1,5 +1,5 @@
 ---
-title: "System::IO::FileInfo::get_Exists method"
+title: "System::IO::FileInfo::get_Exists 方法"
 linktitle: "get_Exists"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IO::FileInfo::get_Exists 方法。返回一个值，指示文件是否存在（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/fileinfo/get_exists/
 virtual bool System::IO::FileInfo::get_Exists() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileInfo](../)
 * Namespace [System::IO](../../)

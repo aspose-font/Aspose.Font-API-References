@@ -25,7 +25,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 一个指向所选节点集的 [XPathNodeIterator](../../xpathnodeiterator/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
@@ -49,9 +49,9 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 ### ReturnValue
 
-一个指向所选节点集的 [XPathNodeIterator](../../xpathnodeiterator/)。
+指向所选节点集的 [XPathNodeIterator](../../xpathnodeiterator/).
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
@@ -62,7 +62,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 ## XPathNavigator::Select(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-使用指定的 [XPath](../../) 表达式，并使用指定的 [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) 对象来解析命名空间前缀，选择节点集。
+使用指定的 [XPath](../../) 表达式和指定的 [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) 对象来解析命名空间前缀，选择节点集。
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -78,7 +78,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::Select(
 
 一个指向所选节点集的 [XPathNodeIterator](../../xpathnodeiterator/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)

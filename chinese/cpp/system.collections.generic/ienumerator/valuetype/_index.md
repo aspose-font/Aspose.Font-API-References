@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerator/valuetype/
 typedef T System::Collections::Generic::IEnumerator< T >::ValueType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

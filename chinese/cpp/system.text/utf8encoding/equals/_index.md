@@ -23,12 +23,11 @@ bool System::Text::UTF8Encoding::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-如果 **obj** 是具有相同参数的 [UTF8Encoding](../)，则为 true；否则为 false。
+如果 **obj** 是具有相同参数的 [UTF8Encoding](../)，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

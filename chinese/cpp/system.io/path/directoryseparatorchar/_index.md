@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/path/directoryseparatorchar/
 static const char_t System::IO::Path::DirectorySeparatorChar
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Path](../)
 * Namespace [System::IO](../../)

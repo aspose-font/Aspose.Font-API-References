@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueCollection::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::GetEnumerator 方法。获取在 C++ 中遍历值的枚举器。"
+description: "System::Collections::Generic::_ValueCollection::GetEnumerator 方法。获取遍历值的枚举器（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/_valuecollection/getenumerator/
@@ -21,7 +21,7 @@ SharedPtr<IEnumerator<TValue>> System::Collections::Generic::_ValueCollection<Di
 
 指向新创建的枚举器的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

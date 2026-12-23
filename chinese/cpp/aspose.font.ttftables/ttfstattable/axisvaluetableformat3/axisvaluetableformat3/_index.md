@@ -20,12 +20,12 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableForm
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 标志 | uint16_t | 标志 |
-| valueNameId | uint16_t | 用于在 'name' 表中提供此属性值显示字符串的条目的名称 ID |
-| axisIndex | uint16_t | 规格：指向轴记录数组的零基索引，用于标识此轴值表适用的设计变体轴。必须小于 designAxisCount。 |
-| 值 | float | 此属性值的数值。 |
+| valueNameId | uint16_t | ‘name’ 表中为此属性值提供显示字符串的条目的名称 ID |
+| axisIndex | uint16_t | 规格：指向轴记录数组的零基索引，用于标识该轴值表适用的设计变体轴。必须小于 designAxisCount。 |
+| value | float | 此属性值的数值。 |
 | linkedValue | float | 此值的样式关联映射的数值。 |
 
-## 另见
+## 另请参阅
 
 * Class [AxisValueTableFormat3](../)
 * Class [TtfStatTable](../../)

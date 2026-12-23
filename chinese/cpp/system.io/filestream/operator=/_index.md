@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/filestream/operator=/
 FileStream & System::IO::FileStream::operator=(const FileStream &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [FileStream](../)
 * Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

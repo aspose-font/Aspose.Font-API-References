@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::MemberInfo::get_Name 方法。获取成员名称（C++）。"
+description: "System::Reflection::MemberInfo::get_Name 方法。获取 C++ 中的成员名称。"
 type: docs
 weight: 500
 url: /zh/cpp/system.reflection/memberinfo/get_name/
@@ -21,7 +21,7 @@ const String & System::Reflection::MemberInfo::get_Name() const
 
 成员名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [MemberInfo](../)

@@ -2,7 +2,7 @@
 title: "System::Text::UTF32Encoding::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::UTF32Encoding::Equals 方法。与对象进行比较（在 C++ 中）。"
+description: "System::Text::UTF32Encoding::Equals 方法。比较 C++ 中的对象。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/utf32encoding/equals/
@@ -23,12 +23,11 @@ bool System::Text::UTF32Encoding::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-如果 **obj** 是具有相同参数的 [UTF32Encoding](../)，则返回 true；否则返回 false。
+如果 **obj** 是具有相同参数的 [UTF32Encoding](../)，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF32Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

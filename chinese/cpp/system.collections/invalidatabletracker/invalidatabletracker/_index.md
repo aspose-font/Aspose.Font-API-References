@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/invalidatabletracker/invalidatabletracker/
 ## InvalidatableTracker::InvalidatableTracker constructor
 
 
-构造跟踪器对象。
+构造一个跟踪器对象。
 
 ```cpp
 System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *invalidator)
@@ -19,9 +19,9 @@ System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| invalidator | Invalidatable * | 一个 [Invalidatable](../../invalidatable/) 对象，需要被跟踪 |
+| invalidator | Invalidatable * | 一个需要被跟踪的 [Invalidatable](../../invalidatable/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [Invalidatable](../../invalidatable/)
 * Class [InvalidatableTracker](../)

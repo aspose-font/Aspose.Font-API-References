@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/basedictionary/iterator/
 typedef KVPairIterator<KVPair, Map> System::Collections::Generic::BaseDictionary< Map >::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

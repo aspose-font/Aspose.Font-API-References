@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/memorystream/get_position/
 int64_t System::IO::MemoryStream::get_Position() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

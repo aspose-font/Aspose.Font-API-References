@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/adjustmentrule/equals/
 bool System::TimeZoneInfo::AdjustmentRule::Equals(AdjustmentRulePtr other) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [AdjustmentRulePtr](../../adjustmentruleptr/)
 * Class [AdjustmentRule](../)

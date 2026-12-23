@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/process/~process/
 virtual System::Diagnostics::Process::~Process()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)

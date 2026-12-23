@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetAssembly 方法"
+title: "System::Reflection::Assembly::GetAssembly method"
 linktitle: "GetAssembly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::GetAssembly 方法。获取在 C++ 中定义特定类型的程序集。"
+description: "System::Reflection::Assembly::GetAssembly method. 获取在 C++ 中定义特定类型的程序集。"
 type: docs
 weight: 900
 url: /zh/cpp/system.reflection/assembly/getassembly/
@@ -25,10 +25,9 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 
 指向定义特定类型的程序集的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

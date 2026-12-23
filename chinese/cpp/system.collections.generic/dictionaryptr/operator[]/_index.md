@@ -23,9 +23,9 @@ V & System::Collections::Generic::DictionaryPtr<T, V>::operator[](const T &key) 
 
 ### ReturnValue
 
-对应传入键的值的引用，可能已存在或新创建。
+对传入键对应的值的引用，可能是已有的或新创建的。
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -50,9 +50,9 @@ template<class X> V & System::Collections::Generic::DictionaryPtr<T, V>::operato
 
 ### ReturnValue
 
-对应传入键的值的引用，可能已存在或新创建。
+对传入键对应的值的引用，可能是已有的或新创建的。
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryPtr](../)
 * Namespace [System::Collections::Generic](../../)

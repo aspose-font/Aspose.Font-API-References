@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::GetEnumerator 方法。在 C++ 中获取遍历当前列表的枚举器。"
+description: "System::Collections::Generic::SortedList::GetEnumerator 方法. 获取遍历当前列表的枚举器，在 C++ 中。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections.generic/sortedlist/getenumerator/
@@ -21,7 +21,7 @@ IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumer
 
 指向新创建的枚举器的指针，该枚举器遍历当前列表。
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumeratorPtr](../ienumeratorptr/)
 * Class [SortedList](../)

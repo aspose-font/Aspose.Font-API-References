@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator 构造函数"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator 构造函数。构造特定字典的枚举器（C++）。"
+description: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator 构造函数。构造遍历特定字典的枚举器（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/sorteddictionary/enumerator/enumerator/
@@ -21,7 +21,7 @@ System::Collections::Generic::SortedDictionary<TKey, TValue>::Enumerator::Enumer
 | --- | --- | --- |
 | dict | const Ptr\& | [Dictionary](../../../dictionary/) 用于遍历。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Ptr](../../ptr/)
 * Class [Enumerator](../)

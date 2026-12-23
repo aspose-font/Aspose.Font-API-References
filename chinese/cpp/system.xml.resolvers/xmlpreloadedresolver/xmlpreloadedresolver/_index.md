@@ -2,7 +2,7 @@
 title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver 构造函数"
 linktitle: "XmlPreloadedResolver"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver 构造函数。初始化 XmlPreloadedResolver 类的新实例（在 C++ 中）。"
+description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver 构造函数。 在 C++ 中初始化 XmlPreloadedResolver 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.resolvers/xmlpreloadedresolver/xmlpreloadedresolver/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.resolvers/xmlpreloadedresolver/xmlpreloadedresolver/
 System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlPreloadedResolver](../)
 * Namespace [System::Xml::Resolvers](../../)
@@ -33,9 +33,9 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | 该 [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../../system.xml/xmlresolver/)
@@ -54,10 +54,10 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | 该 [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
 | preloadedDtds | XmlKnownDtds | 应预先填充到缓存中的已知 DTD。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../../system.xml/xmlresolver/)
@@ -77,11 +77,11 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fallbackResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
+| fallbackResolver | const SharedPtr\<XmlResolver\>\& | 该 [XmlResolver](../../../system.xml/xmlresolver/) 或您自己的解析器。 |
 | preloadedDtds | XmlKnownDtds | 应预先填充到缓存中的已知 DTD。 |
 | uriComparer | const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\& | 在比较 URI 时使用的 IEqualityComparer 接口的实现。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../../system.xml/xmlresolver/)
@@ -105,7 +105,7 @@ System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver(XmlKnownDtds 
 | --- | --- | --- |
 | preloadedDtds | XmlKnownDtds | 应预先填充到缓存中的已知 DTD。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlKnownDtds](../../xmlknowndtds/)
 * Class [XmlPreloadedResolver](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/basicsystemistreamwrapper/assignrv/
 ## BasicSystemIStreamWrapper::AssignRV method
 
 
-用于在移动构造函数和移动赋值运算符中重置指针并调用 [swap()](../swap/)。
+用于移动构造函数和移动赋值运算符，以重置指针并调用 [swap()](../swap/)。
 
 ```cpp
 void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIStreamWrapper &&right)
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIS
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 右 | BasicSystemIStreamWrapper\&& | 要交换的对象的右值引用 |
+| 右侧 | BasicSystemIStreamWrapper\&& | 要进行 swap 的对象的右值引用 |
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

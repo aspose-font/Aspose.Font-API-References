@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::set_B 方法"
 linktitle: "set_B"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TransformationMatrix::set_B 方法。在 C++ 中设置 B 变换矩阵值。"
+description: "Aspose::Font::TransformationMatrix::set_B 方法。设置 B 变换矩阵值，在 C++ 中。"
 type: docs
 weight: 1200
 url: /zh/cpp/aspose.font/transformationmatrix/set_b/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/transformationmatrix/set_b/
 void Aspose::Font::TransformationMatrix::set_B(double value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)

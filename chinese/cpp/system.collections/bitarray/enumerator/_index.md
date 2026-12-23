@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Enumerator 类"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::BitArray::Enumerator 类。用于迭代的枚举器类型（C++）。"
 type: docs
@@ -22,10 +22,10 @@ class Enumerator : public virtual System::Object,
 | 方法 | 描述 |
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<BitArray\>\&) | 创建枚举器。 |
-| [get_Current](./get_current/)() const override | 获取指定位的布尔值。 |
+| [get_Current](./get_current/)() const override | 获取地址位的布尔形式。 |
 | [MoveNext](./movenext/)() override | 移动到下一个位。 |
 | [Reset](./reset/)() override | 将枚举器重置到第一个元素之前的位置。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

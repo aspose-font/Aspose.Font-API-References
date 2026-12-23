@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/hashsetptr/hashsetptr/
 System::Collections::Generic::HashSetPtr<T>::HashSetPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashSetPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -35,7 +35,7 @@ System::Collections::Generic::HashSetPtr<T>::HashSetPtr(const SharedPtr<HashSet<
 | --- | --- | --- |
 | obj | const SharedPtr\<HashSet\<T\>\>\& | 要复制的指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HashSet](../../hashset/)

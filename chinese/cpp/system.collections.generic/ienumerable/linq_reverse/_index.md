@@ -4,7 +4,7 @@ linktitle: "LINQ_Reverse"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Reverse 方法。反转 C++ 中序列中元素的顺序。"
 type: docs
-weight: 2500
+weight: 2700
 url: /zh/cpp/system.collections.generic/ienumerable/linq_reverse/
 ---
 ## IEnumerable::LINQ_Reverse method
@@ -19,9 +19,9 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-一个序列，其元素对应于输入序列的元素，顺序相反。
+一个序列，其元素与输入序列的元素对应，顺序相反。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)

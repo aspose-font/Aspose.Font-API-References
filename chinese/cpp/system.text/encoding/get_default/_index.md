@@ -21,7 +21,7 @@ static EncodingPtr System::Text::Encoding::get_Default()
 
 [Encoding](../) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [Encoding](../)
