@@ -1,6 +1,6 @@
 ---
 title: "System::WeakReference< T >::reset 方法"
-linktitle: "reset"
+linktitle: "重置"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::WeakReference< T > 类的 reset 方法。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system/weakreference_t_/reset/
 void System::WeakReference<T>::reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)

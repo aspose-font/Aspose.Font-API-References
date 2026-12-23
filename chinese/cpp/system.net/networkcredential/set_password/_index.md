@@ -19,9 +19,9 @@ void System::Net::NetworkCredential::set_Password(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的密码。 |
+| value | 字符串 | 要设置的密码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

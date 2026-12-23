@@ -21,7 +21,7 @@ String System::Xml::XmlNotation::get_Name() override
 
 声明的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNotation](../)

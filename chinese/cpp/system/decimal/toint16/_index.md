@@ -2,7 +2,7 @@
 title: "System::Decimal::ToInt16 方法"
 linktitle: "ToInt16"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::ToInt16 方法。将 Decimal 值转换为 C++ 中的有符号 16 位整数值。"
+description: "System::Decimal::ToInt16 方法。将 Decimal 值转换为有符号 16 位整数值（在 C++ 中）。"
 type: docs
 weight: 4800
 url: /zh/cpp/system/decimal/toint16/
@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/toint16/
 static int16_t System::Decimal::ToInt16(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

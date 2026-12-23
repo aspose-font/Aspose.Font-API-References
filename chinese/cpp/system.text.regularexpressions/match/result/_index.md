@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::Match::Result 方法"
-linktitle: "Result"
+linktitle: "结果"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match::Result 方法。 在 C++ 中通过将子匹配引用替换为其值来格式化字符串。"
+description: "System::Text::RegularExpressions::Match::Result 方法。C++ 中通过将子匹配引用替换为其值来格式化字符串。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text.regularexpressions/match/result/
@@ -19,13 +19,13 @@ virtual String System::Text::RegularExpressions::Match::Result(const String &rep
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 替换 | const String\& | 使用 '$?'-样式的替换来格式化字符串。 |
+| replacement | const String\& | 使用 “$?” 样式的替换来格式化字符串。 |
 
 ### ReturnValue
 
-格式化字符串已完成替换。
+已完成替换的字符串格式化。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Match](../)

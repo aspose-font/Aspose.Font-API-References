@@ -21,7 +21,7 @@ bool System::Net::Sockets::Socket::get_DontFragment()
 
 指示套接字是否允许 IP 数据报被分片的值。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

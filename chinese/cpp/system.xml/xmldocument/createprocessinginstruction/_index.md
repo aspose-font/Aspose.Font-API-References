@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateProcessingInstruction 方法"
 linktitle: "CreateProcessingInstruction"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::CreateProcessingInstruction 方法。创建具有指定名称和数据的 XmlProcessingInstruction（在 C++ 中）。"
+description: "System::Xml::XmlDocument::CreateProcessingInstruction 方法。 在 C++ 中创建具有指定名称和数据的 XmlProcessingInstruction。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml/xmldocument/createprocessinginstruction/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocument/createprocessinginstruction/
 ## XmlDocument::CreateProcessingInstruction method
 
 
-创建具有指定名称和数据的 [XmlProcessingInstruction](../../xmlprocessinginstruction/)。
+创建一个具有指定名称和数据的 [XmlProcessingInstruction](../../xmlprocessinginstruction/)。
 
 ```cpp
 virtual SharedPtr<XmlProcessingInstruction> System::Xml::XmlDocument::CreateProcessingInstruction(const String &target, const String &data)
@@ -19,14 +19,14 @@ virtual SharedPtr<XmlProcessingInstruction> System::Xml::XmlDocument::CreateProc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| target | const String\& | 处理指令的名称。 |
+| 目标 | const String\& | 处理指令的名称。 |
 | 数据 | const String\& | 处理指令的数据。 |
 
 ### ReturnValue
 
 新的 [XmlProcessingInstruction](../../xmlprocessinginstruction/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlProcessingInstruction](../../xmlprocessinginstruction/)

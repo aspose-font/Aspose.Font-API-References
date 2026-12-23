@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchema::get_TargetNamespace()
 
 模式目标命名空间。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchema](../)

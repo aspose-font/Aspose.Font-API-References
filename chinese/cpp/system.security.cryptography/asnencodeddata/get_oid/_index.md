@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsnEncodedData::get_Oid 方法"
 linktitle: "get_Oid"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::AsnEncodedData::get_Oid 方法。获取 C++ 中编码数据的对象标识符。"
+description: "System::Security::Cryptography::AsnEncodedData::get_Oid 方法。获取 C++ 中已编码数据的对象标识符。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography/asnencodeddata/get_oid/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/asnencodeddata/get_oid/
 ## AsnEncodedData::get_Oid method
 
 
-获取已编码数据的对象标识符。
+获取编码数据的对象标识符。
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::AsnEncodedData::get_Oid() const
@@ -21,7 +21,7 @@ SharedPtr<Oid> System::Security::Cryptography::AsnEncodedData::get_Oid() const
 
 [Object](../../../system/object/) identifier object.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../oid/)

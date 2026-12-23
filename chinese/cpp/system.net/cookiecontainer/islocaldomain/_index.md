@@ -19,13 +19,13 @@ bool System::Net::CookieContainer::IsLocalDomain(String host)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | String | 要检查的域。 |
+| 主机 | 字符串 | 要检查的域。 |
 
 ### ReturnValue
 
-如果指定的域是 localhost，则为 true；否则为 false。
+如果指定的域是 localhost 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CookieContainer](../)

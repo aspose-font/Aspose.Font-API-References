@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::get_LocalEndPoint method"
+title: "System::Net::Sockets::Socket::get_LocalEndPoint 方法"
 linktitle: "get_LocalEndPoint"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Sockets::Socket::get_LocalEndPoint 方法。返回 C++ 中的本地端点。"
@@ -21,7 +21,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_LocalEndPoint()
 
 本地端点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)

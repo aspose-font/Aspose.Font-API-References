@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/set_signingkeyname/
 void System::Security::Cryptography::Xml::SignedXml::set_SigningKeyName(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SignedXml](../)

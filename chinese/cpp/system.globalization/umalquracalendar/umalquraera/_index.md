@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra 字段"
 linktitle: "UmAlQuraEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra 字段。当前 C++ 中的 UmAlQura 纪元。"
+description: "System::Globalization::UmAlQuraCalendar::UmAlQuraEra 字段。C++ 中当前的 UmAlQura 时代。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/umalquracalendar/umalquraera/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/umalquracalendar/umalquraera/
 static int System::Globalization::UmAlQuraCalendar::UmAlQuraEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)

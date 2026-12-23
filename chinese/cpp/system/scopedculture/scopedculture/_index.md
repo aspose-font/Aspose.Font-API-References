@@ -16,9 +16,8 @@ url: /zh/cpp/system/scopedculture/scopedculture/
 System::ScopedCulture::ScopedCulture(const ScopedCulture &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ScopedCulture](../)
 * Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -31,7 +30,7 @@ System::ScopedCulture::ScopedCulture(const ScopedCulture &)=delete
 System::ScopedCulture::ScopedCulture(const String &culture_name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [ScopedCulture](../)

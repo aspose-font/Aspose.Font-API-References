@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rsapkcs1signatureformatter/~rsapkcs1si
 System::Security::Cryptography::RSAPKCS1SignatureFormatter::~RSAPKCS1SignatureFormatter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RSAPKCS1SignatureFormatter](../)
 * Namespace [System::Security::Cryptography](../../)

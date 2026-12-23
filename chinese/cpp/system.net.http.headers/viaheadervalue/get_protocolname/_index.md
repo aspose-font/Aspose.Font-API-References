@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName 方法"
 linktitle: "get_ProtocolName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName 方法。 C++ 中的 RTTI 信息。"
+description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/viaheadervalue/get_protocolname/
@@ -24,7 +24,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName()
 
 
 返回来自 'Via' 标头值的协议名称。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)

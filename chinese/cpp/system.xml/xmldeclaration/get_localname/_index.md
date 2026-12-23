@@ -19,9 +19,9 @@ String System::Xml::XmlDeclaration::get_LocalName() override
 
 ### ReturnValue
 
-对于 [XmlDeclaration](../) 节点，本地名称是 **xml**。
+对于 [XmlDeclaration](../) 节点，本地名称为 **xml**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

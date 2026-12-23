@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::BaseType typedef。C++ 中实现的接口。"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::BaseType typedef。 在 C++ 中实现的接口。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.collections.objectmodel/readonlycollection/basetype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/readonlycollection/basetype/
 typedef Generic::IList<T> System::Collections::ObjectModel::ReadOnlyCollection< T >::BaseType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

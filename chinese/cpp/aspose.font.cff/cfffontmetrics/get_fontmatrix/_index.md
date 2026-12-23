@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffontmetrics/get_fontmatrix/
 System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::get_FontMatrix() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../../../aspose.font/transformationmatrix/)

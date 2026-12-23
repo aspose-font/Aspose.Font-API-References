@@ -23,7 +23,7 @@ class ImageConverter : public System::ComponentModel::TypeConverter
 | [ConvertTo](./convertto/)(const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) override | 将对象转换为特定类型。 |
 | [ConvertTo](./convertto/)(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) | 将对象转换为特定类型。 |
 | [ImageConverter](./imageconverter/)() | 构造一个新的 [ImageConverter](./) 实例。 |
-## 另见
+## 另请参阅
 
 * Class [TypeConverter](../../system.componentmodel/typeconverter/)
 * Namespace [System::Drawing](../)

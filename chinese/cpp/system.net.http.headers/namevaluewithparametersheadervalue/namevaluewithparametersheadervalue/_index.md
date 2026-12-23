@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/namevaluewithparametersheadervalue/namevalu
 System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,9 +33,9 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
@@ -53,10 +53,10 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
-| 值 | String | 标头值。 |
+| name | 字符串 | 头部名称。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)

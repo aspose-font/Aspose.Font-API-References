@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading/threadpoolimpl/getavailablethreads/
 ## ThreadPoolImpl::GetAvailableThreads method
 
 
-获取可用线程的数量。
+获取可用线程数。
 
 ```cpp
 void System::Threading::ThreadPoolImpl::GetAvailableThreads(int &wt, int &cpt)
@@ -19,10 +19,10 @@ void System::Threading::ThreadPoolImpl::GetAvailableThreads(int &wt, int &cpt)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 工作线程 | int\& | 用于存储可用工作线程数量的变量引用。 |
-| cpt | int\& | 用于存储可用 [IO](../../../system.io/) 线程数量的变量引用。 |
+| wt | int\& | 用于存储可用工作线程数的变量引用。 |
+| cpt | int\& | 用于存储可用 [IO](../../../system.io/) 线程数的变量引用。 |
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPoolImpl](../)
 * Namespace [System::Threading](../../)

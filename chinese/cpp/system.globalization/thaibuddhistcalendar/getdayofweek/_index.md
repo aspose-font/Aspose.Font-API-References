@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek 方法"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek 方法。获取指定时间点在 C++ 中的星期几。"
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek 方法。获取指定时间点的星期几（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
@@ -23,9 +23,9 @@ DayOfWeek System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek(DateTime tim
 
 ### ReturnValue
 
-传入时间点对应的星期几。
+传入时间点的星期几。
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../../system/dayofweek/)
 * Class [DateTime](../../../system/datetime/)

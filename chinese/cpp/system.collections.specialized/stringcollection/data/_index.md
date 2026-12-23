@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::data 方法"
+title: "System::Collections::Specialized::StringCollection::data method"
 linktitle: "数据"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::data 方法。C++ 中内部数据结构的访问器。"
+description: "System::Collections::Specialized::StringCollection::data method. 在 C++ 中访问内部数据结构的访问器。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.specialized/stringcollection/data/
@@ -19,9 +19,9 @@ std::vector<System::String> & System::Collections::Specialized::StringCollection
 
 ### ReturnValue
 
-指向内部数据结构的引用。
+对内部数据结构的引用。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)
@@ -39,9 +39,9 @@ const std::vector<System::String> & System::Collections::Specialized::StringColl
 
 ### ReturnValue
 
-指向内部数据结构的常量引用。
+对内部数据结构的 const 引用。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::GetMonthsInYear 方法"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::PersianCalendar::GetMonthsInYear 方法。获取指定年份的月份数，适用于 C++。"
+description: "System::Globalization::PersianCalendar::GetMonthsInYear 方法。获取指定年份的月份数（在 C++ 中）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.globalization/persiancalendar/getmonthsinyear/
@@ -19,13 +19,13 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 
 ### ReturnValue
 
 指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [PersianCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -42,14 +42,14 @@ int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [PersianCalendar](../)
 * Namespace [System::Globalization](../../)

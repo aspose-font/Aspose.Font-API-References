@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | System::SharedPtr\<AsymmetricAlgorithm\> | 用于提取密钥的算法。 |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | 用于提取密钥的算法。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../asymmetricalgorithm/)

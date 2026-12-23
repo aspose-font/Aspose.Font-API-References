@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::ReadOnly 方法"
-linktitle: "只读"
+linktitle: "ReadOnly"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::Calendar::ReadOnly 方法。获取 C++ 中日历的只读版本。"
 type: docs
@@ -23,9 +23,9 @@ static CalendarPtr System::Globalization::Calendar::ReadOnly(const CalendarPtr &
 
 ### ReturnValue
 
-如果是只读，则为相同的日历；否则为设置了只读标志的副本。
+如果已是只读则返回相同的日历，否则返回设置了只读标志的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [CalendarPtr](../../calendarptr/)
 * Class [Calendar](../)

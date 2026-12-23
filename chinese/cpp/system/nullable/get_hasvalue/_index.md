@@ -21,7 +21,7 @@ bool System::Nullable<T>::get_HasValue() const
 
 如果当前对象表示一个值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

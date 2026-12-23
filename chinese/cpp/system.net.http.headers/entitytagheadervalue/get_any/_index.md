@@ -21,10 +21,9 @@ static System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::Entit
 
 'ETag' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

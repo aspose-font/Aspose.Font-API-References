@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/frombase64transform/transformfinalbloc
 System::ArrayPtr<uint8_t> System::Security::Cryptography::FromBase64Transform::TransformFinalBlock(System::ArrayPtr<uint8_t> inputBuffer, int32_t inputOffset, int32_t inputCount)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [FromBase64Transform](../)

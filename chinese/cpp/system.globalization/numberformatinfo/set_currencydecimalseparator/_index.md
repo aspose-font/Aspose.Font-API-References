@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator(const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 货币小数分隔符。 |
+| value | const String\& | 货币小数分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

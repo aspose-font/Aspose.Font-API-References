@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent class"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponent 类"
 linktitle: "CompositeGlyphComponent"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent class. 表示 C++ 中的复合字形组件（具有定位矩阵的字形）。"
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent 类。表示复合字形组件（带有定位矩阵的字形），在 C++ 中。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/
 ## CompositeGlyphComponent class
 
 
-表示复合字形组件（带定位矩阵的字形）。
+表示复合字形组件（带有定位矩阵的字形）。
 
 ```cpp
 class CompositeGlyphComponent : public System::Object
@@ -20,10 +20,10 @@ class CompositeGlyphComponent : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
 | [get_Glyph](./get_glyph/)() const | 获取组件字形。 |
 | [get_Matrix](./get_matrix/)() const | 获取组件变换矩阵。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::Glyphs](../)

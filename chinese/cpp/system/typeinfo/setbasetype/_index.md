@@ -4,7 +4,7 @@ linktitle: "SetBaseType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::SetBaseType 方法。设置 C++ 中的基类型描述符。"
 type: docs
-weight: 5100
+weight: 5500
 url: /zh/cpp/system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType method
@@ -19,9 +19,9 @@ void System::TypeInfo::SetBaseType(GetTypeInfoFunPtr basetype)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| basetype | GetTypeInfoFunPtr | 指向要设置的基类型描述符的指针。 |
+| 基类型 | GetTypeInfoFunPtr | 指向要设置的基类型描述符的指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

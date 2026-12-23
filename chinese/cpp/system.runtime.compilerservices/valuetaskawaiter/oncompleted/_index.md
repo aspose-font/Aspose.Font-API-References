@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/valuetaskawaiter/oncompleted/
 void System::Runtime::CompilerServices::ValueTaskAwaiter::OnCompleted(const Action<> &continuation)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [ValueTaskAwaiter](../)

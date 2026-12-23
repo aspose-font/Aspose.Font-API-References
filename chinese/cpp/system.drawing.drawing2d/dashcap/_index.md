@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/dashcap/
 ## DashCap enum
 
 
-指定虚线中破折号两端使用的帽子类型。
+指定虚线两端使用的端帽类型。
 
 ```cpp
 enum class DashCap
@@ -20,11 +20,11 @@ enum class DashCap
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Flat | 0 | 在虚线两端形成方形帽的方形端帽。 |
-| Round | 2 | 在虚线两端形成圆形帽的圆形端帽。 |
-| Triangle | 3 | 在虚线两端形成三角形帽的三角形端帽。 |
+| Flat | 0 | 方形帽子，使虚线的两端呈方形。 |
+| Round | 2 | 圆形帽子，使虚线的两端呈圆形。 |
+| Triangle | 3 | 三角形帽子，使虚线的两端呈三角形。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

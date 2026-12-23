@@ -29,15 +29,15 @@ String System::Xml::XmlValidatingReader::get_Value() override
 | 节点类型 | 值 |
 | Attribute | 属性的值。 |
 | CDATA | CDATA 区段的内容。 |
-| Comment | 注释的内容。 |
-| DocumentType | 内部子集。 |
-| ProcessingInstruction | 整个内容，目标除外。 |
-| SignificantWhitespace | 混合内容模型中标记之间的空白。 |
+| 注释 | 注释的内容。 |
+| 文档类型 | 内部子集。 |
+| ProcessingInstruction | 整个内容，排除目标。 |
+| 重要空白 | 混合内容模型中标记之间的空白。 |
 | Text | 文本节点的内容。 |
-| Whitespace | 标记之间的空白。 |
+| 空白 | 标记之间的空白。 |
 | XmlDeclaration | 声明的内容。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)

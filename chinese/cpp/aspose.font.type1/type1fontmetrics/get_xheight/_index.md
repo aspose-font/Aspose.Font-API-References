@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1fontmetrics/get_xheight/
 double Aspose::Font::Type1::Type1FontMetrics::get_XHeight() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Type1FontMetrics](../)
 * Namespace [Aspose::Font::Type1](../../)

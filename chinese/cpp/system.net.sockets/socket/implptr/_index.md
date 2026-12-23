@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/socket/implptr/
 typedef std::shared_ptr<System::Details::socket_impl> System::Net::Sockets::Socket::ImplPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

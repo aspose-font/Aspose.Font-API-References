@@ -21,7 +21,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::TcpListener::get_LocalEndpoint
 
 底层端点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)

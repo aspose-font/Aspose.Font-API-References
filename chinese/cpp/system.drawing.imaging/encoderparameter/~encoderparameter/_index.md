@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/encoderparameter/~encoderparameter/
 System::Drawing::Imaging::EncoderParameter::~EncoderParameter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EncoderParameter](../)
 * Namespace [System::Drawing::Imaging](../../)

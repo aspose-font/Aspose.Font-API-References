@@ -2,21 +2,21 @@
 title: "System::FileSystemInfoPtr typedef"
 linktitle: "FileSystemInfoPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::FileSystemInfoPtr typedef。它是指向 C++ 中 System::IO::FileSystemInfo 类实例的智能指针的别名。"
+description: "System::FileSystemInfoPtr typedef。一个别名，表示指向 C++ 中 System::IO::FileSystemInfo 类实例的智能指针。"
 type: docs
-weight: 12000
+weight: 13200
 url: /zh/cpp/system/filesysteminfoptr/
 ---
 ## FileSystemInfoPtr typedef
 
 
-它是指向 [System::IO::FileSystemInfo](../../system.io/filesysteminfo/) 类实例的智能指针的别名。
+一个别名，表示指向 [System::IO::FileSystemInfo](../../system.io/filesysteminfo/) 类实例的智能指针。
 
 ```cpp
 typedef System::SmartPtr<System::IO::FileSystemInfo> System::FileSystemInfoPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

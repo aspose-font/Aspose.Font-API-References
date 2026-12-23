@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredresulttaskawaitable/getaw
 Runtime::CompilerServices::ResultTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T>::GetAwaiter() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ResultTaskAwaiter](../../resulttaskawaiter/)
 * Class [ConfiguredResultTaskAwaitable](../)

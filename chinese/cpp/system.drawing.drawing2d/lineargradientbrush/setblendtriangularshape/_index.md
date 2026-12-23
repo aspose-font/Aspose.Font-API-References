@@ -17,7 +17,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::SetBlendTriangularShape(fl
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

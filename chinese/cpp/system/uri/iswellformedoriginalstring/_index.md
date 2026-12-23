@@ -10,13 +10,13 @@ url: /zh/cpp/system/uri/iswellformedoriginalstring/
 ## Uri::IsWellFormedOriginalString method
 
 
-指示用于构造此 [Uri](../) 的字符串是否格式正确且不需要进一步转义。
+指示用于构造此 [Uri](../) 的字符串是否格式良好，并且不需要进一步转义。
 
 ```cpp
 bool System::Uri::IsWellFormedOriginalString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

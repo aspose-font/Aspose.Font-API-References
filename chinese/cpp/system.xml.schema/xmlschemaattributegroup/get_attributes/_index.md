@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes 方法"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes 方法。 返回属性组的属性集合。 在 C++ 中包含 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 元素。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes 方法。返回属性组的属性集合。包含 C++ 中的 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 元素。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_attributes/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_attributes/
 ## XmlSchemaAttributeGroup::get_Attributes method
 
 
-返回属性组的属性集合。 包含 [XmlSchemaAttribute](../../xmlschemaattribute/) 和 [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) 元素。
+返回属性组的属性集合。包含 [XmlSchemaAttribute](../../xmlschemaattribute/) 和 [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) 元素。
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAttributeGroup::get_Attributes()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAttributeGrou
 
 属性组的属性集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

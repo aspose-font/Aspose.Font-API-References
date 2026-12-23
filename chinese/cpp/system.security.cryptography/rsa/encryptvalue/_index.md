@@ -19,13 +19,13 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::EncryptValue(ByteArray
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rgb | ByteArrayPtr | [Byte](../../../system/byte/) 用于加密的字节数组。 |
+| rgb | ByteArrayPtr | [Byte](../../../system/byte/) 用于加密的数组。 |
 
 ### ReturnValue
 
-以字节数组格式的加密数据。
+加密后的数据以字节数组格式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [RSA](../)

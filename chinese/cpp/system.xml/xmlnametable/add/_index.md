@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNameTable::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNameTable::Add 方法。当在派生类中重写时，对指定的字符串进行原子化并将其添加到 C++ 中的 XmlNameTable。"
+description: "System::Xml::XmlNameTable::Add 方法。当在派生类中被重写时，会对指定的字符串进行原子化并将其添加到 XmlNameTable（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlnametable/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnametable/add/
 ## XmlNameTable::Add(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) method
 
 
-当在派生类中重写时，对指定的字符串进行原子化并将其添加到 [XmlNameTable](../)。
+当在派生类中被重写时，对指定的字符串进行原子化并将其添加到 [XmlNameTable](../)。
 
 ```cpp
 virtual const String & System::Xml::XmlNameTable::Add(const ArrayPtr<char16_t> &array, int32_t offset, int32_t length)=0
@@ -25,9 +25,9 @@ virtual const String & System::Xml::XmlNameTable::Add(const ArrayPtr<char16_t> &
 
 ### ReturnValue
 
-如果已经存在，则返回新的已原子化字符串或现有的字符串。如果 length 为零，则返回 [String::Empty](../../../system/string/empty/)。
+新的原子化字符串，或如果已存在则返回已有的字符串。如果长度为零，则返回 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -37,7 +37,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const ArrayPtr<char16_t> &
 ## XmlNameTable::Add(const String\&) method
 
 
-当在派生类中重写时，对指定的字符串进行原子化并将其添加到 [XmlNameTable](../)。
+当在派生类中被重写时，对指定的字符串进行原子化并将其添加到 [XmlNameTable](../)。
 
 ```cpp
 virtual const String & System::Xml::XmlNameTable::Add(const String &array)=0
@@ -50,9 +50,9 @@ virtual const String & System::Xml::XmlNameTable::Add(const String &array)=0
 
 ### ReturnValue
 
-如果已经存在，则返回新的已原子化字符串或现有的字符串。
+新的原子化字符串，或如果已存在则返回已有的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNameTable](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webproxy/webproxy/
 System::Net::WebProxy::WebProxy()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebProxy](../)
 * Namespace [System::Net](../../)
@@ -33,9 +33,9 @@ System::Net::WebProxy::WebProxy(String Address)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | String | 代理服务器地址。 |
+| 地址 | 字符串 | 代理服务器地址。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebProxy](../)
@@ -53,10 +53,10 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | String | 代理服务器地址。 |
+| 地址 | 字符串 | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebProxy](../)
@@ -74,11 +74,11 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | String | 代理服务器地址。 |
+| 地址 | 字符串 | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 | BypassList | System::ArrayPtr\<String\> | 不使用代理服务器的地址列表。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -97,12 +97,12 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | String | 代理服务器地址。 |
+| 地址 | 字符串 | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 | BypassList | System::ArrayPtr\<String\> | 不使用代理服务器的地址列表。 |
 | Credentials | System::SharedPtr\<ICredentials\> | 发送到代理服务器进行身份验证的凭据。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -123,10 +123,10 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Host | String | 主机名。 |
+| Host | 字符串 | 主机名。 |
 | Port | int32_t | 端口号。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebProxy](../)
@@ -144,9 +144,9 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | System::SharedPtr\<Uri\> | 代理服务器地址。 |
+| 地址 | System::SharedPtr\<Uri\> | 代理服务器地址。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)
@@ -165,10 +165,10 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | System::SharedPtr\<Uri\> | 代理服务器地址。 |
+| 地址 | System::SharedPtr\<Uri\> | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)
@@ -187,11 +187,11 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | System::SharedPtr\<Uri\> | 代理服务器地址。 |
+| 地址 | System::SharedPtr\<Uri\> | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 | BypassList | System::ArrayPtr\<String\> | 不使用代理服务器的地址列表。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)
@@ -212,12 +212,12 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Address | System::SharedPtr\<Uri\> | 代理服务器地址。 |
+| 地址 | System::SharedPtr\<Uri\> | 代理服务器地址。 |
 | BypassOnLocal | bool | 指示是否必须对本地地址使用代理服务器的值。 |
 | BypassList | System::ArrayPtr\<String\> | 不使用代理服务器的地址列表。 |
 | Credentials | System::SharedPtr\<ICredentials\> | 发送到代理服务器进行身份验证的凭据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

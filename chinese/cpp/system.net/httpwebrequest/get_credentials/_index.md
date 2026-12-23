@@ -21,7 +21,7 @@ System::SharedPtr<ICredentials> System::Net::HttpWebRequest::get_Credentials() o
 
 与当前请求关联的身份验证信息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../icredentials/)

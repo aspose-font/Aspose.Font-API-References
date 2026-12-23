@@ -21,7 +21,7 @@ void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
 | --- | --- | --- |
 | i | int32_t | 属性的索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
@@ -29,7 +29,7 @@ void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
 ## XmlValidatingReader::MoveToAttribute(String, String) method
 
 
-移动到具有指定本地名称和命名空间统一资源标识符 (URI) 的属性。
+移动到具有指定本地名称和命名空间统一资源标识符（URI）的属性。
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String namespaceURI) override
@@ -38,14 +38,14 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the position of the reader does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)
@@ -63,13 +63,13 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String name) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的限定名称。 |
+| name | 字符串 | 属性的限定名称。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the position of the reader does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/datetimeoffset/
 System::DateTimeOffset::DateTimeOffset()=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -35,7 +35,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time)
 | --- | --- | --- |
 | date_time | DateTime | 日期和时间。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [DateTimeOffset](../)
@@ -56,7 +56,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time, TimeSpan offset)
 | date_time | DateTime | 日期和时间。 |
 | offset | TimeSpan | 相对于 UTC 的时间偏移。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TimeSpan](../../timespan/)
@@ -77,15 +77,15 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份（1 到 12）。 |
-| 天 | int | 天数（1 到该月份的天数）。 |
+| 天 | int | 天数（1 到该月的天数）。 |
 | 小时 | int | 小时（0 到 23）。 |
 | 分钟 | int | 分钟（0 到 59）。 |
 | 秒 | int | 秒（0 到 59）。 |
 | 毫秒 | int | 毫秒（0 到 999）。 |
-| 日历 | const SharedPtr\<Globalization::Calendar\>\& | 用于解释年、月和日的日历。 |
+| 日历 | const SharedPtr\<Globalization::Calendar\>\& | 用于解释年、月、日的日历。 |
 | offset | TimeSpan | 相对于 UTC 的时间偏移。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Calendar](../../../system.globalization/calendar/)
@@ -107,14 +107,14 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | 年份 | int | 年份（1 到 9999）。 |
 | 月份 | int | 月份（1 到 12）。 |
-| 天 | int | 天数（1 到该月份的天数）。 |
+| 天 | int | 天数（1 到该月的天数）。 |
 | 小时 | int | 小时（0 到 23）。 |
 | 分钟 | int | 分钟（0 到 59）。 |
 | 秒 | int | 秒（0 到 59）。 |
 | 毫秒 | int | 毫秒（0 到 999）。 |
 | offset | TimeSpan | 相对于 UTC 的时间偏移。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
@@ -134,13 +134,13 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | --- | --- | --- |
 | 年份 | int | 年份（1 到 9999）。 |
 | 月份 | int | 月份（1 到 12）。 |
-| 天 | int | 天数（1 到该月份的天数）。 |
+| 天 | int | 天数（1 到该月的天数）。 |
 | 小时 | int | 小时（0 到 23）。 |
 | 分钟 | int | 分钟（0 到 59）。 |
 | 秒 | int | 秒（0 到 59）。 |
 | offset | TimeSpan | 相对于 UTC 的时间偏移。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
@@ -158,10 +158,10 @@ System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ticks | int64_t | 滴答数。 |
+| ticks | int64_t | 刻度数。 |
 | offset | TimeSpan | 相对于 UTC 的时间偏移。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)

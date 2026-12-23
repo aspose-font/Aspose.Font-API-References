@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/thaibuddhistcalendarptr/
 typedef SharedPtr<ThaiBuddhistCalendar> System::Globalization::ThaiBuddhistCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

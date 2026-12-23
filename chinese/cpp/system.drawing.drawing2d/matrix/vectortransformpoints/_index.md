@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints 方法"
 linktitle: "VectorTransformPoints"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints 方法。 在 C++ 中将数组中的每个向量乘以当前对象表示的矩阵。"
+description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints 方法。将数组中的每个向量乘以当前对象表示的矩阵（在 C++ 中）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
@@ -21,7 +21,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Po
 | --- | --- | --- |
 | pts | const ArrayPtr\<Point\>\& | 包含要转换的点的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Point](../../../system.drawing/point/)
@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const System::Det
 | --- | --- | --- |
 | pts | const System::Details::ArrayView\<Point\>\& | 包含要转换的点的数组视图 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../../system.drawing/point/)
 * Class [Matrix](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttributeCollection::idx_get 方法。在 C++ 中，返回具有指定本地名称和命名空间统一资源标识符（URI）的属性。"
+description: "System::Xml::XmlAttributeCollection::idx_get 方法。 在 C++ 中，返回具有指定本地名称和命名空间统一资源标识符（URI）的属性。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlattributecollection/idx_get/
@@ -26,7 +26,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 具有指定本地名称和命名空间 URI 的属性。如果属性不存在，此方法返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)
@@ -46,13 +46,13 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 属性的限定名称。 |
+| name | const String\& | 属性的限定名称。 |
 
 ### ReturnValue
 
 具有指定名称的属性。如果属性不存在，此方法返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)
@@ -78,7 +78,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(int32_t i)
 
 指定索引处的属性。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

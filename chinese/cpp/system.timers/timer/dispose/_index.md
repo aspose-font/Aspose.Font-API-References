@@ -2,7 +2,7 @@
 title: "System::Timers::Timer::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::Timer::Dispose 方法。停止计时器，释放 C++ 中分配的资源。"
+description: "System::Timers::Timer::Dispose 方法。停止计时器，释放已分配的资源。"
 type: docs
 weight: 300
 url: /zh/cpp/system.timers/timer/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.timers/timer/dispose/
 void System::Timers::Timer::Dispose()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)

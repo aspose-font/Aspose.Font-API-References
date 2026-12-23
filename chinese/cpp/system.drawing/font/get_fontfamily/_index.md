@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::get_FontFamily 方法"
+title: "System::Drawing::Font::get_FontFamily method"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Font::get_FontFamily 方法。返回当前对象所表示的字体的字体族，在 C++ 中。"
+description: "System::Drawing::Font::get_FontFamily 方法。返回当前对象表示的字体的字体族，在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.drawing/font/get_fontfamily/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/font/get_fontfamily/
 SharedPtr<FontFamily> System::Drawing::Font::get_FontFamily()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontFamily](../../fontfamily/)

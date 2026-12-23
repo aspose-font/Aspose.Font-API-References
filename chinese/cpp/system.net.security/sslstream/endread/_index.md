@@ -19,13 +19,13 @@ int32_t System::Net::Security::SslStream::EndRead(System::SharedPtr<IAsyncResult
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | 表示异步读取操作的 [IAsyncResult](../../../system/iasyncresult/) 对象 |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | 一个表示异步读取操作的 [IAsyncResult](../../../system/iasyncresult/) 对象 |
 
 ### ReturnValue
 
 在 **asyncResult** 表示的读取操作期间读取的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)

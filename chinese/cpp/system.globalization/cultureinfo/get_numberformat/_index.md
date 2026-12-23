@@ -19,9 +19,9 @@ virtual NumberFormatInfoPtr System::Globalization::CultureInfo::get_NumberFormat
 
 ### ReturnValue
 
-与文化关联的数字格式信息结构。
+与区域性关联的数字格式信息结构。
 
-## 另见
+## 另请参阅
 
 * Typedef [NumberFormatInfoPtr](../../numberformatinfoptr/)
 * Class [CultureInfo](../)

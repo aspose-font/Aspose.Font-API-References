@@ -19,9 +19,9 @@ void System::Xml::XmlValidatingReader::set_EntityHandling(System::Xml::EntityHan
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Xml::EntityHandling | 要设置的值。 |
+| value | System::Xml::EntityHandling | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [EntityHandling](../../entityhandling/)
 * Class [XmlValidatingReader](../)

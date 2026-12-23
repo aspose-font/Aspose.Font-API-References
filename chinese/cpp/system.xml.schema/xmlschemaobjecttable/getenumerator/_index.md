@@ -21,7 +21,7 @@ SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyValuePair<S
 
 一个可以遍历 [XmlSchemaObjectTable](../) 的 Collections::IDictionaryEnumerator。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

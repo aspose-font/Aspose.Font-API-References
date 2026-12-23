@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::TryComputeLength 方法"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpContent::TryComputeLength 方法. 尝试在 C++ 中计算内容大小."
+description: "System::Net::Http::HttpContent::TryComputeLength 方法。尝试计算 C++ 中的内容大小。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net.http/httpcontent/trycomputelength/
@@ -19,13 +19,13 @@ virtual bool System::Net::Http::HttpContent::TryComputeLength(int64_t &length)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 长度 | int64_t\& | 输出参数，将分配计算后的大小. |
+| 长度 | int64_t\& | 用于接收计算后大小的输出参数。 |
 
 ### ReturnValue
 
-成功更新大小时为 True，否则为 false.
+如果成功更新大小则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [HttpContent](../)
 * Namespace [System::Net::Http](../../)

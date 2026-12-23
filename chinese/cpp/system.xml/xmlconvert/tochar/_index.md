@@ -23,9 +23,9 @@ static char16_t System::Xml::XmlConvert::ToChar(const String &s)
 
 ### ReturnValue
 
-一个表示单个字符的 **[Char](../../../system/char/)**。
+表示单个字符的 **[Char](../../../system/char/)**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

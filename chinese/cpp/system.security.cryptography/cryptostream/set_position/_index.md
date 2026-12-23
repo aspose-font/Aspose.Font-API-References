@@ -10,14 +10,14 @@ url: /zh/cpp/system.security.cryptography/cryptostream/set_position/
 ## CryptoStream::set_Position method
 
 
-在流中定位位置。不受支持。
+在流中定位位置。不支持。
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::set_Position(int64_t value) override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

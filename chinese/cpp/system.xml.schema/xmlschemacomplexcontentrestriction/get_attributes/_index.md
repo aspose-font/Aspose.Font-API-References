@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes 方法"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes 方法。返回复杂类型的属性集合。包含 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 元素（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes 方法。返回复合类型的属性集合。包含 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 元素（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_attributes/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_attributes
 ## XmlSchemaComplexContentRestriction::get_Attributes method
 
 
-返回复杂类型的属性集合。包含 [XmlSchemaAttribute](../../xmlschemaattribute/) 和 [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) 元素。
+返回复合类型的属性集合。包含 [XmlSchemaAttribute](../../xmlschemaattribute/) 和 [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) 元素。
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Attributes()
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexConten
 
 ### ReturnValue
 
-复杂类型的属性集合。
+复合类型的属性集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

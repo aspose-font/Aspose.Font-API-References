@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::PropertyChangedEventArgs 类"
+title: "System::ComponentModel::PropertyChangedEventArgs class"
 linktitle: "PropertyChangedEventArgs"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ComponentModel::PropertyChangedEventArgs 类。PropertyChanged 事件的参数。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
@@ -26,8 +26,8 @@ class PropertyChangedEventArgs : public System::EventArgs
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "empty" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
-## 另见
+| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "空" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
+## 另请参阅
 
 * Class [EventArgs](../../system/eventargs/)
 * Namespace [System::ComponentModel](../)

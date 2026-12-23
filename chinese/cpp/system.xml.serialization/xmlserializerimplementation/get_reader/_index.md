@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/get_reader/
 virtual System::SharedPtr<XmlSerializationReader> System::Xml::Serialization::XmlSerializerImplementation::get_Reader()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSerializationReader](../../xmlserializationreader/)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteRaw 方法"
+title: "System::Xml::XmlTextWriter::WriteRaw method"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlTextWriter::WriteRaw 方法。从字符缓冲区手动写入原始标记，适用于 C++。"
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextwriter/writeraw/
 ## XmlTextWriter::WriteRaw(ArrayPtr\<char16_t\>, int32_t, int32_t) method
 
 
-从字符缓冲区手动写入原始标记。
+从字符缓冲区手动写出原始标记。
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t index, int32_t count) override
@@ -23,7 +23,7 @@ void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t ind
 | 索引 | int32_t | 缓冲区中指示要写入文本起始位置的索引。 |
 | count | int32_t | 要写入的字符数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlTextWriter](../)
@@ -32,7 +32,7 @@ void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t ind
 ## XmlTextWriter::WriteRaw(const String\&) method
 
 
-从字符串手动写入原始标记。
+从字符串手动写出原始标记。
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteRaw(const String &data) override
@@ -43,7 +43,7 @@ void System::Xml::XmlTextWriter::WriteRaw(const String &data) override
 | --- | --- | --- |
 | data | const String\& | [String](../../../system/string/) 包含要写入的文本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextWriter](../)

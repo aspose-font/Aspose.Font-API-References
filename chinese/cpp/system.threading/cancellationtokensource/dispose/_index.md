@@ -20,9 +20,9 @@ void System::Threading::CancellationTokenSource::Dispose() override
 
 
 注销所有回调并使令牌不可用。
-多次调用是安全的，且不会产生额外影响。
+多次调用是安全的且不会产生额外影响。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)

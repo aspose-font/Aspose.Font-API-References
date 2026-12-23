@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse 方法。将传入的字符串转换为 C++ 中 ContentRangeHeaderValue 类的实例。"
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::Parse 方法。将传入的字符串转换为 C++ 中的 ContentRangeHeaderValue 类的实例。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.http.headers/contentrangeheadervalue/parse/
@@ -19,16 +19,15 @@ static System::SharedPtr<ContentRangeHeaderValue> System::Net::Http::Headers::Co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
+| 输入 | 字符串 | 要解析的字符串。 |
 
 ### ReturnValue
 
-[ContentRangeHeaderValue](../) 类的实例。
+一个 [ContentRangeHeaderValue](../) 类的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentRangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

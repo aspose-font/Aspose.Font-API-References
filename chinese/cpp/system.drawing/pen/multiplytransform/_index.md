@@ -19,10 +19,10 @@ void System::Drawing::Pen::MultiplyTransform(const SharedPtr<Drawing2D::Matrix> 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SharedPtr\<Drawing2D::Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
-| 顺序 | Drawing2D::MatrixOrder | 指定操作的顺序 |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
+| order | Drawing2D::MatrixOrder | 指定操作的顺序 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)

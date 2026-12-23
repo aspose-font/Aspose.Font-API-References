@@ -2,7 +2,7 @@
 title: "System::Net::DnsEndPoint::get_AddressFamily 方法"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::DnsEndPoint::get_AddressFamily 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::DnsEndPoint::get_AddressFamily 方法。RTTI 信息，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/dnsendpoint/get_addressfamily/
@@ -24,7 +24,7 @@ System::Net::Sockets::AddressFamily System::Net::DnsEndPoint::get_AddressFamily(
 
 
 返回当前实例所属的地址族。
-## 另见
+## 另请参阅
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)
 * Class [DnsEndPoint](../)

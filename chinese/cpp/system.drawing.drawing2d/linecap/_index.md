@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LineCap 枚举"
+title: "System::Drawing::Drawing2D::LineCap enum"
 linktitle: "LineCap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LineCap 枚举。指示在 C++ 中 Pen 对象可以用于结束线段的可用帽子样式。"
+description: "System::Drawing::Drawing2D::LineCap enum. 指示在 C++ 中 Pen 对象可以用于结束线条的可用帽子样式。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.drawing.drawing2d/linecap/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/linecap/
 ## LineCap enum
 
 
-指示 [Pen](../../system.drawing/pen/) 对象可以用于结束线段的可用帽子样式。
+指示使用 [Pen](../../system.drawing/pen/) 对象可以结束线条的可用帽子样式。
 
 ```cpp
 enum class LineCap
@@ -21,7 +21,7 @@ enum class LineCap
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Flat | 0 | 平直线帽。 |
-| Square | 1 | 方形线帽。 |
+| 方形 | 1 | 方形线帽。 |
 | Round | 2 | 圆形线帽。 |
 | Triangle | 3 | 三角形线帽。 |
 | NoAnchor | 16 | 无锚点。 |
@@ -30,9 +30,9 @@ enum class LineCap
 | DiamondAnchor | 19 | 菱形锚点线帽。 |
 | ArrowAnchor | 20 | 箭头锚点线帽。 |
 | AnchorMask | 240 | 用于检查线帽是否为锚点帽的掩码。 |
-| 自定义 | 255 | 自定义线帽。 |
+| 自定义 | 255 | 自定义帽。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

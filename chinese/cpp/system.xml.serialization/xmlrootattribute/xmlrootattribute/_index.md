@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute 构造函数"
 linktitle: "XmlRootAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute 构造函数。构造一个新的 XmlRootAttribute 类实例（C++）。"
+description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute 构造函数。构造 XmlRootAttribute 类在 C++ 中的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/
 System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlRootAttribute](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -35,7 +35,7 @@ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute(const System::Str
 | --- | --- | --- |
 | elementName | const System::String\& | XML 根元素的名称 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlRootAttribute](../)

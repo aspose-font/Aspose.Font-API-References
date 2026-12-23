@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::CommentAttributeName 字段"
 linktitle: "CommentAttributeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::CommentAttributeName 字段。C++ 中 ''Comment'' 属性的名称。"
+description: "System::Net::Cookie::CommentAttributeName 字段。 C++ 中 ''Comment'' 属性的名称。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.net/cookie/commentattributename/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/commentattributename/
 static const String System::Net::Cookie::CommentAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

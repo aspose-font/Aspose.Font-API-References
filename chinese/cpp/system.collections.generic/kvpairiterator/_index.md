@@ -4,7 +4,7 @@ linktitle: "KVPairIterator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::KVPairIterator 类。适配迭代器，将 std::pair 包装为 C++ 中 Dictionary 所期望的 KVPair。"
 type: docs
-weight: 3000
+weight: 3400
 url: /zh/cpp/system.collections.generic/kvpairiterator/
 ---
 ## KVPairIterator class
@@ -19,7 +19,7 @@ template<typename KVPair,typename Container>class KVPairIterator
 
 | 参数 | 描述 |
 | --- | --- |
-| KVPair | 必需的返回类型 |
+| KVPair | 所需的返回类型 |
 | 容器 | 包装的容器类型 |
 ## 方法
 
@@ -41,7 +41,7 @@ template<typename KVPair,typename Container>class KVPairIterator
 | [reference](./reference/) |  |
 | [value_type](./value_type/) |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

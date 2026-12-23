@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_IgnoreComments 方法"
 linktitle: "set_IgnoreComments"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReaderSettings::set_IgnoreComments 方法。设置一个值，指示在 C++ 中是否忽略注释。"
+description: "System::Xml::XmlReaderSettings::set_IgnoreComments 方法。设置一个值，指示是否在 C++ 中忽略注释。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.xml/xmlreadersettings/set_ignorecomments/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/set_ignorecomments/
 ## XmlReaderSettings::set_IgnoreComments method
 
 
-设置一个指示是否忽略注释的值。
+设置一个值，指示是否忽略注释。
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_IgnoreComments(bool value)
@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_IgnoreComments(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

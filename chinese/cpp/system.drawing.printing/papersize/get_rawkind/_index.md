@@ -21,7 +21,7 @@ int32_t System::Drawing::Printing::PaperSize::get_RawKind() const
 
 一个整数，表示 [System::Drawing::Printing::PaperSize](../) 的某个值，或自定义值。
 
-## 另见
+## 另请参阅
 
 * Class [PaperSize](../)
 * Namespace [System::Drawing::Printing](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings 方法"
 linktitle: "set_CompilationSettings"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings 方法。设置 XmlSchemaSet 的 XmlSchemaCompilationSettings，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings 方法。设置 C++ 中 XmlSchemaSet 的 XmlSchemaCompilationSettings。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSet::set_CompilationSettings(const SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaCompilationSettings\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaCompilationSettings\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/)

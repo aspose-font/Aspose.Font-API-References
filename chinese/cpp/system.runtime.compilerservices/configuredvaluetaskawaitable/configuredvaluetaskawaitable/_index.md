@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredvaluetaskawaitable/config
 System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable::ConfiguredValueTaskAwaitable(const Threading::Tasks::ValueTask &task, bool continueOnCapturedContext)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTask](../../../system.threading.tasks/valuetask/)
 * Class [ConfiguredValueTaskAwaitable](../)

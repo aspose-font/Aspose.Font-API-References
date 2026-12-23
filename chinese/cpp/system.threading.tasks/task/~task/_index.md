@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/~task/
 System::Threading::Tasks::Task::~Task()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)

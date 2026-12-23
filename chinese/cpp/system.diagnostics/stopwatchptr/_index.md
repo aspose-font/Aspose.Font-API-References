@@ -4,7 +4,7 @@ linktitle: "StopwatchPtr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Diagnostics::StopwatchPtr typedef。C++ 中的指针类型。"
 type: docs
-weight: 1200
+weight: 1300
 url: /zh/cpp/system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stopwatchptr/
 typedef SharedPtr<Stopwatch> System::Diagnostics::StopwatchPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Diagnostics](../)
 * Library [Aspose.Font for C++](../../)

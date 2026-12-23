@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_supportsdaylightsavingtime/
 bool System::TimeZoneInfo::get_SupportsDaylightSavingTime() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeZoneInfo](../)
 * Namespace [System](../../)

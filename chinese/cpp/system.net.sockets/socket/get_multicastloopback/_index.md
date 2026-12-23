@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_MulticastLoopback 方法"
 linktitle: "get_MulticastLoopback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_MulticastLoopback 方法。获取一个值，指示套接字是否接收传出的多播数据包（C++）。"
+description: "System::Net::Sockets::Socket::get_MulticastLoopback 方法。获取一个值，以指示套接字在 C++ 中是否接收外发的多播数据包。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.net.sockets/socket/get_multicastloopback/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/get_multicastloopback/
 ## Socket::get_MulticastLoopback method
 
 
-获取指示套接字是否接收外发多播数据包的值。
+获取一个值，指示套接字是否接收外发的多播数据包。
 
 ```cpp
 bool System::Net::Sockets::Socket::get_MulticastLoopback()
@@ -19,9 +19,9 @@ bool System::Net::Sockets::Socket::get_MulticastLoopback()
 
 ### ReturnValue
 
-一个指示套接字是否接收传出多播数据包的值。
+一个值，用于指示套接字是否接收外发的多播数据包。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

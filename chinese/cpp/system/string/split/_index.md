@@ -1,10 +1,10 @@
 ---
 title: "System::String::Split 方法"
-linktitle: "分割"
+linktitle: "拆分"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::Split 方法。按字符拆分字符串（C++）。"
+description: "System::String::Split 方法。按字符在 C++ 中拆分字符串。"
 type: docs
-weight: 4300
+weight: 4400
 url: /zh/cpp/system/string/split/
 ---
 ## String::Split(char_t, int32_t, StringSplitOptions) const method
@@ -19,18 +19,17 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 分隔符 | char_t | 用于拆分字符串的字符。 |
-| count | int32_t | 要返回的子字符串的最大数量。 |
+| separator | char_t | 用于拆分字符串的字符。 |
+| count | int32_t | 返回的子字符串的最大数量。 |
 | opt | StringSplitOptions | 拆分选项。 |
 
 ### ReturnValue
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -47,17 +46,16 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 分隔符 | char_t | 用于拆分字符串的字符。 |
+| separator | char_t | 用于拆分字符串的字符。 |
 | opt | StringSplitOptions | 拆分选项。 |
 
 ### ReturnValue
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -82,10 +80,9 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -93,7 +90,7 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## String::Split(const ArrayPtr\<char_t\>\&, int32_t, StringSplitOptions) const method
 
 
-按指定的任意字符拆分字符串。
+按指定的字符之一拆分字符串。
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32_t count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -103,17 +100,16 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | separators | const ArrayPtr\<char_t\>\& | [Array](../../array/) 分隔字符的数组。如果为空，则任何空白字符都视为分隔符。 |
-| count | int32_t | 要返回的子字符串的最大数量。 |
+| count | int32_t | 返回的子字符串的最大数量。 |
 | opt | StringSplitOptions | 拆分选项。 |
 
 ### ReturnValue
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -121,7 +117,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## String::Split(const ArrayPtr\<char_t\>\&, StringSplitOptions) const method
 
 
-按指定的任意字符拆分字符串。
+按指定的字符之一拆分字符串。
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -137,10 +133,9 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -165,10 +160,9 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -176,7 +170,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## String::Split(const ArrayPtr\<String\>\&, StringSplitOptions) const method
 
 
-按子串拆分字符串。
+按子字符串拆分字符串。
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -192,10 +186,9 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -203,7 +196,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## String::Split(const String\&, int, StringSplitOptions) const method
 
 
-按子串拆分字符串。
+按子字符串拆分字符串。
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, int count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -212,7 +205,7 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 分隔符 | const String\& | 作为分隔符的子字符串。如果为空，空白字符充当分隔符。 |
+| separator | const String\& | 作为分隔符的子字符串。如果为空，空白字符将作为分隔符。 |
 | count | int | 拆分数组中的最大元素数量。 |
 | opt | StringSplitOptions | 拆分选项。 |
 
@@ -220,10 +213,9 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -231,7 +223,7 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## String::Split(const String\&, StringSplitOptions) const method
 
 
-按子串拆分字符串。
+按子字符串拆分字符串。
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptions opt=StringSplitOptions::None) const
@@ -240,17 +232,16 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 分隔符 | const String\& | 作为分隔符的子字符串。如果为空，空白字符充当分隔符。 |
+| separator | const String\& | 作为分隔符的子字符串。如果为空，空白字符将作为分隔符。 |
 | opt | StringSplitOptions | 拆分选项。 |
 
 ### ReturnValue
 
 [Array](../../array/) of substrings.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dataobject/get_data/
 SharedPtr<System::Xml::XmlNodeList> System::Security::Cryptography::Xml::DataObject::get_Data()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNodeList](../../../system.xml/xmlnodelist/)

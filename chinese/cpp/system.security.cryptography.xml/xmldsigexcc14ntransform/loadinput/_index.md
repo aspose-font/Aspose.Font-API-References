@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/loadinput/
 void System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::LoadInput(SharedPtr<Object> obj) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigExcC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

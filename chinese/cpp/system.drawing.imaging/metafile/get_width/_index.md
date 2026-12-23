@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile::get_Width 方法"
 linktitle: "get_Width"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::Metafile::get_Width 方法。返回图像的宽度（单位为像素），使用 C++。"
+description: "System::Drawing::Imaging::Metafile::get_Width 方法。返回图像的宽度（以像素为单位），在 C++ 中。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing.imaging/metafile/get_width/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/metafile/get_width/
 virtual int System::Drawing::Imaging::Metafile::get_Width() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Metafile](../)
 * Namespace [System::Drawing::Imaging](../../)

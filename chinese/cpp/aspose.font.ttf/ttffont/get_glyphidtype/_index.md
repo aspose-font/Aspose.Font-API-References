@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_glyphidtype/
 Aspose::Font::Glyphs::GlyphIdType Aspose::Font::Ttf::TtfFont::get_GlyphIdType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [GlyphIdType](../../../aspose.font.glyphs/glyphidtype/)
 * Class [TtfFont](../)

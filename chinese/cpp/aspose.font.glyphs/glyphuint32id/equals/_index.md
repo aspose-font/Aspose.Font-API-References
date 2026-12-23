@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.glyphs/glyphuint32id/equals/
 ## GlyphUInt32Id::Equals method
 
 
-如果 Id 相等则返回 true。
+如果 Ids 相等，则返回 true。
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphUInt32Id::Equals(System::SharedPtr<System::Object> obj) override
@@ -25,7 +25,7 @@ bool Aspose::Font::Glyphs::GlyphUInt32Id::Equals(System::SharedPtr<System::Objec
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

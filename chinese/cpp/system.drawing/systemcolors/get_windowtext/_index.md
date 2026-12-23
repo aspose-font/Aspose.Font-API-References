@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_WindowText 方法"
 linktitle: "get_WindowText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_WindowText 方法。返回一个 Color 对象，表示 C++ 中窗口客户区中文本的颜色。"
+description: "System::Drawing::SystemColors::get_WindowText 方法。返回一个 Color 对象，表示窗口客户区中文本的颜色（C++）。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.drawing/systemcolors/get_windowtext/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_windowtext/
 static Color System::Drawing::SystemColors::get_WindowText()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

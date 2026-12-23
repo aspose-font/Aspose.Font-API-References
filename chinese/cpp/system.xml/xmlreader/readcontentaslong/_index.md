@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsLong 方法"
+title: "System::Xml::XmlReader::ReadContentAsLong method"
 linktitle: "ReadContentAsLong"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::ReadContentAsLong 方法。读取当前位置的文本内容，并在 C++ 中将其作为 64 位有符号整数返回。"
+description: "System::Xml::XmlReader::ReadContentAsLong 方法。将当前位置的文本内容读取为 C++ 中的 64 位有符号整数。"
 type: docs
 weight: 4900
 url: /zh/cpp/system.xml/xmlreader/readcontentaslong/
@@ -21,7 +21,7 @@ virtual int64_t System::Xml::XmlReader::ReadContentAsLong()
 
 文本内容作为 64 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

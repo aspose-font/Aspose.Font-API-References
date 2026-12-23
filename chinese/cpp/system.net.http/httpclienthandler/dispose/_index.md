@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpclienthandler/dispose/
 void System::Net::Http::HttpClientHandler::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpClientHandler](../)
 * Namespace [System::Net::Http](../../)

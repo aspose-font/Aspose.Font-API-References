@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::ConvertTime 方法"
 linktitle: "ConvertTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::ConvertTime 方法。将时间转换为指定时区的时间，使用 C++。"
+description: "System::TimeZoneInfo::ConvertTime 方法。将时间转换为指定时区的时间（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system/timezoneinfo/converttime/
@@ -19,14 +19,14 @@ static DateTimeOffset System::TimeZoneInfo::ConvertTime(const DateTimeOffset &da
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| date_time_offset | const DateTimeOffset\& | 要转换的日期和时间。 |
+| date_time_offset | const DateTimeOffset\\& | 要转换的日期和时间。 |
 | destination_time_zone | const TimeZoneInfoPtr\& | 目标时区。 |
 
 ### ReturnValue
 
 已转换的日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../datetimeoffset/)
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
@@ -52,7 +52,7 @@ static DateTime System::TimeZoneInfo::ConvertTime(DateTime date_time, const Time
 
 已转换的日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
@@ -79,7 +79,7 @@ static DateTime System::TimeZoneInfo::ConvertTime(DateTime date_time, const Time
 
 已转换的日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)

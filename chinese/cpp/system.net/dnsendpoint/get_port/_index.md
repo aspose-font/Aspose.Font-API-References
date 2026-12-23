@@ -2,7 +2,7 @@
 title: "System::Net::DnsEndPoint::get_Port 方法"
 linktitle: "get_Port"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::DnsEndPoint::get_Port 方法。返回端口号（C++）。"
+description: "System::Net::DnsEndPoint::get_Port 方法。返回端口号，在 C++ 中。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/dnsendpoint/get_port/
@@ -21,7 +21,7 @@ int32_t System::Net::DnsEndPoint::get_Port()
 
 端口号。
 
-## 另见
+## 另请参阅
 
 * Class [DnsEndPoint](../)
 * Namespace [System::Net](../../)

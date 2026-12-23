@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschematype/get_final/
 ## XmlSchemaType::get_Final method
 
 
-返回类型派生的 final 属性，该属性指示是否允许进一步派生。
+返回类型派生的 final 属性，该属性指示是否允许进一步的派生。
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
@@ -21,7 +21,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()
 
 有效的 [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) 值之一。默认值是 [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)

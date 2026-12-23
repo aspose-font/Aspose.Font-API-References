@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/lookupnamespace/
 ## XmlReader::LookupNamespace method
 
 
-在派生类中重写时，解析当前元素作用域中的命名空间前缀。
+当在派生类中被重写时，解析当前元素作用域中的命名空间前缀。
 
 ```cpp
 virtual String System::Xml::XmlReader::LookupNamespace(const String &prefix)=0
@@ -19,13 +19,13 @@ virtual String System::Xml::XmlReader::LookupNamespace(const String &prefix)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 前缀 | const String\& | 要解析其命名空间 URI 的前缀。要匹配默认命名空间，请传递空字符串。 |
+| prefix | const String\& | 要解析其命名空间 URI 的前缀。若要匹配默认命名空间，请传入空字符串。 |
 
 ### ReturnValue
 
-前缀映射到的命名空间 URI，如果未找到匹配的前缀，则为 **nullptr**。
+前缀映射的命名空间 URI，若未找到匹配的前缀，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

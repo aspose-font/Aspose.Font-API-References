@@ -19,13 +19,13 @@ static String System::Xml::XmlConvert::ToString(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要转换的值。 |
+| value | bool | 要转换的值。 |
 
 ### ReturnValue
 
-[Boolean](../../../system/boolean/) 的字符串表示，即 \"true\" 或 \"false\"。
+[Boolean](../../../system/boolean/) 的字符串表示，即 "true" 或 "false"。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -43,13 +43,13 @@ static String System::Xml::XmlConvert::ToString(char16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char16_t | 要转换的值。 |
+| value | char16_t | 要转换的值。 |
 
 ### ReturnValue
 
 [Char](../../../system/char/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -67,13 +67,13 @@ static String System::Xml::XmlConvert::ToString(DateTime value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | DateTime | 要转换的值。 |
+| value | DateTime | 要转换的值。 |
 
 ### ReturnValue
 
 [DateTime](../../../system/datetime/) 的字符串表示，格式为 yyyy-MM-ddTHH:mm:ss，其中 'T' 为常量字面量。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)
@@ -92,14 +92,14 @@ static String System::Xml::XmlConvert::ToString(DateTime value, const String &fo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | DateTime | 要转换的值。 |
-| 格式 | const String\& | 定义如何显示转换后字符串的格式结构。有效的格式包括 \"yyyy-MM-ddTHH:mm:sszzzzzz\" 及其子集。 |
+| value | DateTime | 要转换的值。 |
+| 格式 | const String\& | 定义如何显示转换后字符串的格式结构。有效的格式包括 "yyyy-MM-ddTHH:mm:sszzzzzz" 及其子集。 |
 
 ### ReturnValue
 
-按照指定格式的 [DateTime](../../../system/datetime/) 的字符串表示。
+按指定格式的 [DateTime](../../../system/datetime/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)
@@ -123,9 +123,9 @@ static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSeria
 
 ### ReturnValue
 
-[DateTime](../../../system/datetime/) 的等价 [String](../../../system/string/)。
+[DateTime](../../../system/datetime/) 的 [String](../../../system/string/) 等价值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)
@@ -151,7 +151,7 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
 
 提供的 [DateTimeOffset](../../../system/datetimeoffset/) 的 [String](../../../system/string/) 表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
@@ -161,7 +161,7 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
 ## XmlConvert::ToString(DateTimeOffset, const String\&) method
 
 
-将提供的 [DateTimeOffset](../../../system/datetimeoffset/) 按指定格式转换为 [String](../../../system/string/)。
+将提供的 [DateTimeOffset](../../../system/datetimeoffset/) 转换为指定格式的 [String](../../../system/string/)。
 
 ```cpp
 static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const String &format)
@@ -171,13 +171,13 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const Stri
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | value | DateTimeOffset | 要转换的 [DateTimeOffset](../../../system/datetimeoffset/)。 |
-| format | const String\& | **s** 被转换的目标格式。format 参数可以是 W3C 推荐的 XML dateTime 类型的任意子集。欲了解更多信息，请参阅 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分的 XML [Schema](../../../system.xml.schema/) 规范。 |
+| format | const String\& | **s** 被转换的格式。format 参数可以是 W3C 对 XML dateTime 类型的推荐规范的任何子集。欲了解更多信息，请参阅 XML [Schema](../../../system.xml.schema/) 规范中的 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分。 |
 
 ### ReturnValue
 
 在指定格式下，对提供的 [DateTimeOffset](../../../system/datetimeoffset/) 的 [String](../../../system/string/) 表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
@@ -196,13 +196,13 @@ static String System::Xml::XmlConvert::ToString(Decimal value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Decimal | 要转换的值。 |
+| value | Decimal | 要转换的值。 |
 
 ### ReturnValue
 
 [Decimal](../../../system/decimal/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Decimal](../../../system/decimal/)
@@ -221,13 +221,13 @@ static String System::Xml::XmlConvert::ToString(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 要转换的值。 |
+| value | double | 要转换的值。 |
 
 ### ReturnValue
 
 [Double](../../../system/double/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -245,13 +245,13 @@ static String System::Xml::XmlConvert::ToString(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要转换的值。 |
+| value | float | 要转换的值。 |
 
 ### ReturnValue
 
 [Single](../../../system/single/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -269,13 +269,13 @@ static String System::Xml::XmlConvert::ToString(Guid value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Guid | 要转换的值。 |
+| value | Guid | 要转换的值。 |
 
 ### ReturnValue
 
 [Guid](../../../system/guid/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Guid](../../../system/guid/)
@@ -294,13 +294,13 @@ static String System::Xml::XmlConvert::ToString(int16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int16_t | 要转换的值。 |
+| value | int16_t | 要转换的值。 |
 
 ### ReturnValue
 
 [Int16](../../../system/int16/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -318,13 +318,13 @@ static String System::Xml::XmlConvert::ToString(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要转换的值。 |
+| value | int32_t | 要转换的值。 |
 
 ### ReturnValue
 
 [Int32](../../../system/int32/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -342,13 +342,13 @@ static String System::Xml::XmlConvert::ToString(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要转换的值。 |
+| value | int64_t | 要转换的值。 |
 
 ### ReturnValue
 
 [Int64](../../../system/int64/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -366,13 +366,13 @@ static String System::Xml::XmlConvert::ToString(int8_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int8_t | 要转换的值。 |
+| value | int8_t | 要转换的值。 |
 
 ### ReturnValue
 
 [SByte](../../../system/sbyte/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -390,13 +390,13 @@ static String System::Xml::XmlConvert::ToString(TimeSpan value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | TimeSpan | 要转换的值。 |
+| value | TimeSpan | 要转换的值。 |
 
 ### ReturnValue
 
 [TimeSpan](../../../system/timespan/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TimeSpan](../../../system/timespan/)
@@ -415,13 +415,13 @@ static String System::Xml::XmlConvert::ToString(uint16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint16_t | 要转换的值。 |
+| value | uint16_t | 要转换的值。 |
 
 ### ReturnValue
 
 [UInt16](../../../system/uint16/) 的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -439,13 +439,13 @@ static String System::Xml::XmlConvert::ToString(uint32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint32_t | 要转换的值。 |
+| value | uint32_t | 要转换的值。 |
 
 ### ReturnValue
 
 一个 [UInt32](../../../system/uint32/) 的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -463,13 +463,13 @@ static String System::Xml::XmlConvert::ToString(uint64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint64_t | 要转换的值。 |
+| value | uint64_t | 要转换的值。 |
 
 ### ReturnValue
 
 一个 [UInt64](../../../system/uint64/) 的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)
@@ -487,13 +487,13 @@ static String System::Xml::XmlConvert::ToString(uint8_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint8_t | 要转换的值。 |
+| value | uint8_t | 要转换的值。 |
 
 ### ReturnValue
 
 一个 [Byte](../../../system/byte/) 的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

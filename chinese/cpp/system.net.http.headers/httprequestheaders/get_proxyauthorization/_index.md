@@ -21,7 +21,7 @@ System::SharedPtr<AuthenticationHeaderValue> System::Net::Http::Headers::HttpReq
 
 'Proxy-Authorization' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AuthenticationHeaderValue](../../authenticationheadervalue/)

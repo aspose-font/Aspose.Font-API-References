@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostName 方法"
 linktitle: "GetHostName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Dns::GetHostName 方法。返回本地机器的主机名（C++）。"
+description: "System::Net::Dns::GetHostName 方法。返回本地机器的主机名（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net/dns/gethostname/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/dns/gethostname/
 ## Dns::GetHostName method
 
 
-返回本地机器的主机名。
+返回本机的主机名。
 
 ```cpp
 static String System::Net::Dns::GetHostName()
@@ -21,7 +21,7 @@ static String System::Net::Dns::GetHostName()
 
 本地机器的主机名。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Dns](../)

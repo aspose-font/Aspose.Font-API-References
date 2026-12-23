@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization 方法"
 linktitle: "set_ProxyAuthorization"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization 方法。在 C++ 中设置 ''Proxy-Authorization'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization 方法。 在 C++ 中设置 ''Proxy-Authorization'' 头的值。"
 type: docs
 weight: 4500
 url: /zh/cpp/system.net.http.headers/httprequestheaders/set_proxyauthorization/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/set_proxyauthorization/
 ## HttpRequestHeaders::set_ProxyAuthorization method
 
 
-设置 'Proxy-Authorization' 标头的值。
+设置 'Proxy-Authorization' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization(System::SharedPtr<AuthenticationHeaderValue> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization(Syst
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<AuthenticationHeaderValue\> | 必须设置的值。 |
+| value | System::SharedPtr\<AuthenticationHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AuthenticationHeaderValue](../../authenticationheadervalue/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemagroup/xmlschemagroup/
 System::Xml::Schema::XmlSchemaGroup::XmlSchemaGroup()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaGroup](../)
 * Namespace [System::Xml::Schema](../../)

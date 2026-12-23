@@ -26,7 +26,7 @@ int64_t System::Net::HttpWebResponse::get_ContentLength() override
 RTTI 信息。
 
 返回资源的字节数。
-## 另见
+## 另请参阅
 
 * Class [HttpWebResponse](../)
 * Namespace [System::Net](../../)

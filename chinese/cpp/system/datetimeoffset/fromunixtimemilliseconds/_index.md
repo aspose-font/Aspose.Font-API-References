@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::FromUnixTimeMilliseconds 方法"
 linktitle: "FromUnixTimeMilliseconds"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::FromUnixTimeMilliseconds 方法。将 Unix 时间转换为 C++ 中的 DateTimeOffset 对象。"
+description: "System::DateTimeOffset::FromUnixTimeMilliseconds 方法。将 Unix 时间转换为 DateTimeOffset 对象（C++）。"
 type: docs
 weight: 5100
 url: /zh/cpp/system/datetimeoffset/fromunixtimemilliseconds/
@@ -25,9 +25,8 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeMilliseconds(int64_t m
 
 零偏移的日期和时间。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

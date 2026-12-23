@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ColorMatrix::idx_get 方法。返回 C++ 中指定行列处的值。"
+description: "System::Drawing::Imaging::ColorMatrix::idx_get 方法。返回 C++ 中指定行和列处的值。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.drawing.imaging/colormatrix/idx_get/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/colormatrix/idx_get/
 ## ColorMatrix::idx_get method
 
 
-返回指定行和列处的值。
+返回指定行和列的值。
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::idx_get(int row, int column)
@@ -26,7 +26,7 @@ float System::Drawing::Imaging::ColorMatrix::idx_get(int row, int column)
 
 矩阵中指定位置的值
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)

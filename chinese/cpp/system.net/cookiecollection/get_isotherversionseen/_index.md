@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::get_IsOtherVersionSeen 方法"
+title: "System::Net::CookieCollection::get_IsOtherVersionSeen method"
 linktitle: "get_IsOtherVersionSeen"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::get_IsOtherVersionSeen 方法。 在 C++ 中返回一个值，指示集合中是否包含版本不等于 Cookie::MaxSupportedVersion 的 cookie。"
+description: "System::Net::CookieCollection::get_IsOtherVersionSeen method. 返回一个值，指示集合中是否包含版本不等于 Cookie::MaxSupportedVersion 的 cookie（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/cookiecollection/get_isotherversionseen/
@@ -19,9 +19,9 @@ bool System::Net::CookieCollection::get_IsOtherVersionSeen()
 
 ### ReturnValue
 
-如果集合中包含版本不等于 [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/) 的 cookie，则为 true；否则为 false。
+当集合包含版本不等于 [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/) 的 cookie 时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)

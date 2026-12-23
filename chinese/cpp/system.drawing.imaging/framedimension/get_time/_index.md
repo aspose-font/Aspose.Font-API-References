@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/framedimension/get_time/
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Time()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [FrameDimensionPtr](../../framedimensionptr/)
 * Class [FrameDimension](../)

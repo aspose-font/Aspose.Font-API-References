@@ -2,7 +2,7 @@
 title: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear 方法"
 linktitle: "GetSexagenaryYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear 方法。获取 C++ 中的干支年。"
+description: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear 方法。获取 C++ 中的六十年周期的年份。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/eastasianlunisolarcalendar/getsexagenaryyear/
@@ -23,9 +23,9 @@ virtual int System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear
 
 ### ReturnValue
 
-数字范围为 1 到 60。
+数字从 1 到 60。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [EastAsianLunisolarCalendar](../)

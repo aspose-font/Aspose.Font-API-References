@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute 构造函数"
+title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute 构造函数。构造一个新的实例（C++）。"
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor. 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services/webservicebindingattribute/webservicebindingatt
 System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebServiceBindingAttribute](../)
 * Namespace [System::Web::Services](../../)
@@ -33,9 +33,9 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 绑定的名称。 |
+| name | 字符串 | 绑定的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)
@@ -53,10 +53,10 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 绑定的名称。 |
-| ns | String | 与绑定关联的命名空间。 |
+| name | 字符串 | 绑定的名称。 |
+| ns | 字符串 | 与绑定关联的命名空间。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)
@@ -74,11 +74,11 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 绑定的名称。 |
-| ns | String | 与绑定关联的命名空间。 |
-| location | String | 绑定定义所在的位置。 |
+| name | 字符串 | 绑定的名称。 |
+| ns | 字符串 | 与绑定关联的命名空间。 |
+| 位置 | 字符串 | 绑定定义的位置。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)

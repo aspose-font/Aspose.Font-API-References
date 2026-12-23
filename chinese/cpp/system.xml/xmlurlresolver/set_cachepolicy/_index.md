@@ -2,7 +2,7 @@
 title: "System::Xml::XmlUrlResolver::set_CachePolicy 方法"
 linktitle: "set_CachePolicy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlUrlResolver::set_CachePolicy 方法。设置底层 WebRequest 对象的缓存策略（在 C++ 中）。"
+description: "System::Xml::XmlUrlResolver::set_CachePolicy 方法。设置底层 WebRequest 对象的缓存策略（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlurlresolver/set_cachepolicy/
@@ -19,9 +19,9 @@ void System::Xml::XmlUrlResolver::set_CachePolicy(const SharedPtr<Net::Cache::Re
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Net::Cache::RequestCachePolicy\>\& | 要设置的值。 |
+| value | const SharedPtr\<Net::Cache::RequestCachePolicy\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RequestCachePolicy](../../../system.net.cache/requestcachepolicy/)

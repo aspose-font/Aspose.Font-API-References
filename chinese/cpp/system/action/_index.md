@@ -2,9 +2,9 @@
 title: "System::Action typedef"
 linktitle: "Action"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Action typedef。引用在 C++ 中没有返回值的方法的委托类型。"
+description: "System::Action typedef。 在 C++ 中，这是引用无返回值方法的委托类型。"
 type: docs
-weight: 9400
+weight: 10400
 url: /zh/cpp/system/action/
 ---
 ## Action typedef
@@ -13,7 +13,7 @@ url: /zh/cpp/system/action/
 引用无返回值方法的委托类型。
 
 ```cpp
-using System::Action =  MulticastDelegate<void(Args...)>
+using System::Action = MulticastDelegate<void(Args...)>
 ```
 
 ## 备注
@@ -37,7 +37,7 @@ int main()
   // 创建 Action 的实例。
   auto action = Action<String>(std::bind(&PrintString, std::placeholders::_1));
 
-  // 调用该操作。
+  // 调用该 Action。
   action(u"Hello, world!");
 
   return 0;
@@ -48,7 +48,7 @@ Hello, world!
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

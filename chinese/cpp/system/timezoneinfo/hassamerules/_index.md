@@ -23,9 +23,9 @@ bool System::TimeZoneInfo::HasSameRules(const TimeZoneInfoPtr &other) const
 
 ### ReturnValue
 
-如果时区具有相同的调整规则，则为 true。
+如果时区具有相同的调整规则，则为 True。
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [TimeZoneInfo](../)

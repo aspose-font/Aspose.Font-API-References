@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::RectangleF::Contains 方法。确定指定的点是否位于当前对象所表示的矩形内部（C++）。"
+description: "System::Drawing::RectangleF::Contains 方法。确定指定的点是否位于当前对象所表示的矩形内部（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing/rectanglef/contains/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/rectanglef/contains/
 ## RectangleF::Contains(const PointF\&) method
 
 
-确定指定的点是否位于当前对象所表示的矩形内部。
+确定指定的点是否位于当前对象表示的矩形内部。
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(const PointF &point)
@@ -23,9 +23,9 @@ bool System::Drawing::RectangleF::Contains(const PointF &point)
 
 ### ReturnValue
 
-如果指定的点位于当前对象所表示的矩形内部，则返回 true；否则返回 false
+如果指定的点位于当前对象所表示的矩形内部，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../pointf/)
 * Class [RectangleF](../)
@@ -34,7 +34,7 @@ bool System::Drawing::RectangleF::Contains(const PointF &point)
 ## RectangleF::Contains(const RectangleF\&) method
 
 
-确定指定的矩形是否位于当前对象所表示的矩形内部。
+确定指定的矩形是否位于当前对象表示的矩形内部。
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
@@ -47,18 +47,17 @@ bool System::Drawing::RectangleF::Contains(const RectangleF &rect)
 
 ### ReturnValue
 
-如果指定的矩形位于当前对象所表示的矩形内部，则返回 true；否则返回 false
+如果指定的矩形位于当前对象所表示的矩形内部，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RectangleF::Contains(float, float) method
 
 
-确定指定的点是否位于当前对象所表示的矩形内部。
+确定指定的点是否位于当前对象表示的矩形内部。
 
 ```cpp
 bool System::Drawing::RectangleF::Contains(float x, float y)
@@ -72,9 +71,9 @@ bool System::Drawing::RectangleF::Contains(float x, float y)
 
 ### ReturnValue
 
-如果指定的点位于当前对象所表示的矩形内部，则返回 true；否则返回 false
+如果指定的点位于当前对象所表示的矩形内部，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)

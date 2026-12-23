@@ -1,10 +1,10 @@
 ---
-title: "System::PrintTo 方法"
+title: "System::PrintTo method"
 linktitle: "PrintTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::PrintTo 方法。将指定对象表示的值写入 C++ 中指定的输出流。"
+description: "System::PrintTo method。将指定对象表示的值写入 C++ 中指定的输出流。"
 type: docs
-weight: 35400
+weight: 37400
 url: /zh/cpp/system/printto/
 ---
 ## System::PrintTo(const Decimal\&, ::std::ostream *) method
@@ -22,7 +22,7 @@ void System::PrintTo(const Decimal &d, ::std::ostream *os)
 | d | const Decimal\& | 要打印到流中的 [Decimal](../decimal/) 对象 |
 | os | ::std::ostream * | 用于打印指定对象的流 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)
@@ -36,7 +36,7 @@ void System::PrintTo(const Decimal &d, ::std::ostream *os)
 void System::PrintTo(const Details_Exception &exception, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -49,7 +49,7 @@ void System::PrintTo(const Details_Exception &exception, std::ostream *stream)
 template<typename T> void System::PrintTo(const ExceptionWrapper<T> &exception_wrapper, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ExceptionWrapper](../exceptionwrapper/)
 * Namespace [System](../)
@@ -63,7 +63,7 @@ template<typename T> void System::PrintTo(const ExceptionWrapper<T> &exception_w
 void System::PrintTo(const Guid &value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../guid/)
 * Namespace [System](../)
@@ -77,23 +77,9 @@ void System::PrintTo(const Guid &value, std::ostream *stream)
 template<typename T> void System::PrintTo(const Nullable<T> &value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::PrintTo(const SmartPtr\<T\>\&, std::ostream *) method
-
-
-将值打印到 ostream。主要用于调试。
-
-```cpp
-template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
-```
-
-## 另见
-
-* Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::PrintTo(const SmartPtr\<T\>\&, std::ostream *) method
@@ -105,7 +91,21 @@ template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, v
 template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
+
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::PrintTo(const SmartPtr\<T\>\&, std::ostream *) method
+
+
+将值打印到 ostream。主要用于调试。
+
+```cpp
+template<typename T> std::enable_if_t<detail::has_print_to_function<T>::value, void> System::PrintTo(const SmartPtr<T> &object_ptr, std::ostream *stream)
+```
+
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -119,7 +119,7 @@ template<typename T> std::enable_if_t<!detail::has_print_to_function<T>::value, 
 void System::PrintTo(const System::Object &value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Namespace [System](../)
@@ -136,10 +136,10 @@ void System::PrintTo(const System::String &value, std::ostream *os)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const System::String\& | 用于打印。 |
+| value | const System::String\& | 用于打印。 |
 | os | std::ostream * | 目标 ostream。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -153,7 +153,7 @@ void System::PrintTo(const System::String &value, std::ostream *os)
 template<typename T> void System::PrintTo(const WeakPtr<T> &object_ptr, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../weakptr/)
 * Namespace [System](../)
@@ -167,7 +167,7 @@ template<typename T> void System::PrintTo(const WeakPtr<T> &object_ptr, std::ost
 void System::PrintTo(DateTime value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -181,7 +181,7 @@ void System::PrintTo(DateTime value, std::ostream *stream)
 void System::PrintTo(DateTimeOffset value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -195,7 +195,7 @@ void System::PrintTo(DateTimeOffset value, std::ostream *stream)
 void System::PrintTo(TimeSpan value, std::ostream *stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)

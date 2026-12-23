@@ -24,7 +24,7 @@ enum class TriState
 | False | 0 |  |
 | True | 1 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

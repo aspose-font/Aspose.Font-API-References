@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_CompareInfo 方法"
 linktitle: "get_CompareInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::get_CompareInfo 方法。获取遵循 C++ 中区域性规则的字符串比较器。"
+description: "System::Globalization::CultureInfo::get_CompareInfo 方法。获取遵循文化规则的字符串比较器（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.globalization/cultureinfo/get_compareinfo/
@@ -21,7 +21,7 @@ virtual CompareInfoPtr System::Globalization::CultureInfo::get_CompareInfo() con
 
 [String](../../../system/string/) comparer object.
 
-## 另见
+## 另请参阅
 
 * Typedef [CompareInfoPtr](../../compareinfoptr/)
 * Class [CultureInfo](../)

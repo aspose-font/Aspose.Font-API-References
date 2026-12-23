@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlattributecollection/
 ## XmlAttributeCollection class
 
 
-表示属性集合，可通过名称或索引访问。
+表示一个属性集合，可通过名称或索引访问。
 
 ```cpp
 class XmlAttributeCollection : public System::Xml::XmlNamedNodeMap
@@ -43,7 +43,7 @@ class XmlAttributeCollection : public System::Xml::XmlNamedNodeMap
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamedNodeMap](../xmlnamednodemap/)
 * Namespace [System::Xml](../)

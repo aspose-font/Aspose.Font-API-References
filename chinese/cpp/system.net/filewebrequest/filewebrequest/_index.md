@@ -21,7 +21,7 @@ System::Net::FileWebRequest::FileWebRequest(System::SharedPtr<Uri> uri)
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | 文件系统请求的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

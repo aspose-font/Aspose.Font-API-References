@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::get_Position 方法"
+title: "System::Security::Cryptography::CryptoStream::get_Position method"
 linktitle: "get_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CryptoStream::get_Position 方法。获取流中的当前位置。C++ 中不支持。"
+description: "System::Security::Cryptography::CryptoStream::get_Position method。获取流中的当前位置。C++ 中不支持。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security.cryptography/cryptostream/get_position/
@@ -10,14 +10,14 @@ url: /zh/cpp/system.security.cryptography/cryptostream/get_position/
 ## CryptoStream::get_Position method
 
 
-获取流中的当前位置。不受支持。
+获取流中的当前位置。不支持。
 
 ```cpp
 int64_t System::Security::Cryptography::CryptoStream::get_Position() const override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

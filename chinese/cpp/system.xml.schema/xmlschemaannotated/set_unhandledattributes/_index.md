@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::set_UnhandledAttributes 方法"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::set_UnhandledAttributes 方法。在 C++ 中设置不属于当前模式目标命名空间的限定属性。"
+description: "System::Xml::Schema::XmlSchemaAnnotated::set_UnhandledAttributes 方法。 在 C++ 中设置不属于当前 schema''s 目标命名空间的限定属性。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaannotated/set_unhandledattributes/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaAnnotated::set_UnhandledAttributes(const Arra
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | 要设置的值。 |
+| value | const ArrayPtr\\<SharedPtr\\<XmlAttribute\\>\\>\\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

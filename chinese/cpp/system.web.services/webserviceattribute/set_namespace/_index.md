@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceAttribute::set_Namespace 方法"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceAttribute::set_Namespace 方法。设置在 C++ 中用于 XML Web 服务的默认命名空间。"
+description: "System::Web::Services::WebServiceAttribute::set_Namespace 方法。设置 C++ 中 XML Web 服务使用的默认命名空间。"
 type: docs
 weight: 700
 url: /zh/cpp/system.web.services/webserviceattribute/set_namespace/
@@ -19,9 +19,9 @@ void System::Web::Services::WebServiceAttribute::set_Namespace(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceAttribute](../)

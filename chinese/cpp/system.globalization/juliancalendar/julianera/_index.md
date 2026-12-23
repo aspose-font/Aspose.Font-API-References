@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::JulianEra 字段"
 linktitle: "JulianEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JulianCalendar::JulianEra 字段。当前的儒略纪元（在 C++ 中）。"
+description: "System::Globalization::JulianCalendar::JulianEra 字段。当前的儒略纪元（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.globalization/juliancalendar/julianera/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/juliancalendar/julianera/
 static int System::Globalization::JulianCalendar::JulianEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JulianCalendar](../)
 * Namespace [System::Globalization](../../)

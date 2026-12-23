@@ -21,7 +21,7 @@ SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::X509Certificates:
 
 私钥对象（如果未设置则为 nullptr）。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::ReadString 方法"
 linktitle: "ReadString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::ReadString 方法。将元素或文本节点的内容读取为字符串（C++）。"
+description: "System::Xml::XmlNodeReader::ReadString 方法。以字符串形式读取元素或文本节点的内容（在 C++ 中）。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.xml/xmlnodereader/readstring/
@@ -21,7 +21,7 @@ String System::Xml::XmlNodeReader::ReadString() override
 
 元素或类文本节点的内容（这可以包括 CDATA、[Text](../../../system.text/) 节点等）。如果读取器定位在非元素或文本节点上，或在当前上下文中没有更多文本内容可返回，则可能为空字符串。注意：文本节点可以是元素节点或属性文本节点。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNodeReader](../)

@@ -21,7 +21,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureFormatter::SetHash
 | --- | --- | --- |
 | strName | System::String | 哈希算法名称。应为 "SHA1"、"SHA256"、"SHA384" 或 "SHA512"。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RSAPKCS1SignatureFormatter](../)

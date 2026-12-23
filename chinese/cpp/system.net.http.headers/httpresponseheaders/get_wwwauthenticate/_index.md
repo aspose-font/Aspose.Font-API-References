@@ -21,7 +21,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<AuthenticationHead
 
 'WWW-Authenticate' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

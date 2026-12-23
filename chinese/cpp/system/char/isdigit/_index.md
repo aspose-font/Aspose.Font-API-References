@@ -2,7 +2,7 @@
 title: "System::Char::IsDigit 方法"
 linktitle: "IsDigit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Char::IsDigit 方法。确定指定字符是否被分类为 C++ 中的十进制数字"
+description: "System::Char::IsDigit 方法。确定指定字符在 C++ 中是否被归类为十进制数字。"
 type: docs
 weight: 700
 url: /zh/cpp/system/char/isdigit/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/char/isdigit/
 ## Char::IsDigit(char_t) method
 
 
-确定指定字符是否被分类为十进制数字。
+确定指定字符是否被归类为十进制数字。
 
 ```cpp
 static bool System::Char::IsDigit(char_t c)
@@ -23,9 +23,9 @@ static bool System::Char::IsDigit(char_t c)
 
 ### ReturnValue
 
-如果指定字符是十进制数字，则为 true，否则为 false
+如果指定字符是十进制数字，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)
@@ -33,7 +33,7 @@ static bool System::Char::IsDigit(char_t c)
 ## Char::IsDigit(const char_t *, int) method
 
 
-确定指定字符缓冲区中指定索引处的字符是否被分类为十进制数字。
+确定指定字符缓冲区中指定索引处的字符是否被归类为十进制数字。
 
 ```cpp
 static bool System::Char::IsDigit(const char_t *str, int idx)
@@ -42,14 +42,14 @@ static bool System::Char::IsDigit(const char_t *str, int idx)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | const char_t * | 指向字符缓冲区起始位置的指针 |
-| idx | int | 指定缓冲区中要测试的字符的零基索引 |
+| str | const char_t * | 指向字符缓冲区开头的指针 |
+| idx | int | 在指定缓冲区中要测试字符的零基索引 |
 
 ### ReturnValue
 
-如果指定索引处的字符是十进制数字，则为 true，否则为 false
+如果指定索引处的字符是十进制数字，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)
@@ -57,7 +57,7 @@ static bool System::Char::IsDigit(const char_t *str, int idx)
 ## Char::IsDigit(const String\&, const int32_t) method
 
 
-确定指定字符串中指定索引处的字符是否被分类为十进制数字。
+确定指定字符串中指定索引处的字符是否被归类为十进制数字。
 
 ```cpp
 static bool System::Char::IsDigit(const String &str, const int32_t idx)
@@ -66,14 +66,14 @@ static bool System::Char::IsDigit(const String &str, const int32_t idx)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | const String\& | 字符串 |
-| idx | const int32_t | 指定缓冲区中要测试的字符的零基索引 |
+| str | const String\& | 一个字符串 |
+| idx | const int32_t | 在指定缓冲区中要测试字符的零基索引 |
 
 ### ReturnValue
 
-如果指定索引处的字符是十进制数字，则为 true，否则为 false
+如果指定索引处的字符是十进制数字，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Char](../)

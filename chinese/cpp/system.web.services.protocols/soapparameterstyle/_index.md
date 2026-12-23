@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapParameterStyle enum"
 linktitle: "SoapParameterStyle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapParameterStyle 枚举。枚举在 C++ 中 SOAP 消息的参数格式。"
+description: "System::Web::Services::Protocols::SoapParameterStyle 枚举。枚举了在 C++ 中 SOAP 消息的参数格式。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.web.services.protocols/soapparameterstyle/
@@ -24,7 +24,7 @@ enum class SoapParameterStyle
 | Bare | 1 | 参数放置在紧随 'Body' 元素的 XML 元素中。 |
 | Wrapped | 2 | 参数封装在紧随 'Body' 元素的单个 XML 元素中。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services::Protocols](../)
 * Library [Aspose.Font for C++](../../)

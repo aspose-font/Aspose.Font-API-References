@@ -25,9 +25,8 @@ DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
 
 操作的结果。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

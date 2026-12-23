@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ValueTask::ConfigureAwait 方法"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ValueTask::ConfigureAwait 方法。为此任务在 C++ 中配置 awaiter。"
+description: "System::Threading::Tasks::ValueTask::ConfigureAwait 方法。配置此任务在 C++ 中的 awaiter。"
 type: docs
 weight: 300
 url: /zh/cpp/system.threading.tasks/valuetask/configureawait/
@@ -23,9 +23,9 @@ Runtime::CompilerServices::ConfiguredValueTaskAwaitable System::Threading::Tasks
 
 ### ReturnValue
 
-ConfiguredValueTaskAwaitable 一个对象，用于配置此任务的 awaiter 行为。
+ConfiguredValueTaskAwaitable 一个配置此任务的 awaiter 行为的对象。
 
-## 另见
+## 另请参阅
 
 * Class [ConfiguredValueTaskAwaitable](../../../system.runtime.compilerservices/configuredvaluetaskawaitable/)
 * Class [ValueTask](../)

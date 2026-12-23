@@ -2,7 +2,7 @@
 title: "System::Timers::Timer::get_AutoReset 方法"
 linktitle: "get_AutoReset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::Timer::get_AutoReset 方法。检查计时器是否处于自动重置模式（在 C++ 中）。"
+description: "System::Timers::Timer::get_AutoReset 方法。检查计时器是否处于自动重置模式（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.timers/timer/get_autoreset/
@@ -19,9 +19,9 @@ bool System::Timers::Timer::get_AutoReset() const
 
 ### ReturnValue
 
-如果计时器循环调用则为 true，如果在第一次调用后停止则为 false。
+如果计时器循环调用则为 true，首次调用后停止则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)

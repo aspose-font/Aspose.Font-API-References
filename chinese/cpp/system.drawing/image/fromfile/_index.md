@@ -2,15 +2,15 @@
 title: "System::Drawing::Image::FromFile 方法"
 linktitle: "FromFile"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::FromFile 方法。 在 C++ 中创建一个 Image 对象，使用指定的文件。"
+description: "System::Drawing::Image::FromFile 方法。创建一个来自指定文件的 Image 对象（在 C++ 中）。"
 type: docs
-weight: 2700
+weight: 2900
 url: /zh/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method
 
 
-从指定的文件创建一个 [Image](../) 对象。
+从指定文件创建一个 [Image](../) 对象。
 
 ```cpp
 static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename, bool use_embedded_color_management=false)
@@ -26,7 +26,7 @@ static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename,
 
 指向已创建的 [Image](../) 对象的共享指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../)

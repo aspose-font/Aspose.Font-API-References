@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatus/set_s
 void System::Security::Cryptography::X509Certificates::X509ChainStatus::set_Status(X509ChainStatusFlags value)
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [X509ChainStatusFlags](../../x509chainstatusflags/)
 * Class [X509ChainStatus](../)

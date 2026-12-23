@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/textelementenumerator/operator=/
 TextElementEnumerator & System::Globalization::TextElementEnumerator::operator=(const TextElementEnumerator &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TextElementEnumerator](../)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

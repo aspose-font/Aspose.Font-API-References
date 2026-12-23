@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NativeDigits 方法"
 linktitle: "set_NativeDigits"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_NativeDigits 方法。设置 C++ 中的数字符号（0 到 9）。"
+description: "System::Globalization::NumberFormatInfo::set_NativeDigits 方法。设置数字符号（0 到 9）（C++）。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.globalization/numberformatinfo/set_nativedigits/
@@ -21,7 +21,7 @@ void System::Globalization::NumberFormatInfo::set_NativeDigits(const ArrayPtr<St
 | --- | --- | --- |
 | value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 数字符号。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

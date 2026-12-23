@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dataobject/get_id/
 String System::Security::Cryptography::Xml::DataObject::get_Id()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DataObject](../)

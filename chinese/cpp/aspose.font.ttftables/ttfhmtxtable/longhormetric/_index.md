@@ -21,10 +21,10 @@ class LongHorMetric : public System::Object,
 
 | 方法 | 描述 |
 | --- | --- |
-| [get_AdvanceWidth](./get_advancewidth/)() const | 获取 advance width 值。 |
-| [get_LeftSideBearing](./get_leftsidebearing/)() const | 获取 left side bearing 值。 |
+| [get_AdvanceWidth](./get_advancewidth/)() const | 获取前进宽度值。 |
+| [get_LeftSideBearing](./get_leftsidebearing/)() const | 获取左侧间距值。 |
 | [LongHorMetric](./longhormetric/)() |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [TtfHmtxTable](../)

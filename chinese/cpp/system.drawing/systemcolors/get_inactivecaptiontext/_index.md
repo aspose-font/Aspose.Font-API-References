@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_inactivecaptiontext/
 static Color System::Drawing::SystemColors::get_InactiveCaptionText()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

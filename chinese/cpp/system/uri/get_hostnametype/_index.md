@@ -2,7 +2,7 @@
 title: "System::Uri::get_HostNameType 方法"
 linktitle: "get_HostNameType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_HostNameType 方法。返回 C++ 中的主机名类型。"
+description: "System::Uri::get_HostNameType 方法。返回主机名类型，在 C++ 中。"
 type: docs
 weight: 900
 url: /zh/cpp/system/uri/get_hostnametype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_hostnametype/
 UriHostNameType System::Uri::get_HostNameType() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [UriHostNameType](../../urihostnametype/)
 * Class [Uri](../)

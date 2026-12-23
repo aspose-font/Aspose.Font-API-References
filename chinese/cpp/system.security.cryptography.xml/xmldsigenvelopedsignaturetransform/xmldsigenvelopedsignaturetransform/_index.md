@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform
 System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

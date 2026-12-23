@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemanotation/get_name/
 ## XmlSchemaNotation::get_Name method
 
 
-返回 notation 的名称。
+返回标记的名称。
 
 ```cpp
 String System::Xml::Schema::XmlSchemaNotation::get_Name()
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaNotation::get_Name()
 
 声明的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaNotation](../)

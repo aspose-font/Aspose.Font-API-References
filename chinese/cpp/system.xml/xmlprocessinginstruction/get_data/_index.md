@@ -21,7 +21,7 @@ String System::Xml::XmlProcessingInstruction::get_Data()
 
 处理指令的内容，不包括目标。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlProcessingInstruction](../)

@@ -2,7 +2,7 @@
 title: "System::Func::Func 构造函数"
 linktitle: "Func"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Func::Func 构造函数。C++ 中创建 null-Func 的默认构造函数。"
+description: "System::Func::Func 构造函数。默认构造函数，在 C++ 中创建 null-Func。"
 type: docs
 weight: 100
 url: /zh/cpp/system/func/func/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/func/func/
 System::Func<Args>::Func()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Func](../)
 * Namespace [System](../../)
@@ -35,9 +35,8 @@ System::Func<Args>::Func(const Func &func)
 | --- | --- | --- |
 | func | const Func\& | [Object](../../object/) 用于复制数据的来源。 |
 
-## 另见
+## 另请参阅
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,16 +54,15 @@ System::Func<Args>::Func(Func &&func) noexcept
 | --- | --- | --- |
 | func | Func\&& | [Object](../../object/) 用于移动数据的来源。 |
 
-## 另见
+## 另请参阅
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(T\&&) constructor
 
 
-构造函数，用于构造 [Func](../) 对象并为其分配值（实际回调或 nullptr）。
+构造函数用于创建 [Func](../) 对象并为其分配值（实际回调或 nullptr）。
 
 ```cpp
 template<typename T> System::Func<Args>::Func(T &&arg)
@@ -77,9 +75,9 @@ template<typename T> System::Func<Args>::Func(T &&arg)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| arg | T\&& | 参数。 |
+| arg | T\\&& | 参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [Func](../)
 * Namespace [System](../../)

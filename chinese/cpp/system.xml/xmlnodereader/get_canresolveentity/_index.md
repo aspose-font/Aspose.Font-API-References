@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_CanResolveEntity 方法"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::get_CanResolveEntity 方法。返回一个值，指示此读取器在 C++ 中是否能够解析和处理实体。"
+description: "System::Xml::XmlNodeReader::get_CanResolveEntity 方法。返回一个值，指示此读取器是否能够在 C++ 中解析和解析实体。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlnodereader/get_canresolveentity/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnodereader/get_canresolveentity/
 ## XmlNodeReader::get_CanResolveEntity method
 
 
-返回一个值，指示此读取器是否能够解析和解析实体。
+返回一个值，指示此读取器是否能够解析并解析实体。
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_CanResolveEntity() override
@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::get_CanResolveEntity() override
 
 **true** if the reader can parse and resolve entities; otherwise, **false**. [XmlNodeReader](../) always returns **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

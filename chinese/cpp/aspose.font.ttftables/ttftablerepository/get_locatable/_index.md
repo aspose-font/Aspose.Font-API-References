@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_locatable/
 System::SharedPtr<TtfLocaTable> Aspose::Font::TtfTables::TtfTableRepository::get_LocaTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfLocaTable](../../ttflocatable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

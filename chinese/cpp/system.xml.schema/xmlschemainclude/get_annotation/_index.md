@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaInclude::get_Annota
 
 注释。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnnotation](../../xmlschemaannotation/)

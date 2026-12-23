@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlAtomicValue::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlAtomicValue::Clone 方法。返回此 XmlAtomicValue 对象在 C++ 中的副本。"
 type: docs
@@ -19,9 +19,9 @@ SharedPtr<XmlAtomicValue> System::Xml::Schema::XmlAtomicValue::Clone()
 
 ### ReturnValue
 
-此 [XmlAtomicValue](../) 对象的 [XmlAtomicValue](../) 对象副本。
+此 [XmlAtomicValue](../) 对象的一个 [XmlAtomicValue](../) 对象副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAtomicValue](../)

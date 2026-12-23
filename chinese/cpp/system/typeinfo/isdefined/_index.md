@@ -2,9 +2,9 @@
 title: "System::TypeInfo::IsDefined 方法"
 linktitle: "IsDefined"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::IsDefined 方法。未实现。指示是否已将指定类型或其派生类型的一个或多个属性应用于此成员（在 C++ 中）。"
+description: "System::TypeInfo::IsDefined 方法。未实现。指示在 C++ 中是否已将指定类型或其派生类型的一个或多个属性应用于此成员。"
 type: docs
-weight: 4400
+weight: 4700
 url: /zh/cpp/system/typeinfo/isdefined/
 ---
 ## TypeInfo::IsDefined method
@@ -26,9 +26,8 @@ bool System::TypeInfo::IsDefined(const TypeInfo &attributeType, bool inherit) co
 
 如果已将 attributeType 或其任何派生类型的一个或多个实例应用于此成员，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

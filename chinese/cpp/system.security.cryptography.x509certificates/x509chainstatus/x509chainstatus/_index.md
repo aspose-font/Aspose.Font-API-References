@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatus/x509c
 System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509ChainStatus](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

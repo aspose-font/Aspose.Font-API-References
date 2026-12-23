@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::EndGetResponse 方法"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::EndGetResponse 方法。等待在 C++ 中指定的资源异步请求完成。"
+description: "System::Net::HttpWebRequest::EndGetResponse 方法。等待指定的资源异步请求在 C++ 中完成。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net/httpwebrequest/endgetresponse/
@@ -25,7 +25,7 @@ System::SharedPtr<WebResponse> System::Net::HttpWebRequest::EndGetResponse(Syste
 
 Web 响应。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebResponse](../../webresponse/)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_FontDefinition 方法"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Cff::CffFont::get_FontDefinition 方法。获取 C++ 中的字体定义。"
+description: "Aspose::Font::Cff::CffFont::get_FontDefinition 方法。获取字体定义（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.cff/cfffont/get_fontdefinition/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_fontdefinition/
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Cff::CffFont::get_FontDefinition() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontDefinition](../../../aspose.font.sources/fontdefinition/)

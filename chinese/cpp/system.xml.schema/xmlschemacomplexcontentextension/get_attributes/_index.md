@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexConten
 
 复杂内容的属性集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

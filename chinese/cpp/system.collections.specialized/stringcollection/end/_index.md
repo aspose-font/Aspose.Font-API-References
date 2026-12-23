@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/end/
 ## StringCollection::end() const method
 
 
-返回指向 const 限定容器最后一个元素之后的元素的迭代器。该元素充当占位符；尝试访问它会导致未定义行为。
+返回一个迭代器，指向 const 限定容器中最后一个元素之后的元素。该元素充当占位符；尝试访问它会导致未定义行为。
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::end() const noexcept
@@ -21,7 +21,7 @@ const_iterator System::Collections::Specialized::StringCollection::end() const n
 
 一个指向 const 限定容器中最后一个元素之后的理论元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [StringCollection](../)
@@ -30,7 +30,7 @@ const_iterator System::Collections::Specialized::StringCollection::end() const n
 ## StringCollection::end() method
 
 
-返回指向容器最后一个元素之后的元素的迭代器。该元素充当占位符；尝试访问它会导致未定义行为。
+返回一个迭代器，指向容器中最后一个元素之后的元素。该元素充当占位符；尝试访问它会导致未定义行为。
 
 ```cpp
 iterator System::Collections::Specialized::StringCollection::end() noexcept
@@ -41,7 +41,7 @@ iterator System::Collections::Specialized::StringCollection::end() noexcept
 
 一个指向容器中最后一个元素之后的理论元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [StringCollection](../)

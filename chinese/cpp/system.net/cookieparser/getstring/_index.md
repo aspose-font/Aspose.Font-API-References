@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookieparser/getstring/
 ## CookieParser::GetString method
 
 
-返回 cookie 头部的字符串表示形式。
+返回 cookie 标头的字符串表示。
 
 ```cpp
 String System::Net::CookieParser::GetString()
@@ -19,9 +19,9 @@ String System::Net::CookieParser::GetString()
 
 ### ReturnValue
 
-cookie 标头的字符串表示形式。
+Cookie 头的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CookieParser](../)

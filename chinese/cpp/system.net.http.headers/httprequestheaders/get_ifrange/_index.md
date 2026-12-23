@@ -19,9 +19,9 @@ System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::HttpReq
 
 ### ReturnValue
 
-'If-Range' 标头的值。
+‘If-Range’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RangeConditionHeaderValue](../../rangeconditionheadervalue/)

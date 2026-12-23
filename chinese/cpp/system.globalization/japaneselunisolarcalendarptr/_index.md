@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/japaneselunisolarcalendarptr/
 typedef SharedPtr<JapaneseLunisolarCalendar> System::Globalization::JapaneseLunisolarCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

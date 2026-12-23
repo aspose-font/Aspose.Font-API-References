@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/idnmapping/operator=/
 IdnMapping & System::Globalization::IdnMapping::operator=(const IdnMapping &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

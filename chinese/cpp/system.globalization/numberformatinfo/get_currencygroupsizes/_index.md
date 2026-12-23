@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes 方法"
 linktitle: "get_CurrencyGroupSizes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes 方法。获取每组货币小数位的数量。"
+description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes 方法。获取每组货币小数位数的数量（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.globalization/numberformatinfo/get_currencygroupsizes/
@@ -21,7 +21,7 @@ ArrayPtr<int> System::Globalization::NumberFormatInfo::get_CurrencyGroupSizes() 
 
 每组的货币小数位数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [NumberFormatInfo](../)

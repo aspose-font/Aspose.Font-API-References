@@ -21,7 +21,7 @@ virtual System::Security::Authentication::CipherAlgorithmType System::Net::Secur
 
 加密算法。
 
-## 另见
+## 另请参阅
 
 * Enum [CipherAlgorithmType](../../../system.security.authentication/cipheralgorithmtype/)
 * Class [SslStream](../)

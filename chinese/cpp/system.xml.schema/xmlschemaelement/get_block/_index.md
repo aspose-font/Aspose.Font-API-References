@@ -21,7 +21,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_Block()
 
 用于阻止类型派生的属性。默认值是 [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/)。可选。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaElement](../)

@@ -2,9 +2,9 @@
 title: "System::String::ToUtf8String 方法"
 linktitle: "ToUtf8String"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::ToUtf8String 方法。 将字符串转换为 std::string。 在 C++ 中使用 UTF-8 编码。"
+description: "System::String::ToUtf8String 方法。将字符串转换为 std::string。使用 C++ 中的 UTF-8 编码。"
 type: docs
-weight: 5600
+weight: 5700
 url: /zh/cpp/system/string/toutf8string/
 ---
 ## String::ToUtf8String method
@@ -21,7 +21,7 @@ std::string System::String::ToUtf8String() const
 
 [String](../) representation in utf-8.
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

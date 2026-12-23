@@ -21,7 +21,7 @@ System::Xml::XmlNodeReader::XmlNodeReader(const SharedPtr<XmlNode> &node)
 | --- | --- | --- |
 | node | const SharedPtr\<XmlNode\>\& | 您想要读取的 [XmlNode](../../xmlnode/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

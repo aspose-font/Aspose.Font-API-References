@@ -22,11 +22,10 @@ virtual void System::Threading::SynchronizationContext::Post(SendOrPostCallback 
 | d | SendOrPostCallback | 要执行的回调。 |
 | state | SharedPtr\<Object\> | [Object](../../../system/object/) 作为回调参数传递。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

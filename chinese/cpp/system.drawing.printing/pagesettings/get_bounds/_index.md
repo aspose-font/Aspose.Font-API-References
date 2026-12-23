@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PageSettings::get_Bounds 方法"
 linktitle: "get_Bounds"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PageSettings::get_Bounds 方法。未实现（C++）。"
+description: "System::Drawing::Printing::PageSettings::get_Bounds 方法。未在 C++ 中实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.printing/pagesettings/get_bounds/
@@ -17,7 +17,7 @@ Rectangle System::Drawing::Printing::PageSettings::get_Bounds()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../../system.drawing/rectangle/)
 * Class [PageSettings](../)

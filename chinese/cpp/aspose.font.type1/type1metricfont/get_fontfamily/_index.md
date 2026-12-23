@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1metricfont/get_fontfamily/
 ## Type1MetricFont::get_FontFamily method
 
 
-获取 [Font](../../../aspose.font/font/) 的族。
+获取 [Font](../../../aspose.font/font/) 字体族。
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_FontFamily() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Type1MetricFont](../)

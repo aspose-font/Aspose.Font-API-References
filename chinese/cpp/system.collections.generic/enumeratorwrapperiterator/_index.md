@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/enumeratorwrapperiterator/
 ## EnumeratorWrapperIterator class
 
 
-包装预先创建的枚举器并将所有调用重定向到其中的迭代器。
+包装预创建枚举器并将所有调用重定向到其中的迭代器。
 
 ```cpp
 template<typename Element>class EnumeratorWrapperIterator : public System::Details::VirtualizedIteratorBase<Element>
@@ -30,7 +30,7 @@ template<typename Element>class EnumeratorWrapperIterator : public System::Detai
 | [IteratorEquals](./iteratorequals/)(System::Details::VirtualizedIteratorBase\<Element\> *) const override | 检查两个迭代器是否指向同一项。 |
 | virtual [~EnumeratorWrapperIterator](./~enumeratorwrapperiterator/)() | 析构函数。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

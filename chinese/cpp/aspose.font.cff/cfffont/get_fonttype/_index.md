@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_fonttype/
 Aspose::Font::FontType Aspose::Font::Cff::CffFont::get_FontType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [CffFont](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_OptionalCalendars 方法"
 linktitle: "get_OptionalCalendars"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::get_OptionalCalendars 方法。可在 C++ 中与该区域性一起使用的日历列表。"
+description: "System::Globalization::CultureInfo::get_OptionalCalendars 方法。可在 C++ 中与该区域一起使用的日历列表。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.globalization/cultureinfo/get_optionalcalendars/
@@ -21,7 +21,7 @@ virtual ArrayPtr<CalendarPtr> System::Globalization::CultureInfo::get_OptionalCa
 
 [Calendar](../../calendar/) array.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [CalendarPtr](../../calendarptr/)

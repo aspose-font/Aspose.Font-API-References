@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_Size 方法"
 linktitle: "get_Size"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::get_Size 方法。返回一个 Size 对象，表示图像的宽度和高度（像素），使用 C++。"
+description: "System::Drawing::Image::get_Size 方法。返回一个 Size 对象，表示图像的宽度和高度（像素），在 C++ 中。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.drawing/image/get_size/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/get_size/
 Size System::Drawing::Image::get_Size() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../../size/)
 * Class [Image](../)

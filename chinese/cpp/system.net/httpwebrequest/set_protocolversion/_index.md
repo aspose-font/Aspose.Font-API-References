@@ -24,7 +24,7 @@ void System::Net::HttpWebRequest::set_ProtocolVersion(System::Version version)
 
 
 设置 HTTP 的版本。
-## 另见
+## 另请参阅
 
 * Class [Version](../../../system/version/)
 * Class [HttpWebRequest](../)

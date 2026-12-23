@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/taskawaiter/oncompleted/
 void System::Runtime::CompilerServices::TaskAwaiter::OnCompleted(const Action<> &continuation)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [TaskAwaiter](../)

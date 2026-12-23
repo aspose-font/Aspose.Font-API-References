@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_uswinascent/
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfOs2Table](../)
 * Namespace [Aspose::Font::TtfTables](../../)

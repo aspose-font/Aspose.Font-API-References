@@ -4,13 +4,13 @@ linktitle: "WeakReference"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::WeakReference 类。表示弱引用，它在引用对象的同时仍允许该对象在 C++ 中被删除。"
 type: docs
-weight: 7600
+weight: 8500
 url: /zh/cpp/system/weakreference/
 ---
 ## WeakReference class
 
 
-表示弱引用，它在引用对象的同时仍允许该对象被删除。
+表示弱引用，它引用对象的同时仍允许该对象被删除。
 
 ```cpp
 template<typename...>class WeakReference
@@ -21,7 +21,7 @@ template<typename...>class WeakReference
 | --- | --- |
 | 参数 | 弱引用的模板参数声明了被引用对象的类型，参数数量可以为零或一。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

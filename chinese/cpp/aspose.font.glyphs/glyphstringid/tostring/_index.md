@@ -21,7 +21,7 @@ System::String Aspose::Font::Glyphs::GlyphStringId::ToString() const override
 
 [Glyph](../../glyph/) identifier.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [GlyphStringId](../)

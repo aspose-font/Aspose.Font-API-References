@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow 方法"
 linktitle: "IsDaylightSavingTimeNoThrow"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow 方法。检查指定的日期和时间是否位于夏令时范围内（C++）。"
+description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow 方法。检查指定的日期和时间是否在夏令时范围内（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/
 ## TimeZoneInfo::IsDaylightSavingTimeNoThrow method
 
 
-检查指定的日期和时间是否位于夏令时范围内。
+检查指定的日期时间是否位于夏令时范围内。
 
 ```cpp
 bool System::TimeZoneInfo::IsDaylightSavingTimeNoThrow(DateTime date_time) const
@@ -25,7 +25,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTimeNoThrow(DateTime date_time) const
 
 如果 date_time 属于夏令时，则为 True。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TimeZoneInfo](../)

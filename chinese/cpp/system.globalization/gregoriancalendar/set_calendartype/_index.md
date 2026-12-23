@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::set_CalendarType 方法"
 linktitle: "set_CalendarType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::set_CalendarType 方法。在 C++ 中设置公历日历类型。"
+description: "System::Globalization::GregorianCalendar::set_CalendarType 方法。设置 C++ 中的公历日历类型。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.globalization/gregoriancalendar/set_calendartype/
@@ -21,7 +21,7 @@ virtual void System::Globalization::GregorianCalendar::set_CalendarType(Gregoria
 | --- | --- | --- |
 | value | GregorianCalendarTypes | [Calendar](../../calendar/) 类型。 |
 
-## 另见
+## 另请参阅
 
 * Enum [GregorianCalendarTypes](../../gregoriancalendartypes/)
 * Class [GregorianCalendar](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader class"
+title: "System::Drawing::Imaging::MetafileHeader 类"
 linktitle: "MetafileHeader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::MetafileHeader class。包含与图形元文件关联的属性。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Drawing::Imaging::MetafileHeader 类。包含与图形元文件关联的属性。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing.imaging/metafileheader/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/metafileheader/
 ## MetafileHeader class
 
 
-包含与图形元文件关联的属性。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+包含与图形元文件关联的属性。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class MetafileHeader : public System::Object
@@ -24,7 +24,7 @@ class MetafileHeader : public System::Object
 | [get_DpiX](./get_dpix/)() const | 未实现。 |
 | [get_DpiY](./get_dpiy/)() const | 未实现。 |
 | [set_Bounds](./set_bounds/)(const Rectangle\&) | 设置与当前对象关联的元文件的边界矩形。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Drawing::Imaging](../)

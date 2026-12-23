@@ -2,7 +2,7 @@
 title: "System::Int16::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Int16::Parse 方法。将包含数字字符串表示的指定字符串转换为等价的 16 位有符号整数（C++）。"
+description: "System::Int16::Parse 方法。将包含数字字符串表示的指定字符串转换为 C++ 中等价的 16 位有符号整数。"
 type: docs
 weight: 100
 url: /zh/cpp/system/int16/parse/
@@ -19,13 +19,13 @@ static int16_t System::Int16::Parse(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 
 ### ReturnValue
 
 等于指定字符串所表示数字的 16 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int16](../)
@@ -40,7 +40,7 @@ static int16_t System::Int16::Parse(const String &value)
 static int16_t System::Int16::Parse(const String &value, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -57,7 +57,7 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<Globali
 static int16_t System::Int16::Parse(const String &value, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -77,14 +77,14 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<IFormat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
 等于指定字符串所表示数字的 16 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -101,7 +101,7 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<IFormat
 static int16_t System::Int16::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -119,7 +119,7 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 static int16_t System::Int16::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -140,15 +140,15 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
-| styles | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，指定数字字符串表示的允许样式。 |
+| value | const String\& | 待转换的字符串。 |
+| 样式 | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，用于指定数字字符串表示的允许样式。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
 等于指定字符串所表示数字的 16 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -166,7 +166,7 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 static int16_t System::Int16::Parse(const String &value, Globalization::NumberStyles styles, std::nullptr_t=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -182,7 +182,7 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 static int16_t System::Int16::Parse(const String &value, std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int16](../)

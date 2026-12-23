@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::MoveToElement() override
 
 **true** if the reader is positioned on an attribute (the reader moves to the element that owns the attribute); **false** if the reader is not positioned on an attribute (the position of the reader does not change).
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

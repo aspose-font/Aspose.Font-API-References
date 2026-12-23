@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaders::Clear 方法。移除集合中的所有项（C++）。"
+description: "System::Net::Http::Headers::HttpHeaders::Clear 方法。删除集合中的所有项（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/httpheaders/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httpheaders/clear/
 void System::Net::Http::Headers::HttpHeaders::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

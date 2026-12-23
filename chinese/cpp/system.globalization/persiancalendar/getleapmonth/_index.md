@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::GetLeapMonth 方法"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::PersianCalendar::GetLeapMonth 方法。获取指定年份的闰月，适用于 C++。"
+description: "System::Globalization::PersianCalendar::GetLeapMonth 方法。获取指定年份的闰月（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/persiancalendar/getleapmonth/
@@ -23,9 +23,9 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-指定年份的闰月，如果该年没有闰月则返回 0。
+指定年份的闰月，如果该年没有闰月则返回零。
 
-## 另见
+## 另请参阅
 
 * Class [PersianCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ int System::Globalization::PersianCalendar::GetLeapMonth(int year, int era) cons
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [PersianCalendar](../)
 * Namespace [System::Globalization](../../)

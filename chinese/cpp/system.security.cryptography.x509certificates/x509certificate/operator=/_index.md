@@ -16,9 +16,8 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/opera
 X509Certificate & System::Security::Cryptography::X509Certificates::X509Certificate::operator=(const X509Certificate &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

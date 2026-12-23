@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::set_Trimming 方法"
 linktitle: "set_Trimming"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::StringFormat::set_Trimming 方法。设置一个值，以指定在 C++ 中字符串的修剪方式。"
+description: "System::Drawing::StringFormat::set_Trimming 方法。设置一个值，以指定字符串在 C++ 中的修剪方式。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.drawing/stringformat/set_trimming/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/stringformat/set_trimming/
 ## StringFormat::set_Trimming method
 
 
-设置指定字符串裁剪方式的值。
+设置指定字符串修剪方式的值。
 
 ```cpp
 void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
@@ -19,9 +19,9 @@ void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | StringTrimming | 要设置的值 |
+| value | StringTrimming | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [StringTrimming](../../stringtrimming/)
 * Class [StringFormat](../)

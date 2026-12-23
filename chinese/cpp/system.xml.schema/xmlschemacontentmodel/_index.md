@@ -27,7 +27,7 @@ class XmlSchemaContentModel : public System::Xml::Schema::XmlSchemaAnnotated
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 此类实例的共享指针别名。 |
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnnotated](../xmlschemaannotated/)
 * Namespace [System::Xml::Schema](../)

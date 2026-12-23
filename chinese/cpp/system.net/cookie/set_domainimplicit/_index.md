@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookie/set_domainimplicit/
 ## Cookie::set_DomainImplicit method
 
 
-设置指示域是否隐式的值。
+设置一个指示域是否隐式的值。
 
 ```cpp
 void System::Net::Cookie::set_DomainImplicit(bool value)
@@ -19,9 +19,9 @@ void System::Net::Cookie::set_DomainImplicit(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

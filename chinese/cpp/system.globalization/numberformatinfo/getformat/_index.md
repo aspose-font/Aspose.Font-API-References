@@ -23,12 +23,11 @@ SharedPtr<Object> System::Globalization::NumberFormatInfo::GetFormat(const TypeI
 
 ### ReturnValue
 
-如果不可用，则为 Formatter 或 null。
+如果不可用，则返回格式化程序或 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

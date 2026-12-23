@@ -25,7 +25,7 @@ DSAParameters System::Security::Cryptography::DSACryptoServiceProvider::ExportPa
 
 [Data](../../../system.data/) structure with CSP parameters.
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

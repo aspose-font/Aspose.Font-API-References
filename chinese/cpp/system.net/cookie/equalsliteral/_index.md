@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/equalsliteral/
 static const String System::Net::Cookie::EqualsLiteral
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

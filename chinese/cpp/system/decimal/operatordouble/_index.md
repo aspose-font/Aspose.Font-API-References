@@ -2,7 +2,7 @@
 title: "System::Decimal::operator double 方法"
 linktitle: "operator double"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::operator double 方法。将当前对象所表示的值转换为双精度浮点数（C++）。"
+description: "System::Decimal::operator double 方法。将当前对象所表示的值转换为双精度浮点值（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system/decimal/operatordouble/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/operatordouble/
 System::Decimal::operator double() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

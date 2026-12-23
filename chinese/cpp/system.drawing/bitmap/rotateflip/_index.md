@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Bitmap::RotateFlip method"
+title: "System::Drawing::Bitmap::RotateFlip 方法"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Bitmap::RotateFlip 方法。将图像旋转为 90 度的倍数并在 C++ 中翻转。"
@@ -21,7 +21,7 @@ virtual void System::Drawing::Bitmap::RotateFlip(RotateFlipType rotate_flip_type
 | --- | --- | --- |
 | rotate_flip_type | RotateFlipType | 旋转和/或翻转操作的类型 |
 
-## 另见
+## 另请参阅
 
 * Enum [RotateFlipType](../../rotatefliptype/)
 * Class [Bitmap](../)

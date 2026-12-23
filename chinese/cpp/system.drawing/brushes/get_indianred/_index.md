@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_indianred/
 ## Brushes::get_IndianRed method
 
 
-返回十六进制值为 #FFCD5C5C 的实心填充颜色.
+返回十六进制值为 #FFCD5C5C 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_IndianRed()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

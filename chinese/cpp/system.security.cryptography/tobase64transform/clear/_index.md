@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform::Clear 方法。释放 C++ 中的所有资源。"
+description: "System::Security::Cryptography::ToBase64Transform::Clear 方法. 在 C++ 中释放所有资源。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/tobase64transform/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/tobase64transform/clear/
 void System::Security::Cryptography::ToBase64Transform::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ToBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Unlock method"
+title: "System::Object::Unlock 方法"
 linktitle: "解锁"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Object::Unlock method. 实现 C# lock() 语句的解锁。可直接调用或在 C++ 中使用 LockContext 哨兵对象。"
+description: "System::Object::Unlock 方法。实现 C# lock() 语句的解锁。可直接调用或在 C++ 中使用 LockContext 哨兵对象。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/object/unlock/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/object/unlock/
 void System::Object::Unlock()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

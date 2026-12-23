@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaNotation::get_Public 方法"
 linktitle: "get_Public"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaNotation::get_Public 方法。返回 C++ 中的公共标识符。"
+description: "System::Xml::Schema::XmlSchemaNotation::get_Public 方法。返回 C++ 中的 public 标识符。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemanotation/get_public/
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaNotation::get_Public()
 
 ### ReturnValue
 
-公共 **public** 标识符。该值必须是有效的统一资源标识符 (URI)。
+该 **public** 标识符。其值必须是有效的统一资源标识符（URI）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaNotation](../)

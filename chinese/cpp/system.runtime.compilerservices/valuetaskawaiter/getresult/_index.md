@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/valuetaskawaiter/getresult/
 void System::Runtime::CompilerServices::ValueTaskAwaiter::GetResult() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTaskAwaiter](../)
 * Namespace [System::Runtime::CompilerServices](../../)

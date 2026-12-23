@@ -19,9 +19,9 @@ SmartPtr_ System::SmartPtr<T>::RemoveAliasing() const
 
 ### ReturnValue
 
-指向同一对象的指针，该指针负责该对象的生命周期管理。
+指向相同对象的指针，该指针负责该对象的生命周期。
 
-## 另见
+## 另请参阅
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)

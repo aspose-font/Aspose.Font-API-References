@@ -19,9 +19,9 @@ void System::Net::Http::HttpClientHandler::set_Credentials(System::SharedPtr<ICr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<ICredentials\> | 将要设置的值。 |
+| value | System::SharedPtr\<ICredentials\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../../system.net/icredentials/)

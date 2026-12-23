@@ -23,9 +23,9 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(char16_t ch)
 
 ### ReturnValue
 
-数字值；如果指定字符不是数字，则返回 -1。
+数字值，若指定字符不是数字则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [CharUnicodeInfo](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(const String &s
 
 ### ReturnValue
 
-数字值；如果指定字符不是数字，则返回 -1。
+数字值，若指定字符不是数字则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CharUnicodeInfo](../)

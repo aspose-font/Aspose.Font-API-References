@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamWrapper 类"
 linktitle: "BasicSystemIOStreamWrapper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemIOStreamWrapper 类。表示在 C++ 中使用 BasicSystemIOStreamBuf 作为内部缓冲区的类似 std::iostream 的包装器。"
+description: "System::IO::BasicSystemIOStreamWrapper 类。表示一个类似 std::iostream 的包装器，在 C++ 中使用 BasicSystemIOStreamBuf 作为内部缓冲区。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/basicsystemiostreamwrapper/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/basicsystemiostreamwrapper/
 ## BasicSystemIOStreamWrapper class
 
 
-表示一个使用 [BasicSystemIOStreamBuf](../basicsystemiostreambuf/) 作为内部缓冲区的类似 std::iostream 的包装器。
+表示一个类似 std::iostream 的包装器，使用 [BasicSystemIOStreamBuf](../basicsystemiostreambuf/) 作为内部缓冲区。
 
 ```cpp
 template<typename Elem,typename Traits>class BasicSystemIOStreamWrapper : public std::basic_iostream<Elem, std::char_traits<Elem>>
@@ -26,7 +26,7 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamWrapper : public
 | [BasicSystemIOStreamWrapper](./basicsystemiostreamwrapper/)(BasicSystemIOStreamWrapper\&&) | 移动构造函数。 |
 | [operator=](./operator=/)(const BasicSystemIOStreamWrapper\&) | 拷贝赋值运算符。已删除。 |
 | [operator=](./operator=/)(BasicSystemIOStreamWrapper\&&) | 移动赋值运算符。 |
-| [swap](./swap/)(BasicSystemIOStreamWrapper\&) | 调用交换 *this 和 **right**，如果它们不相等的话。 |
+| [swap](./swap/)(BasicSystemIOStreamWrapper\&) | 如果两者不相等，则调用 swap *this 和 **right**。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
@@ -35,7 +35,7 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamWrapper : public
 | [Mybase](./mybase/) |  |
 | [Mysb](./mysb/) |  |
 | [traits_type](./traits_type/) |  |
-## 另见
+## 另请参阅
 
 * Namespace [System::IO](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageFormat::Equals 方法。确定在 C++ 中当前对象和指定对象所表示的图像格式是否相等。"
+description: "System::Drawing::Imaging::ImageFormat::Equals 方法。确定当前对象和指定对象所表示的图像格式在 C++ 中是否相等。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.imaging/imageformat/equals/
@@ -23,9 +23,9 @@ bool System::Drawing::Imaging::ImageFormat::Equals(ImageFormatPtr format) const
 
 ### ReturnValue
 
-如果当前对象和指定对象表示相同的图像格式，则为 true；否则为 false
+如果当前对象和指定对象表示相同的图像格式则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [ImageFormatPtr](../../imageformatptr/)
 * Class [ImageFormat](../)

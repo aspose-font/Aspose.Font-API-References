@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm 方法"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm 方法。检查与对象关联的密钥交换算法（在 C++ 中）。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm 方法。检查与对象关联的 C++ 密钥交换算法。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keyexchangealgorithm/
@@ -21,7 +21,7 @@ String System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchange
 
 密钥交换算法名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RSACryptoServiceProvider](../)

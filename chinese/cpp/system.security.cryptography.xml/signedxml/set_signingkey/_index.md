@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/set_signingkey/
 void System::Security::Cryptography::Xml::SignedXml::set_SigningKey(SharedPtr<AsymmetricAlgorithm> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)

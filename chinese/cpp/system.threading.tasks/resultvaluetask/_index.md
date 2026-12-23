@@ -20,7 +20,7 @@ template<typename T>class ResultValueTask : public System::IEquatable<ResultValu
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 任务产生的结果类型。 |
+| T | 任务产生的结果的类型。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -35,16 +35,16 @@ template<typename T>class ResultValueTask : public System::IEquatable<ResultValu
 | [get_IsFaulted](./get_isfaulted/)() const | 获取一个值，指示任务是否因未处理的异常而完成。 |
 | [get_Result](./get_result/)() | 获取已完成任务的结果。 |
 | [GetAwaiter](./getawaiter/)() const | 获取此任务的 awaiter，以支持 await 表达式。 |
-| [operator!=](./operator!=/)(const ResultValueTask\&) const | 用于 [ResultValueTask](./) 的不等运算符。 |
-| [operator==](./operator==/)(const ResultValueTask\&) const | 用于 [ResultValueTask](./) 的等于运算符。 |
+| [operator!=](./operator!=/)(const ResultValueTask\&) const | [ResultValueTask](./) 的不等运算符。 |
+| [operator==](./operator==/)(const ResultValueTask\&) const | [ResultValueTask](./) 的等于运算符。 |
 | [ResultValueTask](./resultvaluetask/)() | 构造一个空的、未初始化的 [ResultValueTask](./)。 |
-| [ResultValueTask](./resultvaluetask/)(const T\&) | 构造一个已完成的 [ResultValueTask](./)，并使用指定的结果。 |
+| [ResultValueTask](./resultvaluetask/)(const T\&) | 构造一个已完成的 [ResultValueTask](./)，使用指定的结果。 |
 | [ResultValueTask](./resultvaluetask/)(const RTaskPtr\<T\>\&) | 从指向 [ResultTask<T>](../resulttask/) 的共享指针构造一个 [ResultValueTask](./)。 |
 ## 备注
 
 
 [ResultValueTask](./) combines the benefits of [ValueTask](../valuetask/) (reduced allocations for synchronous results) with the ability to wrap existing [ResultTask<T>](../resulttask/) objects. It provides awaitable interface and various task status inspection methods. 
-## 另见
+## 另请参阅
 
 * Class [IEquatable](../../system/iequatable/)
 * Namespace [System::Threading::Tasks](../)

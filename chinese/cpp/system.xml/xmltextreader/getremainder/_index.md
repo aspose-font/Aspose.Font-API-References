@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/getremainder/
 ## XmlTextReader::GetRemainder method
 
 
-返回缓冲的 XML 的剩余部分。
+返回缓冲的 XML 剩余部分。
 
 ```cpp
 SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
@@ -19,9 +19,9 @@ SharedPtr<IO::TextReader> System::Xml::XmlTextReader::GetRemainder()
 
 ### ReturnValue
 
-一个包含缓冲的 XML 剩余部分的 TextReader。
+一个包含缓冲 XML 剩余部分的 TextReader。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextReader](../../../system.io/textreader/)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/contentlanguage/
 ## ContentLanguage field
 
 
-该 'Content-Language' 标头名称。
+'Content-Language' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentLanguage
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

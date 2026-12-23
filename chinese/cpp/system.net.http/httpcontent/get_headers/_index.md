@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::get_Headers 方法"
 linktitle: "get_Headers"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpContent::get_Headers 方法。返回 C++ 中的 HTTP 内容标头。"
+description: "System::Net::Http::HttpContent::get_Headers 方法. 在 C++ 中返回 HTTP 内容头。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http/httpcontent/get_headers/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http/httpcontent/get_headers/
 ## HttpContent::get_Headers method
 
 
-返回 HTTP 内容头。
+返回 HTTP 内容头部。
 
 ```cpp
 System::SharedPtr<Headers::HttpContentHeaders> System::Net::Http::HttpContent::get_Headers()
@@ -19,9 +19,9 @@ System::SharedPtr<Headers::HttpContentHeaders> System::Net::Http::HttpContent::g
 
 ### ReturnValue
 
-HTTP 内容头部。
+HTTP 内容标头。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContentHeaders](../../../system.net.http.headers/httpcontentheaders/)

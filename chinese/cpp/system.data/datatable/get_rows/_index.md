@@ -24,7 +24,7 @@ System::SharedPtr<DataRowCollection> System::Data::DataTable::get_Rows()
 
 
 获取表中存在的行。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataRowCollection](../../datarowcollection/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/reset
 void System::Security::Cryptography::X509Certificates::X509ChainPolicy::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509ChainPolicy](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

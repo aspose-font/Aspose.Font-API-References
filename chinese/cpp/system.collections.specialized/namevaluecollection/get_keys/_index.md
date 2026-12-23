@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/get_keys/
 virtual System::SharedPtr<System::Collections::Generic::IList<String>> System::Collections::Specialized::NameValueCollection::get_Keys()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

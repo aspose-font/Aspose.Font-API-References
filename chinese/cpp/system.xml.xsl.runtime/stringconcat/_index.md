@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::Runtime::StringConcat 类"
 linktitle: "StringConcat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::Runtime::StringConcat 类。当事先不知道字符串数量时，在 C++ 中连接字符串。"
+description: "System::Xml::Xsl::Runtime::StringConcat 类。在 C++ 中，当事先不知道字符串数量时，用于连接字符串。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.xsl.runtime/stringconcat/
@@ -21,12 +21,12 @@ class StringConcat : public System::Object
 | 方法 | 描述 |
 | --- | --- |
 | [Clear](./clear/)() | 清除结果字符串。 |
-| [Concat](./concat/)(const String\&) | 将新字符串连接到结果。 |
+| [Concat](./concat/)(const String\&) | 将新字符串连接到结果中。 |
 | [get_Delimiter](./get_delimiter/)() | 返回用于分隔连接字符串的字符串。 |
 | [GetResult](./getresult/)() | 返回结果字符串。 |
 | [set_Delimiter](./set_delimiter/)(const String\&) | 设置用于分隔连接字符串的字符串。 |
 | [StringConcat](./stringconcat/)() | 默认构造函数。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml::Xsl::Runtime](../)

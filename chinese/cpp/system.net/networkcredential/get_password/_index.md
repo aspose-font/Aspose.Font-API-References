@@ -21,7 +21,7 @@ String System::Net::NetworkCredential::get_Password()
 
 密码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

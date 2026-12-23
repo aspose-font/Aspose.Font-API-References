@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphStringId::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::Equals 方法。若字符串 ID 相等则返回 true（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::GlyphStringId::Equals 方法。若字符串 ID 相等，则在 C++ 中返回 true。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.glyphs/glyphstringid/equals/
@@ -25,7 +25,7 @@ bool Aspose::Font::Glyphs::GlyphStringId::Equals(System::SharedPtr<System::Objec
 
 比较结果。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

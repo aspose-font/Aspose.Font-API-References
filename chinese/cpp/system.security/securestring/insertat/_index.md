@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::InsertAt 方法"
 linktitle: "InsertAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString::InsertAt 方法。在 C++ 中，将字符插入指定索引位置。"
+description: "System::Security::SecureString::InsertAt 方法。在指定索引处插入字符（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security/securestring/insertat/
@@ -19,10 +19,10 @@ void System::Security::SecureString::InsertAt(int32_t index, char16_t c)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int32_t | 字符插入的位置。 |
+| 索引 | int32_t | 插入字符的位置。 |
 | c | char16_t | 要插入的字符。 |
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

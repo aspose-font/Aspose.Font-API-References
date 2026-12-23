@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::ECDsa::ImportParameters(const ECPar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | const ECParameters\& | 用于导入参数的结构。 |
+| 参数 | const ECParameters\& | 用于导入参数的结构体。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Equals 方法"
+title: "System::Drawing::Point::Equals method"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Point::Equals 方法。确定当前对象和指定对象是否相等，即它们是否表示相同的 X 和 Y 坐标值（在 C++ 中）。"
+description: "System::Drawing::Point::Equals 方法。确定当前对象和指定对象是否相等，即在 C++ 中表示相同的 X 和 Y 坐标值对。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing/point/equals/
@@ -25,9 +25,8 @@ bool System::Drawing::Point::Equals(const Point &point) const
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

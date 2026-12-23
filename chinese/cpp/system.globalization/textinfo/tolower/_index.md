@@ -25,7 +25,7 @@ virtual char_t System::Globalization::TextInfo::ToLower(char_t c) const
 
 已转换的字符。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
@@ -48,7 +48,7 @@ virtual String System::Globalization::TextInfo::ToLower(String str) const
 
 已转换的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

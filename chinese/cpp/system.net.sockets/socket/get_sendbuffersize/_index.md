@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::get_SendBufferSize method"
+title: "System::Net::Sockets::Socket::get_SendBufferSize 方法"
 linktitle: "get_SendBufferSize"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Sockets::Socket::get_SendBufferSize 方法。获取 C++ 中的发送缓冲区大小。"
@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::Socket::get_SendBufferSize()
 
 发送缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

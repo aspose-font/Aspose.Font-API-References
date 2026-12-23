@@ -21,7 +21,7 @@ virtual String System::Net::HttpWebResponse::get_Method()
 
 HTTP 方法。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebResponse](../)

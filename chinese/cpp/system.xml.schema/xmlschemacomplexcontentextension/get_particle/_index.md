@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_particle/
 ## XmlSchemaComplexContentExtension::get_Particle method
 
 
-返回以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+返回以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentExtension::get_Particle()
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentExtensi
 
 ### ReturnValue
 
-以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

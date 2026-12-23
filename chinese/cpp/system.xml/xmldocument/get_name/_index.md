@@ -19,9 +19,9 @@ String System::Xml::XmlDocument::get_Name() override
 
 ### ReturnValue
 
-对于[XmlDocument](../)节点，名称为 #document。
+对于 [XmlDocument](../) 节点，名称为 #document。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

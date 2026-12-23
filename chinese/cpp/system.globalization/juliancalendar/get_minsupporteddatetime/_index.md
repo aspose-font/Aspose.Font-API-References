@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/juliancalendar/get_minsupporteddatetime/
 DateTime System::Globalization::JulianCalendar::get_MinSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [JulianCalendar](../)

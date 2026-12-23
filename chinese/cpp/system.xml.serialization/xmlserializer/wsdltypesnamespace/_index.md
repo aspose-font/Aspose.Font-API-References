@@ -16,7 +16,7 @@ WSDL 类型命名空间名称。
 static const String System::Xml::Serialization::XmlSerializer::WsdlTypesNamespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)

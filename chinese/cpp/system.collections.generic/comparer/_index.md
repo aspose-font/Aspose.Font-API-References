@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Comparer 类"
 linktitle: "比较器"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Comparer 类。提供一个基类，用于在 C++ 中实现 System.Collections.Generic.IComparer 通用接口。"
+description: "System::Collections::Generic::Comparer 类。提供一个用于在 C++ 中实现 System.Collections.Generic.IComparer 泛型接口的基类。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/comparer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/comparer/
 ## Comparer class
 
 
-提供一个基类，用于实现 [System.Collections.Generic.IComparer](../icomparer/) 通用接口。
+提供一个用于实现 [System.Collections.Generic.IComparer](../icomparer/) 泛型接口的基类。
 
 ```cpp
 template<class T>class Comparer : public System::Collections::Generic::IComparer<T>
@@ -32,7 +32,7 @@ template<class T>class Comparer : public System::Collections::Generic::IComparer
 | [BaseType](./basetype/) | 已实现的接口。 |
 | [ThisType](./thistype/) | 当前类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [IComparer](../icomparer/)
 * Namespace [System::Collections::Generic](../)

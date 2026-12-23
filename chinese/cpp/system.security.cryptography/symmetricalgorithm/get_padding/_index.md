@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding 方法"
 linktitle: "get_Padding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding 方法。获取 C++ 中加密操作的填充方式。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding 方法。获取加密操作的填充方式（在 C++ 中）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/get_padding/
@@ -21,7 +21,7 @@ virtual PaddingMode System::Security::Cryptography::SymmetricAlgorithm::get_Padd
 
 填充模式。
 
-## 另见
+## 另请参阅
 
 * Enum [PaddingMode](../../paddingmode/)
 * Class [SymmetricAlgorithm](../)

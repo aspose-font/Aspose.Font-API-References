@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::MoveTo 类"
+title: "Aspose::Font::RenderingPath::MoveTo class"
 linktitle: "MoveTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::MoveTo 类。表示 C++ 中的 MoveTo 操作。"
+description: "Aspose::Font::RenderingPath::MoveTo class. 表示 C++ 中的 MoveTo 操作。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.renderingpath/moveto/
@@ -26,9 +26,9 @@ class MoveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_X](./get_x/)() const | 获取坐标 x。 |
 | [get_Y](./get_y/)() const | 获取坐标 y。 |
 | [MoveTo](./moveto/)(double, double) | 初始化新的 [MoveTo](./) 对象。 |
-| [Shift](./shift/)(double, double) override | 执行 x 和 y 坐标的平移。 |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | 使用变换矩阵转换坐标。 |
-## 另见
+| [Shift](./shift/)(double, double) override | 按 x 和 y 坐标执行平移。 |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | 使用变换矩阵转换坐标。 |
+## 另请参阅
 
 * Class [IPathSegment](../ipathsegment/)
 * Namespace [Aspose::Font::RenderingPath](../)

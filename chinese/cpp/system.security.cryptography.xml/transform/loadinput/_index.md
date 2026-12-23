@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/transform/loadinput/
 virtual void System::Security::Cryptography::Xml::Transform::LoadInput(SharedPtr<Object> obj)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

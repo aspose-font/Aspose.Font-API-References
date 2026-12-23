@@ -25,7 +25,7 @@ Detail::SmartPtrCounter * System::Object::WeakRefAdded()
 
 实现。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

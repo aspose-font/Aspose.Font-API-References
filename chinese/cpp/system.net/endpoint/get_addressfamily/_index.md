@@ -24,7 +24,7 @@ virtual System::Net::Sockets::AddressFamily System::Net::EndPoint::get_AddressFa
 
 
 返回当前实例所属的地址族。
-## 另见
+## 另请参阅
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)
 * Class [EndPoint](../)

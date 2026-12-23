@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/taiwancalendar/get_minsupporteddatetime/
 DateTime System::Globalization::TaiwanCalendar::get_MinSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [TaiwanCalendar](../)

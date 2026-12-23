@@ -19,9 +19,9 @@ void System::Globalization::IdnMapping::set_UseStd3AsciiRules(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 指示在操作中是否使用标准命名约定的标志。 |
+| value | bool | 指示在操作中是否使用标准命名约定的标志。 |
 
-## 另见
+## 另请参阅
 
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)

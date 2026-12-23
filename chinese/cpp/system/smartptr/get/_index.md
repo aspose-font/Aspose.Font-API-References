@@ -21,7 +21,7 @@ Pointee_ * System::SmartPtr<T>::get() const
 
 指向被引用对象的原始指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [Pointee_](../pointee_/)
 * Class [SmartPtr](../)

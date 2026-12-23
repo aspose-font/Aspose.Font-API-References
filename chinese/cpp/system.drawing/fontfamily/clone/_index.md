@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::FontFamily::Clone 方法"
-linktitle: "克隆"
+title: "System::Drawing::FontFamily::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::FontFamily::Clone 方法。返回当前 FontFamily 对象的副本（C++）。"
 type: docs
@@ -21,10 +21,9 @@ SharedPtr<FontFamily> System::Drawing::FontFamily::Clone()
 
 创建的 [FontFamily](../) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

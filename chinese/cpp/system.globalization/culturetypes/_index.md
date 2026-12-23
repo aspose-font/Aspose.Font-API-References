@@ -20,16 +20,16 @@ enum class CultureTypes : int32_t
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| NeutralCultures | 1 | 仅针对语言而不针对国家或地区的文化。 |
+| NeutralCultures | 1 | 特定于语言但不针对国家或地区的文化。 |
 | SpecificCultures | 2 | 特定于国家/地区。 |
-| InstalledWin32Cultures | 4 | 已在操作系统中安装的文化。 |
+| InstalledWin32Cultures | 4 | 操作系统中已安装的文化。 |
 | AllCultures | n/a | 所有可用的文化。 |
 | UserCustomCulture | 8 | 用户自定义的文化。 |
-| ReplacementCultures | 16 | 用户自定义的现有文化的替代项。 |
+| ReplacementCultures | 16 | 对现有文化的用户定义替换。 |
 | WindowsOnlyCultures | 32 | 已过时。 |
 | FrameworkCultures | 64 | 已过时。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

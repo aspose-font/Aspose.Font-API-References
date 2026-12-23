@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::IsMatch 方法"
+title: "System::Text::RegularExpressions::Regex::IsMatch method"
 linktitle: "IsMatch"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Regex::IsMatch 方法。在 C++ 中将正则表达式匹配到字符串。"
+description: "System::Text::RegularExpressions::Regex::IsMatch 方法。在 C++ 中，将正则表达式与字符串匹配。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text.regularexpressions/regex/ismatch/
@@ -26,7 +26,7 @@ bool System::Text::RegularExpressions::Regex::IsMatch(const String &input, int s
 
 如果字符串匹配正则表达式则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Regex](../)
@@ -46,7 +46,7 @@ static bool System::Text::RegularExpressions::Regex::IsMatch(const String &input
 | --- | --- | --- |
 | 输入 | const String\& | 输入字符串。 |
 | 模式 | const String\& | 正则表达式模式。 |
-| 选项 | RegexOptions | 匹配选项。 |
+| options | RegexOptions | 匹配选项。 |
 | matchTimeout | TimeSpan | 超时。 |
 | startat | int | [Match](../../match/) 起始位置。 |
 
@@ -54,7 +54,7 @@ static bool System::Text::RegularExpressions::Regex::IsMatch(const String &input
 
 如果找到匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [RegexOptions](../../regexoptions/)

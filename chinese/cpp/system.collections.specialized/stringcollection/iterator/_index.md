@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::iterator typedef"
 linktitle: "迭代器"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::iterator typedef. C++ 中的迭代器类型。"
+description: "System::Collections::Specialized::StringCollection::iterator typedef。C++ 中的迭代器类型。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.collections.specialized/stringcollection/iterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/iterator/
 typedef std::vector<System::String>::iterator System::Collections::Specialized::StringCollection::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo 类"
 linktitle: "NumberFormatInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo 类。保存有关如何格式化数字的信息。仅在非只读对象上启用设置操作。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Globalization::NumberFormatInfo 类。保存有关如何格式化数字的信息。仅在非只读对象上启用设置操作。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.globalization/numberformatinfo/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/numberformatinfo/
 ## NumberFormatInfo class
 
 
-保存有关如何格式化数字的信息。仅在非只读对象上启用设置操作。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+保存有关如何格式化数字的信息。仅在非只读对象上启用设置操作。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class NumberFormatInfo : public virtual System::Object,
@@ -34,7 +34,7 @@ class NumberFormatInfo : public virtual System::Object,
 | [get_DigitSubstitution](./get_digitsubstitution/)() const | 获取指定数字形状显示方式的值。 |
 | static [get_InvariantInfo](./get_invariantinfo/)() | 获取不变文化定义的数字格式信息。 |
 | [get_IsReadOnly](./get_isreadonly/)() const | 检查格式是否为只读。 |
-| [get_NaNSymbol](./get_nansymbol/)() const | 获取非数字符号。 |
+| [get_NaNSymbol](./get_nansymbol/)() const | 获取非数字（NaN）符号。 |
 | [get_NativeDigits](./get_nativedigits/)() const | 获取数字符号（0 到 9）。 |
 | [get_NegativeInfinitySymbol](./get_negativeinfinitysymbol/)() const | 获取负无穷符号。 |
 | [get_NegativeSign](./get_negativesign/)() const | 获取负号。 |
@@ -50,7 +50,7 @@ class NumberFormatInfo : public virtual System::Object,
 | [get_PercentNegativePattern](./get_percentnegativepattern/)() const | 获取百分比负数模式。 |
 | [get_PercentPositivePattern](./get_percentpositivepattern/)() const | 获取百分比正数模式。 |
 | [get_PercentSymbol](./get_percentsymbol/)() const | 获取百分比符号。 |
-| [get_PerMilleSymbol](./get_permillesymbol/)() const | 获取千分号。 |
+| [get_PerMilleSymbol](./get_permillesymbol/)() const | 获取千分号符号。 |
 | [get_PositiveInfinitySymbol](./get_positiveinfinitysymbol/)() const | 获取正无穷符号。 |
 | [get_PositiveSign](./get_positivesign/)() const | 获取正号。 |
 | [GetFormat](./getformat/)(const TypeInfo\&) override | 获取特定类型的格式化程序。 |
@@ -80,12 +80,12 @@ class NumberFormatInfo : public virtual System::Object,
 | [set_PercentGroupSeparator](./set_percentgroupseparator/)(const String\&) | 设置百分比值的分组分隔符。 |
 | [set_PercentGroupSizes](./set_percentgroupsizes/)(const ArrayPtr\<int\>\&) | 设置每个百分比值组的数字位数。 |
 | [set_PercentNegativePattern](./set_percentnegativepattern/)(int) | 设置百分比负数模式。 |
-| [set_PercentPositivePattern](./set_percentpositivepattern/)(int) | 设置百分比正数模式。 |
-| [set_PercentSymbol](./set_percentsymbol/)(const String\&) | 设置百分比符号。 |
-| [set_PerMilleSymbol](./set_permillesymbol/)(const String\&) | 设置千分号符号。 |
+| [set_PercentPositivePattern](./set_percentpositivepattern/)(int) | 设置百分比正向模式。 |
+| [set_PercentSymbol](./set_percentsymbol/)(const String\&) | 设置百分号。 |
+| [set_PerMilleSymbol](./set_permillesymbol/)(const String\&) | 设置千分号。 |
 | [set_PositiveInfinitySymbol](./set_positiveinfinitysymbol/)(const String\&) | 设置正无穷符号。 |
 | [set_PositiveSign](./set_positivesign/)(const String\&) | 设置正号。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [IFormatProvider](../../system/iformatprovider/)

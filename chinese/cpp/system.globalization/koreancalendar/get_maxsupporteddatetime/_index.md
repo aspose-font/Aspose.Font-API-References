@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/koreancalendar/get_maxsupporteddatetime/
 DateTime System::Globalization::KoreanCalendar::get_MaxSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [KoreanCalendar](../)

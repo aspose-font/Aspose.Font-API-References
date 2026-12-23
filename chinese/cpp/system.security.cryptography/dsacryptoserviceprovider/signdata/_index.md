@@ -25,7 +25,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 [DSA](../../dsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -51,7 +51,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 [DSA](../../dsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -66,7 +66,7 @@ RTTI 信息。
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -81,7 +81,7 @@ RTTI 信息。
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -105,7 +105,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 [DSA](../../dsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -122,7 +122,7 @@ RTTI 信息。
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)

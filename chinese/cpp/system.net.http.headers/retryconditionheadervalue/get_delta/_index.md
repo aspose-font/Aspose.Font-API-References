@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta method"
+title: "System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta 方法"
 linktitle: "get_Delta"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta 方法。在 C++ 中返回增量值。"
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta 方法。 在 C++ 中返回增量值。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/retryconditionheadervalue/get_delta/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/retryconditionheadervalue/get_delta/
 ## RetryConditionHeaderValue::get_Delta method
 
 
-返回增量值。
+返回 delta 值。
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::RetryConditionHeaderValue::get_Delta()
@@ -19,9 +19,9 @@ Nullable<TimeSpan> System::Net::Http::Headers::RetryConditionHeaderValue::get_De
 
 ### ReturnValue
 
-增量值。
+该增量值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [TimeSpan](../../../system/timespan/)

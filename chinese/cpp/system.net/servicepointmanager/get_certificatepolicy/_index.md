@@ -19,9 +19,9 @@ static System::SharedPtr<ICertificatePolicy> System::Net::ServicePointManager::g
 
 ### ReturnValue
 
-证书策略。
+一个证书策略。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ServicePointManager](../)

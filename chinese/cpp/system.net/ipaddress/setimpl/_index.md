@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::SetImpl 方法"
 linktitle: "SetImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPAddress::SetImpl 方法。设置 C++ 中的实现指针。"
+description: "System::Net::IPAddress::SetImpl 方法。在 C++ 中设置指向实现的指针。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net/ipaddress/setimpl/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/ipaddress/setimpl/
 ## IPAddress::SetImpl method
 
 
-设置指向实现的指针。
+设置实现指针。
 
 ```cpp
 void System::Net::IPAddress::SetImpl(ImplPtr impl)
@@ -21,7 +21,7 @@ void System::Net::IPAddress::SetImpl(ImplPtr impl)
 | --- | --- | --- |
 | impl | ImplPtr | 必须设置的指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ImplPtr](../implptr/)
 * Class [IPAddress](../)

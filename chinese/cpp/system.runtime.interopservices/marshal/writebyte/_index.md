@@ -4,7 +4,7 @@ linktitle: "WriteByte"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Runtime::InteropServices::Marshal::WriteByte 方法。将字节写入 C++ 中的内存。"
 type: docs
-weight: 1700
+weight: 1900
 url: /zh/cpp/system.runtime.interopservices/marshal/writebyte/
 ---
 ## Marshal::WriteByte(IntPtr, int, uint8_t) method
@@ -19,11 +19,11 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, int
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | IntPtr | 内存缓冲区。 |
-| offset | int | 内存缓冲区的偏移。 |
-| 值 | uint8_t | 写入。 |
+| ptr | IntPtr | [Memory](../../../system/memory/) 缓冲区。 |
+| offset | int | 内存缓冲区的偏移量。 |
+| value | uint8_t | 用于写入。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)
@@ -40,10 +40,10 @@ static void System::Runtime::InteropServices::Marshal::WriteByte(IntPtr ptr, uin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | IntPtr | 内存缓冲区。 |
-| 值 | uint8_t | 写入。 |
+| ptr | IntPtr | [Memory](../../../system/memory/) 缓冲区。 |
+| value | uint8_t | 用于写入。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

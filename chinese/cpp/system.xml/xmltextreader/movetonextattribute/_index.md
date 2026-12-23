@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::MoveToNextAttribute() override
 
 **true** if there is a next attribute; **false** if there are no more attributes.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

@@ -17,7 +17,7 @@ SharedPtr<PrinterSettings> System::Drawing::Printing::PrintDocument::get_Printer
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PrinterSettings](../../printersettings/)

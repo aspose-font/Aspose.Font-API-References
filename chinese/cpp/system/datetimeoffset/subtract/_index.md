@@ -1,8 +1,8 @@
 ---
 title: "System::DateTimeOffset::Subtract 方法"
-linktitle: "减去"
+linktitle: "减法"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::Subtract 方法。在 C++ 中从当前对象减去指定的 DateTimeOffset 值。"
+description: "System::DateTimeOffset::Subtract 方法。将在 C++ 中的当前对象减去指定的 DateTimeOffset 值。"
 type: docs
 weight: 4100
 url: /zh/cpp/system/datetimeoffset/subtract/
@@ -19,16 +19,15 @@ TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const DateTimeOffset\& | 要减去的值。 |
+| value | const DateTimeOffset\\& | 要减去的值。 |
 
 ### ReturnValue
 
 操作的结果。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,15 +43,14 @@ DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | TimeSpan | 要减去的值。 |
+| value | TimeSpan | 要减去的值。 |
 
 ### ReturnValue
 
 操作的结果。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

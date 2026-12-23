@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::Regex::Regex 构造函数"
-linktitle: "正则表达式"
+linktitle: "Regex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Regex::Regex 构造函数。构造空的正则表达式（在 C++ 中）。"
+description: "System::Text::RegularExpressions::Regex::Regex 构造函数。构造 C++ 中的空正则表达式。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/regex/regex/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/regex/regex/
 System::Text::RegularExpressions::Regex::Regex()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Regex](../)
 * Namespace [System::Text::RegularExpressions](../../)
@@ -35,7 +35,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 | --- | --- | --- |
 | 模式 | const String\& | C# 语法的模式。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Regex](../)
@@ -56,7 +56,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 | 模式 | const String\& | C# 语法的模式。 |
 | options | RegexOptions | [Regex](../) 匹配选项。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [RegexOptions](../../regexoptions/)
@@ -77,9 +77,9 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 | --- | --- | --- |
 | 模式 | const String\& | C# 语法的模式。 |
 | options | RegexOptions | [Regex](../) 匹配选项。 |
-| matchTimeout | TimeSpan | 用于中断匹配的超时。 |
+| matchTimeout | TimeSpan | 用于中断匹配的超时时间。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [RegexOptions](../../regexoptions/)

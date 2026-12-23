@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlvalidatingreader/close/
 void System::Xml::XmlValidatingReader::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1font/get_metrics/
 ## Type1Font::get_Metrics method
 
 
-获取 [Font](../../../aspose.font/font/) 指标。
+获取 [Font](../../../aspose.font/font/) 度量。
 
 ```cpp
 System::SharedPtr<IFontMetrics> Aspose::Font::Type1::Type1Font::get_Metrics() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontMetrics](../../../aspose.font/ifontmetrics/)

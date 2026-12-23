@@ -16,7 +16,7 @@ url: /zh/cpp/system/valuetuple/gethashcode/
 int32_t System::ValueTuple<Args>::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTuple](../)
 * Namespace [System](../../)

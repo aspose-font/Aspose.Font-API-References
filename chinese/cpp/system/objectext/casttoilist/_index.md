@@ -16,7 +16,7 @@ url: /zh/cpp/system/objectext/casttoilist/
 static SmartPtr<System::Collections::IList> System::ObjectExt::CastToIList(const SmartPtr<Object> &obj)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [IList](../../../system.collections/ilist/)

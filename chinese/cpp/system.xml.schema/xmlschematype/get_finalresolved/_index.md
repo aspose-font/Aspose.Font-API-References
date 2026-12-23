@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschematype/get_finalresolved/
 ## XmlSchemaType::get_FinalResolved method
 
 
-返回对 [XmlSchemaType::get_Final](../get_final/) 值的后编译解释。
+返回 [XmlSchemaType::get_Final](../get_final/) 值的后编译解释。
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved()
@@ -19,9 +19,9 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved(
 
 ### ReturnValue
 
-对 [XmlSchemaType::get_Final](../get_final/) 值的后编译解释。默认值是 **schema** 元素的 **finalDefault** 属性值。
+该 [XmlSchemaType::get_Final](../get_final/) 值的后编译解释。默认值是 **schema** 元素的 **finalDefault** 属性值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)

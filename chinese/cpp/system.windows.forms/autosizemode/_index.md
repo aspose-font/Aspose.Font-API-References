@@ -21,9 +21,9 @@ enum class AutoSizeMode
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | GrowAndShrink | 0 | [Control](../control/) 根据需要增长和收缩。它不能手动调整大小。 |
-| GrowOnly | 1 | [Control](../control/) 根据需要增长，但不能收缩到最小尺寸以下。它可以手动调整大小。 |
+| GrowOnly | 1 | [Control](../control/) 根据需要增长，但不能缩小到最小尺寸以下。它可以手动调整大小。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Windows::Forms](../)
 * Library [Aspose.Font for C++](../../)

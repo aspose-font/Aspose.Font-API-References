@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/rectanglef/gethashcode/
 int System::Drawing::RectangleF::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)

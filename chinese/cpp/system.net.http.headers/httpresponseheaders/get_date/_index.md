@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_date/
 ## HttpResponseHeaders::get_Date method
 
 
-获取 'Date' 标头的值。
+获取 'Date' 头部的值。
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpResponseHeaders::get_Date()
@@ -21,7 +21,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpResponseHeaders::get_Da
 
 'Date' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

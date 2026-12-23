@@ -24,9 +24,9 @@ RTaskPtr<T> System::Threading::Tasks::ResultValueTask<T>::AsTask() const
 
 
 
-如果 [ResultValueTask](../) 包含直接结果，则创建一个带有该结果的已完成任务。如果它包含一个任务，则返回指向该任务的共享指针。
+如果 [ResultValueTask](../) 包含直接结果，则创建一个带有该结果的已完成任务。如果它包含任务，则返回指向该任务的共享指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [ResultValueTask](../)

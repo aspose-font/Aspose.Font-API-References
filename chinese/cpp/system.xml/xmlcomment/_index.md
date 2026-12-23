@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlComment 类"
+title: "System::Xml::XmlComment class"
 linktitle: "XmlComment"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlComment 类。表示 C++ 中 XML 注释的内容。"
@@ -24,7 +24,7 @@ class XmlComment : public System::Xml::XmlCharacterData
 | [get_LocalName](./get_localname/)() override | 返回节点的本地名称。 |
 | [get_Name](./get_name/)() override | 返回节点的限定名称。 |
 | [get_NodeType](./get_nodetype/)() override | 返回当前节点的类型。 |
-| [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) override | 将节点的所有子节点保存到指定的 [XmlWriter](../xmlwriter/)。由于注释节点没有子节点，此方法不产生任何作用。 |
+| [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) override | 将节点的所有子节点保存到指定的 [XmlWriter](../xmlwriter/)。由于注释节点没有子节点，此方法无效。 |
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | 将节点保存到指定的 [XmlWriter](../xmlwriter/)。 |
 ## Typedefs
 
@@ -37,7 +37,7 @@ class XmlComment : public System::Xml::XmlCharacterData
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlCharacterData](../xmlcharacterdata/)
 * Namespace [System::Xml](../)

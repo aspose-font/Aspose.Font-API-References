@@ -21,7 +21,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString(
 
 XML 格式的参数字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)

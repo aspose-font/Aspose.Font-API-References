@@ -25,7 +25,7 @@ static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
 
 一个数组，包含由 **type** 指定的枚举类型的所有枚举常量的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [TypeInfo](../../typeinfo/)

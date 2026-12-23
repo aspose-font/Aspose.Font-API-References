@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetMonth 方法"
 linktitle: "GetMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetMonth 方法。获取指定时间点的月份（C++）。"
+description: "System::Globalization::ThaiBuddhistCalendar::GetMonth 方法。获取指定时间点的月份（在 C++ 中）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/getmonth/
@@ -25,7 +25,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetMonth(DateTime time) const o
 
 传入时间点中的月份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ThaiBuddhistCalendar](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Pointee_ typedef"
+title: "System::DynamicWeakPtr::Pointee_ 类型别名"
 linktitle: "Pointee_"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::Pointee_ typedef。C++ 中指向的类型。"
+description: "System::DynamicWeakPtr::Pointee_ 类型别名。Pointee 类型别名（C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system/dynamicweakptr/pointee_/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/dynamicweakptr/pointee_/
 ## Pointee_ typedef
 
 
-指向的类型。
+指向对象类型别名。
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)

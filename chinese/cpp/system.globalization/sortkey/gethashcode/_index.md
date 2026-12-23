@@ -2,7 +2,7 @@
 title: "System::Globalization::SortKey::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::SortKey::GetHashCode 方法。获取当前 SortKey 对象在 C++ 中的哈希码。"
+description: "System::Globalization::SortKey::GetHashCode 方法。获取当前 SortKey 对象的哈希码（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.globalization/sortkey/gethashcode/
@@ -21,7 +21,7 @@ int System::Globalization::SortKey::GetHashCode() const override
 
 一个 32 位有符号整数哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)

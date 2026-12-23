@@ -16,7 +16,7 @@ RTTI 信息。
 CalendarAlgorithmType System::Globalization::EastAsianLunisolarCalendar::get_AlgorithmType() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [CalendarAlgorithmType](../../calendaralgorithmtype/)
 * Class [EastAsianLunisolarCalendar](../)

@@ -17,7 +17,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::SetSigmaBellShape(float fo
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

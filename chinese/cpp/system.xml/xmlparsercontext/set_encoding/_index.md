@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_Encoding 方法"
+title: "System::Xml::XmlParserContext::set_Encoding method"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::set_Encoding 方法。设置 C++ 中的编码类型。"
+description: "System::Xml::XmlParserContext::set_Encoding 方法。 在 C++ 中设置编码类型。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.xml/xmlparsercontext/set_encoding/
@@ -19,9 +19,9 @@ void System::Xml::XmlParserContext::set_Encoding(const SharedPtr<System::Text::E
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Text::Encoding\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Text::Encoding\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

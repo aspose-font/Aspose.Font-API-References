@@ -2,9 +2,9 @@
 title: "System::Threading::Timer 类"
 linktitle: "Timer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Timer 类。计时器类，在延迟后于独立线程中执行作业项。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Threading::Timer 类。计时器类在延迟后于独立线程中执行作业项。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
-weight: 1500
+weight: 1800
 url: /zh/cpp/system.threading/timer/
 ---
 ## Timer class
@@ -22,7 +22,7 @@ class Timer : public System::Object
 | --- | --- |
 | [Change](./change/)(int64_t, int64_t) | 重新调度或取消计时器。 |
 | [Change](./change/)(System::TimeSpan, System::TimeSpan) | 重新调度或取消计时器。 |
-| [Dispose](./dispose/)() | 取消计时器。 |
+| [Dispose](./dispose/)() | 取消计时器的调度。 |
 | [Timer](./timer/)(TimerCallback) | 构造函数。 |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | 构造函数。 |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) | 构造函数。 |
@@ -61,7 +61,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Threading](../)

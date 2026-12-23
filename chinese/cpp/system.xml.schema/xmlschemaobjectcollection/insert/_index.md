@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert method"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Insert 方法"
 linktitle: "插入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert 方法。将 XmlSchemaObject 插入到 XmlSchemaObjectCollection 中（C++）。"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Insert 方法。将 XmlSchemaObject 插入到 XmlSchemaObjectCollection 中，使用 C++。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/insert/
@@ -22,7 +22,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::Insert(int32_t index, const
 | 索引 | int32_t | 应插入项目的零基索引。 |
 | item | const SharedPtr\<XmlSchemaObject\>\& | 要插入的 [XmlSchemaObject](../../xmlschemaobject/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObject](../../xmlschemaobject/)

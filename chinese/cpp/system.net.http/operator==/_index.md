@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/operator==/
 bool System::Net::Http::operator==(System::SharedPtr<HttpMethod> left, System::SharedPtr<HttpMethod> right)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [HttpMethod](../httpmethod/)

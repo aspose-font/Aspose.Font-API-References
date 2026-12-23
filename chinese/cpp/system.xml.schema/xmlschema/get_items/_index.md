@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Items()
 
 ### ReturnValue
 
-模式中元素的 [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)。
+模式中模式元素的 [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

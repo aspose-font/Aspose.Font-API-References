@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmltextwriter/close/
 void System::Xml::XmlTextWriter::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

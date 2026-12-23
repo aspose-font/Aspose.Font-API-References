@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment 类"
 linktitle: "XmlDocumentFragment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentFragment 类。表示一个轻量级对象，可用于 C++ 中的树插入操作。"
+description: "System::Xml::XmlDocumentFragment 类。表示一种轻量级对象，可用于 C++ 中的树插入操作。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.xml/xmldocumentfragment/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocumentfragment/
 ## XmlDocumentFragment class
 
 
-表示一种轻量级对象，可用于树的插入操作。
+表示一个轻量级对象，可用于树的插入操作。
 
 ```cpp
 class XmlDocumentFragment : public System::Xml::XmlNode
@@ -40,7 +40,7 @@ class XmlDocumentFragment : public System::Xml::XmlNode
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlNode](../xmlnode/)
 * Namespace [System::Xml](../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint 方法"
 linktitle: "get_CenterPoint"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint 方法。获取渐变的中心点（C++）。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint 方法。获取渐变的中心点（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/get_centerpoint/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/get_centerpoint/
 PointF System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [PathGradientBrush](../)

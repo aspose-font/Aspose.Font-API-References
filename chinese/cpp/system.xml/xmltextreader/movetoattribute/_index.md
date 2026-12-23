@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::MoveToAttribute 方法"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::MoveToAttribute 方法。在 C++ 中移动到具有指定索引的属性。"
+description: "System::Xml::XmlTextReader::MoveToAttribute 方法。将在 C++ 中移动到具有指定索引的属性。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.xml/xmltextreader/movetoattribute/
@@ -21,7 +21,7 @@ void System::Xml::XmlTextReader::MoveToAttribute(int32_t i) override
 | --- | --- | --- |
 | i | int32_t | 属性的索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)
@@ -38,14 +38,14 @@ bool System::Xml::XmlTextReader::MoveToAttribute(String localName, String namesp
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the reader's position does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)
@@ -63,13 +63,13 @@ bool System::Xml::XmlTextReader::MoveToAttribute(String name) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的限定名称。 |
+| name | 字符串 | 属性的限定名称。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the reader's position does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

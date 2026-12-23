@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters 方法"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters 方法。返回 C++ 中 ''Content-Disposition'' 头的参数集合。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters 方法。 返回 C++ 中 ''Content-Disposition'' 头的参数集合。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_parameters/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_parameter
 ## ContentDispositionHeaderValue::get_Parameters method
 
 
-返回 'Content-Disposition' 头的参数集合。
+返回 'Content-Disposition' 头部的参数集合。
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueHeaderValue>>> System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters()
@@ -19,9 +19,9 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 ### ReturnValue
 
-一个 'Content-Disposition' 头的参数集合。
+'Content-Disposition' 头的参数集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

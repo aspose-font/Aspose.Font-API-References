@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Subtract 方法"
-linktitle: "减去"
+linktitle: "减法"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Subtract 方法。 在 C++ 中从另一个指定的 Decimal 值中减去一个指定的 Decimal 值。"
+description: "System::Decimal::Subtract 方法。在 C++ 中，将一个指定的 Decimal 值从另一个 Decimal 值中减去。"
 type: docs
 weight: 4500
 url: /zh/cpp/system/decimal/subtract/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/subtract/
 ## Decimal::Subtract method
 
 
-从另一个指定的 [Decimal](../) 值中减去一个指定的 [Decimal](../) 值。
+从另一个指定的 [Decimal](../) 值中减去一个值。
 
 ```cpp
 static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
@@ -24,11 +24,10 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 ### ReturnValue
 
-从 **d1** 中减去 **d2** 的结果。
+从 **d1** 减去 **d2** 的结果。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

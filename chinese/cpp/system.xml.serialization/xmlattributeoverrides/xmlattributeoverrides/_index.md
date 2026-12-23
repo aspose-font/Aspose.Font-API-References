@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlattributeoverrides/xmlattributeoverride
 System::Xml::Serialization::XmlAttributeOverrides::XmlAttributeOverrides()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlAttributeOverrides](../)
 * Namespace [System::Xml::Serialization](../../)

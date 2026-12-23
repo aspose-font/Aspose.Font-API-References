@@ -2,18 +2,18 @@
 title: "System::Predicate typedef"
 linktitle: "Predicate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Predicate typedef。表示指向谓词的指针——一种可调用实体，接受单个参数并在 C++ 中返回布尔值。"
+description: "System::Predicate typedef. 表示指向谓词的指针——一种可调用实体，接受单个参数并在 C++ 中返回 bool 值。"
 type: docs
-weight: 12600
+weight: 13900
 url: /zh/cpp/system/predicate/
 ---
 ## Predicate typedef
 
 
-表示指向谓词的指针——接受单个参数并返回布尔值的可调用实体。
+表示指向谓词的指针——一个可调用实体，接受单个参数并返回布尔值。
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## 备注
@@ -48,7 +48,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

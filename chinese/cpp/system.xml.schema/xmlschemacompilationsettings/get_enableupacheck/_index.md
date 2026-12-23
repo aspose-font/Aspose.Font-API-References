@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck 方法"
 linktitle: "get_EnableUpaCheck"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck 方法。返回一个值，指示 XmlSchemaSet 是否应在 C++ 中检查唯一粒子归属 (UPA) 违规情况。"
+description: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck 方法。返回一个值，指示 XmlSchemaSet 是否应在 C++ 中检查唯一粒子归属 (UPA) 违规。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemacompilationsettings/get_enableupacheck/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacompilationsettings/get_enableupacheck/
 ## XmlSchemaCompilationSettings::get_EnableUpaCheck method
 
 
-返回一个值，指示 [XmlSchemaSet](../../xmlschemaset/) 是否应检查唯一粒子归属 (UPA) 违规情况。
+返回一个值，指示 [XmlSchemaSet](../../xmlschemaset/) 是否应检查唯一粒子归属 (UPA) 违规。
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck()
@@ -21,7 +21,7 @@ bool System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck()
 
 **true** if the [XmlSchemaSet](../../xmlschemaset/) should check for Unique Particle Attribution (UPA) violations; otherwise, **false**. The default is **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaCompilationSettings](../)
 * Namespace [System::Xml::Schema](../../)

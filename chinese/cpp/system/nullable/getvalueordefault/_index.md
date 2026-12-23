@@ -16,7 +16,7 @@ url: /zh/cpp/system/nullable/getvalueordefault/
 T System::Nullable<T>::GetValueOrDefault()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -33,13 +33,13 @@ T System::Nullable<T>::GetValueOrDefault(T default_value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| default_value | T | 如果当前对象表示的值为 null 时，方法返回的值 |
+| default_value | T | 如果当前对象表示的值为 null 时，该方法返回的值 |
 
 ### ReturnValue
 
-如果当前对象表示的值不为 null，则返回该值的副本；否则返回指定的值
+如果当前对象表示的值不是 null，则返回该值的副本；否则返回指定的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

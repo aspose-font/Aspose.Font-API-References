@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_SchemaInfo 方法"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::get_SchemaInfo 方法。返回因模式验证而分配给此节点的后模式验证信息集（post-schema-validation-infoset），在 C++ 中。"
+description: "System::Xml::XmlAttribute::get_SchemaInfo 方法。 返回因在 C++ 中进行模式验证而分配给此节点的后模式验证信息集。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml/xmlattribute/get_schemainfo/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlattribute/get_schemainfo/
 ## XmlAttribute::get_SchemaInfo method
 
 
-返回因模式验证而分配给此节点的后模式验证信息集 (post-schema-validation-infoset)。
+返回因模式验证而分配给此节点的后模式验证信息集。
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlAttribute::get_SchemaInfo() override
@@ -21,7 +21,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlAttribute::get_SchemaInfo() ov
 
 一个包含此节点后模式验证信息集的 IXmlSchemaInfo。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlSchemaInfo](../../../system.xml.schema/ixmlschemainfo/)

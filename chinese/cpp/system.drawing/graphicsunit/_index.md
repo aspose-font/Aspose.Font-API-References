@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphicsunit/
 ## GraphicsUnit enum
 
 
-表示一种计量单位。
+表示计量单位。
 
 ```cpp
 enum class GraphicsUnit
@@ -20,15 +20,15 @@ enum class GraphicsUnit
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| World | 0 | 世界坐标（非物理单位）。 |
+| World | 0 | World 坐标（非物理单位）。 |
 | Display | 1 | 显示设备的度量单位。 |
 | Pixel | 2 | 设备像素。 |
 | Point | 3 | 打印机点（1/72 英寸）。 |
 | Inch | 4 | 一英寸。 |
-| Document | 5 | 1/300 英寸。 |
+| 文档 | 5 | 1/300 英寸。 |
 | Millimeter | 6 | 一毫米。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing](../)
 * Library [Aspose.Font for C++](../../)

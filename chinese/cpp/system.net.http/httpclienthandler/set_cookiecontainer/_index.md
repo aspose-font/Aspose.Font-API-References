@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http/httpclienthandler/set_cookiecontainer/
 ## HttpClientHandler::set_CookieContainer method
 
 
-设置用于存储服务器 Cookie 的 Cookie 容器。
+设置用于存储服务器 cookie 的 cookie 容器。
 
 ```cpp
 void System::Net::Http::HttpClientHandler::set_CookieContainer(System::SharedPtr<System::Net::CookieContainer> value)
@@ -19,9 +19,9 @@ void System::Net::Http::HttpClientHandler::set_CookieContainer(System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<System::Net::CookieContainer\> | 将要设置的值。 |
+| value | System::SharedPtr\<System::Net::CookieContainer\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieContainer](../../../system.net/cookiecontainer/)

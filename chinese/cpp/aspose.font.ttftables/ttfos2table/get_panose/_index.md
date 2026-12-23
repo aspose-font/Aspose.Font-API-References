@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_panose/
 ## TtfOs2Table::get_Panose method
 
 
-这串 10 字节的数字用于描述给定字体的视觉特征。这些特征随后用于将该字体与外观相似但名称不同的其他字体关联。
+这串 10 字节的数字用于描述特定字体的视觉特征。这些特征随后用于将该字体与外观相似但名称不同的其他字体关联。
 
 ```cpp
 System::ArrayPtr<uint8_t> Aspose::Font::TtfTables::TtfOs2Table::get_Panose() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfOs2Table](../)

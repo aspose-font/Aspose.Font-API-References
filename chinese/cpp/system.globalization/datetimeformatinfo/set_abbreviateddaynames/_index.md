@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames(const Ar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 的缩写星期名称数组，起始于星期日。 |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 的缩写星期名称数组，以星期日开始。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

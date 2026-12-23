@@ -4,7 +4,7 @@ linktitle: "RotateFlip"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Image::RotateFlip 方法。将图像旋转为 90 度的倍数并在 C++ 中翻转。"
 type: docs
-weight: 2100
+weight: 2200
 url: /zh/cpp/system.drawing/image/rotateflip/
 ---
 ## Image::RotateFlip method
@@ -21,7 +21,7 @@ virtual void System::Drawing::Image::RotateFlip(RotateFlipType rotate_flip_type)
 | --- | --- | --- |
 | rotate_flip_type | RotateFlipType | 旋转和翻转的类型。 |
 
-## 另见
+## 另请参阅
 
 * Enum [RotateFlipType](../../rotatefliptype/)
 * Class [Image](../)

@@ -19,9 +19,9 @@ virtual int System::Globalization::TextInfo::get_MacCodePage() const
 
 ### ReturnValue
 
-代码页 ID。
+代码页标识符。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)

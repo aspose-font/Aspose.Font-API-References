@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfo/addclause/
 void System::Security::Cryptography::Xml::KeyInfo::AddClause(SharedPtr<KeyInfoClause> clause)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [KeyInfoClause](../../keyinfoclause/)

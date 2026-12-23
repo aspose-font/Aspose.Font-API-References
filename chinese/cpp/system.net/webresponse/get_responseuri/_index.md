@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::get_ResponseUri 方法"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebResponse::get_ResponseUri 方法。返回 C++ 中资源的 URI。"
+description: "System::Net::WebResponse::get_ResponseUri 方法。返回资源的 URI（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/webresponse/get_responseuri/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<Uri> System::Net::WebResponse::get_ResponseUri()=0
 
 资源的 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

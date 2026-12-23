@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NegativeSign 方法"
 linktitle: "set_NegativeSign"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_NegativeSign 方法。设置 C++ 中的负号。"
+description: "System::Globalization::NumberFormatInfo::set_NegativeSign 方法。在 C++ 中设置负号。"
 type: docs
 weight: 4400
 url: /zh/cpp/system.globalization/numberformatinfo/set_negativesign/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 负号。 |
+| value | const String\& | 负号。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

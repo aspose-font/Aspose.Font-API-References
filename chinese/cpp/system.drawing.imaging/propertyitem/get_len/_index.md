@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/get_len/
 ## PropertyItem::get_Len method
 
 
-返回当前对象所表示属性的字节长度。
+返回当前对象所表示属性的长度（字节）。
 
 ```cpp
 int32_t System::Drawing::Imaging::PropertyItem::get_Len() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PropertyItem](../)
 * Namespace [System::Drawing::Imaging](../../)

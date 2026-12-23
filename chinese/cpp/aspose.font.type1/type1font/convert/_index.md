@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Type1::Type1Font::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Type1::Type1Font::Convert 方法。将字体转换为 C++ 中的其他格式。"
 type: docs
@@ -27,12 +27,11 @@ System::SharedPtr<Font> Aspose::Font::Type1::Type1Font::Convert(Aspose::Font::Fo
 ## 备注
 
 
-注意：目前仅支持 TTF [Font](../../../aspose.font/font/) 类型。
+注意：TTF [Font](../../../aspose.font/font/) 类型目前仅受支持。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)

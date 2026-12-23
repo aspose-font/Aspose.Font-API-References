@@ -21,7 +21,7 @@ System::String System::Net::HttpWebRequest::get_ConnectionGroupName() override
 
 连接组的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

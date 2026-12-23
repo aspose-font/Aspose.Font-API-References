@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm class"
+title: "System::Security::Cryptography::AsymmetricAlgorithm 类"
 linktitle: "AsymmetricAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Security::Cryptography::AsymmetricAlgorithm 类。非对称加密算法的抽象基类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
@@ -32,7 +32,7 @@ class AsymmetricAlgorithm : public virtual System::Object,
 | virtual [get_SignatureAlgorithm](./get_signaturealgorithm/)() | 获取要使用的签名算法。 |
 | virtual [set_KeySize](./set_keysize/)(int32_t) | 设置密钥大小。 |
 | virtual [ToXmlString](./toxmlstring/)(bool) | 将算法参数写入 XML 字符串。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [IDisposable](../../system/idisposable/)

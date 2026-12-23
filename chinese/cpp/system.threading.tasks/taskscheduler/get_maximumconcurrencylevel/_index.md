@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel 方法"
 linktitle: "get_MaximumConcurrencyLevel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel 方法。指示此 TaskScheduler 在 C++ 中能够支持的最大并发级别。"
+description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel 方法。 指示此 TaskScheduler 在 C++ 中能够支持的最大并发级别。"
 type: docs
 weight: 500
 url: /zh/cpp/system.threading.tasks/taskscheduler/get_maximumconcurrencylevel/
@@ -21,7 +21,7 @@ virtual int32_t System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyL
 
 表示最大并发级别的整数。
 
-## 另见
+## 另请参阅
 
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)

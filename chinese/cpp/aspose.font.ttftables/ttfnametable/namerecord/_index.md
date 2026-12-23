@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord class"
+title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord 类"
 linktitle: "NameRecord"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord class. 表示 C++ 中 ''name'' 表的 NameRecord 结构。"
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord 类。表示 C++ 中 ''name'' 表的 NameRecord 结构。"
 type: docs
 weight: 1900
 url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/
@@ -26,7 +26,7 @@ class NameRecord : public System::Object
 | [get_PlatformSpecificId](./get_platformspecificid/)() const | 平台特定编码标识符。 |
 | [get_String](./get_string/)() const | 与此名称记录相关的字符串存储中的字符串。 |
 | [NameRecord](./namerecord/)() |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [TtfNameTable](../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::FlushIntention enum"
 linktitle: "FlushIntention"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::FlushIntention enum. 指定图形堆栈中的命令是立即终止还是尽快执行（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::FlushIntention 枚举。指定图形堆栈中的命令是立即终止还是尽快执行（在 C++ 中）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing.drawing2d/flushintention/
@@ -21,9 +21,9 @@ enum class FlushIntention
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Flush | 0 | 立即终止。 |
-| 同步 | 1 | 尽快执行。 |
+| Sync | 1 | 尽快执行。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

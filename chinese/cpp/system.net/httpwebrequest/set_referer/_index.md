@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/set_referer/
 ## HttpWebRequest::set_Referer method
 
 
-设置 'Referer' 头部的值。
+设置 'Referer' 头的值。
 
 ```cpp
 virtual void System::Net::HttpWebRequest::set_Referer(System::String value)
@@ -19,9 +19,9 @@ virtual void System::Net::HttpWebRequest::set_Referer(System::String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::String | 必须设置的值。 |
+| value | System::String | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

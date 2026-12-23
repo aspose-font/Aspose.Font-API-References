@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::get_Encoding 方法"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Ttf::TtfFont::get_Encoding 方法。获取 C++ 中的字体编码。"
+description: "Aspose::Font::Ttf::TtfFont::get_Encoding 方法。获取 C++ 中的 Font 编码。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttf/ttffont/get_encoding/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_encoding/
 System::SharedPtr<IFontEncoding> Aspose::Font::Ttf::TtfFont::get_Encoding() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontEncoding](../../../aspose.font/ifontencoding/)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading/mutex/reset/
 ## Mutex::Reset method
 
 
-重置互斥体状态。未实现。
+重置互斥锁状态。未实现。
 
 ```cpp
 virtual bool System::Threading::Mutex::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Mutex](../)
 * Namespace [System::Threading](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::Read 方法"
-linktitle: "Read"
+title: "System::Net::Sockets::NetworkStream::Read method"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::Read 方法。读取流中指定数量的字节，并将它们写入 C++ 中指定的字节数组。"
+description: "System::Net::Sockets::NetworkStream::Read 方法。读取流中指定数量的字节并将它们写入 C++ 中指定的字节数组。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.net.sockets/networkstream/read/
@@ -27,7 +27,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffe
 
 读取的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [NetworkStream](../)
@@ -53,7 +53,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayVi
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

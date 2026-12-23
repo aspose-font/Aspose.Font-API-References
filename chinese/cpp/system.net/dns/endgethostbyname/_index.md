@@ -2,7 +2,7 @@
 title: "System::Net::Dns::EndGetHostByName 方法"
 linktitle: "EndGetHostByName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Dns::EndGetHostByName 方法。等待在 C++ 中指定的创建新 IPHostEntry 类实例的异步操作完成。"
+description: "System::Net::Dns::EndGetHostByName 方法。等待指定的异步操作完成，以创建新的 IPHostEntry 类实例（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/dns/endgethostbyname/
@@ -23,9 +23,9 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::EndGetHostByName(System:
 
 ### ReturnValue
 
-一个新创建的 IPHostEntry-class 实例。
+新创建的 IPHostEntry 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPHostEntry](../../iphostentry/)

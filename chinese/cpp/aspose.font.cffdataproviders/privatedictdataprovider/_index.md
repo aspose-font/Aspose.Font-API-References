@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider 类"
 linktitle: "PrivateDictDataProvider"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider 类。声明在 C++ 中读取/更新 CFF Private DICT 结构的功能。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider 类。声明用于在 C++ 中读取/更新 CFF Private DICT 结构的功能。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/
@@ -40,21 +40,21 @@ class PrivateDictDataProvider : public System::Object
 | [set_BlueFuzz](./set_bluefuzz/)(int32_t) | 获取/设置 BlueFuzz。 |
 | [set_BlueScale](./set_bluescale/)(double) | 获取/设置 BlueScale。 |
 | [set_BlueShift](./set_blueshift/)(int32_t) | 获取/设置 BlueShift。 |
-| [set_BlueValues](./set_bluevalues/)(System::ArrayPtr\<int32_t\>) | 获取/设置 BlueValues。 |
+| [set_BlueValues](./set_bluevalues/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 BlueValues。 |
 | [set_DefaultWidthX](./set_defaultwidthx/)(int32_t) | 获取/设置 defaultWidthX。 |
 | [set_ExpansionFactor](./set_expansionfactor/)(double) | 获取/设置 ExpansionFactor。 |
-| [set_FamilyBlues](./set_familyblues/)(System::ArrayPtr\<int32_t\>) | 获取/设置 FamilyBlues。 |
-| [set_FamilyOtherBlues](./set_familyotherblues/)(System::ArrayPtr\<int32_t\>) | 获取/设置 FamilyOtherBlues。 |
+| [set_FamilyBlues](./set_familyblues/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 FamilyBlues。 |
+| [set_FamilyOtherBlues](./set_familyotherblues/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 FamilyOtherBlues。 |
 | [set_ForceBold](./set_forcebold/)(bool) | 获取/设置 ForceBold。 |
 | [set_InitialRandomSeed](./set_initialrandomseed/)(int32_t) | 获取/设置 initialRandomSeed。 |
 | [set_LanguageGroup](./set_languagegroup/)(int32_t) | 获取/设置 LanguageGroup。 |
 | [set_NominalWidthX](./set_nominalwidthx/)(int32_t) | 获取/设置 nominalWidthX。 |
-| [set_OtherBlues](./set_otherblues/)(System::ArrayPtr\<int32_t\>) | 获取/设置 OtherBlues。 |
+| [set_OtherBlues](./set_otherblues/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 OtherBlues。 |
 | [set_StdHW](./set_stdhw/)(int32_t) | 获取/设置 StdHW。 |
 | [set_StdVW](./set_stdvw/)(int32_t) | 获取/设置 StdVW。 |
-| [set_StemSnapH](./set_stemsnaph/)(System::ArrayPtr\<int32_t\>) | 获取/设置 StemSnapH。 |
-| [set_StemSnapV](./set_stemsnapv/)(System::ArrayPtr\<int32_t\>) | 获取/设置 StemSnapV。 |
-## 另见
+| [set_StemSnapH](./set_stemsnaph/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 StemSnapH。 |
+| [set_StemSnapV](./set_stemsnapv/)(const System::ArrayPtr\<int32_t\>\&) | 获取/设置 StemSnapV。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::CffDataProviders](../)

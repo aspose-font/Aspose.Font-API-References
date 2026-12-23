@@ -19,12 +19,12 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ### ReturnValue
 
-'Accept-Ranges' 标头的值。
+'Accept-Ranges' 头的值。
 ## 备注
 
 
-返回 'Accept-Ranges' 标头的值。
-## 另见
+返回 'Accept-Ranges' 头的值。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

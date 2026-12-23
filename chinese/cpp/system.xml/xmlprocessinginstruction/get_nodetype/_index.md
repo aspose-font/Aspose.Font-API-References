@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_NodeType 方法"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlProcessingInstruction::get_NodeType 方法。在 C++ 中返回当前节点的类型。"
+description: "System::Xml::XmlProcessingInstruction::get_NodeType 方法。返回当前节点的类型（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlprocessinginstruction/get_nodetype/
@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlProcessingInstruction::get_NodeType() override
 
 对于 [XmlProcessingInstruction](../) 节点，此值为 [XmlNodeType::ProcessingInstruction](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlProcessingInstruction](../)

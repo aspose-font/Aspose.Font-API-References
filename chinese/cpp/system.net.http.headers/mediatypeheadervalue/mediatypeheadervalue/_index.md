@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue 构造函数"
 linktitle: "MediaTypeHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue 构造函数。构造一个新的 C++ 实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/mediatypeheadervalue/mediatypeheadervalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/mediatypeheadervalue/mediatypeheadervalue/
 System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,9 +33,9 @@ System::Net::Http::Headers::MediaTypeHeaderValue::MediaTypeHeaderValue(String me
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mediaType | String | 媒体类型标头值的字符串表示形式。 |
+| mediaType | 字符串 | 媒体类型标头值的字符串表示。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [MediaTypeHeaderValue](../)

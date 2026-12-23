@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::idx_get 方法。若在派生类中被重写，则获取具有指定索引的属性值（C++）。"
+description: "System::Xml::XmlReader::idx_get 方法。当在派生类中重写时，获取指定索引的属性值（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.xml/xmlreader/idx_get/
@@ -25,7 +25,7 @@ virtual String System::Xml::XmlReader::idx_get(int32_t i)
 
 指定属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
@@ -34,7 +34,7 @@ virtual String System::Xml::XmlReader::idx_get(int32_t i)
 ## XmlReader::idx_get(String) method
 
 
-当在派生类中被重写时，获取具有指定 [XmlReader::get_Name](../get_name/) 值的属性值。
+当在派生类中重写时，获取具有指定 [XmlReader::get_Name](../get_name/) 值的属性值。
 
 ```cpp
 virtual String System::Xml::XmlReader::idx_get(String name)
@@ -43,13 +43,13 @@ virtual String System::Xml::XmlReader::idx_get(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的限定名称。 |
+| name | 字符串 | 属性的限定名称。 |
 
 ### ReturnValue
 
 指定属性的值。如果未找到属性，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
@@ -58,7 +58,7 @@ virtual String System::Xml::XmlReader::idx_get(String name)
 ## XmlReader::idx_get(String, String) method
 
 
-当在派生类中被重写时，获取具有指定 [XmlReader::get_LocalName](../get_localname/) 和 [XmlReader::get_NamespaceURI](../get_namespaceuri/) 值的属性值。
+当在派生类中重写时，获取具有指定 [XmlReader::get_LocalName](../get_localname/) 和 [XmlReader::get_NamespaceURI](../get_namespaceuri/) 值的属性值。
 
 ```cpp
 virtual String System::Xml::XmlReader::idx_get(String name, String namespaceURI)
@@ -67,14 +67,14 @@ virtual String System::Xml::XmlReader::idx_get(String name, String namespaceURI)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| name | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 指定属性的值。如果未找到属性，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

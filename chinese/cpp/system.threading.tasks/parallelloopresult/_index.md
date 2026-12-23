@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelLoopResult 类"
 linktitle: "ParallelLoopResult"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ParallelLoopResult 类。提供 C++ 中 Parallel 循环的完成状态。"
+description: "System::Threading::Tasks::ParallelLoopResult 类。提供在 C++ 中 Parallel 循环的完成状态。"
 type: docs
 weight: 200
 url: /zh/cpp/system.threading.tasks/parallelloopresult/
@@ -28,7 +28,7 @@ class ParallelLoopResult : public System::Object,
 
 
 表示并行循环操作的结果，包括是否完成以及 break 的信息。
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Threading::Tasks](../)

@@ -21,26 +21,24 @@ static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
 | --- | --- | --- |
 | obj | const SharedPtr\<Object\>\& | 要获取监视器锁的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Enter(const System::SharedPtr\<Object\>\&, bool\&) method
 
 
-获取对指定对象的独占锁，并原子性地设置一个指示锁是否已获取的值。
+获取对指定对象的独占锁，并原子地设置一个指示锁是否已被获取的值。
 
 ```cpp
 static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &obj, bool &lockTaken)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

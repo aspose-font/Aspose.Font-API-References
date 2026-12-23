@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::IO::Stream> System::Net::WebRequest::GetReques
 
 用于向资源写入数据的流。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

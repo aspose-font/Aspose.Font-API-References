@@ -2,7 +2,7 @@
 title: "System::Net::PathList::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::PathList::GetEnumerator 方法。返回当前集合的枚举器（C++）。"
+description: "System::Net::PathList::GetEnumerator 方法。返回当前集合的枚举器（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/pathlist/getenumerator/
@@ -21,7 +21,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyVal
 
 当前集合的枚举器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

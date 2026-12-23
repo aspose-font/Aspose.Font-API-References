@@ -21,7 +21,7 @@ SharedPtr<Oid> System::Security::Cryptography::X509Certificates::X509Certificate
 
 算法标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../../system.security.cryptography/oid/)

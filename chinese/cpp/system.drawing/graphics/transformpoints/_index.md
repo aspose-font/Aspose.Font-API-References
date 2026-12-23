@@ -17,7 +17,7 @@ void System::Drawing::Graphics::TransformPoints(Drawing2D::CoordinateSpace destS
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [CoordinateSpace](../../../system.drawing.drawing2d/coordinatespace/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::TransformPoints(Drawing2D::CoordinateSpace destS
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [CoordinateSpace](../../../system.drawing.drawing2d/coordinatespace/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::InternalSetName 方法"
 linktitle: "InternalSetName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::InternalSetName 方法。此方法被其他方法调用，以在 C++ 中设置方法名称。"
+description: "System::Net::Cookie::InternalSetName 方法。此方法由其他方法调用，以在 C++ 中设置方法名称。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.net/cookie/internalsetname/
@@ -19,13 +19,13 @@ bool System::Net::Cookie::InternalSetName(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
 ### ReturnValue
 
-当指定的值为空或特殊时返回 true，否则返回 false。
+当指定的值为空或特殊时为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

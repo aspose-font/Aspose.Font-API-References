@@ -2,7 +2,7 @@
 title: "System::Globalization::ChineseLunisolarCalendar::ChineseEra 字段"
 linktitle: "ChineseEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ChineseLunisolarCalendar::ChineseEra 字段。当前的中文纪元（在 C++ 中）。"
+description: "System::Globalization::ChineseLunisolarCalendar::ChineseEra 字段。当前的中国纪元（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/chineselunisolarcalendar/chineseera/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/chineselunisolarcalendar/chineseera/
 static int System::Globalization::ChineseLunisolarCalendar::ChineseEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ChineseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

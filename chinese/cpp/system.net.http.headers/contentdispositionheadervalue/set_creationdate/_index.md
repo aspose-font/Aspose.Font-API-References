@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate 方法"
 linktitle: "set_CreationDate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate 方法。设置文件的创建日期（在 C++ 中）。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate 方法。设置文件的创建日期，在 C++ 中。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/set_creationdate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/set_creationd
 ## ContentDispositionHeaderValue::set_CreationDate method
 
 
-设置文件的创建日期。
+设置文件创建日期。
 
 ```cpp
 void System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate(Nullable<DateTimeOffset> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_CreationDate
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<DateTimeOffset\> | 将要设置的值。 |
+| value | Nullable\<DateTimeOffset\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

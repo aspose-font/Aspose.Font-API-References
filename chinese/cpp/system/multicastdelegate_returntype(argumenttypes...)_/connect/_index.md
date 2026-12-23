@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect method"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect 方法"
 linktitle: "连接"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect 方法。在 C++ 中将指定的委托添加到集合中。"
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect 方法。将指定的委托添加到 C++ 中的集合。"
 type: docs
 weight: 400
 url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/connect/
@@ -19,13 +19,13 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | Callback | 要添加到集合的委托 |
+| callback | Callback | 要添加到集合的委托 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [Callback](../callback/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
@@ -55,7 +55,7 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -84,7 +84,7 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
@@ -102,13 +102,13 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 其他 | MulticastDelegate\\& | 要添加到委托集合的 MulticastDelegate 类实例 |
+| 其他 | MulticastDelegate\& | 一个要添加到委托集合的 MulticastDelegate 类实例 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -116,7 +116,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(std::function\<R(Args...)>) method
 
 
-将指定的函数对象添加到委托集合中。函数对象在添加到集合之前会被转换为 [Callback](../callback/) 委托类型。
+将指定的函数对象添加到委托集合。函数对象在添加到集合之前会被转换为 [Callback](../callback/) 委托类型。
 
 ```cpp
 template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(std::function<R(Args...)> f)
@@ -130,13 +130,40 @@ template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| f | std::function\<R(Args...)\> | 要添加到集合的函数对象 |
+| f | std::function\<R(Args...)> | 要添加到集合的函数对象 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(T\&&) method
+
+
+将指定的临时 MulticastDelegate 对象的委托添加到委托集合中。允许将强制转换的结果连接到事件的委托类型，例如 connect(static_cast<Handler>(lambda))，这相当于 C# 代码如 'event += ((a, b) => ...)' 的翻译。
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 必须恰好为 MulticastDelegate（仅限右值）；受限以便其他可调用对象仍能解析为 [connect(Callback)](./) |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| 其他 | T\\&& | 一个要添加到委托集合的 MulticastDelegate 类的临时实例 |
+
+### ReturnValue
+
+对自身的引用
+
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

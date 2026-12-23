@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xsl/xsltmessageencounteredeventargs/
 ## XsltMessageEncounteredEventArgs class
 
 
-为 **XsltArgumentList::XsltMessageEncountered** 事件提供数据。
+提供 [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/) 事件的数据。
 
 ```cpp
 class XsltMessageEncounteredEventArgs : public System::EventArgs
@@ -25,13 +25,13 @@ class XsltMessageEncounteredEventArgs : public System::EventArgs
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "empty" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
+| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "空" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 此类实例的共享指针别名。 |
-## 另见
+## 另请参阅
 
 * Class [EventArgs](../../system/eventargs/)
 * Namespace [System::Xml::Xsl](../)

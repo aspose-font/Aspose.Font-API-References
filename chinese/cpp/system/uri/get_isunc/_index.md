@@ -2,7 +2,7 @@
 title: "System::Uri::get_IsUnc 方法"
 linktitle: "get_IsUnc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_IsUnc 方法。确定当前对象表示的 URI 是否为 UNC 路径（C++）。"
+description: "System::Uri::get_IsUnc 方法。确定当前对象表示的 URI 在 C++ 中是否为 UNC 路径。"
 type: docs
 weight: 1500
 url: /zh/cpp/system/uri/get_isunc/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_isunc/
 bool System::Uri::get_IsUnc() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

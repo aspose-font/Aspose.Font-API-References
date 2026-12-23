@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/get_id/
 int32_t System::Drawing::Imaging::PropertyItem::get_Id() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PropertyItem](../)
 * Namespace [System::Drawing::Imaging](../../)

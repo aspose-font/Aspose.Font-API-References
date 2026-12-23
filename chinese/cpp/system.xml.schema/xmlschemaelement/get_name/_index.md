@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Name 方法"
+title: "System::Xml::Schema::XmlSchemaElement::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Name 方法。返回元素的名称（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaElement::get_Name 方法。返回元素的名称（C++）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.xml.schema/xmlschemaelement/get_name/
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaElement::get_Name()
 
 ### ReturnValue
 
-元素的名称。默认值是 [String::Empty](../../../system/string/empty/)。
+元素的名称。默认值为 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaElement](../)

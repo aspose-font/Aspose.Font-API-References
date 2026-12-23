@@ -2,7 +2,7 @@
 title: "System::DateTime::get_Day 方法"
 linktitle: "get_Day"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::get_Day 方法。返回当前对象在 C++ 中表示的月份中日期的序号。"
+description: "System::DateTime::get_Day 方法。返回当前对象在 C++ 中表示的月份中天的序号。"
 type: docs
 weight: 1400
 url: /zh/cpp/system/datetime/get_day/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/get_day/
 int System::DateTime::get_Day() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

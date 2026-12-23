@@ -19,10 +19,10 @@ void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const Ar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| first_tab_offset | float | 文本行起始位置与第一个制表位之间的空格数 |
+| first_tab_offset | float | 文本行起始与第一个制表位之间的空格数 |
 | tab_stops | const ArrayPtr\<float\>\& | 一个数组，包含表示制表位之间空格数的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringFormat](../)

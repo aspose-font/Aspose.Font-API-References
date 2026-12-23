@@ -2,7 +2,7 @@
 title: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions 构造函数"
 linktitle: "HttpRequestHeaderExtensions"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions 构造函数。已在 C++ 中删除的默认构造函数。"
+description: "System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions 构造函数。已在 C++ 中删除默认构造函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/httprequestheaderextensions/httprequestheaderextensions/
 System::Net::HttpRequestHeaderExtensions::HttpRequestHeaderExtensions()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpRequestHeaderExtensions](../)
 * Namespace [System::Net](../../)

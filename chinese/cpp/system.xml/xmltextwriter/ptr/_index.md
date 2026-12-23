@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::Ptr typedef。此别名用于在 C++ 中指向该类实例的共享指针。"
+description: "System::Xml::XmlTextWriter::Ptr typedef。此别名用于 C++ 中指向该类实例的共享指针。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.xml/xmltextwriter/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmltextwriter/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlTextWriter::Ptr =  SharedPtr<XmlTextWriter>
+using System::Xml::XmlTextWriter::Ptr = SharedPtr<XmlTextWriter>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

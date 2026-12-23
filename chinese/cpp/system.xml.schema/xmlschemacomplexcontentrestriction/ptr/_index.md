@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr typedef。此类的实例的共享指针别名（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr typedef。此类在 C++ 中的共享指针别名。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr =  SharedPtr<XmlSchemaComplexContentRestriction>
+using System::Xml::Schema::XmlSchemaComplexContentRestriction::Ptr = SharedPtr<XmlSchemaComplexContentRestriction>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaComplexContentRestriction](../)
 * Namespace [System::Xml::Schema](../../)

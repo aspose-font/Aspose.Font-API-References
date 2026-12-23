@@ -2,7 +2,7 @@
 title: "System::StringComparer::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StringComparer::Create 方法。创建特定区域设置的比较器（在 C++ 中）。"
+description: "System::StringComparer::Create 方法。创建特定区域设置的比较器（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system/stringcomparer/create/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/stringcomparer/create/
 ## StringComparer::Create method
 
 
-创建特定文化的比较器。
+创建特定区域设置的比较器。
 
 ```cpp
 static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<System::Globalization::CultureInfo> &culture, bool ignoreCase)
@@ -26,7 +26,7 @@ static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<
 
 指向新创建的比较器对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [StringComparerPtr](../../stringcomparerptr/)
 * Typedef [SharedPtr](../../sharedptr/)

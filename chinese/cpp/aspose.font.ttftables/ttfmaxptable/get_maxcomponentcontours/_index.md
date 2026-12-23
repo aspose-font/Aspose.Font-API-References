@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentcontours/
 ## TtfMaxpTable::get_MaxComponentContours method
 
 
-获取 uint16 maxComponentContours，即复合字形中的轮廓数。
+获取复合字形中的 uint16 maxComponentContours 轮廓。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfMaxpTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

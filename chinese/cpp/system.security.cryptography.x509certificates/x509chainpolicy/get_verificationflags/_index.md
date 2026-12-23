@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_v
 X509VerificationFlags System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationFlags()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [X509VerificationFlags](../../x509verificationflags/)
 * Class [X509ChainPolicy](../)

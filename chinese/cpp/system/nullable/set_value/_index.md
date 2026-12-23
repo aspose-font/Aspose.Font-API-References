@@ -19,9 +19,9 @@ void System::Nullable<T>::set_Value(const T &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const T\& | 可空对象的新值 |
+| value | const T\& | 可空对象的新值 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/checkreadonly/
 void System::Xml::XmlReaderSettings::CheckReadOnly(const String &propertyName)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReaderSettings](../)

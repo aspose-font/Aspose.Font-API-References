@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_TE 方法"
 linktitle: "get_TE"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_TE 方法。返回 C++ 中 ''TE'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_TE 方法。 在 C++ 中返回 ''TE'' 头的值。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_te/
@@ -19,9 +19,9 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<TransferCodingWith
 
 ### ReturnValue
 
-'TE' 标头的值。
+'TE' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

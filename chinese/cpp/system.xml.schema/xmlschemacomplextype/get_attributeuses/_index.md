@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method"
 linktitle: "get_AttributeUses"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method. 返回 C++ 中此复杂类型及其基类型的所有已编译属性的集合。"
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses method。返回 C++ 中此复杂类型及其基类型的所有已编译属性的集合。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_attributeuses/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaComplexType::get_A
 
 ### ReturnValue
 
-此复合类型及其基类型的所有属性的集合。后编译的 **AttributeUses** 值。
+此复杂类型及其基类型的所有属性集合。后编译的 **AttributeUses** 值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectTable](../../xmlschemaobjecttable/)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.data/datarow/get_table/
 ## DataRow::get_Table method
 
 
-获取所属的表行。
+获取行所属的表。
 
 ```cpp
 System::SharedPtr<System::Data::DataTable> System::Data::DataRow::get_Table()
@@ -21,7 +21,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRow::get_Table()
 
 表对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataTable](../../datatable/)

@@ -19,9 +19,9 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1M
 
 ### ReturnValue
 
-所有字形标识符，位于 [Font](../../../aspose.font/font/) 中。
+[Font](../../../aspose.font/font/) 中所有可用的字形标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

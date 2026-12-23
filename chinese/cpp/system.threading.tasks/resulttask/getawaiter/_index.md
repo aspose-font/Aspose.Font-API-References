@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/resulttask/getawaiter/
 ## ResultTask::GetAwaiter method
 
 
-获取此结果任务的 awaiter，以供 Await 使用。
+获取此结果任务的 awaiter，以便与 Await 一起使用。
 
 ```cpp
 Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::ResultTask<T>::GetAwaiter() const
@@ -24,9 +24,9 @@ Runtime::CompilerServices::ResultTaskAwaiter<T> System::Threading::Tasks::Result
 
 
 
-当被 await 时，协程将在结果值可用时恢复执行
+当被 await 时，协程将在结果值可用时恢复执行。
 
-## 另见
+## 另请参阅
 
 * Class [ResultTaskAwaiter](../../../system.runtime.compilerservices/resulttaskawaiter/)
 * Class [ResultTask](../)

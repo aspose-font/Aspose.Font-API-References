@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_UserName 方法"
+title: "System::Net::NetworkCredential::get_UserName method"
 linktitle: "get_UserName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkCredential::get_UserName 方法。 在 C++ 中的 RTTI 信息。"
+description: "System::Net::NetworkCredential::get_UserName method. C++ 中的 RTTI 信息。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/networkcredential/get_username/
@@ -24,7 +24,7 @@ String System::Net::NetworkCredential::get_UserName()
 
 
 获取用户名。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

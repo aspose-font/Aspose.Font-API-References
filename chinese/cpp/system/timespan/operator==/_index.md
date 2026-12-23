@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/operator==/
 bool System::TimeSpan::operator==(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -37,11 +37,10 @@ bool System::TimeSpan::operator==(TimeSpan value) const
 
 ### ReturnValue
 
-如果当前对象和指定对象表示相同的时间间隔，则为 true；否则为 false。
+如果当前对象和指定对象表示相同的时间间隔则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

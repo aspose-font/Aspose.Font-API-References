@@ -10,13 +10,13 @@ url: /zh/cpp/system/nullable/gethashcode/
 ## Nullable::GetHashCode method
 
 
-返回当前对象的哈希码。
+返回当前对象的哈希代码。
 
 ```cpp
 int System::Nullable<T>::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

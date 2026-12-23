@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/addknownheaders/
 ## HttpResponseHeaders::AddKnownHeaders method
 
 
-将已知的标头添加到指定的集合中。
+将已知的头部添加到指定的集合中。
 
 ```cpp
 static void System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders(System::SharedPtr<Collections::Generic::HashSet<String>> headerSet)
@@ -21,7 +21,7 @@ static void System::Net::Http::Headers::HttpResponseHeaders::AddKnownHeaders(Sys
 | --- | --- | --- |
 | headerSet | System::SharedPtr\<Collections::Generic::HashSet\<String\>\> | 一个将添加已知标头的集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HashSet](../../../system.collections.generic/hashset/)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/ixmllineinfo/haslineinfo/
 ## IXmlLineInfo::HasLineInfo method
 
 
-返回一个值，指示该类是否能够返回行信息。
+返回一个值，指示该类是否可以返回行信息。
 
 ```cpp
 virtual bool System::Xml::IXmlLineInfo::HasLineInfo()=0
@@ -21,7 +21,7 @@ virtual bool System::Xml::IXmlLineInfo::HasLineInfo()=0
 
 **true** if [IXmlLineInfo::get_LineNumber](../get_linenumber/) and [IXmlLineInfo::get_LinePosition](../get_lineposition/) can be provided; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [IXmlLineInfo](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::WeakPtr::SmartPtr_ typedef"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::WeakPtr::SmartPtr_ typedef。对应 C++ 中 SmartPtr 类的别名。"
+description: "System::WeakPtr::SmartPtr_ typedef。对应 SmartPtr 类在 C++ 中的别名。"
 type: docs
 weight: 700
 url: /zh/cpp/system/weakptr/smartptr_/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/weakptr/smartptr_/
 typedef SmartPtr<T> System::WeakPtr< T >::SmartPtr_
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../)
 * Namespace [System](../../)

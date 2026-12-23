@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PaperSize class"
+title: "System::Drawing::Printing::PaperSize 类"
 linktitle: "PaperSize"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PaperSize 类。指定 C++ 中纸张的尺寸。"
+description: "System::Drawing::Printing::PaperSize 类。指定在 C++ 中纸张的尺寸。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.printing/papersize/
@@ -32,8 +32,8 @@ class PaperSize : public System::Object
 | [set_PaperName](./set_papername/)(System::String) | 设置纸张类型的名称。 |
 | [set_RawKind](./set_rawkind/)(int32_t) | 设置一个整数，表示 [System::Drawing::Printing::PaperSize](./) 的某个值或自定义值。 |
 | [set_Width](./set_width/)(int32_t) | 设置纸张的宽度，单位为百分之一英寸。 |
-| [ToString](./tostring/)() const override | 以字符串形式提供有关 [System::Drawing::Printing::PaperSize](./) 的信息。 |
-## 另见
+| [ToString](./tostring/)() const override | 以字符串形式提供关于 [System::Drawing::Printing::PaperSize](./) 的信息。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Drawing::Printing](../)

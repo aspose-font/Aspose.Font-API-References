@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1font/get_fontstyle/
 Aspose::Font::FontStyle Aspose::Font::Type1::Type1Font::get_FontStyle() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../../aspose.font/fontstyle/)
 * Class [Type1Font](../)

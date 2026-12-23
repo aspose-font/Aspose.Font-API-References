@@ -19,9 +19,9 @@ int32_t System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize
 
 ### ReturnValue
 
-输出块的字节数。
+输出块中的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [FromBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

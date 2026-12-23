@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Dispose 方法。该方法在 C++ 中不执行任何操作。"
+description: "System::Net::Sockets::Socket::Dispose 方法。 在 C++ 中不执行任何操作。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.sockets/socket/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/socket/dispose/
 void System::Net::Sockets::Socket::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

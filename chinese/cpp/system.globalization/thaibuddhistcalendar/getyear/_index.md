@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetYear 方法"
 linktitle: "GetYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetYear 方法。获取指定时间点在 C++ 中的年份。"
+description: "System::Globalization::ThaiBuddhistCalendar::GetYear 方法。获取指定时间点的年份（C++）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/getyear/
@@ -25,7 +25,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetYear(DateTime time) const ov
 
 传入时间点的年份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ThaiBuddhistCalendar](../)

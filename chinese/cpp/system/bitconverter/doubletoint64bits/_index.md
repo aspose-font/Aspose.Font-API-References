@@ -19,13 +19,13 @@ static int64_t System::BitConverter::DoubleToInt64Bits(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 双精度浮点值 |
+| value | double | 双精度浮点值 |
 
 ### ReturnValue
 
-64 位整数值，其二进制表示等于指定值的二进制表示
+二进制表示等于指定值的 64 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BitConverter](../)
 * Namespace [System](../../)

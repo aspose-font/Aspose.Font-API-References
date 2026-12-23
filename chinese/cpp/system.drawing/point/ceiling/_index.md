@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Point::Ceiling 方法"
-linktitle: "Ceiling"
+linktitle: "向上取整"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Point::Ceiling 方法。通过将指定的 PointF 对象的 X 和 Y 坐标值向上取整到下一个更大的整数来构造一个 Point 对象（C++）。"
+description: "System::Drawing::Point::Ceiling 方法。通过将指定 PointF 对象的 X 和 Y 坐标值向上取整到下一个更高的整数值，构造一个 Point 对象，使用 C++。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.drawing/point/ceiling/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/point/ceiling/
 ## Point::Ceiling method
 
 
-通过将指定的 [PointF](../../pointf/) 对象的 X 和 Y 坐标值向上取整到下一个更大的整数来构造一个 [Point](../) 对象。
+从指定的 [PointF](../../pointf/) 对象通过将其 X 和 Y 坐标值向上取整到下一个更高的整数值，构造一个 [Point](../) 对象。
 
 ```cpp
 static Point System::Drawing::Point::Ceiling(const PointF &point)
@@ -25,9 +25,8 @@ static Point System::Drawing::Point::Ceiling(const PointF &point)
 
 一个由 **point** 构造的 [Point](../) 对象
 
-## 另见
+## 另请参阅
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

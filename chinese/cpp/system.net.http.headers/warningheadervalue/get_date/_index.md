@@ -21,7 +21,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::WarningHeaderValue::get_Dat
 
 警告的日期时间。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

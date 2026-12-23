@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales 方法"
 linktitle: "set_FocusScales"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales 方法. 设置 C++ 中梯度衰减的焦点."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales 方法。 在 C++ 中设置渐变衰减的焦点。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/set_focusscales/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_FocusScales(const PointF
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const PointF\& | 要设置的值 |
+| value | const PointF\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [PathGradientBrush](../)

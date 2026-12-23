@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate 字段"
 linktitle: "ProxyAuthenticate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate 字段。C++ 中的 ''Proxy-Authenticate'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate 字段。该 ''Proxy-Authenticate'' 标头名称在 C++ 中。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.net/httpknownheadernames/proxyauthenticate/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/proxyauthenticate/
 ## ProxyAuthenticate field
 
 
-该 'Proxy-Authenticate' 头部名称。
+该 'Proxy-Authenticate' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyAuthenticate
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

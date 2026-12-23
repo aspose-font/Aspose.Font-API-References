@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_LawnGreen method"
+title: "System::Drawing::Brushes::get_LawnGreen 方法"
 linktitle: "get_LawnGreen"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_LawnGreen method. 返回十六进制值为 #FF7CFC00 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_LawnGreen 方法。返回十六进制值为 #FF7CFC00 的纯色填充颜色，适用于 C++。"
 type: docs
 weight: 6200
 url: /zh/cpp/system.drawing/brushes/get_lawngreen/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_lawngreen/
 ## Brushes::get_LawnGreen method
 
 
-返回十六进制值为 #FF7CFC00 的实心填充颜色。
+返回十六进制值为 #FF7CFC00 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LawnGreen()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

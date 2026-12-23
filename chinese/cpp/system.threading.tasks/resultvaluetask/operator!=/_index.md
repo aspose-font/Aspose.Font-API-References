@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/resultvaluetask/operator!=/
 ## ResultValueTask::operator!= method
 
 
-用于 [ResultValueTask](../) 的不等于运算符。
+[ResultValueTask](../) 的不等于运算符。
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::operator!=(const ResultValueTask &other) const
@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator!=(const ResultValueT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | const ResultValueTask\& | 要与此实例比较的另一个 [ResultValueTask](../)。 |
+| other | const ResultValueTask\& | 用于与此实例比较的另一个 [ResultValueTask](../)。 |
 
 ### ReturnValue
 
-bool 如果实例不相等则为 true；否则为 false。
+bool 如果实例不相等则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

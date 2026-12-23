@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDayOfMonth 方法"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::KoreanCalendar::GetDayOfMonth 方法。获取指定时间点的月份中的天（在 C++ 中）。"
+description: "System::Globalization::KoreanCalendar::GetDayOfMonth 方法。获取指定时间点的月份天数（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/koreancalendar/getdayofmonth/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/koreancalendar/getdayofmonth/
 ## KoreanCalendar::GetDayOfMonth method
 
 
-获取指定时间点的月份中的天。
+获取指定时间点的月份中的天数。
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDayOfMonth(DateTime time) const override
@@ -23,9 +23,9 @@ int System::Globalization::KoreanCalendar::GetDayOfMonth(DateTime time) const ov
 
 ### ReturnValue
 
-传入时间点的月份中的天数。
+传入时间点的月份天数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [KoreanCalendar](../)

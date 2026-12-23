@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/match/setmappedindexes/
 void System::Text::RegularExpressions::Match::SetMappedIndexes(const std::vector<int> &mapped_indexes)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Match](../)
 * Namespace [System::Text::RegularExpressions](../../)

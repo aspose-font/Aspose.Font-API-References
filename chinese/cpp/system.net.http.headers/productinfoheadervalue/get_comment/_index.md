@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment 方法"
+title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment method"
 linktitle: "get_Comment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment 方法。返回 C++ 中的注释。"
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment method. 在 C++ 中返回注释。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/productinfoheadervalue/get_comment/
@@ -21,7 +21,7 @@ String System::Net::Http::Headers::ProductInfoHeaderValue::get_Comment()
 
 注释。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductInfoHeaderValue](../)

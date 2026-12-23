@@ -25,9 +25,8 @@ int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
 
 -1 - if current object is earlier than **other**, 1 - if current object is later than **other**, 0 - if current object is equal to **other**.
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,7 @@ int System::DateTimeOffset::CompareTo(const SharedPtr<Object> &obj) const
 
 -1 - if current object is earlier than **obj**, 1 - if current object is later than **obj**, 0 - if current object is equal to **obj**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

@@ -10,22 +10,22 @@ url: /zh/cpp/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
 ## CffFontMetrics::GetFontMatrixForGlyph method
 
 
-计算由 id 指定的字形的变换矩阵。
+计算由 ID 指定的字形的变换矩阵。
 
 ```cpp
-System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(System::SharedPtr<Glyphs::GlyphId> glyphId)
+System::SharedPtr<TransformationMatrix> Aspose::Font::Cff::CffFontMetrics::GetFontMatrixForGlyph(const System::SharedPtr<Glyphs::GlyphId> &glyphId)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | 字形标识符。 |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | 字形标识符。 |
 
 ### ReturnValue
 
 字形变换矩阵。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../../../aspose.font/transformationmatrix/)

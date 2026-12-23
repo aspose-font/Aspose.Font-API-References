@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_DigitSubstitution 方法"
 linktitle: "set_DigitSubstitution"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_DigitSubstitution 方法。设置一个值，指定在 C++ 中如何显示数字的形状。"
+description: "System::Globalization::NumberFormatInfo::set_DigitSubstitution 方法。设置一个值，以指定在 C++ 中如何显示数字的形状。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.globalization/numberformatinfo/set_digitsubstitution/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_DigitSubstitution(DigitShapes 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | DigitShapes | 指定数字形状显示方式的值。 |
+| value | DigitShapes | 指定如何显示数字形状的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DigitShapes](../../digitshapes/)
 * Class [NumberFormatInfo](../)

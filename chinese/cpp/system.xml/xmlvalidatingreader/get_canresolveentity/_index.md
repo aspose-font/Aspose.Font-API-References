@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_CanResolveEntity 方法"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_CanResolveEntity 方法。返回一个值，指示此读取器是否能够在 C++ 中解析和解决实体。"
+description: "System::Xml::XmlValidatingReader::get_CanResolveEntity 方法。返回一个值，指示此读取器是否能够在 C++ 中解析和处理实体。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_canresolveentity/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlvalidatingreader/get_canresolveentity/
 ## XmlValidatingReader::get_CanResolveEntity method
 
 
-返回一个值，指示此读取器是否能够解析和解析实体。
+返回一个值，指示此读取器是否能够解析并解析实体。
 
 ```cpp
 bool System::Xml::XmlValidatingReader::get_CanResolveEntity() override
@@ -21,7 +21,7 @@ bool System::Xml::XmlValidatingReader::get_CanResolveEntity() override
 
 **true** if the reader can parse and resolve entities; otherwise, **false**. [XmlValidatingReader](../) always returns **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

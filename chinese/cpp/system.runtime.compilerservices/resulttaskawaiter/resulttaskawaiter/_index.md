@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/resulttaskawaiter/resulttaskawaiter
 System::Runtime::CompilerServices::ResultTaskAwaiter<T>::ResultTaskAwaiter(const RTaskPtr<T> &task)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [ResultTaskAwaiter](../)

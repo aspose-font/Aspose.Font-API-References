@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_copyright/
 获取/设置 Copyright。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

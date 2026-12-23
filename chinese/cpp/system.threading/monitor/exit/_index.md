@@ -21,10 +21,9 @@ static void System::Threading::Monitor::Exit(const SharedPtr<Object> &obj)
 | --- | --- | --- |
 | obj | const SharedPtr\<Object\>\& | 要释放锁的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.printing/printeventhandler/
 ## PrintEventHandler typedef
 
 
-一种处理 BeginPrint 和 EndPrint 事件的函数对象类型。
+处理 BeginPrint 和 EndPrint 事件的函数对象类型。
 
 ```cpp
-using System::Drawing::Printing::PrintEventHandler =  System::EventHandler<System::SharedPtr<PrintEventArgs>>
+using System::Drawing::Printing::PrintEventHandler = System::EventHandler<System::SharedPtr<PrintEventArgs>>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Printing](../)
 * Library [Aspose.Font for C++](../../)

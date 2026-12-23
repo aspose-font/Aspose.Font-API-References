@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInference::Ptr typedef。此别名是指向 C++ 中该类实例的共享指针。"
+description: "System::Xml::Schema::XmlSchemaInference::Ptr typedef。此别名是该类在 C++ 中实例的共享指针。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemainference/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemainference/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInference::Ptr =  SharedPtr<XmlSchemaInference>
+using System::Xml::Schema::XmlSchemaInference::Ptr = SharedPtr<XmlSchemaInference>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaInference](../)
 * Namespace [System::Xml::Schema](../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading/mutex/releasemutex/
 ## Mutex::ReleaseMutex method
 
 
-释放互斥体。
+释放互斥锁。
 
 ```cpp
 void System::Threading::Mutex::ReleaseMutex()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Mutex](../)
 * Namespace [System::Threading](../../)

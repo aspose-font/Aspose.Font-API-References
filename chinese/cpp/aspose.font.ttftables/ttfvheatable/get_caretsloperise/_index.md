@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_caretsloperise/
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRise()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfVheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

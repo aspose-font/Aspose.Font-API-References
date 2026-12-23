@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/decimal/
 System::Decimal::Decimal()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -33,9 +33,9 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 位 | const ArrayPtr\<int32_t\>\& | 包含二进制表示的整数数组。 |
+| 位 | const ArrayPtr\<int32_t\>\& | 一个包含二进制表示的整数数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Decimal](../)
@@ -44,7 +44,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 ## Decimal::Decimal(const Decimal\&) constructor
 
 
-构造一个与指定的 [Decimal](../) 对象表示相同数字的 [Decimal](../) 类实例。
+构造一个 [Decimal](../) 类的实例，使其表示与指定的 [Decimal](../) 对象相同的数字。
 
 ```cpp
 System::Decimal::Decimal(const Decimal &d)
@@ -53,11 +53,10 @@ System::Decimal::Decimal(const Decimal &d)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| d | const Decimal\& | 要从中复制值的 [Decimal](../) 对象 |
+| d | const Decimal\& | 用于复制值的 [Decimal](../) 对象 |
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -73,9 +72,9 @@ System::Decimal::Decimal(const number_type &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const number_type\& | 对正在构造的对象将要表示的值的常量引用。 |
+| value | const number_type\& | 一个常量引用，指向构造中的对象要表示的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [number_type](../number_type/)
 * Class [Decimal](../)
@@ -84,13 +83,13 @@ System::Decimal::Decimal(const number_type &value)
 ## Decimal::Decimal(const std::string\&) constructor
 
 
-构造一个实例，该实例表示的值的字符串表示形式是作为 std::string 类实例指定的。
+构造一个实例，该实例表示的值的字符串表示形式是作为 std::string 类的实例指定的。
 
 ```cpp
 System::Decimal::Decimal(const std::string &str)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -107,9 +106,9 @@ System::Decimal::Decimal(double d)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| d | double | 要由正在构造的 [Decimal](../) 对象表示的双精度浮点值。 |
+| d | double | 要由正在构造的 [Decimal](../) 对象表示的双精度浮点值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -126,9 +125,9 @@ System::Decimal::Decimal(float f)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| f | float | 要由正在构造的 [Decimal](../) 对象表示的单精度浮点值。 |
+| f | float | 要由正在构造的 [Decimal](../) 对象表示的单精度浮点值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -147,11 +146,11 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 | --- | --- | --- |
 | lo | int32_t | 值的低 32 位 |
 | mid | int32_t | 值的中间 32 位 |
-| 嗨 | int32_t | 值的高 32 位 |
-| isNegative | bool | 指定值是否为负 |
+| hi | int32_t | 值的高 32 位 |
+| isNegative | bool | 指定值是否为负数 |
 | 缩放 | uint8_t | 10 的幂，范围从 0 到 28 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -168,9 +167,9 @@ System::Decimal::Decimal(std::int16_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::int16_t | 正在构造的 [Decimal](../) 对象所表示的 16 位整数值 |
+| i | std::int16_t | 由正在构造的 [Decimal](../) 对象表示的 16 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -187,9 +186,9 @@ System::Decimal::Decimal(std::int32_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::int32_t | 正在构造的 [Decimal](../) 对象所表示的 32 位整数值 |
+| i | std::int32_t | 由正在构造的 [Decimal](../) 对象表示的 32 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -206,9 +205,9 @@ System::Decimal::Decimal(std::int64_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::int64_t | 正在构造的 [Decimal](../) 对象所表示的 64 位整数值 |
+| i | std::int64_t | 由正在构造的 [Decimal](../) 对象表示的 64 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -225,9 +224,9 @@ System::Decimal::Decimal(std::int8_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::int8_t | 正在构造的 [Decimal](../) 对象所表示的 8 位整数值 |
+| i | std::int8_t | 由正在构造的 [Decimal](../) 对象表示的 8 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -241,7 +240,7 @@ System::Decimal::Decimal(std::int8_t i)
 System::Decimal::Decimal(std::nullptr_t bits)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -258,9 +257,9 @@ System::Decimal::Decimal(std::uint16_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::uint16_t | 正在构造的 [Decimal](../) 对象所表示的无符号 16 位整数值 |
+| i | std::uint16_t | 由正在构造的 [Decimal](../) 对象表示的无符号 16 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -277,9 +276,9 @@ System::Decimal::Decimal(std::uint32_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::uint32_t | 正在构造的 [Decimal](../) 对象所表示的无符号 32 位整数值 |
+| i | std::uint32_t | 由正在构造的 [Decimal](../) 对象表示的无符号 32 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -296,9 +295,9 @@ System::Decimal::Decimal(std::uint64_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::uint64_t | 正在构造的 [Decimal](../) 对象所表示的无符号 64 位整数值 |
+| i | std::uint64_t | 由正在构造的 [Decimal](../) 对象表示的无符号 64 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -315,9 +314,9 @@ System::Decimal::Decimal(std::uint8_t i)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| i | std::uint8_t | 正在构造的 [Decimal](../) 对象所表示的无符号 8 位整数值 |
+| i | std::uint8_t | 由正在构造的 [Decimal](../) 对象表示的无符号 8 位整数值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::set_XmlResolver 方法"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::set_XmlResolver 方法。设置在 C++ 中用于解析外部资源的 XmlResolver。"
+description: "System::Xml::XmlDocument::set_XmlResolver 方法。设置用于在 C++ 中解析外部资源的 XmlResolver。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.xml/xmldocument/set_xmlresolver/
@@ -19,9 +19,9 @@ virtual void System::Xml::XmlDocument::set_XmlResolver(SharedPtr<System::Xml::Xm
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SharedPtr\<System::Xml::XmlResolver\> | 要设置的值。 |
+| value | SharedPtr\\<System::Xml::XmlResolver\\> | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../xmlresolver/)

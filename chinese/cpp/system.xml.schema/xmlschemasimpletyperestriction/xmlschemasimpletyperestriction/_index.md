@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemasimpletyperestriction/xmlschemasimpletyp
 System::Xml::Schema::XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSimpleTypeRestriction](../)
 * Namespace [System::Xml::Schema](../../)

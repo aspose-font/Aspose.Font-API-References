@@ -19,9 +19,9 @@ void System::Web::Services::WebServiceAttribute::set_Description(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceAttribute](../)

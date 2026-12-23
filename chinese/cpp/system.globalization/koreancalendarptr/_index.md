@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendarPtr typedef"
 linktitle: "KoreanCalendarPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::KoreanCalendarPtr typedef. C++ 中的 KoreanCalendar 指针类型。"
+description: "System::Globalization::KoreanCalendarPtr typedef。C++ 中的 KoreanCalendar 指针类型。"
 type: docs
 weight: 5500
 url: /zh/cpp/system.globalization/koreancalendarptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/koreancalendarptr/
 typedef SharedPtr<KoreanCalendar> System::Globalization::KoreanCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

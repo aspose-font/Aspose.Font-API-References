@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/hashalgorithm/get_hashsize/
 ## HashAlgorithm::get_HashSize method
 
 
-获取已计算哈希值的字节大小。
+获取计算得到的散列值的字节大小。
 
 ```cpp
 virtual int System::Security::Cryptography::HashAlgorithm::get_HashSize()
@@ -21,7 +21,7 @@ virtual int System::Security::Cryptography::HashAlgorithm::get_HashSize()
 
 计算的哈希值的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [HashAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

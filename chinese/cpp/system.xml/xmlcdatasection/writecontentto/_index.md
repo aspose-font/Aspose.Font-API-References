@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::WriteContentTo 方法"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlCDataSection::WriteContentTo 方法。将节点的子节点保存到指定的 XmlWriter 中（C++）。"
+description: "System::Xml::XmlCDataSection::WriteContentTo 方法。将节点的子节点保存到 C++ 中指定的 XmlWriter。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlcdatasection/writecontentto/
@@ -19,9 +19,9 @@ void System::Xml::XmlCDataSection::WriteContentTo(const SharedPtr<XmlWriter> &w)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | 要保存到的 [XmlWriter](../../xmlwriter/)。 |
+| w | const SharedPtr\<XmlWriter\>\& | 您想要保存到的 [XmlWriter](../../xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../xmlwriter/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatus/set_s
 void System::Security::Cryptography::X509Certificates::X509ChainStatus::set_StatusInformation(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509ChainStatus](../)

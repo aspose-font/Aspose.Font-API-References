@@ -21,7 +21,7 @@ String System::Text::RegularExpressions::Capture::ToString() const override
 
 捕获的子字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Capture](../)

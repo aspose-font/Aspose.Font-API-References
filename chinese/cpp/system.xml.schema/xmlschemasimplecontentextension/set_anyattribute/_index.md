@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute 方法"
+title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute method"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute 方法。设置在 C++ 中用于属性值的 XmlSchemaAnyAttribute。"
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute method. 设置在 C++ 中用于属性值的 XmlSchemaAnyAttribute。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemasimplecontentextension/set_anyattribute/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute(cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaAnyAttribute\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

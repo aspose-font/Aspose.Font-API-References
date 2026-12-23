@@ -2,7 +2,7 @@
 title: "System::String::LastIndexOf 方法"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::LastIndexOf 方法。字符向后查找（在 C++ 中）。"
+description: "System::String::LastIndexOf 方法。字符向后查找（C++）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system/string/lastindexof/
@@ -19,13 +19,13 @@ int System::String::LastIndexOf(char_t value) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要查找的字符。 |
+| value | char_t | 要查找的字符。 |
 
 ### ReturnValue
 
-最后一个字符位置的索引，如果未找到则为 -1。
+[Index](../../index/) of last character position or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)
@@ -42,14 +42,14 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要查找的字符。 |
-| startIndex | int32_t | 开始查找的索引。 |
+| value | char_t | 要查找的字符。 |
+| startIndex | int32_t | [Index](../../index/) 用于指定查找起始位置。 |
 
 ### ReturnValue
 
-从 startIndex 开始的最后一个字符位置的索引，如果未找到则为 -1。
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)
@@ -66,15 +66,15 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要查找的字符。 |
-| startIndex | int32_t | 开始查找的索引。 |
+| value | char_t | 要查找的字符。 |
+| startIndex | int32_t | [Index](../../index/) 用于指定查找起始位置。 |
 | count | int32_t | 要遍历的字符数 |
 
 ### ReturnValue
 
-从 startIndex 开始的最后一个字符位置的索引，如果未找到则为 -1。
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)
@@ -82,7 +82,7 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 ## String::LastIndexOf(const String\&, int, System::StringComparison) const method
 
 
-子串向后查找。
+子字符串向后查找。
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex, System::StringComparison comparison_type) const
@@ -97,11 +97,10 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 
 ### ReturnValue
 
-最后找到的子字符串的索引，如果未找到则为 -1。对于空的查找字符串，总是返回字符串长度。
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -109,7 +108,7 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 ## String::LastIndexOf(const String\&, int) const method
 
 
-子串向后查找。
+子字符串向后查找。
 
 ```cpp
 int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) const
@@ -123,18 +122,17 @@ int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) con
 
 ### ReturnValue
 
-最后找到的子字符串的索引，如果未找到则为 -1。对于空的查找字符串，总是返回字符串长度。
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::LastIndexOf(const String\&, System::StringComparison) const method
 
 
-子串向后查找。
+子字符串向后查找。
 
 ```cpp
 int System::String::LastIndexOf(const String &str, System::StringComparison comparison_type) const
@@ -148,11 +146,10 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 
 ### ReturnValue
 
-最后找到的子字符串的索引，如果未找到则为 -1。对于空的查找字符串，总是返回字符串长度。
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -160,7 +157,7 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 ## String::LastIndexOf(const String\&, int, int, StringComparison) const method
 
 
-子串向后查找。
+子字符串向后查找。
 
 ```cpp
 int System::String::LastIndexOf(const String &value, int startIndex, int count, StringComparison comparisonType) const
@@ -169,18 +166,17 @@ int System::String::LastIndexOf(const String &value, int startIndex, int count, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要查找的子字符串。 |
+| value | const String\& | 要查找的子字符串。 |
 | startIndex | int | 在源字符串中开始查找的位置。 |
 | count | int | 要遍历的字符数。 |
 | comparisonType | StringComparison | [Comparison](../../comparison/) 模式。 |
 
 ### ReturnValue
 
-最后找到的子字符串的索引，如果未找到则为 -1。对于空的查找字符串，总是返回 startIndex+count。
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns startIndex+count.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

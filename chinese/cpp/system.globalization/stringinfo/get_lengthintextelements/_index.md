@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/stringinfo/get_lengthintextelements/
 int System::Globalization::StringInfo::get_LengthInTextElements() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)

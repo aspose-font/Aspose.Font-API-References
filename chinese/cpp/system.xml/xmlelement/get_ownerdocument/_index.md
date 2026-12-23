@@ -21,7 +21,7 @@ SharedPtr<XmlDocument> System::Xml::XmlElement::get_OwnerDocument() override
 
 此元素所属的 [XmlDocument](../../xmldocument/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocument](../../xmldocument/)

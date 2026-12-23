@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/textinfo/operator=/
 TextInfo & System::Globalization::TextInfo::operator=(const TextInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TextInfo](../)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

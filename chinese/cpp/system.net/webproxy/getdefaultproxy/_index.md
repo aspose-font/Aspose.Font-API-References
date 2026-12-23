@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::GetDefaultProxy 方法"
+title: "System::Net::WebProxy::GetDefaultProxy method"
 linktitle: "GetDefaultProxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebProxy::GetDefaultProxy 方法。返回使用 Internet Explorer 的非动态设置的代理，在 C++ 中。"
+description: "System::Net::WebProxy::GetDefaultProxy 方法。返回在 C++ 中使用 Internet Explorer 的非动态设置的代理。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.net/webproxy/getdefaultproxy/
@@ -21,10 +21,9 @@ static System::SharedPtr<WebProxy> System::Net::WebProxy::GetDefaultProxy()
 
 使用 Internet Explorer 的非动态设置的代理。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebProxy](../)
 * Class [WebProxy](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

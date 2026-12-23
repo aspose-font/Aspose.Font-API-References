@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::get_Name 方法"
+title: "System::Drawing::Font::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Font::get_Name 方法。返回当前对象所表示的字体的字体名称，在 C++ 中。"
+description: "System::Drawing::Font::get_Name 方法。返回当前对象表示的字体的字族名称，在 C++ 中。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.drawing/font/get_name/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/font/get_name/
 String System::Drawing::Font::get_Name()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Font](../)

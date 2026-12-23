@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Code method"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Code 方法"
 linktitle: "get_Code"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Http::Headers::WarningHeaderValue::get_Code 方法。C++ 中的 RTTI 信息。"
@@ -24,7 +24,7 @@ int32_t System::Net::Http::Headers::WarningHeaderValue::get_Code()
 
 
 返回警告代码。
-## 另见
+## 另请参阅
 
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

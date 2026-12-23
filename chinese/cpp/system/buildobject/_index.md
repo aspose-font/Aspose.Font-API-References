@@ -1,10 +1,10 @@
 ---
-title: "System::BuildObject 方法"
+title: "System::BuildObject method"
 linktitle: "BuildObject"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::BuildObject 方法。在 C++ 中构建具有共享所有权的对象。"
 type: docs
-weight: 15300
+weight: 16600
 url: /zh/cpp/system/buildobject/
 ---
 ## System::BuildObject method
@@ -24,11 +24,11 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| args | Args\\&&... | 转发给对象构造函数的参数 |
+| args | Args\&&... | 转发给对象构造函数的参数 |
 
 ### ReturnValue
 
-为共享指针构造配置的 ObjectBuilder
+ObjectBuilder 已配置用于共享指针构造
 ## 备注
 
 
@@ -36,7 +36,7 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 创建一个 [SharedPtr<T>](../sharedptr/) 并返回其构建器
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Namespace [System](../)

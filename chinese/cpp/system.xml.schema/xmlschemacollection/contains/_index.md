@@ -19,13 +19,13 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchem
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) 对象。 |
+| schema | const SharedPtr\<XmlSchema\>\& | 该 [XmlSchema](../../xmlschema/) 对象。 |
 
 ### ReturnValue
 
 **true** if there is a schema in the collection with the same **targetNamespace**; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -50,7 +50,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
 
 **true** if a schema with the specified namespace is in the collection; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaCollection](../)

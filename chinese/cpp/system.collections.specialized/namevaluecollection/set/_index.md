@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/set/
 virtual void System::Collections::Specialized::NameValueCollection::Set(const String &name, const String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

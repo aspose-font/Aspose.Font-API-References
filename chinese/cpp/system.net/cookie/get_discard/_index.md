@@ -21,7 +21,7 @@ bool System::Net::Cookie::get_Discard() const
 
 'Discard' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

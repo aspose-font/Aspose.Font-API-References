@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern 方法"
 linktitle: "get_YearMonthPattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern 方法。 在 C++ 中获取年月模式。"
+description: "System::Globalization::DateTimeFormatInfo::get_YearMonthPattern 方法。在 C++ 中获取年份和月份模式。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_yearmonthpattern/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/get_yearmonthpattern/
 ## DateTimeFormatInfo::get_YearMonthPattern method
 
 
-获取年份和月份模式。
+获取年月模式。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_YearMonthPattern() const
@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_YearMonthPattern() const
 
 格式字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

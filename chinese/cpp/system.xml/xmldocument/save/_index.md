@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlDocument::Save 方法"
-linktitle: "保存"
+linktitle: "Save"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::Save 方法。将 XML 文档保存到 C++ 中指定的流。"
+description: "System::Xml::XmlDocument::Save 方法。在 C++ 中将 XML 文档保存到指定的流。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.xml/xmldocument/save/
@@ -19,9 +19,9 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::Stream> outStream)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| outStream | SharedPtr\<IO::Stream\> | 您想要保存的目标流。 |
+| outStream | SharedPtr\<IO::Stream\> | 您想要保存的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -40,9 +40,9 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 写入器 | SharedPtr\<IO::TextWriter\> | 您想要保存的 TextWriter。 |
+| writer | SharedPtr\<IO::TextWriter\> | 您想要保存的 TextWriter。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
@@ -61,9 +61,9 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| w | SharedPtr\<XmlWriter\> | 要保存到的 [XmlWriter](../../xmlwriter/)。 |
+| w | SharedPtr\<XmlWriter\> | 您想要保存到的 [XmlWriter](../../xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../xmlwriter/)
@@ -82,9 +82,9 @@ virtual void System::Xml::XmlDocument::Save(String filename)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | String | 您想要保存文档的文件位置。 |
+| filename | 字符串 | 您想要保存文档的文件位置。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

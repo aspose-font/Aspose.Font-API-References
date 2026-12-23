@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transformchain/getenumerator/
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<Transform>>> System::Security::Cryptography::Xml::TransformChain::GetEnumerator()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

@@ -4,7 +4,7 @@ linktitle: "ToU32Str"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::ToU32Str 方法。将字符串转换为 C++ 中的 std::u32string。"
 type: docs
-weight: 5300
+weight: 5400
 url: /zh/cpp/system/string/tou32str/
 ---
 ## String::ToU32Str method
@@ -21,7 +21,7 @@ std::u32string System::String::ToU32Str() const
 
 原始字符串已转换为 u32string。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

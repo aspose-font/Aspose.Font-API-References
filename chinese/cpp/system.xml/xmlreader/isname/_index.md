@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::IsName 方法"
 linktitle: "IsName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::IsName 方法。返回一个值，指示字符串参数是否为有效的 XML 名称（C++）。"
+description: "System::Xml::XmlReader::IsName 方法。返回一个值，指示字符串参数是否是有效的 XML 名称（C++）。"
 type: docs
 weight: 7800
 url: /zh/cpp/system.xml/xmlreader/isname/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/isname/
 ## XmlReader::IsName method
 
 
-返回一个值，指示字符串参数是否是有效的 XML 名称。
+返回一个值，指示字符串参数是否为有效的 XML 名称。
 
 ```cpp
 static bool System::Xml::XmlReader::IsName(const String &str)
@@ -25,7 +25,7 @@ static bool System::Xml::XmlReader::IsName(const String &str)
 
 **true** if the name is valid; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

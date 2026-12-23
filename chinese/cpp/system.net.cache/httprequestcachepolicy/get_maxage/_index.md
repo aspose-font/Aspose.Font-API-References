@@ -21,7 +21,7 @@ TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MaxAge() const
 
 对资源允许的最大年龄。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [HttpRequestCachePolicy](../)

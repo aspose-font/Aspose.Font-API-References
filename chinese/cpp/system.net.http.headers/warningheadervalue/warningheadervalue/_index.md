@@ -20,10 +20,10 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 代码 | int32_t | 警告代码。 |
-| 代理 | String | 主机信息。 |
-| 文本 | String | 警告文本。 |
+| 代理 | 字符串 | 主机信息。 |
+| 文本 | 字符串 | 警告文本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
@@ -42,11 +42,11 @@ System::Net::Http::Headers::WarningHeaderValue::WarningHeaderValue(int32_t code,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 代码 | int32_t | 警告代码。 |
-| 代理 | String | 主机信息。 |
-| 文本 | String | 警告文本。 |
+| 代理 | 字符串 | 主机信息。 |
+| 文本 | 字符串 | 警告文本。 |
 | 日期 | DateTimeOffset | 警告的日期时间。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

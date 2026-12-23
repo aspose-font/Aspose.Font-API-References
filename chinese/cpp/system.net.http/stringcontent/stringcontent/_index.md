@@ -2,7 +2,7 @@
 title: "System::Net::Http::StringContent::StringContent 构造函数"
 linktitle: "StringContent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::StringContent::StringContent 构造函数。 在 C++ 中的 RTTI 信息。"
+description: "System::Net::Http::StringContent::StringContent 构造函数。在 C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http/stringcontent/stringcontent/
@@ -19,12 +19,12 @@ System::Net::Http::StringContent::StringContent(String content)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 内容 | String | HTTP 内容。 |
+| 内容 | 字符串 | HTTP 内容。 |
 ## 备注
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringContent](../)
@@ -42,10 +42,10 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 内容 | String | HTTP 内容。 |
+| 内容 | 字符串 | HTTP 内容。 |
 | encoding | System::SharedPtr\<Text::Encoding\> | HTTP 内容的编码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -65,11 +65,11 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 内容 | String | HTTP 内容。 |
+| 内容 | 字符串 | HTTP 内容。 |
 | encoding | System::SharedPtr\<Text::Encoding\> | HTTP 内容的编码。 |
-| mediaType | String | MIME 类型。 |
+| mediaType | 字符串 | MIME 类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

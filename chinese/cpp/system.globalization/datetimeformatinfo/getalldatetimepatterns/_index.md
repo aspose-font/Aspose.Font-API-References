@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns 方法"
 linktitle: "GetAllDateTimePatterns"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns 方法。获取 C++ 中可用于格式化日期和时间值的所有模式。"
+description: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns 方法。获取在 C++ 中可以格式化日期和时间值的所有模式。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.globalization/datetimeformatinfo/getalldatetimepatterns/
@@ -21,7 +21,7 @@ ArrayPtr<String> System::Globalization::DateTimeFormatInfo::GetAllDateTimePatter
 
 [Array](../../../system/array/) of patterns.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -31,7 +31,7 @@ ArrayPtr<String> System::Globalization::DateTimeFormatInfo::GetAllDateTimePatter
 ## DateTimeFormatInfo::GetAllDateTimePatterns(char16_t) const method
 
 
-使用指定的格式字符串获取日期和时间值可以格式化的所有模式。
+获取使用指定格式字符串时，日期和时间值可以格式化的所有模式。
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns(char16_t format) const
@@ -42,7 +42,7 @@ ArrayPtr<String> System::Globalization::DateTimeFormatInfo::GetAllDateTimePatter
 
 [Array](../../../system/array/) of patterns.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

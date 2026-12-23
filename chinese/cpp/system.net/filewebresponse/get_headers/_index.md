@@ -2,7 +2,7 @@
 title: "System::Net::FileWebResponse::get_Headers 方法"
 linktitle: "get_Headers"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebResponse::get_Headers 方法。返回与当前响应关联的头集合（C++）。"
+description: "System::Net::FileWebResponse::get_Headers 方法。返回与当前响应关联的标头集合（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/filewebresponse/get_headers/
@@ -21,7 +21,7 @@ System::SharedPtr<WebHeaderCollection> System::Net::FileWebResponse::get_Headers
 
 与当前响应关联的标头集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

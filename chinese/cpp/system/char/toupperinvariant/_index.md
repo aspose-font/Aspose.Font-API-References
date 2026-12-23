@@ -23,9 +23,9 @@ static char_t System::Char::ToUpperInvariant(char_t c)
 
 ### ReturnValue
 
-如果指定字符是小写字母，则返回大写的指定字符，否则 - 原始指定字符
+如果指定字符是小写字母，则返回其大写形式；否则返回原始指定字符
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)

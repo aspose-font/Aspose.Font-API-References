@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate 方法"
 linktitle: "get_ModificationDate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate method. 获取 C++ 中的文件修改日期。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate 方法。获取文件的修改日期（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificationdate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificat
 ## ContentDispositionHeaderValue::get_ModificationDate method
 
 
-获取文件的修改日期。
+获取文件修改日期。
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate()
@@ -19,9 +19,9 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderVal
 
 ### ReturnValue
 
-文件修改日期。
+文件的修改日期。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

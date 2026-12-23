@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::ContinueWith 方法"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith 方法。创建一个在 C++ 中结果任务完成时执行的后续操作。"
+description: "System::Threading::Tasks::ResultTask::ContinueWith 方法。创建一个在结果任务完成时执行的后续操作（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.threading.tasks/resulttask/continuewith/
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| continuationAction | const Action\<RTaskPtr\<T\>\>\& | 在此任务完成时执行的 [Action](../../../system/action/)，接收此结果任务 |
+| continuationAction | const Action\<RTaskPtr\<T\>\>\& | 当此任务完成时执行的 [Action](../../../system/action/)，接收此结果任务 |
 
 ### ReturnValue
 
@@ -30,7 +30,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 后续操作接收此 [ResultTask](../) 以访问结果值
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Typedef [Action](../../../system/action/)
@@ -50,13 +50,13 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| continuationAction | const Action\<TaskPtr\>\& | 在此任务完成时执行的 [Action](../../../system/action/) |
+| continuationAction | const Action\<TaskPtr\>\& | 当此任务完成时执行的 [Action](../../../system/action/) |
 
 ### ReturnValue
 
 [TaskPtr](../../../system/taskptr/) A new task representing the continuation
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Typedef [Action](../../../system/action/)
@@ -79,7 +79,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | 在此任务完成时获取后续结果的函数，接收此结果任务 |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | 当此任务完成时获取延续结果的函数，接收此结果任务 |
 
 ### ReturnValue
 
@@ -88,9 +88,9 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 
 
-continuation 函数接收此 [ResultTask](../) 以访问结果值
+此延续函数接收此 [ResultTask](../) 以访问结果值
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [Func](../../../system/func/)
@@ -119,7 +119,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::Con
 
 [RTaskPtr](../../../system/rtaskptr/) A new task representing the continuation
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [Func](../../../system/func/)

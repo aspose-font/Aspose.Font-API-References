@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_IsNillable 方法"
 linktitle: "get_IsNillable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_IsNillable 方法。返回指示实例数据中是否可以出现 xsi:nil 的信息。指示是否可以在 C++ 中为元素分配显式的 nil 值。"
+description: "System::Xml::Schema::XmlSchemaElement::get_IsNillable 方法。返回指示实例数据中是否可以出现 xsi:nil 的信息。指示是否可以为元素分配显式的 nil 值（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml.schema/xmlschemaelement/get_isnillable/
@@ -19,9 +19,9 @@ bool System::Xml::Schema::XmlSchemaElement::get_IsNillable()
 
 ### ReturnValue
 
-如果 nillable 为 **true**，则允许元素的实例将 **nil** 属性设置为 **true**。**nil** 属性是 XML [Schema](../../) 命名空间为实例定义的一部分。默认值为 **false**。可选。
+如果 nillable 为 **true**，则允许元素实例的 **nil** 属性设置为 **true**。**nil** 属性是 XML [Schema](../../) 命名空间为实例定义的一部分。默认值为 **false**。可选。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaElement](../)
 * Namespace [System::Xml::Schema](../../)

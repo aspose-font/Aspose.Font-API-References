@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute 方法"
+title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute method"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute 方法。返回在 C++ 中用于属性值的 XmlSchemaAnyAttribute。"
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::get_AnyAttribute method. 返回在 C++ 中用于属性值的 XmlSchemaAnyAttribute。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemasimplecontentextension/get_anyattribute/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaSimpleContentExte
 
 ### ReturnValue
 
-此 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)。可选。
+该 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)。 可选。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

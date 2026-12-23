@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::IsLeapMonth 方法"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::KoreanCalendar::IsLeapMonth 方法。检查该月份是否为闰月（在 C++ 中）。"
+description: "System::Globalization::KoreanCalendar::IsLeapMonth 方法。检查月份是否为闰月（在 C++ 中）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.globalization/koreancalendar/isleapmonth/
@@ -26,7 +26,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [KoreanCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -51,7 +51,7 @@ bool System::Globalization::KoreanCalendar::IsLeapMonth(int year, int month, int
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [KoreanCalendar](../)
 * Namespace [System::Globalization](../../)

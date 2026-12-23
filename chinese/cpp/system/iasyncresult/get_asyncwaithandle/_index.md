@@ -2,7 +2,7 @@
 title: "System::IAsyncResult::get_AsyncWaitHandle 方法"
 linktitle: "get_AsyncWaitHandle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IAsyncResult::get_AsyncWaitHandle 方法。返回一个 WaitHandle 实例，可用于等待异步操作在 C++ 中完成。"
+description: "System::IAsyncResult::get_AsyncWaitHandle 方法。返回一个 WaitHandle 实例，可用于等待 C++ 中异步操作的完成。"
 type: docs
 weight: 300
 url: /zh/cpp/system/iasyncresult/get_asyncwaithandle/
@@ -21,7 +21,7 @@ virtual SharedPtr<System::Threading::WaitHandle> System::IAsyncResult::get_Async
 
 指向 WaitHandle 类实例的指针，可用于等待异步操作的完成。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [WaitHandle](../../../system.threading/waithandle/)

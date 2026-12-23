@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/checksignature/
 bool System::Security::Cryptography::Xml::SignedXml::CheckSignature()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ bool System::Security::Cryptography::Xml::SignedXml::CheckSignature()
 bool System::Security::Cryptography::Xml::SignedXml::CheckSignature(SharedPtr<AsymmetricAlgorithm> key)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)
@@ -46,7 +46,7 @@ bool System::Security::Cryptography::Xml::SignedXml::CheckSignature(SharedPtr<As
 bool System::Security::Cryptography::Xml::SignedXml::CheckSignature(SharedPtr<X509Certificates::X509Certificate2> certificate, bool verifySignatureOnly)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate2](../../../system.security.cryptography.x509certificates/x509certificate2/)

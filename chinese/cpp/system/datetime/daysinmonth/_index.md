@@ -2,7 +2,7 @@
 title: "System::DateTime::DaysInMonth 方法"
 linktitle: "DaysInMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::DaysInMonth 方法。返回指定年份中指定月份的天数（在 C++ 中）。"
+description: "System::DateTime::DaysInMonth 方法。返回指定年份中指定月份的天数（C++）。"
 type: docs
 weight: 5600
 url: /zh/cpp/system/datetime/daysinmonth/
@@ -20,13 +20,13 @@ static int System::DateTime::DaysInMonth(int year, int month)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 年份 | int | 年份 |
-| 月份 | int | 月份的序号 |
+| 月份 | int | 月份的序数 |
 
 ### ReturnValue
 
-指定年份中指定月份的天数。
+天数是指定年份中指定月份的天数
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

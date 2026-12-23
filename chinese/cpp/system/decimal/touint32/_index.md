@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/touint32/
 static uint32_t System::Decimal::ToUInt32(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

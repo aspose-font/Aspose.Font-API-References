@@ -21,7 +21,7 @@ int32_t System::Net::IPEndPoint::get_Port()
 
 端口号。
 
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)

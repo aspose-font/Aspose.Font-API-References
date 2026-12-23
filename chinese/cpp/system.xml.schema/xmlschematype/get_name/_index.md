@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaType::get_Name 方法。返回 C++ 中类型的名称。"
+description: "System::Xml::Schema::XmlSchemaType::get_Name 方法。返回类型的名称（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml.schema/xmlschematype/get_name/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaType::get_Name()
 
 类型的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaType](../)

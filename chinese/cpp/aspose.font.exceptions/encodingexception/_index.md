@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.exceptions/encodingexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::EncodingException =  System::ExceptionWrapper<Details_EncodingException>
+using Aspose::Font::Exceptions::EncodingException = System::ExceptionWrapper<Details_EncodingException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Exceptions](../)
 * Library [Aspose.Font for C++](../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/metafile/get_height/
 ## Metafile::get_Height method
 
 
-返回图像的高度（单位：像素）。
+返回图像的高度（像素）。
 
 ```cpp
 virtual int System::Drawing::Imaging::Metafile::get_Height() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Metafile](../)
 * Namespace [System::Drawing::Imaging](../../)

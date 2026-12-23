@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnotation/get_systemid/
 ## XmlNotation::get_SystemId method
 
 
-返回符号声明中系统标识符的值。
+返回标记声明中系统标识符的值。
 
 ```cpp
 String System::Xml::XmlNotation::get_SystemId()
@@ -21,7 +21,7 @@ String System::Xml::XmlNotation::get_SystemId()
 
 声明上的系统标识符。如果没有系统标识符，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNotation](../)

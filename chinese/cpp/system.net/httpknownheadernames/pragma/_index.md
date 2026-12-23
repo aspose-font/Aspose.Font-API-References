@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/pragma/
 ## Pragma field
 
 
-该 'Pragma' 头部名称。
+该 'Pragma' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Pragma
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

@@ -21,7 +21,7 @@ int32_t System::Security::Cryptography::DSACryptoServiceProvider::get_KeySize() 
 
 要使用的密钥大小。
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

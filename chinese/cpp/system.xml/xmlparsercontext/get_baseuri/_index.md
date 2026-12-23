@@ -21,7 +21,7 @@ String System::Xml::XmlParserContext::get_BaseURI()
 
 用于解析 DTD 文件的基础 URI。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlParserContext](../)

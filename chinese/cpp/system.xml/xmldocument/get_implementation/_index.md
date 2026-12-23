@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_Implementation 方法"
 linktitle: "get_Implementation"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_Implementation 方法。返回当前文档的 XmlImplementation 对象（在 C++ 中）。"
+description: "System::Xml::XmlDocument::get_Implementation 方法。在 C++ 中返回当前文档的 XmlImplementation 对象。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.xml/xmldocument/get_implementation/
@@ -21,7 +21,7 @@ SharedPtr<XmlImplementation> System::Xml::XmlDocument::get_Implementation()
 
 当前文档的 [XmlImplementation](../../xmlimplementation/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlImplementation](../../xmlimplementation/)

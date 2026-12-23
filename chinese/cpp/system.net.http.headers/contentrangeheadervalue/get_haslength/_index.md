@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/contentrangeheadervalue/get_haslength/
 ## ContentRangeHeaderValue::get_HasLength method
 
 
-获取一个值，指示当前标头是否已指定长度。
+获取一个值，以指示当前头是否指定了长度。
 
 ```cpp
 bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength() const
@@ -19,9 +19,9 @@ bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasLength() const
 
 ### ReturnValue
 
-一个指示当前标头是否已指定长度的值。
+指示当前标头是否已指定长度的值。
 
-## 另见
+## 另请参阅
 
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

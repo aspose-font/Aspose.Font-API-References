@@ -19,9 +19,9 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() over
 
 ### ReturnValue
 
-一个 IXmlSchemaInfo 对象，包含此节点的后模式验证信息集。
+一个包含此节点后模式验证信息集的 IXmlSchemaInfo 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlSchemaInfo](../../../system.xml.schema/ixmlschemainfo/)

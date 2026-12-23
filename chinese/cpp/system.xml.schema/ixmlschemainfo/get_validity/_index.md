@@ -19,9 +19,9 @@ virtual XmlSchemaValidity System::Xml::Schema::IXmlSchemaInfo::get_Validity()=0
 
 ### ReturnValue
 
-此已验证 XML 节点的 [XmlSchemaValidity](../../xmlschemavalidity/) 值。
+此已验证 XML 节点的一个 [XmlSchemaValidity](../../xmlschemavalidity/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaValidity](../../xmlschemavalidity/)
 * Class [IXmlSchemaInfo](../)

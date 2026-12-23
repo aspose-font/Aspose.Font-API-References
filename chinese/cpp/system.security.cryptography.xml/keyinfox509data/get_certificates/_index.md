@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/get_certificates/
 SharedPtr<Collections::Generic::IList<SharedPtr<X509Certificates::X509Certificate>>> System::Security::Cryptography::Xml::KeyInfoX509Data::get_Certificates()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/getskcanvas/
 SkCanvas * System::Drawing::Graphics::GetSkCanvas() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

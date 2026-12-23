@@ -26,7 +26,7 @@ enum class SocketOptionLevel
 | Tcp | n/a | 指定的套接字选项适用于 TCP 套接字。 |
 | Udp | n/a | 指定的套接字选项适用于 UDP 套接字。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

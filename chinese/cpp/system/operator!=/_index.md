@@ -2,9 +2,9 @@
 title: "System::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 operator!= 方法。"
+description: "如何在 C++ 中使用 class 的 operator!= 方法。"
 type: docs
-weight: 25900
+weight: 27900
 url: /zh/cpp/system/operator!=/
 ---
 ## System::operator!=(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/operator!=/
 template<typename T> bool System::operator!=(ArraySegment<T> a, ArraySegment<T> b)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ArraySegment](../arraysegment/)
 * Namespace [System](../)
@@ -44,7 +44,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 如果字符串匹配则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -68,7 +68,7 @@ bool System::operator!=(const SharedPtr<Object> &left, const String &right)
 
 如果对象的字符串表示等于该字符串则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [Object](../object/)
@@ -87,14 +87,14 @@ bool System::operator!=(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uri1 | const SharedPtr\<Uri\>\& | 第一个用于比较的 [Uri](../uri/) 对象 |
-| uri2 | const SharedPtr\<Uri\>\& | 第二个用于比较的 [Uri](../uri/) 对象 |
+| uri1 | const SharedPtr\<Uri\>\& | 要比较的第一个 [Uri](../uri/) 对象 |
+| uri2 | const SharedPtr\<Uri\>\& | 要比较的第二个 [Uri](../uri/) 对象 |
 
 ### ReturnValue
 
 如果 URI 不相等则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [Uri](../uri/)
@@ -103,7 +103,7 @@ bool System::operator!=(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 ## System::operator!=(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-不等比较两个智能指针。
+非相等比较两个智能指针。
 
 ```cpp
 template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -112,19 +112,19 @@ template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const Sm
 
 | 参数 | 描述 |
 | --- | --- |
-| X | 第一个指针的被指对象类型。 |
-| Y | 第二个指针的被指对象类型。 |
+| X | 第一个指针的指向类型。 |
+| Y | 第二个指针的指向类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | const SmartPtr\<X\>\& | 第一个用于比较的指针。 |
-| y | const SmartPtr\<Y\>\& | 第二个用于比较的指针。 |
+| x | const SmartPtr\<X\>\& | 要比较的第一个指针。 |
+| y | const SmartPtr\<Y\>\& | 要比较的第二个指针。 |
 
 ### ReturnValue
 
 如果指针匹配则为 False，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -153,7 +153,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 如果指针匹配则为 False，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -162,7 +162,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 ## System::operator!=(const T1\&, const Nullable\<T2\>\&) method
 
 
-通过对这些值应用 [operator!=()](./)，确定指定的值是否不等于由指定的 [Nullable](../nullable/) 对象表示的值。
+确定指定的值是否不等于由指定的 [Nullable](../nullable/) 对象表示的值，方法是对这些值应用 [operator!=()](./)。
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator!=(const T1 &some, const Nullable<T2> &other)
@@ -181,9 +181,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果比较值不相等则为 True，否则为 false
+如果比较值不相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -191,7 +191,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 ## System::operator!=(const X *, const SmartPtr\<Y\>\&) method
 
 
-智能指针与普通 (C) 指针的相等性比较。
+将智能指针与简单（C）指针进行相等性比较。
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator!=(const X *x, const SmartPtr<Y> &y)
@@ -212,7 +212,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 如果指针匹配则为 False，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -221,7 +221,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 ## System::operator!=(SmartPtr\<X\> const\&, std::nullptr_t) method
 
 
-检查智能指针是否为非空。
+检查智能指针是否不为 null。
 
 ```cpp
 template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
@@ -234,13 +234,13 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | SmartPtr\<X\> const\& | 待检查的指针。 |
+| x | SmartPtr\\<X\\> const\\& | 要检查的指针。 |
 
 ### ReturnValue
 
-如果指针为 null 则为 False，否则为 true。
+如果指针为 null 则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -254,7 +254,7 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 bool System::operator!=(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -275,9 +275,9 @@ template<typename T> bool System::operator!=(std::nullptr_t, const Nullable<T> &
 
 ### ReturnValue
 
-如果指定对象表示非 null 值则为 True，否则为 false
+如果指定的对象表示非 null 值则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -294,13 +294,13 @@ bool System::operator!=(std::nullptr_t, const String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | std::nullptr_t | 待检查的 [String](../string/) |
+| str | std::nullptr_t | [String](../string/) 要检查的。 |
 
 ### ReturnValue
 
 如果字符串为 null 则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -314,7 +314,7 @@ bool System::operator!=(std::nullptr_t, const String &str)
 bool System::operator!=(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -322,7 +322,7 @@ bool System::operator!=(std::nullptr_t, DateTime)
 ## System::operator!=(std::nullptr_t, SmartPtr\<X\> const\&) method
 
 
-检查智能指针是否为非空。
+检查智能指针是否不为 null。
 
 ```cpp
 template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
@@ -335,13 +335,13 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | std::nullptr_t | 待检查的指针。 |
+| x | std::nullptr_t | 要检查的指针。 |
 
 ### ReturnValue
 
-如果指针为 null 则为 False，否则为 true。
+如果指针为 null 则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -355,7 +355,7 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 bool System::operator!=(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
@@ -376,14 +376,14 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| left | T\& | 用于比较的 [String](../string/) 指针。 |
+| left | T\& | [String](../string/) 用于比较的指针。 |
 | right | const String\& | [String](../string/) 用于比较。 |
 
 ### ReturnValue
 
 如果字符串匹配则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)

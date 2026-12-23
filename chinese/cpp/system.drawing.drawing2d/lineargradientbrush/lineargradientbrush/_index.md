@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush 构造函数"
 linktitle: "LinearGradientBrush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush 构造函数。在 C++ 中构造 LinearGradientBrush 的新实例。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush 构造函数。 在 C++ 中构造 LinearGradientBrush 的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ## LinearGradientBrush::LinearGradientBrush(const Point\&, const Point\&, const Color\&, const Color\&) constructor
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
+构造一个新的[LinearGradientBrush](../)实例。
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point &point1, const Point &point2, const Color &color1, const Color &color2)
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 | color1 | const Color\& | 渐变的起始颜色 |
 | color2 | const Color\& | 渐变的结束颜色 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../../system.drawing/point/)
 * Class [Color](../../../system.drawing/color/)
@@ -50,8 +50,8 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## 备注
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
-## 另见
+构造一个新的[LinearGradientBrush](../)实例。
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [Color](../../../system.drawing/color/)
@@ -61,7 +61,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, float, bool) constructor
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
+构造一个新的[LinearGradientBrush](../)实例。
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -73,10 +73,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const Rectangle\& | 渐变的边界矩形 |
 | color1 | const Color\& | 渐变的起始颜色 |
 | color2 | const Color\& | 渐变的结束颜色 |
-| 角度 | float | 渐变方向线的角度；以度为单位，顺时针从 x 轴测量 |
+| angle | float | 渐变方向线的角度；以度为单位，顺时针从 x 轴测量 |
 | isAngleScaleable | bool | 指定渐变的角度是否受刷子关联的变换影响 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../../system.drawing/rectangle/)
 * Class [Color](../../../system.drawing/color/)
@@ -86,7 +86,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
+构造一个新的[LinearGradientBrush](../)实例。
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -100,7 +100,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | color2 | const Color\& | 渐变的结束颜色 |
 | linearGradientMode | LinearGradientMode | 渐变方向 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../../system.drawing/rectangle/)
 * Class [Color](../../../system.drawing/color/)
@@ -111,7 +111,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, float, bool) constructor
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
+构造一个新的[LinearGradientBrush](../)实例。
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -123,10 +123,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const RectangleF\& | 渐变的边界矩形 |
 | color1 | const Color\& | 渐变的起始颜色 |
 | color2 | const Color\& | 渐变的结束颜色 |
-| 角度 | float | 渐变方向线的角度；以度为单位，顺时针从 x 轴测量 |
+| angle | float | 渐变方向线的角度；以度为单位，顺时针从 x 轴测量 |
 | isAngleScaleable | bool | 指定渐变的角度是否受刷子关联的变换影响 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../../system.drawing/rectanglef/)
 * Class [Color](../../../system.drawing/color/)
@@ -136,7 +136,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-构造一个新的 [LinearGradientBrush](../) 实例。
+构造一个新的[LinearGradientBrush](../)实例。
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -150,7 +150,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | color2 | const Color\& | 渐变的结束颜色 |
 | linearGradientMode | LinearGradientMode | 渐变方向 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../../system.drawing/rectanglef/)
 * Class [Color](../../../system.drawing/color/)

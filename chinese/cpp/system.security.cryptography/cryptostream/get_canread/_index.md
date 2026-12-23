@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/cryptostream/get_canread/
 ## CryptoStream::get_CanRead method
 
 
-检查流是否可读。
+检查流是否可读取。
 
 ```cpp
 bool System::Security::Cryptography::CryptoStream::get_CanRead() const override
@@ -19,9 +19,9 @@ bool System::Security::Cryptography::CryptoStream::get_CanRead() const override
 
 ### ReturnValue
 
-如果流是使用 [CryptoStreamMode::Read](../../cryptostreammode/) 创建的，则为 true；否则为 false。
+如果流是使用 [CryptoStreamMode::Read](../../cryptostreammode/) 创建的则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

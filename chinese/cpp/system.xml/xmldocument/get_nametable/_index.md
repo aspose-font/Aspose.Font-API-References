@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_NameTable 方法"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_NameTable 方法。返回此实现关联的 XmlNameTable（C++）。"
+description: "System::Xml::XmlDocument::get_NameTable 方法。返回与此实现关联的 XmlNameTable（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.xml/xmldocument/get_nametable/
@@ -19,9 +19,9 @@ SharedPtr<XmlNameTable> System::Xml::XmlDocument::get_NameTable()
 
 ### ReturnValue
 
-一个[XmlNameTable](../../xmlnametable/)，可用于获取文档中字符串的原子化版本。
+一个 [XmlNameTable](../../xmlnametable/) ，使您能够获取文档中字符串的原子化版本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

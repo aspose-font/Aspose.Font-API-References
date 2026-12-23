@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType 方法"
 linktitle: "get_BaseXmlSchemaType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType 方法。返回在 C++ 中此模式类型的基类型的编译后值。"
+description: "System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType 方法。返回此模式类型在 C++ 中的基类型的编译后值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschematype/get_basexmlschematype/
@@ -21,10 +21,9 @@ SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaTy
 
 一个表示此模式类型基类型的 [XmlSchemaType](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

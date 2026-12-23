@@ -21,7 +21,7 @@ static System::Net::Security::EncryptionPolicy System::Net::ServicePointManager:
 
 当前实例使用的加密策略。
 
-## 另见
+## 另请参阅
 
 * Enum [EncryptionPolicy](../../../system.net.security/encryptionpolicy/)
 * Class [ServicePointManager](../)

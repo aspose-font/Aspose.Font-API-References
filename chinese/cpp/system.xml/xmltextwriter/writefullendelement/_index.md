@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml/xmltextwriter/writefullendelement/
 ## XmlTextWriter::WriteFullEndElement method
 
 
-关闭一个元素并弹出相应的命名空间范围。
+关闭一个元素并弹出相应的命名空间作用域。
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteFullEndElement() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

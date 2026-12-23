@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize(in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要使用的密钥大小。 |
+| value | int32_t | 要使用的密钥大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

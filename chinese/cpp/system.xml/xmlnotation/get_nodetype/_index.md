@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNotation::get_NodeType 方法"
+title: "System::Xml::XmlNotation::get_NodeType method"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlNotation::get_NodeType 方法。返回当前节点的类型（C++）。"
@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlNotation::get_NodeType() override
 
 节点类型。对于 [XmlNotation](../) 节点，值为 [XmlNodeType::Notation](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlNotation](../)

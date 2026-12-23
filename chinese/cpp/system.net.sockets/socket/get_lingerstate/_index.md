@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_LingerState 方法"
 linktitle: "get_LingerState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_LingerState 方法。 获取一个值，指示套接字是否会延迟关闭以尝试发送所有未完成的数据（在 C++ 中）。"
+description: "System::Net::Sockets::Socket::get_LingerState 方法。获取一个值，指示套接字是否会延迟关闭以尝试发送所有未决数据（C++）。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.net.sockets/socket/get_lingerstate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/get_lingerstate/
 ## Socket::get_LingerState method
 
 
-获取指示套接字是否会延迟关闭以尝试发送所有挂起数据的值。
+获取一个值，指示套接字是否会延迟关闭以尝试发送所有未完成的数据。
 
 ```cpp
 System::SharedPtr<LingerOption> System::Net::Sockets::Socket::get_LingerState()
@@ -19,9 +19,9 @@ System::SharedPtr<LingerOption> System::Net::Sockets::Socket::get_LingerState()
 
 ### ReturnValue
 
-指示套接字是否会延迟关闭以尝试发送所有未完成数据的值。
+一个值，指示套接字是否会延迟关闭以尝试发送所有未决数据。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LingerOption](../../lingeroption/)

@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::set_Credentials 方法"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::set_Credentials 方法。设置与当前请求关联的身份验证信息（C++）。"
+description: "System::Net::WebRequest::set_Credentials 方法。设置与当前请求关联的身份验证信息（在 C++ 中）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.net/webrequest/set_credentials/
@@ -19,9 +19,9 @@ virtual void System::Net::WebRequest::set_Credentials(System::SharedPtr<ICredent
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<ICredentials\> | 要设置的身份验证信息。 |
+| value | System::SharedPtr\<ICredentials\> | 要设置的身份验证信息。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../icredentials/)

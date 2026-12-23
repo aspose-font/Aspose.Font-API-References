@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue 构造函数"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue constructor"
 linktitle: "MediaTypeWithQualityHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue 构造函数。用于在 C++ 中构造新实例。"
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue constructor. 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewithqualityheadervalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/mediatypewithqualityheadervalue/mediatypewi
 System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualityHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,9 +33,9 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mediaType | String | 媒体类型标头值的字符串表示形式。 |
+| mediaType | 字符串 | 媒体类型标头值的字符串表示。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [MediaTypeWithQualityHeaderValue](../)
@@ -53,10 +53,10 @@ System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::MediaTypeWithQualit
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mediaType | String | 媒体类型标头值的字符串表示形式。 |
+| mediaType | 字符串 | 媒体类型标头值的字符串表示。 |
 | 质量 | double | 质量值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [MediaTypeWithQualityHeaderValue](../)

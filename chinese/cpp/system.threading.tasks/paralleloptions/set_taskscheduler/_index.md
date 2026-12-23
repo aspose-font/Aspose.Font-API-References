@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/paralleloptions/set_taskscheduler/
 ## ParallelOptions::set_TaskScheduler method
 
 
-设置与此 [ParallelOptions](../) 实例关联的 [TaskScheduler](../../taskscheduler/)。
+设置此 [ParallelOptions](../) 实例关联的 [TaskScheduler](../../taskscheduler/)。
 
 ```cpp
 void System::Threading::Tasks::ParallelOptions::set_TaskScheduler(const SharedPtr<TaskScheduler> &value)
@@ -21,7 +21,7 @@ void System::Threading::Tasks::ParallelOptions::set_TaskScheduler(const SharedPt
 | --- | --- | --- |
 | value | const SharedPtr\<TaskScheduler\>\& | 用于调度任务的 [TaskScheduler](../../taskscheduler/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../../taskscheduler/)

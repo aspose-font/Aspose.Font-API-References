@@ -10,7 +10,7 @@ url: /zh/cpp/system.security/securityelement/get_text/
 ## SecurityElement::get_Text method
 
 
-获取标签的内部文本。
+获取标签内部文本。
 
 ```cpp
 String System::Security::SecurityElement::get_Text()
@@ -21,7 +21,7 @@ String System::Security::SecurityElement::get_Text()
 
 标签内部文本。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

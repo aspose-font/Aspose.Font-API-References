@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa 类"
 linktitle: "ECDsa"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsa 类。ECDsa 算法实现的基类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Security::Cryptography::ECDsa 类。ECDsa 算法实现的基类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.security.cryptography/ecdsa/
@@ -22,7 +22,7 @@ class ECDsa : public System::Security::Cryptography::AsymmetricAlgorithm
 | --- | --- |
 | static [Create](./create/)() | 创建默认的 ECDSA 算法实现。 |
 | static [Create](./create/)(const ECCurve\&) | 在指定曲线上使用新创建的密钥创建默认的 ECDSA 算法实现。 |
-| static [Create](./create/)(const ECParameters\&) | 使用指定的参数创建默认的 ECDSA 算法实现。 |
+| static [Create](./create/)(const ECParameters\&) | 使用指定参数创建默认的 ECDSA 算法实现。 |
 | static [Create](./create/)(const String\&) | 创建指定的 ECDSA 算法实现。 |
 | virtual [ExportExplicitParameters](./exportexplicitparameters/)(bool) | 导出显式参数。 |
 | virtual [ExportParameters](./exportparameters/)(bool) | 导出命名或显式参数。 |
@@ -38,7 +38,7 @@ class ECDsa : public System::Security::Cryptography::AsymmetricAlgorithm
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, int32_t, int32_t, const ByteArrayPtr\&, const HashAlgorithmName\&) | 验证指定数据的签名是否有效。 |
 | [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | 验证指定二进制流的签名是否有效。 |
 | virtual [VerifyHash](./verifyhash/)(ByteArrayPtr, ByteArrayPtr) | 检查数据签名。 |
-## 另见
+## 另请参阅
 
 * Class [AsymmetricAlgorithm](../asymmetricalgorithm/)
 * Namespace [System::Security::Cryptography](../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspParameters::CspParameters 构造函数"
 linktitle: "CspParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CspParameters::CspParameters 构造函数。C++ 中的构造函数。"
+description: "System::Security::Cryptography::CspParameters::CspParameters 构造函数。在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/cspparameters/cspparameters/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cspparameters/cspparameters/
 System::Security::Cryptography::CspParameters::CspParameters()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspParameters](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -35,7 +35,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn)
 | --- | --- | --- |
 | dwTypeIn | int | 提供程序类型代码；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [CspParameters](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -55,7 +55,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 | dwTypeIn | int | 提供程序类型代码；已忽略。 |
 | strProviderNameIn | const System::String\& | 提供程序名称；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CspParameters](../)
@@ -77,7 +77,7 @@ System::Security::Cryptography::CspParameters::CspParameters(int dwTypeIn, const
 | strProviderNameIn | const System::String\& | 提供程序名称；已忽略。 |
 | strContainerNameIn | const System::String\& | 容器名称；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CspParameters](../)

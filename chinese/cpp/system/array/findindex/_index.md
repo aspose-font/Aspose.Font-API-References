@@ -2,9 +2,9 @@
 title: "System::Array::FindIndex 方法"
 linktitle: "FindIndex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::FindIndex 方法。在 C++ 中搜索指定数组中满足指定谓词条件的第一个元素。"
+description: "System::Array::FindIndex 方法。搜索指定数组中满足指定谓词条件的第一个元素（C++）。"
 type: docs
-weight: 5300
+weight: 5500
 url: /zh/cpp/system/array/findindex/
 ---
 ## Array::FindIndex method
@@ -19,14 +19,14 @@ static int System::Array<T>::FindIndex(System::ArrayPtr<T> arr, System::Predicat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) 用于搜索元素的数组 |
-| 匹配 | System::Predicate\<T\> | 定义用于匹配数组元素条件的谓词 |
+| arr | System::ArrayPtr\<T\> | [Array](../) 用于在其中搜索元素 |
+| 匹配 | System::Predicate\<T\> | 一个谓词，用于定义匹配数组元素的条件 |
 
 ### ReturnValue
 
-满足谓词定义的条件的数组中第一个元素的索引；如果不存在则返回 -1
+如果数组中有满足谓词定义条件的元素，则返回该元素的索引；否则返回 -1
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [Predicate](../../predicate/)

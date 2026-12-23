@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId 方法"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId 方法。获取 PlatformId（在 C++ 中）。"
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId 方法。获取 C++ 中的 PlatformId。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/get_platformid/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/get_platformid/
 uint16_t Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfCMapFormatBaseTable](../)
 * Namespace [Aspose::Font::TtfCMapFormats](../../)

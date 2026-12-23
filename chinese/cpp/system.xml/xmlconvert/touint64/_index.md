@@ -25,7 +25,7 @@ static uint64_t System::Xml::XmlConvert::ToUInt64(const String &s)
 
 字符串的 [UInt64](../../../system/uint64/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

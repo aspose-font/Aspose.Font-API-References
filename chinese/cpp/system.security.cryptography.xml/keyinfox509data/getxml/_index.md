@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/getxml/
 SharedPtr<System::Xml::XmlElement> System::Security::Cryptography::Xml::KeyInfoX509Data::GetXml() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)
@@ -32,7 +32,7 @@ SharedPtr<System::Xml::XmlElement> System::Security::Cryptography::Xml::KeyInfoX
 SharedPtr<System::Xml::XmlElement> System::Security::Cryptography::Xml::KeyInfoX509Data::GetXml(SharedPtr<System::Xml::XmlDocument> xmlDocument) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

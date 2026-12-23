@@ -4,7 +4,7 @@ linktitle: "X509ChainStatusFlags"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Security::Cryptography::X509Certificates::X509ChainStatusFlags 枚举。"
 type: docs
-weight: 1800
+weight: 2100
 url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatusflags/
 ---
 ## X509ChainStatusFlags enum
@@ -34,20 +34,20 @@ enum class X509ChainStatusFlags
 | InvalidBasicConstraints | 1024 |  |
 | InvalidNameConstraints | 2048 |  |
 | HasNotSupportedNameConstraint | 4096 |  |
-| 未定义名称约束 | 8192 |  |
-| 未允许名称约束 | 16384 |  |
-| 已排除名称约束 | 32768 |  |
-| 部分链 | 65536 |  |
-| Ctl时间无效 | 131072 |  |
-| Ctl签名无效 | 262144 |  |
-| Ctl不适用于此用途 | 524288 |  |
-| 离线吊销 | 16777216 |  |
-| 无发行链策略 | 33554432 |  |
-| 明确不信任 | 67108864 |  |
-| 不支持关键扩展 | 134217728 |  |
-| 弱签名 | 1048576 |  |
+| HasNotDefinedNameConstraint | 8192 |  |
+| HasNotPermittedNameConstraint | 16384 |  |
+| HasExcludedNameConstraint | 32768 |  |
+| PartialChain | 65536 |  |
+| CtlNotTimeValid | 131072 |  |
+| CtlNotSignatureValid | 262144 |  |
+| CtlNotValidForUsage | 524288 |  |
+| OfflineRevocation | 16777216 |  |
+| NoIssuanceChainPolicy | 33554432 |  |
+| ExplicitDistrust | 67108864 |  |
+| HasNotSupportedCriticalExtension | 134217728 |  |
+| HasWeakSignature | 1048576 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography::X509Certificates](../)
 * Library [Aspose.Font for C++](../../)

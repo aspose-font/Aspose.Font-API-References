@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.specialized/bitvector32/idx_get/
 ## BitVector32::idx_get(BitVector32::Section) method
 
 
-获取指定区段的值。
+获取指定部分的值。
 
 ```cpp
 int32_t System::Collections::Specialized::BitVector32::idx_get(BitVector32::Section section)
@@ -19,9 +19,9 @@ int32_t System::Collections::Specialized::BitVector32::idx_get(BitVector32::Sect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| section | BitVector32::Section | 指定的段。 |
+| 段 | BitVector32::Section | 指定的段。 |
 
-## 另见
+## 另请参阅
 
 * Class [Section](../section/)
 * Class [BitVector32](../)
@@ -41,7 +41,7 @@ bool System::Collections::Specialized::BitVector32::idx_get(int32_t bit)
 | --- | --- | --- |
 | 位 | int32_t | 指定的位。 |
 
-## 另见
+## 另请参阅
 
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)

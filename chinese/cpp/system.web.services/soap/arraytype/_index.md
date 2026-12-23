@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/arraytype/
 ## ArrayType field
 
 
-‘[Array](../../../system/array/)’ 后缀的字符串表示形式。
+[Array](../../../system/array/) 后缀的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::ArrayType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

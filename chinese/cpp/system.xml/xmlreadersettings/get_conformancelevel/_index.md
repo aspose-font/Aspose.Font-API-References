@@ -21,7 +21,7 @@ System::Xml::ConformanceLevel System::Xml::XmlReaderSettings::get_ConformanceLev
 
 枚举值之一，指定 XML 阅读器将强制执行的合规级别。默认值为 [ConformanceLevel::Document](../../conformancelevel/)。
 
-## 另见
+## 另请参阅
 
 * Enum [ConformanceLevel](../../conformancelevel/)
 * Class [XmlReaderSettings](../)

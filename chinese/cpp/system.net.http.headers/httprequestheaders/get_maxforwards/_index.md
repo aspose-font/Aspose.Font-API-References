@@ -21,7 +21,7 @@ Nullable<int32_t> System::Net::Http::Headers::HttpRequestHeaders::get_MaxForward
 
 'Max-Forwards' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpRequestHeaders](../)

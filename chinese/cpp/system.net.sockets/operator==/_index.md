@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/operator==/
 bool System::Net::Sockets::operator==(IPPacketInformation left, IPPacketInformation right)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPPacketInformation](../ippacketinformation/)
 * Namespace [System::Net::Sockets](../)

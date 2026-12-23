@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_Offset 方法"
 linktitle: "get_Offset"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_Offset 方法。获取 C++ 中流内部的偏移量。"
+description: "Aspose::Font::Sources::FontFileDefinition::get_Offset 方法。获取 C++ 中流内的偏移量。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_offset/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_offset/
 int64_t Aspose::Font::Sources::FontFileDefinition::get_Offset() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)

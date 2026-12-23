@@ -21,7 +21,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()
 
 属性所属的 [XmlElement](../../xmlelement/)，如果该属性不属于任何 [XmlElement](../../xmlelement/)，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../xmlelement/)

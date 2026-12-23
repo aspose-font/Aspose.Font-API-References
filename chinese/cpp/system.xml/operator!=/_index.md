@@ -19,14 +19,14 @@ bool System::Xml::operator!=(const SharedPtr<XmlQualifiedName> &a, const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| a | const SharedPtr\<XmlQualifiedName\>\& | 一个用于比较的 [XmlQualifiedName](../xmlqualifiedname/)。 |
-| b | const SharedPtr\<XmlQualifiedName\>\& | 一个用于比较的 [XmlQualifiedName](../xmlqualifiedname/)。 |
+| a | const SharedPtr\<XmlQualifiedName\>\& | 要比较的 [XmlQualifiedName](../xmlqualifiedname/)。 |
+| b | const SharedPtr\<XmlQualifiedName\>\& | 要比较的 [XmlQualifiedName](../xmlqualifiedname/)。 |
 
 ### ReturnValue
 
 **true** if the name and namespace values for the two objects differ; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [XmlQualifiedName](../xmlqualifiedname/)

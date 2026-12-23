@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/thread/memorybarrier/
 static void System::Threading::Thread::MemoryBarrier()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

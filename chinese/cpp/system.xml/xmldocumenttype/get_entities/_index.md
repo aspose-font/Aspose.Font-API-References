@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentType::get_Entities 方法"
 linktitle: "get_Entities"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentType::get_Entities 方法。返回文档类型声明中声明的 XmlEntity 节点集合（C++）。"
+description: "System::Xml::XmlDocumentType::get_Entities 方法。返回在 C++ 中文档类型声明中声明的 XmlEntity 节点集合。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml/xmldocumenttype/get_entities/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocumenttype/get_entities/
 ## XmlDocumentType::get_Entities method
 
 
-返回文档类型声明中声明的 [XmlEntity](../../xmlentity/) 节点集合。
+返回在文档类型声明中声明的 [XmlEntity](../../xmlentity/) 节点集合。
 
 ```cpp
 SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Entities()
@@ -21,7 +21,7 @@ SharedPtr<XmlNamedNodeMap> System::Xml::XmlDocumentType::get_Entities()
 
 一个包含 [XmlEntity](../../xmlentity/) 节点的 [XmlNamedNodeMap](../../xmlnamednodemap/)。返回的 [XmlNamedNodeMap](../../xmlnamednodemap/) 为只读。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNamedNodeMap](../../xmlnamednodemap/)

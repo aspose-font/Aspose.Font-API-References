@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator 方法"
 linktitle: "set_CurrencyGroupSeparator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator 方法。设置 C++ 中的货币分组分隔符。"
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator 方法。设置 C++ 中的货币组分隔符。"
 type: docs
 weight: 3500
 url: /zh/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 货币组分隔符。 |
+| value | const String\& | 货币组分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

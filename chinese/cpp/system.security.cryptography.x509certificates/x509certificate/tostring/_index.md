@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString 方法。以文本格式在 C++ 中返回证书信息。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString 方法。以文本格式返回证书信息，使用 C++。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/tostring/
@@ -21,7 +21,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::ToStri
 
 证书信息。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
@@ -39,13 +39,13 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 详细 | bool | true 表示显示额外的证书信息。 |
+| verbose | bool | true 表示显示额外的证书信息。 |
 
 ### ReturnValue
 
 证书信息。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)

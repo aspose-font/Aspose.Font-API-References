@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue 构造函数"
 linktitle: "RetryConditionHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/retryconditionheadervalue/retryconditionheadervalue/
@@ -19,9 +19,9 @@ System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 日期 | DateTimeOffset | 日期值。 |
+| 日期 | DateTimeOffset | 该日期值。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [RetryConditionHeaderValue](../)
@@ -39,9 +39,9 @@ System::Net::Http::Headers::RetryConditionHeaderValue::RetryConditionHeaderValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| delta | TimeSpan | 增量值。 |
+| 差值 | TimeSpan | 该增量值。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [RetryConditionHeaderValue](../)

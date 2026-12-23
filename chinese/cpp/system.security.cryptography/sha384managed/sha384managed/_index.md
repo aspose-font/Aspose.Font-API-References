@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/sha384managed/sha384managed/
 System::Security::Cryptography::SHA384Managed::SHA384Managed()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SHA384Managed](../)
 * Namespace [System::Security::Cryptography](../../)

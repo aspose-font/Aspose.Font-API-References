@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.exceptions/fontnotsupportedoperationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontNotSupportedOperationException =  System::ExceptionWrapper<Details_FontNotSupportedOperationException>
+using Aspose::Font::Exceptions::FontNotSupportedOperationException = System::ExceptionWrapper<Details_FontNotSupportedOperationException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Exceptions](../)
 * Library [Aspose.Font for C++](../../)

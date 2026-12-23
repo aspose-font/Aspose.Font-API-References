@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfheadtable/get_magicnumber/
 uint32_t Aspose::Font::TtfTables::TtfHeadTable::get_MagicNumber() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfHeadTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

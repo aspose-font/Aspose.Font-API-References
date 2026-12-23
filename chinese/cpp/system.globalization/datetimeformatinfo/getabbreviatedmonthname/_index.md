@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/getabbreviatedmonthname/
 ## DateTimeFormatInfo::GetAbbreviatedMonthName method
 
 
-获取月份的缩写名称。
+获取缩写月份名称。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName(int month) const
@@ -25,7 +25,7 @@ String System::Globalization::DateTimeFormatInfo::GetAbbreviatedMonthName(int mo
 
 月份名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

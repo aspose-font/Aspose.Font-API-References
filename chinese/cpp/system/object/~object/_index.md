@@ -1,5 +1,5 @@
 ---
-title: "System::Object::~Object method"
+title: "System::Object::~Object 方法"
 linktitle: "~Object"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Object::~Object 方法。销毁对象。释放 C++ 中的所有内部数据结构。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/object/~object/
 virtual System::Object::~Object()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

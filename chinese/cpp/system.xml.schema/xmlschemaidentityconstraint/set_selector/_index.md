@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector 方法"
 linktitle: "set_Selector"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector 方法。 在 C++ 中设置 XPath 表达式选择器元素。"
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector 方法。设置 C++ 中的 XPath 表达式选择器元素。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemaidentityconstraint/set_selector/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector(const Shared
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaXPath\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaXPath\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaXPath](../../xmlschemaxpath/)

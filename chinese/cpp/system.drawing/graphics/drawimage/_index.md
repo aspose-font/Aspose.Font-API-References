@@ -17,7 +17,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -41,12 +41,17 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destPoints | const ArrayPtr\<Point\>\& | 一个数组，包含三个点，这些点定义了绘图表面上用于绘制图像的平行四边形。 |
-| srcRect | 矩形 | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
-| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | 指定图像的着色和伽马信息。 |
+| destPoints | const ArrayPtr\<Point\>\& | 一个数组，包含三个点，用于在绘图表面上定义一个平行四边形，以绘制图像 |
+| srcRect | 矩形 | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
+| imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -68,7 +73,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -87,7 +92,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -111,9 +116,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const R
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| rect | const Rectangle\& | 用于绘制图像的矩形。 |
+| rect | const Rectangle\& | 用于绘制图像的矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -134,9 +139,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const R
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| rect | const RectangleF\& | 用于绘制图像的矩形。 |
+| rect | const RectangleF\& | 用于绘制图像的矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -159,7 +164,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | 图像 | const SharedPtr\<Image\>\& | IGNORED |
 | destPoints | const System::ArrayPtr\<Point\>\& | IGNORED |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -181,12 +186,17 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destPoints | const System::ArrayPtr\<PointF\>\& | 一个数组，包含三个点，这些点定义了绘图表面上用于绘制图像的平行四边形。 |
-| srcRect | const RectangleF\& | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息。 |
+| destPoints | const System::ArrayPtr\<PointF\>\& | 一个数组，包含三个点，用于在绘图表面上定义一个平行四边形，以绘制图像 |
+| srcRect | const RectangleF\& | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -211,12 +221,17 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destPoints | const System::Details::ArrayView\<PointF\>\& | 一个数组视图，包含三个点，这些点定义了绘图表面上用于绘制图像的平行四边形。 |
-| srcRect | const RectangleF\& | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息。 |
+| destPoints | const System::Details::ArrayView\<PointF\>\& | 一个数组视图，包含三个点，用于在绘图表面上定义一个平行四边形，以绘制图像 |
+| srcRect | const RectangleF\& | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -240,12 +255,17 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destPoints | const System::Details::StackArray\<PointF, N\>\& | 一个堆栈数组，包含三个点，这些点定义了绘图表面上用于绘制图像的平行四边形。 |
-| srcRect | const RectangleF\& | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息。 |
+| destPoints | const System::Details::StackArray\<PointF, N\>\& | 一个堆栈数组，包含三个点，用于在绘图表面上定义一个平行四边形，以绘制图像 |
+| srcRect | const RectangleF\& | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -269,10 +289,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | float | 已绘制图像左上角的 X 坐标 |
-| y | float | 已绘制图像左上角的 Y 坐标 |
+| x | float | 绘制图像左上角的 X 坐标 |
+| y | float | 绘制图像左上角的 Y 坐标 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -282,7 +302,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, float, float, float, float) method
 
 
-将指定的图像绘制到指定的矩形内。
+将指定的图像绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x, float y, float width, float height)
@@ -292,12 +312,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | float | 绘制图像的矩形左上角的 X 坐标。 |
-| y | float | 绘制图像的矩形左上角的 Y 坐标。 |
-| width | float | 绘制图像的矩形的宽度。 |
-| height | float | 绘制图像的矩形的高度。 |
+| x | float | 绘制图像的矩形左上角的 X 坐标 |
+| y | float | 绘制图像的矩形左上角的 Y 坐标 |
+| 宽度 | float | 绘制图像的矩形的宽度 |
+| 高度 | float | 绘制图像的矩形的高度 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -317,12 +337,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | float | 绘制图像的矩形左上角的 X 坐标。 |
-| y | float | 绘制图像的矩形左上角的 Y 坐标。 |
-| srcRect | RectangleF | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
+| x | float | 绘制图像的矩形左上角的 X 坐标 |
+| y | float | 绘制图像的矩形左上角的 Y 坐标 |
+| srcRect | RectangleF | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -344,10 +364,10 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | int | 已绘制图像左上角的 X 坐标 |
-| y | int | 已绘制图像左上角的 Y 坐标 |
+| x | int | 绘制图像左上角的 X 坐标 |
+| y | int | 绘制图像左上角的 Y 坐标 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -357,7 +377,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, int, int, int, int) method
 
 
-将指定的图像绘制到指定的矩形内。
+将指定的图像绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, int y, int width, int height)
@@ -367,12 +387,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | int | 绘制图像的矩形左上角的 X 坐标。 |
-| y | int | 绘制图像的矩形左上角的 Y 坐标。 |
-| width | int | 绘制图像的矩形的宽度。 |
-| height | int | 绘制图像的矩形的高度。 |
+| x | int | 绘制图像的矩形左上角的 X 坐标 |
+| y | int | 绘制图像的矩形左上角的 Y 坐标 |
+| 宽度 | int | 绘制图像的矩形的宽度 |
+| 高度 | int | 绘制图像的矩形的高度 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -392,12 +412,12 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| x | int | 绘制图像的矩形左上角的 X 坐标。 |
-| y | int | 绘制图像的矩形左上角的 Y 坐标。 |
-| srcRect | 矩形 | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
+| x | int | 绘制图像的矩形左上角的 X 坐标 |
+| y | int | 绘制图像的矩形左上角的 Y 坐标 |
+| srcRect | 矩形 | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -419,9 +439,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Point p
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| pt | Point | 绘制图像左上角的位置 |
+| pt | Point | 已绘制图像左上角的位置 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -442,9 +462,9 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, PointF 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| pt | PointF | 绘制图像左上角的位置 |
+| pt | PointF | 已绘制图像左上角的位置 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -455,7 +475,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, PointF 
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Rectangle, float, float, float, float, GraphicsUnit) method
 
 
-将指定图像的指定区域绘制到指定的矩形内。
+将指定图像的指定区域绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectangle destRect, float srcX, float srcY, float srcWidth, float srcHeight, GraphicsUnit srcUnit)
@@ -465,14 +485,14 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | 矩形 | 用于绘制图像的矩形。 |
-| srcX | float | 指定要绘制的图像部分的矩形左上角的 X 坐标 |
-| srcY | float | 指定要绘制的图像部分的矩形左上角的 Y 坐标 |
-| srcWidth | float | 指定要绘制的图像部分的矩形左上角的宽度 |
-| srcHeight | float | 指定要绘制的图像部分的矩形左上角的高度 |
-| srcUnit | GraphicsUnit | 参数 **srcX**, **srcY**, **srcWidth** 和 **srcHeight** 所使用的测量单位 |
+| destRect | 矩形 | 用于绘制图像的矩形 |
+| srcX | float | 指定要绘制图像部分的矩形左上角的 X 坐标 |
+| srcY | float | 指定要绘制图像部分的矩形左上角的 Y 坐标 |
+| srcWidth | float | 指定要绘制图像部分的矩形的宽度 |
+| srcHeight | float | 指定要绘制图像部分的矩形的高度 |
+| srcUnit | GraphicsUnit | 参数 **srcX**、**srcY**、**srcWidth** 和 **srcHeight** 所使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -484,7 +504,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Rectangle, float, float, float, float, GraphicsUnit, const Imaging::ImageAttributesPtr\&) method
 
 
-将指定图像的指定区域绘制到指定的矩形内。
+将指定图像的指定区域绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectangle destRect, float srcX, float srcY, float srcWidth, float srcHeight, GraphicsUnit srcUnit, const Imaging::ImageAttributesPtr &imgAttributes)
@@ -494,15 +514,20 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | 矩形 | 用于绘制图像的矩形。 |
-| srcX | float | 指定要绘制的图像部分的矩形左上角的 X 坐标 |
-| srcY | float | 指定要绘制的图像部分的矩形左上角的 Y 坐标 |
-| srcWidth | float | 指定要绘制的图像部分的矩形左上角的宽度 |
-| srcHeight | float | 指定要绘制的图像部分的矩形左上角的高度 |
-| srcUnit | GraphicsUnit | 参数 **srcX**, **srcY**, **srcWidth** 和 **srcHeight** 所使用的测量单位 |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息。 |
+| destRect | 矩形 | 用于绘制图像的矩形 |
+| srcX | float | 指定要绘制图像部分的矩形左上角的 X 坐标 |
+| srcY | float | 指定要绘制图像部分的矩形左上角的 Y 坐标 |
+| srcWidth | float | 指定要绘制图像部分的矩形的宽度 |
+| srcHeight | float | 指定要绘制图像部分的矩形的高度 |
+| srcUnit | GraphicsUnit | 参数 **srcX**、**srcY**、**srcWidth** 和 **srcHeight** 所使用的测量单位 |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -522,7 +547,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -543,7 +568,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -557,7 +582,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Rectangle, int, int, int, int, GraphicsUnit) method
 
 
-将指定图像的指定区域绘制到指定的矩形内。
+将指定图像的指定区域绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectangle destRect, int srcX, int srcY, int srcWidth, int srcHeight, GraphicsUnit srcUnit)
@@ -567,14 +592,14 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | 矩形 | 用于绘制图像的矩形。 |
-| srcX | int | 指定要绘制的图像部分的矩形左上角的 X 坐标 |
-| srcY | int | 指定要绘制的图像部分的矩形左上角的 Y 坐标 |
-| srcWidth | int | 指定要绘制的图像部分的矩形左上角的宽度 |
-| srcHeight | int | 指定要绘制的图像部分的矩形左上角的高度 |
-| srcUnit | GraphicsUnit | 参数 **srcX**, **srcY**, **srcWidth** 和 **srcHeight** 所使用的测量单位 |
+| destRect | 矩形 | 用于绘制图像的矩形 |
+| srcX | int | 指定要绘制图像部分的矩形左上角的 X 坐标 |
+| srcY | int | 指定要绘制图像部分的矩形左上角的 Y 坐标 |
+| srcWidth | int | 指定要绘制图像部分的矩形的宽度 |
+| srcHeight | int | 指定要绘制图像部分的矩形的高度 |
+| srcUnit | GraphicsUnit | 参数 **srcX**、**srcY**、**srcWidth** 和 **srcHeight** 所使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -586,7 +611,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ## Graphics::DrawImage(const SharedPtr\<Image\>\&, Rectangle, int, int, int, int, GraphicsUnit, const Imaging::ImageAttributesPtr\&) method
 
 
-将指定图像的指定区域绘制到指定的矩形内。
+将指定图像的指定区域绘制到指定的矩形中。
 
 ```cpp
 void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectangle destRect, int srcX, int srcY, int srcWidth, int srcHeight, GraphicsUnit srcUnit, const Imaging::ImageAttributesPtr &imgAttributes)
@@ -596,15 +621,20 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | 矩形 | 用于绘制图像的矩形。 |
-| srcX | int | 指定要绘制的图像部分的矩形左上角的 X 坐标 |
-| srcY | int | 指定要绘制的图像部分的矩形左上角的 Y 坐标 |
-| srcWidth | int | 指定要绘制的图像部分的矩形左上角的宽度 |
-| srcHeight | int | 指定要绘制的图像部分的矩形左上角的高度 |
-| srcUnit | GraphicsUnit | 参数 **srcX**, **srcY**, **srcWidth** 和 **srcHeight** 所使用的测量单位 |
-| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息。 |
+| destRect | 矩形 | 用于绘制图像的矩形 |
+| srcX | int | 指定要绘制图像部分的矩形左上角的 X 坐标 |
+| srcY | int | 指定要绘制图像部分的矩形左上角的 Y 坐标 |
+| srcWidth | int | 指定要绘制图像部分的矩形的宽度 |
+| srcHeight | int | 指定要绘制图像部分的矩形的高度 |
+| srcUnit | GraphicsUnit | 参数 **srcX**、**srcY**、**srcWidth** 和 **srcHeight** 所使用的测量单位 |
+| imgAttributes | const Imaging::ImageAttributesPtr\& | 指定图像的着色和伽马信息 |
+## 备注
 
-## 另见
+
+
+当前，仅应用 Default 和 [Bitmap](../../bitmap/) 颜色键设置。
+
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -624,7 +654,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -645,7 +675,7 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -669,11 +699,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | 矩形 | 用于绘制图像的矩形。 |
-| srcRect | 矩形 | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
+| destRect | 矩形 | 用于绘制图像的矩形 |
+| srcRect | 矩形 | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -695,11 +725,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图像 | const SharedPtr\<Image\>\& | 要绘制的图像 |
-| destRect | RectangleF | 用于绘制图像的矩形。 |
-| srcRect | RectangleF | 一个矩形，定义了要绘制的指定图像的区域。 |
-| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位。 |
+| destRect | RectangleF | 用于绘制图像的矩形 |
+| srcRect | RectangleF | 一个矩形，定义要绘制的指定图像的区域 |
+| srcUnit | GraphicsUnit | **srcRect** 参数使用的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)

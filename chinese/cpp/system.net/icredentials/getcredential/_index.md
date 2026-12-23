@@ -20,12 +20,12 @@ virtual System::SharedPtr<NetworkCredential> System::Net::ICredentials::GetCrede
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | 客户端提供身份验证类型的 URI。 |
-| authType | String | 身份验证类型。 |
+| authType | 字符串 | 身份验证类型。 |
 ## 备注
 
 
 返回指定 URI 和身份验证类型的凭据。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NetworkCredential](../../networkcredential/)

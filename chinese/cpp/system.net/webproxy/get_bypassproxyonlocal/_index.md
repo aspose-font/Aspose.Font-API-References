@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::get_BypassProxyOnLocal method"
 linktitle: "get_BypassProxyOnLocal"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebProxy::get_BypassProxyOnLocal method. 获取一个值，指示在 C++ 中是否必须对本地地址使用代理服务器。"
+description: "System::Net::WebProxy::get_BypassProxyOnLocal 方法。获取一个值，指示在 C++ 中是否必须对本地地址使用代理服务器。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/webproxy/get_bypassproxyonlocal/
@@ -21,7 +21,7 @@ bool System::Net::WebProxy::get_BypassProxyOnLocal()
 
 指示是否必须对本地地址使用代理服务器的值。
 
-## 另见
+## 另请参阅
 
 * Class [WebProxy](../)
 * Namespace [System::Net](../../)

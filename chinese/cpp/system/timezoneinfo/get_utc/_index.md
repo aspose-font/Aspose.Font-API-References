@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::get_Utc 方法"
 linktitle: "get_Utc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::get_Utc 方法。返回一个表示 UTC 时区的 TimeZoneInfo 实例（在 C++ 中）。"
+description: "System::TimeZoneInfo::get_Utc 方法。返回表示 UTC 时区的 TimeZoneInfo 实例（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system/timezoneinfo/get_utc/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_utc/
 static TimeZoneInfoPtr System::TimeZoneInfo::get_Utc()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [TimeZoneInfo](../)

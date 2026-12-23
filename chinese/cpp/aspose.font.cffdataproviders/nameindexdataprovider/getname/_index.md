@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName 方法"
 linktitle: "GetName"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName 方法。获取指定索引处的字体名称（C++）。"
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName 方法。获取 C++ 中指定索引处字体的名称。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.cffdataproviders/nameindexdataprovider/getname/
@@ -25,7 +25,7 @@ virtual System::String Aspose::Font::CffDataProviders::NameIndexDataProvider::Ge
 
 [Font](../../../aspose.font/font/) name
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameIndexDataProvider](../)

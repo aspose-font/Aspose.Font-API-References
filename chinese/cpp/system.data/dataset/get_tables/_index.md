@@ -24,7 +24,7 @@ System::SharedPtr<DataTableCollection> System::Data::DataSet::get_Tables()
 
 
 获取数据集中存在的表。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataTableCollection](../../datatablecollection/)

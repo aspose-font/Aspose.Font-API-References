@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/set_contentmd5/
 ## HttpContentHeaders::set_ContentMD5 method
 
 
-设置 'Content-MD5' 标头的值。
+设置 'Content-MD5' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5(System::ArrayPtr<uint8_t> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5(System::Arra
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::ArrayPtr\<uint8_t\> | 将要设置的值。 |
+| value | System::ArrayPtr\<uint8_t\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpContentHeaders](../)

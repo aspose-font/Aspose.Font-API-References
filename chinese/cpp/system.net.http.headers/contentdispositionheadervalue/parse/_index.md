@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse 方法。将传入的字符串转换为 C++ 中 ContentDispositionHeaderValue 类的实例。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse 方法。将传入的字符串转换为 C++ 中的 ContentDispositionHeaderValue 类实例。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
@@ -19,16 +19,15 @@ static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Heade
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
+| 输入 | 字符串 | 要解析的字符串。 |
 
 ### ReturnValue
 
-[ContentDispositionHeaderValue](../) 类的实例。
+一个 [ContentDispositionHeaderValue](../) 类的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

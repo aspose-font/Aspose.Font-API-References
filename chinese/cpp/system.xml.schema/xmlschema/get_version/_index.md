@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchema::get_Version()
 
 ### ReturnValue
 
-模式的版本。默认值为 [String::Empty](../../../system/string/empty/)。
+模式的版本。默认值是 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchema](../)

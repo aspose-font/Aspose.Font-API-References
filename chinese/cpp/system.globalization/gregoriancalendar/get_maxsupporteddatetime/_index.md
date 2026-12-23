@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime 方法"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime 方法。在 C++ 中日历支持的最大时间点。"
+description: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime 方法。该日历在 C++ 中支持的最大时间点。"
 type: docs
 weight: 600
 url: /zh/cpp/system.globalization/gregoriancalendar/get_maxsupporteddatetime/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/gregoriancalendar/get_maxsupporteddatetime/
 DateTime System::Globalization::GregorianCalendar::get_MaxSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [GregorianCalendar](../)

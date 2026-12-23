@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphics/fillrectangles/
 ## Graphics::FillRectangles(const SharedPtr\<Brush\>\&, const ArrayPtr\<Rectangle\>\&) method
 
 
-使用指定的画笔填充一系列矩形。
+使用指定的画刷填充一系列矩形。
 
 ```cpp
 void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, const ArrayPtr<Rectangle> &rects)
@@ -22,7 +22,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 | 画刷 | const SharedPtr\<Brush\>\& | 用于填充矩形的画刷 |
 | rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) 用于绘制的矩形数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
@@ -34,7 +34,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 ## Graphics::FillRectangles(const SharedPtr\<Brush\>\&, const ArrayPtr\<RectangleF\>\&) method
 
 
-使用指定的画笔填充一系列矩形。
+使用指定的画刷填充一系列矩形。
 
 ```cpp
 void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, const ArrayPtr<RectangleF> &rects)
@@ -46,7 +46,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 | 画刷 | const SharedPtr\<Brush\>\& | 用于填充矩形的画刷 |
 | rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) 用于绘制的矩形数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

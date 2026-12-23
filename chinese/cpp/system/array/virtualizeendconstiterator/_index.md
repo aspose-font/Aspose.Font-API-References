@@ -2,9 +2,9 @@
 title: "System::Array::virtualizeEndConstIterator 方法"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的结束常量迭代器实现。"
+description: "System::Array::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的结束 const 迭代器的实现。"
 type: docs
-weight: 4400
+weight: 4500
 url: /zh/cpp/system/array/virtualizeendconstiterator/
 ---
 ## Array::virtualizeEndConstIterator method
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeEndCon
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

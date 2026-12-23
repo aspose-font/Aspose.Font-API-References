@@ -2,7 +2,7 @@
 title: "System::Console::get_Error 方法"
 linktitle: "get_Error"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Console::get_Error 方法。返回指向表示 C++ 中标准错误流的对象的共享指针。"
+description: "System::Console::get_Error 方法。返回一个指向表示 C++ 中标准错误流的对象的共享指针。"
 type: docs
 weight: 200
 url: /zh/cpp/system/console/get_error/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/console/get_error/
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Error()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)

@@ -19,13 +19,13 @@ System::Threading::EventWaitHandle::EventWaitHandle(bool initialState, EventRese
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| initialState | bool | 为 true 表示已发信号，为 false 表示未发信号。 |
-| mode | EventResetMode | 重置事件的线程。 |
+| initialState | bool | True 表示已发信号，false 表示未发信号。 |
+| 模式 | EventResetMode | 重置事件的线程。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Enum [EventResetMode](../../eventresetmode/)
 * Class [EventWaitHandle](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor"
+title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet 构造函数"
 linktitle: "XmlSchemaMaxLengthFacet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet constructor. 在 C++ 中初始化 XmlSchemaMaxLengthFacet 类的新实例。"
+description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet 构造函数。初始化 C++ 中 XmlSchemaMaxLengthFacet 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemamaxlengthfacet/xmlschemamaxlengthfacet/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemamaxlengthfacet/xmlschemamaxlengthfacet/
 System::Xml::Schema::XmlSchemaMaxLengthFacet::XmlSchemaMaxLengthFacet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaMaxLengthFacet](../)
 * Namespace [System::Xml::Schema](../../)

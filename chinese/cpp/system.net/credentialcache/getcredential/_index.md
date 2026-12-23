@@ -19,11 +19,11 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | String | 与凭据关联的主机名。 |
-| port | int32_t | 端口号。 |
-| authenticationType | String | 身份验证类型。 |
+| 主机 | 字符串 | 与凭据关联的主机名。 |
+| 端口 | int32_t | 端口号。 |
+| authenticationType | 字符串 | 身份验证类型。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NetworkCredential](../../networkcredential/)
@@ -44,9 +44,9 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | URI 前缀。 |
-| authenticationType | String | 身份验证类型。 |
+| authenticationType | 字符串 | 身份验证类型。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NetworkCredential](../../networkcredential/)

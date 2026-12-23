@@ -26,7 +26,7 @@ bool System::Threading::CancellationToken::get_CanBeCanceled() const
 
 由 [CancellationTokenSource](../../cancellationtokensource/) 创建的令牌将返回 true，而 None 令牌始终返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)

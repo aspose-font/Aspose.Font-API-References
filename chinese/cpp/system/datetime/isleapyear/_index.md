@@ -25,7 +25,7 @@ static bool System::DateTime::IsLeapYear(int year)
 
 如果指定的年份是闰年则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

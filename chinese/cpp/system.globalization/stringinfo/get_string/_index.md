@@ -21,7 +21,7 @@ String System::Globalization::StringInfo::get_String() const
 
 [String](../../../system/string/) value.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)

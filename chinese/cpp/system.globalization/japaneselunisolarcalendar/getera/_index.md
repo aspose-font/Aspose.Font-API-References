@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetEra 方法。获取指定时间点的纪元（C++）。"
+description: "System::Globalization::JapaneseLunisolarCalendar::GetEra 方法。获取 C++ 中指定时间点对应的纪元。"
 type: docs
 weight: 600
 url: /zh/cpp/system.globalization/japaneselunisolarcalendar/getera/
@@ -25,7 +25,7 @@ int System::Globalization::JapaneseLunisolarCalendar::GetEra(DateTime time) cons
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [JapaneseLunisolarCalendar](../)

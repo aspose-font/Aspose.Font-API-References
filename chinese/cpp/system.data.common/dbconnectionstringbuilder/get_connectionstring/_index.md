@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString 方法"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString 方法。获取 C++ 中的完整连接字符串。"
+description: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString 方法。在 C++ 中获取完整的连接字符串。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data.common/dbconnectionstringbuilder/get_connectionstring/
@@ -21,7 +21,7 @@ virtual String System::Data::Common::DbConnectionStringBuilder::get_ConnectionSt
 
 连接字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DbConnectionStringBuilder](../)

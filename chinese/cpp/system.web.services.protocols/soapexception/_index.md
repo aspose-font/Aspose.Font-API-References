@@ -13,10 +13,10 @@ url: /zh/cpp/system.web.services.protocols/soapexception/
 
 
 ```cpp
-using System::Web::Services::Protocols::SoapException =  System::ExceptionWrapper<Details_SoapException>
+using System::Web::Services::Protocols::SoapException = System::ExceptionWrapper<Details_SoapException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services::Protocols](../)
 * Library [Aspose.Font for C++](../../)

@@ -19,13 +19,13 @@ String System::Globalization::DateTimeFormatInfo::GetDayName(DayOfWeek day_of_we
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| day_of_week | DayOfWeek | 要获取名称的天。 |
+| day_of_week | DayOfWeek | 要获取名称的星期。 |
 
 ### ReturnValue
 
 星期名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [DayOfWeek](../../../system/dayofweek/)

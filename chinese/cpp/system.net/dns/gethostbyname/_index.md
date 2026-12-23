@@ -19,16 +19,16 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByName(String hos
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| hostName | String | 主机名。 |
+| hostName | 字符串 | 主机名。 |
 
 ### ReturnValue
 
-一个新创建的 IPHostEntry-class 实例。
+新创建的 IPHostEntry 类实例。
 ## 备注
 
 
-使用指定的主机名创建一个新的 IPHostEntry-class 实例。
-## 另见
+使用指定的主机名创建新的 IPHostEntry-class 实例。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPHostEntry](../../iphostentry/)

@@ -1,10 +1,10 @@
 ---
-title: "System::Discard method"
+title: "System::Discard 方法"
 linktitle: "丢弃"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Discard method。返回指定类型的默认构造临时实例，可用于替代在 C++ 中丢弃 ''_'' 参数的情况。"
+description: "System::Discard 方法。返回指定类型的默认构造临时实例，可用于替代在 C++ 中丢弃 ''_'' 参数的情况。"
 type: docs
-weight: 16500
+weight: 18000
 url: /zh/cpp/system/discard/
 ---
 ## System::Discard method
@@ -21,7 +21,7 @@ template<typename T> T & System::Discard(T &&initial=Details::DefaultValue<T>())
 | --- | --- |
 | T | 返回其实例的类型。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

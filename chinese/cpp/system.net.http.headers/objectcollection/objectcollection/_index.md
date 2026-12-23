@@ -20,7 +20,7 @@ System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection()
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Class [ObjectCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -39,7 +39,7 @@ System::Net::Http::Headers::ObjectCollection<T>::ObjectCollection(Action<T> vali
 | --- | --- | --- |
 | 验证器 | Action\<T\> | 用于在添加项之前验证该项的委托。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [ObjectCollection](../)

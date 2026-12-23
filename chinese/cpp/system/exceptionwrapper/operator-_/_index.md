@@ -21,7 +21,7 @@ T * System::ExceptionWrapper<T>::operator->() const
 
 指向 [Exception](../../exception/) 对象的原始指针。
 
-## 另见
+## 另请参阅
 
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)

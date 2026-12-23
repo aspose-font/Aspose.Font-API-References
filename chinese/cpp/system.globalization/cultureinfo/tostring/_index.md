@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::ToString 方法。将文化转换为 C++ 中的字符串。"
+description: "System::Globalization::CultureInfo::ToString 方法。将区域设置转换为 C++ 中的字符串。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.globalization/cultureinfo/tostring/
@@ -19,9 +19,9 @@ String System::Globalization::CultureInfo::ToString() const override
 
 ### ReturnValue
 
-该 [CultureInfo](../) 的名称，例如 "de-DE_phoneb"、"en-US" 或 "fj-FJ"。
+[CultureInfo](../) 的名称，例如 "de-DE_phoneb"、"en-US" 或 "fj-FJ"。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)

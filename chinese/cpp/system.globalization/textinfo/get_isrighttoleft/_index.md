@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfo::get_IsRightToLeft 方法"
 linktitle: "get_IsRightToLeft"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TextInfo::get_IsRightToLeft 方法。检查文本是否从左到右书写（C++）。"
+description: "System::Globalization::TextInfo::get_IsRightToLeft 方法。检查文本在 C++ 中是否从左到右书写。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/textinfo/get_isrighttoleft/
@@ -21,7 +21,7 @@ bool System::Globalization::TextInfo::get_IsRightToLeft() const
 
 如果文本方向为从左到右则为 true，否则为 false（从右到左）。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Add method"
-linktitle: "Add"
+title: "System::Collections::Specialized::NameValueCollection::Add 方法"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::Add method. 重写 ICollection 方法 - 在 C++ 中未实现。"
+description: "System::Collections::Specialized::NameValueCollection::Add 方法。覆盖 ICollection 方法——在 C++ 中未实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.specialized/namevaluecollection/add/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/add/
 ## NameValueCollection::Add(const String\&) method
 
 
-重写 [ICollection](../../../system.collections/icollection/) 方法 - 未实现。
+覆盖 [ICollection](../../../system.collections/icollection/) 方法——未实现。
 
 ```cpp
 virtual void System::Collections::Specialized::NameValueCollection::Add(const String &item) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)
@@ -31,7 +31,7 @@ virtual void System::Collections::Specialized::NameValueCollection::Add(const St
 virtual void System::Collections::Specialized::NameValueCollection::Add(const String &name, const String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)
@@ -40,16 +40,15 @@ virtual void System::Collections::Specialized::NameValueCollection::Add(const St
 ## NameValueCollection::Add(const System::SharedPtr\<NameValueCollection\>\&) method
 
 
-将指定的 [NameValueCollection](../) 中的条目复制到当前对象。
+将指定的 [NameValueCollection](../) 中的条目复制到当前集合。
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::Add(const System::SharedPtr<NameValueCollection> &c)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

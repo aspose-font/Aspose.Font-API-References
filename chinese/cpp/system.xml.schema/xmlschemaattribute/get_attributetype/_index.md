@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType 方法"
 linktitle: "get_AttributeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType 方法。返回基于属性的 XmlSchemaAttribute::get_SchemaType 或 XmlSchemaAttribute::get_SchemaTypeName 值的对象，该对象在 C++ 中保存 AttributeType 值的编译后解释。"
+description: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeType 方法。返回基于属性的 XmlSchemaAttribute::get_SchemaType 或 XmlSchemaAttribute::get_SchemaTypeName 值的对象，该对象保存 AttributeType 值的后期编译解释，在 C++ 中使用。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_attributetype/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_attributetype/
 ## XmlSchemaAttribute::get_AttributeType method
 
 
-返回基于属性的 [XmlSchemaAttribute::get_SchemaType](../get_schematype/) 或 [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) 值的对象，该对象保存 **AttributeType** 值的编译后解释。
+返回基于属性的 [XmlSchemaAttribute::get_SchemaType](../get_schematype/) 或 [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) 值的对象，该对象保存 **AttributeType** 值的后期编译解释。
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaAttribute::get_AttributeType()
@@ -19,15 +19,14 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaAttribute::get_AttributeType()
 
 ### ReturnValue
 
-保存 **AttributeType** 值的编译后解释的对象。
+保存 **AttributeType** 值的后期编译解释的对象。
 
 ## Deprecated
 建议改用 get_AttributeSchemaType 方法。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaAttribute](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

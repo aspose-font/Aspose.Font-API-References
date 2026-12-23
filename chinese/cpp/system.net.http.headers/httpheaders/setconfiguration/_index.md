@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httpheaders/setconfiguration/
 void System::Net::Http::Headers::HttpHeaders::SetConfiguration(System::SharedPtr<Collections::Generic::Dictionary<String, System::SharedPtr<HttpHeaderParser>>> parserStore, System::SharedPtr<Collections::Generic::HashSet<String>> invalidHeaders)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../../system.collections.generic/dictionary/)

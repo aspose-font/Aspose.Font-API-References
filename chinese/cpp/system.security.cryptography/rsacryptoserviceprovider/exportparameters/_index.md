@@ -25,7 +25,7 @@ RSAParameters System::Security::Cryptography::RSACryptoServiceProvider::ExportPa
 
 [Data](../../../system.data/) structure with CSP parameters.
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

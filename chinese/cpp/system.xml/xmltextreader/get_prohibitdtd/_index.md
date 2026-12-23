@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_ProhibitDtd 方法"
 linktitle: "get_ProhibitDtd"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_ProhibitDtd 方法。返回一个值，指示在 C++ 中是否允许 DTD 处理。"
+description: "System::Xml::XmlTextReader::get_ProhibitDtd 方法。返回一个值，指示是否在 C++ 中允许 DTD 处理。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.xml/xmltextreader/get_prohibitdtd/
@@ -24,7 +24,7 @@ bool System::Xml::XmlTextReader::get_ProhibitDtd()
 ## Deprecated
 此方法已过时。请改用 XmlTextReader::get_DtdProcessing。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

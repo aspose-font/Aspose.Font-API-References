@@ -1,16 +1,16 @@
 ---
 title: "System::Comparison 类"
-linktitle: "比较"
+linktitle: "Comparison"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Comparison 类。表示指向比较两个相同类型对象的方法的指针。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
+description: "System::Comparison 类。表示指向比较相同类型的两个对象的方法的指针。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
 type: docs
-weight: 1300
+weight: 1500
 url: /zh/cpp/system/comparison/
 ---
 ## Comparison class
 
 
-表示指向比较两个相同类型对象的方法的指针。此类型应在栈上分配，并通过值或引用传递给函数。切勿使用 [System::SmartPtr](../smartptr/) 类来管理此类型的对象。
+表示指向比较相同类型的两个对象的方法的指针。此类型应在栈上分配，并通过值或引用传递给函数。切勿使用 [System::SmartPtr](../smartptr/) 类来管理此类型的对象。
 
 ```cpp
 template<typename T>class Comparison : public System::MulticastDelegate<int(T, T)>
@@ -24,7 +24,6 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | 方法 | 描述 |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | 构造一个 [Comparison](./) 委托实例，该委托表示指向指定可调用实体的指针。 |
 | [operator()](./operator()/)(T, T) | 调用当前对象指向的可调用对象。 |
 ## 备注
 
@@ -52,7 +51,7 @@ public:
   // 构造我们的动态数组的新实例。
   MyArray(const std::initializer_list<T>& source) : m_data(source) {};
 
-  // 用于对数组数据进行排序。此方法接受一个实例，属于
+  // 用于排序数组数据。此方法接受一个实例
   // 'System::Comparison' 模板类。
   void Sort(Comparison<T> comparison)
   {
@@ -69,7 +68,7 @@ public:
     return m_data.size();
   }
 
-  // 用于在指定索引处获取元素。
+  // 用于获取指定索引处的元素。
   T& operator[](int index)
   {
     if (index < 0 || index >= m_data.size())
@@ -81,7 +80,7 @@ public:
 };
 
 int main() {
-  // 使用指定的元素创建 MyArray 类的实例。
+  // 使用指定元素创建 MyArray 类的实例。
   MyArray<String> arr = {u"a", u"e", u"c", u"b", u"d"};
 
   // 按动态数组的升序元素进行排序。
@@ -108,7 +107,7 @@ e
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

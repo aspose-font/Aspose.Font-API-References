@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteEndElement 方法"
+title: "System::Xml::XmlTextWriter::WriteEndElement method"
 linktitle: "WriteEndElement"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlTextWriter::WriteEndElement 方法。关闭一个元素并在 C++ 中弹出相应的命名空间作用域。"
@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml/xmltextwriter/writeendelement/
 ## XmlTextWriter::WriteEndElement method
 
 
-关闭一个元素并弹出相应的命名空间范围。
+关闭一个元素并弹出相应的命名空间作用域。
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteEndElement() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

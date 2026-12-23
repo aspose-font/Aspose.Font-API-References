@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::get_CanReadBinaryContent() override
 
 **true** if the binary content read methods are implemented; otherwise **false**. The [XmlNodeReader](../) class always returns **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dataobject/set_data/
 void System::Security::Cryptography::Xml::DataObject::set_Data(SharedPtr<System::Xml::XmlNodeList> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNodeList](../../../system.xml/xmlnodelist/)

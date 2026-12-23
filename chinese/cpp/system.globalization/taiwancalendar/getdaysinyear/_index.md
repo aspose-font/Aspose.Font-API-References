@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetDaysInYear 方法"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TaiwanCalendar::GetDaysInYear 方法。获取 C++ 中特定年份的天数。"
+description: "System::Globalization::TaiwanCalendar::GetDaysInYear 方法。获取特定年份的天数（C++）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.globalization/taiwancalendar/getdaysinyear/
@@ -19,13 +19,13 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 
 ### ReturnValue
 
 指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -42,14 +42,14 @@ int System::Globalization::TaiwanCalendar::GetDaysInYear(int year, int era) cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)

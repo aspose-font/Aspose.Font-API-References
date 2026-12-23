@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::ColorBlend::set_Positions method"
+title: "System::Drawing::Drawing2D::ColorBlend::set_Positions 方法"
 linktitle: "set_Positions"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Drawing2D::ColorBlend::set_Positions 方法。设置沿渐变的混合位置数组（C++）。"
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::ColorBlend::set_Positions(const ArrayPtr<float>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<float\>\& | 要设置的数组 |
+| value | const ArrayPtr\<float\>\& | 要设置的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ColorBlend](../)

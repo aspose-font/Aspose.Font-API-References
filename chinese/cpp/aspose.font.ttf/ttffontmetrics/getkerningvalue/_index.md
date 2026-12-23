@@ -10,23 +10,23 @@ url: /zh/cpp/aspose.font.ttf/ttffontmetrics/getkerningvalue/
 ## TtfFontMetrics::GetKerningValue method
 
 
-返回字形对的 kerning 值。
+返回字形对的字距值。
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId) override
+double Aspose::Font::Ttf::TtfFontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | 对中的第一个字形。 |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | [Font](../../../aspose.font/font/) 大小。 |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | 对中的第一个字形。 |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../../aspose.font/font/) 大小。 |
 
 ### ReturnValue
 
 Kerning 值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

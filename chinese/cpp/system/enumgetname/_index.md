@@ -4,7 +4,7 @@ linktitle: "枚举获取名称"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 EnumGetName 方法。"
 type: docs
-weight: 18100
+weight: 19600
 url: /zh/cpp/system/enumgetname/
 ---
 ## System::EnumGetName(T) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/enumgetname/
 template<class T> static System::String System::EnumGetName(T value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -30,7 +30,7 @@ template<class T> static System::String System::EnumGetName(T value)
 template<class T> static System::String System::EnumGetName(T value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)

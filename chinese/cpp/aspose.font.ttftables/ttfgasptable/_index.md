@@ -23,16 +23,16 @@ class TtfGaspTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | 枚举 | 描述 |
 | --- | --- |
-| [RangeGaspBehaviorFlags](./rangegaspbehaviorflags/) | 描述所需光栅化器行为的标志。 |
+| [RangeGaspBehaviorFlags](./rangegaspbehaviorflags/) | 描述所需光栅化行为的标志。 |
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
-| [get_GaspRanges](./get_gaspranges/)() | 该 [GaspRange](./gasprange/) 记录列表提供了针对各种 ppem 大小的推荐行为。 |
+| [get_GaspRanges](./get_gaspranges/)() | [GaspRange](./gasprange/) 记录的列表提供了针对各种 ppem 大小的推荐行为。 |
 | [get_NumRanges](./get_numranges/)() | 获取 [GaspRange](./gasprange/) 记录。 |
 | static [get_Tag](./get_tag/)() | 获取表标签。 |
 | [get_Version](./get_version/)() | 获取表版本。 |
-## 另见
+## 另请参阅
 
 * Class [TtfTableBase](../ttftablebase/)
 * Namespace [Aspose::Font::TtfTables](../)

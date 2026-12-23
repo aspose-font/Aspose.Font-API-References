@@ -20,7 +20,7 @@ virtual DialogResult System::Windows::Forms::IButtonControl::get_DialogResult()=
 
 
 获取与按钮关联的对话框结果。
-## 另见
+## 另请参阅
 
 * Enum [DialogResult](../../dialogresult/)
 * Class [IButtonControl](../)

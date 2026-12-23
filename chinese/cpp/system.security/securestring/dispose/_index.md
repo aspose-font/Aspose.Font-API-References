@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString::Dispose 方法。释放 C++ 中当前对象使用的所有资源。"
+description: "System::Security::SecureString::Dispose 方法。释放当前对象在 C++ 中使用的所有资源。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security/securestring/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security/securestring/dispose/
 void System::Security::SecureString::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::Union 方法"
 linktitle: "Union"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Region::Union 方法。用此区域与由指定矩形定义的区域的并集结果来替换当前对象表示的区域（C++）。"
+description: "System::Drawing::Region::Union 方法。用此区域与由指定矩形定义的区域的并集结果替换当前对象所表示的区域（C++）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.drawing/region/union/
@@ -19,9 +19,9 @@ void System::Drawing::Region::Union(const Rectangle &rect)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | const Rectangle\& | 一个矩形，用于定义与此区域合并的区域 |
+| rect | const Rectangle\& | 一个矩形，用于定义要与此区域合并的区域 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../rectangle/)
 * Class [Region](../)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Union(const Rectangle &rect)
 ## Region::Union(const RectangleF\&) method
 
 
-用此区域与由指定矩形定义的区域的并集结果替换当前对象表示的区域。
+用此区域与由指定矩形定义的区域的并集操作结果替换当前对象表示的区域。
 
 ```cpp
 void System::Drawing::Region::Union(const RectangleF &rect)
@@ -39,9 +39,9 @@ void System::Drawing::Region::Union(const RectangleF &rect)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | const RectangleF\& | 一个矩形，用于定义与此区域合并的区域 |
+| rect | const RectangleF\& | 一个矩形，用于定义要与此区域合并的区域 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Class [Region](../)
@@ -59,9 +59,9 @@ void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &pa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 一个路径，用于定义与此区域合并的区域 |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 一个路径，用于定义要与此区域合并的区域 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Union(const SharedPtr<Region> &region)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 区域 | const SharedPtr\<Region\>\& | 一个用于与此区域合并的区域 |
+| region | const SharedPtr\<Region\>\& | 一个要与此区域合并的区域 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

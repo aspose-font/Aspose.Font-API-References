@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::IButtonControl::set_DialogResult 方法"
 linktitle: "set_DialogResult"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::IButtonControl::set_DialogResult 方法。设置与按钮关联的对话框结果（C++）。"
+description: "System::Windows::Forms::IButtonControl::set_DialogResult 方法。设置 C++ 中与按钮关联的对话框结果。"
 type: docs
 weight: 400
 url: /zh/cpp/system.windows.forms/ibuttoncontrol/set_dialogresult/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/ibuttoncontrol/set_dialogresult/
 virtual void System::Windows::Forms::IButtonControl::set_DialogResult(DialogResult value)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [DialogResult](../../dialogresult/)
 * Class [IButtonControl](../)

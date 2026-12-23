@@ -21,7 +21,7 @@ System::Net::Sockets::ProtocolType System::Net::Sockets::Socket::get_ProtocolTyp
 
 协议类型。
 
-## 另见
+## 另请参阅
 
 * Enum [ProtocolType](../../protocoltype/)
 * Class [Socket](../)

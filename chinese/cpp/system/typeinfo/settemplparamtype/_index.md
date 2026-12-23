@@ -4,7 +4,7 @@ linktitle: "SetTemplParamType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::SetTemplParamType 方法。设置 C++ 中的模板参数类型描述符。"
 type: docs
-weight: 5200
+weight: 5600
 url: /zh/cpp/system/typeinfo/settemplparamtype/
 ---
 ## TypeInfo::SetTemplParamType method
@@ -19,11 +19,10 @@ void System::TypeInfo::SetTemplParamType(const TypeInfo &templParam)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| templParam | const TypeInfo\& | 指向要设置的模板参数类型描述符的指针。 |
+| templParam | const TypeInfo\& | 要设置的模板参数类型描述符的指针。 |
 
-## 另见
+## 另请参阅
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

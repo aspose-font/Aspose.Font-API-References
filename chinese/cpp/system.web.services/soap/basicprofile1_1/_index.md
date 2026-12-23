@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/basicprofile1_1/
 ## BasicProfile1_1 field
 
 
-符合性声明 URI。
+符合性声明的 URI。
 
 ```cpp
 static const String System::Web::Services::Soap::BasicProfile1_1
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/japanesecalendar/japanesecalendar/
 System::Globalization::JapaneseCalendar::JapaneseCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)

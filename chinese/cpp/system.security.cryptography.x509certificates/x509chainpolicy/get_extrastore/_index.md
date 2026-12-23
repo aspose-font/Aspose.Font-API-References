@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_e
 SharedPtr<X509Certificate2Collection> System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_ExtraStore()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate2Collection](../../x509certificate2collection/)

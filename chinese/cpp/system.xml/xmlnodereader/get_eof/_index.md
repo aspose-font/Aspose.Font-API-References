@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_EOF 方法"
 linktitle: "get_EOF"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::get_EOF 方法。返回一个值，指示读取器是否位于流的末尾（C++）。"
+description: "System::Xml::XmlNodeReader::get_EOF 方法。返回一个值，指示读取器是否位于流的末尾（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml/xmlnodereader/get_eof/
@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::get_EOF() override
 
 **true** if the reader is positioned at the end of the stream; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

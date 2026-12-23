@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/minoffset/
 static int64_t System::DateTimeOffset::MinOffset
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

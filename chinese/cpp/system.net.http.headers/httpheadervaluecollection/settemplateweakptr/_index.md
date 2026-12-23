@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr 方法"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr 方法。将第 n 个模板参数设置为弱指针（而不是共享指针）。允许在 C++ 中将容器中的指针切换为弱模式。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::SetTemplateWeakPtr 方法。将第 n 个模板参数设置为弱指针（而非共享指针）。允许在 C++ 中将容器中的指针切换为弱模式。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/settemplateweakptr/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::SetTemplateWeakPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | uint32_t | 要视为弱指针的模板参数的索引。 |
+| argument | uint32_t | [Index](../../../system/index/) 将模板参数视为弱指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)

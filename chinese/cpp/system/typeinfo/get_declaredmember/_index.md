@@ -4,7 +4,7 @@ linktitle: "get_DeclaredMember"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_DeclaredMember 方法。获取 C++ 中具有指定名称的成员列表。"
 type: docs
-weight: 1300
+weight: 1400
 url: /zh/cpp/system/typeinfo/get_declaredmember/
 ---
 ## TypeInfo::get_DeclaredMember method
@@ -19,13 +19,13 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::get_Declar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 要获取的成员名称。 |
+| name | const String\& | 要获取的成员名称。 |
 
 ### ReturnValue
 
 [Array](../../array/) of member descriptors (empty if no member is found).
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)

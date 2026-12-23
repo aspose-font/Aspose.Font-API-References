@@ -16,7 +16,7 @@ url: /zh/cpp/system/scopedculture/~scopedculture/
 System::ScopedCulture::~ScopedCulture()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ScopedCulture](../)
 * Namespace [System](../../)

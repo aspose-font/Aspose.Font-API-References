@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup 方法"
 linktitle: "get_RedefinedAttributeGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method. 返回 C++ 中 XML Schema 的重新定义属性组属性。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup 方法。返回 C++ 中 XML 模式的重新定义属性组属性。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_redefinedattributegroup/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_redefinedattributegro
 ## XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method
 
 
-返回来自 XML [Schema](../../) 的重新定义属性组属性。
+返回 XML [模式](../../) 中的重新定义属性组属性。
 
 ```cpp
 SharedPtr<XmlSchemaAttributeGroup> System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup()
@@ -21,10 +21,9 @@ SharedPtr<XmlSchemaAttributeGroup> System::Xml::Schema::XmlSchemaAttributeGroup:
 
 重新定义的属性组属性。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaAttributeGroup](../)
 * Class [XmlSchemaAttributeGroup](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

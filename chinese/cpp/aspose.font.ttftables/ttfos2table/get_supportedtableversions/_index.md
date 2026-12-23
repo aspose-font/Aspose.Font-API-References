@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_supportedtableversions/
 System::ArrayPtr<int32_t> Aspose::Font::TtfTables::TtfOs2Table::get_SupportedTableVersions()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfOs2Table](../)

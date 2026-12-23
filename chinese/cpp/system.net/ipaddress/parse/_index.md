@@ -19,16 +19,15 @@ static System::SharedPtr<IPAddress> System::Net::IPAddress::Parse(String ipStrin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ipString | String | 要解析的字符串。 |
+| ipString | 字符串 | 要解析的字符串。 |
 
 ### ReturnValue
 
 [IPAddress](../) 类的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [String](../../../system/string/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

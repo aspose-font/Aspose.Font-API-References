@@ -19,9 +19,9 @@ virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::Share
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 读取器 | System::SharedPtr\<System::Xml::XmlReader\> | 用于读取对象的 XML 表示的流 |
+| 读取器 | System::SharedPtr\<System::Xml::XmlReader\> | 读取对象的 XML 表示的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)

@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::ExecuteReader 方法"
 linktitle: "ExecuteReader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::ExecuteReader 方法。执行 C++ 中的查询命令。"
+description: "System::Data::Common::DbCommand::ExecuteReader 方法。执行查询命令（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.data.common/dbcommand/executereader/
@@ -21,7 +21,7 @@ virtual SharedPtr<DbDataReader> System::Data::Common::DbCommand::ExecuteReader()
 
 数据库数据读取器对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DbDataReader](../../dbdatareader/)

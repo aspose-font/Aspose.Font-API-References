@@ -4,7 +4,7 @@ linktitle: "GetSkBitmap"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Image::GetSkBitmap 方法。返回底层的 SkBitmap 对象（C++）。"
 type: docs
-weight: 1800
+weight: 1900
 url: /zh/cpp/system.drawing/image/getskbitmap/
 ---
 ## Image::GetSkBitmap method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/getskbitmap/
 virtual const SkBitmap * System::Drawing::Image::GetSkBitmap() const =0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Image](../)
 * Namespace [System::Drawing](../../)

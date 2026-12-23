@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::get_Tag 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::get_Tag method"
 linktitle: "get_Tag"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::get_Tag 方法。获取 C++ 中的表标签。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfnametable/get_tag/
 static System::String Aspose::Font::TtfTables::TtfNameTable::get_Tag()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfNameTable](../)

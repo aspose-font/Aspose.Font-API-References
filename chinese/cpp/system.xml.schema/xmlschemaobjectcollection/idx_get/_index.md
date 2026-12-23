@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_get 方法。 在 C++ 中返回指定索引处的 XmlSchemaObject。"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_get 方法。返回指定索引处的 XmlSchemaObject（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/idx_get/
@@ -19,13 +19,13 @@ virtual SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectCollectio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| index | int32_t | [XmlSchemaObject](../../xmlschemaobject/) 的索引。 |
+| index | int32_t | 该 [XmlSchemaObject](../../xmlschemaobject/) 的索引。 |
 
 ### ReturnValue
 
 指定索引处的 [XmlSchemaObject](../../xmlschemaobject/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObject](../../xmlschemaobject/)

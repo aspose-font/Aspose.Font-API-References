@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::HashData 方法"
 linktitle: "HashData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::HashData 方法。C++ 中使用指定的哈希算法计算指定数据数组的哈希值。"
+description: "System::Security::Cryptography::ECDsaBotan::HashData 方法。计算指定数据数组的哈希值，使用指定的哈希算法，在 C++ 中。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography/ecdsabotan/hashdata/
@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Data](../../../system.data/) 用于哈希。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | hash_algorithm | HashAlgorithmName | 哈希算法。 |
 
@@ -28,7 +28,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 
 已哈希的数据。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -53,7 +53,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(StreamPtr stre
 
 已哈希的数据。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)

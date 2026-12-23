@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaset/validationeventhandler_add/
 ## XmlSchemaSet::ValidationEventHandler_add method
 
 
-添加一个事件处理程序，以接收有关 XML [Schema](../../) 定义语言 (XSD) 架构验证错误的信息。
+添加事件处理程序，以接收有关 XML [Schema](../../) 定义语言 (XSD) 架构验证错误的信息。
 
 ```cpp
 template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add(Args... value)
@@ -19,9 +19,9 @@ template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandle
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | Args... | 绑定的或静态的方法或 [ValidationEventHandler](../../validationeventhandler/) 实例。 |
+| value | Args... | 一个绑定的或静态的方法，或 [ValidationEventHandler](../../validationeventhandler/) 实例。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)

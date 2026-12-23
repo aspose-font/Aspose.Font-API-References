@@ -19,9 +19,9 @@ virtual int32_t System::Net::WebRequest::get_Timeout()
 
 ### ReturnValue
 
-请求将在此毫秒数后超时的时间量。
+请求将在此之后超时的毫秒时间量。
 
-## 另见
+## 另请参阅
 
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

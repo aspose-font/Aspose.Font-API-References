@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash 方法"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash 方法。验证指定哈希的签名在 C++ 中是否有效。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash 方法。验证指定哈希的签名是否有效（C++）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/verifyhash/
@@ -22,9 +22,9 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteAr
 | 哈希 | ByteArrayPtr | 已签名数据的哈希值。 |
 | 签名 | ByteArrayPtr | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。 |
-| padding | SharedPtr\<RSASignaturePadding\> | 填充模式。如果签名有效返回 true，否则返回 false。 |
+| 填充 | SharedPtr\<RSASignaturePadding\> | 填充模式。如果签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -52,7 +52,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(const 
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)

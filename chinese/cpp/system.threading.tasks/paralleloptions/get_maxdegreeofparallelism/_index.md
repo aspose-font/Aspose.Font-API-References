@@ -21,7 +21,7 @@ int32_t System::Threading::Tasks::ParallelOptions::get_MaxDegreeOfParallelism()
 
 最大并发任务数。
 
-## 另见
+## 另请参阅
 
 * Class [ParallelOptions](../)
 * Namespace [System::Threading::Tasks](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider 方法"
 linktitle: "get_LineInfoProvider"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider 方法。返回正在验证的 XML 节点的行号信息，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaValidator::get_LineInfoProvider 方法。返回正在验证的 XML 节点的行号信息，在 C++ 中使用。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemavalidator/get_lineinfoprovider/
@@ -21,7 +21,7 @@ SharedPtr<IXmlLineInfo> System::Xml::Schema::XmlSchemaValidator::get_LineInfoPro
 
 一个 [IXmlLineInfo](../../../system.xml/ixmllineinfo/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlLineInfo](../../../system.xml/ixmllineinfo/)

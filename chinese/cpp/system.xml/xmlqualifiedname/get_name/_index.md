@@ -21,7 +21,7 @@ String System::Xml::XmlQualifiedName::get_Name() const
 
 返回限定名称的字符串表示形式；如果对象未定义名称，则返回 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlQualifiedName](../)

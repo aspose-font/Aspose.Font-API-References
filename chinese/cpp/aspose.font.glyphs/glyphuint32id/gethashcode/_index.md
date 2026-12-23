@@ -21,7 +21,7 @@ int32_t Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode() const override
 
 对象的哈希码
 
-## 另见
+## 另请参阅
 
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)

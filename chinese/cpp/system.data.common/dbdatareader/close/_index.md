@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbDataReader::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbDataReader::Close 方法。 在 C++ 中关闭数据检索通道。"
+description: "System::Data::Common::DbDataReader::Close 方法。关闭 C++ 中的数据检索通道。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data.common/dbdatareader/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.data.common/dbdatareader/close/
 virtual void System::Data::Common::DbDataReader::Close()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

@@ -20,7 +20,7 @@ System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureD
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [RSAPKCS1SignatureDeformatter](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -37,9 +37,9 @@ System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureD
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const System::SharedPtr\<AsymmetricAlgorithm\>\& | 用于提取密钥的算法。 |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | 用于提取密钥的算法。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../asymmetricalgorithm/)

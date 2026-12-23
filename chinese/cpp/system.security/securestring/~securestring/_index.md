@@ -16,7 +16,7 @@ url: /zh/cpp/system.security/securestring/~securestring/
 System::Security::SecureString::~SecureString()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

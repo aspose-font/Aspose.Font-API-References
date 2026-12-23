@@ -19,9 +19,9 @@ System::Xml::ValidationType System::Xml::XmlReaderSettings::get_ValidationType()
 
 ### ReturnValue
 
-这是 [ValidationType](../../validationtype/) 值之一，用于指示在读取时 [XmlReader](../../xmlreader/) 是否执行验证或类型分配。默认值为 [ValidationType::None](../../validationtype/)。
+其中一种 [ValidationType](../../validationtype/) 值，指示在读取时 [XmlReader](../../xmlreader/) 是否执行验证或类型分配。默认值为 [ValidationType::None](../../validationtype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [ValidationType](../../validationtype/)
 * Class [XmlReaderSettings](../)

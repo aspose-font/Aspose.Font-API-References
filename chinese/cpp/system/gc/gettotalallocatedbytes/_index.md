@@ -30,7 +30,7 @@ static int64_t System::GC::GetTotalAllocatedBytes(bool precise=false)
 
 这是 .NET 方法的存根实现
 
-## 另见
+## 另请参阅
 
 * Class [GC](../)
 * Namespace [System](../../)

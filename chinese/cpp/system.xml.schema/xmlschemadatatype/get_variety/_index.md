@@ -21,7 +21,7 @@ virtual XmlSchemaDatatypeVariety System::Xml::Schema::XmlSchemaDatatype::get_Var
 
 简单类型的 [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDatatypeVariety](../../xmlschemadatatypevariety/)
 * Class [XmlSchemaDatatype](../)

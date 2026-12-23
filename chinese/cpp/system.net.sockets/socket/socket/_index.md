@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Socket 构造函数"
 linktitle: "Socket"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Socket 构造函数。构造一个新的实例（在 C++ 中）。"
+description: "System::Net::Sockets::Socket::Socket 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.sockets/socket/socket/
@@ -23,7 +23,7 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::AddressFamily address
 | socketType | System::Net::Sockets::SocketType | 套接字类型。 |
 | protocolType | System::Net::Sockets::ProtocolType | 协议类型。 |
 
-## 另见
+## 另请参阅
 
 * Enum [AddressFamily](../../addressfamily/)
 * Enum [SocketType](../../sockettype/)
@@ -46,7 +46,7 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::SocketType socketType
 | socketType | System::Net::Sockets::SocketType | 套接字类型。 |
 | protocolType | System::Net::Sockets::ProtocolType | 协议类型。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SocketType](../../sockettype/)
 * Enum [ProtocolType](../../protocoltype/)

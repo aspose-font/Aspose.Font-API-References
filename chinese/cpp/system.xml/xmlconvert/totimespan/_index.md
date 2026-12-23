@@ -25,7 +25,7 @@ static TimeSpan System::Xml::XmlConvert::ToTimeSpan(const String &s)
 
 字符串的 [TimeSpan](../../../system/timespan/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [String](../../../system/string/)

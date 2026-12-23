@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_InterpolationColors(co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<ColorBlend\>\& | 要设置的值 |
+| value | const SharedPtr\<ColorBlend\>\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ColorBlend](../../colorblend/)

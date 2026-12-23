@@ -2,7 +2,7 @@
 title: "System::Net::DnsEndPoint::get_Host 方法"
 linktitle: "get_Host"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::DnsEndPoint::get_Host 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::DnsEndPoint::get_Host 方法。RTTI 信息，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/dnsendpoint/get_host/
@@ -24,7 +24,7 @@ String System::Net::DnsEndPoint::get_Host()
 
 
 返回主机名。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DnsEndPoint](../)

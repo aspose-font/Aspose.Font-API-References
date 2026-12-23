@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::set_PreserveWhitespace 方法"
 linktitle: "set_PreserveWhitespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::set_PreserveWhitespace 方法。设置一个值，指示是否在元素内容中保留空白（C++）。"
+description: "System::Xml::XmlDocument::set_PreserveWhitespace 方法。 设置一个值，指示是否在 C++ 中保留元素内容中的空白。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.xml/xmldocument/set_preservewhitespace/
@@ -19,9 +19,9 @@ void System::Xml::XmlDocument::set_PreserveWhitespace(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlDocument](../)
 * Namespace [System::Xml](../../)

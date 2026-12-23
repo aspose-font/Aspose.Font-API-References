@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaGroupBase 类"
 linktitle: "XmlSchemaGroupBase"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaGroupBase 类。一个抽象类，用于 XmlSchemaAll、XmlSchemaChoice 或 XmlSchemaSequence（C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaGroupBase 类。一个抽象类，用于 C++ 中的 XmlSchemaAll、XmlSchemaChoice 或 XmlSchemaSequence。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.xml.schema/xmlschemagroupbase/
@@ -26,7 +26,7 @@ class XmlSchemaGroupBase : public System::Xml::Schema::XmlSchemaParticle
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 此类实例的共享指针别名。 |
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaParticle](../xmlschemaparticle/)
 * Namespace [System::Xml::Schema](../)

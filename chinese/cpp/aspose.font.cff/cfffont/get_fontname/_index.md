@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_fontname/
 System::String Aspose::Font::Cff::CffFont::get_FontName() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CffFont](../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition 方法"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition 方法。获取 C++ 中的 FWord underlinePosition 值。"
+description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition 方法。获取 FWord underlinePosition 值（C++）。"
 type: docs
 weight: 1100
 url: /zh/cpp/aspose.font.ttftables/ttfposttable/get_underlineposition/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfposttable/get_underlineposition/
 int16_t Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfPostTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

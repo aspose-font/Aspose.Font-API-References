@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count 方法"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count 方法。获取 C++ 中容器元素的计数。"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count method。获取 C++ 中容器元素的计数。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.objectmodel/readonlycollection/get_count/
@@ -21,7 +21,7 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::get_Count()
 
 实际元素计数。
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

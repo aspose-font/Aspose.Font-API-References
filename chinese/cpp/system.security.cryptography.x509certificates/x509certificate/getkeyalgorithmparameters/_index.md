@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters 方法"
 linktitle: "GetKeyAlgorithmParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters 方法。获取当前证书的密钥信息，以字节数组形式在 C++ 中。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters 方法。获取当前证书的密钥信息，以字节数组形式在 C++ 中返回。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithmparameters/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getke
 ## X509Certificate::GetKeyAlgorithmParameters method
 
 
-以字节数组形式获取当前证书的关键信息。
+获取当前证书的密钥信息，字节数组形式。
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters() const
@@ -21,7 +21,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 密钥信息。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)

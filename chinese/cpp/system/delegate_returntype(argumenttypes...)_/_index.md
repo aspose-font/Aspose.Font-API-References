@@ -1,10 +1,10 @@
 ---
-title: "System::Delegate< ReturnType(ArgumentTypes...)> 类"
+title: "System::Delegate< ReturnType(ArgumentTypes...)> class"
 linktitle: "Delegate< ReturnType(ArgumentTypes...)>"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Delegate< ReturnType(ArgumentTypes...)> 类。表示指向函数、方法或函数对象的指针。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
 type: docs
-weight: 2100
+weight: 2300
 url: /zh/cpp/system/delegate_returntype(argumenttypes...)_/
 ---
 ## Delegate< ReturnType(ArgumentTypes...)> class
@@ -25,21 +25,21 @@ template<class ReturnType,class...>class Delegate< ReturnType(ArgumentTypes...)>
 
 | 方法 | 描述 |
 | --- | --- |
-| [Delegate](./delegate/)() | 默认构造函数。构造一个不指向任何对象的委托对象。 |
+| [Delegate](./delegate/)() | 默认构造函数。构造不指向任何对象的 delegate 实例。 |
 | [Delegate](./delegate/)(const Delegate\&) |  |
-| [Delegate](./delegate/)(Delegate\&&) | 移动拷贝构造函数。获取指定委托所指向实体的所有权。 |
-| [Delegate](./delegate/)(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) | 构造函数。从指定的指向自由函数或静态方法的指针构造委托对象。 |
-| [Delegate](./delegate/)(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) | 构造函数。从由 std::bind() 生成的函数对象指针构造委托。 |
-| [Delegate](./delegate/)(int, T\&) | 构造函数。从指定的函数对象构造委托。 |
-| [Delegate](./delegate/)(long, T\&&) | 移动构造函数。从指定的函数对象构造委托。 |
+| [Delegate](./delegate/)(Delegate\&&) | 移动拷贝构造函数。获取指定 delegate 所指向实体的所有权。 |
+| [Delegate](./delegate/)(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) | 构造函数。从指定的自由函数或静态方法指针构造 delegate 对象。 |
+| [Delegate](./delegate/)(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) | 构造函数。从 std::bind() 生成的函数对象指针构造 delegate。 |
+| [Delegate](./delegate/)(int, T\&) | 构造函数。根据指定的函数对象构造委托。 |
+| [Delegate](./delegate/)(long, T\&&) | 移动构造函数。根据指定的函数对象构造委托。 |
 | [Delegate](./delegate/)(MemberType ClassType::*, ClassType *) | 构造函数。构造一个指向指定对象的指定非静态方法的委托。 |
 | [Delegate](./delegate/)(MemberType MemberClass::*, const SharedPtr\<ClassType\>\&) | 构造函数。构造一个指向指定对象的指定非静态方法的委托。 |
 | [Delegate](./delegate/)(std::function\<R(Args...)>) | 构造一个指向 std::function 函数对象的委托对象。 |
-| [Empty](./empty/)() const | 确定当前委托对象是否为空，例如不指向任何实体。 |
-| [operator()](./operator()/)(ArgumentTypes...) const | 调用当前委托对象所指向的函数、方法或函数对象。 |
+| [Empty](./empty/)() const | 确定当前委托对象是否为空，例如未指向任何实体。 |
+| [operator()](./operator()/)(ArgumentTypes...) const | 调用当前委托对象指向的函数、方法或函数对象。 |
 | [operator=](./operator=/)(const Delegate\&) |  |
-| [operator=](./operator=/)(Delegate\&&) | 移动赋值运算符。获取指定委托所指向实体的所有权。 |
-| [operator==](./operator==/)(const Delegate\&) const | 比较两个委托对象，以检查它们是否指向相同的实体。 |
+| [operator=](./operator=/)(Delegate\&&) | 移动赋值运算符。获取指定委托指向的实体的所有权。 |
+| [operator==](./operator==/)(const Delegate\&) const | 比较两个委托对象，以检查它们是否指向同一实体。 |
 ## 备注
 
 
@@ -72,7 +72,7 @@ Hello, world!
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

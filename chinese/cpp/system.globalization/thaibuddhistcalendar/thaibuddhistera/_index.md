@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/
 static int System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ThaiBuddhistCalendar](../)
 * Namespace [System::Globalization](../../)

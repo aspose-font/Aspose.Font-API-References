@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents 方法"
 linktitle: "get_ProcessContents"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents 方法。返回有关应用程序或 XML 处理器在 C++ 中应如何处理 anyAttribute 元素指定的属性的 XML 文档验证的信息。"
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents 方法。返回有关应用程序或 XML 处理器应如何处理 anyAttribute 元素指定的属性的 XML 文档验证的信息（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/get_processcontents/
@@ -19,9 +19,9 @@ XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAnyAttribute::get_Proce
 
 ### ReturnValue
 
-[XmlSchemaContentProcessing](../../xmlschemacontentprocessing/) 值之一。如果未指定 **processContents** 属性，默认值为 **Strict**。
+[XmlSchemaContentProcessing](../../xmlschemacontentprocessing/) 的一个取值。如果未指定 **processContents** 属性，默认值为 **Strict**。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/)
 * Class [XmlSchemaAnyAttribute](../)

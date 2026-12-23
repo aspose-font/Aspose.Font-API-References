@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol 方法"
 linktitle: "get_PositiveInfinitySymbol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol 方法。获取 C++ 中的正无穷符号。"
+description: "System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol 方法。获取正无穷符号（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.globalization/numberformatinfo/get_positiveinfinitysymbol/
@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_PositiveInfinitySymbol() con
 
 正无穷符号。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

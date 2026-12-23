@@ -2,7 +2,7 @@
 title: "System::DateTime::get_DayOfYear 方法"
 linktitle: "get_DayOfYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::get_DayOfYear 方法。返回当前对象在 C++ 中表示的年份中该天的序号。"
+description: "System::DateTime::get_DayOfYear 方法。返回当前对象在一年中的序号（天数），在 C++ 中。"
 type: docs
 weight: 1600
 url: /zh/cpp/system/datetime/get_dayofyear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/get_dayofyear/
 int System::DateTime::get_DayOfYear() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

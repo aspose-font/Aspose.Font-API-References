@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/region/makeinfinite/
 void System::Drawing::Region::MakeInfinite()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)

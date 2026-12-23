@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::AddressFamily 枚举"
 linktitle: "AddressFamily"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::AddressFamily 枚举。枚举 C++ 中的地址族。"
+description: "System::Net::Sockets::AddressFamily 枚举。列举 C++ 中的地址族。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.sockets/addressfamily/
@@ -44,15 +44,15 @@ enum class AddressFamily
 | VoiceView | 18 | VoiceView 地址。 |
 | FireFox | 19 | FireFox 地址。 |
 | Banyan | 21 | Banyan 地址。 |
-| Atm | 22 | 本地 ATM 服务地址。 |
-| InterNetworkV6 | 23 | IPv6 地址。 |
+| Atm | 22 | 本机 ATM 服务地址。 |
+| InterNetworkV6 | 23 | IPv6 的地址。 |
 | 集群 | 24 | Microsoft 集群产品的地址。 |
 | Ieee12844 | 25 | IEEE 1284.4 工作组地址。 |
 | Irda | 26 | IrDA 地址。 |
 | NetworkDesigners | 28 | Network Designers OSI 网关启用协议的地址。 |
 | Max | 29 | MAX 地址。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

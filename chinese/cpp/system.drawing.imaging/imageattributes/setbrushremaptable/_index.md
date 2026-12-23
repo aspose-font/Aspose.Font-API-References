@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable 方法"
+title: "System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable method"
 linktitle: "SetBrushRemapTable"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetBrushRemapTable(const ArrayPt
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

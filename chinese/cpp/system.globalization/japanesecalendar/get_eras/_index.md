@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::get_Eras 方法"
 linktitle: "get_Eras"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseCalendar::get_Eras 方法。获取日历中存在的时代列表（在 C++ 中）。"
+description: "System::Globalization::JapaneseCalendar::get_Eras 方法。获取日历中存在的时代列表（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/japanesecalendar/get_eras/
@@ -21,7 +21,7 @@ ArrayPtr<int> System::Globalization::JapaneseCalendar::get_Eras() const override
 
 [Array](../../../system/array/) of numbers defining eras numbers.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [JapaneseCalendar](../)

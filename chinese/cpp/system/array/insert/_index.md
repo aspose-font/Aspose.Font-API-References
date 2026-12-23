@@ -10,14 +10,14 @@ url: /zh/cpp/system/array/insert/
 ## Array::Insert method
 
 
-不支持，因为当前对象表示的数组是只读的。
+不支持，因为当前对象所表示的数组是只读的。
 
 ```cpp
 virtual void System::Array<T>::Insert(int, const T &) override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

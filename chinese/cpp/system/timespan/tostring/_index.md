@@ -2,7 +2,7 @@
 title: "System::TimeSpan::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::ToString 方法。返回当前对象表示的时间间隔的字符串表示（C++）。"
+description: "System::TimeSpan::ToString 方法。返回当前对象表示的时间间隔的字符串表示形式（C++）。"
 type: docs
 weight: 3400
 url: /zh/cpp/system/timespan/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/tostring/
 String System::TimeSpan::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
@@ -25,13 +25,13 @@ String System::TimeSpan::ToString() const
 ## TimeSpan::ToString(const String\&) const method
 
 
-使用指定的格式将当前对象的值转换为等效的字符串表示形式。
+使用指定的格式将当前对象的值转换为等效的字符串表示。
 
 ```cpp
 String System::TimeSpan::ToString(const String &format) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
@@ -46,7 +46,7 @@ String System::TimeSpan::ToString(const String &format) const
 String System::TimeSpan::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -63,7 +63,7 @@ String System::TimeSpan::ToString(const String &format, const SharedPtr<Globaliz
 String System::TimeSpan::ToString(const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -74,13 +74,13 @@ String System::TimeSpan::ToString(const String &format, const SharedPtr<Globaliz
 ## TimeSpan::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-使用指定的格式和格式提供程序将当前对象的值转换为等效的字符串表示形式。
+使用指定的格式和格式提供程序将当前对象的值转换为等效的字符串表示。
 
 ```cpp
 String System::TimeSpan::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -97,7 +97,7 @@ String System::TimeSpan::ToString(const String &format, const SharedPtr<IFormatP
 String System::TimeSpan::ToString(const String &format, std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)

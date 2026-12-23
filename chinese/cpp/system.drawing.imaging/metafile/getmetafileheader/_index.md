@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/metafile/getmetafileheader/
 ## Metafile::GetMetafileHeader method
 
 
-返回与当前对象关联的头信息。
+返回与当前对象关联的标题。
 
 ```cpp
 SharedPtr<MetafileHeader> System::Drawing::Imaging::Metafile::GetMetafileHeader()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MetafileHeader](../../metafileheader/)

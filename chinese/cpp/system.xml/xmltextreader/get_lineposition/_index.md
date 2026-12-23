@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_LinePosition 方法"
+title: "System::Xml::XmlTextReader::get_LinePosition method"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_LinePosition 方法。返回当前行位置（C++）。"
+description: "System::Xml::XmlTextReader::get_LinePosition 方法。返回当前行位置（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmltextreader/get_lineposition/
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlTextReader::get_LinePosition() override
 
 当前行位置。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

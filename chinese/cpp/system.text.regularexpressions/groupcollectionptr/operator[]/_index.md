@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] 方法。C++ 中的组访问器。"
+description: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] method. C++ 中的组访问器。"
 type: docs
 weight: 200
 url: /zh/cpp/system.text.regularexpressions/groupcollectionptr/operator[]/
@@ -25,7 +25,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollectionPtr::operator[](size_t
 
 [Group](../../group/) with specified index.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [GroupCollectionPtr](../)

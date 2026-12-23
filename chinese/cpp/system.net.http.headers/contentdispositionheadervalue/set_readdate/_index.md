@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate 方法"
 linktitle: "set_ReadDate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate 方法。设置文件上次读取的日期（在 C++ 中）。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate 方法。 设置文件上次读取的日期（在 C++ 中）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/set_readdate/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate(Nul
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<DateTimeOffset\> | 将要设置的值。 |
+| value | Nullable\<DateTimeOffset\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

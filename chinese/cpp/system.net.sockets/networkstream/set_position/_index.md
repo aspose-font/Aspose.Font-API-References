@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::set_Position 方法"
 linktitle: "set_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::set_Position 方法。设置流在 C++ 中的位置。"
+description: "System::Net::Sockets::NetworkStream::set_Position 方法。设置 stream''s 位置于 C++。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.net.sockets/networkstream/set_position/
@@ -19,9 +19,9 @@ void System::Net::Sockets::NetworkStream::set_Position(int64_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 用于设置流位置的字节偏移量 |
+| value | int64_t | 用于设置 stream's 位置的字节偏移量 |
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

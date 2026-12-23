@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/colorblend/set_colors/
 ## ColorBlend::set_Colors method
 
 
-设置沿渐变在相应位置使用的颜色数组。
+设置沿渐变对应位置使用的颜色数组。
 
 ```cpp
 void System::Drawing::Drawing2D::ColorBlend::set_Colors(const ArrayPtr<Color> &value)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::ColorBlend::set_Colors(const ArrayPtr<Color> &v
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<Color\>\& | 要设置的数组 |
+| value | const ArrayPtr\<Color\>\& | 要设置的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Color](../../../system.drawing/color/)

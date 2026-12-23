@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::CreateHttp 方法"
 linktitle: "CreateHttp"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::CreateHttp 方法。 在 C++ 中使用指定的 URI 创建 WebRequest 类的新实例。"
+description: "System::Net::WebRequest::CreateHttp 方法。使用指定的 URI 在 C++ 中创建 WebRequest 类的新实例。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/webrequest/createhttp/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/webrequest/createhttp/
 ## WebRequest::CreateHttp(String) method
 
 
-使用指定的 URI 创建一个新的 [WebRequest](../) 类实例。
+使用指定的 URI 创建 [WebRequest](../) 类的新实例。
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(String requestUriString)
@@ -30,7 +30,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 当指定的 URI 以除 [http://](http://) 或 [https://](https://) 之外的任何方案开头时，将抛出 NotSupportedException。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpWebRequest](../../httpwebrequest/)
@@ -41,7 +41,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 ## WebRequest::CreateHttp(System::SharedPtr\<Uri\>) method
 
 
-使用指定的 URI 创建一个新的 [WebRequest](../) 类实例。
+使用指定的 URI 创建 [WebRequest](../) 类的新实例。
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(System::SharedPtr<Uri> requestUri)
@@ -61,7 +61,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 当指定的 URI 以除 [http://](http://) 或 [https://](https://) 之外的任何方案开头时，将抛出 NotSupportedException。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpWebRequest](../../httpwebrequest/)

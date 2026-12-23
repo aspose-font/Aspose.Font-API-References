@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::get_TypeInference 方法"
+title: "System::Xml::Schema::XmlSchemaInference::get_TypeInference method"
 linktitle: "get_TypeInference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInference::get_TypeInference 方法。返回影响从 XML 文档中推断的类型的 XmlSchemaInference::InferenceOption 值（C++）。"
+description: "System::Xml::Schema::XmlSchemaInference::get_TypeInference 方法。返回影响从 XML 文档推断的类型的 XmlSchemaInference::InferenceOption 值，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemainference/get_typeinference/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemainference/get_typeinference/
 ## XmlSchemaInference::get_TypeInference method
 
 
-返回影响从 XML 文档中推断的类型的 [XmlSchemaInference::InferenceOption](../inferenceoption/) 值。
+返回影响从 XML 文档推断的类型的 [XmlSchemaInference::InferenceOption](../inferenceoption/) 值。
 
 ```cpp
 XmlSchemaInference::InferenceOption System::Xml::Schema::XmlSchemaInference::get_TypeInference()
@@ -21,7 +21,7 @@ XmlSchemaInference::InferenceOption System::Xml::Schema::XmlSchemaInference::get
 
 一个 [XmlSchemaInference::InferenceOption](../inferenceoption/) 对象。
 
-## 另见
+## 另请参阅
 
 * Enum [InferenceOption](../inferenceoption/)
 * Class [XmlSchemaInference](../)

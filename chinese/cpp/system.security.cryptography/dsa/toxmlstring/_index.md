@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::ToXmlString 方法"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::ToXmlString 方法。 在 C++ 中以 XML 格式导出所有参数。"
+description: "System::Security::Cryptography::DSA::ToXmlString 方法。以 XML 格式在 C++ 中导出所有参数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/dsa/toxmlstring/
@@ -25,7 +25,7 @@ virtual String System::Security::Cryptography::DSA::ToXmlString(bool include_pri
 
 XML 编码的参数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DSA](../)

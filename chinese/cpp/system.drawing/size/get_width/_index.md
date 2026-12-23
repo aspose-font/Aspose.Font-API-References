@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/size/get_width/
 ## Size::get_Width method
 
 
-返回当前对象表示的宽度值。
+返回当前对象所表示的宽度值。
 
 ```cpp
 int System::Drawing::Size::get_Width() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

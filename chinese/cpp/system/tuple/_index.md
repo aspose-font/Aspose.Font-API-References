@@ -1,16 +1,16 @@
 ---
 title: "System::Tuple 类"
-linktitle: "Tuple"
+linktitle: "元组"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Tuple 类。表示元组数据结构的类。C++ 中最大项数为 8。"
+description: "System::Tuple 类。表示元组数据结构的类。在 C++ 中，最大项目数为 8。"
 type: docs
-weight: 6400
+weight: 7300
 url: /zh/cpp/system/tuple/
 ---
 ## Tuple class
 
 
-表示元组数据结构的类。最大项数为 8。
+表示元组数据结构的类。最大项目数为 8。
 
 ```cpp
 template<typename ...>class Tuple : public System::Runtime::CompilerServices::ITuple
@@ -19,14 +19,14 @@ template<typename ...>class Tuple : public System::Runtime::CompilerServices::IT
 
 | 参数 | 描述 |
 | --- | --- |
-| 参数 | tuple 元素的类型。 |
+| 参数 | 元组元素的类型。 |
 ## 方法
 
 | 方法 | 描述 |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | 确定当前对象和指定对象是否相同。 |
 | [get_Item](./get_item/)() const | 获取 [Tuple](./) 对象的组件的值。 |
-| [Tuple](./tuple/)(Args...) | 构造一个 tuple 对象。 |
+| [Tuple](./tuple/)(Args...) | 构造一个元组对象。 |
 ## 备注
 
 
@@ -55,7 +55,7 @@ Item 3: 128
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ITuple](../../system.runtime.compilerservices/ituple/)
 * Namespace [System](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_OuterXml 方法"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::get_OuterXml 方法。返回在 C++ 中包含此节点及其所有子节点的标记。"
+description: "System::Xml::XmlNode::get_OuterXml 方法。返回包含此节点及其所有子节点的标记（在 C++ 中）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.xml/xmlnode/get_outerxml/
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlNode::get_OuterXml()
 
 包含此节点及其所有子节点的标记，不包括默认属性。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

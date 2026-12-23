@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/transform/getoutput/
 virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOutput()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -32,10 +31,9 @@ virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOut
 virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOutput(const TypeInfo &type)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

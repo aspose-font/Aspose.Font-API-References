@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfposttable/get_minmemtype1/
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_MinMemType1()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfPostTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

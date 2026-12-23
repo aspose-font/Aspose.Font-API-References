@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString 方法"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString method"
 linktitle: "GetCertHashString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString 方法。 在 C++ 中获取当前对象的 SHA1 哈希，以十六进制字符串形式返回。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString 方法。 在 C++ 中获取当前对象的 SHA1 哈希，以十六进制字符串形式。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthashstring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getce
 ## X509Certificate::GetCertHashString() const method
 
 
-获取当前对象的 [SHA1](../../../system.security.cryptography/sha1/) 哈希，以十六进制字符串形式。
+获取 [SHA1](../../../system.security.cryptography/sha1/) 哈希，以十六进制字符串形式。
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString() const
@@ -21,7 +21,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 十六进制字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
@@ -30,7 +30,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 ## X509Certificate::GetCertHashString(const HashAlgorithmName\&) const method
 
 
-获取当前对象的 [SHA1](../../../system.security.cryptography/sha1/) 哈希，以十六进制字符串形式。
+获取 [SHA1](../../../system.security.cryptography/sha1/) 哈希，以十六进制字符串形式。
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString(const HashAlgorithmName &hash_algorithm) const
@@ -45,7 +45,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 十六进制字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)

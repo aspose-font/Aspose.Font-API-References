@@ -28,7 +28,7 @@ virtual System::SharedPtr<WebRequest> System::Net::IWebRequestCreate::Create(Sys
 
 
 为指定资源的 URI 创建一个 WebRequest 类实例。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebRequest](../../webrequest/)

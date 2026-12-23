@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA512::Create 方法"
+title: "System::Security::Cryptography::SHA512::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SHA512::Create 方法。创建 C++ 中的哈希算法实例。"
+description: "System::Security::Cryptography::SHA512::Create method. 在 C++ 中创建哈希算法实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/sha512/create/
@@ -21,10 +21,9 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create()
 
 新创建的哈希器实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,10 +45,9 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create(const St
 
 新创建的哈希器实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [String](../../../system/string/)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)

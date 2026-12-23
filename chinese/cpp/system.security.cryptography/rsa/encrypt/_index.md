@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Encrypt 方法"
-linktitle: "Encrypt"
+linktitle: "加密"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::Encrypt 方法. 使用指定的填充模式在 C++ 中加密输入数据。"
+description: "System::Security::Cryptography::RSA::Encrypt 方法。使用指定的填充模式在 C++ 中加密输入数据。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/rsa/encrypt/
@@ -19,14 +19,14 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Encrypt(ByteArrayPtr d
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) 用于加密的字节数组。 |
-| padding | SharedPtr\<RSAEncryptionPadding\> | 填充模式。 |
+| data | ByteArrayPtr | [Byte](../../../system/byte/) 用于加密的数组。 |
+| 填充 | SharedPtr\<RSAEncryptionPadding\> | 填充模式。 |
 
 ### ReturnValue
 
-以字节数组格式的加密数据。
+加密后的数据以字节数组格式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

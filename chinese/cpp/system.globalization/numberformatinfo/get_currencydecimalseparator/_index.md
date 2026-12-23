@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator() c
 
 货币小数分隔符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::ToString method"
+title: "System::Drawing::Point::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Point::ToString 方法。返回当前对象表示的 X 和 Y 坐标值对的字符串表示（在 C++ 中）。"
+description: "System::Drawing::Point::ToString 方法。返回当前对象表示的 X 和 Y 坐标值对的字符串表示形式，使用 C++。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.drawing/point/tostring/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/point/tostring/
 ## Point::ToString method
 
 
-返回当前对象所表示的 X 和 Y 坐标值对的字符串表示形式。
+返回当前对象表示的 X 和 Y 坐标值对的字符串表示形式。
 
 ```cpp
 String System::Drawing::Point::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Point](../)

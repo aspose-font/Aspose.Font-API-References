@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_LocalCertificate 方法"
 linktitle: "get_LocalCertificate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::get_LocalCertificate 方法。返回用于在 C++ 中对本地端点进行身份验证的证书。"
+description: "System::Net::Security::SslStream::get_LocalCertificate 方法。返回用于在 C++ 中验证本地端点的证书。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.net.security/sslstream/get_localcertificate/
@@ -19,9 +19,9 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 ### ReturnValue
 
-用于对本地端点进行身份验证的证书。
+用于验证本地端点的证书。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../../../system.security.cryptography.x509certificates/x509certificate/)

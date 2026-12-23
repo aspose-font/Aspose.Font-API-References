@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_cmaptable/
 System::SharedPtr<TtfCMapTable> Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfCMapTable](../../ttfcmaptable/)

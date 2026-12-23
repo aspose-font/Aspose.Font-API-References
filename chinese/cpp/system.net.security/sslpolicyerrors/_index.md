@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslPolicyErrors enum"
+title: "System::Net::Security::SslPolicyErrors 枚举"
 linktitle: "SslPolicyErrors"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslPolicyErrors enum. 枚举 C++ 中 SSL 的策略错误。"
+description: "System::Net::Security::SslPolicyErrors 枚举。枚举 C++ 中 SSL 的策略错误。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.security/sslpolicyerrors/
@@ -25,7 +25,7 @@ enum class SslPolicyErrors
 | RemoteCertificateNameMismatch | 2 | 证书名称不匹配。 |
 | RemoteCertificateChainErrors | 4 | 证书链包含错误。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Security](../)
 * Library [Aspose.Font for C++](../../)

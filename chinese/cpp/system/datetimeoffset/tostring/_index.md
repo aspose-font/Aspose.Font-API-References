@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::ToString 方法。将当前对象转换为 C++ 中的字符串。"
+description: "System::DateTimeOffset::ToString 方法。将当前对象转换为字符串（C++）。"
 type: docs
 weight: 4500
 url: /zh/cpp/system/datetimeoffset/tostring/
@@ -21,7 +21,7 @@ String System::DateTimeOffset::ToString() const
 
 [String](../../string/) representation of the current [DateTimeOffset](../) object.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
@@ -45,7 +45,7 @@ String System::DateTimeOffset::ToString(const SharedPtr<IFormatProvider> &provid
 
 [String](../../string/) representation of the current [DateTimeOffset](../) object.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -71,7 +71,7 @@ String System::DateTimeOffset::ToString(const String &format) const
 
 [String](../../string/) representation of the current [DateTimeOffset](../) object.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
@@ -96,7 +96,7 @@ String System::DateTimeOffset::ToString(const String &format, const SharedPtr<IF
 
 [String](../../string/) representation of the current [DateTimeOffset](../) object.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)

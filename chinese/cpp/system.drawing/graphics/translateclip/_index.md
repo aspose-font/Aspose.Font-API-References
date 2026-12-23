@@ -17,7 +17,7 @@ void System::Drawing::Graphics::TranslateClip(float dx, float dy)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -32,7 +32,7 @@ void System::Drawing::Graphics::TranslateClip(int dx, int dy)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

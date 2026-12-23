@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::get_Version 方法。获取 ''Version'' 属性的值（C++）。"
+description: "System::Net::Cookie::get_Version 方法。获取 ''Version'' 属性的值（在 C++ 中）。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.net/cookie/get_version/
@@ -21,7 +21,7 @@ int32_t System::Net::Cookie::get_Version() const
 
 该 '[Version](../../../system/version/)' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

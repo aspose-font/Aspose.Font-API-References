@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemapatternfacet/xmlschemapatternfacet/
 System::Xml::Schema::XmlSchemaPatternFacet::XmlSchemaPatternFacet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaPatternFacet](../)
 * Namespace [System::Xml::Schema](../../)

@@ -4,7 +4,7 @@ linktitle: "ResultValueTaskAwaiter"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Runtime::CompilerServices::ResultValueTaskAwaiter 类。"
 type: docs
-weight: 700
+weight: 800
 url: /zh/cpp/system.runtime.compilerservices/resultvaluetaskawaiter/
 ---
 ## ResultValueTaskAwaiter class
@@ -24,7 +24,12 @@ template<typename T>class ResultValueTaskAwaiter
 | [GetResult](./getresult/)() const |  |
 | [OnCompleted](./oncompleted/)(const Action<>\&) |  |
 | [ResultValueTaskAwaiter](./resultvaluetaskawaiter/)(Threading::Tasks::ResultValueTask\<T\>) |  |
-## 另见
+## 字段
+
+| 字段 | 描述 |
+| --- | --- |
+| [continueOnCapturedContext](./continueoncapturedcontext/) |  |
+## 另请参阅
 
 * Namespace [System::Runtime::CompilerServices](../)
 * Library [Aspose.Font for C++](../../)

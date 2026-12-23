@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::KeepAlive 字段。"
+title: "System::Net::HttpKnownHeaderNames::KeepAlive 字段"
 linktitle: "KeepAlive"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::KeepAlive 字段。C++ 中的 ''Keep-Alive'' 头名称。"
+description: "System::Net::HttpKnownHeaderNames::KeepAlive 字段。C++ 中的 ''Keep-Alive'' 标头名称。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.net/httpknownheadernames/keepalive/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/keepalive/
 ## KeepAlive field
 
 
-该 'Keep-Alive' 头部名称。
+该 'Keep-Alive' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::KeepAlive
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

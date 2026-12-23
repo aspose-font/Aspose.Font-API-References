@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Match::get_Empty 方法"
 linktitle: "get_Empty"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match::get_Empty 方法。 在 C++ 中的空匹配访问器。"
+description: "System::Text::RegularExpressions::Match::get_Empty 方法。C++ 中的空匹配访问器。"
 type: docs
 weight: 800
 url: /zh/cpp/system.text.regularexpressions/match/get_empty/
@@ -21,7 +21,7 @@ static MatchPtr System::Text::RegularExpressions::Match::get_Empty()
 
 空匹配单例。
 
-## 另见
+## 另请参阅
 
 * Typedef [MatchPtr](../../matchptr/)
 * Class [Match](../)

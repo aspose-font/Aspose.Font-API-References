@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/textinfoptr/
 typedef SharedPtr<TextInfo> System::Globalization::TextInfoPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

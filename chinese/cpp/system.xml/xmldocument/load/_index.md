@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::Load 方法"
 linktitle: "Load"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::Load 方法。从指定的流中加载 XML 文档（C++）。"
+description: "System::Xml::XmlDocument::Load 方法。在 C++ 中从指定的流加载 XML 文档。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.xml/xmldocument/load/
@@ -21,7 +21,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
 | --- | --- | --- |
 | inStream | SharedPtr\<IO::Stream\> | 包含要加载的 XML 文档的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -40,9 +40,9 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| txtReader | SharedPtr\<IO::TextReader\> | 用于将 XML 数据写入文档的 TextReader。 |
+| txtReader | SharedPtr\<IO::TextReader\> | 用于向文档提供 XML 数据的 TextReader。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextReader](../../../system.io/textreader/)
@@ -61,9 +61,9 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | 用于将 XML 数据写入文档的 [XmlReader](../../xmlreader/)。 |
+| reader | SharedPtr\<XmlReader\> | 用于向文档提供 XML 数据的 [XmlReader](../../xmlreader/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../xmlreader/)
@@ -84,7 +84,7 @@ virtual void System::Xml::XmlDocument::Load(String filename)
 | --- | --- | --- |
 | filename | String | 包含要加载的 XML 文档的文件的 URL。该 URL 可以是本地文件或 HTTP URL（即 [Web](../../../system.web/) 地址）。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

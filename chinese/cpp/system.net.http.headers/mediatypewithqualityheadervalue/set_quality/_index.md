@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality 方法"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality method"
 linktitle: "set_Quality"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality 方法。用于在 C++ 中设置质量值。"
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality method. 在 C++ 中设置质量值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/mediatypewithqualityheadervalue/set_quality/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::set_Quality(Nu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<double\> | 必须设置的值。 |
+| value | Nullable\<double\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [MediaTypeWithQualityHeaderValue](../)

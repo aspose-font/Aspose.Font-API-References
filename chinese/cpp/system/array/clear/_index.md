@@ -17,7 +17,7 @@ virtual void System::Array<T>::Clear() override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -25,7 +25,7 @@ virtual void System::Array<T>::Clear() override
 ## Array::Clear(const ArrayPtr\<Type\>\&, int, int) method
 
 
-将指定数组中从 **startIndex** 索引开始的 **count** 个值替换为默认值。
+在指定数组中，从 **startIndex** 索引开始替换 **count** 个值为默认值。
 
 ```cpp
 template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -39,10 +39,10 @@ template<typename Type> static void System::Array<T>::Clear(const ArrayPtr<Type>
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | 目标数组 |
-| startIndex | int | 开始替换项目的索引 |
+| startIndex | int | [Index](../../index/) 开始替换项目的位置 |
 | count | int | 要替换的项目数量 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Array](../)

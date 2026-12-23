@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/colormatrix/get_matrix24/
 float System::Drawing::Imaging::ColorMatrix::get_Matrix24() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)

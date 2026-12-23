@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/operator=/
 DateTimeFormatInfo & System::Globalization::DateTimeFormatInfo::operator=(const DateTimeFormatInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeFormatInfo](../)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

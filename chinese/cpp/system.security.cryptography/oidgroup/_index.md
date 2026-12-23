@@ -32,7 +32,7 @@ enum class OidGroup : int32_t
 | Template | 9 | 由 CRYPT_TEMPLATE_OID_GROUP_ID 表示的组。 |
 | KeyDerivationFunction | 10 | 由 CRYPT_KDF_OID_GROUP_ID 表示的组。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

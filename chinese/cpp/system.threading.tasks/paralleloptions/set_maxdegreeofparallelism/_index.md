@@ -19,9 +19,9 @@ void System::Threading::Tasks::ParallelOptions::set_MaxDegreeOfParallelism(int32
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 最大并发任务数（必须为正数）。 |
+| value | int32_t | 最大并发任务数（必须为正数）。 |
 
-## 另见
+## 另请参阅
 
 * Class [ParallelOptions](../)
 * Namespace [System::Threading::Tasks](../../)

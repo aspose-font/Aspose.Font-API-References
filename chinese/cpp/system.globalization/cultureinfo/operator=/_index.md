@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/cultureinfo/operator=/
 CultureInfo & System::Globalization::CultureInfo::operator=(const CultureInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [CultureInfo](../)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

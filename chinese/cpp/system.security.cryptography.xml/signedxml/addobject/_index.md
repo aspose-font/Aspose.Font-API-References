@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/addobject/
 void System::Security::Cryptography::Xml::SignedXml::AddObject(SharedPtr<DataObject> dataObject)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataObject](../../dataobject/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName 方法"
 linktitle: "GetMonthGenitiveName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName 方法。 在 C++ 中获取月份的所有格名称。"
+description: "System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName 方法. 获取 C++ 中的属格月份名称。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.globalization/datetimeformatinfo/getmonthgenitivename/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/getmonthgenitivename/
 ## DateTimeFormatInfo::GetMonthGenitiveName method
 
 
-获取月份的所有格形式名称。
+获取属格月份名称。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName(int month) const
@@ -25,7 +25,7 @@ String System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName(int month
 
 月份名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

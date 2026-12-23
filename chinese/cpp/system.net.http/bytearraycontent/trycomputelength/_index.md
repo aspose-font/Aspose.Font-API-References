@@ -2,7 +2,7 @@
 title: "System::Net::Http::ByteArrayContent::TryComputeLength 方法"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::ByteArrayContent::TryComputeLength 方法。尝试在 C++ 中计算字节数组的长度。"
+description: "System::Net::Http::ByteArrayContent::TryComputeLength 方法。尝试计算 C++ 中字节数组的长度。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http/bytearraycontent/trycomputelength/
@@ -19,13 +19,13 @@ bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) over
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 长度 | int64_t\& | 计算得到的长度将被赋值的输出参数。 |
+| 长度 | int64_t\& | 用于接收计算后长度的输出参数。 |
 
 ### ReturnValue
 
-当成功计算长度时返回 true，否则返回 false。
+如果成功计算长度则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ByteArrayContent](../)
 * Namespace [System::Net::Http](../../)

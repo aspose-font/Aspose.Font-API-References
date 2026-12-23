@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::Ptr typedef"
+title: "System::Xml::XmlNamespaceManager::Ptr 类型别名"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamespaceManager::Ptr typedef。在 C++ 中，它是指向该类实例的共享指针的别名。"
+description: "System::Xml::XmlNamespaceManager::Ptr 类型别名。它是此类实例的共享指针的别名，在 C++ 中使用。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml/xmlnamespacemanager/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlnamespacemanager/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlNamespaceManager::Ptr =  SharedPtr<XmlNamespaceManager>
+using System::Xml::XmlNamespaceManager::Ptr = SharedPtr<XmlNamespaceManager>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamespaceManager](../)
 * Namespace [System::Xml](../../)

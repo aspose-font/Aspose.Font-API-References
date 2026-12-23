@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetGamma 方法"
+title: "System::Drawing::Imaging::ImageAttributes::SetGamma method"
 linktitle: "SetGamma"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::ImageAttributes::SetGamma 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetGamma(float gamma, ColorAdjus
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

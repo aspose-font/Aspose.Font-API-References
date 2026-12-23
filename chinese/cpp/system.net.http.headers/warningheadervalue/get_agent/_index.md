@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/warningheadervalue/get_agent/
 ## WarningHeaderValue::get_Agent method
 
 
-返回警告附带的主机。
+返回附加在警告上的主机。
 
 ```cpp
 String System::Net::Http::Headers::WarningHeaderValue::get_Agent()
@@ -21,7 +21,7 @@ String System::Net::Http::Headers::WarningHeaderValue::get_Agent()
 
 附加到警告的主机。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)

@@ -27,7 +27,7 @@ class ValidationEventArgs : public System::EventArgs
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "empty" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
+| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "空" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
@@ -39,7 +39,7 @@ class ValidationEventArgs : public System::EventArgs
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [EventArgs](../../system/eventargs/)
 * Namespace [System::Xml::Schema](../)

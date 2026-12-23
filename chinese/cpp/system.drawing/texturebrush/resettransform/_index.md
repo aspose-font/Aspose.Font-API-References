@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::ResetTransform 方法"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::TextureBrush::ResetTransform 方法。重置当前对象的变换矩阵，使其在 C++ 中成为单位矩阵。"
+description: "System::Drawing::TextureBrush::ResetTransform 方法。重置当前 object''s 的变换矩阵，使其在 C++ 中成为单位矩阵。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/texturebrush/resettransform/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/texturebrush/resettransform/
 void System::Drawing::TextureBrush::ResetTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextureBrush](../)
 * Namespace [System::Drawing](../../)

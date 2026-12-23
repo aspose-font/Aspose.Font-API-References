@@ -2,15 +2,15 @@
 title: "System::String::u_str 方法"
 linktitle: "u_str"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::u_str 方法。返回 ICU 风格的 null 结尾缓冲区。可能在 C++ 中重新分配字符串。"
+description: "System::String::u_str 方法。返回 ICU 风格的以 null 结尾的缓冲区。可能在 C++ 中重新分配字符串。"
 type: docs
-weight: 6100
+weight: 6200
 url: /zh/cpp/system/string/u_str/
 ---
 ## String::u_str method
 
 
-返回 ICU 风格的以空字符结尾的缓冲区。可能会重新分配字符串。
+返回 ICU 风格的以 null 结尾的缓冲区。可能会重新分配字符串。
 
 ```cpp
 const UChar * System::String::u_str() const
@@ -19,9 +19,9 @@ const UChar * System::String::u_str() const
 
 ### ReturnValue
 
-指向空终止字符串缓冲区的指针。
+指向以 null 结尾的字符串缓冲区的指针。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

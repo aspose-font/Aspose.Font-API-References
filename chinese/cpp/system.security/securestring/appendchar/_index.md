@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::AppendChar 方法"
 linktitle: "AppendChar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString::AppendChar 方法。将字符追加到字符串的末尾（C++）。"
+description: "System::Security::SecureString::AppendChar 方法。将字符追加到字符串的末尾（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security/securestring/appendchar/
@@ -21,7 +21,7 @@ void System::Security::SecureString::AppendChar(char16_t c)
 | --- | --- | --- |
 | c | char16_t | 要追加的字符。 |
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

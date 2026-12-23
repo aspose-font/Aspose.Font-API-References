@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Port 方法"
 linktitle: "get_Port"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::get_Port 方法。获取 ''Port'' 属性的值（C++）。"
+description: "System::Net::Cookie::get_Port 方法。获取 C++ 中 ''Port'' 属性的值。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net/cookie/get_port/
@@ -19,9 +19,9 @@ String System::Net::Cookie::get_Port() const
 
 ### ReturnValue
 
-'Port' 属性的值。
+‘Port’ 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

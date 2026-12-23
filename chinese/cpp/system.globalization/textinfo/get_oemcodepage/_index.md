@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfo::get_OEMCodePage 方法"
 linktitle: "get_OEMCodePage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TextInfo::get_OEMCodePage 方法。获取 OEM 代码页（C++）。"
+description: "System::Globalization::TextInfo::get_OEMCodePage 方法。获取 C++ 中的 OEM 代码页。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/textinfo/get_oemcodepage/
@@ -19,9 +19,9 @@ virtual int System::Globalization::TextInfo::get_OEMCodePage() const
 
 ### ReturnValue
 
-代码页 ID。
+代码页标识符。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)

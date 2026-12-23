@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape 方法"
 linktitle: "SetBlendTriangularShape"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape 方法. 未在 C++ 中实现."
+description: "System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape 方法。 未在 C++ 中实现。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/setblendtriangularshape/
@@ -17,7 +17,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::SetBlendTriangularShape(floa
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PathGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

@@ -19,9 +19,9 @@ System::Drawing::SolidBrush::SolidBrush(const Color &color)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 颜色 | const Color\& | 画刷的颜色 |
+| 颜色 | const Color\& | 画笔的颜色 |
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SolidBrush](../)

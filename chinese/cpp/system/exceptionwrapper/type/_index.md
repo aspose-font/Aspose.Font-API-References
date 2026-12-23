@@ -19,9 +19,9 @@ static const System::TypeInfo & System::ExceptionWrapper<T>::Type()
 
 ### ReturnValue
 
-指向描述 [Exception](../../exception/) 类型的 [TypeInfo](../../typeinfo/) 结构的 const 引用。
+指向描述 [Exception](../../exception/) 类型的 [TypeInfo](../../typeinfo/) 结构的常量引用。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [ExceptionWrapper](../)

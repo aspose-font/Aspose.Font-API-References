@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName 方法"
 linktitle: "get_RefName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName method. 返回 C++ 中被引用的 attributeGroup 元素的名称。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName 方法. 返回 C++ 中被引用的 attributeGroup 元素的名称。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroupref/get_refname/
@@ -21,7 +21,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttributeGroupRef::get
 
 被引用的属性组的名称。该值必须是 QName。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

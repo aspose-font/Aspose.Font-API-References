@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::FromFileTime 方法"
 linktitle: "FromFileTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::FromFileTime 方法。将 Windows 文件时间转换为带本地时间偏移的日期和时间（C++）。"
+description: "System::DateTimeOffset::FromFileTime 方法。 在 C++ 中将 Windows 文件时间转换为带本地时间偏移的日期和时间。"
 type: docs
 weight: 5000
 url: /zh/cpp/system/datetimeoffset/fromfiletime/
@@ -25,9 +25,8 @@ static DateTimeOffset System::DateTimeOffset::FromFileTime(int64_t file_time)
 
 带本地时间偏移的日期和时间。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

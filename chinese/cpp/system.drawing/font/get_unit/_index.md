@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Unit 方法"
 linktitle: "get_Unit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Font::get_Unit 方法。返回当前对象所表示的字体的测量单位（在 C++ 中）。"
+description: "System::Drawing::Font::get_Unit 方法。返回当前对象所表示的字体的测量单位（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing/font/get_unit/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/font/get_unit/
 GraphicsUnit System::Drawing::Font::get_Unit()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [GraphicsUnit](../../graphicsunit/)
 * Class [Font](../)

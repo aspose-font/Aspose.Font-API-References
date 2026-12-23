@@ -21,7 +21,7 @@ static int System::Threading::Thread::GetCurrentThreadId()
 
 当前线程的伪唯一标识符。
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/tostring/
 String System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)

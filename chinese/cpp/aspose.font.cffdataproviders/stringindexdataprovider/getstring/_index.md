@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString 方法"
 linktitle: "GetString"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString 方法。从 C++ 中的 CFF 字符串 INDEX 结构的指定索引获取字符串。"
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString 方法。获取 C++ 中 CFF 字符串 INDEX 结构中指定索引处的字符串。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
 ## StringIndexDataProvider::GetString method
 
 
-从 CFF String INDEX 结构中获取指定索引处的字符串。
+获取 CFF String INDEX 结构中指定索引处的字符串。
 
 ```cpp
 virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString(int32_t index)=0
@@ -19,13 +19,13 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int32_t | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而不是 SID |
+| 索引 | int32_t | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而非 SID |
 
 ### ReturnValue
 
-String
+字符串
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringIndexDataProvider](../)

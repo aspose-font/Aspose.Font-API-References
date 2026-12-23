@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Match::get_Groups 方法"
 linktitle: "get_Groups"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match::get_Groups 方法。获取 C++ 中的组列表。"
+description: "System::Text::RegularExpressions::Match::get_Groups 方法。C++ 中获取组列表。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text.regularexpressions/match/get_groups/
@@ -21,7 +21,7 @@ GroupCollectionPtr System::Text::RegularExpressions::Match::get_Groups()
 
 匹配拥有的组。
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollectionPtr](../../groupcollectionptr/)
 * Class [Match](../)

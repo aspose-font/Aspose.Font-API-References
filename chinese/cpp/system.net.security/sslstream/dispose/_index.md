@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::Dispose 方法。释放当前对象使用的所有资源并在 C++ 中关闭流。"
+description: "System::Net::Security::SslStream::Dispose 方法。释放当前对象使用的所有资源并关闭流（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.security/sslstream/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.security/sslstream/dispose/
 void System::Net::Security::SslStream::Dispose(bool disposing) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

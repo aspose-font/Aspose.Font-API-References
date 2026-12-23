@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf 方法"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf 方法。查找集合中指定的项（C++）。"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::IndexOf 方法。在 C++ 中查找集合中的特定项。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections.objectmodel/readonlycollection/indexof/
@@ -19,13 +19,13 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的项。 |
+| item | const T\& | 要查找的项。 |
 
 ### ReturnValue
 
-指定项首次出现的索引；如果未找到则返回负值。
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::SegmentPath 类"
+title: "Aspose::Font::RenderingPath::SegmentPath class"
 linktitle: "SegmentPath"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::SegmentPath 类。表示 C++ 中的渲染路径。"
+description: "Aspose::Font::RenderingPath::SegmentPath class. 表示 C++ 中的渲染路径。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font.renderingpath/segmentpath/
@@ -20,9 +20,9 @@ class SegmentPath : public System::ICloneable
 
 | 方法 | 描述 |
 | --- | --- |
-| [Clone](./clone/)() override | 克隆路径。 |
+| [Clone](./clone/)() override | 克隆 Path。 |
 | [get_Segments](./get_segments/)() const | 获取路径段。 |
-## 另见
+## 另请参阅
 
 * Class [ICloneable](../../system/icloneable/)
 * Namespace [Aspose::Font::RenderingPath](../)

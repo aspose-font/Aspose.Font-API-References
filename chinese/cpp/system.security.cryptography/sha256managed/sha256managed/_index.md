@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/sha256managed/sha256managed/
 System::Security::Cryptography::SHA256Managed::SHA256Managed()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SHA256Managed](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/ixmllineinfo/
 ## IXmlLineInfo class
 
 
-提供一个接口，使类能够返回行号和位置信息。
+提供一个接口，使类能够返回行号和位置的信息。
 
 ```cpp
 class IXmlLineInfo : public virtual System::Object
@@ -22,8 +22,8 @@ class IXmlLineInfo : public virtual System::Object
 | --- | --- |
 | virtual [get_LineNumber](./get_linenumber/)() | 返回当前行号。 |
 | virtual [get_LinePosition](./get_lineposition/)() | 返回当前列位置。 |
-| virtual [HasLineInfo](./haslineinfo/)() | 返回一个值，指示该类是否能够返回行信息。 |
-## 另见
+| virtual [HasLineInfo](./haslineinfo/)() | 返回一个值，指示该类是否可以返回行信息。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml](../)

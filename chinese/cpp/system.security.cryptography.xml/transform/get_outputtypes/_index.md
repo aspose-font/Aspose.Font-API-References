@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/get_outputtypes/
 virtual ArrayPtr<TypeInfo> System::Security::Cryptography::Xml::Transform::get_OutputTypes()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TypeInfo](../../../system/typeinfo/)

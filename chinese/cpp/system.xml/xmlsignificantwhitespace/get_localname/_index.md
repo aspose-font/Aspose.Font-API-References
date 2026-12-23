@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::get_LocalName 方法"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlSignificantWhitespace::get_LocalName 方法。返回 C++ 中节点的本地名称。"
+description: "System::Xml::XmlSignificantWhitespace::get_LocalName 方法。返回节点的本地名称（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml/xmlsignificantwhitespace/get_localname/
@@ -21,7 +21,7 @@ String System::Xml::XmlSignificantWhitespace::get_LocalName() override
 
 对于 [XmlSignificantWhitespace](../) 节点，此方法返回 **#significant-whitespace**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSignificantWhitespace](../)

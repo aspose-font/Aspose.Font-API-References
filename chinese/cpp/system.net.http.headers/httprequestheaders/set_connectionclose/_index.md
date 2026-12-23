@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose 方法"
 linktitle: "set_ConnectionClose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose 方法. 设置一个值，以指示 C++ 中 ''Connection'' 标头的值是否包含 ''Close''。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose 方法。设置一个值，以指示 C++ 中 ''Connection'' 头的值是否包含 ''Close''。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.net.http.headers/httprequestheaders/set_connectionclose/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose(Nullabl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<bool\> | 必须设置的值。 |
+| value | Nullable\<bool\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpRequestHeaders](../)

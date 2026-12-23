@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag 方法"
 linktitle: "get_ETag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag 方法。获取 C++ 中 ''ETag'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag 方法。 在 C++ 中获取 ''ETag'' 头的值。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_etag/
@@ -21,7 +21,7 @@ System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::HttpResponse
 
 'ETag' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EntityTagHeaderValue](../../entitytagheadervalue/)

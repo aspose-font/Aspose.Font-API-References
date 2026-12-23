@@ -19,9 +19,9 @@ SharedPtr<IO::Stream> System::Xml::XmlTextWriter::get_BaseStream()
 
 ### ReturnValue
 
-[XmlTextWriter](../) 正在写入的流，或者如果 [XmlTextWriter](../) 是使用不继承自 StreamWriter 类的 TextWriter 构造的，则为 **nullptr**。
+[XmlTextWriter](../) 正在写入的流；如果 [XmlTextWriter](../) 是使用不继承自 StreamWriter 类的 TextWriter 构造的，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

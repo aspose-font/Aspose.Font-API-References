@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::HttpWebRequest 构造函数"
 linktitle: "HttpWebRequest"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::HttpWebRequest 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Net::HttpWebRequest::HttpWebRequest 构造函数。构造一个新的实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/httpwebrequest/httpwebrequest/
@@ -21,7 +21,7 @@ System::Net::HttpWebRequest::HttpWebRequest(System::SharedPtr<Uri> uri)
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | 资源的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MintCream 方法"
 linktitle: "get_MintCream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_MintCream 方法。返回十六进制值为 #FFF5FFFA 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_MintCream 方法。返回十六进制值为 #FFF5FFFA 的纯色填充颜色（C++）。"
 type: docs
 weight: 9200
 url: /zh/cpp/system.drawing/brushes/get_mintcream/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_mintcream/
 static SharedPtr<Brush> System::Drawing::Brushes::get_MintCream()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

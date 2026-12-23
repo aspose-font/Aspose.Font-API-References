@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ftpwebresponse/get_headers/
 System::SharedPtr<WebHeaderCollection> System::Net::FtpWebResponse::get_Headers() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

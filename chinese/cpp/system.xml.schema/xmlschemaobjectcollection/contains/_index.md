@@ -19,13 +19,13 @@ bool System::Xml::Schema::XmlSchemaObjectCollection::Contains(const SharedPtr<Xm
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/)。 |
+| item | const SharedPtr\<XmlSchemaObject\>\& | 该 [XmlSchemaObject](../../xmlschemaobject/)。 |
 
 ### ReturnValue
 
 **true** if the specified qualified name is in the collection; otherwise, returns **false**. If **nullptr** is supplied, **false** is returned because there is no qualified name with a null name.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObject](../../xmlschemaobject/)

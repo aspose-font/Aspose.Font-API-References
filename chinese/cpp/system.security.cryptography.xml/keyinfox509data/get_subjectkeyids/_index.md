@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/get_subjectkeyids/
 SharedPtr<Collections::Generic::IList<ArrayPtr<uint8_t>>> System::Security::Cryptography::Xml::KeyInfoX509Data::get_SubjectKeyIds()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

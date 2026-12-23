@@ -19,9 +19,9 @@ Nullable<int64_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentLen
 
 ### ReturnValue
 
-'Content-Length' 标头的值。
+‘Content-Length’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpContentHeaders](../)

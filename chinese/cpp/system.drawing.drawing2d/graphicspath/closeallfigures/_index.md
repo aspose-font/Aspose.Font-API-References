@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures 方法"
 linktitle: "CloseAllFigures"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures 方法。关闭所有打开的图形并在 C++ 中开始一个新图形。"
+description: "System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures 方法。关闭所有打开的图形并在 C++ 中开始一个新的图形。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/closeallfigures/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/closeallfigures/
 ## GraphicsPath::CloseAllFigures method
 
 
-关闭所有未闭合的图形并开始一个新图形。
+关闭所有打开的图形并开始一个新图形。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::CloseAllFigures()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

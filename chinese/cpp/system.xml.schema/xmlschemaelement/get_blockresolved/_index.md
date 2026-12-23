@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved 方法"
+title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved method"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved 方法。返回在 C++ 中 **Block** 值的编译后解释。"
+description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved method. 返回在 C++ 中 Block 值的后编译解释。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemaelement/get_blockresolved/
@@ -19,9 +19,9 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_BlockResolv
 
 ### ReturnValue
 
-**Block** 值的编译后解释。默认值是 **schema** 元素上的 **BlockDefault** 值。
+**Block** 值的后编译解释。默认是 **schema** 元素上的 **BlockDefault** 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaElement](../)

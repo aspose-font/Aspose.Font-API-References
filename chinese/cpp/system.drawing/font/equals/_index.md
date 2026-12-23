@@ -19,13 +19,13 @@ bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) overri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | 用于与当前对象进行比较的对象 |
+| obj | System::SharedPtr\<System::Object\> | 用于与当前对象比较的对象 |
 
 ### ReturnValue
 
 如果当前对象和指定对象相同则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

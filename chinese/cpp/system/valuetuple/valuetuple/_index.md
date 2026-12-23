@@ -16,7 +16,7 @@ url: /zh/cpp/system/valuetuple/valuetuple/
 System::ValueTuple<Args>::ValueTuple()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -24,10 +24,10 @@ System::ValueTuple<Args>::ValueTuple()
 ## ValueTuple::ValueTuple(Args...) constructor
 
 
-构造一个 tuple 对象。
+构造一个元组对象。
 
 ```cpp
-template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
+template<std::size_t,typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 ```
 
 
@@ -35,7 +35,7 @@ template<typename> System::ValueTuple<Args>::ValueTuple(Args... args)
 | --- | --- | --- |
 | args | Args... | 传递给正在构造的 [ValueTuple](../) 对象构造函数的参数 |
 
-## 另见
+## 另请参阅
 
 * Class [ValueTuple](../)
 * Namespace [System](../../)

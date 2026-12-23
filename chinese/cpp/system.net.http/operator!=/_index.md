@@ -2,7 +2,7 @@
 title: "System::Net::Http::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 operator!= 方法。"
+description: "如何在 C++ 中使用 class 的 operator!= 方法。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.http/operator!=/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/operator!=/
 bool System::Net::Http::operator!=(System::SharedPtr<HttpMethod> left, System::SharedPtr<HttpMethod> right)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [HttpMethod](../httpmethod/)

@@ -2,7 +2,7 @@
 title: "System::Int16::MinValue 字段"
 linktitle: "MinValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Int16::MinValue 字段。C++ 中可能的最小值。"
+description: "System::Int16::MinValue 字段。C++ 中的最小可能值。"
 type: docs
 weight: 400
 url: /zh/cpp/system/int16/minvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/int16/minvalue/
 static int16_t System::Int16::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Int16](../)
 * Namespace [System](../../)

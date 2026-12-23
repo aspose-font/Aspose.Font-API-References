@@ -16,10 +16,9 @@ url: /zh/cpp/system.drawing/stringformat/get_generictypographic/
 static SharedPtr<StringFormat> System::Drawing::StringFormat::get_GenericTypographic()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

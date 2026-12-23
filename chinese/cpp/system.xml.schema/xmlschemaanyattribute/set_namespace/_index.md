@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/set_namespace/
 ## XmlSchemaAnyAttribute::set_Namespace method
 
 
-设置可使用的属性所在的命名空间。
+设置包含可使用属性的命名空间。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace(const String &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace(const String &val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAnyAttribute](../)

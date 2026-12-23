@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Appearance 枚举"
-linktitle: "Appearance"
+linktitle: "外观"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Windows::Forms::Appearance 枚举。定义了在 C++ 中控件的外观。"
 type: docs
@@ -21,9 +21,9 @@ enum class Appearance
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Normal | 0 | 控件类定义的默认外观。 |
-| Button | 1 | 一个 [Windows](../../system.windows/) 按钮的外观。 |
+| Button | 1 | [Windows](../../system.windows/) 按钮的外观。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Windows::Forms](../)
 * Library [Aspose.Font for C++](../../)

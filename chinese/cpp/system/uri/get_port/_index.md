@@ -2,7 +2,7 @@
 title: "System::Uri::get_Port 方法"
 linktitle: "get_Port"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_Port 方法。返回当前对象表示的 URI 的端口号（C++）。"
+description: "System::Uri::get_Port 方法。返回当前对象在 C++ 中表示的 URI 的端口号。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/uri/get_port/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_port/
 int32_t System::Uri::get_Port() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

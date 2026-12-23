@@ -19,9 +19,9 @@ virtual SharedPtr<XmlSchemaAttribute> System::Xml::Schema::IXmlSchemaInfo::get_S
 
 ### ReturnValue
 
-一个 [XmlSchemaAttribute](../../xmlschemaattribute/) 对应此已验证 XML 节点。
+一个与此已验证 XML 节点对应的 [XmlSchemaAttribute](../../xmlschemaattribute/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAttribute](../../xmlschemaattribute/)

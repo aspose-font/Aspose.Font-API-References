@@ -21,7 +21,7 @@ System::SharedPtr<IPAddress> System::Net::IPEndPoint::get_Address()
 
 端点地址。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../ipaddress/)

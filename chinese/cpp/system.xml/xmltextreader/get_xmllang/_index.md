@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/get_xmllang/
 ## XmlTextReader::get_XmlLang method
 
 
-返回当前的 **xml:lang** 范围。
+返回当前 **xml:lang** 范围。
 
 ```cpp
 String System::Xml::XmlTextReader::get_XmlLang() override
@@ -21,7 +21,7 @@ String System::Xml::XmlTextReader::get_XmlLang() override
 
 当前 **xml:lang** 范围。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

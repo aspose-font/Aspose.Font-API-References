@@ -2,7 +2,7 @@
 title: "System::Data::DataRowCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::DataRowCollection::get_Count 方法。获取集合中行的数量（C++）。"
+description: "System::Data::DataRowCollection::get_Count 方法。获取 C++ 中集合中行的数量。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data/datarowcollection/get_count/
@@ -19,9 +19,9 @@ int32_t System::Data::DataRowCollection::get_Count()
 
 ### ReturnValue
 
-现有行数。
+现有行的数量。
 
-## 另见
+## 另请参阅
 
 * Class [DataRowCollection](../)
 * Namespace [System::Data](../../)

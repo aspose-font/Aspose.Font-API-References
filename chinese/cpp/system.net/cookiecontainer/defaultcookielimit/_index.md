@@ -2,7 +2,7 @@
 title: "System::Net::CookieContainer::DefaultCookieLimit 字段"
 linktitle: "DefaultCookieLimit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieContainer::DefaultCookieLimit 字段。C++ 中的 RTTI 信息。"
+description: "System::Net::CookieContainer::DefaultCookieLimit 字段. C++ 中的 RTTI 信息。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net/cookiecontainer/defaultcookielimit/
@@ -20,7 +20,7 @@ static const int32_t System::Net::CookieContainer::DefaultCookieLimit
 
 
 集合项的最大数量。
-## 另见
+## 另请参阅
 
 * Class [CookieContainer](../)
 * Namespace [System::Net](../../)

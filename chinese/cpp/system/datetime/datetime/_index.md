@@ -2,7 +2,7 @@
 title: "System::DateTime::DateTime 构造函数"
 linktitle: "DateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::DateTime 构造函数。构造一个实例，该实例表示 C++ 中等于 MinValue 的最小可能日期和时间值。"
+description: "System::DateTime::DateTime 构造函数。构造一个实例，该实例表示 C++ 中等于 MinValue 的最小可能日期时间值。"
 type: docs
 weight: 100
 url: /zh/cpp/system/datetime/datetime/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/datetime/datetime/
 ## DateTime::DateTime() constructor
 
 
-构造一个实例，表示等于 MinValue 的最小可能的日期和时间值。
+构造一个实例，表示等于 MinValue 的最小可能日期和时间值。
 
 ```cpp
 System::DateTime::DateTime()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -35,16 +35,15 @@ System::DateTime::DateTime(const DateTime &dt)=default
 | --- | --- | --- |
 | dt | const DateTime\& | 用于复制所表示的日期和时间值的 [DateTime](../) 类实例 |
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::DateTime(int, int, int) constructor
 
 
-构造一个实例，该实例表示指定为特定年份、月份和日期的日期时间值。
+构造一个实例，表示按特定 年、月、日 指定的日期和时间值。
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day)
@@ -53,11 +52,11 @@ System::DateTime::DateTime(int year, int month, int day)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -65,7 +64,7 @@ System::DateTime::DateTime(int year, int month, int day)
 ## DateTime::DateTime(int, int, int, const SharedPtr\<Globalization::Calendar\>\&) constructor
 
 
-构造一个实例，该实例表示在指定日历中指定为特定年份、月份和日期的日期时间值。
+构造一个实例，表示在指定日历中按特定 年、月、日 指定的日期和时间值。
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globalization::Calendar> &calendar)
@@ -74,12 +73,12 @@ System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globali
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
 | 日历 | const SharedPtr\<Globalization::Calendar\>\& | 用于解释指定的 **year**、**month** 和 **day** 的日历。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Calendar](../../../system.globalization/calendar/)
@@ -98,14 +97,14 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
-| 小时 | int | 要由正在构造的实例表示的 **day** 的小时。 |
-| 分钟 | int | 要由正在构造的实例表示的 **hour** 的分钟。 |
-| 秒 | int | 要由正在构造的实例表示的 **minute** 的秒数。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
+| 小时 | int | 实例正在构造时要表示的 **day** 的小时。 |
+| 分钟 | int | 实例正在构造时要表示的 **hour** 的分钟。 |
+| 秒 | int | 实例正在构造时要表示的 **minute** 的秒。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -122,15 +121,15 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
-| 小时 | int | 要由正在构造的实例表示的 **day** 的小时。 |
-| 分钟 | int | 要由正在构造的实例表示的 **hour** 的分钟。 |
-| 秒 | int | 要由正在构造的实例表示的 **minute** 的秒数。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
+| 小时 | int | 实例正在构造时要表示的 **day** 的小时。 |
+| 分钟 | int | 实例正在构造时要表示的 **hour** 的分钟。 |
+| 秒 | int | 实例正在构造时要表示的 **minute** 的秒。 |
 | 日历 | const SharedPtr\<Globalization::Calendar\>\& | 用于解释指定的 **year**、**month** 和 **day** 的日历。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Calendar](../../../system.globalization/calendar/)
@@ -149,15 +148,15 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
-| 小时 | int | 要由正在构造的实例表示的 **day** 的小时。 |
-| 分钟 | int | 要由正在构造的实例表示的 **hour** 的分钟。 |
-| 秒 | int | 要由正在构造的实例表示的 **minute** 的秒数。 |
-| kind | DateTimeKind | 该值指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
+| 小时 | int | 实例正在构造时要表示的 **day** 的小时。 |
+| 分钟 | int | 实例正在构造时要表示的 **hour** 的分钟。 |
+| 秒 | int | 实例正在构造时要表示的 **minute** 的秒。 |
+| kind | DateTimeKind | 指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)
@@ -175,17 +174,17 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
-| 小时 | int | 要由正在构造的实例表示的 **day** 的小时。 |
-| 分钟 | int | 要由正在构造的实例表示的 **hour** 的分钟。 |
-| 秒 | int | 要由正在构造的实例表示的 **minute** 的秒数。 |
-| 毫秒 | int | 正在构造的实例所表示的 **second** 的毫秒。 |
-| kind | const SharedPtr\<Globalization::Calendar\>\& | 该值指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
+| 小时 | int | 实例正在构造时要表示的 **day** 的小时。 |
+| 分钟 | int | 实例正在构造时要表示的 **hour** 的分钟。 |
+| 秒 | int | 实例正在构造时要表示的 **minute** 的秒。 |
+| 毫秒 | int | 实例正在构造时要表示的 **second** 的毫秒。 |
+| kind | const SharedPtr\<Globalization::Calendar\>\& | 指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非的值。 |
 | 日历 | DateTimeKind | 用于解释指定的 **year**、**month** 和 **day** 的日历。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Calendar](../../../system.globalization/calendar/)
@@ -205,16 +204,16 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要由正在构造的实例表示的年份。 |
-| 月份 | int | 要由正在构造的实例表示的 **year** 的月份。 |
-| 天 | int | 要由正在构造的实例表示的 **month** 的天数。 |
-| 小时 | int | 要由正在构造的实例表示的 **day** 的小时。 |
-| 分钟 | int | 要由正在构造的实例表示的 **hour** 的分钟。 |
-| 秒 | int | 要由正在构造的实例表示的 **minute** 的秒数。 |
-| 毫秒 | int | 正在构造的实例所表示的 **second** 的毫秒。 |
-| kind | DateTimeKind | 该值指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非。 |
+| 年份 | int | 实例正在构造时要表示的年份。 |
+| 月份 | int | 实例正在构造时要表示的 **year** 的月份。 |
+| 天 | int | 实例正在构造时要表示的 **month** 的日期。 |
+| 小时 | int | 实例正在构造时要表示的 **day** 的小时。 |
+| 分钟 | int | 实例正在构造时要表示的 **hour** 的分钟。 |
+| 秒 | int | 实例正在构造时要表示的 **minute** 的秒。 |
+| 毫秒 | int | 实例正在构造时要表示的 **second** 的毫秒。 |
+| kind | DateTimeKind | 指示提供的日期和时间参数是本地时间、UTC 时间还是两者皆非的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)
@@ -223,7 +222,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int64_t, DateTimeKind, bool) constructor
 
 
-构造一个实例，该实例表示以滴答数指定的日期时间值。供内部使用。
+构造一个实例，该实例表示以刻度数指定的日期时间值。供内部使用。
 
 ```cpp
 System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_local_dst)
@@ -232,11 +231,11 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ticks | int64_t | 自格里高利历公元 0001 年 1 月 1 日 00:00:00.000 起已过去的 100 纳秒间隔数。 |
-| kind | DateTimeKind | 该值指示 **ticks** 参数是指定本地时间、UTC 时间还是两者皆非。 |
+| ticks | int64_t | 自格里高利历 0001 年 1 月 1 日 00:00:00.000 起已过去的 100 纳秒间隔数。 |
+| kind | DateTimeKind | 指示 **ticks** 参数是本地时间、UTC 时间还是两者皆非的值。 |
 | is_ambiguous_local_dst | bool | 如果指定的日期和时间是模糊的且可以映射到多个 UTC 时间，则为 True。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)
@@ -245,7 +244,7 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 ## DateTime::DateTime(int64_t, DateTimeKind) constructor
 
 
-构造一个实例，该实例表示以滴答数指定的日期时间值。
+构造一个实例，该实例表示以刻度数指定的日期时间值。
 
 ```cpp
 System::DateTime::DateTime(int64_t ticks, DateTimeKind kind=DateTimeKind::Unspecified)
@@ -254,10 +253,10 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind=DateTimeKind::Unspec
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ticks | int64_t | 自格里高利历公元 0001 年 1 月 1 日 00:00:00.000 起已过去的 100 纳秒间隔数。 |
-| kind | DateTimeKind | 该值指示 **ticks** 参数是指定本地时间、UTC 时间还是两者皆非。 |
+| ticks | int64_t | 自格里高利历 0001 年 1 月 1 日 00:00:00.000 起已过去的 100 纳秒间隔数。 |
+| kind | DateTimeKind | 指示 **ticks** 参数是本地时间、UTC 时间还是两者皆非的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlImplementation::CreateDocument 方法"
 linktitle: "CreateDocument"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlImplementation::CreateDocument 方法。创建一个新的 XmlDocument（在 C++ 中）。"
+description: "System::Xml::XmlImplementation::CreateDocument 方法。创建一个新的 XmlDocument（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml/xmlimplementation/createdocument/
@@ -21,7 +21,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlImplementation::CreateDocument()
 
 新的 [XmlDocument](../../xmldocument/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocument](../../xmldocument/)

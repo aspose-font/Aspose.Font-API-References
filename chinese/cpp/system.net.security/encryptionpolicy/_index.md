@@ -20,11 +20,11 @@ enum class EncryptionPolicy
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| RequireEncryption | 0 | 要求加密并且永不允许使用 'Null' 密码。 |
-| AllowNoEncryption | 1 | 倾向使用完整加密，但如果服务器同意，可以使用 'Null' 密码。 |
-| NoEncryption | 2 | 允许不加密，并请求在对端能够处理 'Null' 密码时使用 'Null' 密码。 |
+| RequireEncryption | 0 | 要求加密，且永不允许使用 'Null' 密码。 |
+| AllowNoEncryption | 1 | 倾向使用完整加密，但如果服务器同意，可使用 'Null' 密码。 |
+| NoEncryption | 2 | 允许不加密，并请求在对端能够处理 'Null' 密码时使用该密码。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Security](../)
 * Library [Aspose.Font for C++](../../)

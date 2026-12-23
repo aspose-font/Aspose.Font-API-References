@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::set_InnerText 方法"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::set_InnerText 方法。设置在 C++ 中实体节点及其所有子节点的连接值。"
+description: "System::Xml::XmlEntity::set_InnerText 方法。设置实体节点及其所有子节点的连接值，使用 C++。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml/xmlentity/set_innertext/
@@ -19,9 +19,9 @@ void System::Xml::XmlEntity::set_InnerText(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

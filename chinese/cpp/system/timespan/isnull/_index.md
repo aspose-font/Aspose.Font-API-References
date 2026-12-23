@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/isnull/
 bool System::TimeSpan::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

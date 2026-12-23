@@ -1,6 +1,6 @@
 ---
 title: "System::Byte::MaxValue 字段"
-linktitle: "MaxValue"
+linktitle: "最大值"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Byte::MaxValue 字段。C++ 中可能的最大值。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system/byte/maxvalue/
 static uint8_t System::Byte::MaxValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Byte](../)
 * Namespace [System](../../)

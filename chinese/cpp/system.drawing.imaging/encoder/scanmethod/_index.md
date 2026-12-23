@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::Encoder::ScanMethod 字段"
-linktitle: "ScanMethod"
+linktitle: "扫描方法"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::Encoder::ScanMethod 字段。Encoder 类的实例，表示 C++ 中的扫描方法参数类别。"
 type: docs
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/encoder/scanmethod/
 ## ScanMethod field
 
 
-表示扫描方法参数类别的 [Encoder](../) 类的实例。
+一个 [Encoder](../) 类的实例，表示扫描方法参数类别。
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::ScanMethod
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Drawing::Imaging](../../)

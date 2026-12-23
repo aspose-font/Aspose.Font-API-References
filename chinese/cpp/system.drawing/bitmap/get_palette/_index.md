@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::get_Palette 方法"
+title: "System::Drawing::Bitmap::get_Palette method"
 linktitle: "get_Palette"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::get_Palette 方法。返回当前对象表示的图像使用的颜色调色板，使用 C++。"
+description: "System::Drawing::Bitmap::get_Palette 方法。 在 C++ 中返回当前对象表示的图像使用的颜色调色板。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing/bitmap/get_palette/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/bitmap/get_palette/
 virtual Imaging::ColorPalettePtr System::Drawing::Bitmap::get_Palette() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ColorPalettePtr](../../../system.drawing.imaging/colorpaletteptr/)
 * Class [Bitmap](../)

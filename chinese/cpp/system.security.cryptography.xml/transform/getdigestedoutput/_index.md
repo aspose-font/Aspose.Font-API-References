@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/getdigestedoutput/
 virtual ArrayPtr<uint8_t> System::Security::Cryptography::Xml::Transform::GetDigestedOutput(SharedPtr<HashAlgorithm> hash)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

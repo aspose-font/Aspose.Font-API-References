@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/symmetricalgorithm/get_iv/
 ## SymmetricAlgorithm::get_IV method
 
 
-获取加密操作的初始向量。如果尚未创建则创建新的。
+获取加密操作的初始值。如果尚未创建则创建新的。
 
 ```cpp
 virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgorithm::get_IV()
@@ -19,9 +19,9 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgor
 
 ### ReturnValue
 
-初始值数组的副本。
+初始向量数组的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SymmetricAlgorithm](../)

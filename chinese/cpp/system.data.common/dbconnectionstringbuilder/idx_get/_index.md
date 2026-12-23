@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnectionStringBuilder::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbConnectionStringBuilder::idx_get 方法。C++ 中的 RTTI 信息。"
+description: "System::Data::Common::DbConnectionStringBuilder::idx_get 方法。RTTI 信息在 C++ 中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.data.common/dbconnectionstringbuilder/idx_get/
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 关键字 | String | 属性名称。 |
+| 关键字 | 字符串 | 属性名称。 |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(Str
 
 
 获取命名值。
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [String](../../../system/string/)

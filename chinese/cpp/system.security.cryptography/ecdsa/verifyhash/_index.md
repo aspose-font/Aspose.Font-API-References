@@ -26,7 +26,7 @@ virtual bool System::Security::Cryptography::ECDsa::VerifyHash(ByteArrayPtr hash
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsa](../)

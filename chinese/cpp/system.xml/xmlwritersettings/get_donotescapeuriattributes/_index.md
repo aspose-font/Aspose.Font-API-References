@@ -21,7 +21,7 @@ bool System::Xml::XmlWriterSettings::get_DoNotEscapeUriAttributes()
 
 **true** if the [XmlWriter](../../xmlwriter/) does not escape URI attributes; otherwise, **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

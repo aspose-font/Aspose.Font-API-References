@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::get_DaylightName 方法"
 linktitle: "get_DaylightName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::get_DaylightName 方法。获取当前时区夏令时的名称（C++）。"
+description: "System::TimeZoneInfo::get_DaylightName 方法。获取当前时区的夏令时名称（C++）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system/timezoneinfo/get_daylightname/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_daylightname/
 String System::TimeZoneInfo::get_DaylightName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeZoneInfo](../)

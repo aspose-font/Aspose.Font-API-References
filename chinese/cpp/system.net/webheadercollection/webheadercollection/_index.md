@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::WebHeaderCollection 构造函数"
 linktitle: "WebHeaderCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebHeaderCollection::WebHeaderCollection 构造函数。构造在 C++ 中的新实例。"
+description: "System::Net::WebHeaderCollection::WebHeaderCollection 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/webheadercollection/webheadercollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webheadercollection/webheadercollection/
 System::Net::WebHeaderCollection::WebHeaderCollection()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebHeaderCollection](../)
 * Namespace [System::Net](../../)

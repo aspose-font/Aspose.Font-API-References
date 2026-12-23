@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_InterpolationMode 方法"
 linktitle: "get_InterpolationMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::get_InterpolationMode 方法。返回一个值，该值指示与当前对象关联的插值模式，适用于 C++。"
+description: "System::Drawing::Graphics::get_InterpolationMode 方法。返回一个值，指示与当前对象关联的插值模式（在 C++ 中）。"
 type: docs
 weight: 4700
 url: /zh/cpp/system.drawing/graphics/get_interpolationmode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/get_interpolationmode/
 Drawing2D::InterpolationMode System::Drawing::Graphics::get_InterpolationMode()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [InterpolationMode](../../../system.drawing.drawing2d/interpolationmode/)
 * Class [Graphics](../)

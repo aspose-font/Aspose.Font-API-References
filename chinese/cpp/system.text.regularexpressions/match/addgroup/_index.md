@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Match::AddGroup 方法"
 linktitle: "AddGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match::AddGroup 方法。向 C++ 中的匹配添加组。"
+description: "System::Text::RegularExpressions::Match::AddGroup 方法。C++ 中向匹配中添加组。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text.regularexpressions/match/addgroup/
@@ -19,9 +19,9 @@ void System::Text::RegularExpressions::Match::AddGroup(const GroupPtr &item)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const GroupPtr\& | 要添加的项。 |
+| item | const GroupPtr\& | 要添加的项。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [Match](../)

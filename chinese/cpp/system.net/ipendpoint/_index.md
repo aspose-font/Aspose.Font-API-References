@@ -1,16 +1,16 @@
 ---
-title: "System::Net::IPEndPoint 类"
+title: "System::Net::IPEndPoint class"
 linktitle: "IPEndPoint"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPEndPoint 类。表示包含 IP 地址和端口的网络端点。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
+description: "System::Net::IPEndPoint 类。表示包含 IP 地址和端口的网络端点。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 2500
+weight: 2600
 url: /zh/cpp/system.net/ipendpoint/
 ---
 ## IPEndPoint class
 
 
-表示包含 IP 地址和端口的网络端点。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+表示包含 IP 地址和端口的网络端点。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class IPEndPoint : public System::Net::EndPoint
@@ -25,7 +25,7 @@ class IPEndPoint : public System::Net::EndPoint
 | [get_Address](./get_address/)() | 获取端点地址。 |
 | [get_AddressFamily](./get_addressfamily/)() override | RTTI 信息。 |
 | [get_Port](./get_port/)() | 获取端口号。 |
-| [GetHashCode](./gethashcode/)() const override | 相当于 C# [Object.GetHashCode()](../../system/object/gethashcode/) 方法。启用自定义对象的哈希计算。 |
+| [GetHashCode](./gethashcode/)() const override | C# [Object.GetHashCode()](../../system/object/gethashcode/) 方法的类似实现。启用自定义对象的哈希。 |
 | [GetImpl](./getimpl/)() const override | 返回指向实现的指针。 |
 | [IPEndPoint](./ipendpoint/)(int64_t, int32_t) | 构造一个新实例。 |
 | [IPEndPoint](./ipendpoint/)(System::SharedPtr\<IPAddress\>, int32_t) | 构造一个新实例。 |
@@ -36,12 +36,12 @@ class IPEndPoint : public System::Net::EndPoint
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Any](./any/) | 适用于任何 IPv4 地址和任何端口的端点。 |
+| static [Any](./any/) | 任意 IPv4 地址和任意端口的端点。 |
 | static [AnyPort](./anyport/) | 指示是否可以使用任意端口的值。 |
-| static [IPv6Any](./ipv6any/) | 适用于任何 IPv6 地址和任何端口的端点。 |
+| static [IPv6Any](./ipv6any/) | 任意 IPv6 地址和任意端口的端点。 |
 | static [MaxPort](./maxport/) | 最大端口号。 |
 | static [MinPort](./minport/) | RTTI 信息。 |
-## 另见
+## 另请参阅
 
 * Class [EndPoint](../endpoint/)
 * Namespace [System::Net](../)

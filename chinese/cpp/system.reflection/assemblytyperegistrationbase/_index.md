@@ -10,13 +10,13 @@ url: /zh/cpp/system.reflection/assemblytyperegistrationbase/
 ## AssemblyTypeRegistrationBase class
 
 
-用于在执行程序集注册类型的单例基类。
+用于在运行程序集注册类型的单例的基类型。
 
 ```cpp
 class AssemblyTypeRegistrationBase
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Reflection](../)
 * Library [Aspose.Font for C++](../../)

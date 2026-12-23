@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlReader::get_HasValue()
 
 **true** if the node on which the reader is currently positioned can have a **Value**; otherwise, **false**. If **false**, the node has a value of [String::Empty](../../../system/string/empty/).
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

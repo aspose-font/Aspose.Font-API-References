@@ -19,9 +19,9 @@ bool System::Net::Sockets::NetworkStream::get_DataAvailable() const
 
 ### ReturnValue
 
-一个指示是否有可供读取的可用数据的值。
+指示是否有可供读取的数据的值。
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

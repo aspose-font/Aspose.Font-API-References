@@ -2,7 +2,7 @@
 title: "System::SmartPtr::cend 方法"
 linktitle: "cend"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::cend 方法。底层集合的 cend() 方法的访问器。仅当 SmartPtr_ 是具有 cend() 方法的特化类型时才会编译（C++）。"
+description: "System::SmartPtr::cend 方法。底层集合的 cend() 方法的访问器。仅当 SmartPtr_ 在 C++ 中是具有 cend() 方法的特化类型时才会编译。"
 type: docs
 weight: 600
 url: /zh/cpp/system/smartptr/cend/
@@ -21,7 +21,7 @@ template<typename Q> decltype(std::declval<const Q>().cend()) System::SmartPtr<T
 
 指向集合末尾的迭代器
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

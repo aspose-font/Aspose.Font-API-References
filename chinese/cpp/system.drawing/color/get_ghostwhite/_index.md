@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_GhostWhite 方法"
 linktitle: "get_GhostWhite"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_GhostWhite 方法。返回一种 ARGB 值为十六进制表示 #FFF8F8FF 的颜色（C++）。"
+description: "System::Drawing::Color::get_GhostWhite 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFF8F8FF，使用 C++。"
 type: docs
 weight: 6900
 url: /zh/cpp/system.drawing/color/get_ghostwhite/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_ghostwhite/
 static Color System::Drawing::Color::get_GhostWhite()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

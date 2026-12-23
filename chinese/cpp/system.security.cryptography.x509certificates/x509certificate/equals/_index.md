@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals 方法"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals method"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals 方法。 在 C++ 中比较两个证书。"
@@ -25,10 +25,9 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate::Equals(S
 
 如果当前证书等于指定的证书，则返回 true。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

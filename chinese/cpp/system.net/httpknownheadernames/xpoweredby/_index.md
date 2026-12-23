@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpKnownHeaderNames::XPoweredBy 字段。"
+title: "System::Net::HttpKnownHeaderNames::XPoweredBy 字段"
 linktitle: "XPoweredBy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::XPoweredBy 字段。C++ 中的 ''X-Powered-By'' 头名称。"
+description: "System::Net::HttpKnownHeaderNames::XPoweredBy 字段。C++ 中的 ''X-Powered-By'' 标头名称。"
 type: docs
 weight: 6400
 url: /zh/cpp/system.net/httpknownheadernames/xpoweredby/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/xpoweredby/
 ## XPoweredBy field
 
 
-'X-Powered-By' 标头名称。
+该 'X-Powered-By' 头部名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::XPoweredBy
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteChars 方法"
 linktitle: "WriteChars"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteChars 方法。当在派生类中被重写时，以一次一个缓冲区的方式写入文本（C++）。"
+description: "System::Xml::XmlWriter::WriteChars 方法。 当在派生类中重写时，以 C++ 每次写入一个缓冲区的文本。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.xml/xmlwriter/writechars/
@@ -23,7 +23,7 @@ virtual void System::Xml::XmlWriter::WriteChars(ArrayPtr<char16_t> buffer, int32
 | 索引 | int32_t | 缓冲区中指示要写入文本起始位置的索引。 |
 | count | int32_t | 要写入的字符数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlWriter](../)

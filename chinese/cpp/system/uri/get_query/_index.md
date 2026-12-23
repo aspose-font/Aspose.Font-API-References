@@ -2,7 +2,7 @@
 title: "System::Uri::get_Query 方法"
 linktitle: "get_Query"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_Query 方法。返回当前对象所表示的 URI 中包含的查询信息（C++）。"
+description: "System::Uri::get_Query 方法。返回当前对象表示的 URI 中包含的查询信息（在 C++ 中）。"
 type: docs
 weight: 2000
 url: /zh/cpp/system/uri/get_query/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_query/
 String System::Uri::get_Query() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

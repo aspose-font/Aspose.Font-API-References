@@ -4,7 +4,7 @@ linktitle: "StringComparerPtr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::StringComparerPtr typedef。它是指向 C++ 中 StringComparer 类实例的共享指针的别名。"
 type: docs
-weight: 13200
+weight: 14500
 url: /zh/cpp/system/stringcomparerptr/
 ---
 ## StringComparerPtr typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system/stringcomparerptr/
 typedef SharedPtr<StringComparer> System::StringComparerPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

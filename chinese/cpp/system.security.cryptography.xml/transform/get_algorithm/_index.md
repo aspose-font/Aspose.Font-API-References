@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/get_algorithm/
 String System::Security::Cryptography::Xml::Transform::get_Algorithm()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Transform](../)

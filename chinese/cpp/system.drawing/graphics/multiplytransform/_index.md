@@ -19,10 +19,10 @@ void System::Drawing::Graphics::MultiplyTransform(const SharedPtr<Drawing2D::Mat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | 用于将当前 [Graphics](../) 对象的世界变换矩阵相乘的矩阵 |
-| 顺序 | Drawing2D::MatrixOrder | 乘法顺序 |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | 用于乘以当前 [Graphics](../) 对象的世界变换矩阵的矩阵 |
+| order | Drawing2D::MatrixOrder | 乘法顺序 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)

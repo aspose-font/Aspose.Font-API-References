@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetDayOfYear 方法"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetDayOfYear 方法。获取指定时间点在 C++ 中的年度天数。"
+description: "System::Globalization::Calendar::GetDayOfYear 方法。获取指定时间点在一年中的第几天。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.globalization/calendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/calendar/getdayofyear/
 ## Calendar::GetDayOfYear method
 
 
-获取指定时间点的年中天。
+获取指定时间点的年中天数。
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const
@@ -23,9 +23,9 @@ virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const
 
 ### ReturnValue
 
-传入时间点对应的一年中的第几天。
+传入时间点的年中天数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

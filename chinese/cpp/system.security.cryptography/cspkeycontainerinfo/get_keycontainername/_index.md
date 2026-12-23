@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_keycontainerna
 String System::Security::Cryptography::CspKeyContainerInfo::get_KeyContainerName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CspKeyContainerInfo](../)

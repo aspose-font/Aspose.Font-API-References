@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/iwebproxy/set_credentials/
 ## IWebProxy::set_Credentials method
 
 
-设置代理服务器的身份验证凭据。
+设置代理服务器上进行身份验证的凭据。
 
 ```cpp
 virtual void System::Net::IWebProxy::set_Credentials(System::SharedPtr<ICredentials> value)=0
@@ -19,9 +19,9 @@ virtual void System::Net::IWebProxy::set_Credentials(System::SharedPtr<ICredenti
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<ICredentials\> | 要设置的凭据。 |
+| value | System::SharedPtr\<ICredentials\> | 要设置的凭据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../icredentials/)

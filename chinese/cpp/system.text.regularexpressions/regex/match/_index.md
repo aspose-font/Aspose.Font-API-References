@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Match 方法"
+title: "System::Text::RegularExpressions::Regex::Match method"
 linktitle: "Match"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Regex::Match 方法。 在 C++ 中将正则表达式匹配到字符串。"
+description: "System::Text::RegularExpressions::Regex::Match 方法。在 C++ 中将正则表达式匹配到字符串。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text.regularexpressions/regex/match/
@@ -25,7 +25,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 
 [Match](../../match/) value containing match status and submatches.
 
-## 另见
+## 另请参阅
 
 * Typedef [MatchPtr](../../matchptr/)
 * Class [String](../../../system/string/)
@@ -52,7 +52,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 
 [Match](../../match/) value containing match status and submatches.
 
-## 另见
+## 另请参阅
 
 * Typedef [MatchPtr](../../matchptr/)
 * Class [String](../../../system/string/)
@@ -73,16 +73,16 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 | --- | --- | --- |
 | 输入 | const String\& | 输入字符串。 |
 | 模式 | const String\& | 正则表达式模式。 |
-| 选项 | RegexOptions | 匹配选项。 |
+| options | RegexOptions | 匹配选项。 |
 | matchTimeout | TimeSpan | 超时。 |
 | startat | int | [Match](../../match/) 起始位置。 |
-| 长度 | int | 要检查的字符数（0 表示无限制）。 |
+| 长度 | int | 要查看的字符数 (0 表示无限制)。 |
 
 ### ReturnValue
 
-找到的第一个匹配。
+找到的第一个匹配项。
 
-## 另见
+## 另请参阅
 
 * Typedef [MatchPtr](../../matchptr/)
 * Class [String](../../../system/string/)

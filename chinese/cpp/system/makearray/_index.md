@@ -4,7 +4,7 @@ linktitle: "MakeArray"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::MakeArray 方法。一个工厂函数，在 C++ 中构造一个新的 Array 对象，并将指定的参数传递给其构造函数。"
 type: docs
-weight: 24100
+weight: 25900
 url: /zh/cpp/system/makearray/
 ---
 ## System::MakeArray(Args\&&...) method
@@ -29,7 +29,7 @@ template<class T,class...> ArrayPtr<T> System::MakeArray(Args &&... args)
 
 指向已构造的 [Array](../array/) 对象的智能指针
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../arrayptr/)
 * Namespace [System](../)
@@ -58,7 +58,7 @@ template<class T,class Integral,class...> std::enable_if<std::is_integral<Integr
 
 指向已构造的 [Array](../array/) 对象的智能指针
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../arrayptr/)
 * Namespace [System](../)
@@ -85,7 +85,7 @@ template<typename T> ArrayPtr<T> System::MakeArray(std::initializer_list<T> init
 
 指向已构造的 [Array](../array/) 对象的智能指针
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../arrayptr/)
 * Namespace [System](../)

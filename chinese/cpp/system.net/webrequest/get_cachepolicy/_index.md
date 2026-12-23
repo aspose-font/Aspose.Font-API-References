@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::get_CachePolicy 方法"
+title: "System::Net::WebRequest::get_CachePolicy method"
 linktitle: "get_CachePolicy"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebRequest::get_CachePolicy 方法。获取 C++ 中的缓存策略。"
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::Net::Cache::RequestCachePolicy> System::Net::W
 
 缓存策略。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RequestCachePolicy](../../../system.net.cache/requestcachepolicy/)

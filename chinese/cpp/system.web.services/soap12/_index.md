@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12 class"
+title: "System::Web::Services::Soap12 类"
 linktitle: "Soap12"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap12 类。包含 SOAP 版本 1.2 在 C++ 中的字符串常量。"
+description: "System::Web::Services::Soap12 类。包含 C++ 中 SOAP 版本 1.2 的字符串常量。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services/soap12/
@@ -25,16 +25,16 @@ class Soap12
 
 | 方法 | 描述 |
 | --- | --- |
-| [Soap12](./soap12/)() | 默认构造函数已删除。 |
+| [Soap12](./soap12/)() | 默认构造函数已被删除。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Encoding](./encoding/) | 属性 'xmlns:SOAP-ENC' 的值。 |
-| static [Namespace](./namespace/) | 属性 'xmlns:soapenv' 的值。 |
+| static [Encoding](./encoding/) | ‘xmlns:SOAP-ENC’ 属性的值。 |
+| static [Namespace](./namespace/) | ‘xmlns:soapenv’ 属性的值。 |
 | static [Prefix](./prefix/) | SOAP 版本 1.2 前缀。 |
 | static [RpcNamespace](./rpcnamespace/) | ‘xmlns:rpc’ 属性的值。 |
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services](../)
 * Library [Aspose.Font for C++](../../)

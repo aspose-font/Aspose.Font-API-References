@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection 类"
 linktitle: "_KeyCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_KeyCollection 类。Dictionary 的键集合。引用集合，不复制任何内容。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Collections::Generic::_KeyCollection 类。Dictionary 的键集合。引用集合，不进行任何复制。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/_keycollection/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/_keycollection/
 ## _KeyCollection class
 
 
-[Dictionary](../dictionary/) 的键集合。引用集合，不复制任何内容。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+[Dictionary](../dictionary/) 的键集合。引用集合，不进行任何复制。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 template<typename Dict>class _KeyCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::key_type>
@@ -37,7 +37,7 @@ template<typename Dict>class _KeyCollection : public System::Collections::Generi
 | --- | --- |
 | [TKey](./tkey/) | 密钥类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseKVCollection](../basekvcollection/)
 * Namespace [System::Collections::Generic](../)

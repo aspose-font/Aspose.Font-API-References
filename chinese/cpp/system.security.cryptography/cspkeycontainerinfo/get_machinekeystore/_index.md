@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore 方法"
 linktitle: "get_MachineKeyStore"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore 方法。获取一个标志，指示密钥是否从机器密钥存储加载（在 C++ 中）。"
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore 方法。获取一个标志，指示在 C++ 中是否从机器密钥存储加载了密钥。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystore/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystor
 bool System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspKeyContainerInfo](../)
 * Namespace [System::Security::Cryptography](../../)

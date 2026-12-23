@@ -21,7 +21,7 @@ int32_t System::Threading::Tasks::TaskScheduler::get_Id() const
 
 此 [TaskScheduler](../) 的唯一 ID。
 
-## 另见
+## 另请参阅
 
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)

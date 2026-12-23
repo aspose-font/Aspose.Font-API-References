@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.text/fontcollection/dispose/
 virtual void System::Drawing::Text::FontCollection::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontCollection](../)
 * Namespace [System::Drawing::Text](../../)

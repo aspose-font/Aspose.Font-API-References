@@ -10,13 +10,13 @@ url: /zh/cpp/system/exceptionwrapper/exceptiontype/
 ## ExceptionType typedef
 
 
-用于类型转换函数。
+用于转换函数。
 
 ```cpp
-using System::ExceptionWrapper< T >::ExceptionType =  T
+using System::ExceptionWrapper< T >::ExceptionType = T
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)

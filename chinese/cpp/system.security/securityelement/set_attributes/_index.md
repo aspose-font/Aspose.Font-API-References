@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::set_Attributes 方法"
 linktitle: "set_Attributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::set_Attributes 方法。设置 C++ 中的标签属性。"
+description: "System::Security::SecurityElement::set_Attributes 方法。在 C++ 中设置标签属性。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.security/securityelement/set_attributes/
@@ -19,9 +19,9 @@ void System::Security::SecurityElement::set_Attributes(System::Collections::Gene
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Collections::Generic::Dictionary\<String, String\> | 属性键和值的集合。 |
+| value | System::Collections::Generic::Dictionary\<String, String\> | 属性键和值集合。 |
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../../../system.collections.generic/dictionary/)
 * Class [String](../../../system/string/)

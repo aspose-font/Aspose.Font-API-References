@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::CreateDefault 方法"
 linktitle: "CreateDefault"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::CreateDefault 方法。为指定的 URI 方案在 C++ 中创建一个 WebRequest 派生类。"
+description: "System::Net::WebRequest::CreateDefault 方法。为指定的 URI 方案在 C++ 中创建一个 WebRequest 派生对象。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/webrequest/createdefault/
@@ -25,10 +25,9 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(Syst
 
 新创建的 WebRequest 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/~graphicspath/
 System::Drawing::Drawing2D::GraphicsPath::~GraphicsPath()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

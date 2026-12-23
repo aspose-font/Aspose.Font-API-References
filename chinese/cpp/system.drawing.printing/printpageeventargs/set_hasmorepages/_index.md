@@ -17,7 +17,7 @@ void System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages(bool value)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PrintPageEventArgs](../)
 * Namespace [System::Drawing::Printing](../../)

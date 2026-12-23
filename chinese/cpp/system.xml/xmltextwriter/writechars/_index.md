@@ -23,7 +23,7 @@ void System::Xml::XmlTextWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t i
 | 索引 | int32_t | 缓冲区中指示要写入文本起始位置的索引。 |
 | count | int32_t | 要写入的字符数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlTextWriter](../)

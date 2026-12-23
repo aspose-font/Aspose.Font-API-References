@@ -21,7 +21,7 @@ int32_t System::Xml::XmlReaderSettings::get_LineNumberOffset()
 
 行号偏移。默认值为 0。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

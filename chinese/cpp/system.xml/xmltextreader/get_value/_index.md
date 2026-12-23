@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_Value 方法"
+title: "System::Xml::XmlTextReader::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_Value 方法。返回当前节点的文本值（C++）。"
+description: "System::Xml::XmlTextReader::get_Value 方法。返回当前节点的文本值（在 C++ 中）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.xml/xmltextreader/get_value/
@@ -29,15 +29,15 @@ String System::Xml::XmlTextReader::get_Value() override
 | 节点类型 | 值 |
 | Attribute | 属性的值。 |
 | CDATA | CDATA 区段的内容。 |
-| Comment | 注释的内容。 |
-| DocumentType | 内部子集。 |
-| ProcessingInstruction | 整个内容，目标除外。 |
-| SignificantWhitespace | xml:space='preserve' 范围内的空白字符。 |
+| 注释 | 注释的内容。 |
+| 文档类型 | 内部子集。 |
+| ProcessingInstruction | 整个内容，排除目标。 |
+| 重要空白 | xml:space='preserve' 范围内的空白字符。 |
 | Text | 文本节点的内容。 |
-| Whitespace | 标记之间的空白。 |
+| 空白 | 标记之间的空白。 |
 | XmlDeclaration | 声明的内容。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

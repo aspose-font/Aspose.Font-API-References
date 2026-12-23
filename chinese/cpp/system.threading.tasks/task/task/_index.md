@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/task/
 System::Threading::Tasks::Task::Task()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -36,11 +36,10 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 | action | const Action\<SharedPtr\<Object\>\>\& | 要执行的操作（接受状态对象） |
 | state | const SharedPtr\<Object\>\& | 传递给操作的用户定义状态对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -60,11 +59,10 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 | state | const SharedPtr\<Object\>\& | 传递给操作的用户定义状态对象 |
 | cancellationToken | const CancellationToken\& | 用于监视取消请求的令牌 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -83,7 +81,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 | --- | --- | --- |
 | action | const Action<>\& | 要异步执行的操作 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [Task](../)
@@ -104,7 +102,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationT
 | action | const Action<>\& | 要异步执行的操作 |
 | cancellationToken | const CancellationToken\& | 用于监视取消请求的令牌 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)

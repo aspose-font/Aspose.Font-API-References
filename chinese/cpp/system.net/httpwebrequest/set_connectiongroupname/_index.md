@@ -1,5 +1,5 @@
 ---
-title: "System::Net::HttpWebRequest::set_ConnectionGroupName 方法"
+title: "System::Net::HttpWebRequest::set_ConnectionGroupName method"
 linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::HttpWebRequest::set_ConnectionGroupName 方法。设置连接组的名称（C++）。"
@@ -19,9 +19,9 @@ void System::Net::HttpWebRequest::set_ConnectionGroupName(System::String value) 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::String | 要设置的连接组名称。 |
+| value | System::String | 要设置的连接组的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

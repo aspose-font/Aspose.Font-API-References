@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaGroup::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaGroup::get_Name 方法。返回 C++ 中模式组的名称。"
+description: "System::Xml::Schema::XmlSchemaGroup::get_Name 方法。 在 C++ 中返回模式组的名称。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemagroup/get_name/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaGroup::get_Name()
 
 模式组的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaGroup](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfo/get_count/
 int32_t System::Security::Cryptography::Xml::KeyInfo::get_Count()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KeyInfo](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

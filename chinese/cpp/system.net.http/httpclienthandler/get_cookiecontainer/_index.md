@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClientHandler::get_CookieContainer 方法"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClientHandler::get_CookieContainer 方法。获取用于在 C++ 中存储服务器 Cookie 的 Cookie 容器。"
+description: "System::Net::Http::HttpClientHandler::get_CookieContainer 方法。获取在 C++ 中用于存储服务器 cookie 的 cookie 容器。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
 ## HttpClientHandler::get_CookieContainer method
 
 
-获取用于存储服务器 Cookie 的 Cookie 容器。
+获取用于存储服务器 cookie 的 cookie 容器。
 
 ```cpp
 System::SharedPtr<System::Net::CookieContainer> System::Net::Http::HttpClientHandler::get_CookieContainer()
@@ -19,9 +19,9 @@ System::SharedPtr<System::Net::CookieContainer> System::Net::Http::HttpClientHan
 
 ### ReturnValue
 
-用于存储服务器 Cookie 的 Cookie 容器。
+用于存储服务器 cookie 的 cookie 容器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieContainer](../../../system.net/cookiecontainer/)

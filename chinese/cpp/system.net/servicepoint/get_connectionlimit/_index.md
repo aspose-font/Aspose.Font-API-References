@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_ConnectionLimit 方法"
 linktitle: "get_ConnectionLimit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePoint::get_ConnectionLimit 方法。获取当前实例在 C++ 中允许的最大连接数。"
+description: "System::Net::ServicePoint::get_ConnectionLimit 方法。获取当前实例允许的最大连接数（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net/servicepoint/get_connectionlimit/
@@ -21,7 +21,7 @@ int32_t System::Net::ServicePoint::get_ConnectionLimit()
 
 当前实例允许的最大连接数。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePoint](../)
 * Namespace [System::Net](../../)

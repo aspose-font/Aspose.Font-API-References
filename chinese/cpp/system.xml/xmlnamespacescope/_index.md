@@ -24,7 +24,7 @@ enum class XmlNamespaceScope
 | ExcludeXml | 1 | 当前节点范围内定义的所有命名空间，排除始终隐式声明的 xmlns:xml 命名空间。返回的命名空间顺序未定义。 |
 | Local | 2 | 当前节点本地定义的所有命名空间。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

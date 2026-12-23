@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetLeapMonth 方法"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetLeapMonth 方法。获取指定年份的闰月（在 C++ 中）。"
+description: "System::Globalization::Calendar::GetLeapMonth 方法。获取 C++ 中指定年份的闰月。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.globalization/calendar/getleapmonth/
@@ -23,9 +23,9 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-指定年份的闰月，如果该年没有闰月则返回 0。
+指定年份的闰月，如果该年没有闰月则返回零。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year, int era) con
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

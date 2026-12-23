@@ -19,9 +19,9 @@ System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Headers::Htt
 
 ### ReturnValue
 
-'Content-Disposition' 标头的值。
+'Content-Disposition' 标头的一个值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ContentDispositionHeaderValue](../../contentdispositionheadervalue/)

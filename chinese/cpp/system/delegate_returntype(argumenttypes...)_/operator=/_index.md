@@ -16,7 +16,7 @@ url: /zh/cpp/system/delegate_returntype(argumenttypes...)_/operator=/
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Delegate &)=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -24,7 +24,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::operator=(Delegate\&&) method
 
 
-移动赋值运算符。获取指定委托所指向实体的所有权。
+移动赋值运算符。获取指定委托指向的实体的所有权。
 
 ```cpp
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&o) noexcept
@@ -39,7 +39,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

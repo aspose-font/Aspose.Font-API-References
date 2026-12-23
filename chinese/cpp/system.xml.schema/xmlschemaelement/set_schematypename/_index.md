@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName method"
+title: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName 方法"
 linktitle: "set_SchemaTypeName"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName 方法。设置在此模式或由指定命名空间指示的其他模式中定义的内置数据类型的名称，在 C++ 中。"
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaelement/set_schematypename/
 ## XmlSchemaElement::set_SchemaTypeName method
 
 
-设置在此模式中或由指定命名空间指示的其他模式中定义的内置数据类型的名称。
+设置在此模式或由指定命名空间指示的其他模式中定义的内置数据类型的名称。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaElement::set_SchemaTypeName(const SharedPtr<X
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

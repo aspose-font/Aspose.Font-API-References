@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::get_IsCompleted 方法"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ResultValueTask::get_IsCompleted 方法。获取一个值，指示任务是否已完成（在 C++ 中）。"
+description: "System::Threading::Tasks::ResultValueTask::get_IsCompleted 方法。获取一个值，指示任务是否已完成（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.threading.tasks/resultvaluetask/get_iscompleted/
@@ -19,9 +19,9 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompleted() const
 
 ### ReturnValue
 
-bool 如果底层任务已完成或包含直接结果，则为 True；否则为 false。
+bool 如果底层任务已完成或包含直接结果，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)

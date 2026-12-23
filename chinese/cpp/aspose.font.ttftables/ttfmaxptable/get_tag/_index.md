@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_tag/
 static System::String Aspose::Font::TtfTables::TtfMaxpTable::get_Tag()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfMaxpTable](../)

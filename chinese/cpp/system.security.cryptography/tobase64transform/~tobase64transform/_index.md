@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform::~ToBase64Transform 方法"
 linktitle: "~ToBase64Transform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform::~ToBase64Transform 方法。C++ 中的析构函数。"
+description: "System::Security::Cryptography::ToBase64Transform::~ToBase64Transform 方法. C++ 中的析构函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/tobase64transform/~tobase64transform/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/tobase64transform/~tobase64transform/
 virtual System::Security::Cryptography::ToBase64Transform::~ToBase64Transform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ToBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

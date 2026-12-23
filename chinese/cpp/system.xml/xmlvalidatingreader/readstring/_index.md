@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::ReadString method"
+title: "System::Xml::XmlValidatingReader::ReadString 方法"
 linktitle: "ReadString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::ReadString 方法。将元素或文本节点的内容读取为字符串（在 C++ 中）。"
+description: "System::Xml::XmlValidatingReader::ReadString 方法。将元素或文本节点的内容读取为字符串（C++）。"
 type: docs
 weight: 4500
 url: /zh/cpp/system.xml/xmlvalidatingreader/readstring/
@@ -19,9 +19,9 @@ String System::Xml::XmlValidatingReader::ReadString() override
 
 ### ReturnValue
 
-元素或文本节点的内容。如果读取器位于非元素或非文本节点上，或在当前上下文中没有更多文本内容可返回，则可能为空字符串。
+元素或文本节点的内容。如果读取器定位在非元素或非文本节点上，或在当前上下文中没有更多文本内容可返回，则可能为空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)

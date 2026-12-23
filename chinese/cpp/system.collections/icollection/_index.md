@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::ICollection class"
+title: "System::Collections::ICollection 类"
 linktitle: "ICollection"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::ICollection 类。定义了 C++ 中的非泛型集合接口。"
@@ -26,7 +26,7 @@ class ICollection : public System::Collections::IEnumerable
 | --- | --- |
 | virtual [get_Count](./get_count/)() const | RTTI 信息。 |
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../ienumerable/)
 * Namespace [System::Collections](../)

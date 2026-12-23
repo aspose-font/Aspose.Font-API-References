@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_familyothe
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_FamilyOtherBlues()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateDictDataProvider](../)

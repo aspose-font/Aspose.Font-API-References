@@ -2,9 +2,9 @@
 title: "System::String::FromAscii 方法"
 linktitle: "FromAscii"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::FromAscii 方法。在 C++ 中从 ASCII 字符串创建 String。"
+description: "System::String::FromAscii 方法。创建 C++ 中的 ASCII 字符串为 String。"
 type: docs
-weight: 6700
+weight: 6800
 url: /zh/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -25,9 +25,8 @@ static String System::String::FromAscii(const char *asciiStr)
 
 [String](../) object representing passed string.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,9 +49,8 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 
 [String](../) object representing passed string.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,9 +72,8 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 [String](../) object representing passed string.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

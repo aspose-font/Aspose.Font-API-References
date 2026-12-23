@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaAppInfo::get_Source()
 
 ### ReturnValue
 
-统一资源标识符（URI）引用。默认值为 [String::Empty](../../../system/string/empty/)。可选。
+统一资源标识符（URI）引用。默认是 [String::Empty](../../../system/string/empty/)。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAppInfo](../)

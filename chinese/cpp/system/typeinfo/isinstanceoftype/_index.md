@@ -2,9 +2,9 @@
 title: "System::TypeInfo::IsInstanceOfType 方法"
 linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::IsInstanceOfType 方法。确定指定对象是否是当前类型的实例（在 C++ 中）。"
+description: "System::TypeInfo::IsInstanceOfType 方法。确定指定对象在 C++ 中是否是当前类型的实例。"
 type: docs
-weight: 4500
+weight: 4800
 url: /zh/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
@@ -23,9 +23,9 @@ bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-如果当前类型在对象 obj 所代表的继承层次结构中，则为 true
+如果当前类型在 obj 所代表对象的继承层次结构中，则为 true
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

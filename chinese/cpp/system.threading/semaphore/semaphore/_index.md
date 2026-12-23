@@ -1,6 +1,6 @@
 ---
-title: "System::Threading::Semaphore::Semaphore constructor"
-linktitle: "信号量"
+title: "System::Threading::Semaphore::Semaphore 构造函数"
+linktitle: "Semaphore"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Semaphore::Semaphore 构造函数。C++ 中的 RTTI 信息。"
 type: docs
@@ -20,12 +20,12 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | initialCount | int | 活动条目的初始计数。 |
-| maximumCount | int | 最大允许的条目计数。 |
+| maximumCount | int | 允许的最大条目计数。 |
 ## 备注
 
 
-创建未命名信号量。
-## 另见
+创建未命名的信号量。
+## 另请参阅
 
 * Class [Semaphore](../)
 * Namespace [System::Threading](../../)
@@ -43,10 +43,10 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | initialCount | int | 活动条目的初始计数。 |
-| maximumCount | int | 最大允许的条目计数。 |
+| maximumCount | int | 允许的最大条目计数。 |
 | name | const String\& | [Semaphore](../) 名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Semaphore](../)
@@ -65,11 +65,11 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | initialCount | int | 活动条目的初始计数。 |
-| maximumCount | int | 最大允许的条目计数。 |
+| maximumCount | int | 允许的最大条目计数。 |
 | name | const String\& | [Semaphore](../) 名称。 |
-| createdNew | bool\& | 对变量的引用；如果信号量被创建则设为 true，如果使用了同名的已有信号量则设为 false。 |
+| createdNew | bool\& | 引用一个变量，如果信号量被创建则设为 true，如果使用了同名的已有信号量则设为 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Semaphore](../)

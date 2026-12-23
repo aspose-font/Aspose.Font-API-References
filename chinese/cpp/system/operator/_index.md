@@ -2,9 +2,9 @@
 title: "System::operator/ 方法"
 linktitle: "operator/"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::operator/ 方法。返回一个新的 Decimal 类实例，该实例表示指定值与指定 Decimal 对象所表示的值相除的结果（在 C++ 中）。"
+description: "System::operator/ 方法。返回一个新的 Decimal 类实例，该实例表示在 C++ 中指定值与指定 Decimal 对象所表示的值相除的结果。"
 type: docs
-weight: 28600
+weight: 30600
 url: /zh/cpp/system/operator/
 ---
 ## System::operator/ method
@@ -24,9 +24,9 @@ template<typename T,typename _> Decimal System::operator/(const T &x, const Deci
 
 ### ReturnValue
 
-一个新的 [Decimal](../decimal/) 类实例，表示 **x** 被 **d** 所表示的值相除的结果。
+一个新的 [Decimal](../decimal/) 类实例，表示 **x** 被 **d** 所表示的值除的结果。
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)

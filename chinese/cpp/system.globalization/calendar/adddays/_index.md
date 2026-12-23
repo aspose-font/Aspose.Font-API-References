@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddDays 方法"
 linktitle: "AddDays"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddDays 方法。向时间点添加天数（C++）。"
+description: "System::Globalization::Calendar::AddDays 方法。向 C++ 中的时间点添加天数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.globalization/calendar/adddays/
@@ -20,13 +20,13 @@ virtual DateTime System::Globalization::Calendar::AddDays(DateTime time, int day
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 时间 | DateTime | 原始时间点值。 |
-| 天数 | int | 要添加的天数。 |
+| 天 | int | 要添加的天数。 |
 
 ### ReturnValue
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

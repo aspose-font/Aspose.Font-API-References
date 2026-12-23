@@ -4,7 +4,7 @@ linktitle: "UriKind"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::UriKind 枚举。表示 C++ 中 URI 的种类。"
 type: docs
-weight: 9200
+weight: 10200
 url: /zh/cpp/system/urikind/
 ---
 ## UriKind enum
@@ -24,7 +24,7 @@ enum class UriKind
 | Absolute | 1 | 绝对 URI。 |
 | Relative | 2 | 相对 URI。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightYellow 方法"
 linktitle: "get_LightYellow"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_LightYellow 方法。返回十六进制值为 #FFFFFFE0 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_LightYellow 方法。返回十六进制值为 #FFFFFFE0 的实心填充颜色（在 C++ 中）。"
 type: docs
 weight: 7600
 url: /zh/cpp/system.drawing/brushes/get_lightyellow/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_lightyellow/
 ## Brushes::get_LightYellow method
 
 
-返回十六进制值为 #FFFFFFE0 的实心填充颜色。
+返回十六进制值为 #FFFFFFE0 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightYellow()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

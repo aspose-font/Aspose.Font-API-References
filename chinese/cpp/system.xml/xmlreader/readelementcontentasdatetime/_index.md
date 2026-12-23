@@ -21,7 +21,7 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime()
 
 元素内容作为 [DateTime](../../../system/datetime/) 对象。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [XmlReader](../)
@@ -39,14 +39,14 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String loc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 元素的本地名称。 |
-| namespaceURI | String | 元素的命名空间 URI。 |
+| localName | 字符串 | 元素的本地名称。 |
+| namespaceURI | 字符串 | 元素的命名空间 URI。 |
 
 ### ReturnValue
 
 元素内容作为 [DateTime](../../../system/datetime/) 对象。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)

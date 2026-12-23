@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::DefaultStringEncoding 字段"
 linktitle: "DefaultStringEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpContent::DefaultStringEncoding 字段. C++ 中的默认编码."
+description: "System::Net::Http::HttpContent::DefaultStringEncoding 字段。C++ 中的默认编码。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.http/httpcontent/defaultstringencoding/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpcontent/defaultstringencoding/
 static System::SharedPtr<Text::Encoding> System::Net::Http::HttpContent::DefaultStringEncoding
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpContent](../)
 * Namespace [System::Net::Http](../../)

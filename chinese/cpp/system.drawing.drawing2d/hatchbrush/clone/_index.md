@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Drawing2D::HatchBrush::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::HatchBrush::Clone 方法。创建当前对象的精确副本（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::HatchBrush::Clone 方法。创建当前对象的精确副本（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.drawing2d/hatchbrush/clone/
@@ -16,10 +16,9 @@ url: /zh/cpp/system.drawing.drawing2d/hatchbrush/clone/
 virtual SharedPtr<Object> System::Drawing::Drawing2D::HatchBrush::Clone() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HatchBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

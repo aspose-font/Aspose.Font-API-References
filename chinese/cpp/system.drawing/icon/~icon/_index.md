@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/icon/~icon/
 virtual System::Drawing::Icon::~Icon()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Icon](../)
 * Namespace [System::Drawing](../../)

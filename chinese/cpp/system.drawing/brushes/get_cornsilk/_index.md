@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Brushes::get_Cornsilk method"
+title: "System::Drawing::Brushes::get_Cornsilk 方法"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Brushes::get_Cornsilk 方法。返回十六进制值为 #FFFFF8DC 的实心填充颜色（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_cornsilk/
 static SharedPtr<Brush> System::Drawing::Brushes::get_Cornsilk()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

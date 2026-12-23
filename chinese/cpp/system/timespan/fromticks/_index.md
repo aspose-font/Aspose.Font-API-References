@@ -2,7 +2,7 @@
 title: "System::TimeSpan::FromTicks method"
 linktitle: "FromTicks"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::FromTicks 方法。返回一个表示指定间隔的新 TimeSpan 对象（C++）。"
+description: "System::TimeSpan::FromTicks 方法。返回一个表示指定时间间隔的新的 TimeSpan 对象（C++）。"
 type: docs
 weight: 4100
 url: /zh/cpp/system/timespan/fromticks/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timespan/fromticks/
 ## TimeSpan::FromTicks method
 
 
-返回一个表示指定间隔的新 [TimeSpan](../) 对象。
+返回一个表示指定时间间隔的新 [TimeSpan](../) 对象。
 
 ```cpp
 static constexpr TimeSpan System::TimeSpan::FromTicks(int64_t ticks)
@@ -23,11 +23,10 @@ static constexpr TimeSpan System::TimeSpan::FromTicks(int64_t ticks)
 
 ### ReturnValue
 
-一个表示指定间隔的新 [TimeSpan](../) 对象。
+一个表示指定时间间隔的新 [TimeSpan](../) 对象。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

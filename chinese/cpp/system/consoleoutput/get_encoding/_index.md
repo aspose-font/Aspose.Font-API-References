@@ -16,7 +16,7 @@ url: /zh/cpp/system/consoleoutput/get_encoding/
 SharedPtr<System::Text::Encoding> System::ConsoleOutput::get_Encoding() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

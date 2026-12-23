@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated 方法"
 linktitle: "get_IsMutuallyAuthenticated"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated 方法。返回一个值，指示在 C++ 中服务器和客户端是否已通过身份验证。"
+description: "System::Net::Security::SslStream::get_IsMutuallyAuthenticated 方法。返回一个值，指示服务器和客户端是否已通过身份验证（C++）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.net.security/sslstream/get_ismutuallyauthenticated/
@@ -19,9 +19,9 @@ bool System::Net::Security::SslStream::get_IsMutuallyAuthenticated() const overr
 
 ### ReturnValue
 
-指示服务器和客户端是否已通过身份验证的值。
+一个指示服务器和客户端是否已通过身份验证的值。
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

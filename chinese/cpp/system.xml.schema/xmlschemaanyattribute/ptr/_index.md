@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnyAttribute::Ptr 类型别名"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnyAttribute::Ptr 类型别名。此类实例的共享指针别名（C++）。"
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::Ptr 类型别名。此类实例的共享指针的别名（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAnyAttribute::Ptr =  SharedPtr<XmlSchemaAnyAttribute>
+using System::Xml::Schema::XmlSchemaAnyAttribute::Ptr = SharedPtr<XmlSchemaAnyAttribute>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnyAttribute](../)
 * Namespace [System::Xml::Schema](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue 构造函数"
 linktitle: "NameValueHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/namevalueheadervalue/namevalueheadervalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/namevalueheadervalue/namevalueheadervalue/
 System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,9 +33,9 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)
@@ -53,10 +53,10 @@ System::Net::Http::Headers::NameValueHeaderValue::NameValueHeaderValue(String na
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
-| 值 | String | 标头值。 |
+| name | 字符串 | 头部名称。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)

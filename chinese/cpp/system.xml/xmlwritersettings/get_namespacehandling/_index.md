@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_NamespaceHandling 方法"
 linktitle: "get_NamespaceHandling"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriterSettings::get_NamespaceHandling 方法。返回一个值，指示在写入 XML 内容时 XmlWriter 是否应移除重复的命名空间声明。默认行为是写入器在 C++ 中输出写入器的命名空间解析器中存在的所有命名空间声明。"
+description: "System::Xml::XmlWriterSettings::get_NamespaceHandling 方法。返回一个值，指示在写入 XML 内容时 XmlWriter 是否应删除重复的命名空间声明。默认行为是写入器输出写入器的命名空间解析器中存在的所有命名空间声明，在 C++ 中。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmlwritersettings/get_namespacehandling/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlwritersettings/get_namespacehandling/
 ## XmlWriterSettings::get_NamespaceHandling method
 
 
-返回一个值，指示在写入 XML 内容时，[XmlWriter](../../xmlwriter/) 是否应删除重复的命名空间声明。默认行为是写入器输出写入器的命名空间解析器中存在的所有命名空间声明。
+返回一个值，指示在写入 XML 内容时 [XmlWriter](../../xmlwriter/) 是否应删除重复的命名空间声明。默认行为是写入器输出写入器的命名空间解析器中存在的所有命名空间声明。
 
 ```cpp
 System::Xml::NamespaceHandling System::Xml::XmlWriterSettings::get_NamespaceHandling()
@@ -19,9 +19,9 @@ System::Xml::NamespaceHandling System::Xml::XmlWriterSettings::get_NamespaceHand
 
 ### ReturnValue
 
-用于指定是否在 [XmlWriter](../../xmlwriter/) 中删除重复命名空间声明的 [NamespaceHandling](../../namespacehandling/) 枚举。
+用于指定是否在 [XmlWriter](../../xmlwriter/) 中删除重复的命名空间声明的 [NamespaceHandling](../../namespacehandling/) 枚举。
 
-## 另见
+## 另请参阅
 
 * Enum [NamespaceHandling](../../namespacehandling/)
 * Class [XmlWriterSettings](../)

@@ -19,14 +19,14 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| highSurrogate | char_t | 要转换的 UTF-16 代理对的高位代理 |
-| lowSurrogate | char_t | 要转换的 UTF-16 代理对的低位代理 |
+| highSurrogate | char_t | 要转换的 UTF-16 代理对的高代理 |
+| lowSurrogate | char_t | 要转换的 UTF-16 代理对的低代理 |
 
 ### ReturnValue
 
 转换后得到的 UTF-32 代码单元
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)
@@ -50,7 +50,7 @@ static int System::Char::ConvertToUtf32(const String &s, int index)
 
 转换后得到的 UTF-32 代码单元
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Char](../)

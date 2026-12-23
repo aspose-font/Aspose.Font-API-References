@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::ResultValueTask 构造函数"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ResultValueTask::ResultValueTask 构造函数。构造一个空的、未初始化的 ResultValueTask（在 C++ 中）。"
+description: "System::Threading::Tasks::ResultValueTask::ResultValueTask 构造函数。 在 C++ 中构造一个空的、未初始化的 ResultValueTask。"
 type: docs
 weight: 100
 url: /zh/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
@@ -22,7 +22,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
 
 任务尚未完成且不包含结果。尝试获取结果将抛出异常。
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -39,14 +39,14 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const RTaskPtr\<T\>\& | 要包装的任务。对于空任务可以为 null。 |
+| task | const RTaskPtr\<T\>\& | 要包装的任务。对于空任务可以为 null。 |
 ## 备注
 
 
 
-该 [ResultValueTask](../) 将表示提供的任务的状态和结果。
+[ResultValueTask](../) 将表示提供的任务的状态和结果。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [ResultValueTask](../)
@@ -71,7 +71,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)
 
 这将创建一个成功完成的任务，立即返回该值。
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)

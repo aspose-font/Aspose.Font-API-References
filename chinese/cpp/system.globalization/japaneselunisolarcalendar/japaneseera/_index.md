@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra 字段"
 linktitle: "JapaneseEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra 字段。当前的日本时代（在 C++ 中）。"
+description: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra 字段。C++ 中当前的日本纪元。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.globalization/japaneselunisolarcalendar/japaneseera/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/japaneselunisolarcalendar/japaneseera/
 static int System::Globalization::JapaneseLunisolarCalendar::JapaneseEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

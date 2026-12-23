@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::Dispose 方法。释放与任务相关的资源（C++）。"
+description: "System::Threading::Tasks::Task::Dispose 方法。释放与任务关联的资源（在 C++ 中）。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system.threading.tasks/task/dispose/
 ---
 ## Task::Dispose method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/dispose/
 void System::Threading::Tasks::Task::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)

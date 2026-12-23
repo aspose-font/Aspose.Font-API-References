@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/set_xmlresolver/
 ## XmlTextReader::set_XmlResolver method
 
 
-设置用于解析 DTD引用的 [XmlResolver](../../xmlresolver/)。
+设置用于解析 DTD 引用的 [XmlResolver](../../xmlresolver/)。
 
 ```cpp
 void System::Xml::XmlTextReader::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)
@@ -19,9 +19,9 @@ void System::Xml::XmlTextReader::set_XmlResolver(const SharedPtr<System::Xml::Xm
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../xmlresolver/)

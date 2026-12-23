@@ -21,7 +21,7 @@ virtual String System::Globalization::CultureInfo::get_TwoLetterISOLanguageName(
 
 两字母 ISO 语言名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)

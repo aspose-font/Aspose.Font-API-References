@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.rendering/iglyphoutlinepainter/closepath/
 virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::ClosePath()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IGlyphOutlinePainter](../)
 * Namespace [Aspose::Font::Rendering](../../)

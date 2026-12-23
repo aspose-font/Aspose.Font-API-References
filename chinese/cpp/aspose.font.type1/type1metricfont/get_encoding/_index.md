@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1metricfont/get_encoding/
 System::SharedPtr<IFontEncoding> Aspose::Font::Type1::Type1MetricFont::get_Encoding() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontEncoding](../../../aspose.font/ifontencoding/)

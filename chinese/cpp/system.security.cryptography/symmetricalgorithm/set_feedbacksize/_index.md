@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSiz
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 反馈大小（位）。 |
+| value | int | 反馈大小（位）。 |
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

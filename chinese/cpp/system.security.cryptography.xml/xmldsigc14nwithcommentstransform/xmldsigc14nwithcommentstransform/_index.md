@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigc14nwithcommentstransform/x
 System::Security::Cryptography::Xml::XmlDsigC14NWithCommentsTransform::XmlDsigC14NWithCommentsTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlDsigC14NWithCommentsTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

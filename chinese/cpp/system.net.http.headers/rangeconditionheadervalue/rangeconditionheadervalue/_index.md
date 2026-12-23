@@ -19,9 +19,9 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 日期 | DateTimeOffset | 日期值。 |
+| 日期 | DateTimeOffset | 该日期值。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [RangeConditionHeaderValue](../)
@@ -39,9 +39,9 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| entityTag | String | ‘ETag’ 头部值的字符串表示形式。 |
+| entityTag | 字符串 | 'ETag' 标头值的字符串表示形式。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RangeConditionHeaderValue](../)
@@ -59,9 +59,9 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| entityTag | System::SharedPtr\<EntityTagHeaderValue\> | ‘ETag’ 头部值。 |
+| entityTag | System::SharedPtr\<EntityTagHeaderValue\> | 'ETag' 标头值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EntityTagHeaderValue](../../entitytagheadervalue/)

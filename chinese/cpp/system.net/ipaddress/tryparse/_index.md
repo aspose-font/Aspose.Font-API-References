@@ -19,18 +19,17 @@ static bool System::Net::IPAddress::TryParse(String ipString, System::SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ipString | String | 要解析的字符串。 |
-| 地址 | System::SharedPtr\\<IPAddress\\>\\& | 已解析对象将被分配的实例。 |
+| ipString | 字符串 | 要解析的字符串。 |
+| address | System::SharedPtr\<IPAddress\>\& | 将分配已解析对象的实例。 |
 
 ### ReturnValue
 
-解析成功时为 true，否则为 false。
+如果解析成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

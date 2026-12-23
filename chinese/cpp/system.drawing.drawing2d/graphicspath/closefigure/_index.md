@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/closefigure/
 void System::Drawing::Drawing2D::GraphicsPath::CloseFigure()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

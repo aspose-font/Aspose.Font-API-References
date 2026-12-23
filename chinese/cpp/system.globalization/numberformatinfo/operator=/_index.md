@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/numberformatinfo/operator=/
 NumberFormatInfo & System::Globalization::NumberFormatInfo::operator=(const NumberFormatInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [NumberFormatInfo](../)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

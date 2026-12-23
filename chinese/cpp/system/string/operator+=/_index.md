@@ -4,7 +4,7 @@ linktitle: "operator+="
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::operator+= 方法。C++ 中的连接赋值运算符。"
 type: docs
-weight: 2900
+weight: 3000
 url: /zh/cpp/system/string/operator+=/
 ---
 ## String::operator+=(char_t) method
@@ -25,9 +25,8 @@ String & System::String::operator+=(char_t c)
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,9 +48,8 @@ String & System::String::operator+=(const String &str)
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -73,9 +71,8 @@ String & System::String::operator+=(double value)
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -91,15 +88,14 @@ String & System::String::operator+=(int16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int16_t | Short 用于添加到当前字符串的末尾。 |
+| value | int16_t | Short 用于添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,15 +111,14 @@ String & System::String::operator+=(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | Int 用于添加到当前字符串的末尾。 |
+| value | int32_t | Int 用于添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -139,15 +134,14 @@ String & System::String::operator+=(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | Long 用于添加到当前字符串的末尾。 |
+| value | int64_t | Long 用于添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -163,19 +157,18 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 用于与字符串连接的值类型。必须是 bool。 |
+| T | 用于与字符串连接的值类型。必须为 bool。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | T | [Boolean](../../boolean/) 用于添加到当前字符串的末尾。 |
+| value | T | [Boolean](../../boolean/) 添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -191,15 +184,14 @@ String & System::String::operator+=(uint16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint16_t | Unsigned short 用于添加到当前字符串的末尾。 |
+| value | uint16_t | Unsigned short 添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -215,15 +207,14 @@ String & System::String::operator+=(uint32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint32_t | Unsigned int 用于添加到当前字符串的末尾。 |
+| value | uint32_t | Unsigned int 添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -239,15 +230,14 @@ String & System::String::operator+=(uint64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint64_t | Unsigned long 用于添加到当前字符串的末尾。 |
+| value | uint64_t | Unsigned long 添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -263,15 +253,14 @@ String & System::String::operator+=(uint8_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | uint8_t | [Byte](../../byte/) 用于添加到当前字符串的末尾。 |
+| value | uint8_t | [Byte](../../byte/) 添加到当前字符串的末尾。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

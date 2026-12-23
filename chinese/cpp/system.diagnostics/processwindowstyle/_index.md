@@ -4,7 +4,7 @@ linktitle: "ProcessWindowStyle"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Diagnostics::ProcessWindowStyle 枚举。C++ 中进程窗口的样式。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum
@@ -25,7 +25,7 @@ enum class ProcessWindowStyle
 | 最小化 | 2 | 最小化窗口。 |
 | 最大化 | 3 | 最大化窗口。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Diagnostics](../)
 * Library [Aspose.Font for C++](../../)

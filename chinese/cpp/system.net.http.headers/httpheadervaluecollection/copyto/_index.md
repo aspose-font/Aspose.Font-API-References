@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo 方法"
 linktitle: "CopyTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo 方法。将所有集合元素复制到现有数组元素中（C++）。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo 方法。将所有集合元素复制到 C++ 中现有的数组元素。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/copyto/
@@ -22,7 +22,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::CopyTo(System::Ar
 | 数组 | System::ArrayPtr\<T\> | 目标数组。 |
 | arrayIndex | int32_t | 目标数组起始索引。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpHeaderValueCollection](../)

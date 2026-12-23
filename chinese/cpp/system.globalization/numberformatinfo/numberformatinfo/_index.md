@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::NumberFormatInfo 构造函数"
 linktitle: "NumberFormatInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::NumberFormatInfo 构造函数。C++ 中的默认构造函数（不变的 NumberFormatInfo）。"
+description: "System::Globalization::NumberFormatInfo::NumberFormatInfo 构造函数。默认构造函数（不变的 NumberFormatInfo）（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.globalization/numberformatinfo/numberformatinfo/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/numberformatinfo/numberformatinfo/
 System::Globalization::NumberFormatInfo::NumberFormatInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

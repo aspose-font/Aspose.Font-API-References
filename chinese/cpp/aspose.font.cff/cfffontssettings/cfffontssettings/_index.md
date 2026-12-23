@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffontssettings/cfffontssettings/
 Aspose::Font::Cff::CffFontsSettings::CffFontsSettings()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CffFontsSettings](../)
 * Namespace [Aspose::Font::Cff](../../)

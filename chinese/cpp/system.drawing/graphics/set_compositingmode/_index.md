@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphics/set_compositingmode/
 ## Graphics::set_CompositingMode method
 
 
-设置一个值，指定复合图像在当前对象所表示的表面上的绘制方式。
+设置一个值，指定合成图像在当前对象所表示的表面上的绘制方式。
 
 ```cpp
 void System::Drawing::Graphics::set_CompositingMode(Drawing2D::CompositingMode mode)
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::set_CompositingMode(Drawing2D::CompositingMode m
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mode | Drawing2D::CompositingMode | 要设置的值 |
+| 模式 | Drawing2D::CompositingMode | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
 * Class [Graphics](../)

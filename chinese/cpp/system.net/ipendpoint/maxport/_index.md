@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ipendpoint/maxport/
 static const int32_t System::Net::IPEndPoint::MaxPort
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::TimerQueue::Delete 方法"
-linktitle: "Delete"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::TimerQueue::Delete 方法。在 C++ 中从队列中删除计时器。"
 type: docs
@@ -19,13 +19,13 @@ bool System::Threading::TimerQueue::Delete(Timer *timer)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timer | Timer * | 用于删除的 [Timer](../../timer/)。 |
+| timer | Timer * | [Timer](../../timer/) 用于删除。 |
 
 ### ReturnValue
 
 始终返回 true。
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../../timer/)
 * Class [TimerQueue](../)

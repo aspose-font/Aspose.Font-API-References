@@ -20,7 +20,7 @@ System::SharedPtr<System::Drawing::Graphics> System::Windows::Forms::Control::Cr
 
 
 创建与控件关联的图形。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Graphics](../../../system.drawing/graphics/)

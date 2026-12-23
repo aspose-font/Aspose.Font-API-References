@@ -21,7 +21,7 @@ System::Xml::XmlSpace System::Xml::XmlParserContext::get_XmlSpace()
 
 一个指示 **xml:space** 范围的 [XmlSpace](../../xmlspace/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSpace](../../xmlspace/)
 * Class [XmlParserContext](../)

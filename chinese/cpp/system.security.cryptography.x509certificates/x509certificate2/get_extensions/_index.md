@@ -21,7 +21,7 @@ X509ExtensionCollectionPtr System::Security::Cryptography::X509Certificates::X50
 
 扩展集合。
 
-## 另见
+## 另请参阅
 
 * Class [X509ExtensionCollectionPtr](../../x509extensioncollectionptr/)
 * Class [X509Certificate2](../)

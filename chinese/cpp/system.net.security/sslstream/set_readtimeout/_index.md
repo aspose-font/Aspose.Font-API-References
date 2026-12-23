@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.security/sslstream/set_readtimeout/
 void System::Net::Security::SslStream::set_ReadTimeout(int32_t value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

@@ -23,11 +23,10 @@ bool System::Drawing::Color::operator==(const Color &r) const
 
 ### ReturnValue
 
-如果当前对象和指定对象都表示相同的颜色，则为 true；否则为 false。
+如果当前对象和指定对象都表示相同的颜色，则为 True；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,7 @@ bool System::Drawing::Color::operator==(const Color &r) const
 bool System::Drawing::Color::operator==(const std::nullptr_t &r) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

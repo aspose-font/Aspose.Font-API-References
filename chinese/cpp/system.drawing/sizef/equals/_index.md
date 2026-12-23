@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Equals method"
+title: "System::Drawing::SizeF::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SizeF::Equals method. 确定当前对象和指定对象是否相等，即它们在 C++ 中表示相同的宽度和高度值对。"
+description: "System::Drawing::SizeF::Equals 方法。确定当前对象和指定对象是否相等，即它们是否表示相同的宽度和高度值，适用于 C++。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing/sizef/equals/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/sizef/equals/
 ## SizeF::Equals method
 
 
-确定当前对象和指定对象是否相等，即它们是否表示相同的一对宽度和 hegiht 值。
+确定当前对象与指定对象是否相等，即它们是否表示相同的一对宽度和高度值。
 
 ```cpp
 bool System::Drawing::SizeF::Equals(const SizeF &size) const
@@ -25,9 +25,8 @@ bool System::Drawing::SizeF::Equals(const SizeF &size) const
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

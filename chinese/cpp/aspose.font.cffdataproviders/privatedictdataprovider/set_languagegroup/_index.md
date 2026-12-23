@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup 方法"
 linktitle: "set_LanguageGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup 方法。 在 C++ 中获取/设置 LanguageGroup。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup 方法。获取/设置 C++ 中的 LanguageGroup。"
 type: docs
 weight: 2800
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_languagegroup/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_languagegr
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_LanguageGroup(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

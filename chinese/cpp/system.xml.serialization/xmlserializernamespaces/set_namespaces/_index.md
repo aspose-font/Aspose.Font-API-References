@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializernamespaces/set_namespaces/
 void System::Xml::Serialization::XmlSerializerNamespaces::set_Namespaces(const SharedPtr<Collections::Generic::Dictionary<String, String>> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../../system.collections.generic/dictionary/)

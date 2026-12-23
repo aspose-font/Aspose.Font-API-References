@@ -25,7 +25,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 已接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
@@ -51,7 +51,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)

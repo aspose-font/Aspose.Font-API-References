@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName 方法"
 linktitle: "get_SchemaTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName 方法。返回此模式（或由指定命名空间指示的其他模式）中定义的简单类型的名称，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName 方法。返回在此模式（或由指定命名空间指示的其他模式）中定义的简单类型的名称，在 C++ 中使用。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_schematypename/
@@ -21,7 +21,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttribute::get_SchemaT
 
 简单类型的名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

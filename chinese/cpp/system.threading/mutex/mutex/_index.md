@@ -20,7 +20,7 @@ System::Threading::Mutex::Mutex()
 
 
 构造未拥有的互斥体。
-## 另见
+## 另请参阅
 
 * Class [Mutex](../)
 * Namespace [System::Threading](../../)
@@ -39,7 +39,7 @@ System::Threading::Mutex::Mutex(bool initiallyOwned)
 | --- | --- | --- |
 | initiallyOwned | bool | 如果为 true，则构造的互斥体在初始时被拥有。 |
 
-## 另见
+## 另请参阅
 
 * Class [Mutex](../)
 * Namespace [System::Threading](../../)
@@ -57,9 +57,9 @@ System::Threading::Mutex::Mutex(bool initiallyOwned, const String &name)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | initiallyOwned | bool | 如果为 true，则构造的互斥体在初始时被拥有。 |
-| 名称 | const String\& | 互斥体的名称。 |
+| name | const String\& | 互斥体的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Mutex](../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor 方法"
 linktitle: "get_BackgroundColor"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor 方法。返回一个指示此画刷的背景颜色的值（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor 方法。返回一个指示此画笔背景色的值（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.drawing2d/hatchbrush/get_backgroundcolor/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/hatchbrush/get_backgroundcolor/
 Color System::Drawing::Drawing2D::HatchBrush::get_BackgroundColor() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../../system.drawing/color/)
 * Class [HatchBrush](../)

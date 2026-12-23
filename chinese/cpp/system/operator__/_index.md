@@ -4,7 +4,7 @@ linktitle: "operator<<"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::operator<< 方法。使用 UTF-8 编码在 C++ 中将字符串输出到输出流。"
 type: docs
-weight: 29200
+weight: 31200
 url: /zh/cpp/system/operator__/
 ---
 ## System::operator<<(std::ostream\&, const String\&) method
@@ -19,14 +19,14 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| os | std::ostream\\& | 输出流对象（使用 **char** 实例化的 **basic_ostream**）。 |
+| os | std::ostream\& | 输出流对象（使用 **char** 实例化的 **basic_ostream**）。 |
 | str | const String\& | 要发送到输出流的字符串。 |
 
 ### ReturnValue
 
-已向其添加字符串的输出流。
+已添加字符串的输出流。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -34,7 +34,7 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 ## System::operator<<(std::ostream\&, const Decimal\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
@@ -43,14 +43,14 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| decimal | const Decimal\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| decimal | const Decimal\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)
@@ -58,7 +58,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 ## System::operator<<(std::ostream\&, const Exception\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Exception &exception)
@@ -67,14 +67,14 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| exception | const Exception\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| exception | const Exception\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Typedef [Exception](../exception/)
 * Namespace [System](../)
@@ -82,7 +82,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 ## System::operator<<(std::ostream\&, const Guid\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
@@ -91,14 +91,14 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| guid | const Guid\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| guid | const Guid\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../guid/)
 * Namespace [System](../)
@@ -106,7 +106,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 ## System::operator<<(std::ostream\&, const Nullable\<T\>\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const Nullable<T> &value)
@@ -115,14 +115,14 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| value | const Nullable\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| value | const Nullable\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -130,7 +130,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const OperatingSystem\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &os)
@@ -139,14 +139,14 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| os | const OperatingSystem\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| os | const OperatingSystem\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [OperatingSystem](../operatingsystem/)
 * Namespace [System](../)
@@ -154,7 +154,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 ## System::operator<<(std::ostream\&, const SharedPtr\<T\>\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const SharedPtr<T> &object_ptr)
@@ -163,14 +163,14 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| object_ptr | const SharedPtr\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| object_ptr | const SharedPtr\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Namespace [System](../)
@@ -178,7 +178,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const System::Object\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const System::Object &object)
@@ -187,14 +187,14 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| object | const System::Object\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| object | const System::Object\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Namespace [System](../)
@@ -202,7 +202,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 ## System::operator<<(std::ostream\&, const TypeInfo\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_info)
@@ -211,14 +211,14 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| type_info | const TypeInfo\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| type_info | const TypeInfo\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../typeinfo/)
 * Namespace [System](../)
@@ -226,7 +226,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 ## System::operator<<(std::ostream\&, const Version\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Version &version)
@@ -235,14 +235,14 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| version | const Version\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| version | const Version\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Version](../version/)
 * Namespace [System](../)
@@ -250,7 +250,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 ## System::operator<<(std::ostream\&, const WeakPtr\<T\>\&) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const WeakPtr<T> &object_ptr)
@@ -259,14 +259,14 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| object_ptr | const WeakPtr\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| object_ptr | const WeakPtr\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../weakptr/)
 * Namespace [System](../)
@@ -274,7 +274,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, DateTime) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
@@ -283,14 +283,14 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| date_time | DateTime | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| date_time | DateTime | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -298,7 +298,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 ## System::operator<<(std::ostream\&, DateTimeOffset) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
@@ -307,14 +307,14 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| value | DateTimeOffset | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| value | DateTimeOffset | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -322,7 +322,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 ## System::operator<<(std::ostream\&, TimeSpan) method
 
 
-使用 UTF-8 编码将数据插入流。
+使用 UTF-8 编码将数据插入流中。
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
@@ -331,14 +331,14 @@ std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::ostream\\& | 用于插入数据的输出流。 |
-| time_span | TimeSpan | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::ostream\& | 用于插入数据的输出流。 |
+| time_span | TimeSpan | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
@@ -355,14 +355,14 @@ std::wostream & System::operator<<(std::wostream &os, const String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| os | std::wostream\\& | 输出流对象（使用 **wchar_t** 实例化的 **basic_ostream**）。 |
+| os | std::wostream\& | 输出流对象（使用 **wchar_t** 实例化的 **basic_ostream**）。 |
 | str | const String\& | 要发送到输出流的字符串。 |
 
 ### ReturnValue
 
-已向其添加字符串的输出流。
+已添加字符串的输出流。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -370,7 +370,7 @@ std::wostream & System::operator<<(std::wostream &os, const String &str)
 ## System::operator<<(std::wostream\&, const Decimal\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal)
@@ -379,14 +379,14 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| decimal | const Decimal\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| decimal | const Decimal\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)
@@ -394,7 +394,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 ## System::operator<<(std::wostream\&, const Exception\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Exception &exception)
@@ -403,14 +403,14 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| exception | const Exception\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| exception | const Exception\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Typedef [Exception](../exception/)
 * Namespace [System](../)
@@ -418,7 +418,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 ## System::operator<<(std::wostream\&, const Guid\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
@@ -427,14 +427,14 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| guid | const Guid\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| guid | const Guid\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../guid/)
 * Namespace [System](../)
@@ -442,7 +442,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 ## System::operator<<(std::wostream\&, const Nullable\<T\>\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const Nullable<T> &value)
@@ -451,14 +451,14 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| value | const Nullable\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| value | const Nullable\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -466,7 +466,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const OperatingSystem\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem &os)
@@ -475,14 +475,14 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| os | const OperatingSystem\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| os | const OperatingSystem\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [OperatingSystem](../operatingsystem/)
 * Namespace [System](../)
@@ -490,7 +490,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 ## System::operator<<(std::wostream\&, const SharedPtr\<T\>\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const SharedPtr<T> &object_ptr)
@@ -499,14 +499,14 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| object_ptr | const SharedPtr\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| object_ptr | const SharedPtr\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Namespace [System](../)
@@ -514,7 +514,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const System::Object\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const System::Object &object)
@@ -523,14 +523,14 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| object | const System::Object\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| object | const System::Object\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Namespace [System](../)
@@ -538,7 +538,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 ## System::operator<<(std::wostream\&, const TypeInfo\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_info)
@@ -547,14 +547,14 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| type_info | const TypeInfo\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| type_info | const TypeInfo\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../typeinfo/)
 * Namespace [System](../)
@@ -562,7 +562,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 ## System::operator<<(std::wostream\&, const Version\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Version &version)
@@ -571,14 +571,14 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| version | const Version\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| version | const Version\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [Version](../version/)
 * Namespace [System](../)
@@ -586,7 +586,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 ## System::operator<<(std::wostream\&, const WeakPtr\<T\>\&) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const WeakPtr<T> &object_ptr)
@@ -595,14 +595,14 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| object_ptr | const WeakPtr\<T\>\& | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| object_ptr | const WeakPtr\<T\>\& | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../weakptr/)
 * Namespace [System](../)
@@ -610,7 +610,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, DateTime) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
@@ -619,14 +619,14 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| date_time | DateTime | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| date_time | DateTime | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -634,7 +634,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 ## System::operator<<(std::wostream\&, DateTimeOffset) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
@@ -643,14 +643,14 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| value | DateTimeOffset | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| value | DateTimeOffset | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -658,7 +658,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 ## System::operator<<(std::wostream\&, TimeSpan) method
 
 
-将数据插入流。
+将数据插入流中。
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
@@ -667,14 +667,14 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | std::wostream\\& | 用于插入数据的输出流。 |
-| time_span | TimeSpan | 用于插入的 [Data](../../system.data/)。 |
+| 流 | std::wostream\& | 用于插入数据的输出流。 |
+| time_span | TimeSpan | 要插入的 [Data](../../system.data/)。 |
 
 ### ReturnValue
 
 **stream**.
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
@@ -682,10 +682,10 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 ---
 title: System::operator>> 方法
 linktitle: operator>>
-次标题: Aspose.Font for C++
+second_title: Aspose.Font 用于 C++
 description: 'System::operator>> 方法。使用 UTF-8 编码在 C++ 中从输入流获取字符串。'
-类型: 文档
-weight: 35200
+type: 文档
+weight: 37200
 url: /cpp/system/operator__/
 ---
 ## System::operator>>(std::istream\&, String\&) method
@@ -701,13 +701,13 @@ std::istream & System::operator>>(std::istream &in, String &str)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | in | std::istream\& | 输入流对象（使用 **char** 实例化的 **basic_ostream**）。 |
-| str | String\& | 要从输入流读取的字符串。 |
+| str | String\& | 从输入流读取的字符串。 |
 
 ### ReturnValue
 
-已从中提取字符串的输入流。
+提取该字符串的输入流。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -724,14 +724,14 @@ std::wistream & System::operator>>(std::wistream &in, String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| in | std::wistream\& | 输入流对象（使用 **wchar_t** 实例化的 **basic_ostream**）。 |
-| str | String\& | 要从输入流读取的字符串。 |
+| in | std::wistream\& | 一个输入流对象（**basic_ostream** 与 **wchar_t** 的实例化）。 |
+| str | String\& | 从输入流读取的字符串。 |
 
 ### ReturnValue
 
-已从中提取字符串的输入流。
+提取该字符串的输入流。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)

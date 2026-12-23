@@ -16,7 +16,7 @@ Detail::decimal_number_type 的别名。
 typedef Detail::decimal_number_type System::Decimal::number_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

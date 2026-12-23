@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile 方法"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile method"
 linktitle: "CreateFromCertFile"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromCertFile 方法。 在 C++ 中从指定的 PKCS7 文件创建证书。"
@@ -25,10 +25,9 @@ static SharedPtr<X509Certificate> System::Security::Cryptography::X509Certificat
 
 新创建的证书。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

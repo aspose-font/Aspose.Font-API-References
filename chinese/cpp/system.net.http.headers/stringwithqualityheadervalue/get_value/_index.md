@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value 方法"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value method. C++ 中的 RTTI 信息。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/stringwithqualityheadervalue/get_value/
@@ -24,7 +24,7 @@ String System::Net::Http::Headers::StringWithQualityHeaderValue::get_Value()
 
 
 返回一个值。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)

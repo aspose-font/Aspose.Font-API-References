@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading/cancellationtoken/get_iscancellationrequested/
 ## CancellationToken::get_IsCancellationRequested method
 
 
-获取此令牌是否已请求取消。
+获取是否已为此令牌请求取消。
 
 ```cpp
 bool System::Threading::CancellationToken::get_IsCancellationRequested() const
@@ -21,7 +21,7 @@ bool System::Threading::CancellationToken::get_IsCancellationRequested() const
 
 如果已请求此令牌的取消则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)

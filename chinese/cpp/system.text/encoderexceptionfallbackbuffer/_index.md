@@ -2,9 +2,9 @@
 title: "System::Text::EncoderExceptionFallbackBuffer 类"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderExceptionFallbackBuffer 类。用于抛出异常的编码回退策略的缓冲区。实际上不存储任何内容，而是直接抛出异常。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Text::EncoderExceptionFallbackBuffer 类。用于抛出异常的编码回退策略的缓冲区。实际上不存储任何内容，而是抛出异常。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class
@@ -25,8 +25,8 @@ class EncoderExceptionFallbackBuffer : public System::Text::EncoderFallbackBuffe
 | [Fallback](./fallback/)(char_t, char_t, int) override | 处理编码失败。 |
 | [get_Remaining](./get_remaining/)() const override | 获取剩余字符的数量。 |
 | [GetNextChar](./getnextchar/)() override | 获取下一个可用字符。 |
-| [MovePrevious](./moveprevious/)() override | 移动到上一个字符。 |
-## 另见
+| [MovePrevious](./moveprevious/)() override | 移动到前一个字符。 |
+## 另请参阅
 
 * Class [EncoderFallbackBuffer](../encoderfallbackbuffer/)
 * Namespace [System::Text](../)

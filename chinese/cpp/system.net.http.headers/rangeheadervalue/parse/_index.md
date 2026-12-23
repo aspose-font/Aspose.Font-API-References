@@ -19,16 +19,15 @@ static System::SharedPtr<RangeHeaderValue> System::Net::Http::Headers::RangeHead
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
+| 输入 | 字符串 | 要解析的字符串。 |
 
 ### ReturnValue
 
 [RangeHeaderValue](../) 类的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

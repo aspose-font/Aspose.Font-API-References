@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.glyphs/glyphuint32id/get_value/
 uint32_t Aspose::Font::Glyphs::GlyphUInt32Id::get_Value() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)

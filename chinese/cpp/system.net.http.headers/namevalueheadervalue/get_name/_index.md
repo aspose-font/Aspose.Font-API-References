@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::get_Name 方法。 在 C++ 中返回当前实例的名称。"
+description: "System::Net::Http::Headers::NameValueHeaderValue::get_Name 方法. 在 C++ 中返回当前实例的名称。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/namevalueheadervalue/get_name/
@@ -21,7 +21,7 @@ String System::Net::Http::Headers::NameValueHeaderValue::get_Name()
 
 当前实例的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)

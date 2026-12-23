@@ -21,10 +21,9 @@ static SharedPtr<SHA384> System::Security::Cryptography::SHA384::Create()
 
 新创建的哈希器实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA384](../)
 * Class [SHA384](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,10 +45,9 @@ static SharedPtr<SHA384> System::Security::Cryptography::SHA384::Create(const St
 
 新创建的哈希器实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA384](../)
 * Class [String](../../../system/string/)
 * Class [SHA384](../)
 * Namespace [System::Security::Cryptography](../../)

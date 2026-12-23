@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get 方法. 访问器. 在 C++ 中未实现。"
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get 方法。访问器。未在 C++ 中实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography.x509certificates/x509extensioncollection/idx_get/
@@ -19,13 +19,13 @@ SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509E
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const String\& | 获取扩展的键。 |
+| key | const String\& | 获取扩展的键。 |
 
 ### ReturnValue
 
 指定键处的扩展。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Extension](../../x509extension/)
@@ -42,7 +42,7 @@ RTTI 数据。
 SharedPtr<X509Extension> System::Collections::Generic::List<SharedPtr<X509Extension>>::idx_get(int index) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Extension](../../x509extension/)

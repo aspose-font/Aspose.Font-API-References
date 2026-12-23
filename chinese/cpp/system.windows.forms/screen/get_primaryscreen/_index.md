@@ -16,10 +16,9 @@ url: /zh/cpp/system.windows.forms/screen/get_primaryscreen/
 static SharedPtr<Screen> System::Windows::Forms::Screen::get_PrimaryScreen()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Screen](../)
 * Class [Screen](../)
 * Namespace [System::Windows::Forms](../../)
 * Library [Aspose.Font for C++](../../../)

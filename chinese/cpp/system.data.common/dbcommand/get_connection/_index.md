@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::get_Connection 方法"
 linktitle: "get_Connection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::get_Connection 方法。获取 C++ 中与命令关联的数据库连接。"
+description: "System::Data::Common::DbCommand::get_Connection 方法。获取与命令关联的数据库连接（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.data.common/dbcommand/get_connection/
@@ -21,7 +21,7 @@ virtual SharedPtr<System::Data::Common::DbConnection> System::Data::Common::DbCo
 
 数据库连接。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DbConnection](../../dbconnection/)

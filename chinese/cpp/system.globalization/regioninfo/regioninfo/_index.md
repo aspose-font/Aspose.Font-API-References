@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/regioninfo/regioninfo/
 System::Globalization::RegionInfo::RegionInfo(const RegionInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [RegionInfo](../)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,12 +33,12 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 语言和区域的配对（不仅仅是区域）。例如："en-US" 或 "en_US"。 |
+| name | const String\& | 语言和区域的配对（不仅仅是区域）。例如："en-US" 或 "en_US"。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RegionInfo](../)
@@ -59,7 +58,7 @@ System::Globalization::RegionInfo::RegionInfo(int culture)
 | --- | --- | --- |
 | 文化 | int | 区域标识符。 |
 
-## 另见
+## 另请参阅
 
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)

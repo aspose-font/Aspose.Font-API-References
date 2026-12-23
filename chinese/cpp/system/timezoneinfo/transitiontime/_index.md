@@ -20,9 +20,9 @@ class TransitionTime
 
 | 方法 | 描述 |
 | --- | --- |
-| static [CreateFixedDateRule](./createfixeddaterule/)(DateTime, int, int) | 构造一个 [TransitionTime](./) 类的实例，表示固定日期规则（在特定月份的特定日期发生的时间变更）。 |
-| static [CreateFloatingDateRule](./createfloatingdaterule/)(DateTime, int, int, DayOfWeek) | 构造一个 [TransitionTime](./) 类的实例，表示浮动日期规则（在特定月份的特定星期的特定日期发生的时间变更）。 |
-| static [CreateTransitionTime](./createtransitiontime/)(DateTime, int, int, int, DayOfWeek, bool) | 构造一个 [TransitionTime](./) 类的实例，表示使用指定参数描述的时间变更。 |
+| static [CreateFixedDateRule](./createfixeddaterule/)(DateTime, int, int) | 构造一个 [TransitionTime](./) 类的实例，该实例表示固定日期规则（在特定月份的特定日期发生的时间变更）。 |
+| static [CreateFloatingDateRule](./createfloatingdaterule/)(DateTime, int, int, DayOfWeek) | 构造一个 [TransitionTime](./) 类的实例，该实例表示浮动日期规则（在特定月份的特定星期的特定日期发生的时间变更）。 |
+| static [CreateTransitionTime](./createtransitiontime/)(DateTime, int, int, int, DayOfWeek, bool) | 构造一个 [TransitionTime](./) 类的实例，该实例表示使用指定参数描述的时间变更。 |
 | [get_Day](./get_day/)() const | 返回时间变更发生的星期几的序号。 |
 | [get_DayOfWeek](./get_dayofweek/)() const | 返回表示时间变更发生的星期几的值。 |
 | [get_IsFixedDateRule](./get_isfixeddaterule/)() const | 返回指示时间变更是发生在固定日期时间还是浮动日期时间的值。 |
@@ -36,7 +36,7 @@ class TransitionTime
 
 
 提供有关时区中时间变更的信息。
-## 另见
+## 另请参阅
 
 * Class [TimeZoneInfo](../)
 * Namespace [System](../../)

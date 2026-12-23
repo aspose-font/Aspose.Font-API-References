@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpresponsemessage/httpresponsemessage/
 System::Net::Http::HttpResponseMessage::HttpResponseMessage()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponseMessage](../)
 * Namespace [System::Net::Http](../../)
@@ -35,7 +35,7 @@ System::Net::Http::HttpResponseMessage::HttpResponseMessage(HttpStatusCode statu
 | --- | --- | --- |
 | statusCode | HttpStatusCode | HTTP 状态码。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpStatusCode](../../../system.net/httpstatuscode/)
 * Class [HttpResponseMessage](../)

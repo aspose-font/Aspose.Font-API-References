@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpRequestMessage::get_Version 方法. C++ 中的 RTTI 信息。"
+description: "System::Net::Http::HttpRequestMessage::get_Version 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.http/httprequestmessage/get_version/
@@ -24,7 +24,7 @@ HTTP 版本。
 
 
 获取 HTTP 版本。
-## 另见
+## 另请参阅
 
 * Class [Version](../../../system/version/)
 * Class [HttpRequestMessage](../)

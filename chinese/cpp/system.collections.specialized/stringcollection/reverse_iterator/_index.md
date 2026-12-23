@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/reverse_iterator/
 typedef std::vector<System::String>::reverse_iterator System::Collections::Specialized::StringCollection::reverse_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

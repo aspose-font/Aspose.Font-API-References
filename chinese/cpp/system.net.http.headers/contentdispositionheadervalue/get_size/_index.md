@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size 方法"
 linktitle: "get_Size"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size 方法。获取在 C++ 中的近似文件大小。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size 方法。 获取近似文件大小（在 C++ 中）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_size/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_size/
 ## ContentDispositionHeaderValue::get_Size method
 
 
-获取文件的大致大小。
+获取文件的近似大小。
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size()
@@ -21,7 +21,7 @@ Nullable<int64_t> System::Net::Http::Headers::ContentDispositionHeaderValue::get
 
 近似文件大小。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [ContentDispositionHeaderValue](../)

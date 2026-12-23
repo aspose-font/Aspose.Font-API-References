@@ -21,7 +21,7 @@ System::Xml::DtdProcessing System::Xml::XmlTextReader::get_DtdProcessing()
 
 该 [DtdProcessing](../../dtdprocessing/) 枚举。
 
-## 另见
+## 另请参阅
 
 * Enum [DtdProcessing](../../dtdprocessing/)
 * Class [XmlTextReader](../)

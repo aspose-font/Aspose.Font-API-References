@@ -2,15 +2,15 @@
 title: "System::ObjectExt::UnknownToObject 方法"
 linktitle: "UnknownToObject"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ObjectExt::UnknownToObject 方法。将未知类型转换为 Object，处理 C++ 中智能指针类型和数值类型两种情况。"
+description: "System::ObjectExt::UnknownToObject 方法。将未知类型转换为 Object，处理 C++ 中智能指针类型和数值类型的情况。"
 type: docs
-weight: 1900
+weight: 2000
 url: /zh/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method
 
 
-将未知类型转换为 [Object](../../object/)，处理智能指针类型和数值类型两种情况。
+将未知类型转换为 [Object](../../object/)，处理智能指针类型和数值类型的情况。
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(const T &obj)
@@ -27,9 +27,9 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 
 ### ReturnValue
 
-指向 [Object](../../object/) 的智能指针，可为已转换的指针或装箱值。
+指向 [Object](../../object/) 的智能指针，可为已转换的指针或装箱的值。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
@@ -39,7 +39,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 ## ObjectExt::UnknownToObject(T) method
 
 
-将未知类型转换为 [Object](../../object/)，处理智能指针类型和数值类型两种情况。
+将未知类型转换为 [Object](../../object/)，处理智能指针类型和数值类型的情况。
 
 ```cpp
 template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(T obj)
@@ -56,9 +56,9 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPt
 
 ### ReturnValue
 
-指向 [Object](../../object/) 的智能指针，可为已转换的指针或装箱值。
+指向 [Object](../../object/) 的智能指针，可为已转换的指针或装箱的值。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)

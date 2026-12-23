@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pointf/isnull/
 bool System::Drawing::PointF::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

@@ -2,15 +2,15 @@
 title: "System::Ref 方法"
 linktitle: "Ref"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Ref 方法。包装器，以确保 Ref(std::ref(DynamicWeakPtr)) 在 C++ 中工作。"
+description: "System::Ref 方法。包装器，用于确保 Ref(std::ref(DynamicWeakPtr)) 在 C++ 中正常工作。"
 type: docs
-weight: 36700
+weight: 38700
 url: /zh/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
 
 
-包装器，以确保 Ref(std::ref(DynamicWeakPtr)) 能工作。
+包装器，用于确保 Ref(std::ref(DynamicWeakPtr)) 正常工作。
 
 ```cpp
 template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::reference_wrapper<T> &wrapper)
@@ -29,7 +29,7 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 在 [System](../):: 中定义的引用类型，而不是在 std 中。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -45,9 +45,9 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 被指向的类型。 |
+| T | 指向的类型。 |
 | trunkMode | 智能指针本身的模式。 |
-| weakLeafs | 必须调用 SetTemplateWeakPtr 方法的模板参数索引。 |
+| weakLeafs | 必须调用 SetTemplateWeakPtr 方法的模板参数的索引。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 
 智能指针引用。
 
-## 另见
+## 另请参阅
 
 * Class [DynamicWeakPtr](../dynamicweakptr/)
 * Namespace [System](../)
@@ -65,7 +65,7 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 ## System::Ref(T\&) method
 
 
-获取对象引用的辅助函数。用于确保 [System::DynamicWeakPtr](../dynamicweakptr/) 在赋值后更新被引用的对象。
+帮助函数用于获取对象的引用。用于确保 [System::DynamicWeakPtr](../dynamicweakptr/) 在赋值后更新被引用的对象。
 
 ```cpp
 template<typename T> T & System::Ref(T &value)
@@ -74,17 +74,17 @@ template<typename T> T & System::Ref(T &value)
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 用于创建引用的类型。 |
+| T | 要创建引用的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | T\& | 用于创建引用的值。 |
+| value | T\& | 要创建引用的值。 |
 
 ### ReturnValue
 
 对传递给此函数的值的引用。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

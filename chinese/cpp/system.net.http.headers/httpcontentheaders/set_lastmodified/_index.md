@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/set_lastmodified/
 ## HttpContentHeaders::set_LastModified method
 
 
-设置 'Last-Modified' 标头的值。
+设置 'Last-Modified' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_LastModified(Nullable<DateTimeOffset> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpContentHeaders::set_LastModified(Nullable<D
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<DateTimeOffset\> | 将要设置的值。 |
+| value | Nullable\<DateTimeOffset\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

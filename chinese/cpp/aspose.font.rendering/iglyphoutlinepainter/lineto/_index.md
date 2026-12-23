@@ -13,15 +13,15 @@ url: /zh/cpp/aspose.font.rendering/iglyphoutlinepainter/lineto/
 处理 LineTo 操作。
 
 ```cpp
-virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(System::SharedPtr<Aspose::Font::RenderingPath::LineTo> lineTo)=0
+virtual void Aspose::Font::Rendering::IGlyphOutlinePainter::LineTo(const System::SharedPtr<Aspose::Font::RenderingPath::LineTo> &lineTo)=0
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| lineTo | System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\> | LineTo 引用 |
+| lineTo | const System::SharedPtr\<Aspose::Font::RenderingPath::LineTo\>\& | LineTo 引用 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LineTo](../../../aspose.font.renderingpath/lineto/)

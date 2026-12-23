@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidTag 方法"
 linktitle: "IsValidTag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::IsValidTag 方法。检查标签在 C++ 中是否有效。"
+description: "System::Security::SecurityElement::IsValidTag 方法。检查 C++ 中标签是否有效。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.security/securityelement/isvalidtag/
@@ -25,7 +25,7 @@ static bool System::Security::SecurityElement::IsValidTag(const String &tag)
 
 如果标签有效则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

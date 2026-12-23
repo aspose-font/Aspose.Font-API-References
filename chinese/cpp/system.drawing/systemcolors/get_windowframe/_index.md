@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_WindowFrame 方法"
 linktitle: "get_WindowFrame"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_WindowFrame 方法。返回一个 Color 对象，表示 C++ 中窗口框架的颜色。"
+description: "System::Drawing::SystemColors::get_WindowFrame 方法。返回一个 Color 对象，表示窗口框架的颜色（在 C++ 中）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.drawing/systemcolors/get_windowframe/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_windowframe/
 static Color System::Drawing::SystemColors::get_WindowFrame()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

@@ -20,10 +20,9 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 
 
 获取 PKCS #1 v1.5 模式。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

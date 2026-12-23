@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::ExportParameters 方法"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::ExportParameters 方法。 在 C++ 中导出所有参数。"
+description: "System::Security::Cryptography::DSA::ExportParameters 方法。导出 C++ 中的所有参数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/dsa/exportparameters/
@@ -25,7 +25,7 @@ virtual DSAParameters System::Security::Cryptography::DSA::ExportParameters(bool
 
 导出的参数结构。
 
-## 另见
+## 另请参阅
 
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

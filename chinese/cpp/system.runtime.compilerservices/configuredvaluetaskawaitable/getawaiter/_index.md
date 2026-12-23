@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredvaluetaskawaitable/getawa
 Runtime::CompilerServices::ValueTaskAwaiter System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable::GetAwaiter() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTaskAwaiter](../../valuetaskawaiter/)
 * Class [ConfiguredValueTaskAwaitable](../)

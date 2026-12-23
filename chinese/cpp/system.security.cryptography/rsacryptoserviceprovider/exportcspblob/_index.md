@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob 方法"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob 方法。导出包含密钥信息的 blob。未在 C++ 中实现。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::ExportCspBlob 方法。导出包含密钥信息的 blob。此功能在 C++ 中未实现。"
 type: docs
 weight: 500
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/exportcspblob/
@@ -25,7 +25,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::ExportCsp
 
 包含密钥信息的 blob。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [RSACryptoServiceProvider](../)

@@ -19,9 +19,9 @@ virtual bool System::Net::HttpWebRequest::get_SupportsCookieContainer()
 
 ### ReturnValue
 
-指示当前请求是否可以使用 cookie 容器的值。
+一个值，指示当前请求是否可以使用 cookie 容器。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

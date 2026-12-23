@@ -21,7 +21,7 @@ DateTime System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate() const
 
 缓存中存储的资源必须重新验证的时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [HttpRequestCachePolicy](../)

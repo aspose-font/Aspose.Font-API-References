@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/specialattributeliteral/
 static const String System::Net::Cookie::SpecialAttributeLiteral
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

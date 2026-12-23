@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_SystemId 方法"
 linktitle: "get_SystemId"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::get_SystemId 方法。返回在 C++ 中实体声明上的系统标识符的值。"
+description: "System::Xml::XmlEntity::get_SystemId 方法。返回实体声明中系统标识符的值，使用 C++。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml/xmlentity/get_systemid/
@@ -21,7 +21,7 @@ String System::Xml::XmlEntity::get_SystemId()
 
 实体上的系统标识符。如果没有系统标识符，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

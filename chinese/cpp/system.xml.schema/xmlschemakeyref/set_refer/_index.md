@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaKeyref::set_Refer 方法"
 linktitle: "set_Refer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer 方法. 在 C++ 中设置此约束在另一个简单或复杂类型中引用的键的名称。"
+description: "System::Xml::Schema::XmlSchemaKeyref::set_Refer 方法。设置此约束在另一个简单或复杂类型中引用的键的名称（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemakeyref/set_refer/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaKeyref::set_Refer(const SharedPtr<XmlQualifie
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

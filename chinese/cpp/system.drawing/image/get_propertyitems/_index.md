@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_PropertyItems 方法"
 linktitle: "get_PropertyItems"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::get_PropertyItems 方法。 在 C++ 中获取此图像中存储的所有属性项（元数据片段）。"
+description: "System::Drawing::Image::get_PropertyItems 方法。获取此图像在 C++ 中存储的所有属性项（元数据片段）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.drawing/image/get_propertyitems/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/get_propertyitems/
 virtual ArrayPtr<SharedPtr<Imaging::PropertyItem>> System::Drawing::Image::get_PropertyItems() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

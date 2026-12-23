@@ -23,9 +23,9 @@ static bool System::ValueType::Equals(const SharedPtr<Object> &o)
 
 ### ReturnValue
 
-如果对象被视为相等则为真，否则为假。
+如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

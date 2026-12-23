@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa::ExportParameters 方法"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsa::ExportParameters 方法。导出 C++ 中命名或显式的参数。"
+description: "System::Security::Cryptography::ECDsa::ExportParameters 方法。导出 C++ 中具名或显式的参数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/ecdsa/exportparameters/
@@ -25,7 +25,7 @@ virtual ECParameters System::Security::Cryptography::ECDsa::ExportParameters(boo
 
 导出的参数结构。
 
-## 另见
+## 另请参阅
 
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

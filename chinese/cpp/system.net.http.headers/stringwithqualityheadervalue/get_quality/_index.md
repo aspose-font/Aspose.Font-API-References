@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality 方法"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality method"
 linktitle: "get_Quality"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality 方法。返回 C++ 中的质量。"
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality method. 在 C++ 中返回质量值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/stringwithqualityheadervalue/get_quality/
@@ -21,7 +21,7 @@ Nullable<double> System::Net::Http::Headers::StringWithQualityHeaderValue::get_Q
 
 质量。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [StringWithQualityHeaderValue](../)

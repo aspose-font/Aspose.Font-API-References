@@ -1,10 +1,10 @@
 ---
-title: "System::Array::BinarySearch 方法"
+title: "System::Array::BinarySearch method"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::BinarySearch 方法。在 C++ 中对已排序的数组执行二分查找。"
 type: docs
-weight: 4600
+weight: 4800
 url: /zh/cpp/system/array/binarysearch/
 ---
 ## Array::BinarySearch(System::ArrayPtr\<T\>, const T\&) method
@@ -20,13 +20,13 @@ static int System::Array<T>::BinarySearch(System::ArrayPtr<T> arr, const T &item
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | arr | System::ArrayPtr\<T\> | 用于执行搜索的已排序数组 |
-| 项 | const T\& | 要搜索的项 |
+| item | const T\& | 要搜索的项 |
 
 ### ReturnValue
 
-如果找到搜索项，则返回其索引；否则返回一个负整数，该负整数是下一个大于搜索项的元素索引的按位取反，或者如果不存在更大的元素，则是数组元素数量的按位取反。
+[Index](../../index/) of the searched item if one is found, otherwise, a negative integer that is the bitwise complement of the index of the next item greater than searched item or, if there is no greater item, the bitwise complement of the number of elements in the array.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Array](../)
@@ -42,7 +42,7 @@ template<typename Y,typename Z> static int System::Array<T>::BinarySearch(System
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)

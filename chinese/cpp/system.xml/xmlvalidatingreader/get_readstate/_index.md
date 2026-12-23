@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_ReadState 方法"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_ReadState 方法。返回读取器在 C++ 中的状态。"
+description: "System::Xml::XmlValidatingReader::get_ReadState 方法。返回读取器的状态（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_readstate/
@@ -21,7 +21,7 @@ System::Xml::ReadState System::Xml::XmlValidatingReader::get_ReadState() overrid
 
 [ReadState](../../readstate/) 的其中一个值。
 
-## 另见
+## 另请参阅
 
 * Enum [ReadState](../../readstate/)
 * Class [XmlValidatingReader](../)

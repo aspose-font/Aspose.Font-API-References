@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::GetBrightness 方法"
 linktitle: "GetBrightness"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::GetBrightness 方法。返回当前对象所表示颜色的亮度分量（C++）。"
+description: "System::Drawing::Color::GetBrightness 方法。返回当前对象所表示颜色的亮度分量，使用 C++。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.drawing/color/getbrightness/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/color/getbrightness/
 float System::Drawing::Color::GetBrightness()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

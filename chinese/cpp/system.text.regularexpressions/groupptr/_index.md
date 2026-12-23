@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupPtr 类型别名"
+title: "System::Text::RegularExpressions::GroupPtr typedef"
 linktitle: "GroupPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupPtr 类型别名。C++ 中指向组的指针。"
+description: "System::Text::RegularExpressions::GroupPtr typedef。C++ 中指向组的指针。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.text.regularexpressions/groupptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/groupptr/
 typedef SharedPtr< Group > System::Text::RegularExpressions::GroupPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Text::RegularExpressions](../)
 * Library [Aspose.Font for C++](../../)

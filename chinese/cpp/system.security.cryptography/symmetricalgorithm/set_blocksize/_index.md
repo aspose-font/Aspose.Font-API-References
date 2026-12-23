@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize(i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 块大小（位）。 |
+| value | int | 块大小（位）。 |
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

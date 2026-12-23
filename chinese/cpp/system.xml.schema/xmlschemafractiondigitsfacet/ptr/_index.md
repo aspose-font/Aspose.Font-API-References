@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr typedef。此别名在 C++ 中表示指向该类实例的共享指针。"
+description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr typedef。在 C++ 中，这是指向该类实例的共享指针的别名。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemafractiondigitsfacet/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemafractiondigitsfacet/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr =  SharedPtr<XmlSchemaFractionDigitsFacet>
+using System::Xml::Schema::XmlSchemaFractionDigitsFacet::Ptr = SharedPtr<XmlSchemaFractionDigitsFacet>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaFractionDigitsFacet](../)
 * Namespace [System::Xml::Schema](../../)

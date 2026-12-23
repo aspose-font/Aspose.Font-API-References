@@ -21,7 +21,7 @@ virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsDefault()=0
 
 **true** if this validated XML node was set as the result of a default being applied during schema validation; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [IXmlSchemaInfo](../)
 * Namespace [System::Xml::Schema](../../)

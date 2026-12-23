@@ -21,7 +21,7 @@ XmlSchemaException System::Xml::Schema::ValidationEventArgs::get_Exception()
 
 与验证事件关联的 [XmlSchemaException](../../xmlschemaexception/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [XmlSchemaException](../../xmlschemaexception/)
 * Class [ValidationEventArgs](../)

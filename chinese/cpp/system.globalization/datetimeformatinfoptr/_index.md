@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfoPtr typedef"
 linktitle: "DateTimeFormatInfoPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfoPtr typedef。DateTimeFormatInfo 信息指针（C++）。"
+description: "System::Globalization::DateTimeFormatInfoPtr typedef。C++ 中的 DateTimeFormatInfo 信息指针。"
 type: docs
 weight: 4500
 url: /zh/cpp/system.globalization/datetimeformatinfoptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfoptr/
 typedef SharedPtr<DateTimeFormatInfo> System::Globalization::DateTimeFormatInfoPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

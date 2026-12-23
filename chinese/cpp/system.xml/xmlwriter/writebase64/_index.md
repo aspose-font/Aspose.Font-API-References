@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteBase64 方法"
 linktitle: "WriteBase64"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteBase64 方法。当在派生类中重写时，在 C++ 中将指定的二进制字节编码为 Base64 并写出生成的文本。"
+description: "System::Xml::XmlWriter::WriteBase64 方法。 当在派生类中重写时，将指定的二进制字节编码为 Base64 并在 C++ 中写出生成的文本。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml/xmlwriter/writebase64/
@@ -19,11 +19,11 @@ virtual void System::Xml::XmlWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) 数组用于编码。 |
+| buffer | ArrayPtr\<uint8_t\> | 要编码的 [Byte](../../../system/byte/) 数组。 |
 | 索引 | int32_t | 缓冲区中指示要写入的字节起始位置的索引。 |
 | count | int32_t | 要写入的字节数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlWriter](../)

@@ -19,9 +19,9 @@ bool System::Threading::CancellationTokenSource::get_IsCancellationRequested() c
 
 ### ReturnValue
 
-如果已调用 [Cancel()](../cancel/) 则为 true，否则为 false。
+如果已调用 [Cancel()](../cancel/)，则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)

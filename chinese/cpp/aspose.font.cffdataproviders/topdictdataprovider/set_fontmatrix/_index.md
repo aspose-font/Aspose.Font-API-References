@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontmatrix/
 获取/设置 FontMatrix。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(System::SharedPtr<TransformationMatrix> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontMatrix(const System::SharedPtr<TransformationMatrix> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../../../aspose.font/transformationmatrix/)

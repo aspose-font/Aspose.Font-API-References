@@ -19,13 +19,13 @@ static bool System::Boolean::Parse(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 
 ### ReturnValue
 
-用于存放转换结果的 bool 变量；如果指定的字符串等于 "True"，则结果为 true；如果等于 "False"，则结果为 false。
+存放转换结果的 bool 变量；如果指定的字符串等于 "True" 则结果为 true，如果等于 "False" 则结果为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Boolean](../)

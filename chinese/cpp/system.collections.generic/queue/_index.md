@@ -4,7 +4,7 @@ linktitle: "Queue"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::Queue 类。Queue 类在 C++ 中的前向声明。"
 type: docs
-weight: 3600
+weight: 4100
 url: /zh/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -28,12 +28,12 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | 方法 | 描述 |
 | --- | --- |
 | virtual [Clear](./clear/)() | 删除队列中的所有元素。 |
-| virtual [Contains](./contains/)(const T\&) const | 检查队列是否包含特定元素，使用运算符 == 来比较元素。 |
+| virtual [Contains](./contains/)(const T\&) const | 检查队列是否包含特定元素，使用 operator == 比较元素。 |
 | [data](./data/)() | 底层数据结构访问器。 |
 | [data](./data/)() const | 底层数据结构访问器。 |
 | [Dequeue](./dequeue/)() | 获取队列开头的项。 |
 | [Enqueue](./enqueue/)(const T\&) | 将项放入队列末尾。 |
-| virtual [get_Count](./get_count/)() const | 获取队列中元素的数量。 |
+| virtual [get_Count](./get_count/)() const | 获取队列中的元素数量。 |
 | [GetEnumerator](./getenumerator/)() override | 获取枚举器以遍历队列。 |
 | [Peek](./peek/)() | 获取队列开头的项，但不从队列中移除它。 |
 | [Queue](./queue/)() | 构造空队列。 |
@@ -75,7 +75,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &queue)
 
 int main()
 {
-  // 创建 Queue 类的实例。
+  // 创建 Queue-class 实例。
   auto queue = MakeObject<Queue<int>>();
 
   // 填充队列。
@@ -104,7 +104,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../ienumerable/)
 * Namespace [System::Collections::Generic](../)

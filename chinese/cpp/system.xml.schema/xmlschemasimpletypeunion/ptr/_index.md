@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::Ptr typedef。此类实例的共享指针别名（C++）。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::Ptr typedef。此类实例的共享指针别名，使用 C++。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypeunion/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemasimpletypeunion/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleTypeUnion::Ptr =  SharedPtr<XmlSchemaSimpleTypeUnion>
+using System::Xml::Schema::XmlSchemaSimpleTypeUnion::Ptr = SharedPtr<XmlSchemaSimpleTypeUnion>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSimpleTypeUnion](../)
 * Namespace [System::Xml::Schema](../../)

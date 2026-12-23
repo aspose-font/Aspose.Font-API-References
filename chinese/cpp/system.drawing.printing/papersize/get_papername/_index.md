@@ -21,7 +21,7 @@ System::String System::Drawing::Printing::PaperSize::get_PaperName() const
 
 纸张类型的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PaperSize](../)

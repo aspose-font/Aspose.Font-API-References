@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/stringformat/setmeasurablecharacterranges/
 ## StringFormat::SetMeasurableCharacterRanges method
 
 
-设置一个 [CharacterRange](../../characterrange/) 对象数组，用于表示通过调用 MeasureCharacterRanges() 方法测量的字符范围。
+设置一个 [CharacterRange](../../characterrange/) 对象数组，该数组表示通过调用 MeasureCharacterRanges() 方法测量的字符范围。
 
 ```cpp
 void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<CharacterRange> &ranges)
@@ -21,7 +21,7 @@ void System::Drawing::StringFormat::SetMeasurableCharacterRanges(const ArrayPtr<
 | --- | --- | --- |
 | 范围 | const ArrayPtr\<CharacterRange\>\& | 要设置的字符范围 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [CharacterRange](../../characterrange/)

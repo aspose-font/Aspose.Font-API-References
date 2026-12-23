@@ -21,7 +21,7 @@ virtual String System::Globalization::TextInfo::get_ListSeparator() const
 
 列表分隔符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

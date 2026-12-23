@@ -19,9 +19,9 @@ void System::Xml::XmlNotation::set_InnerXml(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNotation](../)

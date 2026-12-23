@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::Add 方法。在 C++ 中将值添加到列表的末尾。"
+description: "System::Collections::Specialized::StringCollection::Add 方法。将值添加到列表的末尾（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.specialized/stringcollection/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/add/
 ## StringCollection::Add method
 
 
-在列表末尾添加值。
+将值添加到列表的末尾。
 
 ```cpp
 int System::Collections::Specialized::StringCollection::Add(const System::String &value)
@@ -19,13 +19,13 @@ int System::Collections::Specialized::StringCollection::Add(const System::String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::String\& | 要添加的[String](../../../system/string/)。 |
+| value | const System::String\& | [String](../../../system/string/) 要添加的字符串。 |
 
 ### ReturnValue
 
-已插入元素的索引。
+[Index](../../../system/index/) of inserted element.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

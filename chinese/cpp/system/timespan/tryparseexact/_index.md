@@ -16,14 +16,13 @@ url: /zh/cpp/system/timespan/tryparseexact/
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,13 +35,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::CultureInfo> &culture, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,14 +53,13 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,13 +72,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -100,21 +96,20 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 | 输入 | const String\& | 输入字符串。 |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) 格式字符串数组。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的格式提供程序。 |
-| styles | Globalization::TimeSpanStyles | 定义输入字符串中可能出现的元素。 |
+| 样式 | Globalization::TimeSpanStyles | 定义可能出现在输入字符串中的元素。 |
 | result | TimeSpan\& | 与字符串对应的时间间隔。 |
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -137,15 +132,14 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -158,12 +152,11 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, std::nullptr_t, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -176,11 +169,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<String> &formats, std::nullptr_t, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -193,13 +185,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -212,12 +203,11 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<Globalization::CultureInfo> &culture, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -230,13 +220,12 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -249,12 +238,11 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -273,20 +261,19 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 | 输入 | const String\& | 输入字符串。 |
 | 格式 | const String\& | 标准或自定义格式字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的格式提供程序。 |
-| styles | Globalization::TimeSpanStyles | 定义输入字符串中可能出现的元素。 |
+| 样式 | Globalization::TimeSpanStyles | 定义可能出现在输入字符串中的元素。 |
 | result | TimeSpan\& | 与字符串对应的时间间隔。 |
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -309,14 +296,13 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -329,11 +315,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, std::nullptr_t, Globalization::TimeSpanStyles styles, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -346,10 +331,9 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 static bool System::TimeSpan::TryParseExact(const String &input, const String &format, std::nullptr_t, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

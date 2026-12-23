@@ -21,7 +21,7 @@ int System::Drawing::StringFormat::GetCharacterRangesCount() const
 
 一个 [CharacterRange](../../characterrange/) 数组的大小
 
-## 另见
+## 另请参阅
 
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_LocalName 方法"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::get_LocalName 方法。返回在 C++ 中不带命名空间前缀的节点名称。"
+description: "System::Xml::XmlEntity::get_LocalName 方法。返回不带命名空间前缀的节点名称，使用 C++。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlentity/get_localname/
@@ -21,7 +21,7 @@ String System::Xml::XmlEntity::get_LocalName() override
 
 对于 [XmlEntity](../) 节点，此方法返回实体的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

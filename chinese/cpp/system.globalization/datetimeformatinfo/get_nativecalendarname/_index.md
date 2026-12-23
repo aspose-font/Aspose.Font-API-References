@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName 方法"
 linktitle: "get_NativeCalendarName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName 方法。 在 C++ 中获取本机日历名称（如果可用）。"
+description: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName 方法. 如果可用，在 C++ 中获取本地日历名称。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_nativecalendarname/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/get_nativecalendarname/
 ## DateTimeFormatInfo::get_NativeCalendarName method
 
 
-如果可用，获取本地日历名称。
+获取本地日历名称（如果可用）。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_NativeCalendarName() const
@@ -19,9 +19,9 @@ String System::Globalization::DateTimeFormatInfo::get_NativeCalendarName() const
 
 ### ReturnValue
 
-本机日历名称。
+本地日历名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

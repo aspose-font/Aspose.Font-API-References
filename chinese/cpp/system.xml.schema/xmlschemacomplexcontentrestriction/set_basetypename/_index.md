@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName 方法"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName method"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName 方法。设置此类型通过限制派生的复合类型的名称（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName method。设置此类型通过限制派生自的复合类型的名称（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_basetypename/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_BaseTypeName(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

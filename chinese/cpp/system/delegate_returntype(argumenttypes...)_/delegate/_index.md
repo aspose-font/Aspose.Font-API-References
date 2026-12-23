@@ -1,8 +1,8 @@
 ---
 title: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate 方法"
-linktitle: "Delegate"
+linktitle: "委托"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate 方法。默认构造函数。构造一个在 C++ 中不指向任何对象的委托对象。"
+description: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate 方法。默认构造函数。构造在 C++ 中不指向任何对象的委托对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate() method
 
 
-默认构造函数。构造一个不指向任何对象的委托对象。
+默认构造函数。构造不指向任何对象的 delegate 实例。
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate()=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -30,7 +30,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate()=default
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(const Delegate &)=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -38,7 +38,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(const Delegate &)=defau
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(Delegate\&&) method
 
 
-移动拷贝构造函数。获取指定委托所指向实体的所有权。
+移动拷贝构造函数。获取指定 delegate 所指向实体的所有权。
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
@@ -49,7 +49,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 | --- | --- | --- |
 | o | Delegate\\&& | 要从中移动指向实体的 Delegate 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -57,7 +57,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(int, T\&) method
 
 
-构造函数。从指定的函数对象构造委托。
+构造函数。根据指定的函数对象构造委托。
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int functor_tag, T &functor)
@@ -71,9 +71,9 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | functor_tag | int | 一个虚拟整数值；此参数用于消除歧义 |
-| functor | T\& | 一个函数对象，供新构造的委托指向 |
+| functor | T\& | 新构造的委托将指向的函数对象 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -81,7 +81,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(long, T\&&) method
 
 
-移动构造函数。从指定的函数对象构造委托。
+移动构造函数。根据指定的函数对象构造委托。
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long functor_tag, T &&functor)
@@ -95,9 +95,9 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | functor_tag | long | 一个虚拟整数值；此参数用于消除歧义 |
-| functor | T\&& | 一个函数对象，供新构造的委托指向 |
+| functor | T\\&& | 新构造的委托将指向的函数对象 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -122,7 +122,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 | 成员 | MemberType ClassType::* | 指向新创建的委托将指向的非静态方法的指针 |
 | obj | ClassType * | 指向对象成员方法的指针，该方法将被新创建的委托指向 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -145,9 +145,9 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 成员 | MemberType MemberClass::* | 指向新创建的委托将指向的非静态方法的指针 |
-| obj | const SharedPtr\<ClassType\>\& | 一个共享指针，指向对象成员方法，该方法将被新创建的委托指向 |
+| obj | const SharedPtr\<ClassType\>\& | 指向对象成员方法的共享指针，该方法将被新创建的委托指向 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
@@ -170,9 +170,9 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| f | std::function\<R(Args...)\> | 一个函数对象，将被新创建的委托对象指向 |
+| f | std::function\<R(Args...)> | 一个函数对象，将被新创建的委托对象指向 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -180,7 +180,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) method
 
 
-构造函数。从由 std::bind() 生成的函数对象指针构造委托。
+构造函数。从 std::bind() 生成的函数对象指针构造 delegate。
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<std::is_bind_expression<T>::value>::type *=0)
@@ -193,9 +193,9 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 函数 | T | 指向 "bind expression"（由 std::bind() 生成的函数指针）的指针，该指针将被新创建的 Delegate 实例指向 |
+| function | T | 指向“绑定表达式”的指针——由 std::bind() 生成的函数指针——将被新创建的 Delegate 实例指向 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -203,7 +203,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) method
 
 
-构造函数。从指定的指向自由函数或静态方法的指针构造委托对象。
+构造函数。从指定的自由函数或静态方法指针构造 delegate 对象。
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<!std::is_bind_expression<T>::value &&std::is_pointer<T>::value &&std::is_function<typename std::remove_pointer<T>::type>::value>::type *=0)
@@ -216,9 +216,9 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 函数 | T | 指向函数或静态方法的指针，该指针将被新创建的 Delegate 实例指向 |
+| function | T | 指向函数或静态方法的指针，将被新创建的 Delegate 实例指向 |
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

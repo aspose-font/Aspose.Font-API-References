@@ -21,7 +21,7 @@ bool System::SmartPtr<T>::IsAliasingPtr() const
 
 如果指针指向的对象与拥有的对象不同则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

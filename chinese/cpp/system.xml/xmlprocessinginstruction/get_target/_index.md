@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_Target 方法"
 linktitle: "get_Target"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlProcessingInstruction::get_Target 方法。返回处理指令的目标，在 C++ 中。"
+description: "System::Xml::XmlProcessingInstruction::get_Target 方法。返回处理指令的目标（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml/xmlprocessinginstruction/get_target/
@@ -21,7 +21,7 @@ String System::Xml::XmlProcessingInstruction::get_Target()
 
 处理指令的目标。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlProcessingInstruction](../)

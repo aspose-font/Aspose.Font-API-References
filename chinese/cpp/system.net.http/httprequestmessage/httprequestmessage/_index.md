@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::HttpRequestMessage 构造函数"
 linktitle: "HttpRequestMessage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage 构造函数. 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::HttpRequestMessage::HttpRequestMessage 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http/httprequestmessage/httprequestmessage/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httprequestmessage/httprequestmessage/
 System::Net::Http::HttpRequestMessage::HttpRequestMessage()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpRequestMessage](../)
 * Namespace [System::Net::Http](../../)
@@ -34,9 +34,9 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 方法 | System::SharedPtr\<HttpMethod\> | HTTP 方法。 |
-| requestUri | String | 请求资源的 URI。 |
+| requestUri | 字符串 | 请求资源的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../../httpmethod/)
@@ -59,7 +59,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 | 方法 | System::SharedPtr\<HttpMethod\> | HTTP 方法。 |
 | requestUri | System::SharedPtr\<Uri\> | 请求资源的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../../httpmethod/)

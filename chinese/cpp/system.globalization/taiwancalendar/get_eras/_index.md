@@ -21,7 +21,7 @@ ArrayPtr<int> System::Globalization::TaiwanCalendar::get_Eras() const override
 
 [Array](../../../system/array/) of numbers defining eras numbers.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TaiwanCalendar](../)

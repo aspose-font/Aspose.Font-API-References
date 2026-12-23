@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute method"
+title: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute 方法"
 linktitle: "get_SchemaAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute 方法。返回对应于此已验证 XML 节点的已编译 XmlSchemaAttribute 对象（C++）。"
+description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute 方法。返回对应于此已验证 XML 节点的已编译 XmlSchemaAttribute 对象（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemainfo/get_schemaattribute/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaAttribute> System::Xml::Schema::XmlSchemaInfo::get_SchemaAttr
 
 一个 [XmlSchemaAttribute](../../xmlschemaattribute/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAttribute](../../xmlschemaattribute/)

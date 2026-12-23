@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/fontfamily/~fontfamily/
 virtual System::Drawing::FontFamily::~FontFamily()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)

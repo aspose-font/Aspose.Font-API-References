@@ -24,7 +24,7 @@ static System::SharedPtr<IPGlobalProperties> System::Net::NetworkInformation::IP
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPGlobalProperties](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rngcryptoserviceprovider/~rngcryptoser
 virtual System::Security::Cryptography::RNGCryptoServiceProvider::~RNGCryptoServiceProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RNGCryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -19,10 +19,10 @@ RectangleF System::Drawing::Drawing2D::GraphicsPath::GetBounds(const MatrixPtr &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const MatrixPtr\& | 变换矩阵 |
+| matrix | const MatrixPtr\& | 变换矩阵 |
 | pen | const SharedPtr\<Pen\>\& | 用于计算边界矩形的 [Pen](../../../system.drawing/pen/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../../system.drawing/rectanglef/)
 * Typedef [MatrixPtr](../../matrixptr/)

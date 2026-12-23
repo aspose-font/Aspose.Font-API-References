@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::Enumerable 类"
+title: "System::Xml::Resolvers::XmlKnownDtds 枚举"
 linktitle: "Enumerable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Linq::Enumerable 类。提供 C++ 中的静态 LINQ 方法。"
+description: "System::Xml::Resolvers::XmlKnownDtds 枚举。提供 C++ 中的静态 LINQ 方法。"
 type: docs
 weight: 100
 url: /zh/cpp/system.linq/enumerable/
@@ -22,7 +22,8 @@ class Enumerable
 | --- | --- |
 | static [Empty](./empty/)() | 返回一个空的 IEnumerable 对象。 |
 | static [Range](./range/)(int32_t, int32_t) | 生成指定范围内的整数序列。 |
-## 另见
+| static [Repeat](./repeat/)(const TResult\&, int32_t) | 生成包含单个重复值的序列。 |
+## 另请参阅
 
 * Namespace [System::Linq](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDocumentation::get_Language 方法"
 linktitle: "get_Language"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Language 方法。返回 xml:lang 属性。此属性用于指示 C++ 中内容使用的语言。"
+description: "System::Xml::Schema::XmlSchemaDocumentation::get_Language 方法。返回 xml:lang 属性。这用于指示 C++ 中内容使用的语言。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemadocumentation/get_language/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemadocumentation/get_language/
 ## XmlSchemaDocumentation::get_Language method
 
 
-返回 **xml:lang** 属性。此属性用于指示内容使用的语言。
+返回 **xml:lang** 属性。它用于指示内容使用的语言。
 
 ```cpp
 String System::Xml::Schema::XmlSchemaDocumentation::get_Language()
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaDocumentation::get_Language()
 
 该 **xml:lang** 属性。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaDocumentation](../)

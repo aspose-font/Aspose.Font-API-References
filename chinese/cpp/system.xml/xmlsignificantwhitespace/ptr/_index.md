@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlSignificantWhitespace::Ptr typedef。C++ 中指向该类实例的共享指针别名。"
+description: "System::Xml::XmlSignificantWhitespace::Ptr typedef。此别名是指向该类实例的共享指针（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmlsignificantwhitespace/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlsignificantwhitespace/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlSignificantWhitespace::Ptr =  SharedPtr<XmlSignificantWhitespace>
+using System::Xml::XmlSignificantWhitespace::Ptr = SharedPtr<XmlSignificantWhitespace>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSignificantWhitespace](../)
 * Namespace [System::Xml](../../)

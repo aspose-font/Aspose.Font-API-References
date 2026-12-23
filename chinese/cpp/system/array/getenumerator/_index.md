@@ -10,7 +10,7 @@ url: /zh/cpp/system/array/getenumerator/
 ## Array::GetEnumerator method
 
 
-返回一个指向 [Enumerator](../enumerator/) 对象的指针，该对象为当前对象表示的数组的元素提供 IEnumerator 接口。
+返回一个指向 [Enumerator](../enumerator/) 对象的指针，该对象为当前对象表示的数组元素提供 IEnumerator 接口。
 
 ```cpp
 virtual EnumeratorPtr System::Array<T>::GetEnumerator() override
@@ -21,7 +21,7 @@ virtual EnumeratorPtr System::Array<T>::GetEnumerator() override
 
 指向 [Enumerator](../enumerator/) 对象的指针
 
-## 另见
+## 另请参阅
 
 * Typedef [EnumeratorPtr](../enumeratorptr/)
 * Class [Array](../)

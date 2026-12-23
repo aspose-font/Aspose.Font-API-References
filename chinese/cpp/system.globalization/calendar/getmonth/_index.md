@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetMonth 方法"
 linktitle: "GetMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetMonth 方法。获取指定时间点的月份（C++）。"
+description: "System::Globalization::Calendar::GetMonth 方法。获取 C++ 中指定时间点的月份。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.globalization/calendar/getmonth/
@@ -25,7 +25,7 @@ virtual int System::Globalization::Calendar::GetMonth(DateTime time) const
 
 传入时间点中的月份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

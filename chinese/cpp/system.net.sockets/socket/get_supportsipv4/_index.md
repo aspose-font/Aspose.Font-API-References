@@ -23,8 +23,8 @@ static bool System::Net::Sockets::Socket::get_SupportsIPv4()
 ## 备注
 
 
-返回一个值，指示当前主机是否支持 IPv4。
-## 另见
+返回指示当前主机是否支持 IPv4 的值。
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

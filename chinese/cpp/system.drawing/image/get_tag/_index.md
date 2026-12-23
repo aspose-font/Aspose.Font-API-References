@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_Tag 方法"
 linktitle: "get_Tag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::get_Tag 方法。获取一个提供图像附加数据的对象（C++）。"
+description: "System::Drawing::Image::get_Tag 方法。获取一个在 C++ 中提供图像附加数据的对象。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing/image/get_tag/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/get_tag/
 virtual System::SharedPtr<System::Object> System::Drawing::Image::get_Tag() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

@@ -21,7 +21,7 @@ XmlOutputMethod System::Xml::XmlWriterSettings::get_OutputMethod()
 
 是 [XmlOutputMethod](../../xmloutputmethod/) 值之一。默认是 [XmlOutputMethod::Xml](../../xmloutputmethod/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlOutputMethod](../../xmloutputmethod/)
 * Class [XmlWriterSettings](../)

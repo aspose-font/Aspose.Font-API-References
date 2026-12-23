@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_XmlResolver(const SharedPtr<System::Xml
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../xmlresolver/)

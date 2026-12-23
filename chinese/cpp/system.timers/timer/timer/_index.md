@@ -19,8 +19,8 @@ System::Timers::Timer::Timer()
 ## 备注
 
 
-构造一个已停止的计时器，间隔未指定。
-## 另见
+构造一个已停止且间隔未指定的计时器。
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)
@@ -28,7 +28,7 @@ System::Timers::Timer::Timer()
 ## Timer::Timer(double) constructor
 
 
-构造具有指定间隔的已停止计时器。
+使用指定的间隔构造已停止的计时器。
 
 ```cpp
 System::Timers::Timer::Timer(double interval)
@@ -37,9 +37,9 @@ System::Timers::Timer::Timer(double interval)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 间隔 | double | 计时器连续调用之间或计时器启动到首次调用之间的间隔，单位为毫秒。 |
+| interval | double | 连续计时器调用之间或计时器启动与首次调用之间的间隔，单位为毫秒。 |
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)

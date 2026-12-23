@@ -21,7 +21,7 @@ virtual String System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionNa
 
 区域代码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RegionInfo](../)

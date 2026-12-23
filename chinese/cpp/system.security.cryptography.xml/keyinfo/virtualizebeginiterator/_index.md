@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator 方法"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator 方法。获取当前容器在 C++ 中的 begin 迭代器实现。"
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator 方法。获取当前容器在 C++ 中的开始迭代器实现。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [KeyInfoClause](../../keyinfoclause/)

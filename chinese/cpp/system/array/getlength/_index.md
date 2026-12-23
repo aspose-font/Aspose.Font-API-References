@@ -19,13 +19,13 @@ int System::Array<T>::GetLength(int dimension)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dimension | int | 要返回其长度的维度 |
+| 维度 | int | 要返回的维度的长度 |
 
 ### ReturnValue
 
 指定维度中的元素数量
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

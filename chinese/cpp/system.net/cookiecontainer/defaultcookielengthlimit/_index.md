@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::DefaultCookieLengthLimit 字段"
+title: "System::Net::CookieContainer::DefaultCookieLengthLimit field"
 linktitle: "DefaultCookieLengthLimit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieContainer::DefaultCookieLengthLimit 字段。最大 cookie 大小（C++）。"
+description: "System::Net::CookieContainer::DefaultCookieLengthLimit field. 最大 Cookie 大小（C++）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net/cookiecontainer/defaultcookielengthlimit/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/cookiecontainer/defaultcookielengthlimit/
 ## DefaultCookieLengthLimit field
 
 
-最大 Cookie 大小。
+最大 cookie 大小。
 
 ```cpp
 static const int32_t System::Net::CookieContainer::DefaultCookieLengthLimit
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CookieContainer](../)
 * Namespace [System::Net](../../)

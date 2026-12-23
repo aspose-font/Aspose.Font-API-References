@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize 方法"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize 方法。C++ 中的输入块大小。"
+description: "System::Security::Cryptography::FromBase64Transform::get_InputBlockSize 方法. C++ 中的输入块大小。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography/frombase64transform/get_inputblocksize/
@@ -21,7 +21,7 @@ int32_t System::Security::Cryptography::FromBase64Transform::get_InputBlockSize(
 
 输入块中的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [FromBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

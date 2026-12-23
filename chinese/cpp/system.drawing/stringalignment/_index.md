@@ -20,11 +20,11 @@ enum class StringAlignment
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Near | 0 | Near。 |
-| Center | 1 | Center。 |
-| Far | 2 | Far，表示远离布局矩形的原点。 |
+| Near | 0 | Near. |
+| 居中 | 1 | 居中。 |
+| 远 | 2 | 远离布局矩形的原点。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing](../)
 * Library [Aspose.Font for C++](../../)

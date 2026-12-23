@@ -19,13 +19,13 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | Callback | 要从集合中删除的委托 |
+| callback | Callback | 要从集合中移除的委托 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [Callback](../callback/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
@@ -55,7 +55,7 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -84,7 +84,7 @@ template<class MemberType,class ClassType> MulticastDelegate & System::Multicast
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
@@ -102,13 +102,40 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 其他 | MulticastDelegate\\& | 要从委托集合中移除的 MulticastDelegate 类的实例 |
+| 其他 | MulticastDelegate\& | 一个要从委托集合中移除的 MulticastDelegate 类实例。 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(T\&&) method
+
+
+从委托集合中移除指定的临时 MulticastDelegate 对象的委托。
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 必须恰好是 MulticastDelegate（仅右值）；受约束以便其他可调用对象仍解析到 [disconnect(Callback)](./) |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| 其他 | T\\&& | 用于从委托集合中移除的 MulticastDelegate 类的临时实例 |
+
+### ReturnValue
+
+对自身的引用
+
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

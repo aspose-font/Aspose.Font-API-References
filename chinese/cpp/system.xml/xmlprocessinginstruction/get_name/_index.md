@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlProcessingInstruction::get_Name 方法。返回节点的限定名称，在 C++ 中。"
+description: "System::Xml::XmlProcessingInstruction::get_Name 方法。返回节点的限定名称（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlprocessinginstruction/get_name/
@@ -21,7 +21,7 @@ String System::Xml::XmlProcessingInstruction::get_Name() override
 
 对于处理指令节点，此方法返回处理指令的目标。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlProcessingInstruction](../)

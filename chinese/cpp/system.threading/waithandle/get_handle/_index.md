@@ -2,7 +2,7 @@
 title: "System::Threading::WaitHandle::get_Handle 方法"
 linktitle: "get_Handle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::WaitHandle::get_Handle method. 在 C++ 中获取句柄。"
+description: "System::Threading::WaitHandle::get_Handle 方法。获取 C++ 中的句柄。"
 type: docs
 weight: 500
 url: /zh/cpp/system.threading/waithandle/get_handle/
@@ -21,7 +21,7 @@ wait_handle_t System::Threading::WaitHandle::get_Handle()
 
 对象拥有的原始句柄。
 
-## 另见
+## 另请参阅
 
 * Typedef [wait_handle_t](../../wait_handle_t/)
 * Class [WaitHandle](../)

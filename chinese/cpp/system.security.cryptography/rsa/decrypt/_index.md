@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Decrypt 方法"
-linktitle: "Decrypt"
+linktitle: "解密"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::Decrypt 方法. 使用指定的填充模式在 C++ 中解密输入数据。"
+description: "System::Security::Cryptography::RSA::Decrypt 方法。使用指定的填充模式在 C++ 中解密输入数据。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/rsa/decrypt/
@@ -20,13 +20,13 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr d
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) 用于解密的数组。 |
-| padding | SharedPtr\<RSAEncryptionPadding\> | 填充模式。 |
+| 填充 | SharedPtr\<RSAEncryptionPadding\> | 填充模式。 |
 
 ### ReturnValue
 
 解密后的数据以字节数组格式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

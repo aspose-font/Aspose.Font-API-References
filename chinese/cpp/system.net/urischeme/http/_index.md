@@ -20,7 +20,7 @@ static const String System::Net::UriScheme::Http
 
 
 HTTP 字符串表示。
-## 另见
+## 另请参阅
 
 * Class [UriScheme](../)
 * Namespace [System::Net](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pen::Dispose 方法。 在 C++ 中释放当前对象获取的所有操作资源。"
+description: "System::Drawing::Pen::Dispose 方法。释放当前对象在 C++ 中获取的所有操作资源。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing/pen/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/dispose/
 void System::Drawing::Pen::Dispose()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Pen](../)
 * Namespace [System::Drawing](../../)

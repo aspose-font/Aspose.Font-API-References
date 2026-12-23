@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::Socket::get_Blocking method"
+title: "System::Net::Sockets::Socket::get_Blocking 方法"
 linktitle: "get_Blocking"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Sockets::Socket::get_Blocking 方法。获取一个值，指示套接字是否处于阻塞模式（C++）。"
@@ -21,7 +21,7 @@ bool System::Net::Sockets::Socket::get_Blocking()
 
 指示套接字是否处于阻塞模式的值。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

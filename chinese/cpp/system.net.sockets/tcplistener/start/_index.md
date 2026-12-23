@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::Start method"
+title: "System::Net::Sockets::TcpListener::Start 方法"
 linktitle: "Start"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpListener::Start 方法。 在 C++ 中开始监听传入的连接。"
+description: "System::Net::Sockets::TcpListener::Start 方法。开始在 C++ 中监听传入的连接。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.net.sockets/tcplistener/start/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/tcplistener/start/
 void System::Net::Sockets::TcpListener::Start()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
@@ -35,7 +35,7 @@ void System::Net::Sockets::TcpListener::Start(int32_t backlog)
 | --- | --- | --- |
 | backlog | int32_t | 挂起连接队列的大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)

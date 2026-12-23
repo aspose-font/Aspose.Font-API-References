@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::get_HasAttributes() override
 
 **true** if the current node has attributes; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream 方法"
 linktitle: "GetApplicationResourceStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream 方法。返回来自指定 URI 的应用程序资源流（在 C++ 中）。"
+description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream 方法。 在 C++ 中从指定的 URI 返回应用程序资源流。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourcestream/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourc
 ## IApplicationResourceStreamResolver::GetApplicationResourceStream method
 
 
-返回来自指定 URI 的应用程序资源流。
+从指定的 URI 返回应用程序资源流。
 
 ```cpp
 virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream(SharedPtr<Uri> relativeUri)=0
@@ -23,9 +23,9 @@ virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::G
 
 ### ReturnValue
 
-应用程序资源流。
+一个应用程序资源流。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

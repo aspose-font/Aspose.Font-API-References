@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::NetworkCredential 构造函数"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkCredential::NetworkCredential 构造函数。用于在 C++ 中创建新实例。"
+description: "System::Net::NetworkCredential::NetworkCredential 构造函数。构造 C++ 中的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/networkcredential/networkcredential/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/networkcredential/networkcredential/
 System::Net::NetworkCredential::NetworkCredential()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NetworkCredential](../)
 * Namespace [System::Net](../../)
@@ -33,10 +33,10 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| userName | String | 用户名。 |
-| password | String | 密码。 |
+| userName | 字符串 | 用户名。 |
+| password | 字符串 | 密码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)
@@ -54,11 +54,11 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| userName | String | 用户名。 |
-| password | String | 密码。 |
-| 域 | String | 验证凭据的域。 |
+| userName | 字符串 | 用户名。 |
+| password | 字符串 | 密码。 |
+| 域 | 字符串 | 验证凭据的域。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

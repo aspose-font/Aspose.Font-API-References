@@ -20,8 +20,8 @@ class CffTopDictDataProvider : public Aspose::Font::CffDataProviders::TopDictDat
 
 | 方法 | 描述 |
 | --- | --- |
-| [CffTopDictDataProvider](./cfftopdictdataprovider/)(System::SharedPtr\<Cff::Internals::CffCidChildFont\>) |  |
-## 另见
+| [CffTopDictDataProvider](./cfftopdictdataprovider/)(const System::SharedPtr\<Cff::Internals::CffCidChildFont\>\&) |  |
+## 另请参阅
 
 * Class [TopDictDataProvider](../topdictdataprovider/)
 * Namespace [Aspose::Font::CffDataProviders](../)

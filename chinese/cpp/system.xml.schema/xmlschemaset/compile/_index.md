@@ -17,7 +17,7 @@ void System::Xml::Schema::XmlSchemaSet::Compile()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)

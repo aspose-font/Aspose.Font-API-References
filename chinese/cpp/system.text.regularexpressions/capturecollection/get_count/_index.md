@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::CaptureCollection::get_Count 方法。获取 C++ 中的捕获数量。"
+description: "System::Text::RegularExpressions::CaptureCollection::get_Count 方法。获取 C++ 中捕获的数量。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text.regularexpressions/capturecollection/get_count/
@@ -21,7 +21,7 @@ int System::Text::RegularExpressions::CaptureCollection::get_Count() const overr
 
 包含的捕获数量。
 
-## 另见
+## 另请参阅
 
 * Class [CaptureCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

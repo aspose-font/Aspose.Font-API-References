@@ -2,15 +2,15 @@
 title: "System::Net::DnsEndPoint 类"
 linktitle: "DnsEndPoint"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::DnsEndPoint 类。包含应用程序用于连接服务的信息。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Net::DnsEndPoint 类。包含应用程序用于连接服务的信息。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 800
+weight: 900
 url: /zh/cpp/system.net/dnsendpoint/
 ---
 ## DnsEndPoint class
 
 
-包含应用程序用于连接服务的信息。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+包含应用程序用于连接服务的信息。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class DnsEndPoint : public System::Net::EndPoint
@@ -26,9 +26,9 @@ class DnsEndPoint : public System::Net::EndPoint
 | [get_AddressFamily](./get_addressfamily/)() override | RTTI 信息。 |
 | [get_Host](./get_host/)() | RTTI 信息。 |
 | [get_Port](./get_port/)() | 返回端口号。 |
-| [GetHashCode](./gethashcode/)() const override | 相当于 C# [Object.GetHashCode()](../../system/object/gethashcode/) 方法。启用自定义对象的哈希计算。 |
+| [GetHashCode](./gethashcode/)() const override | C# [Object.GetHashCode()](../../system/object/gethashcode/) 方法的类似实现。启用自定义对象的哈希。 |
 | [ToString](./tostring/)() const override | 相当于 C# 的 [Object.ToString()](../../system/object/tostring/) 方法。用于将自定义对象转换为字符串。 |
-## 另见
+## 另请参阅
 
 * Class [EndPoint](../endpoint/)
 * Namespace [System::Net](../)

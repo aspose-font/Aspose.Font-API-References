@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::Read 方法"
-linktitle: "Read"
+title: "System::Xml::Schema::XmlSchema::Read method"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::Read 方法。读取来自提供的流的 XML 模式（Schema），在 C++ 中实现。"
+description: "System::Xml::Schema::XmlSchema::Read method. 从提供的流中读取 XML 模式（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.xml.schema/xmlschema/read/
@@ -26,10 +26,9 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 表示 XML [Schema](../../) 的 [XmlSchema](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [Stream](../../../system.io/stream/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -54,10 +53,9 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 表示 XML [Schema](../../) 的 [XmlSchema](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [TextReader](../../../system.io/textreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -82,10 +80,9 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 表示 XML [Schema](../../) 的 [XmlSchema](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)

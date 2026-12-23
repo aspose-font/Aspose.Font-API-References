@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_set 方法"
+title: "System::Net::WebHeaderCollection::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebHeaderCollection::idx_set 方法。 在 C++ 中设置指定标头的标头值。"
+description: "System::Net::WebHeaderCollection::idx_set method. 在 C++ 中设置指定标头的标头值。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net/webheadercollection/idx_set/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/webheadercollection/idx_set/
 ## WebHeaderCollection::idx_set(HttpRequestHeader, String) method
 
 
-设置指定标题的标题值。
+设置指定标头的标头值。
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String value)
@@ -19,10 +19,10 @@ void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpRequestHeader | 标头。 |
-| 值 | String | 要设置的标头值。 |
+| header | HttpRequestHeader | 头部。 |
+| value | 字符串 | 要设置的标头值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpRequestHeader](../../httprequestheader/)
 * Class [String](../../../system/string/)
@@ -41,10 +41,10 @@ void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpResponseHeader | 标头。 |
-| 值 | String | 要设置的标头值。 |
+| header | HttpResponseHeader | 头部。 |
+| value | 字符串 | 要设置的标头值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpResponseHeader](../../httpresponseheader/)
 * Class [String](../../../system/string/)
@@ -63,10 +63,10 @@ void System::Net::WebHeaderCollection::idx_set(String name, String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
-| 值 | String | 要设置的标头值。 |
+| name | 字符串 | 头部名称。 |
+| value | 字符串 | 要设置的标头值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebHeaderCollection](../)

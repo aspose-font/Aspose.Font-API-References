@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaset/get_nametable/
 ## XmlSchemaSet::get_NameTable method
 
 
-返回在加载新的 XML [Schema](../../) 定义语言 (XSD) 架构时，[XmlSchemaSet](../) 使用的默认 [XmlNameTable](../../../system.xml/xmlnametable/)。
+返回 [XmlSchemaSet](../) 在加载新的 XML [Schema](../../) 定义语言 (XSD) 架构时使用的默认 [XmlNameTable](../../../system.xml/xmlnametable/)。
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
@@ -21,7 +21,7 @@ SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
 
 一个原子化字符串对象的表。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../../system.xml/xmlnametable/)

@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationToken::get_None 方法"
 linktitle: "get_None"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::CancellationToken::get_None 方法。返回 C++ 中一个空的 System::Threading::CancellationToken 值。"
+description: "System::Threading::CancellationToken::get_None 方法。在 C++ 中返回一个空的 System::Threading::CancellationToken 值。"
 type: docs
 weight: 600
 url: /zh/cpp/system.threading/cancellationtoken/get_none/
@@ -26,9 +26,8 @@ static CancellationToken System::Threading::CancellationToken::get_None()
 
 返回的令牌永远不会转变为已取消状态。
 
-## 另见
+## 另请参阅
 
-* Class [CancellationToken](../)
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

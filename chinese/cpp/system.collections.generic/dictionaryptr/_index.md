@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::DictionaryPtr 类"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DictionaryPtr 类。带有运算符重载的字典指针类。此类型是用于管理其他对象删除的指针。它应在栈上分配，并在 C++ 中以值传递或 const 引用方式传递给函数。"
+description: "System::Collections::Generic::DictionaryPtr 类。带有运算符重载的字典指针类。此类型是用于管理其他对象删除的指针。它应在栈上分配，并在 C++ 中以值或 const 引用方式传递给函数。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/dictionaryptr/
@@ -30,7 +30,7 @@ template<typename T,typename V>class DictionaryPtr : public System::SmartPtr<T0>
 | [operator[]](./operator[]/)(const X\&) const | 访问运算符，用于键类型转换。 |
 | [operator[]](./operator[]/)(const T\&) const | 访问运算符。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../system/smartptr/)
 * Namespace [System::Collections::Generic](../)

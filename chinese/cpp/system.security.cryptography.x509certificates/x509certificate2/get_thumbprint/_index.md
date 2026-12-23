@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint 方法"
 linktitle: "get_Thumbprint"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint 方法. 在 C++ 中获取证书指纹。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint 方法。C++ 中获取证书指纹。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_thumbprint/
@@ -21,7 +21,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::get_T
 
 证书指纹。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate2](../)

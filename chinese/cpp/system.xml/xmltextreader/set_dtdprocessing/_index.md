@@ -19,9 +19,9 @@ void System::Xml::XmlTextReader::set_DtdProcessing(System::Xml::DtdProcessing va
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Xml::DtdProcessing | 要设置的值。 |
+| value | System::Xml::DtdProcessing | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [DtdProcessing](../../dtdprocessing/)
 * Class [XmlTextReader](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_XmlLang 方法"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::get_XmlLang 方法。当在派生类中重写时，获取当前的 xml:lang 范围（C++）。"
+description: "System::Xml::XmlReader::get_XmlLang 方法。当在派生类中重写时，获取 C++ 中当前的 xml:lang 范围。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.xml/xmlreader/get_xmllang/
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlReader::get_XmlLang()
 
 当前 **xml:lang** 范围。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

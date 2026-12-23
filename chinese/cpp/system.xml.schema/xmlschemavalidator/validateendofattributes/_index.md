@@ -21,7 +21,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateEndOfAttributes(const Shar
 | --- | --- | --- |
 | schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | 一个 [XmlSchemaInfo](../../xmlschemainfo/) 对象，其属性在成功验证元素上下文中所有必需属性均存在后被设置。此参数可以为 **nullptr**。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)

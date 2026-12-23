@@ -4,7 +4,7 @@ linktitle: "ExternalException"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Runtime::InteropServices::ExternalException typedef。"
 type: docs
-weight: 400
+weight: 700
 url: /zh/cpp/system.runtime.interopservices/externalexception/
 ---
 ## ExternalException typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.runtime.interopservices/externalexception/
 
 
 ```cpp
-using System::Runtime::InteropServices::ExternalException =  System::ExceptionWrapper<Details_ExternalException>
+using System::Runtime::InteropServices::ExternalException = System::ExceptionWrapper<Details_ExternalException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Runtime::InteropServices](../)
 * Library [Aspose.Font for C++](../../)

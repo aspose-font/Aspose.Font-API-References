@@ -21,7 +21,7 @@ virtual String System::Xml::XmlReader::ReadElementContentAsString()
 
 元素内容作为 [String](../../../system/string/) 对象。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
@@ -39,14 +39,14 @@ virtual String System::Xml::XmlReader::ReadElementContentAsString(String localNa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 元素的本地名称。 |
-| namespaceURI | String | 元素的命名空间 URI。 |
+| localName | 字符串 | 元素的本地名称。 |
+| namespaceURI | 字符串 | 元素的命名空间 URI。 |
 
 ### ReturnValue
 
 元素内容作为 [String](../../../system/string/) 对象。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType 方法"
 linktitle: "set_CidFontType"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType 方法。获取/设置 CIDFontType（C++）。"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType 方法。获取/设置 C++ 中的 CIDFontType。"
 type: docs
 weight: 3100
 url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidfonttype/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidfonttype/
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidText 方法"
 linktitle: "IsValidText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::IsValidText 方法。检查文本在 C++ 中是否有效。"
+description: "System::Security::SecurityElement::IsValidText 方法。检查 C++ 中的文本是否有效。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.security/securityelement/isvalidtext/
@@ -23,9 +23,9 @@ static bool System::Security::SecurityElement::IsValidText(const String &text)
 
 ### ReturnValue
 
-如果文本有效则为 True，否則为 false。
+如果文本有效则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

@@ -19,9 +19,9 @@ String System::Xml::XmlEntity::get_NotationName()
 
 ### ReturnValue
 
-NDATA 属性的名称。如果没有 NDATA，返回 **nullptr**。
+NDATA 属性的名称。如果没有 NDATA，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

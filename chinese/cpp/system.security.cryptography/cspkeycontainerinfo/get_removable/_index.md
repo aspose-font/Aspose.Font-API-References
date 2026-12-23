@@ -10,13 +10,13 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_removable/
 ## CspKeyContainerInfo::get_Removable method
 
 
-获取指示密钥是否可以从容器中移除的标志。
+获取一个标志，指示密钥是否可以从容器中移除。
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Removable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspKeyContainerInfo](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookie/get_plain/
 ## Cookie::get_Plain method
 
 
-返回一个值，指示 cookie 规范是否为 'Plain'。
+返回指示 Cookie 规范是否为 'Plain' 的值。
 
 ```cpp
 bool System::Net::Cookie::get_Plain() const
@@ -21,7 +21,7 @@ bool System::Net::Cookie::get_Plain() const
 
 一个指示 cookie 规范是否为 'Plain' 的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues 方法"
 linktitle: "get_ControlValues"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues 方法。获取可通过指令在 C++ 中引用的值列表。"
+description: "Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues 方法。获取 C++ 中指令可引用的值列表。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfcvttable/get_controlvalues/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfcvttable/get_controlvalues/
 System::ArrayPtr<int16_t> Aspose::Font::TtfTables::TtfCvtTable::get_ControlValues()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfCvtTable](../)

@@ -21,7 +21,7 @@ template<typename TKey,typename TItem>class IGrouping : public virtual System::C
 | 方法 | 描述 |
 | --- | --- |
 | virtual [get_Key](./get_key/)() |  |
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../../system.collections.generic/ienumerable/)
 * Namespace [System::Linq](../)

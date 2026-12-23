@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dsakeyvalue/set_key/
 void System::Security::Cryptography::Xml::DSAKeyValue::set_Key(SharedPtr<DSA> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../../../system.security.cryptography/dsa/)

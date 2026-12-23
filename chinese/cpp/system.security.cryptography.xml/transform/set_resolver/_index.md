@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/set_resolver/
 void System::Security::Cryptography::Xml::Transform::set_Resolver(SharedPtr<System::Xml::XmlResolver> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../../system.xml/xmlresolver/)

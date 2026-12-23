@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/get_signedinfo/
 SharedPtr<SignedInfo> System::Security::Cryptography::Xml::SignedXml::get_SignedInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SignedInfo](../../signedinfo/)

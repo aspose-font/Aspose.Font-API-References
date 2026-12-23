@@ -25,7 +25,7 @@ int32_t System::Net::Http::Headers::HttpHeaderValueCollection<T>::get_Count() co
 
 获取集合中的元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)

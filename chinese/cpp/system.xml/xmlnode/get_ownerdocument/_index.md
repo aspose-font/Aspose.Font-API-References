@@ -21,7 +21,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlNode::get_OwnerDocument()
 
 此节点所属的 [XmlDocument](../../xmldocument/)。如果该节点是一个 [XmlDocument](../../xmldocument/)（NodeType 等于 [XmlNodeType::Document](../../xmlnodetype/)），此方法返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocument](../../xmldocument/)

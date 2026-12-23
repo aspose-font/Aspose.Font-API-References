@@ -4,7 +4,7 @@ linktitle: "UnboxToNullable"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ObjectExt::UnboxToNullable 方法。将对象解箱为 C++ 中的可空类型。"
 type: docs
-weight: 1700
+weight: 1800
 url: /zh/cpp/system/objectext/unboxtonullable/
 ---
 ## ObjectExt::UnboxToNullable method
@@ -30,7 +30,7 @@ template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const Sm
 
 已解箱的可空值（可能为 null）。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../nullable/)
 * Class [SmartPtr](../../smartptr/)

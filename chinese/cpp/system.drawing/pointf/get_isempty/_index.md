@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::get_IsEmpty 方法"
+title: "System::Drawing::PointF::get_IsEmpty method"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::PointF::get_IsEmpty 方法。确定在 C++ 中 X 和 Y 坐标值是否均等于 0。"
+description: "System::Drawing::PointF::get_IsEmpty 方法。确定 X 和 Y 坐标值是否均等于 0（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing/pointf/get_isempty/
@@ -21,7 +21,7 @@ bool System::Drawing::PointF::get_IsEmpty() const
 
 如果当前对象表示的 X 和 Y 坐标均为 0，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

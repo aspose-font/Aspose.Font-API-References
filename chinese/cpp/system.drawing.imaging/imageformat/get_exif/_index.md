@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/imageformat/get_exif/
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Exif()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ImageFormatPtr](../../imageformatptr/)
 * Class [ImageFormat](../)

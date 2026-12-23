@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_SourceResolution 方法"
 linktitle: "get_SourceResolution"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::Glyph::get_SourceResolution 方法。获取源命令集的分辨率（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::Glyph::get_SourceResolution 方法。获取源命令集的分辨率，在 C++ 中。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font.glyphs/glyph/get_sourceresolution/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.glyphs/glyph/get_sourceresolution/
 int32_t Aspose::Font::Glyphs::Glyph::get_SourceResolution() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Glyph](../)
 * Namespace [Aspose::Font::Glyphs](../../)

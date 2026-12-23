@@ -21,7 +21,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaAnnotation::get_
 
 一个数组，包含不属于模式目标命名空间的 [XmlAttribute](../../../system.xml/xmlattribute/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

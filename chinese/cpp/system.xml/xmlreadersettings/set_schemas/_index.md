@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_Schemas 方法"
 linktitle: "set_Schemas"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReaderSettings::set_Schemas 方法。设置在执行模式验证时使用的 XmlSchemaSet（C++）。"
+description: "System::Xml::XmlReaderSettings::set_Schemas 方法。设置在执行模式验证时使用的 XmlSchemaSet，适用于 C++。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.xml/xmlreadersettings/set_schemas/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/set_schemas/
 ## XmlReaderSettings::set_Schemas method
 
 
-设置执行模式验证时使用的 XmlSchemaSet。
+设置在执行模式验证时使用的 XmlSchemaSet。
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_Schemas(const SharedPtr<Schema::XmlSchemaSet> &value)
@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_Schemas(const SharedPtr<Schema::XmlSche
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Schema::XmlSchemaSet\>\& | 要设置的值。 |
+| value | const SharedPtr\<Schema::XmlSchemaSet\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../../../system.xml.schema/xmlschemaset/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::ColorTranslator::FromHtml 方法"
 linktitle: "FromHtml"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::ColorTranslator::FromHtml method. 将指定的 HTML 颜色表示转换为 C++ 中等效的 Color 对象。"
+description: "System::Drawing::ColorTranslator::FromHtml 方法。将指定的 HTML 颜色表示转换为 C++ 中等价的 Color 对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/colortranslator/fromhtml/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/colortranslator/fromhtml/
 ## ColorTranslator::FromHtml method
 
 
-将指定的 HTML 颜色表示转换为等效的 [Color](../../color/) 对象。
+将指定的 HTML 颜色表示转换为等价的 [Color](../../color/) 对象。
 
 ```cpp
 static Color System::Drawing::ColorTranslator::FromHtml(const System::String &name)
@@ -19,13 +19,13 @@ static Color System::Drawing::ColorTranslator::FromHtml(const System::String &na
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 要翻译的 HTML 颜色名称 |
+| name | const System::String\& | 要翻译的 HTML 颜色名称 |
 
 ### ReturnValue
 
 表示指定 HTML 颜色的 [Color](../../color/) 对象
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [String](../../../system/string/)

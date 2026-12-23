@@ -21,7 +21,7 @@ String System::Xml::XmlDeclaration::get_Name() override
 
 对于 [XmlDeclaration](../) 节点，名称为 **xml**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

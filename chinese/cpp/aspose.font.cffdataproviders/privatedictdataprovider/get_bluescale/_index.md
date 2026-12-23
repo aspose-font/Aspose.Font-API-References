@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_bluescale/
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueScale()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::MaxValue 字段"
-linktitle: "MaxValue"
+linktitle: "最大值"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::DateTimeOffset::MaxValue 字段。获取 C++ 中最大的 DateTimeOffset 值。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/maxvalue/
 static const DateTimeOffset System::DateTimeOffset::MaxValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

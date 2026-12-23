@@ -4,7 +4,7 @@ linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::virtualizeBeginConstIterator 方法。获取当前容器在 C++ 中的 begin const 迭代器的实现。"
 type: docs
-weight: 4200
+weight: 4300
 url: /zh/cpp/system/array/virtualizebeginconstiterator/
 ---
 ## Array::virtualizeBeginConstIterator method
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeBeginC
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

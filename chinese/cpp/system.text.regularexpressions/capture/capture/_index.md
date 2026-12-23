@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::Capture::Capture 构造函数"
-linktitle: "Capture"
+linktitle: "捕获"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::RegularExpressions::Capture::Capture 构造函数。C++ 中的构造函数。"
 type: docs
@@ -19,11 +19,11 @@ System::Text::RegularExpressions::Capture::Capture(const UStringPtr &source, int
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const UStringPtr\& | 源字符串。 |
+| source | const UStringPtr\& | 源字符串。 |
 | 索引 | int | 捕获的子字符串起始位置。 |
 | 长度 | int | 捕获的子字符串长度。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [UStringPtr](../../ustringptr/)
 * Class [Capture](../)

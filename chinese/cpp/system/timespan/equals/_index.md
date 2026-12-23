@@ -2,7 +2,7 @@
 title: "System::TimeSpan::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::Equals 方法。确定当前对象表示的时间间隔是否等于指定对象在 C++ 中表示的时间间隔。"
+description: "System::TimeSpan::Equals 方法。确定当前对象表示的时间间隔是否等于指定对象表示的时间间隔（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system/timespan/equals/
@@ -23,9 +23,9 @@ bool System::TimeSpan::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-如果当前对象和指定对象表示相同的时间间隔，则为 true；否则为 false。
+如果当前对象和指定对象表示相同的时间间隔则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -48,26 +48,24 @@ bool System::TimeSpan::Equals(TimeSpan value) const
 
 ### ReturnValue
 
-如果当前对象和指定对象表示相同的时间间隔，则为 true；否则为 false。
+如果当前对象和指定对象表示相同的时间间隔则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::Equals(TimeSpan, TimeSpan) method
 
 
-如果指定对象表示相同的时间间隔，则返回 true；否则返回 false。
+如果指定对象表示相同的时间间隔则返回 true，否则返回 false。
 
 ```cpp
 static constexpr bool System::TimeSpan::Equals(TimeSpan a, TimeSpan b)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

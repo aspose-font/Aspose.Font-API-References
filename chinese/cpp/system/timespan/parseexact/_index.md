@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::ParseExact 方法"
+title: "System::TimeSpan::ParseExact method"
 linktitle: "ParseExact"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::TimeSpan 类的 ParseExact 方法。"
@@ -16,9 +16,8 @@ url: /zh/cpp/system/timespan/parseexact/
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -36,9 +35,8 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 ## TimeSpan::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) method
 
 
-使用指定的格式、格式提供程序和样式将字符串转换为等效的 [TimeSpan](../) 对象。
+使用指定的格式、格式提供程序和样式，将字符串转换为等效的 [TimeSpan](../) 对象。
 
 ```cpp
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
@@ -62,15 +60,14 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 | 输入 | const String\& | 输入字符串。 |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) 格式字符串数组。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的格式提供程序。 |
-| styles | Globalization::TimeSpanStyles | 定义输入字符串中可能出现的元素。 |
+| 样式 | Globalization::TimeSpanStyles | 定义可能出现在输入字符串中的元素。 |
 
 ### ReturnValue
 
 与字符串对应的时间间隔。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -88,9 +85,8 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, std::nullptr_t, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -106,9 +102,8 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &format, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -125,9 +120,8 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -150,15 +144,14 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 | 输入 | const String\& | 输入字符串。 |
 | 格式 | const String\& | 标准或自定义格式字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的格式提供程序。 |
-| styles | Globalization::TimeSpanStyles | 定义输入字符串中可能出现的元素。 |
+| 样式 | Globalization::TimeSpanStyles | 定义可能出现在输入字符串中的元素。 |
 
 ### ReturnValue
 
 与字符串对应的时间间隔。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -175,9 +168,8 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &format, std::nullptr_t, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

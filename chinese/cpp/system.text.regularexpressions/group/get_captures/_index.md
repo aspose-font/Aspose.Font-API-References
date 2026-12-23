@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Group::get_Captures 方法"
 linktitle: "get_Captures"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Group::get_Captures 方法。获取 C++ 中可用的捕获。"
+description: "System::Text::RegularExpressions::Group::get_Captures 方法。在 C++ 中获取可用的捕获。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text.regularexpressions/group/get_captures/
@@ -21,7 +21,7 @@ CaptureCollectionPtr System::Text::RegularExpressions::Group::get_Captures()
 
 [Capture](../../capture/) collection held.
 
-## 另见
+## 另请参阅
 
 * Typedef [CaptureCollectionPtr](../../capturecollectionptr/)
 * Class [Group](../)

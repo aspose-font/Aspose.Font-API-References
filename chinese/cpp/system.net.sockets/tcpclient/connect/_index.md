@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::Connect method"
+title: "System::Net::Sockets::TcpClient::Connect 方法"
 linktitle: "Connect"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpClient::Connect 方法。 在 C++ 中建立到指定远程主机的连接。"
+description: "System::Net::Sockets::TcpClient::Connect 方法。建立到指定远程主机的连接（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.sockets/tcpclient/connect/
@@ -19,10 +19,10 @@ void System::Net::Sockets::TcpClient::Connect(String hostname, int32_t port)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| hostname | String | 要连接的远程主机名。 |
-| port | int32_t | 要连接的远程主机端口。 |
+| 主机名 | 字符串 | 要连接的远程主机名。 |
+| 端口 | int32_t | 要连接的远程主机端口。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TcpClient](../)
@@ -41,9 +41,9 @@ void System::Net::Sockets::TcpClient::Connect(System::ArrayPtr<System::SharedPtr
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | ipAddresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | 远程主机的 IP 地址。 |
-| port | int32_t | 要连接的远程主机端口。 |
+| 端口 | int32_t | 要连接的远程主机端口。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -63,10 +63,10 @@ void System::Net::Sockets::TcpClient::Connect(System::SharedPtr<IPAddress> addre
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | System::SharedPtr\<IPAddress\> | 远程主机的 IP 地址。 |
-| port | int32_t | 要连接的远程主机端口。 |
+| address | System::SharedPtr\<IPAddress\> | 远程主机的 IP 地址。 |
+| 端口 | int32_t | 要连接的远程主机端口。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
@@ -87,7 +87,7 @@ void System::Net::Sockets::TcpClient::Connect(System::SharedPtr<IPEndPoint> remo
 | --- | --- | --- |
 | remoteEP | System::SharedPtr\<IPEndPoint\> | 要连接的远程主机。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPEndPoint](../../../system.net/ipendpoint/)

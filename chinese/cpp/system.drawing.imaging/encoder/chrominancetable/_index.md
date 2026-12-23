@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/encoder/chrominancetable/
 ## ChrominanceTable field
 
 
-一个表示色度表参数类别的 [Encoder](../) 类的实例。
+一个 [Encoder](../) 类的实例，表示色度表参数类别。
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::ChrominanceTable
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Drawing::Imaging](../../)

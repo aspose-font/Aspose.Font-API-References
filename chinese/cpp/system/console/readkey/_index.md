@@ -1,5 +1,5 @@
 ---
-title: "System::Console::ReadKey 方法"
+title: "System::Console::ReadKey method"
 linktitle: "ReadKey"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Console::ReadKey 方法。未在 C++ 中实现。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/console/readkey/
 static void System::Console::ReadKey()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)

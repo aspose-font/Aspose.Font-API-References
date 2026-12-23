@@ -2,7 +2,7 @@
 title: "System::WeakReference< T >::SetTarget 方法"
 linktitle: "SetTarget"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::WeakReference< T >::SetTarget 方法。设置当前 WeakReference 对象所引用的对象（目标）在 C++ 中。"
+description: "System::WeakReference< T >::SetTarget 方法。设置当前 WeakReference 对象在 C++ 中引用的对象（目标）。"
 type: docs
 weight: 500
 url: /zh/cpp/system/weakreference_t_/settarget/
@@ -19,9 +19,9 @@ void System::WeakReference<T>::SetTarget(const SmartPtr<T> &data)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| data | const SmartPtr\<T\>\& | [Object](../../object/) 要设置的对象。 |
+| data | const SmartPtr\<T\>\& | 用于设置的 [Object](../../object/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [WeakReference< T >](../)

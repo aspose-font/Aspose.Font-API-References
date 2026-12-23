@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::get_IsEmpty 方法"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SizeF::get_IsEmpty 方法。确定在 C++ 中宽度和高度值是否都等于 0。"
+description: "System::Drawing::SizeF::get_IsEmpty 方法。确定宽度和高度值是否均等于 0，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing/sizef/get_isempty/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/sizef/get_isempty/
 ## SizeF::get_IsEmpty method
 
 
-确定宽度和 hegiht 值是否都等于 0。
+确定宽度和高度值是否均为 0。
 
 ```cpp
 bool System::Drawing::SizeF::get_IsEmpty() const
@@ -21,7 +21,7 @@ bool System::Drawing::SizeF::get_IsEmpty() const
 
 如果当前对象表示的宽度和高度均为 0，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_AlgorithmType 方法"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::get_AlgorithmType 方法。获取算法类型（C++）。"
+description: "System::Globalization::Calendar::get_AlgorithmType 方法。获取 C++ 中的算法类型。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/calendar/get_algorithmtype/
@@ -19,9 +19,9 @@ virtual CalendarAlgorithmType System::Globalization::Calendar::get_AlgorithmType
 
 ### ReturnValue
 
-指示日历构建方式的值。
+表示日历构建方式的值。
 
-## 另见
+## 另请参阅
 
 * Enum [CalendarAlgorithmType](../../calendaralgorithmtype/)
 * Class [Calendar](../)

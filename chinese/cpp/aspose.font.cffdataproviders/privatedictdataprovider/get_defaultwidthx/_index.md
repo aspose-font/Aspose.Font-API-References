@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX 方法"
 linktitle: "get_DefaultWidthX"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX 方法。获取/设置 C++ 中的 defaultWidthX。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX 方法。获取/设置 defaultWidthX（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_defaultwidthx/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_defaultwid
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

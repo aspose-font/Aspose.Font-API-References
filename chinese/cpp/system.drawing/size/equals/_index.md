@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/size/equals/
 ## Size::Equals method
 
 
-确定当前对象和指定对象是否相等，即它们是否表示相同的一对宽度和 hegiht 值。
+确定当前对象与指定对象是否相等，即它们是否表示相同的一对宽度和高度值。
 
 ```cpp
 bool System::Drawing::Size::Equals(const Size &size) const
@@ -25,9 +25,8 @@ bool System::Drawing::Size::Equals(const Size &size) const
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -21,7 +21,7 @@ class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
 | 方法 | 描述 |
 | --- | --- |
 | [CompareTo](./compareto/)(System::SharedPtr\<GlyphId\>) override |  |
-| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | 如果 Id 相等则返回 true。 |
+| [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | 如果 Ids 相等，则返回 true。 |
 | static [get_NotDefId](./get_notdefid/)() | 获取非默认值。 |
 | [get_Value](./get_value/)() const | 获取 ID 的整数值。 |
 | [GetHashCode](./gethashcode/)() const override | GetHashCode 实现。 |
@@ -29,7 +29,7 @@ class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
 | [set_Value](./set_value/)(uint32_t) | 设置 ID 的整数值。 |
 | [ToGlyphUInt32Id](./toglyphuint32id/)() override | 将 [GlyphId](../glyphid/) 强制转换为 [GlyphUInt32Id](./)。 |
 | [ToString](./tostring/)() const override | 获取或设置整数值的字符串表示形式。 |
-## 另见
+## 另请参阅
 
 * Class [GlyphId](../glyphid/)
 * Namespace [Aspose::Font::Glyphs](../)

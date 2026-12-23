@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::ReplaceData 方法"
 linktitle: "ReplaceData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlCharacterData::ReplaceData 方法。 在 C++ 中，将从指定偏移量开始的指定数量的字符替换为指定的字符串。"
+description: "System::Xml::XmlCharacterData::ReplaceData 方法。在 C++ 中，将从指定偏移量开始的指定数量的字符替换为指定的字符串。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml/xmlcharacterdata/replacedata/
@@ -21,9 +21,9 @@ virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t 
 | --- | --- | --- |
 | offset | int32_t | 在字符串中开始替换的位置。 |
 | count | int32_t | 要替换的字符数。 |
-| strData | String | 替换旧字符串数据的新数据。 |
+| strData | 字符串 | 用于替换旧字符串数据的新数据。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

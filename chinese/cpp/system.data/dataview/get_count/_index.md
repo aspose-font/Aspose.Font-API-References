@@ -24,7 +24,7 @@ int32_t System::Data::DataView::get_Count()
 
 
 获取视图中行的计数。
-## 另见
+## 另请参阅
 
 * Class [DataView](../)
 * Namespace [System::Data](../../)

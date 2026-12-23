@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlresolver/supportstype/
 ## XmlResolver::SupportsType method
 
 
-使解析器能够返回除 Stream 之外的其他类型。
+使解析器能够返回除 Stream 之外的类型。
 
 ```cpp
 virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, const TypeInfo &type)
@@ -19,14 +19,14 @@ virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | 该 URI。 |
+| absoluteUri | SharedPtr\<Uri\> | URI。 |
 | 类型 | const TypeInfo\& | 要返回的类型。 |
 
 ### ReturnValue
 
 **true** if the **type** is supported; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

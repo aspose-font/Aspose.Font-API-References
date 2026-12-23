@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::operator-= 方法"
+title: "System::TimeSpan::operator-= method"
 linktitle: "operator-="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::operator-= 方法。将当前对象的时间间隔设置为从当前对象的时间间隔中减去指定对象所表示的时间间隔后的结果（C++）。"
+description: "System::TimeSpan::operator-= 方法。将当前对象赋值为从当前对象表示的时间间隔中减去指定对象表示的时间间隔后的结果（C++）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system/timespan/operator-=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timespan/operator-=/
 ## TimeSpan::operator-= method
 
 
-将当前对象的时间间隔赋值为从当前对象表示的时间间隔中减去指定对象表示的时间间隔后的结果。
+将当前对象的时间间隔设置为从当前对象表示的时间间隔中减去指定对象表示的时间间隔后的结果。
 
 ```cpp
 TimeSpan & System::TimeSpan::operator-=(TimeSpan value)
@@ -19,15 +19,14 @@ TimeSpan & System::TimeSpan::operator-=(TimeSpan value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | TimeSpan | 用于表示要减去的时间间隔的 [TimeSpan](../) 对象 |
+| value | TimeSpan | 表示要减去的时间间隔的 [TimeSpan](../) 对象 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

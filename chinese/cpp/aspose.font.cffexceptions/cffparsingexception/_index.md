@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffexceptions/cffparsingexception/
 
 
 ```cpp
-using Aspose::Font::CffExceptions::CffParsingException =  System::ExceptionWrapper<Details_CffParsingException>
+using Aspose::Font::CffExceptions::CffParsingException = System::ExceptionWrapper<Details_CffParsingException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::CffExceptions](../)
 * Library [Aspose.Font for C++](../../)

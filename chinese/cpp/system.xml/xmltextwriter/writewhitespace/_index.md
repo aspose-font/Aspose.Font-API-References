@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteWhitespace 方法"
 linktitle: "WriteWhitespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::WriteWhitespace 方法。将在 C++ 中写出给定的空白字符。"
+description: "System::Xml::XmlTextWriter::WriteWhitespace 方法。 在 C++ 中写出给定的空白字符。"
 type: docs
 weight: 4100
 url: /zh/cpp/system.xml/xmltextwriter/writewhitespace/
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteWhitespace(String ws) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ws | String | 空白字符的字符串。 |
+| ws | 字符串 | 空白字符的字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextWriter](../)

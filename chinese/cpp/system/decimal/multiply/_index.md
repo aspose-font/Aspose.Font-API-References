@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Multiply 方法"
-linktitle: "相乘"
+linktitle: "乘"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Multiply 方法。 在 C++ 中将两个指定的 Decimal 值相乘。"
+description: "System::Decimal::Multiply 方法。将两个指定的 Decimal 值相乘（C++）。"
 type: docs
 weight: 4000
 url: /zh/cpp/system/decimal/multiply/
@@ -26,9 +26,8 @@ static Decimal System::Decimal::Multiply(const Decimal &d1, const Decimal &d2)
 
 将 **d1** 与 **d2** 相乘的结果。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

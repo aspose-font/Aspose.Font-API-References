@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox 方法"
 linktitle: "get_GlyphBBox"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox 方法。获取字形的 BBox（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox 方法。获取字形 BBox，在 C++ 中。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
 ## Glyph::get_GlyphBBox method
 
 
-获取字形的 BBox。
+获取字形的边界框。
 
 ```cpp
 System::SharedPtr<FontBBox> Aspose::Font::Glyphs::Glyph::get_GlyphBBox()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontBBox](../../../aspose.font/fontbbox/)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidcount/
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidCount(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

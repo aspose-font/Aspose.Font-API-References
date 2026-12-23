@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::set_InnerXml 方法"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::set_InnerXml 方法。设置在 C++ 中表示此节点子节点的标记。"
+description: "System::Xml::XmlEntity::set_InnerXml 方法。设置表示此节点子节点的标记，使用 C++。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.xml/xmlentity/set_innerxml/
@@ -19,9 +19,9 @@ void System::Xml::XmlEntity::set_InnerXml(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

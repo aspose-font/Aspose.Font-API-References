@@ -22,7 +22,7 @@ void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) ove
 | gid | uint32_t | 字形 id。 |
 | charCode | uint32_t | 与字形 ID 关联的 CharCode。 |
 
-## 另见
+## 另请参阅
 
 * Class [CffEncoding](../)
 * Namespace [Aspose::Font::Cff](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_Namespaces 方法"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_Namespaces 方法。返回一个值，指示在 C++ 中是否启用命名空间支持。"
+description: "System::Xml::XmlTextReader::get_Namespaces 方法。返回一个值，指示是否在 C++ 中启用命名空间支持。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.xml/xmltextreader/get_namespaces/
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::get_Namespaces()
 
 **true** to do namespace support; otherwise, **false**. The default is **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

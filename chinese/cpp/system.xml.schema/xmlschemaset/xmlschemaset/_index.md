@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor"
 linktitle: "XmlSchemaSet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet 构造函数。初始化 XmlSchemaSet 类在 C++ 中的新实例。"
+description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet 构造函数。初始化 C++ 中 XmlSchemaSet 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaset/xmlschemaset/
 System::Xml::Schema::XmlSchemaSet::XmlSchemaSet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)
@@ -35,7 +35,7 @@ System::Xml::Schema::XmlSchemaSet::XmlSchemaSet(const SharedPtr<XmlNameTable> &n
 | --- | --- | --- |
 | nameTable | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../../system.xml/xmlnametable/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../../system.xml/xmlnametable/)

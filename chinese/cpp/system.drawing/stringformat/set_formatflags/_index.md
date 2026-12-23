@@ -19,9 +19,9 @@ void System::Drawing::StringFormat::set_FormatFlags(StringFormatFlags value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | StringFormatFlags | 要设置的值 |
+| value | StringFormatFlags | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [StringFormatFlags](../../stringformatflags/)
 * Class [StringFormat](../)

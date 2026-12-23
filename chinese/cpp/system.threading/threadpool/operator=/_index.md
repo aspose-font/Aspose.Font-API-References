@@ -10,15 +10,14 @@ url: /zh/cpp/system.threading/threadpool/operator=/
 ## ThreadPool::operator= method
 
 
-不支持复制。
+不允许复制。
 
 ```cpp
 void System::Threading::ThreadPool::operator=(const ThreadPool &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ThreadPool](../)
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

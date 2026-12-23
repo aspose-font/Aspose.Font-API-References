@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray 类"
 linktitle: "BitArray"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray 类。位数组，可通过索引访问。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Collections::BitArray 类。按索引访问的位数组。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections/bitarray/
@@ -25,7 +25,7 @@ class BitArray : public virtual System::Object,
 
 | 方法 | 描述 |
 | --- | --- |
-| [Add](./add/)(const bool\&) override | 在容器末尾添加值。 |
+| [Add](./add/)(const bool\&) override | 将值添加到容器的末尾。 |
 | [And](./and/)(const BitArrayPtr\&) | 计算两个 BitSet 之间的按位 'and'。 |
 | [BitArray](./bitarray/)(const bitset\&) | 拷贝构造函数。 |
 | [BitArray](./bitarray/)(const BitArray\&) | 拷贝构造函数。 |
@@ -35,7 +35,7 @@ class BitArray : public virtual System::Object,
 | [BitArray](./bitarray/)(const System::ArrayPtr\<int\>\&) | 拷贝构造函数。 |
 | [BitArray](./bitarray/)(int, bool) | 填充构造函数。 |
 | [Clear](./clear/)() override | 删除所有元素。 |
-| [Contains](./contains/)(const bool\&) const override | 检查容器中是否存在特定值。未实现。 |
+| [Contains](./contains/)(const bool\&) const override | 检查特定值是否存在于容器中。未实现。 |
 | [CopyTo](./copyto/)(System::ArrayPtr\<bool\>, int) override | 将数据复制到现有数组元素。 |
 | [data](./data/)() | 底层数据结构访问。 |
 | [data](./data/)() const | 底层数据结构访问。 |
@@ -45,11 +45,11 @@ class BitArray : public virtual System::Object,
 | [GetEnumerator](./getenumerator/)() override | 创建枚举器对象。 |
 | [idx_get](./idx_get/)(int) const | 获取函数。 |
 | [idx_set](./idx_set/)(int, bool) | 设置函数。 |
-| [Not](./not/)() | 对 BitSet 取反。 |
-| [operator!=](./operator!=/)(const BitArray\&) const | 按位比较运算符。 |
-| [operator==](./operator==/)(const BitArray\&) const | 按位比较运算符。 |
+| [Not](./not/)() | 取反 BitSet。 |
+| [operator!=](./operator!=/)(const BitArray\&) const | 位比较运算符。 |
+| [operator==](./operator==/)(const BitArray\&) const | 位比较运算符。 |
 | [operator[]](./operator[]/)(int) | 访问器函数。 |
-| [Or](./or/)(const BitArrayPtr\&) | 计算两个 BitSet 之间的按位 'or'。 |
+| [Or](./or/)(const BitArrayPtr\&) | 计算两个 BitSet 之间的位或。 |
 | [Remove](./remove/)(const bool\&) override | 返回指定值的第一次出现。未实现。 |
 | [Set](./set/)(int, bool) | 设置 [BitArray](./) 元素。 |
 | [SetAll](./setall/)(bool) | 将所有元素设置为特定值。 |
@@ -58,7 +58,7 @@ class BitArray : public virtual System::Object,
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | 获取当前容器的 begin 迭代器的实现。 |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | 获取当前容器的 end const 迭代器的实现。 |
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | 获取当前容器的 end 迭代器的实现。 |
-| [Xor](./xor/)(const BitArrayPtr\&) | 计算两个 BitSet 之间的按位 'xor'。 |
+| [Xor](./xor/)(const BitArrayPtr\&) | 计算两个 BitSet 之间的位异或。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
@@ -100,7 +100,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [ICollection](../../system.collections.generic/icollection/)

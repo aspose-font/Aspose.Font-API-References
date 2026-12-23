@@ -22,9 +22,9 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, c
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。 |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
+| 填充 | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -45,13 +45,13 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。 |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
+| 填充 | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -74,9 +74,9 @@ bool System::Security::Cryptography::RSA::VerifyData(const StreamPtr &stream, co
 | 流 | const StreamPtr\& | 已签名的数据。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。 |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
+| 填充 | const SharedPtr\<RSASignaturePadding\>\& | 填充模式。如果签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

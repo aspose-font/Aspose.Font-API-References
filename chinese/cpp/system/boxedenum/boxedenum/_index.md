@@ -10,7 +10,7 @@ url: /zh/cpp/system/boxedenum/boxedenum/
 ## BoxedEnum::BoxedEnum constructor
 
 
-构造一个实例，以表示指定的枚举值。
+构造一个表示指定枚举值的实例。
 
 ```cpp
 System::BoxedEnum<E, UT>::BoxedEnum(E e)
@@ -19,9 +19,9 @@ System::BoxedEnum<E, UT>::BoxedEnum(E e)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| e | E | 要装箱并由构造的实例表示的枚举值。 |
+| e | E | 要装箱并由构造实例表示的枚举值。 |
 
-## 另见
+## 另请参阅
 
 * Class [BoxedEnum](../)
 * Namespace [System](../../)

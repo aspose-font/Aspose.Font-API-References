@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_PreviousSibling 方法"
+title: "System::Xml::XmlNode::get_PreviousSibling 方法。"
 linktitle: "get_PreviousSibling"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::get_PreviousSibling 方法。返回在 C++ 中紧邻此节点之前的节点。"
+description: "System::Xml::XmlNode::get_PreviousSibling 方法。返回紧邻此节点之前的节点（在 C++ 中）。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.xml/xmlnode/get_previoussibling/
@@ -21,7 +21,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousSibling() final
 
 前面的 [XmlNode](../)。如果没有前面的节点，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../)

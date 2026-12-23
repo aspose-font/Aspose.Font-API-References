@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/papersize/papersize/
 System::Drawing::Printing::PaperSize::PaperSize()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PaperSize](../)
 * Namespace [System::Drawing::Printing](../../)
@@ -34,11 +34,11 @@ System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String n
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | kind | PaperKind | 纸张的种类。 |
-| 名称 | System::String | 纸张的名称。 |
-| width | int32_t | 纸张的宽度，单位为英寸的百分之一。 |
-| height | int32_t | 纸张的高度，单位为英寸的百分之一。 |
+| name | System::String | 纸张的名称。 |
+| 宽度 | int32_t | 纸张的宽度，以英寸的百分之一为单位。 |
+| 高度 | int32_t | 纸张的高度，以英寸的百分之一为单位。 |
 
-## 另见
+## 另请参阅
 
 * Enum [PaperKind](../../paperkind/)
 * Class [String](../../../system/string/)
@@ -57,11 +57,11 @@ System::Drawing::Printing::PaperSize::PaperSize(System::String name, int32_t wid
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | System::String | 纸张的名称。 |
-| width | int32_t | 纸张的宽度，单位为英寸的百分之一。 |
-| height | int32_t | 纸张的高度，单位为英寸的百分之一。 |
+| name | System::String | 纸张的名称。 |
+| 宽度 | int32_t | 纸张的宽度，以英寸的百分之一为单位。 |
+| 高度 | int32_t | 纸张的高度，以英寸的百分之一为单位。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PaperSize](../)

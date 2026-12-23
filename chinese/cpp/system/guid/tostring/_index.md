@@ -10,13 +10,13 @@ url: /zh/cpp/system/guid/tostring/
 ## Guid::ToString() const method
 
 
-将当前对象所表示的 GUID 转换为其字符串表示。
+将当前对象表示的 GUID 转换为其字符串表示形式。
 
 ```cpp
 String System::Guid::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Guid](../)
@@ -25,7 +25,7 @@ String System::Guid::ToString() const
 ## Guid::ToString(const String\&) const method
 
 
-使用指定的字符串格式将当前对象所表示的 GUID 转换为其字符串表示。
+使用指定的字符串格式，将当前对象表示的 GUID 转换为其字符串表示形式。
 
 ```cpp
 String System::Guid::ToString(const String &format) const
@@ -40,7 +40,7 @@ String System::Guid::ToString(const String &format) const
 
 当前对象所表示的 GUID 值的字符串表示形式
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Guid](../)
@@ -49,7 +49,7 @@ String System::Guid::ToString(const String &format) const
 ## Guid::ToString(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const method
 
 
-使用指定的字符串格式和区域性将当前对象所表示的 GUID 转换为其字符串表示。
+使用指定的字符串格式和区域性，将当前对象表示的 GUID 转换为其字符串表示形式。
 
 ```cpp
 String System::Guid::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
@@ -65,7 +65,7 @@ String System::Guid::ToString(const String &format, const SharedPtr<Globalizatio
 
 当前对象所表示的 GUID 值的字符串表示形式
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)

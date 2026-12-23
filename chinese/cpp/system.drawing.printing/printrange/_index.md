@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintRange enum"
+title: "System::Drawing::Printing::PrintRange 枚举"
 linktitle: "PrintRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PrintRange 枚举。指定在 C++ 中打印的页面。"
+description: "System::Drawing::Printing::PrintRange 枚举。指定在 C++ 中打印哪些页面。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.drawing.printing/printrange/
@@ -25,7 +25,7 @@ enum class PrintRange
 | SomePages | 2 | 打印指定范围内的页面。 |
 | CurrentPage | 4194304 | 打印当前显示的页面。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Printing](../)
 * Library [Aspose.Font for C++](../../)

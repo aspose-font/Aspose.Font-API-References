@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::ReadByte 方法"
 linktitle: "ReadByte"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::ReadByte 方法。从 C++ 中的内存读取 byte。"
+description: "System::Runtime::InteropServices::Marshal::ReadByte 方法。读取 C++ 中内存的 byte。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system.runtime.interopservices/marshal/readbyte/
 ---
 ## Marshal::ReadByte method
@@ -19,14 +19,14 @@ static uint8_t System::Runtime::InteropServices::Marshal::ReadByte(IntPtr ptr, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | IntPtr | 内存缓冲区。 |
-| offset | int | 内存缓冲区的偏移。 |
+| ptr | IntPtr | [Memory](../../../system/memory/) 缓冲区。 |
+| offset | int | 内存缓冲区的偏移量。 |
 
 ### ReturnValue
 
 读取值。
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID 方法"
 linktitle: "get_FormatID"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID 方法。返回与当前对象所表示的编解码器格式关联的 GUID，在 C++ 中。"
+description: "System::Drawing::Imaging::ImageCodecInfo::get_FormatID 方法。返回与当前对象所表示的编解码器格式关联的 GUID（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/imagecodecinfo/get_formatid/
 Guid System::Drawing::Imaging::ImageCodecInfo::get_FormatID() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [ImageCodecInfo](../)

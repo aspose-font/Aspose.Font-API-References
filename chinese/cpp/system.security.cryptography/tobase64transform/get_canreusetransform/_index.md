@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform 方法"
 linktitle: "get_CanReuseTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform 方法。获取一个值，指示当前转换是否可以在 C++ 中重复使用。"
+description: "System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform 方法. 获取一个值，指示当前转换在 C++ 中是否可以重用。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography/tobase64transform/get_canreusetransform/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/tobase64transform/get_canreusetransfor
 virtual bool System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ToBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

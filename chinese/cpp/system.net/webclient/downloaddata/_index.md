@@ -2,7 +2,7 @@
 title: "System::Net::WebClient::DownloadData 方法"
 linktitle: "DownloadData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebClient::DownloadData 方法。 在 C++ 中将指定资源下载为字节数组。"
+description: "System::Net::WebClient::DownloadData 方法。在 C++ 中将指定资源下载为字节数组。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/webclient/downloaddata/
@@ -19,13 +19,13 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const SharedPtr<Uri> &address)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | const SharedPtr\<Uri\>\& | 资源的 URI。 |
+| address | const SharedPtr\<Uri\>\& | 资源的 URI。 |
 
 ### ReturnValue
 
 包含请求资源的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -45,13 +45,13 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const String &address) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | const String\& | 资源的 URI。 |
+| address | const String\& | 资源的 URI。 |
 
 ### ReturnValue
 
 包含请求资源的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)

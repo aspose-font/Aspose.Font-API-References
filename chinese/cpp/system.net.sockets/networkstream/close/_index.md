@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::Close 方法。 在 C++ 中，在指定时间到期后关闭当前实例。"
+description: "System::Net::Sockets::NetworkStream::Close 方法。在指定时间到期后关闭当前实例（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.sockets/networkstream/close/
@@ -21,7 +21,7 @@ void System::Net::Sockets::NetworkStream::Close(int timeout)
 | --- | --- | --- |
 | 超时 | int | 等待的毫秒数。 |
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

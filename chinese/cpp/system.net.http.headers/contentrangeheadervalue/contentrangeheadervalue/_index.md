@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue 构造函数"
 linktitle: "ContentRangeHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/contentrangeheadervalue/contentrangeheadervalue/
@@ -19,10 +19,10 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| from | int64_t | 数据发送必须开始的位置信息。 |
-| to | int64_t | 数据发送必须 s 的位置 |
+| 来自 | int64_t | 一个必须开始发送数据的位置。 |
+| 至 | int64_t | 一个必须发送数据的位置 s |
 
-## 另见
+## 另请参阅
 
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -39,11 +39,11 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| from | int64_t | 数据发送必须开始的位置信息。 |
-| to | int64_t | 数据发送必须停止的位置。 |
-| 长度 | int64_t | 实体正文的长度。 |
+| 来自 | int64_t | 一个必须开始发送数据的位置。 |
+| 至 | int64_t | 一个必须停止发送数据的位置。 |
+| 长度 | int64_t | 实体主体的长度。 |
 
-## 另见
+## 另请参阅
 
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -60,9 +60,9 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 长度 | int64_t | 实体正文的长度。 |
+| 长度 | int64_t | 实体主体的长度。 |
 
-## 另见
+## 另请参阅
 
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

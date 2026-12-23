@@ -23,7 +23,7 @@ enum class XmlDataType
 | Text | 1 | 值按字母顺序排序。 |
 | 数字 | 2 | 值按数值顺序排序。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::XPath](../)
 * Library [Aspose.Font for C++](../../)

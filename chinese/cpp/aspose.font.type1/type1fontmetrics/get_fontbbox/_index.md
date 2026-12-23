@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1fontmetrics/get_fontbbox/
 ## Type1FontMetrics::get_FontBBox method
 
 
-获取 [FontBBox](../../../aspose.font/fontbbox/) 值。
+获取 [FontBBox](../../../aspose.font/fontbbox/) 的值。
 
 ```cpp
 System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::Type1::Type1FontMetrics::get_FontBBox() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontBBox](../../../aspose.font/fontbbox/)

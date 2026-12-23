@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_PercentDecimalDigits(int value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 百分比值的小数位数。 |
+| value | int | 百分比值的小数位数。 |
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics 方法"
 linktitle: "get_HMetrics"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics 方法。获取 水平度量（C++）。"
+description: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics 方法。获取 C++ 中的水平度量。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttftables/ttfhmtxtable/get_hmetrics/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfhmtxtable/get_hmetrics/
 System::SharedPtr<TtfHmtxTable::MetricList> Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MetricList](../metriclist/)

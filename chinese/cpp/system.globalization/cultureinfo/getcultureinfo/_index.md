@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetCultureInfo 方法"
 linktitle: "GetCultureInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::GetCultureInfo 方法。通过名称获取区域性。相当于 C++ 中的 CreateSpecificCulture。"
+description: "System::Globalization::CultureInfo::GetCultureInfo 方法。通过名称获取区域。与 C++ 中的 CreateSpecificCulture 相同。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.globalization/cultureinfo/getcultureinfo/
@@ -19,13 +19,13 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 预定义的区域性名称或现有区域性对象的名称。 |
+| name | const String\& | 预定义的区域名称或现有区域对象的名称。 |
 
 ### ReturnValue
 
-新创建的区域性对象。
+新创建的区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [String](../../../system/string/)
@@ -44,14 +44,14 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 文化名称。 |
-| text_and_compare_culture_name | const String\& | 用于 [TextInfo](../../textinfo/) 和 [CompareInfo](../../compareinfo/) 对象的区域性名称。 |
+| name | const String\& | 文化名称。 |
+| text_and_compare_culture_name | const String\& | 用于 [TextInfo](../../textinfo/) 和 [CompareInfo](../../compareinfo/) 对象的区域名称。 |
 
 ### ReturnValue
 
 区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [String](../../../system/string/)
@@ -74,9 +74,9 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(int32_t
 
 ### ReturnValue
 
-新创建的区域性对象。
+新创建的区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

@@ -24,7 +24,7 @@ System::SharedPtr<System::Collections::Generic::IEnumerator<System::SharedPtr<Sy
 
 
 获取枚举器以遍历依赖记录。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

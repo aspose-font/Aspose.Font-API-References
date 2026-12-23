@@ -19,13 +19,13 @@ System::Timers::ElapsedEventArgs::ElapsedEventArgs(int32_t low, int32_t high)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 低 | int32_t | 文件时间格式中信号时间的低位部分。 |
-| 高 | int32_t | 文件时间格式中信号时间的高位部分。 |
+| 低 | int32_t | 信号时间的低位部分（文件时间格式）。 |
+| 高 | int32_t | 信号时间的高位部分（文件时间格式）。 |
 ## 备注
 
 
 使用给定参数构造参数对象。
-## 另见
+## 另请参阅
 
 * Class [ElapsedEventArgs](../)
 * Namespace [System::Timers](../../)

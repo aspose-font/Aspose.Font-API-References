@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType 方法"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType 方法。返回属性类型为简单类型（C++）。"
+description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType 方法。返回属性的简单类型（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_schematype/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaAttribute::get_Sche
 
 此模式中定义的简单类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

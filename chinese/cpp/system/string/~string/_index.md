@@ -16,7 +16,7 @@ url: /zh/cpp/system/string/~string/
 System::String::~String()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

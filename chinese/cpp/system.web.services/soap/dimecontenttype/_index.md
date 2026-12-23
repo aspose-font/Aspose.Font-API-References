@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/dimecontenttype/
 ## DimeContentType field
 
 
-'application/dime' MIME 类型的字符串表示。
+‘application/dime’ MIME 类型的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::DimeContentType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

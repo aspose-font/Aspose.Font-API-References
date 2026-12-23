@@ -2,7 +2,7 @@
 title: "System::Array::operator[] 方法"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::operator[] 方法。返回在 C++ 中指定索引处的项。"
+description: "System::Array::operator[] 方法。返回 C++ 中指定索引处的元素。"
 type: docs
 weight: 3500
 url: /zh/cpp/system/array/operator[]/
@@ -19,13 +19,13 @@ UnderlyingType & System::Array<T>::operator[](int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要返回的项的索引 |
+| index | int | [Index](../../index/) 要返回的项目的索引 |
 
 ### ReturnValue
 
-指定位置处项的引用
+对指定位置项目的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)
@@ -43,13 +43,13 @@ UnderlyingType const  & System::Array<T>::operator[](int index) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要返回的项的索引 |
+| index | int | [Index](../../index/) 要返回的项目的索引 |
 
 ### ReturnValue
 
-指定位置处项的 const 引用
+对指定位置项目的 const 引用
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)

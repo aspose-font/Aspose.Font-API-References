@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate 方法"
 linktitle: "get_ReadDate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate method. 获取 C++ 中文件上次读取的日期。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate 方法。获取文件上次读取的日期（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_readdate/
@@ -21,7 +21,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderVal
 
 文件上次读取的日期。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_ClientCertificates 方法"
 linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_ClientCertificates 方法。获取与当前请求关联的证书集合（在 C++ 中）。"
+description: "System::Net::HttpWebRequest::get_ClientCertificates 方法。获取在 C++ 中与当前请求关联的证书集合。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.net/httpwebrequest/get_clientcertificates/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 与当前请求关联的证书集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509CertificateCollection](../../../system.security.cryptography.x509certificates/x509certificatecollection/)

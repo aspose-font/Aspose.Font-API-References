@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemavalidator/getexpectedparticles/
 ## XmlSchemaValidator::GetExpectedParticles method
 
 
-返回当前元素上下文中预期的粒子。
+返回当前元素上下文的预期粒子。
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaParticle>> System::Xml::Schema::XmlSchemaValidator::GetExpectedParticles()
@@ -19,9 +19,9 @@ ArrayPtr<SharedPtr<XmlSchemaParticle>> System::Xml::Schema::XmlSchemaValidator::
 
 ### ReturnValue
 
-一个由 [XmlSchemaParticle](../../xmlschemaparticle/) 对象组成的数组，如果没有预期粒子则返回空数组。
+一个由 [XmlSchemaParticle](../../xmlschemaparticle/) 对象组成的数组；如果没有预期粒子，则返回空数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

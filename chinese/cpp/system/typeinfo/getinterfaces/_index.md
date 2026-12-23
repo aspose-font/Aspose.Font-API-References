@@ -4,7 +4,7 @@ linktitle: "GetInterfaces"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::GetInterfaces 方法。获取当前类型在 C++ 中实现或继承的所有接口。"
 type: docs
-weight: 3700
+weight: 3900
 url: /zh/cpp/system/typeinfo/getinterfaces/
 ---
 ## TypeInfo::GetInterfaces method
@@ -16,10 +16,9 @@ url: /zh/cpp/system/typeinfo/getinterfaces/
 ArrayPtr<TypeInfo> System::TypeInfo::GetInterfaces() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

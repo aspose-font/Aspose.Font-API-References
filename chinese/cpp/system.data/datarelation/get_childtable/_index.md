@@ -21,7 +21,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Child
 
 表对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataTable](../../datatable/)

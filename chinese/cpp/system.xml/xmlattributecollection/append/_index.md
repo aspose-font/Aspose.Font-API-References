@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::Append 方法"
 linktitle: "追加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttributeCollection::Append 方法。在 C++ 中将指定属性插入为集合中的最后一个节点。"
+description: "System::Xml::XmlAttributeCollection::Append 方法。将在 C++ 中将指定属性插入为集合中的最后一个节点。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlattributecollection/append/
@@ -19,13 +19,13 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Append(const Shared
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | const SharedPtr\<XmlAttribute\>\& | 要插入的属性。 |
+| node | const SharedPtr\<XmlAttribute\>\& | 要插入的属性。 |
 
 ### ReturnValue
 
-要追加到集合的[XmlAttribute](../../xmlattribute/)。
+要追加到集合中的 [XmlAttribute](../../xmlattribute/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

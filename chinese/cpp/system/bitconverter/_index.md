@@ -4,13 +4,13 @@ linktitle: "BitConverter"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::BitConverter 类。包含执行字节序列与值类型相互转换的方法。这是一个没有实例服务的静态类型。您绝不应以任何方式在 C++ 中创建其实例。"
 type: docs
-weight: 500
+weight: 700
 url: /zh/cpp/system/bitconverter/
 ---
 ## BitConverter class
 
 
-包含执行字节序列与值类型相互转换的方法。这是一个没有实例服务的静态类型。任何情况下都不应创建其实例。
+包含执行字节序列与值类型相互转换的方法。这是一个没有实例服务的静态类型。绝不应以任何方式创建其实例。
 
 ```cpp
 class BitConverter
@@ -32,7 +32,7 @@ class BitConverter
 | static [GetBytes](./getbytes/)(uint64_t) | 将指定的无符号 64 位整数值转换为字节数组。 |
 | static [GetBytes](./getbytes/)(float) | 将指定的单精度浮点值转换为字节数组。 |
 | static [GetBytes](./getbytes/)(double) | 将指定的双精度浮点值转换为字节数组。 |
-| static [Int64BitsToDouble](./int64bitstodouble/)(int64_t) | 返回一个双精度浮点值，其值等同于 value。 |
+| static [Int64BitsToDouble](./int64bitstodouble/)(int64_t) | 返回一个双精度浮点值，其值等同于给定值。 |
 | static [ToBoolean](./toboolean/)(const System::ArrayPtr\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的一个字节转换为布尔值。 |
 | static [ToBoolean](./toboolean/)(const System::Details::ArrayView\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的一个字节转换为布尔值。 |
 | static [ToChar](./tochar/)(const System::ArrayPtr\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的两个字节转换为 char_t 值。 |
@@ -47,9 +47,9 @@ class BitConverter
 | static [ToInt64](./toint64/)(const System::Details::ArrayView\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的八个字节转换为 64 位整数值。 |
 | static [ToSingle](./tosingle/)(const System::ArrayPtr\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的四个字节转换为单精度浮点值。 |
 | static [ToSingle](./tosingle/)(const System::Details::ArrayView\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的四个字节转换为单精度浮点值。 |
-| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, bool, const String\&) | 将指定字节数组的所有值转换为其十六进制字符串表示形式。十六进制表示中使用的字母大小写以及在相邻字节对之间插入的分隔符通过相应参数指定。 |
-| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int) | 从指定索引开始，将指定字节数组的值转换为其十六进制字符串表示形式。 |
-| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int, int) | 将指定字节数组的一段值转换为其十六进制字符串表示形式。 |
+| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, bool, const String\&) | 将指定字节数组的所有值转换为其十六进制字符串表示。十六进制表示中使用的字母大小写以及在相邻字节对之间插入的分隔符通过相应参数指定。 |
+| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int) | 将指定字节数组的值从指定索引开始转换为其十六进制字符串表示。 |
+| static [ToString](./tostring/)(const ArrayPtr\<uint8_t\>\&, int, int) | 将指定字节数组的一段值转换为其十六进制字符串表示。 |
 | static [ToUInt16](./touint16/)(const System::ArrayPtr\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的两个字节转换为无符号 16 位整数值。 |
 | static [ToUInt16](./touint16/)(const System::Details::ArrayView\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的两个字节转换为无符号 16 位整数值。 |
 | static [ToUInt32](./touint32/)(const System::ArrayPtr\<uint8_t\>\&, int) | 将指定数组中从指定索引开始的四个字节转换为无符号 32 位整数值。 |
@@ -60,7 +60,7 @@ class BitConverter
 
 | 字段 | 描述 |
 | --- | --- |
-| static [IsLittleEndian](./islittleendian/) | 指示当前架构的字节序。如果架构为小端序则为 true，否则为 false。 |
+| static [IsLittleEndian](./islittleendian/) | 指示当前架构的字节序。如果架构为小端则为 true，否则为 false。 |
 ## 备注
 
 
@@ -103,7 +103,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

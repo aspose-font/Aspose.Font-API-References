@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::WriteContentTo 方法"
+title: "将节点的所有子节点保存到指定的 [XmlWriter](../../xmlwriter/)。由于注释节点没有子节点，此方法没有任何效果。"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlComment::WriteContentTo 方法。将节点的所有子节点保存到指定的 XmlWriter。由于注释节点没有子节点，此方法在 C++ 中无效。"
+description: "System::Xml::XmlComment::Ptr typedef"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlcomment/writecontentto/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlcomment/writecontentto/
 ## XmlComment::WriteContentTo method
 
 
-将节点的所有子节点保存到指定的 [XmlWriter](../../xmlwriter/)。由于注释节点没有子节点，此方法无效。
+将节点的所有子节点保存到指定的 [XmlWriter](../../xmlwriter/)。由于注释节点没有子节点，此方法没有效果。
 
 ```cpp
 void System::Xml::XmlComment::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,9 +19,9 @@ void System::Xml::XmlComment::WriteContentTo(const SharedPtr<XmlWriter> &w) over
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | 要保存到的 [XmlWriter](../../xmlwriter/)。 |
+| w | const SharedPtr\<XmlWriter\>\& | 您想要保存到的 [XmlWriter](../../xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../xmlwriter/)

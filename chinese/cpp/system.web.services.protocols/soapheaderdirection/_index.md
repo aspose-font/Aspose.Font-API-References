@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeaderDirection enum"
+title: "System::Web::Services::Protocols::SoapHeaderDirection 枚举"
 linktitle: "SoapHeaderDirection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderDirection enum. 枚举 C++ 中的 SOAP 标头方向。"
+description: "System::Web::Services::Protocols::SoapHeaderDirection 枚举。枚举 C++ 中的 SOAP 标头方向。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.web.services.protocols/soapheaderdirection/
@@ -25,7 +25,7 @@ enum class SoapHeaderDirection
 | Out | 2 | SOAP 标头的接收方是 XML [Web](../../system.web/) 服务客户端。 |
 | Fault | 4 | 当 XML [Web](../../system.web/) 服务方法抛出异常时，SOAP 标头会发送到 XML [Web](../../system.web/) 服务客户端。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services::Protocols](../)
 * Library [Aspose.Font for C++](../../)

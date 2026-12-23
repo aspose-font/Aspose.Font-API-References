@@ -2,7 +2,7 @@
 title: "System::TypeInfo::AddDefaultConstructor 方法"
 linktitle: "AddDefaultConstructor"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::AddDefaultConstructor 方法。为类型 T 在 C++ 中设置默认构造函数。"
+description: "System::TypeInfo::AddDefaultConstructor 方法。为 C++ 中的类型 T 设置默认构造函数。"
 type: docs
 weight: 600
 url: /zh/cpp/system/typeinfo/adddefaultconstructor/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/adddefaultconstructor/
 template<class T> void System::TypeInfo::AddDefaultConstructor()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)
@@ -33,9 +33,9 @@ void System::TypeInfo::AddDefaultConstructor(DefaultConstructor method)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 方法 | DefaultConstructor | 创建类实例的仿函数 |
+| 方法 | DefaultConstructor | 创建类实例的函数对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DefaultConstructor](../defaultconstructor/)
 * Class [TypeInfo](../)

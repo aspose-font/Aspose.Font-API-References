@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/signedxml/
 System::Security::Cryptography::Xml::SignedXml::SignedXml()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ System::Security::Cryptography::Xml::SignedXml::SignedXml()
 System::Security::Cryptography::Xml::SignedXml::SignedXml(SharedPtr<System::Xml::XmlDocument> document)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocument](../../../system.xml/xmldocument/)
@@ -46,7 +46,7 @@ System::Security::Cryptography::Xml::SignedXml::SignedXml(SharedPtr<System::Xml:
 System::Security::Cryptography::Xml::SignedXml::SignedXml(SharedPtr<System::Xml::XmlElement> elem)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

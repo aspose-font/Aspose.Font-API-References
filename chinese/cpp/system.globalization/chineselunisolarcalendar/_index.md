@@ -2,7 +2,7 @@
 title: "System::Globalization::ChineseLunisolarCalendar 类"
 linktitle: "ChineseLunisolarCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ChineseLunisolarCalendar 类。中国阴阳历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Globalization::ChineseLunisolarCalendar 类。中国农历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/chineselunisolarcalendar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/chineselunisolarcalendar/
 ## ChineseLunisolarCalendar class
 
 
-中国阴阳历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+中国农历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class ChineseLunisolarCalendar : public System::Globalization::EastAsianLunisolarCalendar
@@ -43,7 +43,7 @@ class ChineseLunisolarCalendar : public System::Globalization::EastAsianLunisola
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [ChineseEra](./chineseera/) | 当前中国纪元。 |
-## 另见
+## 另请参阅
 
 * Class [EastAsianLunisolarCalendar](../eastasianlunisolarcalendar/)
 * Namespace [System::Globalization](../)

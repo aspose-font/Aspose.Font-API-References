@@ -2,9 +2,9 @@
 title: "System::PlatformID 枚举"
 linktitle: "PlatformID"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::PlatformID 枚举。表示 C++ 中的操作系统平台。"
+description: "System::PlatformID 枚举。 在 C++ 中表示操作系统平台。"
 type: docs
-weight: 8400
+weight: 9400
 url: /zh/cpp/system/platformid/
 ---
 ## PlatformID enum
@@ -28,7 +28,7 @@ enum class PlatformID
 | Xbox | 5 | Xbox。 |
 | MacOSX | 6 | Macintosh。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

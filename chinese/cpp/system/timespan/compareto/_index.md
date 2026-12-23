@@ -2,7 +2,7 @@
 title: "System::TimeSpan::CompareTo 方法"
 linktitle: "CompareTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::CompareTo 方法。比较当前对象和指定对象（C++）。"
+description: "System::TimeSpan::CompareTo 方法。比较当前对象和指定对象（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system/timespan/compareto/
@@ -25,7 +25,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 
 -1 if the current object represents the interval that is shorter than **value**; 0 if the current object represents the interval that is equal to **value**; 1 if the current object represents the interval that is longer than **value**
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -50,9 +50,8 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 -1 if the current object represents the interval that is shorter than **value**; 0 if the current object represents the interval that is equal to **value**; 1 if the current object represents the interval that is longer than **value**
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey 方法"
 linktitle: "GetPublicKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey 方法。获取证书的公钥，以字节数组形式在 C++ 中返回。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey 方法。获取证书中的公钥，以字节数组形式返回，使用 C++。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickey/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getpu
 ## X509Certificate::GetPublicKey method
 
 
-以字节数组形式获取证书的公钥。
+获取证书的公钥，字节数组形式。
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey() const
@@ -21,7 +21,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 [Byte](../../../system/byte/) representation of public key.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)

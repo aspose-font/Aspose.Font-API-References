@@ -2,7 +2,7 @@
 title: "System::BoxedValue::BoxedValue 构造函数"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::BoxedValue::BoxedValue 构造函数。构造一个在 C++ 中表示指定装箱值的对象。"
+description: "System::BoxedValue::BoxedValue 构造函数。构造一个在 C++ 中表示指定值已装箱的对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system/boxedvalue/boxedvalue/
@@ -19,9 +19,9 @@ System::BoxedValue<T>::BoxedValue(const T &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const T\& | 要装箱的值 |
+| value | const T\& | 要装箱的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BoxedValue](../)
 * Namespace [System](../../)

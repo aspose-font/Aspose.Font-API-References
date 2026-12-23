@@ -16,7 +16,7 @@ url: /zh/cpp/system.security/securestringptr/
 typedef SharedPtr<SecureString> System::Security::SecureStringPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security](../)
 * Library [Aspose.Font for C++](../../)

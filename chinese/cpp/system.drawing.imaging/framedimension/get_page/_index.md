@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::FrameDimension::get_Page 方法"
 linktitle: "get_Page"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::FrameDimension::get_Page 方法。返回 C++ 中的页面维度。"
+description: "System::Drawing::Imaging::FrameDimension::get_Page 方法。返回页面维度（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing.imaging/framedimension/get_page/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/framedimension/get_page/
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Page()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [FrameDimensionPtr](../../framedimensionptr/)
 * Class [FrameDimension](../)

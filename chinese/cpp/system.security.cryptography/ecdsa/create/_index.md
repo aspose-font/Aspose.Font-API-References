@@ -21,10 +21,9 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create()
 
 ECDSA 算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,23 +39,22 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECCu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| curve | const ECCurve\& | 用于密钥创建的曲线。 |
+| 曲线 | const ECCurve\& | 用于密钥创建的曲线。 |
 
 ### ReturnValue
 
 ECDSA 算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ECDsa::Create(const ECParameters\&) method
 
 
-使用指定的参数创建默认的 ECDSA 算法实现。
+使用指定参数创建默认的 ECDSA 算法实现。
 
 ```cpp
 static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECParameters &parameters)
@@ -71,10 +69,9 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const ECPa
 
 ECDSA 算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -90,16 +87,15 @@ static SharedPtr<ECDsa> System::Security::Cryptography::ECDsa::Create(const Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| algorithm | const String\& | 算法名称。 |
+| 算法 | const String\& | 算法名称。 |
 
 ### ReturnValue
 
 ECDSA 算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ECDsa](../)
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

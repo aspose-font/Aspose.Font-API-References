@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadString 方法"
 linktitle: "ReadString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::ReadString 方法。 当在派生类中重写时，读取元素或文本节点的内容为字符串。 但是，建议改用 XmlReader::ReadElementContentAsString 方法，因为它在 C++ 中提供了更直接的处理方式。"
+description: "System::Xml::XmlReader::ReadString 方法。当在派生类中被重写时，读取元素或文本节点的内容为字符串。然而，建议使用 XmlReader::ReadElementContentAsString 方法，因为它提供了一种更直接的方式来处理此操作，在 C++ 中。"
 type: docs
 weight: 6900
 url: /zh/cpp/system.xml/xmlreader/readstring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/readstring/
 ## XmlReader::ReadString method
 
 
-当在派生类中重写时，读取元素或文本节点的内容为字符串。 但是，建议改用 [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) 方法，因为它提供了更直接的处理方式。
+当在派生类中被重写时，读取元素或文本节点的内容为字符串。然而，建议改用 [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) 方法，因为它提供了一种更直接的方式来处理此操作。
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadString()
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlReader::ReadString()
 
 元素的内容或空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

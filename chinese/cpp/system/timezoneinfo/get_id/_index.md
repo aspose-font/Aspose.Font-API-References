@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_id/
 String System::TimeZoneInfo::get_Id() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeZoneInfo](../)

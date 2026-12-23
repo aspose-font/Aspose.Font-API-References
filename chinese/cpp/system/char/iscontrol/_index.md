@@ -2,7 +2,7 @@
 title: "System::Char::IsControl 方法"
 linktitle: "IsControl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Char::IsControl 方法。确定指定字符是否被分类为 C++ 中的 Unicode 控制字符"
+description: "System::Char::IsControl 方法。确定指定字符在 C++ 中是否被归类为 Unicode 控制字符。"
 type: docs
 weight: 600
 url: /zh/cpp/system/char/iscontrol/
@@ -23,9 +23,9 @@ static bool System::Char::IsControl(char_t c)
 
 ### ReturnValue
 
-如果指定字符是 Unicode 控制字符，则为 true，否则为 false
+如果指定字符是 Unicode 控制字符，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)
@@ -42,14 +42,14 @@ static bool System::Char::IsControl(const char_t *str, int idx)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | const char_t * | 指向字符缓冲区起始位置的指针 |
-| idx | int | 指定缓冲区中要测试的字符的零基索引 |
+| str | const char_t * | 指向字符缓冲区开头的指针 |
+| idx | int | 在指定缓冲区中要测试字符的零基索引 |
 
 ### ReturnValue
 
-如果指定索引处的字符是 Unicode 控制字符，则为 true，否则为 false
+如果指定索引处的字符是 Unicode 控制字符，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)

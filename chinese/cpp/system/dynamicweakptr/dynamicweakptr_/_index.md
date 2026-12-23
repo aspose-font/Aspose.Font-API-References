@@ -16,7 +16,7 @@ url: /zh/cpp/system/dynamicweakptr/dynamicweakptr_/
 typedef DynamicWeakPtr<T, trunkMode, weakLeafs...> System::DynamicWeakPtr< T, trunkMode, weakLeafs >::DynamicWeakPtr_
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)

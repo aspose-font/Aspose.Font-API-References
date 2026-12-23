@@ -4,7 +4,7 @@ linktitle: "EmptyType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::EmptyType 字段。表示 C++ 中空 TypeInfo 列表的常量。"
 type: docs
-weight: 5400
+weight: 5800
 url: /zh/cpp/system/typeinfo/emptytype/
 ---
 ## EmptyType field
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/emptytype/
 static TypeInfo System::TypeInfo::EmptyType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

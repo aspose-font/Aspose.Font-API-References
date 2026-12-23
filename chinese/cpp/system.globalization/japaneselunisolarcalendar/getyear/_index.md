@@ -25,7 +25,7 @@ int System::Globalization::JapaneseLunisolarCalendar::GetYear(DateTime time) con
 
 传入时间点的年份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [JapaneseLunisolarCalendar](../)

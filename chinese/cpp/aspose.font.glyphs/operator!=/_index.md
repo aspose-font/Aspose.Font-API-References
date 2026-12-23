@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::operator!= method"
+title: "Aspose::Font::Glyphs::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::operator!= method. 如果两个字形 ID 不相等，则返回 true（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::operator!= 方法。返回 true，如果两个字形 ID 不相等，在 C++ 中。"
 type: docs
 weight: 1400
 url: /zh/cpp/aspose.font.glyphs/operator!=/
@@ -26,7 +26,7 @@ bool Aspose::Font::Glyphs::operator!=(const System::SharedPtr<GlyphId> &obj1, co
 
 比较结果。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [GlyphId](../glyphid/)
@@ -52,7 +52,7 @@ bool Aspose::Font::Glyphs::operator!=(const System::SharedPtr<GlyphUInt32Id> &ob
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [GlyphUInt32Id](../glyphuint32id/)

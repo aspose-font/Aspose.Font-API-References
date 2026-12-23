@@ -21,7 +21,7 @@ CultureInfoPtr System::Globalization::CultureInfo::GetConsoleFallbackUICulture()
 
 区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

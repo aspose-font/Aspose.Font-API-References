@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary 方法"
 linktitle: "get_Vary"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary 方法。返回 C++ 中 ''Vary'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary 方法。 在 C++ 中返回 ''Vary'' 头的值。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_vary/
@@ -19,9 +19,9 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ### ReturnValue
 
-'Vary' 标头的值。
+'Vary' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

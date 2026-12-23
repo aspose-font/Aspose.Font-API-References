@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle method"
 linktitle: "get_ContentTypeParticle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle method. 返回在 C++ 中保存 XmlSchemaComplexType::get_ContentType 粒子的后编译值的粒子。"
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentTypeParticle method。返回 C++ 中 XmlSchemaComplexType::get_ContentType 粒子的后编译值所对应的粒子。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_contenttypeparticle/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Cont
 
 ### ReturnValue
 
-内容类型的粒子。 [XmlSchemaComplexType::get_ContentType](../get_contenttype/) 粒子的后编译值。
+内容类型的粒子。该 [XmlSchemaComplexType::get_ContentType](../get_contenttype/) 粒子的后编译值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

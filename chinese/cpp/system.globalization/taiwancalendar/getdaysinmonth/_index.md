@@ -20,13 +20,13 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 年份 | int | 年份。 |
-| 月份 | int | 获取天数的月份。 |
+| 月份 | int | 要获取天数的月份。 |
 
 ### ReturnValue
 
 指定年份中指定月份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -44,14 +44,14 @@ int System::Globalization::TaiwanCalendar::GetDaysInMonth(int year, int month, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 年份 | int | 年份。 |
-| 月份 | int | 获取天数的月份。 |
+| 月份 | int | 要获取天数的月份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的指定月份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)

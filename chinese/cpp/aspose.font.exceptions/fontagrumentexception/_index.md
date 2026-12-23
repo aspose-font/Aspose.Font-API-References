@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.exceptions/fontagrumentexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontAgrumentException =  System::ExceptionWrapper<Details_FontAgrumentException>
+using Aspose::Font::Exceptions::FontAgrumentException = System::ExceptionWrapper<Details_FontAgrumentException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Exceptions](../)
 * Library [Aspose.Font for C++](../../)

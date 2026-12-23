@@ -1,8 +1,8 @@
 ---
-title: "System::Array::begin 方法"
+title: "System::Array::begin method"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::begin 方法。返回一个指向 const 限定容器的第一个元素的迭代器。如果容器为空，返回的迭代器将等于 C++ 中的 end()。"
+description: "System::Array::begin method. 返回指向 const 限定容器的第一个元素的迭代器。如果容器为空，返回的迭代器将等于 C++ 中的 end()。"
 type: docs
 weight: 300
 url: /zh/cpp/system/array/begin/
@@ -21,7 +21,7 @@ const_iterator System::Array<T>::begin() const noexcept
 
 一个迭代器，指向 const 限定容器的第一个元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [Array](../)
@@ -41,7 +41,7 @@ iterator System::Array<T>::begin() noexcept
 
 一个迭代器，指向容器的第一个元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [Array](../)

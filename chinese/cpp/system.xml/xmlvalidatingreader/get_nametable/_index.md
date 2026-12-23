@@ -21,7 +21,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlValidatingReader::get_NameTable() overri
 
 [XmlNameTable](../../xmlnametable/) that enables you to get the atomized version of a string within the node.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

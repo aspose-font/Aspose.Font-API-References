@@ -22,13 +22,13 @@ class YieldAwaiter
 | --- | --- |
 | [get_IsCompleted](./get_iscompleted/)() const | 获取 yield 操作是否已完成。 |
 | [GetResult](./getresult/)() const | 结束 await 操作。 |
-| [OnCompleted](./oncompleted/)(const Action<>\&) | 安排在 yield 操作完成时的 continuation 动作。 |
+| [OnCompleted](./oncompleted/)(const Action<>\&) | 安排在 yield 操作完成时的后续操作。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [continueOnCapturedContext](./continueoncapturedcontext/) | 指定是否在捕获的同步上下文中继续。 |
-## 另见
+## 另请参阅
 
 * Class [YieldAwaitable](../)
 * Namespace [System::Runtime::CompilerServices](../../)

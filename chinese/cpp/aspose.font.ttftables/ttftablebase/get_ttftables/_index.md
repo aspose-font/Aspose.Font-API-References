@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables 方法"
+title: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables method"
 linktitle: "get_TtfTables"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables 方法。C++ 中 TTF 表仓库的引用。"
+description: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables method。C++ 中对 TTF 表仓库的引用。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttftablebase/get_ttftables/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablebase/get_ttftables/
 System::SharedPtr<TtfTableRepository> Aspose::Font::TtfTables::TtfTableBase::get_TtfTables() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfTableRepository](../../ttftablerepository/)

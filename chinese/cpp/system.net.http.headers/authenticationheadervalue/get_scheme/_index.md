@@ -24,7 +24,7 @@ String System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme()
 
 
 获取可用于授权的方案。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AuthenticationHeaderValue](../)

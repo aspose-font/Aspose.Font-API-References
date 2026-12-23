@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/ifmodifiedsince/
 ## IfModifiedSince field
 
 
-该 'If-Modified-Since' 头部名称。
+'If-Modified-Since' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfModifiedSince
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

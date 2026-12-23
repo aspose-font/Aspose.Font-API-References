@@ -20,11 +20,11 @@ enum class SoapProtocolVersion
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 默认 | 0 | 默认值。 |
+| Default | 0 | 默认值。 |
 | Soap11 | 1 | SOAP 版本 1.1。 |
 | Soap12 | 2 | SOAP 版本 1.2。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services::Protocols](../)
 * Library [Aspose.Font for C++](../../)

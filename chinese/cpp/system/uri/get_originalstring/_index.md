@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_originalstring/
 String System::Uri::get_OriginalString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

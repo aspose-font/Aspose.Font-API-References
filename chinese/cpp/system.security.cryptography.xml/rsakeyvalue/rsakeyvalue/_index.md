@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/rsakeyvalue/rsakeyvalue/
 System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RSAKeyValue](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue()
 System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue(SharedPtr<RSA> key)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../../../system.security.cryptography/rsa/)

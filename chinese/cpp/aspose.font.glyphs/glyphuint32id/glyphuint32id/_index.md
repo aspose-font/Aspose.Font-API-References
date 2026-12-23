@@ -21,7 +21,7 @@ Aspose::Font::Glyphs::GlyphUInt32Id::GlyphUInt32Id(uint32_t value)
 | --- | --- | --- |
 | value | uint32_t | [Glyph](../../glyph/) 标识符。 |
 
-## 另见
+## 另请参阅
 
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)

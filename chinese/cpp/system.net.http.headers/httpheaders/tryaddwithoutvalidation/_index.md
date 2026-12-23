@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation 方法"
 linktitle: "TryAddWithoutValidation"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation 方法。尝试在 C++ 中向当前集合添加一个新的名称-值对。"
+description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation 方法。尝试向当前集合添加新的名称-值对（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.net.http.headers/httpheaders/tryaddwithoutvalidation/
@@ -19,10 +19,10 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
-| 值 | String | 标头值。 |
+| name | 字符串 | 头部名称。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
@@ -40,10 +40,10 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 | 值 | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | 标头值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

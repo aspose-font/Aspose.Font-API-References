@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Import 方法"
 linktitle: "Import"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Import 方法。导入指定证书数据中的信息。此功能在 C++ 中未实现。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Import 方法。导入指定证书数据的信息。未在 C++ 中实现。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/import/
@@ -21,7 +21,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 证书文件名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)
@@ -43,7 +43,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | password | const SecureStringPtr\& | 访问证书数据所需的密码。 |
 | key_storage_flags | X509KeyStorageFlags |  |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -67,7 +67,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | password | const String\& | 访问证书数据所需的密码。 |
 | key_storage_flags | X509KeyStorageFlags |  |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)
@@ -89,7 +89,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | --- | --- | --- |
 | filename | const String\& | 证书文件名。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
@@ -111,7 +111,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | password | const SecureStringPtr\& | 访问证书数据所需的密码。 |
 | key_storage_flags | X509KeyStorageFlags |  |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -135,7 +135,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | password | const String\& | 访问证书数据所需的密码。 |
 | key_storage_flags | X509KeyStorageFlags |  |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [X509KeyStorageFlags](../../x509keystorageflags/)

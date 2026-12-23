@@ -21,7 +21,7 @@ virtual double System::Xml::XmlReader::ReadContentAsDouble()
 
 文本内容作为双精度浮点数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

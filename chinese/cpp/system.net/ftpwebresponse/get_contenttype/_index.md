@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ftpwebresponse/get_contenttype/
 System::String System::Net::FtpWebResponse::get_ContentType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FtpWebResponse](../)

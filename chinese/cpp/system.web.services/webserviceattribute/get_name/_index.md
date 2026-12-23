@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceAttribute::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceAttribute::get_Name 方法。获取 XML Web 服务的名称（在 C++ 中）。"
+description: "System::Web::Services::WebServiceAttribute::get_Name 方法。获取 XML Web 服务的名称（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services/webserviceattribute/get_name/
@@ -21,7 +21,7 @@ String System::Web::Services::WebServiceAttribute::get_Name()
 
 XML [Web](../../../system.web/) 服务的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceAttribute](../)

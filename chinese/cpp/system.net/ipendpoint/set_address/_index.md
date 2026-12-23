@@ -19,9 +19,9 @@ void System::Net::IPEndPoint::set_Address(System::SharedPtr<IPAddress> value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<IPAddress\> | 必须设置的端点地址。 |
+| value | System::SharedPtr\<IPAddress\> | 必须设置的端点地址。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../ipaddress/)

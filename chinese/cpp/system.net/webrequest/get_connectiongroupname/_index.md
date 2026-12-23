@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_ConnectionGroupName 方法"
 linktitle: "get_ConnectionGroupName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::get_ConnectionGroupName 方法。获取 C++ 中连接组的名称。"
+description: "System::Net::WebRequest::get_ConnectionGroupName 方法。获取连接组的名称（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net/webrequest/get_connectiongroupname/
@@ -21,7 +21,7 @@ virtual System::String System::Net::WebRequest::get_ConnectionGroupName()
 
 连接组的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)

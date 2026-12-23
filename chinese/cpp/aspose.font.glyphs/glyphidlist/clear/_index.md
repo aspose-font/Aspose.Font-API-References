@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Clear 方法"
+title: "Aspose::Font::Glyphs::GlyphIdList::Clear method"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Clear 方法。清除 C++ 中的列表。"
+description: "Aspose::Font::Glyphs::GlyphIdList::Clear method. 清除 C++ 中的列表。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.glyphs/glyphidlist/clear/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.glyphs/glyphidlist/clear/
 ## GlyphIdList::Clear method
 
 
-清空列表。
+清除列表。
 
 ```cpp
 void Aspose::Font::Glyphs::GlyphIdList::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GlyphIdList](../)
 * Namespace [Aspose::Font::Glyphs](../../)

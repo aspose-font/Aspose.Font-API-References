@@ -16,9 +16,8 @@ RTTI 信息。
 System::Globalization::Calendar::Calendar(const Calendar &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Calendar](../)
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

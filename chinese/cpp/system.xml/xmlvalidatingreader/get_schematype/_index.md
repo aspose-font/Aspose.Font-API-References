@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlvalidatingreader/get_schematype/
 ## XmlValidatingReader::get_SchemaType method
 
 
-返回模式类型对象。
+返回一个模式类型对象。
 
 ```cpp
 SharedPtr<Object> System::Xml::XmlValidatingReader::get_SchemaType()
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Xml::XmlValidatingReader::get_SchemaType()
 
 ### ReturnValue
 
-XmlSchemaDatatype、XmlSchemaSimpleType 或 XmlSchemaComplexType，取决于节点值是内置的 XML [Schema](../../../system.xml.schema/) 定义语言（XSD）类型还是用户定义的 simpleType 或 complexType；如果当前节点没有模式类型，则为 **nullptr**。
+XmlSchemaDatatype、XmlSchemaSimpleType 或 XmlSchemaComplexType，取决于节点值是内置的 XML [Schema](../../../system.xml.schema/) 定义语言 (XSD) 类型还是用户自定义的 simpleType 或 complexType；如果当前节点没有模式类型，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

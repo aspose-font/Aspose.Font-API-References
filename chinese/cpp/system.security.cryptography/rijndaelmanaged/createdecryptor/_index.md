@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICryptoTransform](../../icryptotransform/)
@@ -36,13 +36,13 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | rgbKey | System::ArrayPtr\<uint8_t\> | 以字节数组形式的加密密钥。 |
-| rgbIV | System::ArrayPtr\<uint8_t\> | 以字节数组形式的初始值。 |
+| rgbIV | System::ArrayPtr\<uint8_t\> | 以字节数组形式的初始向量。 |
 
 ### ReturnValue
 
 新创建的解密器对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICryptoTransform](../../icryptotransform/)

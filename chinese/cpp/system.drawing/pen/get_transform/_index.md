@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/pen/get_transform/
 ## Pen::get_Transform method
 
 
-返回一个 Matrix 对象的副本，该对象指定当前对象所代表的笔的几何变换。
+返回一个 Matrix 对象的副本，该对象指定当前对象所表示的笔的几何变换。
 
 ```cpp
 SharedPtr<Drawing2D::Matrix> System::Drawing::Pen::get_Transform()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)

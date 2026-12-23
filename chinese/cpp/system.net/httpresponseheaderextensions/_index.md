@@ -4,7 +4,7 @@ linktitle: "HttpResponseHeaderExtensions"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::HttpResponseHeaderExtensions 类。包含用于在 C++ 中处理 HttpResponseHeader 枚举值的实用方法。"
 type: docs
-weight: 1700
+weight: 1800
 url: /zh/cpp/system.net/httpresponseheaderextensions/
 ---
 ## HttpResponseHeaderExtensions class
@@ -22,7 +22,7 @@ class HttpResponseHeaderExtensions : public System::Object
 | --- | --- |
 | static [GetName](./getname/)(HttpResponseHeader) | RTTI 信息。 |
 | [HttpResponseHeaderExtensions](./httpresponseheaderextensions/)() | 已删除的默认构造函数。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Net](../)

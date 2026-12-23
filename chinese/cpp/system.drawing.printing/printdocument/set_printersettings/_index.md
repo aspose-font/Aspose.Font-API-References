@@ -17,7 +17,7 @@ void System::Drawing::Printing::PrintDocument::set_PrinterSettings(const SharedP
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PrinterSettings](../../printersettings/)

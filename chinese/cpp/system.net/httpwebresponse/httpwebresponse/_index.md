@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::HttpWebResponse 构造函数"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebResponse::HttpWebResponse 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::HttpWebResponse::HttpWebResponse 构造函数。构造一个新的实例于 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/httpwebresponse/httpwebresponse/
@@ -23,7 +23,7 @@ System::Net::HttpWebResponse::HttpWebResponse(System::SharedPtr<Http::HttpRespon
 | requestUri | System::SharedPtr\<Uri\> | 资源的 URI。 |
 | cookieContainer | System::SharedPtr\<CookieContainer\> | Cookie 容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpResponseMessage](../../../system.net.http/httpresponsemessage/)

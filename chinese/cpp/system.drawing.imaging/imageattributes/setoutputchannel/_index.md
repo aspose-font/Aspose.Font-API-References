@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetOutputChannel(ColorChannelFla
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorChannelFlag](../../colorchannelflag/)
 * Enum [ColorAdjustType](../../coloradjusttype/)

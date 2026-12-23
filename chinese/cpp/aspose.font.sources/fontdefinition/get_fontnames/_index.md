@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_FontNames 方法"
+title: "Aspose::Font::Sources::FontDefinition::get_FontNames method"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Sources::FontDefinition::get_FontNames 方法。获取 C++ 中作为 MultiLanguageString 的字体名称。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontdefinition/get_fontnames/
 virtual System::SharedPtr<MultiLanguageString> Aspose::Font::Sources::FontDefinition::get_FontNames()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)

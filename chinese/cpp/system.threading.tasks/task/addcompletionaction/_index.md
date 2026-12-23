@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading.tasks/task/addcompletionaction/
 ## Task::AddCompletionAction method
 
 
-添加一个在完成后执行的后续操作。
+添加一个在完成时执行的后续操作。
 
 ```cpp
 void System::Threading::Tasks::Task::AddCompletionAction(const Action<> &continuation)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../system/action/)
 * Class [Task](../)

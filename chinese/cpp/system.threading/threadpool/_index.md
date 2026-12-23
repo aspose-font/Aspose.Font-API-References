@@ -2,9 +2,9 @@
 title: "System::Threading::ThreadPool 类"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::ThreadPool 类。线程池 API，允许将作业推入队列，由工作线程池读取。这是一个没有实例服务的静态类型。绝不应以任何方式在 C++ 中创建其实例。"
+description: "System::Threading::ThreadPool 类。线程池 API 允许将作业推入队列，由工作线程池读取。这是一个静态类型，没有实例服务。您绝不应以任何方式在 C++ 中创建其实例。"
 type: docs
-weight: 1300
+weight: 1600
 url: /zh/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -20,17 +20,17 @@ class ThreadPool : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| static [GetAvailableThreads](./getavailablethreads/)(int\&, int\&) | 获取可用线程的数量。 |
+| static [GetAvailableThreads](./getavailablethreads/)(int\&, int\&) | 获取可用线程数。 |
 | static [GetInstance](./getinstance/)() | RTTI 信息。 |
 | static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | 获取最大并发线程数。 |
-| static [GetMinThreads](./getminthreads/)(int\&, int\&) | 获取池正在创建的最小线程数。 |
+| static [GetMinThreads](./getminthreads/)(int\&, int\&) | 获取池创建的最小线程数。 |
 | static [JoinAllThreads](./joinallthreads/)() | 加入所有拥有的线程。无限期等待。 |
-| [operator=](./operator=/)(const ThreadPool\&) | 不支持复制。 |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | 将工作项放入队列，该工作项带有无参数的回调。 |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | 将工作项放入队列，该工作项带有无参数的回调。 |
-| static [SetMaxThreads](./setmaxthreads/)(int, int) | 设置池拥有的线程数量。 |
+| [operator=](./operator=/)(const ThreadPool\&) | 不允许复制。 |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | 将工作项放入队列，工作项包含无参数的回调。 |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | 将工作项放入队列，工作项包含无参数的回调。 |
+| static [SetMaxThreads](./setmaxthreads/)(int, int) | 设置池拥有的线程数。 |
 | static [SetMinThreads](./setminthreads/)(int, int) | 设置池拥有的最小线程数。 |
-| [ThreadPool](./threadpool/)(const ThreadPool\&) | 不支持复制。 |
+| [ThreadPool](./threadpool/)(const ThreadPool\&) | 不允许复制。 |
 ## 备注
 
 
@@ -97,7 +97,7 @@ Background: True, Thread pool: True, Thread ID: 11
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Threading](../)

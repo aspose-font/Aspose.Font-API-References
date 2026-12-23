@@ -19,12 +19,12 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 画刷 | const SharedPtr\<Brush\>\& | 绘制样条曲线时使用的画刷 |
+| 画刷 | const SharedPtr\<Brush\>\& | 在绘制样条曲线时使用的画刷 |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
 | 填充模式 | Drawing2D::FillMode | IGNORED |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
@@ -46,12 +46,12 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 画刷 | const SharedPtr\<Brush\>\& | 绘制样条曲线时使用的画刷 |
+| 画刷 | const SharedPtr\<Brush\>\& | 在绘制样条曲线时使用的画刷 |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
 | 填充模式 | Drawing2D::FillMode | IGNORED |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

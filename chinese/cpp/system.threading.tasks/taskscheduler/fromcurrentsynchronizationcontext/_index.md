@@ -21,10 +21,9 @@ static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::FromCur
 
 一个与当前线程关联的 [TaskScheduler](../)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

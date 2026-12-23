@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/tcplistener/endacceptsocket/
 ## TcpListener::EndAcceptSocket method
 
 
-等待直到指定的异步接受操作完成。
+等待指定的异步接受操作完成。
 
 ```cpp
 System::SharedPtr<Socket> System::Net::Sockets::TcpListener::EndAcceptSocket(System::SharedPtr<IAsyncResult> asyncResult)
@@ -21,7 +21,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::EndAcceptSocket(Sys
 | --- | --- | --- |
 | asyncResult | System::SharedPtr\<IAsyncResult\> | 一个表示异步接受操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

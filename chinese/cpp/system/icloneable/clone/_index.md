@@ -1,6 +1,6 @@
 ---
 title: "System::ICloneable::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ICloneable::Clone 方法。C++ 中的 RTTI 信息。"
 type: docs
@@ -20,7 +20,7 @@ virtual System::SharedPtr<System::Object> System::ICloneable::Clone()=0
 
 
 创建当前对象的副本并返回指向它的共享指针。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

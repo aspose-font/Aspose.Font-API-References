@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag 方法"
 linktitle: "GetCultureInfoByIetfLanguageTag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag 方法。已弃用。获取 C++ 中通过指定的 RFC 4646 语言标签的只读 CultureInfo 对象。"
+description: "System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag 方法。已弃用。通过指定的 RFC 4646 语言标签获取只读 CultureInfo 对象（C++）。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/cultureinfo/getcultureinfobyietflanguagetag/
 ## CultureInfo::GetCultureInfoByIetfLanguageTag method
 
 
-已弃用。获取通过指定的 RFC 4646 语言标签的只读 [CultureInfo](../) 对象。
+已弃用。通过指定的 RFC 4646 语言标签获取只读 [CultureInfo](../) 对象。
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLanguageTag(const String &name)
@@ -19,13 +19,13 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfoByIetfLa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 语言的名称。 |
+| name | const String\& | 语言的名称。 |
 
 ### ReturnValue
 
 只读的 [CultureInfo](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [String](../../../system/string/)

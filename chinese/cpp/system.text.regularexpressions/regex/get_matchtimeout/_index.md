@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::Regex::get_MatchTimeout 方法"
+title: "System::Text::RegularExpressions::Regex::get_MatchTimeout method"
 linktitle: "get_MatchTimeout"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::RegularExpressions::Regex::get_MatchTimeout 方法。获取 C++ 中的匹配超时。"
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text.regularexpressions/regex/get_matchtimeout/
 ## Regex::get_MatchTimeout method
 
 
-获取匹配超时时间。
+获取匹配超时。
 
 ```cpp
 TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()
@@ -19,9 +19,9 @@ TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()
 
 ### ReturnValue
 
-匹配超时已设置为正则表达式。
+已将匹配超时设置为 regex。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Regex](../)

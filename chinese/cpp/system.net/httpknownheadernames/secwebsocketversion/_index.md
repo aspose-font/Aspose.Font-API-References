@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion 字段"
 linktitle: "SecWebSocketVersion"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion 字段。C++ 中的 ''Sec-WebSocket-Version'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketVersion 字段。C++ 中的 “Sec-WebSocket-Version” 头名称。"
 type: docs
 weight: 5000
 url: /zh/cpp/system.net/httpknownheadernames/secwebsocketversion/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/secwebsocketversion/
 ## SecWebSocketVersion field
 
 
-该 'Sec-WebSocket-Version' 头部名称。
+该 'Sec-WebSocket-Version' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketVersion
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

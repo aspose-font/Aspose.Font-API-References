@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform::TransformBlock 方法"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform::TransformBlock 方法。处理数据块并将数据复制到 C++ 中的输出数组。"
+description: "System::Security::Cryptography::ToBase64Transform::TransformBlock 方法. 在 C++ 中处理数据块并将数据复制到输出数组。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/tobase64transform/transformblock/
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::ToBase64Transform::TransformBlock(System
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) 用于读取数据。 |
+| inputBuffer | System::ArrayPtr\<uint8_t\> | 用于读取数据的 [Buffer](../../../system/buffer/)。 |
 | inputOffset | int32_t | 输入缓冲区偏移量。 |
 | inputCount | int32_t | 要处理的字节数。 |
 | outputBuffer | System::ArrayPtr\<uint8_t\> | 用于复制数据的输出缓冲区；若为 nullptr 则不进行复制。 |
@@ -29,7 +29,7 @@ int32_t System::Security::Cryptography::ToBase64Transform::TransformBlock(System
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ToBase64Transform](../)

@@ -21,8 +21,8 @@ class IVentureLicenseTarget : public virtual System::Object
 | 方法 | 描述 |
 | --- | --- |
 | virtual [GetVentureLicense](./getventurelicense/)() |  |
-| virtual [SetVentureLicense](./setventurelicense/)(System::SharedPtr\<VentureLicense\>) |  |
-## 另见
+| virtual [SetVentureLicense](./setventurelicense/)(const System::SharedPtr\<VentureLicense\>\&) |  |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::Licensing](../)

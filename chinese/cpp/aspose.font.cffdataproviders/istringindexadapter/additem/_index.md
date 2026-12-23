@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/istringindexadapter/additem/
 
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(System::String name)=0
+virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(const System::String &name)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IStringIndexAdapter](../)

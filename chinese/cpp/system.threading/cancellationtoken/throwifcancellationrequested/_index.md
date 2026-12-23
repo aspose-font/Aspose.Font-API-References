@@ -20,9 +20,9 @@ void System::Threading::CancellationToken::ThrowIfCancellationRequested() const
 
 
 
-此方法提供了一种便捷方式，可在代码中安全抛出异常的特定位置检查是否已取消。
+此方法提供了一种便捷方式，在代码中安全抛出异常的特定位置检查是否已取消。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)

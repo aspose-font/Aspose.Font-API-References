@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Depth 方法"
 linktitle: "get_Depth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_Depth 方法。返回 C++ 中 XML 文档中当前节点的深度。"
+description: "System::Xml::XmlValidatingReader::get_Depth 方法。返回 XML 文档中当前节点的深度（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_depth/
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlValidatingReader::get_Depth() override
 
 XML 文档中当前节点的深度。
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Size::operator SizeF 方法"
 linktitle: "operator SizeF"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Size::operator SizeF 方法。在 C++ 中构造一个 SizeF 实例，并使用当前 Size 对象的宽度和高度值进行初始化。"
+description: "System::Drawing::Size::operator SizeF 方法。在 C++ 中构造一个 SizeF 对象的实例，并使用当前 Size 对象的宽度和高度值进行初始化。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/size/operatorsizef/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/size/operatorsizef/
 System::Drawing::Size::operator SizeF() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

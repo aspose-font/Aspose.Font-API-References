@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschematype/set_ismixed/
 ## XmlSchemaType::set_IsMixed method
 
 
-设置指示此类型是否具有混合内容模型的值。此调用仅在复合类型中有效。
+设置一个值，指示此类型是否具有混合内容模型。此调用仅在复合类型中有效。
 
 ```cpp
 virtual void System::Xml::Schema::XmlSchemaType::set_IsMixed(bool value)
@@ -19,9 +19,9 @@ virtual void System::Xml::Schema::XmlSchemaType::set_IsMixed(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

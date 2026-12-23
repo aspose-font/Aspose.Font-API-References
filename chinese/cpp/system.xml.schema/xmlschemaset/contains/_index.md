@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSet::Contains 方法。指示指定的 XML Schema 定义语言 (XSD) XmlSchema 对象是否位于 C++ 中的 XmlSchemaSet 中。"
+description: "System::Xml::Schema::XmlSchemaSet::Contains method. 指示指定的 XML Schema 定义语言 (XSD) XmlSchema 对象是否在 C++ 中的 XmlSchemaSet 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemaset/contains/
@@ -19,13 +19,13 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | [XmlSchema](../../xmlschema/) 对象。 |
+| schema | const SharedPtr\<XmlSchema\>\& | 该 [XmlSchema](../../xmlschema/) 对象。 |
 
 ### ReturnValue
 
 **true** if the [XmlSchema](../../xmlschema/) object is in the [XmlSchemaSet](../); otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -44,13 +44,13 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetNamespace | String | 架构的 **targetNamespace** 属性。 |
+| targetNamespace | 字符串 | 架构 **targetNamespace** 属性。 |
 
 ### ReturnValue
 
 **true** if a schema with the specified target namespace URI is in the [XmlSchemaSet](../); otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaSet](../)

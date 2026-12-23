@@ -21,7 +21,7 @@ System::SharedPtr<NetworkStream> System::Net::Sockets::TcpClient::GetStream()
 
 用于发送和接收数据的流。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NetworkStream](../../networkstream/)

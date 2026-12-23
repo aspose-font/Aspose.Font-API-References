@@ -19,9 +19,9 @@ char16_t System::Xml::XmlTextWriter::get_QuoteChar()
 
 ### ReturnValue
 
-用于引用属性值的字符。必须是单引号 **'** 或双引号 **\"**。默认是双引号。
+用于引用属性值的字符。它必须是单引号 **'** 或双引号 **\"**。默认是双引号。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetRemapTable(const ArrayPtr<Sha
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

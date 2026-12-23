@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle 方法"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle 方法. 未在 C++ 中实现."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle 方法。 未在 C++ 中实现。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/get_rectangle/
@@ -17,7 +17,7 @@ RectangleF System::Drawing::Drawing2D::PathGradientBrush::get_Rectangle()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../../system.drawing/rectanglef/)
 * Class [PathGradientBrush](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator 方法。返回一个枚举器，用于在 C++ 中遍历 XmlSchemaObjectCollection 中包含的 XmlSchemaObjects。"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator 方法。返回一个枚举器，用于遍历 C++ 中 XmlSchemaObjectCollection 包含的 XmlSchemaObjects。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
 ## XmlSchemaObjectCollection::GetEnumerator method
 
 
-返回一个枚举器，用于遍历 [XmlSchemaObjectCollection](../) 中包含的 XmlSchemaObjects。
+返回一个枚举器，用于遍历包含在 [XmlSchemaObjectCollection](../) 中的 XmlSchemaObjects。
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchemaObject>>> System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator() override
@@ -21,7 +21,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchemaObject>>> System:
 
 迭代器返回 [XmlSchemaObjectEnumerator](../../xmlschemaobjectenumerator/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

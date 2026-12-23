@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphics/fillpath/
 ## Graphics::FillPath method
 
 
-使用指定的画笔填充指定路径的内部。
+使用指定的画刷填充指定路径的内部。
 
 ```cpp
 void System::Drawing::Graphics::FillPath(const SharedPtr<Brush> &brush, const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -20,9 +20,9 @@ void System::Drawing::Graphics::FillPath(const SharedPtr<Brush> &brush, const Sh
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | 一个指定填充参数的 [Brush](../../brush/) 对象 |
-| 路径 | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 要填充的路径 |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 要填充的路径 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

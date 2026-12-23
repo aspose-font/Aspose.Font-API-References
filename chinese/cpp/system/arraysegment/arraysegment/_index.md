@@ -16,7 +16,7 @@ url: /zh/cpp/system/arraysegment/arraysegment/
 System::ArraySegment<T>::ArraySegment()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ArraySegment](../)
 * Namespace [System](../../)
@@ -30,7 +30,7 @@ System::ArraySegment<T>::ArraySegment()
 System::ArraySegment<T>::ArraySegment(System::ArrayPtr<T> array)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [ArraySegment](../)
@@ -45,7 +45,7 @@ System::ArraySegment<T>::ArraySegment(System::ArrayPtr<T> array)
 System::ArraySegment<T>::ArraySegment(System::ArrayPtr<T> array, int32_t offset, int32_t count)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [ArraySegment](../)

@@ -17,7 +17,7 @@ void System::Drawing::Imaging::Metafile::PlayRecord(EmfPlusRecordType, int32_t, 
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [EmfPlusRecordType](../../emfplusrecordtype/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

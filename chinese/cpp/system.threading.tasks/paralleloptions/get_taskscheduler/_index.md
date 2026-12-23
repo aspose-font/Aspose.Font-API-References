@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/paralleloptions/get_taskscheduler/
 ## ParallelOptions::get_TaskScheduler method
 
 
-获取与此 [ParallelOptions](../) 实例关联的 [TaskScheduler](../../taskscheduler/)。
+获取此 [ParallelOptions](../) 实例关联的 [TaskScheduler](../../taskscheduler/)。
 
 ```cpp
 const SharedPtr<TaskScheduler> & System::Threading::Tasks::ParallelOptions::get_TaskScheduler()
@@ -21,7 +21,7 @@ const SharedPtr<TaskScheduler> & System::Threading::Tasks::ParallelOptions::get_
 
 用于调度任务的 [TaskScheduler](../../taskscheduler/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../../taskscheduler/)

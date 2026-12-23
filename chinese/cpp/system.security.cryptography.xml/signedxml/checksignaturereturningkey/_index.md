@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/checksignaturereturningk
 bool System::Security::Cryptography::Xml::SignedXml::CheckSignatureReturningKey(SharedPtr<AsymmetricAlgorithm> &signingKey)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)

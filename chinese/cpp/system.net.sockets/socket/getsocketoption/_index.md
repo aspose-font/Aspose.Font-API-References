@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::GetSocketOption 方法"
 linktitle: "GetSocketOption"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::GetSocketOption 方法。返回与 C++ 中指定选项名称对应的值。"
+description: "System::Net::Sockets::Socket::GetSocketOption 方法。返回 C++ 中对应指定选项名称的值。"
 type: docs
 weight: 3900
 url: /zh/cpp/system.net.sockets/socket/getsocketoption/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/getsocketoption/
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName) method
 
 
-返回与指定选项名称对应的值。
+返回对应于指定选项名称的值。
 
 ```cpp
 System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName)
@@ -26,10 +26,9 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 对应指定选项名称的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -38,7 +37,7 @@ System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName, int32_t) method
 
 
-返回与指定选项名称对应的值。
+返回对应于指定选项名称的值。
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, int32_t optionLength)
@@ -55,7 +54,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 
 对应指定选项名称的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
@@ -66,7 +65,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOp
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName, System::ArrayPtr\<uint8_t\>) method
 
 
-获取与指定选项名称对应的值。
+获取对应于指定选项名称的值。
 
 ```cpp
 void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, System::ArrayPtr<uint8_t> optionValue)
@@ -77,9 +76,9 @@ void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel
 | --- | --- | --- |
 | optionLevel | SocketOptionLevel | 套接字选项级别。 |
 | optionName | SocketOptionName | 选项名称。 |
-| optionValue | System::ArrayPtr\<uint8_t\> | 将分配对应值的输出参数。 |
+| optionValue | System::ArrayPtr\<uint8_t\> | 输出参数，将在其中分配相应的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)

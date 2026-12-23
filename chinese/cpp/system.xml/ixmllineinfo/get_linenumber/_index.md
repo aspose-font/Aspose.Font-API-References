@@ -21,7 +21,7 @@ virtual int32_t System::Xml::IXmlLineInfo::get_LineNumber()=0
 
 当前行号；如果没有行信息，则为 0（例如，[IXmlLineInfo::HasLineInfo](../haslineinfo/) 返回 **false**）。
 
-## 另见
+## 另请参阅
 
 * Class [IXmlLineInfo](../)
 * Namespace [System::Xml](../../)

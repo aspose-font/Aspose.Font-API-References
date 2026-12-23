@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/size/set_height/
 ## Size::set_Height method
 
 
-设置当前对象表示的高度值。
+设置当前对象所表示的高度值。
 
 ```cpp
 void System::Drawing::Size::set_Height(int value)
@@ -19,9 +19,9 @@ void System::Drawing::Size::set_Height(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 要设置的值 |
+| value | int | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

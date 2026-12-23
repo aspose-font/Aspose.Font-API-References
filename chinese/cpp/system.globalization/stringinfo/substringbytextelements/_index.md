@@ -2,7 +2,7 @@
 title: "System::Globalization::StringInfo::SubstringByTextElements 方法"
 linktitle: "SubstringByTextElements"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::StringInfo::SubstringByTextElements 方法。获取从指定文本元素到最后一个文本元素的文本元素子串（C++）。"
+description: "System::Globalization::StringInfo::SubstringByTextElements 方法。获取 C++ 中从指定文本元素到最后一个文本元素的文本元素子串。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/stringinfo/substringbytextelements/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/stringinfo/substringbytextelements/
 ## StringInfo::SubstringByTextElements(int) const method
 
 
-获取从指定文本元素到最后一个文本元素的文本元素子串。
+获取从指定文本元素到最后一个文本元素的子字符串。
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element) const
@@ -19,13 +19,13 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| starting_text_element | int | 文本元素的索引。 |
+| starting_text_element | int | [Index](../../../system/index/) 的文本元素。 |
 
 ### ReturnValue
 
 文本元素的子串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)
@@ -34,7 +34,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 ## StringInfo::SubstringByTextElements(int, int) const method
 
 
-获取从指定文本元素起，经过指定数量的文本元素的子串。
+获取从指定文本元素起，经过指定数量的文本元素的子字符串。
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element, int length_in_text_elements) const
@@ -43,14 +43,14 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| starting_text_element | int | 文本元素的索引。 |
+| starting_text_element | int | [Index](../../../system/index/) 的文本元素。 |
 | length_in_text_elements | int | 文本元素的数量。 |
 
 ### ReturnValue
 
 文本元素的子串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)

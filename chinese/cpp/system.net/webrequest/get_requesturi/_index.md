@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::get_RequestUri 方法"
+title: "System::Net::WebRequest::get_RequestUri method"
 linktitle: "get_RequestUri"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebRequest::get_RequestUri 方法。返回 C++ 中的请求 URI。"
@@ -21,7 +21,7 @@ virtual System::SharedPtr<Uri> System::Net::WebRequest::get_RequestUri()=0
 
 请求的 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

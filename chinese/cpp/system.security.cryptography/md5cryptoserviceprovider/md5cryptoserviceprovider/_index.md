@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/md5cryptoserviceprovider/md5cryptoserv
 System::Security::Cryptography::MD5CryptoServiceProvider::MD5CryptoServiceProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MD5CryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

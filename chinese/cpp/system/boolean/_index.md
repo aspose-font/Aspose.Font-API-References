@@ -4,7 +4,7 @@ linktitle: "布尔"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Boolean 类。该类在 C++ 中保存 System.Boolean .Net 类型的静态成员。"
 type: docs
-weight: 600
+weight: 800
 url: /zh/cpp/system/boolean/
 ---
 ## Boolean class
@@ -26,8 +26,8 @@ class Boolean
 
 | 字段 | 描述 |
 | --- | --- |
-| static [FalseString](./falsestring/) | [String](../string/) 表示的 'false' 布尔值。 |
-| static [TrueString](./truestring/) | [String](../string/) 表示的 'true' 布尔值。 |
+| static [FalseString](./falsestring/) | [String](../string/) 表示 'false' 布尔值。 |
+| static [TrueString](./truestring/) | [String](../string/) 表示 'true' 布尔值。 |
 ## 备注
 
 
@@ -60,7 +60,7 @@ Is weekend: Yes
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

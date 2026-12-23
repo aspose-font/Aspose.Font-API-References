@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/setcookie2/
 ## SetCookie2 field
 
 
-'Set-Cookie2' 标头名称。
+该 'Set-Cookie2' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SetCookie2
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

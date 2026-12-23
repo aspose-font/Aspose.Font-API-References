@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator 方法。提供对模式集合进行迭代的支持（C++）。"
+description: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator 方法。提供对模式集合迭代的支持（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemacollection/getenumerator/
@@ -21,7 +21,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchema>>> System::Xml::
 
 用于遍历当前集合中所有模式的枚举器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

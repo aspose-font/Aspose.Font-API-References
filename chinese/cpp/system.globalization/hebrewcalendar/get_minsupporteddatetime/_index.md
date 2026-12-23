@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/hebrewcalendar/get_minsupporteddatetime/
 DateTime System::Globalization::HebrewCalendar::get_MinSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [HebrewCalendar](../)

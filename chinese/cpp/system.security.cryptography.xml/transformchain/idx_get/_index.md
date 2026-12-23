@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transformchain/idx_get/
 SharedPtr<Transform> System::Security::Cryptography::Xml::TransformChain::idx_get(int32_t index)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Transform](../../transform/)

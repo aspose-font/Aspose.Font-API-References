@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/set_r
 void System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_RevocationFlag(X509RevocationFlag value)
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [X509RevocationFlag](../../x509revocationflag/)
 * Class [X509ChainPolicy](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_server/
 ## HttpResponseHeaders::get_Server method
 
 
-返回 'Server' 标头的值。
+返回 'Server' 头的值。
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ProductInfoHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_Server()
@@ -21,7 +21,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<ProductInfoHeaderV
 
 'Server' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

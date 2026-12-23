@@ -2,7 +2,7 @@
 title: "System::Decimal::ToDouble 方法"
 linktitle: "ToDouble"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::ToDouble 方法。 在 C++ 中将 Decimal 值转换为双精度浮点数。"
+description: "System::Decimal::ToDouble 方法。将 Decimal 值转换为 C++ 中的双精度浮点数。"
 type: docs
 weight: 4700
 url: /zh/cpp/system/decimal/todouble/
@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/todouble/
 static double System::Decimal::ToDouble(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -21,7 +21,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlNodeReader::get_SchemaInfo() o
 
 一个包含当前节点模式信息的 IXmlSchemaInfo 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlSchemaInfo](../../../system.xml.schema/ixmlschemainfo/)

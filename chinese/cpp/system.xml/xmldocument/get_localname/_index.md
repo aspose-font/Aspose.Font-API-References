@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_LocalName 方法"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_LocalName 方法。返回节点在 C++ 中的本地名称。"
+description: "System::Xml::XmlDocument::get_LocalName 方法。返回节点的本地名称，使用 C++。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.xml/xmldocument/get_localname/
@@ -21,7 +21,7 @@ String System::Xml::XmlDocument::get_LocalName() override
 
 对于 [XmlDocument](../) 节点，本地名称为 #document。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

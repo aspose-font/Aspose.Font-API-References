@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette 方法"
 linktitle: "GetAdjustedPalette"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette 方法。C++ 中未实现。"
+description: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette 方法。未在 C++ 中实现。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing.imaging/imageattributes/getadjustedpalette/
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette(const SharedP
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ColorPalette](../../colorpalette/)

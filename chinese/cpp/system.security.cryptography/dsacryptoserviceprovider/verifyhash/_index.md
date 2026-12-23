@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash 方法"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash 方法。检查数据签名（C++）。"
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash 方法。检查 C++ 中的数据签名。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/verifyhash/
@@ -27,7 +27,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_tableversion/
 System::SharedPtr<TtfCommon::Version16Dot16> Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Version16Dot16](../../../aspose.font.ttfcommon/version16dot16/)

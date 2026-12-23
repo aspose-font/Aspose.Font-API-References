@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::GetCellAscent 方法"
 linktitle: "GetCellAscent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::FontFamily::GetCellAscent 方法。返回当前对象所表示的字体系列在指定字体样式下的单元上升值（C++）。"
+description: "System::Drawing::FontFamily::GetCellAscent 方法。返回当前对象所表示的字体系列在指定字体样式下的单元上升值（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing/fontfamily/getcellascent/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/fontfamily/getcellascent/
 ## FontFamily::GetCellAscent method
 
 
-返回当前对象所表示的字体族在指定字体样式下的单元上升度。
+返回当前对象所表示的字体系列在指定字体样式下的单元上升值。
 
 ```cpp
 int System::Drawing::FontFamily::GetCellAscent(FontStyle style)
@@ -25,7 +25,7 @@ int System::Drawing::FontFamily::GetCellAscent(FontStyle style)
 
 当前对象所表示的字体系列在指定字体样式下的单元上升值。
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../fontstyle/)
 * Class [FontFamily](../)

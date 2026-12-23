@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_ValidationType(System::Xml::ValidationT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Xml::ValidationType | 要设置的值。 |
+| value | System::Xml::ValidationType | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [ValidationType](../../validationtype/)
 * Class [XmlReaderSettings](../)

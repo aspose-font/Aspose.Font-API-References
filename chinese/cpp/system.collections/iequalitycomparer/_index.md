@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::IEqualityComparer class"
+title: "System::Collections::IEqualityComparer 类"
 linktitle: "IEqualityComparer"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Collections::IEqualityComparer 类。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system.collections/iequalitycomparer/
 ---
 ## IEqualityComparer class
@@ -22,7 +22,7 @@ class IEqualityComparer : public virtual System::Object
 | --- | --- |
 | virtual [Equals](./equals/)(const SharedPtr\<Object\>\&, const SharedPtr\<Object\>\&) const | RTTI 信息。 |
 | virtual [GetHashCode](./gethashcode/)(const SharedPtr\<Object\>\&) const | 获取某个对象的哈希码。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Collections](../)

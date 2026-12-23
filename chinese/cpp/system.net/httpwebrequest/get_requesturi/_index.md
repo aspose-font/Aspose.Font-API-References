@@ -21,7 +21,7 @@ System::SharedPtr<Uri> System::Net::HttpWebRequest::get_RequestUri() override
 
 请求的 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

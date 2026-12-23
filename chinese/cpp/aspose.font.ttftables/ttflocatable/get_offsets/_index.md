@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttflocatable/get_offsets/
 virtual System::SharedPtr<TtfLocaTable::OffsetsList> Aspose::Font::TtfTables::TtfLocaTable::get_Offsets()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [OffsetsList](../offsetslist/)

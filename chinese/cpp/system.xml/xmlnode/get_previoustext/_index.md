@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnode/get_previoustext/
 ## XmlNode::get_PreviousText method
 
 
-返回紧接此节点之前的文本节点。
+返回紧邻此节点之前的文本节点。
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousText()
@@ -21,7 +21,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousText()
 
 返回 [XmlNode](../)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../)

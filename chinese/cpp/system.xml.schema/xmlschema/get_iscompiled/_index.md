@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_IsCompiled 方法"
 linktitle: "get_IsCompiled"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::get_IsCompiled 方法。指示该模式是否已在 C++ 中编译。"
+description: "System::Xml::Schema::XmlSchema::get_IsCompiled 方法。指示模式是否已在 C++ 中编译。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml.schema/xmlschema/get_iscompiled/
@@ -21,7 +21,7 @@ bool System::Xml::Schema::XmlSchema::get_IsCompiled()
 
 **true** if schema has been compiled, otherwise, **false**. The default value is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchema](../)
 * Namespace [System::Xml::Schema](../../)

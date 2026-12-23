@@ -4,7 +4,7 @@ linktitle: "get_Assembly"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_Assembly 方法。未实现。返回指向在 C++ 中声明当前对象所表示类型的程序集的指针。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system/typeinfo/get_assembly/
 ---
 ## TypeInfo::get_Assembly method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/get_assembly/
 System::SharedPtr<System::Reflection::Assembly> System::TypeInfo::get_Assembly() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Assembly](../../../system.reflection/assembly/)

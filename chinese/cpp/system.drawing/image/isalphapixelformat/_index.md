@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::IsAlphaPixelFormat 方法"
 linktitle: "IsAlphaPixelFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::IsAlphaPixelFormat 方法。确定指定的像素格式在 C++ 中是否包含 alpha 信息。"
+description: "System::Drawing::Image::IsAlphaPixelFormat 方法。确定在 C++ 中指定的像素格式是否包含 alpha 信息。"
 type: docs
-weight: 3100
+weight: 3300
 url: /zh/cpp/system.drawing/image/isalphapixelformat/
 ---
 ## Image::IsAlphaPixelFormat method
@@ -23,9 +23,9 @@ static bool System::Drawing::Image::IsAlphaPixelFormat(Imaging::PixelFormat pixf
 
 ### ReturnValue
 
-如果 **pixfmt** 包含 alpha 信息，则为 true，否则为 false
+如果 **pixfmt** 包含 alpha 信息，则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Image](../)

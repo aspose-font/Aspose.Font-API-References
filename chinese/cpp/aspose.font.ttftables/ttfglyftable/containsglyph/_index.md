@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph 方法"
 linktitle: "ContainsGlyph"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph 方法。若表中包含具有 glyphIndex 的字形，则返回 true（C++）。"
+description: "Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph 方法。若表中包含具有 glyphIndex 的字形，则返回 true（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfglyftable/containsglyph/
@@ -25,7 +25,7 @@ virtual bool Aspose::Font::TtfTables::TtfGlyfTable::ContainsGlyph(int32_t glyphI
 
 如果表中包含指定索引的字形则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [TtfGlyfTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

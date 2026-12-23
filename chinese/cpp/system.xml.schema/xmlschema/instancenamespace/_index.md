@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::InstanceNamespace 字段"
 linktitle: "InstanceNamespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::InstanceNamespace 字段。XML 架构实例命名空间。此字段在 C++ 中为常量。"
+description: "System::Xml::Schema::XmlSchema::InstanceNamespace 字段。XML 架构实例命名空间。此字段在 C++ 中是常量。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.xml.schema/xmlschema/instancenamespace/
@@ -16,7 +16,7 @@ XML 架构实例命名空间。此字段为常量。
 static const String System::Xml::Schema::XmlSchema::InstanceNamespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchema](../)
 * Namespace [System::Xml::Schema](../../)

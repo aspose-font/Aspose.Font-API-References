@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/reference/
 System::Security::Cryptography::Xml::Reference::Reference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ System::Security::Cryptography::Xml::Reference::Reference()
 System::Security::Cryptography::Xml::Reference::Reference(SharedPtr<IO::Stream> stream)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -46,7 +46,7 @@ System::Security::Cryptography::Xml::Reference::Reference(SharedPtr<IO::Stream> 
 System::Security::Cryptography::Xml::Reference::Reference(String uri)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Reference](../)

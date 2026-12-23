@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetAllCodes 方法"
 linktitle: "GetAllCodes"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetAllCodes 方法。获取当前 CMap 子表中的所有代码（在 C++ 中）。"
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetAllCodes 方法。获取当前 CMap 的子表中的所有代码（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/getallcodes/
@@ -19,9 +19,9 @@ virtual System::SharedPtr<System::Collections::Generic::List<uint32_t>> Aspose::
 
 ### ReturnValue
 
-当前 CMap 子表的所有代码。
+当前 CMap 子表中的所有代码。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

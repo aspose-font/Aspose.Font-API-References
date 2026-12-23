@@ -24,7 +24,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 
 
 设置与解格式化器关联的哈希算法。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AsymmetricSignatureDeformatter](../)

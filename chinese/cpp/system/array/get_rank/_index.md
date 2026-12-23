@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/get_rank/
 int32_t System::Array<T>::get_Rank() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphId::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphId::GetHashCode 方法。返回对象在 C++ 中的哈希码。"
+description: "Aspose::Font::Glyphs::GlyphId::GetHashCode 方法。返回 C++ 中对象的哈希码。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.glyphs/glyphid/gethashcode/
@@ -21,7 +21,7 @@ int32_t Aspose::Font::Glyphs::GlyphId::GetHashCode() const override=0
 
 对象的哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [GlyphId](../)
 * Namespace [Aspose::Font::Glyphs](../../)

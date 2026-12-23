@@ -25,7 +25,7 @@ System::SharedPtr<System::Data::DataRowView> System::Data::DataView::idx_get(con
 
 [Data](../../) row view at specified index.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataRowView](../../datarowview/)

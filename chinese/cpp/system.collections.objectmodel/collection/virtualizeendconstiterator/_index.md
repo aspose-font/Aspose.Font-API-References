@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::virtualizeEndConstIterator 方法"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::Collection::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的 end const 迭代器实现。"
+description: "System::Collections::ObjectModel::Collection::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的 const 结束迭代器实现。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.collections.objectmodel/collection/virtualizeendconstiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

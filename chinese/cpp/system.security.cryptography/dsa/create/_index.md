@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::Create 方法"
+title: "System::Security::Cryptography::DSA::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::Create 方法。 在 C++ 中创建默认的 DSA 算法实现。"
+description: "System::Security::Cryptography::DSA::Create method. 在 C++ 中创建默认 DSA 算法实现。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security.cryptography/dsa/create/
@@ -21,17 +21,16 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
 
 [DSA](../) algorithm object.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const DSAParameters\&) method
 
 
-创建默认的 [DSA](../) 算法实现，并使用指定的参数。
+使用指定参数创建默认的 [DSA](../) 算法实现。
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParameters &parameters)
@@ -40,12 +39,11 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParam
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parameters | const DSAParameters\& | 用于 [DSA](../) 算法的参数。 |
+| parameters | const DSAParameters\& | [DSA](../) 算法的参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -67,10 +65,9 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 
 [DSA](../) algorithm object.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -78,7 +75,7 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## DSA::Create(int32_t) method
 
 
-创建默认的 [DSA](../) 算法实现，并使用指定的密钥大小。
+创建默认的 [DSA](../) 算法实现，使用指定的密钥大小。
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_size_in_bits)
@@ -89,10 +86,9 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_si
 | --- | --- | --- |
 | key_size_in_bits | int32_t | 密钥大小（以位为单位）。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::CultureInfo::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::Clone 方法。克隆 C++ 中的区域性信息。"
+description: "System::Globalization::CultureInfo::Clone 方法。克隆 C++ 中的文化信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/cultureinfo/clone/
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Globalization::CultureInfo::Clone() override
 
 ### ReturnValue
 
-新创建的区域性信息对象，具有与当前对象相同的数据。
+新创建的文化信息对象，其数据与当前对象相同。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

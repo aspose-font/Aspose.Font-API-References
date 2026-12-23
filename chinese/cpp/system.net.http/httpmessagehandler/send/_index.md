@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::HttpMessageHandler::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMessageHandler::Send 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Http::HttpMessageHandler::Send 方法. 在 C++ 中的 RTTI 信息。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http/httpmessagehandler/send/
@@ -28,7 +28,7 @@ HTTP 响应消息。
 
 
 发送指定的请求。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpResponseMessage](../../httpresponsemessage/)

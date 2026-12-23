@@ -20,11 +20,11 @@ class NameToCodeMap : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| [ContainsKey](./containskey/)(System::String) | 如果键已在映射中，则返回 true。 |
-| [get_Count](./get_count/)() | 获取映射中名称-代码对的计数。 |
+| [ContainsKey](./containskey/)(const System::String\&) | 如果键已在映射中，则返回 true。 |
+| [get_Count](./get_count/)() | 获取映射中名称-代码对的数量。 |
 | [get_Keys](./get_keys/)() | 返回字符串名称集合。 |
-| [idx_get](./idx_get/)(System::String) | 通过名称获取代码。 |
-## 另见
+| [idx_get](./idx_get/)(const System::String\&) | 根据名称获取代码。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

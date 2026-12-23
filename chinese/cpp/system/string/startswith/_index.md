@@ -2,9 +2,9 @@
 title: "System::String::StartsWith 方法"
 linktitle: "StartsWith"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::StartsWith 方法。检查字符串是否以指定子串开头（在 C++ 中）。"
+description: "System::String::StartsWith 方法。检查字符串是否以指定的子串开头（在 C++ 中）。"
 type: docs
-weight: 4400
+weight: 4500
 url: /zh/cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
@@ -19,15 +19,14 @@ bool System::String::StartsWith(const String &value) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 查找字符串。 |
+| value | const String\& | 查找字符串。 |
 
 ### ReturnValue
 
 如果字符串以指定子串开头则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,17 +42,16 @@ bool System::String::StartsWith(const String &value, bool ignoreCase, const Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 查找字符串。 |
+| value | const String\& | 查找字符串。 |
 | ignoreCase | bool | 指定比较是否不区分大小写。 |
-| 文化 | const SharedPtr\<System::Globalization::CultureInfo\>\& | 执行字符串比较时使用的文化信息。 |
+| 文化 | const SharedPtr\<System::Globalization::CultureInfo\>\& | 执行字符串比较时使用的区域性。 |
 
 ### ReturnValue
 
 如果字符串以指定子串开头则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -71,16 +69,15 @@ bool System::String::StartsWith(const String &value, System::StringComparison co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 查找字符串。 |
+| value | const String\& | 查找字符串。 |
 | comparisonType | System::StringComparison | [Comparison](../../comparison/) 模式，详情请参阅 [System::StringComparison](../../stringcomparison/)。 |
 
 ### ReturnValue
 
 如果字符串以指定子串开头则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

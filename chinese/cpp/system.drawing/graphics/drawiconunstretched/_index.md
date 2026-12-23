@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawIconUnstretched 方法"
+title: "System::Drawing::Graphics::DrawIconUnstretched method"
 linktitle: "DrawIconUnstretched"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::DrawIconUnstretched 方法。未在 C++ 中实现。"
+description: "System::Drawing::Graphics::DrawIconUnstretched method. 未在 C++ 中实现。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.drawing/graphics/drawiconunstretched/
@@ -17,7 +17,7 @@ void System::Drawing::Graphics::DrawIconUnstretched(const SharedPtr<Icon> &icon,
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Icon](../../icon/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode 方法"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode method"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode 方法。返回 C++ 中的包装模式。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode 方法。返回 C++ 中的换行模式。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/get_wrapmode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/get_wrapmode/
 WrapMode System::Drawing::Drawing2D::PathGradientBrush::get_WrapMode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [WrapMode](../../wrapmode/)
 * Class [PathGradientBrush](../)

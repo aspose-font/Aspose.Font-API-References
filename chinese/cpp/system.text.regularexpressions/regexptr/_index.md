@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::RegexPtr 类型别名"
+title: "System::Text::RegularExpressions::RegexPtr typedef"
 linktitle: "RegexPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::RegexPtr 类型别名。C++ 中的正则表达式指针。"
+description: "System::Text::RegularExpressions::RegexPtr typedef。C++ 中的正则表达式指针。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.text.regularexpressions/regexptr/
@@ -20,7 +20,7 @@ typedef System::SharedPtr< Regex > System::Text::RegularExpressions::RegexPtr
 
 
 正则表达式指针。
-## 另见
+## 另请参阅
 
 * Namespace [System::Text::RegularExpressions](../)
 * Library [Aspose.Font for C++](../../)

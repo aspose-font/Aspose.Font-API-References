@@ -23,9 +23,9 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::RSAPKCS1Signat
 
 ### ReturnValue
 
-计算得到的签名。
+已计算的签名。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RSAPKCS1SignatureFormatter](../)

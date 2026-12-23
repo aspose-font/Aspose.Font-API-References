@@ -4,7 +4,7 @@ linktitle: "Concat"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::Concat 方法。在 C++ 中连接字符串。"
 type: docs
-weight: 6400
+weight: 6500
 url: /zh/cpp/system/string/concat/
 ---
 ## String::Concat(const ArrayPtr\<String\>\&) method
@@ -25,9 +25,8 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 [String](../) containing concatenated strings.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -44,16 +43,15 @@ static String System::String::Concat(const String &str0, const String &str1)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str0 | const String\& | 第一个要连接的字符串。 |
-| str1 | const String\& | 第二个要连接的字符串。 |
+| str0 | const String\& | 要连接的第一个字符串。 |
+| str1 | const String\& | 要连接的第二个字符串。 |
 
 ### ReturnValue
 
 [String](../) containing concatenated strings.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,17 +67,16 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str0 | const String\& | 第一个要连接的字符串。 |
-| str1 | const String\& | 第二个要连接的字符串。 |
-| str2 | const String\& | 第三个要连接的字符串。 |
+| str0 | const String\& | 要连接的第一个字符串。 |
+| str1 | const String\& | 要连接的第二个字符串。 |
+| str2 | const String\& | 要连接的第三个字符串。 |
 
 ### ReturnValue
 
 [String](../) containing concatenated strings.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,18 +92,17 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str0 | const String\& | 第一个要连接的字符串。 |
-| str1 | const String\& | 第二个要连接的字符串。 |
-| str2 | const String\& | 第三个要连接的字符串。 |
-| str3 | const String\& | 第四个要连接的字符串。 |
+| str0 | const String\& | 要连接的第一个字符串。 |
+| str1 | const String\& | 要连接的第二个字符串。 |
+| str2 | const String\& | 要连接的第三个字符串。 |
+| str3 | const String\& | 要连接的第四个字符串。 |
 
 ### ReturnValue
 
 [String](../) containing concatenated strings.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::ToInt16 方法"
 linktitle: "ToInt16"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlConvert::ToInt16 方法。将 String 转换为 C++ 中的 Int16 等价类型。"
+description: "System::Xml::XmlConvert::ToInt16 方法。将 String 转换为 Int16 等价类型，使用 C++。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.xml/xmlconvert/toint16/
@@ -25,7 +25,7 @@ static int16_t System::Xml::XmlConvert::ToInt16(const String &s)
 
 字符串的 [Int16](../../../system/int16/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar 类"
 linktitle: "KoreanCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::KoreanCalendar 类。韩历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Globalization::KoreanCalendar 类。韩历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言失败。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.globalization/koreancalendar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/koreancalendar/
 ## KoreanCalendar class
 
 
-韩历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+韩历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class KoreanCalendar : public System::Globalization::Calendar
@@ -25,9 +25,9 @@ class KoreanCalendar : public System::Globalization::Calendar
 | [get_Eras](./get_eras/)() const override | 获取日历中存在的时代列表。 |
 | [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const override | 日历支持的最大时间点。 |
 | [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const override | 日历支持的最小时间点。 |
-| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | 获取指定时间点的月份中的天。 |
+| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | 获取指定时间点的月份中的天数。 |
 | [GetDayOfWeek](./getdayofweek/)(DateTime) const override | 获取指定时间点的星期几。 |
-| [GetDayOfYear](./getdayofyear/)(DateTime) const override | 获取指定时间点的年中天。 |
+| [GetDayOfYear](./getdayofyear/)(DateTime) const override | 获取指定时间点的年中天数。 |
 | [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const override | 获取特定月份的天数。 |
 | virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | 获取特定月份的天数。 |
 | [GetDaysInYear](./getdaysinyear/)(int, int) const override | 获取特定年份的天数。 |
@@ -53,7 +53,7 @@ class KoreanCalendar : public System::Globalization::Calendar
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [KoreanEra](./koreanera/) | 当前韩历纪元。 |
-## 另见
+## 另请参阅
 
 * Class [Calendar](../calendar/)
 * Namespace [System::Globalization](../)

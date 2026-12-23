@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateWhitespace 方法"
 linktitle: "CreateWhitespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::CreateWhitespace 方法。在 C++ 中创建一个 XmlWhitespace 节点。"
+description: "System::Xml::XmlDocument::CreateWhitespace 方法。 在 C++ 中创建 XmlWhitespace 节点。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.xml/xmldocument/createwhitespace/
@@ -25,7 +25,7 @@ virtual SharedPtr<XmlWhitespace> System::Xml::XmlDocument::CreateWhitespace(cons
 
 一个新的 [XmlWhitespace](../../xmlwhitespace/) 节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWhitespace](../../xmlwhitespace/)

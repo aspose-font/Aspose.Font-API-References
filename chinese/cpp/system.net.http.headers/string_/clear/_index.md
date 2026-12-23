@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear 方法。删除集合中的所有元素（C++）。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Clear 方法。删除 C++ 中集合的所有元素。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/string_/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/clear/
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)

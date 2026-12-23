@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::WeakPtr_ 类型定义"
+title: "System::WeakPtr::WeakPtr_ typedef"
 linktitle: "WeakPtr_"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::WeakPtr::WeakPtr_ 类型定义。C++ 中的自身类型别名。"
+description: "System::WeakPtr::WeakPtr_ typedef. 在 C++ 中，别名指向自身类型。"
 type: docs
 weight: 800
 url: /zh/cpp/system/weakptr/weakptr_/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/weakptr/weakptr_/
 typedef WeakPtr<T> System::WeakPtr< T >::WeakPtr_
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../)
 * Namespace [System](../../)

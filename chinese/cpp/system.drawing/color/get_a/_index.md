@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_A 方法"
 linktitle: "get_A"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_A 方法。返回当前对象表示的颜色的 alpha 分量值（在 C++ 中）。"
+description: "System::Drawing::Color::get_A 方法。返回当前对象所表示颜色的 alpha 分量值，使用 C++。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing/color/get_a/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/color/get_a/
 int System::Drawing::Color::get_A() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

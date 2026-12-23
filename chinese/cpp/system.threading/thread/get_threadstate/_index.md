@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::get_ThreadState 方法"
 linktitle: "get_ThreadState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Thread::get_ThreadState 方法。获取 C++ 中的线程状态。"
+description: "System::Threading::Thread::get_ThreadState 方法。获取 C++ 中线程的状态。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.threading/thread/get_threadstate/
@@ -21,7 +21,7 @@ ThreadState System::Threading::Thread::get_ThreadState()
 
 受控线程的状态。
 
-## 另见
+## 另请参阅
 
 * Enum [ThreadState](../../threadstate/)
 * Class [Thread](../)

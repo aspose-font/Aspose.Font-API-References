@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<IXmlLineInfo\>\& | 要设置的值。 |
+| value | const SharedPtr\<IXmlLineInfo\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlLineInfo](../../../system.xml/ixmllineinfo/)

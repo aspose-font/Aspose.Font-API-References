@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/cookie/maxageattributename/
 ## MaxAgeAttributeName field
 
 
-'Max-Age' 属性的名称。
+‘Max-Age’属性的名称。
 
 ```cpp
 static const String System::Net::Cookie::MaxAgeAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

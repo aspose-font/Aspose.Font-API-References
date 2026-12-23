@@ -4,19 +4,19 @@ linktitle: "GetField"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::GetField 方法。使用指定的绑定约束在 C++ 中搜索指定的字段。"
 type: docs
-weight: 3300
+weight: 3500
 url: /zh/cpp/system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField method
 
 
-使用指定的绑定约束搜索指定的字段。
+搜索指定字段，使用指定的绑定约束。
 
 ```cpp
 SharedPtr<System::Reflection::FieldInfo> System::TypeInfo::GetField(const System::String &name, System::Reflection::BindingFlags bindingAttr) const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [FieldInfo](../../../system.reflection/fieldinfo/)

@@ -19,9 +19,9 @@ void System::Net::Http::HttpClientHandler::set_Proxy(System::SharedPtr<IWebProxy
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<IWebProxy\> | 将要设置的值。 |
+| value | System::SharedPtr\<IWebProxy\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../../system.net/iwebproxy/)

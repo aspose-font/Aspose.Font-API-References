@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor 方法"
 linktitle: "get_ExpansionFactor"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor 方法。获取/设置 C++ 中的 ExpansionFactor。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor 方法。获取/设置 ExpansionFactor（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_expansionfactor/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_expansionf
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

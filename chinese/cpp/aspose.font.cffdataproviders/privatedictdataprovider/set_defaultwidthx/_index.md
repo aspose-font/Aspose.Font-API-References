@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_defaultwid
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_DefaultWidthX(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

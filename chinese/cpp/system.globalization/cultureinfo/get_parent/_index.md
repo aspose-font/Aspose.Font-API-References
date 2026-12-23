@@ -21,7 +21,7 @@ virtual CultureInfoPtr System::Globalization::CultureInfo::get_Parent() const
 
 父区域性对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

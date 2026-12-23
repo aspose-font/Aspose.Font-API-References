@@ -4,7 +4,7 @@ linktitle: "GetThumbnailImage"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Image::GetThumbnailImage 方法。获取此 System::Drawing::Image 对象在 C++ 中的缩略图。"
 type: docs
-weight: 1900
+weight: 2000
 url: /zh/cpp/system.drawing/image/getthumbnailimage/
 ---
 ## Image::GetThumbnailImage method
@@ -21,14 +21,14 @@ SharedPtr<Image> System::Drawing::Image::GetThumbnailImage(int thumbWidth, int t
 | --- | --- | --- |
 | thumbWidth | int | 缩略图的宽度 |
 | thumbHeight | int | 缩略图的高度 |
-| 回调 | Image::GetThumbnailImageAbort | 已忽略 |
+| callback | Image::GetThumbnailImageAbort | 已忽略 |
 | callbackData | IntPtr | 已忽略 |
 
 ### ReturnValue
 
 此 [System::Drawing::Image](../) 对象的缩略图
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../)

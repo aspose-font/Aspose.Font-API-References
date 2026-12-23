@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::KeyIterator 类"
 linktitle: "KeyIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::KeyIterator 类。提供键访问的字典迭代器，适用于 C++。"
+description: "System::Collections::Generic::KeyIterator 类。提供键访问的字典迭代器（C++）。"
 type: docs
-weight: 2800
+weight: 3200
 url: /zh/cpp/system.collections.generic/keyiterator/
 ---
 ## KeyIterator class
@@ -31,10 +31,10 @@ template<typename Dict>class KeyIterator : public System::Details::NativeIterato
 | [KeyIterator](./keyiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | 构造函数。 |
 | [KeyIterator](./keyiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | 构造函数。 |
 | [KeyIterator](./keyiterator/)(KeyIterator\&&) | 移动构造函数。 |
-| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | 将迭代器按指定的步数移动。 |
+| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | 将迭代器移动指定的步数。 |
 | virtual [~KeyIterator](./~keyiterator/)() | 析构函数。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

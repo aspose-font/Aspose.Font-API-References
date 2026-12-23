@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlCharacterData::set_Value method"
+title: "System::Xml::XmlCharacterData::set_Value 方法"
 linktitle: "set_Value"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlCharacterData::set_Value 方法。设置节点的值（C++）。"
@@ -19,9 +19,9 @@ void System::Xml::XmlCharacterData::set_Value(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

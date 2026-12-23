@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Http::Headers::HttpHeaders::Remove 方法。尝试在 C++ 中按指定名称删除项。"
 type: docs
@@ -19,13 +19,13 @@ bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 要删除的标头名称。 |
+| name | 字符串 | 要删除的标头名称。 |
 
 ### ReturnValue
 
-如果成功删除项则为 true，否则为 false。
+当项成功删除时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)

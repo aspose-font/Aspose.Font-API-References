@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/rsakeyvalue/set_key/
 void System::Security::Cryptography::Xml::RSAKeyValue::set_Key(SharedPtr<RSA> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../../../system.security.cryptography/rsa/)

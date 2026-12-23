@@ -19,8 +19,8 @@ static Version System::Net::Http::HttpUtilities::DefaultRequestVersion
 ## 备注
 
 
-发送请求的默认 HTTP 版本。
-## 另见
+用于发送请求的默认 HTTP 版本。
+## 另请参阅
 
 * Class [HttpUtilities](../)
 * Namespace [System::Net::Http](../../)

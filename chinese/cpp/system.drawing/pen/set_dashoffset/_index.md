@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/pen/set_dashoffset/
 ## Pen::set_DashOffset method
 
 
-设置从线段起点到虚线模式起始的距离。
+设置从线的起点到虚线模式起始的距离。
 
 ```cpp
 void System::Drawing::Pen::set_DashOffset(float value)
@@ -19,9 +19,9 @@ void System::Drawing::Pen::set_DashOffset(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要设置的值 |
+| value | float | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Pen](../)
 * Namespace [System::Drawing](../../)

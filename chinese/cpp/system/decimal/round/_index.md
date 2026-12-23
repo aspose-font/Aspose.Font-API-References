@@ -2,7 +2,7 @@
 title: "System::Decimal::Round 方法"
 linktitle: "Round"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Round 方法。将指定的值四舍五入到具有指定小数位数的最近值。如果指定的值与两个最近的数字等距，则参数指定函数的行为（在 C++ 中）。"
+description: "System::Decimal::Round 方法。将指定值四舍五入到具有指定小数位数的最近值。参数指定当指定值同等接近两个最近数字时函数的行为（C++）。"
 type: docs
 weight: 4400
 url: /zh/cpp/system/decimal/round/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/round/
 ## Decimal::Round(const Decimal\&, int, MidpointRounding) method
 
 
-将指定值四舍五入到具有指定小数位数的最近值。若指定值同等接近两个最近的数，则通过参数指定函数的行为。
+将指定值四舍五入到具有指定小数位数的最近值。若指定值同等接近两个最近的值，则由参数指定函数的行为。
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRounding mode=MidpointRounding::ToEven)
@@ -20,16 +20,15 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | d | const Decimal\& | 要四舍五入的值 |
-| 位数 | int | 四舍五入后值的小数位数 |
-| mode | MidpointRounding | 指定当 **value** 与两个最近的数字等距时如何执行四舍五入。 |
+| 小数位数 | int | 四舍五入值的小数位数 |
+| 模式 | MidpointRounding | 指定当 **value** 与两个最近的数字等距时的舍入方式。 |
 
 ### ReturnValue
 
-具有指定位数且最接近 **value** 的数字
+最接近 **value** 且具有指定位数的数字
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -37,7 +36,7 @@ static Decimal System::Decimal::Round(const Decimal &d, int digits, MidpointRoun
 ## Decimal::Round(const Decimal\&, MidpointRounding) method
 
 
-将指定值四舍五入到最近的整数。若指定值同等接近两个最近的整数，则通过参数指定函数的行为。
+将指定值四舍五入到最近的整数。若指定值同等接近两个最近的整数，则由参数指定函数的行为。
 
 ```cpp
 static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=MidpointRounding::ToEven)
@@ -47,15 +46,14 @@ static Decimal System::Decimal::Round(const Decimal &d, MidpointRounding mode=Mi
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | d | const Decimal\& | 要四舍五入的值 |
-| mode | MidpointRounding | 指定当 **value** 与两个最近的数字等距时如何执行四舍五入。 |
+| 模式 | MidpointRounding | 指定当 **value** 与两个最近的数字等距时的舍入方式。 |
 
 ### ReturnValue
 
 **d** rounded to the nearest integral value
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Enum [MidpointRounding](../../midpointrounding/)
 * Class [Decimal](../)
 * Namespace [System](../../)

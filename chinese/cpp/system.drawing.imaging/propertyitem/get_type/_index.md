@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/get_type/
 ## PropertyItem::get_Type method
 
 
-返回当前对象所表示属性的类型（以字节为单位）。
+返回当前对象所表示属性的类型（字节）。
 
 ```cpp
 int16_t System::Drawing::Imaging::PropertyItem::get_Type() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PropertyItem](../)
 * Namespace [System::Drawing::Imaging](../../)

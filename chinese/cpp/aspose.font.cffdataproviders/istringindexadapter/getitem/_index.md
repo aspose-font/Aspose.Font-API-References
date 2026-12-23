@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/istringindexadapter/getitem/
 virtual System::String Aspose::Font::CffDataProviders::IStringIndexAdapter::GetItem(int32_t index)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IStringIndexAdapter](../)

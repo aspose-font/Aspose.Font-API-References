@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform 方法"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform 方法。 在 C++ 中重置当前对象的变换矩阵。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/resettransform/
 void System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

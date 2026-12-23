@@ -29,13 +29,12 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginRead(Syst
 
 表示已启动的异步读取操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

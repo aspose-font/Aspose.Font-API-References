@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httpheaders/contains/
 bool System::Net::Http::Headers::HttpHeaders::Contains(String name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)

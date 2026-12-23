@@ -16,7 +16,7 @@ url: /zh/cpp/system/object/object/
 System::Object::Object()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)
@@ -35,9 +35,8 @@ System::Object::Object(Object const &x)
 | --- | --- | --- |
 | x | Object const\& | 形式参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

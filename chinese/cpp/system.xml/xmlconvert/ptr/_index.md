@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlconvert/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlConvert::Ptr =  SharedPtr<XmlConvert>
+using System::Xml::XmlConvert::Ptr = SharedPtr<XmlConvert>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlConvert](../)
 * Namespace [System::Xml](../../)

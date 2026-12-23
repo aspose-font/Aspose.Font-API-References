@@ -23,8 +23,8 @@ String System::Net::Http::Headers::RangeHeaderValue::get_Unit()
 ## 备注
 
 
-获取单位。
-## 另见
+获取一个单位。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RangeHeaderValue](../)

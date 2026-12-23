@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_mediumblue/
 ## Brushes::get_MediumBlue method
 
 
-返回十六进制值为 #FF0000CD 的实心填充颜色。
+返回十六进制值为 #FF0000CD 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumBlue()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeList::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeList::get_Count 方法。返回 C++ 中 XmlNodeList 的节点数。"
+description: "System::Xml::XmlNodeList::get_Count 方法。 返回 C++ 中 XmlNodeList 的节点数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlnodelist/get_count/
@@ -21,7 +21,7 @@ virtual int32_t System::Xml::XmlNodeList::get_Count()=0
 
 [XmlNodeList](../) 中的节点数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeList](../)
 * Namespace [System::Xml](../../)

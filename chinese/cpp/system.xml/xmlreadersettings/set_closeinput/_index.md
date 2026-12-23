@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/set_closeinput/
 ## XmlReaderSettings::set_CloseInput method
 
 
-设置一个指示在读取器关闭时是否应关闭底层流或 TextReader 的值。
+设置一个值，指示在关闭读取器时是否应关闭底层流或 TextReader。
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_CloseInput(bool value)
@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_CloseInput(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

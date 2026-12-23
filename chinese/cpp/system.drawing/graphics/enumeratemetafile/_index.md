@@ -17,7 +17,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -37,7 +37,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -59,7 +59,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -79,7 +79,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -101,7 +101,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -120,7 +120,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -141,7 +141,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -160,7 +160,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -181,7 +181,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -200,7 +200,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -220,7 +220,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)
@@ -239,7 +239,7 @@ void System::Drawing::Graphics::EnumerateMetafile(const SharedPtr<Imaging::Metaf
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Metafile](../../../system.drawing.imaging/metafile/)

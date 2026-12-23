@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/retryafter/
 ## RetryAfter field
 
 
-该 'Retry-After' 头部名称。
+该 'Retry-After' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::RetryAfter
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

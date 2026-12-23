@@ -1,6 +1,6 @@
 ---
 title: "System::Object::Lock 方法"
-linktitle: "Lock"
+linktitle: "锁定"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Object::Lock 方法。实现 C# lock() 语句的锁定。可直接调用或在 C++ 中使用 LockContext 哨兵对象。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system/object/lock/
 void System::Object::Lock()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

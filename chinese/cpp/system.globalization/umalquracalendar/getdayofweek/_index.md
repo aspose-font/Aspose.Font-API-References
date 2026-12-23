@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::GetDayOfWeek 方法"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::UmAlQuraCalendar::GetDayOfWeek 方法。获取指定时间点的星期几（C++）。"
+description: "System::Globalization::UmAlQuraCalendar::GetDayOfWeek 方法。获取 C++ 中指定时间点的星期几。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/umalquracalendar/getdayofweek/
@@ -23,9 +23,9 @@ DayOfWeek System::Globalization::UmAlQuraCalendar::GetDayOfWeek(DateTime time) c
 
 ### ReturnValue
 
-传入时间点对应的星期几。
+传入时间点的星期几。
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../../system/dayofweek/)
 * Class [DateTime](../../../system/datetime/)

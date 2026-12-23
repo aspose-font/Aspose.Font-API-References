@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.sources/filesystemstreamsource/set_filename/
 设置文件名。
 
 ```cpp
-void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(System::String value)
+void Aspose::Font::Sources::FileSystemStreamSource::set_FileName(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileSystemStreamSource](../)

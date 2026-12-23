@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_Groups 方法"
 linktitle: "get_Groups"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::get_Groups 方法。返回模式编译后所有组的值，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchema::get_Groups 方法。返回模式中所有组在模式编译后（post-schema-compilation）的值，适用于 C++。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml.schema/xmlschema/get_groups/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschema/get_groups/
 ## XmlSchema::get_Groups method
 
 
-返回模式中所有组的编译后值。
+返回模式编译后所有组的值。
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_Groups()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_Groups()
 
 一个包含模式中所有组的 [XmlSchemaObjectTable](../../xmlschemaobjecttable/) 集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectTable](../../xmlschemaobjecttable/)

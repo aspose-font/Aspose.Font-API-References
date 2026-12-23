@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PrinterResolution 类"
 linktitle: "PrinterResolution"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PrinterResolution 类。表示打印机的分辨率。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Drawing::Printing::PrinterResolution 类。表示打印机的分辨率。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.drawing.printing/printerresolution/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.printing/printerresolution/
 ## PrinterResolution class
 
 
-表示打印机的分辨率。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+表示打印机的分辨率。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针在函数参数中传递。
 
 ```cpp
 class PrinterResolution : public System::Object
@@ -24,7 +24,7 @@ class PrinterResolution : public System::Object
 | [get_Y](./get_y/)() const | 返回垂直分辨率。 |
 | [set_X](./set_x/)(int) | 设置水平分辨率。 |
 | [set_Y](./set_y/)(int) | 设置垂直分辨率。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Drawing::Printing](../)

@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleTypeList::get_It
 
 ### ReturnValue
 
-simple type list 的类型名称。
+simple type 列表的类型名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

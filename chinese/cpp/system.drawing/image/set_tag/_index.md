@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::set_Tag 方法"
 linktitle: "set_Tag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::set_Tag 方法。设置一个对象，为图像提供额外的数据，在 C++ 中。"
+description: "System::Drawing::Image::set_Tag 方法。设置一个提供图像附加数据的对象（在 C++ 中）。"
 type: docs
-weight: 2600
+weight: 2700
 url: /zh/cpp/system.drawing/image/set_tag/
 ---
 ## Image::set_Tag method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/set_tag/
 virtual void System::Drawing::Image::set_Tag(const System::SharedPtr<System::Object> tag)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

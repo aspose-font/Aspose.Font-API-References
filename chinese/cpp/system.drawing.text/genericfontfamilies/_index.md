@@ -22,9 +22,9 @@ enum class GenericFontFamilies
 | --- | --- | --- |
 | Serif | 0 | Serif 字体族。 |
 | SansSerif | 1 | Sans Serif 字体族。 |
-| Monospace | 2 | Monospace 字体族。 |
+| 等宽 | 2 | 等宽字体族。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Text](../)
 * Library [Aspose.Font for C++](../../)

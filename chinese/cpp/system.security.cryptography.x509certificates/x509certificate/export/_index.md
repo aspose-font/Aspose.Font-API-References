@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method"
 linktitle: "Export"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method。使用指定的格式将当前对象导出为字节数组。此功能在 C++ 中未实现。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export 方法。使用指定的格式将当前对象导出为字节数组。此功能在 C++ 中未实现。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/export/
@@ -25,7 +25,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 表示当前对象的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Enum [X509ContentType](../../x509contenttype/)
@@ -51,7 +51,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 表示当前对象的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Enum [X509ContentType](../../x509contenttype/)
@@ -78,7 +78,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 表示当前对象的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Enum [X509ContentType](../../x509contenttype/)

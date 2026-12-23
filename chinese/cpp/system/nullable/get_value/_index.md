@@ -21,7 +21,7 @@ T System::Nullable<T>::get_Value() const
 
 当前对象表示的值
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

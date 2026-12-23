@@ -24,9 +24,9 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 ### ReturnValue
 
-如果签名检查成功则为 true，否则为 false。
+如果签名检查成功则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [AsymmetricSignatureDeformatter](../)
@@ -49,9 +49,9 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 ### ReturnValue
 
-如果签名检查成功则为 true，否则为 false。
+如果签名检查成功则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HashAlgorithm](../../hashalgorithm/)

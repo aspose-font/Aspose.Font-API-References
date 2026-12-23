@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/toint32/
 static int32_t System::Decimal::ToInt32(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

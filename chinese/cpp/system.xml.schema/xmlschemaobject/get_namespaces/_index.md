@@ -19,9 +19,9 @@ SharedPtr<System::Xml::Serialization::XmlSerializerNamespaces> System::Xml::Sche
 
 ### ReturnValue
 
-用于模式对象的 XmlSerializerNamespaces 实例。
+模式对象的 XmlSerializerNamespaces 实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSerializerNamespaces](../../../system.xml.serialization/xmlserializernamespaces/)

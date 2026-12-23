@@ -19,9 +19,9 @@ void System::Xml::XmlParserContext::set_NameTable(const SharedPtr<XmlNameTable> 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlNameTable\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlNameTable\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

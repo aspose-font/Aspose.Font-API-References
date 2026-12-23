@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept 方法"
 linktitle: "get_Accept"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept 方法。RTTI 信息（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_accept/
@@ -19,12 +19,12 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<MediaTypeWithQuali
 
 ### ReturnValue
 
-'Accept' 标头的值。
+‘Accept’ 头的一个值。
 ## 备注
 
 
-返回 'Accept' 标头的值。
-## 另见
+返回 ‘Accept’ 头的值。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

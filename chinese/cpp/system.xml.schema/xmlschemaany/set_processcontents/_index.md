@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaany/set_processcontents/
 ## XmlSchemaAny::set_ProcessContents method
 
 
-设置有关应用程序或 XML 处理器应如何处理针对 **any** 元素指定的 XML 文档验证的信息。
+设置信息，说明应用程序或 XML 处理器应如何处理针对 **any** 元素指定的 XML 文档验证。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAny::set_ProcessContents(XmlSchemaContentProcessing value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaAny::set_ProcessContents(XmlSchemaContentProc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaContentProcessing | 要设置的值。 |
+| value | XmlSchemaContentProcessing | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/)
 * Class [XmlSchemaAny](../)

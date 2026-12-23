@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/set_digestvalue/
 void System::Security::Cryptography::Xml::Reference::set_DigestValue(ArrayPtr<uint8_t> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Reference](../)

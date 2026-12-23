@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/get_transformchain/
 SharedPtr<TransformChain> System::Security::Cryptography::Xml::Reference::get_TransformChain()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformChain](../../transformchain/)

@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_RemoteCertificate 方法"
 linktitle: "get_RemoteCertificate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::get_RemoteCertificate 方法。返回在 C++ 中用于验证远程端点的证书。"
+description: "System::Net::Security::SslStream::get_RemoteCertificate 方法. 返回在 C++ 中用于验证远程端点的证书。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.net.security/sslstream/get_remotecertificate/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::Security::Cryptography::X509Certificates::X509
 
 用于验证远程端点的证书。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../../../system.security.cryptography.x509certificates/x509certificate/)

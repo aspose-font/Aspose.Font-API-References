@@ -4,7 +4,7 @@ linktitle: "MidpointRounding"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::MidpointRounding 枚举。指定 C++ 中四舍五入函数的行为。"
 type: docs
-weight: 8300
+weight: 9300
 url: /zh/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum
@@ -23,7 +23,7 @@ enum class MidpointRounding
 | ToEven | 0 | 四舍五入到最近的偶数。 |
 | AwayFromZero | 1 | 四舍五入到远离零的最近数字。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

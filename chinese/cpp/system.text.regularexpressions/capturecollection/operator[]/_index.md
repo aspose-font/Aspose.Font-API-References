@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/capturecollection/operator[]/
 vector_t::reference System::Collections::Generic::List<CapturePtr>::operator[](int index)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CaptureCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)
@@ -30,7 +30,7 @@ vector_t::reference System::Collections::Generic::List<CapturePtr>::operator[](i
 vector_t::const_reference System::Collections::Generic::List<CapturePtr>::operator[](int index) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CaptureCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

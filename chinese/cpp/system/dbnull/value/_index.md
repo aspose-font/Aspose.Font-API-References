@@ -1,8 +1,8 @@
 ---
-title: "System::DBNull::Value 字段"
+title: "System::DBNull::Value field"
 linktitle: "值"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DBNull::Value 字段。C++ 中指向 DBNull 实例的共享指针。"
+description: "System::DBNull::Value field. 在 C++ 中，指向 DBNull 实例的共享指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system/dbnull/value/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/dbnull/value/
 static const System::SharedPtr<DBNull> System::DBNull::Value
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DBNull](../)
 * Namespace [System](../../)

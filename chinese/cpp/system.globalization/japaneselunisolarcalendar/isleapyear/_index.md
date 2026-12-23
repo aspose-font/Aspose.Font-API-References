@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear 方法"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear 方法。检查该年是否为闰年（在 C++ 中）。"
+description: "System::Globalization::JapaneseLunisolarCalendar::IsLeapYear 方法。检查该年份在 C++ 中是否为闰年。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/japaneselunisolarcalendar/isleapyear/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -49,7 +49,7 @@ bool System::Globalization::JapaneseLunisolarCalendar::IsLeapYear(int year, int 
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

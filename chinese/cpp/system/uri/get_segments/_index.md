@@ -2,7 +2,7 @@
 title: "System::Uri::get_Segments 方法"
 linktitle: "get_Segments"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_Segments 方法。返回一个字符串数组，包含当前对象表示的 URI 的路径段（C++）。"
+description: "System::Uri::get_Segments 方法。返回一个字符串数组，包含当前对象在 C++ 中所表示的 URI 的路径段。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/uri/get_segments/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_segments/
 ArrayPtr<String> System::Uri::get_Segments() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../../string/)

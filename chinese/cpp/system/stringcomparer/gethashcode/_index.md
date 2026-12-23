@@ -2,7 +2,7 @@
 title: "System::StringComparer::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StringComparer::GetHashCode 方法。获取字符串的哈希码（在 C++ 中）。"
+description: "System::StringComparer::GetHashCode 方法。获取字符串的哈希码（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system/stringcomparer/gethashcode/
@@ -19,13 +19,13 @@ virtual int System::StringComparer::GetHashCode(String obj) const override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | String | [String](../../string/) 用于计算哈希码。 |
+| obj | String | [字符串](../../string/) 用于计算哈希码。 |
 
 ### ReturnValue
 
-已为 **obj** 计算哈希码。
+为 **obj** 计算的哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [StringComparer](../)

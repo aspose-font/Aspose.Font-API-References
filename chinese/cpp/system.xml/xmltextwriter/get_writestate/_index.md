@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_WriteState 方法"
 linktitle: "get_WriteState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::get_WriteState 方法。返回写入器在 C++ 中的状态。"
+description: "System::Xml::XmlTextWriter::get_WriteState 方法。返回 C++ 中写入器的状态。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmltextwriter/get_writestate/
@@ -19,9 +19,9 @@ System::Xml::WriteState System::Xml::XmlTextWriter::get_WriteState() override
 
 ### ReturnValue
 
-[WriteState](../../writestate/) 枚举值之一。
+[WriteState](../../writestate/) 值之一。
 
-## 另见
+## 另请参阅
 
 * Enum [WriteState](../../writestate/)
 * Class [XmlTextWriter](../)

@@ -19,9 +19,9 @@ virtual SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaContentModel::
 
 ### ReturnValue
 
-提供类型的内容。
+提供该类型的内容。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaContent](../../xmlschemacontent/)

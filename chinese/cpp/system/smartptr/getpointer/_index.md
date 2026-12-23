@@ -10,7 +10,7 @@ url: /zh/cpp/system/smartptr/getpointer/
 ## SmartPtr::GetPointer method
 
 
-获取指向的对象（如果有）或 nullptr。与 [get()](../get/) 相同。
+获取指向的对象（如果有）或 nullptr。等同于 [get()](../get/)。
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::GetPointer() const
@@ -21,7 +21,7 @@ Pointee_ * System::SmartPtr<T>::GetPointer() const
 
 指向被引用对象的原始指针（如果有）或 nullptr。
 
-## 另见
+## 另请参阅
 
 * Typedef [Pointee_](../pointee_/)
 * Class [SmartPtr](../)

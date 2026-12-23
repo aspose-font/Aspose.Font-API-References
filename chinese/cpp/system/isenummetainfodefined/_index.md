@@ -4,7 +4,7 @@ linktitle: "已定义枚举元信息"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 IsEnumMetaInfoDefined 方法。"
 type: docs
-weight: 22500
+weight: 24200
 url: /zh/cpp/system/isenummetainfodefined/
 ---
 ## System::IsEnumMetaInfoDefined(T) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/isenummetainfodefined/
 template<class T> static bool System::IsEnumMetaInfoDefined(T value)
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -29,7 +29,7 @@ template<class T> static bool System::IsEnumMetaInfoDefined(T value)
 template<class T> static bool System::IsEnumMetaInfoDefined(T value)
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

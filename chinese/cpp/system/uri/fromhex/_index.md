@@ -19,13 +19,13 @@ static int32_t System::Uri::FromHex(char16_t digit)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| digit | char16_t | 要转换的十六进制数字 |
+| 数字 | char16_t | 要转换的十六进制数字 |
 
 ### ReturnValue
 
-包含与指定十六进制数字对应的数值的值
+包含与指定十六进制数字对应的数字的值
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

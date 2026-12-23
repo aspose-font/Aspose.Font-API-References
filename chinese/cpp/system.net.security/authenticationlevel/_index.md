@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticationLevel 枚举"
+title: "System::Net::Security::AuthenticationLevel enum"
 linktitle: "AuthenticationLevel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::AuthenticationLevel 枚举。C++ 中针对 WebRequest 的特定身份验证标志。"
+description: "System::Net::Security::AuthenticationLevel enum. C++ 中特定于 WebRequest 的身份验证标志。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.security/authenticationlevel/
@@ -24,7 +24,7 @@ enum class AuthenticationLevel
 | MutualAuthRequested | 1 | 如果服务器未通过身份验证，请求不会失败。 |
 | MutualAuthRequired | 2 | 当服务器未通过身份验证时，当前应用程序将收到 'IOException'。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Security](../)
 * Library [Aspose.Font for C++](../../)

@@ -21,14 +21,14 @@ bool System::Globalization::Calendar::IsValidDay(int year, int month, int day, i
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
+| 天 | int | 天。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
-如果值有效则返回 true。
+如果值有效，则为 True。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

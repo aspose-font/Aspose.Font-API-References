@@ -2,7 +2,7 @@
 title: "System::Nullable::operator<= 方法"
 linktitle: "operator<="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Nullable::operator<= 方法。通过在 C++ 中对这些值应用 operator<=()，确定当前对象表示的值是否小于或等于指定的 Nullable 对象表示的值。"
+description: "System::Nullable::operator<= 方法。通过对这些值应用 operator<=()，确定当前对象表示的值是否小于或等于指定的 Nullable 对象表示的值（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system/nullable/operator_=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/nullable/operator_=/
 ## Nullable::operator<=(const Nullable\<T1\>\&) const method
 
 
-确定当前对象表示的值是否通过应用 [operator<=()](./) 小于或等于指定的 [Nullable](../) 对象表示的值。
+通过对这些值应用 [operator<=()](./)，确定当前对象表示的值是否小于或等于指定的 [Nullable](../) 对象表示的值。
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator<=(const Nullable<T1> &other) const
@@ -29,16 +29,15 @@ template<typename T1> bool System::Nullable<T>::operator<=(const Nullable<T1> &o
 
 如果当前对象表示的值小于或等于指定的 [Nullable](../) 对象表示的值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator<=(const T1\&) const method
 
 
-通过对这些值应用 [operator<=()](./) 来确定当前对象表示的值是否小于或等于指定的值。
+通过对这些值应用 [operator<=()](./)，确定当前对象表示的值是否小于或等于指定的值。
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator<=(const T1 &other) const
@@ -55,9 +54,9 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 ### ReturnValue
 
-如果当前对象表示的值小于或等于指定的值，则为 true；否则为 false。
+如果当前对象表示的值小于或等于指定的值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -71,24 +70,24 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 bool System::Nullable<T>::operator<=(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 title: System::Nullable::operator>= 方法
-链接标题: operator>=
-次标题: Aspose.Font for C++
-description: 'System::Nullable::operator>= 方法。确定当前对象表示的值是否大于或等于由指定的 Nullable 对象表示的值，方法是对这些值在 C++ 中应用 operator>=()。'
-类型: 文档
-weight: 2100
+linktitle: operator>=
+second_title: Aspose.Font 用于 C++
+description: 'System::Nullable::operator>= 方法。通过对这些值应用 operator>=()，确定当前对象表示的值是否大于或等于指定的 Nullable 对象表示的值（C++）。'
+type: 文档
+权重: 2100
 url: /cpp/system/nullable/operator_=/
 ---
 ## Nullable::operator>=(const Nullable\<T1\>\&) const method
 
 
-通过对这些值应用 [operator>=()](./) 来确定当前对象表示的值是否大于或等于指定的 [Nullable](../) 对象表示的值。
+确定当前对象表示的值是否大于或等于指定的 [Nullable](../) 对象表示的值，方法是对这些值应用 [operator>=()](./)。
 
 ```cpp
 template<typename T1> bool System::Nullable<T>::operator>=(const Nullable<T1> &other) const
@@ -105,18 +104,17 @@ template<typename T1> bool System::Nullable<T>::operator>=(const Nullable<T1> &o
 
 ### ReturnValue
 
-如果当前对象表示的值大于或等于指定的 [Nullable](../) 对象表示的值，则为 true；否则为 false。
+如果当前对象表示的值大于或等于指定的 [Nullable](../) 对象表示的值，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator>=(const T1\&) const method
 
 
-通过对这些值应用 [operator>=()](./) 来确定当前对象表示的值是否大于或等于指定对象表示的值。
+确定当前对象表示的值是否大于或等于指定对象表示的值，方法是对这些值应用 [operator>=()](./)。
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator>=(const T1 &other) const
@@ -125,17 +123,17 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | 参数 | 描述 |
 | --- | --- |
-| T1 | 用于与当前对象表示的值进行比较的值的底层类型 |
+| T1 | 用于与当前对象表示的值进行比较的底层类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 其他 | const T1\& | 用于与当前对象进行比较的对象的常量引用 |
+| 其他 | const T1\& | 用于与当前对象比较的对象的常量引用。 |
 
 ### ReturnValue
 
-如果当前对象表示的值大于或等于指定对象表示的值，则为 true；否则为 false。
+如果当前对象表示的值大于或等于指定对象表示的值，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -152,9 +150,9 @@ bool System::Nullable<T>::operator>=(std::nullptr_t) const
 
 ### ReturnValue
 
-始终为 false
+始终为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -162,16 +160,16 @@ bool System::Nullable<T>::operator>=(std::nullptr_t) const
 ---
 title: System::Nullable::operator|= 方法
 linktitle: operator|=
-次标题: Aspose.Font for C++
-description: 'System::Nullable::operator|= 方法。使用指定的值作为右侧参数，在 C++ 中对当前对象表示的值应用 operator|=()。'
-类型: 文档
+second_title: Aspose.Font 用于 C++
+description: 'System::Nullable::operator|= 方法。对当前对象表示的值应用 operator|=()，使用指定的值作为右侧参数（C++）。'
+type: 文档
 weight: 2200
 url: /cpp/system/nullable/operator_=/
 ---
 ## Nullable::operator|= method
 
 
-使用指定的值作为右侧参数，对当前对象表示的值应用 [operator|=()](./)。
+对当前对象表示的值应用 [operator|=()](./)，使用指定的值作为右侧参数。
 
 ```cpp
 template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>::type System::Nullable<T>::operator|=(bool other)
@@ -180,7 +178,7 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 | 参数 | 描述 |
 | --- | --- |
-| T1 | 使 SFINAE 工作的模板参数。 |
+| T1 | 用于使 SFINAE 工作的模板参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -190,9 +188,8 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 对自身的引用。
 
-## 另见
+## 另请参阅
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

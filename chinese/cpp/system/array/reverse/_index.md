@@ -4,7 +4,7 @@ linktitle: "Reverse"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::Reverse method. 在 C++ 中反转指定数组中的元素。"
 type: docs
-weight: 5700
+weight: 5900
 url: /zh/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -21,7 +21,7 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | 目标数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Array](../)
@@ -40,10 +40,10 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | 目标数组 |
-| startIndex | int | 数组中反转范围开始的索引 |
-| count | int | 要反转的范围大小 |
+| startIndex | int | [Index](../../index/) 在数组中反转范围开始的位置 |
+| count | int | 要反转的范围的大小 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Array](../)

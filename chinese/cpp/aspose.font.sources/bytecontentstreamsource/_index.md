@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource 类"
+title: "Aspose::Font::Sources::ByteContentStreamSource class"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource 类。表示基于内容流的流源（在 C++ 中）。"
+description: "Aspose::Font::Sources::ByteContentStreamSource 类。表示基于内容流的 C++ 流源。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -20,10 +20,10 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | 方法 | 描述 |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | 初始化新的 [ByteContentStreamSource](./) 对象。 |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | 初始化新的 [ByteContentStreamSource](./) 对象。 |
 | [Clone](./clone/)() override | 克隆 [ByteContentStreamSource](./) 对象。 |
-| [GetFontStream](./getfontstream/)() override | 返回字体文件流。使用后请记得关闭流。 |
-## 另见
+| [GetFontStream](./getfontstream/)() override | 返回字体文件流。使用后别忘了关闭流。 |
+## 另请参阅
 
 * Class [StreamSource](../streamsource/)
 * Namespace [Aspose::Font::Sources](../)

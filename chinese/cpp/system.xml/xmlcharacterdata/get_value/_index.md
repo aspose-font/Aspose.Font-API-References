@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::get_Value 方法"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlCharacterData::get_Value 方法。 在 C++ 中返回节点的值。"
+description: "System::Xml::XmlCharacterData::get_Value 方法。在 C++ 中，返回节点的值。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlcharacterdata/get_value/
@@ -21,7 +21,7 @@ String System::Xml::XmlCharacterData::get_Value() override
 
 节点的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

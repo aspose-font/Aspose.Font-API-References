@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::DeriveBytes::GetBytes method"
+title: "System::Security::Cryptography::DeriveBytes::GetBytes 方法"
 linktitle: "GetBytes"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Security::Cryptography::DeriveBytes::GetBytes 方法。C++ 中的 RTTI 信息。"
@@ -23,8 +23,8 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::DeriveBytes::GetBytes(
 ## 备注
 
 
-用伪随机密钥字节填充现有数组元素。
-## 另见
+使用伪随机密钥字节填充现有数组元素。
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [DeriveBytes](../)

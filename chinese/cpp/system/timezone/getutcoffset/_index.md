@@ -2,7 +2,7 @@
 title: "System::TimeZone::GetUtcOffset 方法"
 linktitle: "GetUtcOffset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZone::GetUtcOffset 方法。返回指定本地时间在 C++ 中的 UTC 偏移量。"
+description: "System::TimeZone::GetUtcOffset 方法。返回指定本地时间的 UTC 偏移量（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system/timezone/getutcoffset/
@@ -25,7 +25,7 @@ virtual TimeSpan System::TimeZone::GetUtcOffset(DateTime time)=0
 
 指定本地时间的 UTC 偏移量
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../../datetime/)

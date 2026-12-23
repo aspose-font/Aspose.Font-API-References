@@ -4,7 +4,7 @@ linktitle: "get_IsAbstract"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_IsAbstract 方法。获取一个值，指示该类型是否为抽象且必须在 C++ 中被重写。"
 type: docs
-weight: 1600
+weight: 1700
 url: /zh/cpp/system/typeinfo/get_isabstract/
 ---
 ## TypeInfo::get_IsAbstract method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/get_isabstract/
 bool System::TypeInfo::get_IsAbstract() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

@@ -19,9 +19,9 @@ void System::Net::Cookie::set_Version(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 必须设置的值。 |
+| value | int32_t | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

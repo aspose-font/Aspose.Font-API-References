@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::FromResult 方法"
 linktitle: "FromResult"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::FromResult 方法。创建一个已成功完成并具有指定结果的任务（C++）。"
+description: "System::Threading::Tasks::FromResult 方法。创建一个已成功完成并带有指定结果的任务（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.threading.tasks/fromresult/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/fromresult/
 ## System::Threading::Tasks::FromResult method
 
 
-创建一个已成功完成并具有指定结果的任务。
+创建一个已成功完成并带有指定结果的任务。
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromResult(TResult result)
@@ -29,7 +29,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromResul
 
 已成功完成的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Namespace [System::Threading::Tasks](../)

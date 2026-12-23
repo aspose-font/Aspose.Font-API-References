@@ -19,9 +19,9 @@ bool System::Net::Cookie::get_HttpOnly() const
 
 ### ReturnValue
 
-‘HttpOnly’ 属性的值。
+'HttpOnly' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

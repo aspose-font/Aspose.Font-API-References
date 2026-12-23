@@ -25,7 +25,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::DecryptValue(ByteArray
 
 解密后的数据以字节数组格式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [RSA](../)

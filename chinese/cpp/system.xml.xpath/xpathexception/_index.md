@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.xpath/xpathexception/
 
 
 ```cpp
-using System::Xml::XPath::XPathException =  System::ExceptionWrapper<Details_XPathException>
+using System::Xml::XPath::XPathException = System::ExceptionWrapper<Details_XPathException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::XPath](../)
 * Library [Aspose.Font for C++](../../)

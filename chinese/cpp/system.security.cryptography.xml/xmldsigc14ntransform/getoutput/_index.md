@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigc14ntransform/getoutput/
 SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigC14NTransform::GetOutput() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -32,10 +31,9 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigC14NTransform::Get
 SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigC14NTransform::GetOutput(const TypeInfo &type) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

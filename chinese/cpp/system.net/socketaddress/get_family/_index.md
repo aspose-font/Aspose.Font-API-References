@@ -24,7 +24,7 @@ Sockets::AddressFamily System::Net::SocketAddress::get_Family()
 
 
 返回地址族。
-## 另见
+## 另请参阅
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)
 * Class [SocketAddress](../)

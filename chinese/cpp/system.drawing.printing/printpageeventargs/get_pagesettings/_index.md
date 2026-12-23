@@ -17,7 +17,7 @@ SharedPtr<PageSettings> System::Drawing::Printing::PrintPageEventArgs::get_PageS
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PageSettings](../../pagesettings/)

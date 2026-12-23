@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.security/sslstream/get_canread/
 ## SslStream::get_CanRead method
 
 
-确定流是否可读取。
+确定流是否可读。
 
 ```cpp
 bool System::Net::Security::SslStream::get_CanRead() const override
@@ -19,9 +19,9 @@ bool System::Net::Security::SslStream::get_CanRead() const override
 
 ### ReturnValue
 
-如果流可读取则为 True；否则为 False
+如果流可读则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

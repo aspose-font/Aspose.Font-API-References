@@ -24,7 +24,7 @@ HttpRequestCacheLevel System::Net::Cache::HttpRequestCachePolicy::get_Level() co
 
 
 获取指定的 [HttpRequestCacheLevel](../../httprequestcachelevel/) 值。
-## 另见
+## 另请参阅
 
 * Enum [HttpRequestCacheLevel](../../httprequestcachelevel/)
 * Class [HttpRequestCachePolicy](../)

@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi 方法"
 linktitle: "PtrToStringAnsi"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi 方法。创建一个托管 String，来源于 C++ 中未托管的零终止 UTF8 字符串。"
+description: "System::Runtime::InteropServices::Marshal::PtrToStringAnsi 方法。创建一个托管 String，来源于 C++ 中的非托管零终止 UTF8 字符串。"
 type: docs
-weight: 500
+weight: 600
 url: /zh/cpp/system.runtime.interopservices/marshal/ptrtostringansi/
 ---
 ## Marshal::PtrToStringAnsi(IntPtr) method
 
 
-从未管理的零终止 UTF8 字符串创建受管理的 [String](../../../system/string/)。
+从未终止的 UTF8 字符串创建受管 [String](../../../system/string/)。
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr ptr)
@@ -23,9 +23,9 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr 
 
 ### ReturnValue
 
-托管字符串。
+受管字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Marshal](../)
@@ -34,7 +34,7 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr 
 ## Marshal::PtrToStringAnsi(IntPtr, int) method
 
 
-从未管理的 UTF8 字符串创建受管理的 [String](../../../system/string/)。
+从 UTF8 字符串创建受管 [String](../../../system/string/)。
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr ptr, int length)
@@ -44,13 +44,13 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringAnsi(IntPtr 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | ptr | IntPtr | 指向非托管字符串的指针。 |
-| 长度 | int | 未托管字符串的长度。 |
+| 长度 | int | 未受管字符串的长度。 |
 
 ### ReturnValue
 
-托管字符串。
+受管字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Marshal](../)

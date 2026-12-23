@@ -19,9 +19,9 @@ void System::Net::FileWebRequest::set_ContentType(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的 MIME 类型。 |
+| value | 字符串 | 要设置的 MIME 类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileWebRequest](../)

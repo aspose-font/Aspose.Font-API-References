@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::get_Name 方法"
+title: "System::Net::Http::Headers::ProductHeaderValue::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::get_Name 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Http::Headers::ProductHeaderValue::get_Name method. C++ 中的 RTTI 信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/productheadervalue/get_name/
@@ -19,12 +19,12 @@ String System::Net::Http::Headers::ProductHeaderValue::get_Name()
 
 ### ReturnValue
 
-产品令牌名称。
+产品标记的名称。
 ## 备注
 
 
-返回产品令牌名称。
-## 另见
+返回产品标记的名称。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)

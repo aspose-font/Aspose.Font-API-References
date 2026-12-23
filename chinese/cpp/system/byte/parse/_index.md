@@ -19,13 +19,13 @@ static uint8_t System::Byte::Parse(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 
 ### ReturnValue
 
-等于指定字符串所表示数字的 8 位无符号整数。
+等于由指定字符串表示的数字的 8 位无符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Byte](../)
@@ -40,7 +40,7 @@ static uint8_t System::Byte::Parse(const String &value)
 static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -57,7 +57,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globaliz
 static uint8_t System::Byte::Parse(const String &value, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -77,14 +77,14 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
-等于指定字符串所表示数字的 8 位无符号整数。
+等于由指定字符串表示的数字的 8 位无符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -101,7 +101,7 @@ static uint8_t System::Byte::Parse(const String &value, const SharedPtr<IFormatP
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -119,7 +119,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -140,15 +140,15 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
-| styles | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，指定数字字符串表示的允许样式。 |
+| value | const String\& | 待转换的字符串。 |
+| 样式 | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，用于指定数字字符串表示的允许样式。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
-等于指定字符串所表示数字的 8 位无符号整数。
+等于由指定字符串表示的数字的 8 位无符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -166,7 +166,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 static uint8_t System::Byte::Parse(const String &value, Globalization::NumberStyles styles, std::nullptr_t=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -182,7 +182,7 @@ static uint8_t System::Byte::Parse(const String &value, Globalization::NumberSty
 static uint8_t System::Byte::Parse(const String &value, std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Byte](../)

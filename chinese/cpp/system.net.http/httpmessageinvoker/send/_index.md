@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::HttpMessageInvoker::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMessageInvoker::Send 方法。 在 C++ 中发送指定的请求。"
+description: "System::Net::Http::HttpMessageInvoker::Send 方法。以 C++ 发送指定的请求。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http/httpmessageinvoker/send/
@@ -25,7 +25,7 @@ virtual System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpMessageInv
 
 HTTP 响应消息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpResponseMessage](../../httpresponsemessage/)

@@ -2,7 +2,7 @@
 title: "System::Runtime::InteropServices::Marshal::AllocHGlobal 方法"
 linktitle: "AllocHGlobal"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::AllocHGlobal 方法。分配 C++ 中的未托管内存。"
+description: "System::Runtime::InteropServices::Marshal::AllocHGlobal 方法。在 C++ 中，分配未托管内存。"
 type: docs
 weight: 100
 url: /zh/cpp/system.runtime.interopservices/marshal/allochglobal/
@@ -25,7 +25,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::AllocHGlobal(int32_t by
 
 指向已分配内存的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)
@@ -48,7 +48,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::AllocHGlobal(IntPtr byt
 
 指向已分配内存的指针。
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

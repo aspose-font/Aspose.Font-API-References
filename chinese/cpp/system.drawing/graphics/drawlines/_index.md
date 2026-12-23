@@ -20,9 +20,9 @@ void System::Drawing::Graphics::DrawLines(const SharedPtr<Pen> &pen, const Syste
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 绘制线条时使用的笔 |
-| points | const System::ArrayPtr\<System::Drawing::Point\>\& | [Array](../../../system/array/) 要连接的点的数组 |
+| points | const System::ArrayPtr\<System::Drawing::Point\>\& | 用于连接的点的 [Array](../../../system/array/) |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -44,9 +44,9 @@ void System::Drawing::Graphics::DrawLines(const SharedPtr<Pen> &pen, const Syste
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 绘制线条时使用的笔 |
-| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | [Array](../../../system/array/) 要连接的点的数组 |
+| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | 用于连接的点的 [Array](../../../system/array/) |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

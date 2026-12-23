@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dataobject/set_id/
 void System::Security::Cryptography::Xml::DataObject::set_Id(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DataObject](../)

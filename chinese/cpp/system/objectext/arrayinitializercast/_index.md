@@ -10,7 +10,7 @@ url: /zh/cpp/system/objectext/arrayinitializercast/
 ## ObjectExt::ArrayInitializerCast method
 
 
-转换数组基本值（C# 会隐式执行，但 C++ 显然不会）。
+转换数组的基本值（C# 会隐式完成，但 C++ 显然不会）。
 
 ```cpp
 template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To>::value), std::array<To, sizeof...(From)>>::type System::ObjectExt::ArrayInitializerCast(From ...args)
@@ -24,13 +24,13 @@ template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| args | 来自 ... | 要转换并推入目标数组的值。 |
+| args | 来自 … | 要转换并推入目标数组的值。 |
 
 ### ReturnValue
 
 [Array](../../array/) containing converted copies of all arguments in the same order.
 
-## 另见
+## 另请参阅
 
 * Class [ObjectExt](../)
 * Namespace [System](../../)

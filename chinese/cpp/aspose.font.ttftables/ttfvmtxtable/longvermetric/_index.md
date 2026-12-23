@@ -24,7 +24,7 @@ class LongVerMetric : public System::Object,
 | [get_AdvanceHeight](./get_advanceheight/)() const | 获取前进高度值。 |
 | [get_TopSideBearing](./get_topsidebearing/)() const | 获取顶部侧边距值。 |
 | [LongVerMetric](./longvermetric/)() |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [TtfVmtxTable](../)

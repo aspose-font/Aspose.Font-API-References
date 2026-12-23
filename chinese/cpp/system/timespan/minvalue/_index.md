@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/minvalue/
 static const TimeSpan System::TimeSpan::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

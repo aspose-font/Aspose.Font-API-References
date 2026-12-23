@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::get_HasValue() override
 
 **true** if the node on which the reader is currently positioned can have a **Value**; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

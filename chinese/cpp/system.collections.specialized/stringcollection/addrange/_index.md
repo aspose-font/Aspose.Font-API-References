@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::AddRange 方法"
+title: "System::Collections::Specialized::StringCollection::AddRange method"
 linktitle: "AddRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::AddRange 方法。向容器中添加元素（C++）。"
+description: "System::Collections::Specialized::StringCollection::AddRange method. 在 C++ 中向容器添加元素。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.specialized/stringcollection/addrange/
@@ -19,9 +19,9 @@ void System::Collections::Specialized::StringCollection::AddRange(const ArrayPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| range | const ArrayPtr\<System::String\>\& | 要插入的元素容器。 |
+| 范围 | const ArrayPtr\<System::String\>\& | 要插入的元素容器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

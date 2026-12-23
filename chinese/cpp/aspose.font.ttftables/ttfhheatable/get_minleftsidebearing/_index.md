@@ -20,7 +20,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_MinLeftSideBearing() const
 
 
 该 MinLeftSideBearing 值。
-## 另见
+## 另请参阅
 
 * Class [TtfHheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

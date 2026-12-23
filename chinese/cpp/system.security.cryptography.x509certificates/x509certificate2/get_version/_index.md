@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version 方法。获取证书格式版本（在 C++ 中）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version 方法。获取在 C++ 中的证书格式版本。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_version/
@@ -21,7 +21,7 @@ int32_t System::Security::Cryptography::X509Certificates::X509Certificate2::get_
 
 证书版本。
 
-## 另见
+## 另请参阅
 
 * Class [X509Certificate2](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

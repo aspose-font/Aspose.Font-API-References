@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::get_MemberType 方法"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_MemberType 方法。返回此已验证 XML 节点在 C++ 中的动态模式类型。"
+description: "System::Xml::Schema::XmlSchemaInfo::get_MemberType 方法。返回此已验证 XML 节点的动态模式类型（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemainfo/get_membertype/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaInfo::get_MemberTyp
 
 一个 [XmlSchemaSimpleType](../../xmlschemasimpletype/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

@@ -19,12 +19,11 @@ virtual void System::Security::Cryptography::X509Certificates::X509Extension::Co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) 用于复制数据的来源。 |
+| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) 用于复制数据的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

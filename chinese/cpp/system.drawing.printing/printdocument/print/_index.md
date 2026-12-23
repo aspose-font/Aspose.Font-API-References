@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Printing::PrintDocument::Print 方法"
-linktitle: "Print"
+linktitle: "打印"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Printing::PrintDocument::Print 方法。未在 C++ 中实现。"
 type: docs
@@ -17,7 +17,7 @@ void System::Drawing::Printing::PrintDocument::Print()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PrintDocument](../)
 * Namespace [System::Drawing::Printing](../../)

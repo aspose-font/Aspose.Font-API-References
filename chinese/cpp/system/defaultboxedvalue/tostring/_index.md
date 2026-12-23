@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DefaultBoxedValue::ToString 方法。返回 C++ 中装箱值的字符串表示形式。"
+description: "System::DefaultBoxedValue::ToString 方法。返回 C++ 中装箱值的字符串表示。"
 type: docs
 weight: 600
 url: /zh/cpp/system/defaultboxedvalue/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/defaultboxedvalue/tostring/
 String System::DefaultBoxedValue<T>::ToString() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DefaultBoxedValue](../)

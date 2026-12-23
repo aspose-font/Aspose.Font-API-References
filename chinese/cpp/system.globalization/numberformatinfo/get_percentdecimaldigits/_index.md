@@ -21,7 +21,7 @@ int System::Globalization::NumberFormatInfo::get_PercentDecimalDigits() const
 
 百分比值的小数位数。
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Specialized::StringCollection::Remove 方法。删除 C++ 中指定字符串的第一次出现。"
 type: docs
@@ -19,9 +19,9 @@ void System::Collections::Specialized::StringCollection::Remove(const System::St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::String\& | [String](../../../system/string/) 要删除。 |
+| value | const System::String\& | [String](../../../system/string/) 用于删除。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

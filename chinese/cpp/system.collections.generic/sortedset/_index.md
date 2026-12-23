@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::SortedSet 类"
 linktitle: "SortedSet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedSet 类。C++ 中 SortedSet 类的前向声明。"
+description: "System::Collections::Generic::SortedSet 类。C++ 中对 SortedSet 类的前向声明。"
 type: docs
-weight: 4400
+weight: 4900
 url: /zh/cpp/system.collections.generic/sortedset/
 ---
 ## SortedSet class
@@ -35,9 +35,9 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 ## 备注
 
 
-实现有序对象集合。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+实现一组有序对象。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../baseset/)
 * Namespace [System::Collections::Generic](../)

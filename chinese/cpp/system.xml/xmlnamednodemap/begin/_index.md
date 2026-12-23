@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamedNodeMap::begin 方法"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamedNodeMap::begin 方法。 在 C++ 中获取指向集合第一个元素的迭代器。"
+description: "System::Xml::XmlNamedNodeMap::begin 方法。获取 C++ 中集合第一个元素的迭代器。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlnamednodemap/begin/
@@ -21,7 +21,7 @@ iterator System::Xml::XmlNamedNodeMap::begin() const noexcept
 
 指向集合中第一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [XmlNamedNodeMap](../)

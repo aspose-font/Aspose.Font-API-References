@@ -4,7 +4,7 @@ linktitle: "Int16"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Int16 类。包含在 C++ 中处理 16 位整数的方法。"
 type: docs
-weight: 4000
+weight: 4400
 url: /zh/cpp/system/int16/
 ---
 ## Int16 class
@@ -40,7 +40,7 @@ class Int16
 | --- | --- |
 | static constexpr [MaxValue](./maxvalue/) | 可能的最大值。 |
 | static constexpr [MinValue](./minvalue/) | 可能的最小值。 |
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

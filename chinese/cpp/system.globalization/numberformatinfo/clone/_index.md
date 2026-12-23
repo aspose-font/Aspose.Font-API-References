@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::NumberFormatInfo::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::Clone 方法。克隆 C++ 中的格式信息。"
+description: "System::Globalization::NumberFormatInfo::Clone 方法。克隆格式信息（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.globalization/numberformatinfo/clone/
@@ -21,10 +21,9 @@ SharedPtr<Object> System::Globalization::NumberFormatInfo::Clone() override
 
 从当前的 [NumberFormatInfo](../) 复制的新对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

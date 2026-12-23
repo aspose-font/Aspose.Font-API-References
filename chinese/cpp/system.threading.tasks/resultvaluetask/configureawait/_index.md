@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait 方法"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait 方法。为此任务配置 awaiter（在 C++ 中）。"
+description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait 方法。为此任务配置 awaiter（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.threading.tasks/resultvaluetask/configureawait/
@@ -23,9 +23,9 @@ Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threadi
 
 ### ReturnValue
 
-ConfiguredResultValueTaskAwaitable<T> 一个对象，用于配置此任务的 awaiter 行为。
+ConfiguredResultValueTaskAwaitable<T> 一个用于配置此任务的 awaiter 行为的对象。
 
-## 另见
+## 另请参阅
 
 * Class [ConfiguredResultValueTaskAwaitable](../../../system.runtime.compilerservices/configuredresultvaluetaskawaitable/)
 * Class [ResultValueTask](../)

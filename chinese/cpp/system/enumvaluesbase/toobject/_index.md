@@ -20,13 +20,13 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 类型 | const TypeInfo\& | 要返回的枚举类型。 |
-| 值 | const SharedPtr\<Object\>\& | 要转换为枚举成员的值。 |
+| value | const SharedPtr\<Object\>\& | 要转换为枚举成员的值。 |
 
 ### ReturnValue
 
-一个枚举对象，其值为 value。
+一个其值为 value 的枚举对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -37,7 +37,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 ## EnumValuesBase::ToObject(const TypeInfo\&, uint64_t) method
 
 
-转换指定的 64 位无符号整数值为枚举成员。
+将指定的 64 位无符号整数值转换为枚举成员。
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, uint64_t value)
@@ -47,13 +47,13 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 类型 | const TypeInfo\& | 要返回的枚举类型。 |
-| 值 | uint64_t | 要转换为枚举成员的值。 |
+| value | uint64_t | 要转换为枚举成员的值。 |
 
 ### ReturnValue
 
-一个枚举实例，设置为 value。
+一个设置为 value 的枚举实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

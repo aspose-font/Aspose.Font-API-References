@@ -1,6 +1,6 @@
 ---
 title: "System::Array::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::Add 方法。不支持，因为当前对象表示的数组在 C++ 中是只读的。"
 type: docs
@@ -17,7 +17,7 @@ virtual void System::Array<T>::Add(const T &) override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

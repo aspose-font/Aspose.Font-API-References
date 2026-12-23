@@ -13,11 +13,11 @@ url: /zh/cpp/system.testpredicates.typetraits/anyofdecimal/
 检查至少有一个类型参数是 [System::Decimal](../../system/decimal/)。如果是，则将 value 成员设为 true，否则为 false。
 
 ```cpp
-using System::TestPredicates::TypeTraits::AnyOfDecimal =  std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
+using System::TestPredicates::TypeTraits::AnyOfDecimal = std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Namespace [System::TestPredicates::TypeTraits](../)
 * Library [Aspose.Font for C++](../../)

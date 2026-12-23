@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/collection/clear/
 void System::Collections::ObjectModel::Collection<T>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

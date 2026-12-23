@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.text/installedfontcollection/installedfontcollection
 ## InstalledFontCollection::InstalledFontCollection constructor
 
 
-构造一个 [InstalledFontCollection](../) 类的新实例。
+构造一个新的 [InstalledFontCollection](../) 类实例。
 
 ```cpp
 System::Drawing::Text::InstalledFontCollection::InstalledFontCollection()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [InstalledFontCollection](../)
 * Namespace [System::Drawing::Text](../../)

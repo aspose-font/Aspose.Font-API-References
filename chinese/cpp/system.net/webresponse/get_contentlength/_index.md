@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::get_ContentLength 方法"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebResponse::get_ContentLength 方法。 C++ 中的 RTTI 信息。"
+description: "System::Net::WebResponse::get_ContentLength 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/webresponse/get_contentlength/
@@ -24,7 +24,7 @@ virtual int64_t System::Net::WebResponse::get_ContentLength()=0
 
 
 返回资源的字节数。
-## 另见
+## 另请参阅
 
 * Class [WebResponse](../)
 * Namespace [System::Net](../../)

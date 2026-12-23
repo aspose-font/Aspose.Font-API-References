@@ -21,7 +21,7 @@ int64_t System::Net::HttpWebRequest::get_ContentLength() override
 
 要发送的请求数据的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

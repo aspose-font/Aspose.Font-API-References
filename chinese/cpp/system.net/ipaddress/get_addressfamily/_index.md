@@ -1,5 +1,5 @@
 ---
-title: "System::Net::IPAddress::get_AddressFamily method"
+title: "System::Net::IPAddress::get_AddressFamily 方法"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::IPAddress::get_AddressFamily 方法。返回 C++ 中的地址族。"
@@ -21,7 +21,7 @@ System::Net::Sockets::AddressFamily System::Net::IPAddress::get_AddressFamily()
 
 地址族。
 
-## 另见
+## 另请参阅
 
 * Enum [AddressFamily](../../../system.net.sockets/addressfamily/)
 * Class [IPAddress](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.rendering/iglyphrasterpainter/setrastergridproperties/
 virtual void Aspose::Font::Rendering::IGlyphRasterPainter::SetRasterGridProperties(int32_t left, int32_t bottom, int32_t width, int32_t height)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IGlyphRasterPainter](../)
 * Namespace [Aspose::Font::Rendering](../../)

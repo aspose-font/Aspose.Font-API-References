@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::PerformanceCounter 类"
+title: "System::Diagnostics::PerformanceCounter class"
 linktitle: "PerformanceCounter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::PerformanceCounter 类。用于在翻译代码中使用 PerformanceCounter 的虚拟类，以便能够编译。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Diagnostics::PerformanceCounter 类。用于使使用 PerformanceCounter 的翻译代码能够编译的虚拟类。此类的对象只能通过 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.diagnostics/performancecounter/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.diagnostics/performancecounter/
 ## PerformanceCounter class
 
 
-用于在翻译代码中使用 PerformanceCounter 的虚拟类，以便能够编译。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+用于使使用 PerformanceCounter 的翻译代码能够编译的虚拟类。此类的对象只能通过 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class PerformanceCounter : public System::Object
@@ -24,8 +24,8 @@ class PerformanceCounter : public System::Object
 | [NextValue](./nextvalue/)() | 获取下一个测量值。 |
 | [PerformanceCounter](./performancecounter/)() | 创建性能计数器。 |
 | [PerformanceCounter](./performancecounter/)(const String\&, const String\&) | 创建特定类别的性能计数器。 |
-| [PerformanceCounter](./performancecounter/)(const String\&, const String\&, const String\&, const String\&) | 创建特定实例名称的性能计数器。 |
-## 另见
+| [PerformanceCounter](./performancecounter/)(const String\&, const String\&, const String\&, const String\&) | 创建特定类别和实例名称的性能计数器。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Diagnostics](../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Remove 方法"
-linktitle: "移除"
+title: "Aspose::Font::Glyphs::GlyphIdList::Remove method"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Remove 方法。从 C++ 中的列表移除字形 ID。"
+description: "Aspose::Font::Glyphs::GlyphIdList::Remove method. 从 C++ 中的列表移除字形 ID。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.glyphs/glyphidlist/remove/
@@ -23,9 +23,9 @@ bool Aspose::Font::Glyphs::GlyphIdList::Remove(const System::SharedPtr<GlyphId> 
 
 ### ReturnValue
 
-如果成功删除项目则为 true；否则为 false
+如果成功移除项目则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../glyphid/)

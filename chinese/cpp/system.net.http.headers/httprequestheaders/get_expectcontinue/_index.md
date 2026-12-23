@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue 方法"
 linktitle: "get_ExpectContinue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue 方法。获取一个值，指示在 C++ 中 ''Expect'' 标头的值是否包含 ''Continue''。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue 方法。获取一个值，用于指示在 C++ 中 ''Expect'' 头的值是否包含 ''Continue''。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/
 ## HttpRequestHeaders::get_ExpectContinue method
 
 
-获取一个值，指示 'Expect' 标头的值是否包含 'Continue'。
+获取一个值，用于指示 'Expect' 头部的值是否包含 'Continue'。
 
 ```cpp
 Nullable<bool> System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue()
@@ -19,9 +19,9 @@ Nullable<bool> System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinu
 
 ### ReturnValue
 
-当 'Expect' 标头的值包含 'Continue' 时为 true，否则为 false。
+当 'Expect' 头的值包含 'Continue' 时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpRequestHeaders](../)

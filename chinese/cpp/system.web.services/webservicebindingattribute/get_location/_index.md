@@ -19,12 +19,12 @@ String System::Web::Services::WebServiceBindingAttribute::get_Location()
 
 ### ReturnValue
 
-绑定定义所在的位置。
+绑定定义的位置。
 ## 备注
 
 
-获取绑定定义所在的位置。
-## 另见
+获取绑定定义的位置。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)

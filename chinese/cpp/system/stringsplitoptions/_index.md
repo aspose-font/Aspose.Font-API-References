@@ -1,10 +1,10 @@
 ---
-title: "System::StringSplitOptions 枚举"
+title: "System::StringSplitOptions enum"
 linktitle: "StringSplitOptions"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StringSplitOptions 枚举。确定 C++ 中字符串拆分行为。"
+description: "System::StringSplitOptions enum。确定 C++ 中字符串拆分行为。"
 type: docs
-weight: 8700
+weight: 9700
 url: /zh/cpp/system/stringsplitoptions/
 ---
 ## StringSplitOptions enum
@@ -23,7 +23,7 @@ enum class StringSplitOptions
 | 无 | 0 | 在拆分字符串时保留空字符串。 |
 | RemoveEmptyEntries | 1 | 在拆分字符串时丢弃空字符串。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

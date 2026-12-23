@@ -2,9 +2,9 @@
 title: "System::IsPositiveInfinity 方法"
 linktitle: "IsPositiveInfinity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IsPositiveInfinity 方法。确定指定的值是否在 C++ 中表示正无穷。"
+description: "System::IsPositiveInfinity 方法。确定指定的值在 C++ 中是否表示正无穷。"
 type: docs
-weight: 23000
+weight: 24800
 url: /zh/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method
@@ -23,13 +23,13 @@ template<typename T> bool System::IsPositiveInfinity(const T &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const T\& | 要检查的值 |
+| value | const T\& | 要检查的值 |
 
 ### ReturnValue
 
-如果 **value** 表示正无穷则为 true，否则 - false
+如果 **value** 表示正无穷，则为 True；否则为 false
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

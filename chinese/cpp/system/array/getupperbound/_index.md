@@ -19,13 +19,13 @@ int System::Array<T>::GetUpperBound(int dimension)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dimension | int | 要返回上界的维度 |
+| 维度 | int | 要返回上界的维度 |
 
 ### ReturnValue
 
 指定维度的上界
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr typedef"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr 类型别名"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr typedef。它是此类实例的共享指针的别名，在 C++ 中使用。"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Ptr 类型别名。C++ 中该类实例的共享指针别名。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaObjectCollection::Ptr =  SharedPtr<XmlSchemaObjectCollection>
+using System::Xml::Schema::XmlSchemaObjectCollection::Ptr = SharedPtr<XmlSchemaObjectCollection>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaObjectCollection](../)
 * Namespace [System::Xml::Schema](../../)

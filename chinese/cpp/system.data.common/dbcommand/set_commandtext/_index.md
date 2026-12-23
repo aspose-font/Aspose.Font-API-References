@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::set_CommandText 方法"
 linktitle: "set_CommandText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::set_CommandText 方法。设置 C++ 中的数据库命令文本。"
+description: "System::Data::Common::DbCommand::set_CommandText 方法。设置数据库命令文本（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.data.common/dbcommand/set_commandtext/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.data.common/dbcommand/set_commandtext/
 ## DbCommand::set_CommandText method
 
 
-设置数据库命令文本。
+设置 DB 命令文本。
 
 ```cpp
 virtual void System::Data::Common::DbCommand::set_CommandText(String value) const =0
@@ -19,9 +19,9 @@ virtual void System::Data::Common::DbCommand::set_CommandText(String value) cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 命令文本。 |
+| value | 字符串 | 命令文本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DbCommand](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/get_dpix/
 float System::Drawing::Graphics::get_DpiX()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

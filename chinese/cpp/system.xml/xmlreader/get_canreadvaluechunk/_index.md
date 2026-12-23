@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlReader::get_CanReadValueChunk()
 
 **true** if the [XmlReader](../) implements the [XmlReader::ReadValueChunk](../readvaluechunk/) method; otherwise **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

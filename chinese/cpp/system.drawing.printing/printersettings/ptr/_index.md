@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrinterSettings::ptr 类型定义"
+title: "System::Drawing::Printing::PrinterSettings::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PrinterSettings::ptr 类型定义。此别名在 C++ 中指向该类实例的共享指针。"
+description: "System::Drawing::Printing::PrinterSettings::ptr typedef。此别名在 C++ 中是指向该类实例的共享指针。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing.printing/printersettings/ptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/printersettings/ptr/
 typedef SharedPtr<PrinterSettings> System::Drawing::Printing::PrinterSettings::ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrinterSettings](../)
 * Namespace [System::Drawing::Printing](../../)

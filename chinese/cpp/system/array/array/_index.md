@@ -2,7 +2,7 @@
 title: "System::Array::Array 构造函数"
 linktitle: "数组"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::Array 构造函数。构造一个空数组（在 C++ 中）。"
+description: "System::Array::Array 构造函数。在 C++ 中构造一个空数组。"
 type: docs
 weight: 100
 url: /zh/cpp/system/array/array/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/array/
 System::Array<T>::Array()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -24,7 +24,7 @@ System::Array<T>::Array()
 ## Array::Array(const std::array\<UnderlyingType, InitArraySize\>\&) constructor
 
 
-构造一个 [Array](../) 对象，并用指定数组中的值填充，该数组包含 **[UnderlyingType](../underlyingtype/)** 类型的元素。
+构造一个 [Array](../) 对象，并用包含 **[UnderlyingType](../underlyingtype/)** 类型元素的指定数组中的值填充它。
 
 ```cpp
 template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, InitArraySize> &init)
@@ -39,7 +39,7 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 | --- | --- | --- |
 | init | const std::array\<UnderlyingType, InitArraySize\>\& | 用于复制到正在构造的数组中的 [Array](../)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)
@@ -48,7 +48,7 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 ## Array::Array(const std::vector\<Q\>\&) constructor
 
 
-构造一个 [Array](../) 对象，并用从 std::vector 对象复制的值填充，该对象的值类型与 **T** 相同，但不同于 **[UnderlyingType](../underlyingtype/)**。
+构造一个 [Array](../) 对象，并用从 std::vector 对象复制的值填充它，该对象的值类型与 **T** 相同，但不同于 **[UnderlyingType](../underlyingtype/)**。
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &value)
@@ -61,9 +61,9 @@ template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const std::vector\<Q\>\& | 用于复制值的 std::vector |
+| value | const std::vector\<Q\>\& | 用于复制值的 std::vector |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -82,7 +82,7 @@ System::Array<T>::Array(const vector_t &assgn)
 | --- | --- | --- |
 | assgn | const vector_t\& | 用于复制值的 std::vector |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -102,7 +102,7 @@ System::Array<T>::Array(int count, const T &init=T())
 | count | int | 数组的初始大小 |
 | init | const T\& | 用于填充数组的初始值 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -122,7 +122,7 @@ System::Array<T>::Array(int count, const T inits[])
 | count | int | 数组的初始大小 |
 | 初始化 | const T | 用于填充数组的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -130,7 +130,7 @@ System::Array<T>::Array(int count, const T inits[])
 ## Array::Array(std::initializer_list\<bool\>, int) constructor
 
 
-构造一个 [Array](../) 对象，并使用指定的包含 bool 类型元素的初始化列表中的值填充它。
+构造一个 [Array](../) 对象，并使用包含 bool 类型元素的指定初始化列表中的值进行填充。
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<bool> init, int=0)
@@ -139,9 +139,9 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| init | std::initializer_list\<bool\> | 用于填充数组的元素的初始化列表 |
+| init | std::initializer_list\<bool\> | 用于填充数组的包含元素的初始化列表 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -149,7 +149,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 ## Array::Array(std::initializer_list\<UnderlyingType\>) constructor
 
 
-构造一个 [Array](../) 对象，并使用指定的包含 **[UnderlyingType](../underlyingtype/)** 类型元素的初始化列表中的值填充它。
+构造一个 [Array](../) 对象，并使用包含 **[UnderlyingType](../underlyingtype/)** 类型元素的指定初始化列表中的值进行填充。
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
@@ -158,9 +158,9 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| init | std::initializer_list\<UnderlyingType\> | 用于填充数组的元素的初始化列表 |
+| init | std::initializer_list\<UnderlyingType\> | 用于填充数组的包含元素的初始化列表 |
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)
@@ -169,7 +169,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 ## Array::Array(std::vector\<Q\>\&&) constructor
 
 
-构造一个 [Array](../) 对象，并使用从 std::vector 对象移动的值填充它，该对象的值类型与 **T** 相同，但不同于 **[UnderlyingType](../underlyingtype/)**。
+构造一个 [Array](../) 对象，并使用从一个 std::vector 对象移动的值进行填充，该对象的值类型与 **T** 相同，但不同于 **[UnderlyingType](../underlyingtype/)**。
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
@@ -182,9 +182,9 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | std::vector\<Q\>\&& | 用于复制值的 std::vector |
+| value | std::vector\<Q\>\&& | 用于复制值的 std::vector |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -208,7 +208,7 @@ template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std
 | count | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | 数组的初始大小 |
 | init | ValueType | 用于填充数组的初始值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ValueType](../valuetype/)
 * Class [Array](../)
@@ -226,9 +226,9 @@ System::Array<T>::Array(vector_t &&value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | vector_t\&& | std::vector，其元素被数组获取 |
+| value | vector_t\&& | std::vector，其元素被数组获取 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

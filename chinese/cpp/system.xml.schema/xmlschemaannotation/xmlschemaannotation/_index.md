@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation 构造函数"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation 构造函数。初始化在 C++ 中的 XmlSchemaAnnotation 类的新实例。"
+description: "System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation 构造函数。初始化 C++ 中 XmlSchemaAnnotation 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaannotation/xmlschemaannotation/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaannotation/xmlschemaannotation/
 System::Xml::Schema::XmlSchemaAnnotation::XmlSchemaAnnotation()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnnotation](../)
 * Namespace [System::Xml::Schema](../../)

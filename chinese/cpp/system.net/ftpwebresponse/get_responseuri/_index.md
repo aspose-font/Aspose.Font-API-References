@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ftpwebresponse/get_responseuri/
 System::SharedPtr<System::Uri> System::Net::FtpWebResponse::get_ResponseUri() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

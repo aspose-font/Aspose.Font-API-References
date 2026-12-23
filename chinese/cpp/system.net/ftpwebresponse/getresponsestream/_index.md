@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ftpwebresponse/getresponsestream/
 System::SharedPtr<System::IO::Stream> System::Net::FtpWebResponse::GetResponseStream() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

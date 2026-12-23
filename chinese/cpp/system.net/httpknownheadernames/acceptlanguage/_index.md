@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/acceptlanguage/
 ## AcceptLanguage field
 
 
-该 'Accept-Language' 标头名称。
+此 'Accept-Language' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::AcceptLanguage
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

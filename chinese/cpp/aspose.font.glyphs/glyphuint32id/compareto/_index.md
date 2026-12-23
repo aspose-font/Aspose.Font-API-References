@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font.glyphs/glyphuint32id/compareto/
 int32_t Aspose::Font::Glyphs::GlyphUInt32Id::CompareTo(System::SharedPtr<GlyphId> other) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphId](../../glyphid/)
 * Class [GlyphUInt32Id](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

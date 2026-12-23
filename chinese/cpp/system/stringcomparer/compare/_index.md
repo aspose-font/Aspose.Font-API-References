@@ -24,9 +24,9 @@ virtual int System::StringComparer::Compare(args_type x, args_type y) const over
 
 ### ReturnValue
 
-如果 **x** 在 **y** 之前则返回负值，若相等则返回零，否则返回正值。
+如果 **x** 在 **y** 之前则返回负值，如果它们相等则返回零，否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Typedef [args_type](../args_type/)
 * Class [StringComparer](../)

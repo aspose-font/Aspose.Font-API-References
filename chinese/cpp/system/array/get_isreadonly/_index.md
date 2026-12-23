@@ -19,9 +19,9 @@ virtual bool System::Array<T>::get_IsReadOnly() const override
 
 ### ReturnValue
 
-如果数组为只读则为 true，否则为 false。
+如果数组是只读则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

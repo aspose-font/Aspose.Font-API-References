@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::GetEra 方法。通过名称获取 C++ 中的纪元。"
+description: "System::Globalization::DateTimeFormatInfo::GetEra 方法. 在 C++ 中根据名称获取纪元。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.globalization/datetimeformatinfo/getera/
@@ -19,13 +19,13 @@ int System::Globalization::DateTimeFormatInfo::GetEra(const String &era_name) co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| era_name | const String\& | 纪元名称。 |
+| era_name | const String\& | 时代名称。 |
 
 ### ReturnValue
 
 纪元索引。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

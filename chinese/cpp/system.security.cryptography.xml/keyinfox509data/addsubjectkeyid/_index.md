@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/addsubjectkeyid/
 void System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectKeyId(ArrayPtr<uint8_t> subjectKeyId)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [KeyInfoX509Data](../)

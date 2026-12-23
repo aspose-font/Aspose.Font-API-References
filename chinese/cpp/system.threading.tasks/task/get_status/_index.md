@@ -4,7 +4,7 @@ linktitle: "get_Status"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Tasks::Task::get_Status 方法。获取任务在 C++ 中的当前状态。"
 type: docs
-weight: 1800
+weight: 1900
 url: /zh/cpp/system.threading.tasks/task/get_status/
 ---
 ## Task::get_Status method
@@ -21,7 +21,7 @@ TaskStatus System::Threading::Tasks::Task::get_Status() const
 
 [TaskStatus](../../taskstatus/) The current execution status
 
-## 另见
+## 另请参阅
 
 * Enum [TaskStatus](../../taskstatus/)
 * Class [Task](../)

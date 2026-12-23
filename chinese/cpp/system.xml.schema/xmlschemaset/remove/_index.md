@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaSet::Remove 方法。 在 C++ 中从 XmlSchemaSet 中移除指定的 XML Schema 定义语言 (XSD) 架构。"
 type: docs
@@ -19,13 +19,13 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Remove(const SharedPtr<X
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | 要从 [XmlSchemaSet](../) 中删除的 [XmlSchema](../../xmlschema/) 对象。 |
+| schema | const SharedPtr\<XmlSchema\>\& | 要从 [XmlSchemaSet](../) 中移除的 [XmlSchema](../../xmlschema/) 对象。 |
 
 ### ReturnValue
 
-从 [XmlSchemaSet](../) 中移除的 [XmlSchema](../../xmlschema/) 对象；如果在 [XmlSchemaSet](../) 中未找到该架构，则为 **nullptr**。
+从 [XmlSchemaSet](../) 中移除的 [XmlSchema](../../xmlschema/) 对象；如果在 [XmlSchemaSet](../) 中未找到该架构，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

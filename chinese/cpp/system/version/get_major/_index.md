@@ -2,7 +2,7 @@
 title: "System::Version::get_Major 方法"
 linktitle: "get_Major"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::get_Major 方法。返回 C++ 中的主要版本号。"
+description: "System::Version::get_Major 方法。返回 C++ 中的主要版本。"
 type: docs
 weight: 500
 url: /zh/cpp/system/version/get_major/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/get_major/
 int System::Version::get_Major() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version](../)
 * Namespace [System](../../)

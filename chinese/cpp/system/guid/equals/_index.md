@@ -10,7 +10,7 @@ url: /zh/cpp/system/guid/equals/
 ## Guid::Equals method
 
 
-确定当前对象和指定对象所表示的 GUID 是否相等。
+确定当前对象和指定对象表示的 GUID 是否相等。
 
 ```cpp
 bool System::Guid::Equals(const Guid &g) const
@@ -19,15 +19,14 @@ bool System::Guid::Equals(const Guid &g) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| g | const Guid\\& | 比较对象 |
+| g | const Guid\& | 比较对象 |
 
 ### ReturnValue
 
-如果当前对象和指定对象表示的 GUID 相等，则为 true，否则为 false
+如果当前对象和指定对象所表示的 GUID 相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

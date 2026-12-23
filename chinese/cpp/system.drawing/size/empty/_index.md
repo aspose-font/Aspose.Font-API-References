@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Empty 字段"
-linktitle: "Empty"
+linktitle: "空"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Size::Empty 字段。Size 类的空实例，其宽度和高度值在 C++ 中为 0。"
+description: "System::Drawing::Size::Empty 字段。Size 类的空实例，其宽度和高度值为 0（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.drawing/size/empty/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/size/empty/
 ## Empty field
 
 
-一个空的 [Size](../) 类实例，其宽度和高度值为 0。
+[Size](../) 类的空实例，其宽度和高度值为 0。
 
 ```cpp
 static const Size System::Drawing::Size::Empty
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

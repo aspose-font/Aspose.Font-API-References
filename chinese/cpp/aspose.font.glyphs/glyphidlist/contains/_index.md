@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Contains 方法"
+title: "Aspose::Font::Glyphs::GlyphIdList::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Contains 方法。若字形 ID 在列表中则返回 true（C++）。"
+description: "Aspose::Font::Glyphs::GlyphIdList::Contains method. 如果字形 ID 在 C++ 中的列表中则返回 true。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.glyphs/glyphidlist/contains/
@@ -25,7 +25,7 @@ bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId
 
 如果字形 ID 在列表中则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../glyphid/)

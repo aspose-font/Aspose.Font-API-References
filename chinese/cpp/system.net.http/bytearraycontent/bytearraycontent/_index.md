@@ -24,7 +24,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ByteArrayContent](../)
@@ -46,7 +46,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | count | int32_t | 从 'offset' 参数开始的指定数组中的字节数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ByteArrayContent](../)

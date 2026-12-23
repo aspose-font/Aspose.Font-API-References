@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::get_Headers 方法"
 linktitle: "get_Headers"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::get_Headers 方法。获取 C++ 中 HTTP 头集合。"
+description: "System::Net::FileWebRequest::get_Headers 方法。获取 C++ 中的 HTTP 头集合。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net/filewebrequest/get_headers/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/filewebrequest/get_headers/
 ## FileWebRequest::get_Headers method
 
 
-获取 HTTP 标头的集合。
+获取 HTTP 头部的集合。
 
 ```cpp
 System::SharedPtr<WebHeaderCollection> System::Net::FileWebRequest::get_Headers() override
@@ -19,9 +19,9 @@ System::SharedPtr<WebHeaderCollection> System::Net::FileWebRequest::get_Headers(
 
 ### ReturnValue
 
-HTTP 头部的集合。
+HTTP 标头的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

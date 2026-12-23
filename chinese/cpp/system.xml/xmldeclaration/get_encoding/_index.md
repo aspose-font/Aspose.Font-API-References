@@ -29,11 +29,11 @@ XML 最常支持的字符编码名称如下： |||
 | 类别 | 编码名称 |
 | Unicode | UTF-8, UTF-16 |
 | ISO 10646 | ISO-10646-UCS-2, ISO-10646-UCS-4 |
-| ISO 8859 | ISO-8859-n（其中 "n" 是 1 到 9 的数字） |
+| ISO 8859 | ISO-8859-n（其中 \"n\" 为 1 到 9 的数字） |
 | JIS X-0208-1997 | ISO-2022-JP, Shift_JIS, EUC-JP |
 
-此值是可选的。如果未设置值，此方法返回 [String::Empty](../../../system/string/empty/)。如果未包含 encoding 属性，则在写入或保存文档时假定使用 UTF-8 编码。
-## 另见
+此值为可选。如果未设置值，此方法返回 [String::Empty](../../../system/string/empty/)。如果未包含编码属性，写入或保存文档时将假定使用 UTF-8 编码。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

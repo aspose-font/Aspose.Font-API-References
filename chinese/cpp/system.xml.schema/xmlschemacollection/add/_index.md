@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaCollection::Add 方法。在 C++ 中将 XmlSchema 添加到集合中。"
+description: "System::Xml::Schema::XmlSchemaCollection::Add 方法。将 XmlSchema 添加到 C++ 中的集合。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemacollection/add/
@@ -23,9 +23,9 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 ### ReturnValue
 
-[XmlSchema](../../xmlschema/) 对象。
+该 [XmlSchema](../../xmlschema/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -51,7 +51,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 已添加到模式集合的 [XmlSchema](../../xmlschema/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -73,17 +73,16 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 | --- | --- | --- |
 | schema | const SharedPtr\<XmlSchemaCollection\>\& | 您想要添加到此集合的 [XmlSchemaCollection](../)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaCollection](../)
 * Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlSchemaCollection::Add(const String\&, const SharedPtr\<XmlReader\>\&) method
 
 
-将 [XmlReader](../../../system.xml/xmlreader/) 中包含的模式添加到模式集合中。
+将包含在 [XmlReader](../../../system.xml/xmlreader/) 中的模式添加到模式集合。
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const SharedPtr<XmlReader> &reader)
@@ -92,14 +91,14 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，通常是 **targetNamespace**。 |
+| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，此通常是 **targetNamespace**。 |
 | reader | const SharedPtr\<XmlReader\>\& | 包含要添加的模式的 [XmlReader](../../../system.xml/xmlreader/)。 |
 
 ### ReturnValue
 
-已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
+已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果要添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -111,7 +110,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-将 [XmlReader](../../../system.xml/xmlreader/) 中包含的模式添加到模式集合中。指定的 [XmlResolver](../../../system.xml/xmlresolver/) 用于解析任何外部资源。
+将包含在 [XmlReader](../../../system.xml/xmlreader/) 中的模式添加到模式集合。指定的 [XmlResolver](../../../system.xml/xmlresolver/) 用于解析任何外部资源。
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const SharedPtr<XmlReader> &reader, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -120,15 +119,15 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，通常是 **targetNamespace**。 |
+| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，此通常是 **targetNamespace**。 |
 | reader | const SharedPtr\<XmlReader\>\& | 包含要添加的模式的 [XmlReader](../../../system.xml/xmlreader/)。 |
 | resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 **include** 和 **import** 元素或 **x-schema** 属性（XDR 模式）中引用的命名空间的 [XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部引用。 |
 
 ### ReturnValue
 
-已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
+已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果要添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -141,7 +140,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-将由给定 URL 定位的模式添加到模式集合中。
+将给定 URL 所定位的模式添加到模式集合中。
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -150,14 +149,14 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，通常是 **targetNamespace**。 |
+| ns | const String\& | 与模式关联的命名空间 URI。对于 XML 模式，此通常是 **targetNamespace**。 |
 | uri | const String\& | 指定要加载的模式的 URL。 |
 
 ### ReturnValue
 
-已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
+已添加到模式集合的 [XmlSchema](../../xmlschema/)；如果要添加的模式是 XDR 模式或模式中存在编译错误，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

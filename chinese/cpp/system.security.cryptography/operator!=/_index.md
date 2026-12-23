@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 operator!= 方法。"
+description: "如何在 C++ 中使用 class 的 operator!= 方法。"
 type: docs
 weight: 6200
 url: /zh/cpp/system.security.cryptography/operator!=/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/operator!=/
 bool System::Security::Cryptography::operator!=(const SharedPtr<RSAEncryptionPadding> &left, const SharedPtr<RSAEncryptionPadding> &right)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [RSAEncryptionPadding](../rsaencryptionpadding/)
@@ -31,7 +31,7 @@ bool System::Security::Cryptography::operator!=(const SharedPtr<RSAEncryptionPad
 bool System::Security::Cryptography::operator!=(const SharedPtr<RSASignaturePadding> &left, const SharedPtr<RSASignaturePadding> &right)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [RSASignaturePadding](../rsasignaturepadding/)
@@ -46,7 +46,7 @@ bool System::Security::Cryptography::operator!=(const SharedPtr<RSASignaturePadd
 bool System::Security::Cryptography::operator!=(std::nullptr_t, const HashAlgorithmName &)
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

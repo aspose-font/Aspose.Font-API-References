@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteValue 方法"
 linktitle: "WriteValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteValue 方法。在 C++ 中写入布尔值。"
+description: "System::Xml::XmlWriter::WriteValue 方法。 在 C++ 中写入布尔值。"
 type: docs
 weight: 3500
 url: /zh/cpp/system.xml/xmlwriter/writevalue/
@@ -21,7 +21,7 @@ virtual void System::Xml::XmlWriter::WriteValue(bool value)
 | --- | --- | --- |
 | value | bool | 要写入的 [Boolean](../../../system/boolean/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlWriter::WriteValue(const String &value)
 | --- | --- | --- |
 | value | const String\& | 要写入的 [String](../../../system/string/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlWriter](../)
@@ -60,7 +60,7 @@ virtual void System::Xml::XmlWriter::WriteValue(DateTime value)
 | --- | --- | --- |
 | value | DateTime | 要写入的 [DateTime](../../../system/datetime/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [XmlWriter](../)
@@ -80,7 +80,7 @@ virtual void System::Xml::XmlWriter::WriteValue(DateTimeOffset value)
 | --- | --- | --- |
 | value | DateTimeOffset | 要写入的 [DateTimeOffset](../../../system/datetimeoffset/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [XmlWriter](../)
@@ -100,7 +100,7 @@ virtual void System::Xml::XmlWriter::WriteValue(Decimal value)
 | --- | --- | --- |
 | value | Decimal | 要写入的 [Decimal](../../../system/decimal/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [XmlWriter](../)
@@ -120,7 +120,7 @@ virtual void System::Xml::XmlWriter::WriteValue(double value)
 | --- | --- | --- |
 | value | double | 要写入的 [Double](../../../system/double/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -137,9 +137,9 @@ virtual void System::Xml::XmlWriter::WriteValue(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要写入的单精度浮点数。 |
+| value | float | 要写入的单精度浮点数。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -158,7 +158,7 @@ virtual void System::Xml::XmlWriter::WriteValue(int32_t value)
 | --- | --- | --- |
 | value | int32_t | 要写入的 [Int32](../../../system/int32/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -177,7 +177,7 @@ virtual void System::Xml::XmlWriter::WriteValue(int64_t value)
 | --- | --- | --- |
 | value | int64_t | 要写入的 [Int64](../../../system/int64/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -194,12 +194,11 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SharedPtr\<Object\> | 要写入的对象值。 |
+| value | SharedPtr\<Object\> | 要写入的对象值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

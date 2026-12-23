@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/set_normalization/
 ## XmlTextReader::set_Normalization method
 
 
-设置一个值，指示是否规范化空白和属性值。
+设置一个值，指示是否规范化空白字符和属性值。
 
 ```cpp
 void System::Xml::XmlTextReader::set_Normalization(bool value)
@@ -19,9 +19,9 @@ void System::Xml::XmlTextReader::set_Normalization(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

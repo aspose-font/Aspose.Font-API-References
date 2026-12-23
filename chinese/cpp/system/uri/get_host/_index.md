@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_host/
 String System::Uri::get_Host() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

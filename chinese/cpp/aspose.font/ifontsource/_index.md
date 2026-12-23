@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSource 类"
 linktitle: "IFontSource"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::IFontSource 类。表示字体源，通常它是字体集合，例如：ttc 文件、文件夹等，使用 C++。"
+description: "Aspose::Font::IFontSource 类。表示字体源，通常是字体集合，例如：ttc 文件、文件夹等，在 C++ 中。"
 type: docs
 weight: 1900
 url: /zh/cpp/aspose.font/ifontsource/
@@ -21,7 +21,7 @@ class IFontSource : public System::Object
 | 方法 | 描述 |
 | --- | --- |
 | virtual [GetFontDefinitions](./getfontdefinitions/)() | 返回 [Font](../font/) 源的字体定义数组。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

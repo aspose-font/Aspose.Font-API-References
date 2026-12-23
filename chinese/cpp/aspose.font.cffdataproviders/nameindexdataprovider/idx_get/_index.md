@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get 方法。获取/设置指定索引处的字体名称（C++）。"
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get 方法。获取/设置 C++ 中指定索引处的字体名称。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.cffdataproviders/nameindexdataprovider/idx_get/
@@ -25,7 +25,7 @@ virtual System::String Aspose::Font::CffDataProviders::NameIndexDataProvider::id
 
 [Font](../../../aspose.font/font/) name
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameIndexDataProvider](../)

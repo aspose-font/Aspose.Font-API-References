@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_Expect100Continue 方法"
 linktitle: "get_Expect100Continue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePoint::get_Expect100Continue 方法。获取一个指示是否在 C++ 中使用 100-Continue 行为的值。"
+description: "System::Net::ServicePoint::get_Expect100Continue 方法。获取指示是否在 C++ 中使用 100-Continue 行为的值。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net/servicepoint/get_expect100continue/
@@ -21,7 +21,7 @@ bool System::Net::ServicePoint::get_Expect100Continue()
 
 指示是否使用 100-Continue 行为的值。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePoint](../)
 * Namespace [System::Net](../../)

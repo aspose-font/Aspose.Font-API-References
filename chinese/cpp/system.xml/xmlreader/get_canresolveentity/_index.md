@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/get_canresolveentity/
 ## XmlReader::get_CanResolveEntity method
 
 
-返回一个值，指示此读取器是否能够解析和解析实体。
+返回一个值，指示此读取器是否能够解析并解析实体。
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_CanResolveEntity()
@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlReader::get_CanResolveEntity()
 
 **true** if the reader can parse and resolve entities; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

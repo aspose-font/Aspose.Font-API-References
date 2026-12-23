@@ -24,7 +24,7 @@ enum class SelectMode
 | SelectWrite | 1 | ‘write’ 状态模式。 |
 | SelectError | 2 | ‘error’ 状态模式。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

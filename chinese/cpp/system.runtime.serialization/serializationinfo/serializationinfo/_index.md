@@ -24,8 +24,8 @@ System::Runtime::Serialization::SerializationInfo::SerializationInfo(const Syste
 ## 备注
 
 
-创建一个新的 [SerializationInfo](../) 类实例。
-## 另见
+创建 [SerializationInfo](../) 类的新实例。
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

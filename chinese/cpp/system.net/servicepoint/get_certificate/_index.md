@@ -21,7 +21,7 @@ System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certific
 
 当前实例使用的证书。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../../../system.security.cryptography.x509certificates/x509certificate/)

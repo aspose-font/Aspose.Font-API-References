@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_ttftables/
 virtual System::SharedPtr<TtfTables::TtfTableRepository> Aspose::Font::Ttf::TtfFont::get_TtfTables()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfTableRepository](../../../aspose.font.ttftables/ttftablerepository/)

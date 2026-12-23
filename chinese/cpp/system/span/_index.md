@@ -2,9 +2,9 @@
 title: "System::Span 类"
 linktitle: "Span"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Span 类。表示一段连续的任意内存区域，类似于 C++20 的 std::span。"
+description: "System::Span 类。表示一块连续的任意内存区域，类似于 C++ 中 C++20 的 std::span。"
 type: docs
-weight: 5700
+weight: 6600
 url: /zh/cpp/system/span/
 ---
 ## Span class
@@ -19,7 +19,7 @@ template<typename T>class Span : public System::Details::SpanCore<T, Span<T>, Sp
 
 | 参数 | 描述 |
 | --- | --- |
-| T | span 中元素的类型。此类提供了一种类型安全的方式来处理连续的对象序列。它可用于包装数组、栈数组或原始指针，同时保持边界检查。[Span](./) 并不拥有它指向的内存——它只是对现有内存的视图。 |
+| T | span 中元素的类型。此类提供了一种类型安全的方式来处理连续的对象序列。它可用于包装数组、栈数组或原始指针，同时保持边界检查。[Span](./) 并不拥有其指向的内存——它只是对现有内存的视图。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -28,7 +28,7 @@ template<typename T>class Span : public System::Details::SpanCore<T, Span<T>, Sp
 | [Fill](./fill/)(const T\&) const | 使用指定的值填充 span。 |
 | static [to_Span](./to_span/)(const typename BaseType::ArrayPtrT\&) | 将数组转换为 [Span](./)。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

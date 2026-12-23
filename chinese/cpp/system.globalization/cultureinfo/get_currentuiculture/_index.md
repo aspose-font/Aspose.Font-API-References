@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_CurrentUICulture 方法"
 linktitle: "get_CurrentUICulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::get_CurrentUICulture 方法。获取 C++ 中当前线程的 UI 文化。"
+description: "System::Globalization::CultureInfo::get_CurrentUICulture 方法。获取 C++ 中当前线程的 UI 区域性。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.globalization/cultureinfo/get_currentuiculture/
@@ -21,7 +21,7 @@ static const CultureInfoPtr & System::Globalization::CultureInfo::get_CurrentUIC
 
 区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

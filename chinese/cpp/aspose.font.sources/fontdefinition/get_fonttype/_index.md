@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontDefinition::get_FontType 方法"
 linktitle: "get_FontType"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FontType 方法。获取 C++ 中的 Font 类型。"
+description: "Aspose::Font::Sources::FontDefinition::get_FontType 方法。获取 C++ 中的字体类型。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.sources/fontdefinition/get_fonttype/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontdefinition/get_fonttype/
 Aspose::Font::FontType Aspose::Font::Sources::FontDefinition::get_FontType() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [FontDefinition](../)

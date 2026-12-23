@@ -25,7 +25,7 @@ static ArrayPtr<Object::ptr> System::Attribute::GetCustomAttributes(const TypeIn
 
 包含应用于指定类型的属性的数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [ptr](../../object/ptr/)

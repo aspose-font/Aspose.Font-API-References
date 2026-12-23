@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format 方法"
-linktitle: "格式"
+linktitle: "Format"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format 方法。对名称进行格式化以便在 C++ 中打印。"
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format 方法。格式化名称以便在 C++ 中打印。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography.x509certificates/x500distinguishedname/format/
@@ -23,9 +23,9 @@ virtual String System::Security::Cryptography::X509Certificates::X500Distinguish
 
 ### ReturnValue
 
-X509 可读形式的可分辨名称。
+可读形式的 X509 可分辨名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X500DistinguishedName](../)

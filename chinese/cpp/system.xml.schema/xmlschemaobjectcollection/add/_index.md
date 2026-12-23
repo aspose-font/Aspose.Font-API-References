@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Add 方法。 在 C++ 中将 XmlSchemaObject 添加到 XmlSchemaObjectCollection。"
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Add 方法。在 C++ 中将 XmlSchemaObject 添加到 XmlSchemaObjectCollection。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/add/
@@ -19,13 +19,13 @@ int32_t System::Xml::Schema::XmlSchemaObjectCollection::Add(const SharedPtr<XmlS
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| item | const SharedPtr\<XmlSchemaObject\>\& | [XmlSchemaObject](../../xmlschemaobject/)。 |
+| item | const SharedPtr\<XmlSchemaObject\>\& | 该 [XmlSchemaObject](../../xmlschemaobject/)。 |
 
 ### ReturnValue
 
 已添加项目的索引。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObject](../../xmlschemaobject/)

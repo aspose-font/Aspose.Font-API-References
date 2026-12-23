@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/get_signaturevalue/
 ArrayPtr<uint8_t> System::Security::Cryptography::Xml::SignedXml::get_SignatureValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SignedXml](../)

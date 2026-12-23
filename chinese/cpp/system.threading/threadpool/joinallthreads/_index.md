@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/threadpool/joinallthreads/
 static void System::Threading::ThreadPool::JoinAllThreads()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)

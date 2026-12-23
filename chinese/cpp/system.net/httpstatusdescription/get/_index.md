@@ -28,7 +28,7 @@ static String System::Net::HttpStatusDescription::Get(HttpStatusCode code)
 
 
 返回指定 HTTP 状态码的字符串描述。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [HttpStatusCode](../../httpstatuscode/)
@@ -53,7 +53,7 @@ static String System::Net::HttpStatusDescription::Get(int32_t code)
 
 指定 HTTP 状态码的字符串描述。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpStatusDescription](../)

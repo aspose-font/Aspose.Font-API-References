@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset 方法"
 linktitle: "get_YSubscriptXOffset"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset 方法。获取 YSubscriptXOffset 值（C++）。"
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset 方法。获取 C++ 中的 YSubscriptXOffset 值。"
 type: docs
 weight: 3000
 url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxoffset/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxoffset/
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXOffset() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfOs2Table](../)
 * Namespace [Aspose::Font::TtfTables](../../)

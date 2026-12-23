@@ -2,9 +2,9 @@
 title: "System::TypeInfo::GetGenericArguments 方法"
 linktitle: "GetGenericArguments"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::GetGenericArguments 方法。获取此类型的泛型类型参数数组（在 C++ 中）。"
+description: "System::TypeInfo::GetGenericArguments 方法。获取此类型在 C++ 中的泛型类型参数数组。"
 type: docs
-weight: 3500
+weight: 3700
 url: /zh/cpp/system/typeinfo/getgenericarguments/
 ---
 ## TypeInfo::GetGenericArguments method
@@ -16,10 +16,9 @@ url: /zh/cpp/system/typeinfo/getgenericarguments/
 ArrayPtr<TypeInfo> System::TypeInfo::GetGenericArguments() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

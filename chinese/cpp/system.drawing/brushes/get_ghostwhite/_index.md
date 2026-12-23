@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_ghostwhite/
 ## Brushes::get_GhostWhite method
 
 
-返回十六进制值为 #FFF8F8FF 的实心填充颜色.
+返回十六进制值为 #FFF8F8FF 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_GhostWhite()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

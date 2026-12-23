@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat::GetTabStops 方法"
 linktitle: "GetTabStops"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::StringFormat::GetTabStops 方法。返回当前 StringFormat 对象在 C++ 中的制表位。"
+description: "System::Drawing::StringFormat::GetTabStops 方法。返回 C++ 中当前 StringFormat 对象的制表位。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.drawing/stringformat/gettabstops/
@@ -19,13 +19,13 @@ ArrayPtr<float> System::Drawing::StringFormat::GetTabStops(float &first_tab_offs
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| first_tab_offset | float\& | Output argumnt; 包含文本行起始位置与第一个制表位之间的空格数 |
+| first_tab_offset | float\& | Output argumnt; 包含文本行起始与第一个制表位之间的空格数 |
 
 ### ReturnValue
 
 一个数组，包含制表位之间空格数的值
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringFormat](../)

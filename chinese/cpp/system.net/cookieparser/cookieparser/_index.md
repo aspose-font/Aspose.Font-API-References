@@ -19,12 +19,12 @@ System::Net::CookieParser::CookieParser(String cookieString)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| cookieString | String | 要解析的 cookie 标头的字符串表示形式。 |
+| cookieString | 字符串 | 要解析的 cookie 标头的字符串表示形式。 |
 ## 备注
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CookieParser](../)

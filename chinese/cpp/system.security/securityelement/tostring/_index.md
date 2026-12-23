@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::ToString 方法。将标签转换为 C++ 中的字符串。"
+description: "System::Security::SecurityElement::ToString 方法. 将标签转换为 C++ 中的字符串。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.security/securityelement/tostring/
@@ -21,7 +21,7 @@ String System::Security::SecurityElement::ToString() const override
 
 XML 代码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

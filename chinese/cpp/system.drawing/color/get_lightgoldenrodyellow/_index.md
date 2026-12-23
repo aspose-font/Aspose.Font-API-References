@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_lightgoldenrodyellow/
 static Color System::Drawing::Color::get_LightGoldenrodYellow()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

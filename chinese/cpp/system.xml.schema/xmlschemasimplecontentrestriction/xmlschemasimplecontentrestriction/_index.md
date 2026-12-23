@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemasimplecontentrestriction/xmlschemasimple
 System::Xml::Schema::XmlSchemaSimpleContentRestriction::XmlSchemaSimpleContentRestriction()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSimpleContentRestriction](../)
 * Namespace [System::Xml::Schema](../../)

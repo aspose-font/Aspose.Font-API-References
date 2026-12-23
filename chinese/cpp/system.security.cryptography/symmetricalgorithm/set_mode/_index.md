@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_Mode 方法"
 linktitle: "set_Mode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_Mode 方法。设置 C++ 中加密操作的模式。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::set_Mode 方法。设置加密操作的模式（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/set_mode/
@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Mode(Cipher
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | CipherMode | 密码模式。 |
+| value | CipherMode | 密码模式。 |
 
-## 另见
+## 另请参阅
 
 * Enum [CipherMode](../../ciphermode/)
 * Class [SymmetricAlgorithm](../)

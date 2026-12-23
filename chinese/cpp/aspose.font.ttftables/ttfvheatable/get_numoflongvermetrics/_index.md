@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_numoflongvermetrics/
 uint16_t Aspose::Font::TtfTables::TtfVheaTable::get_NumOfLongVerMetrics()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfVheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

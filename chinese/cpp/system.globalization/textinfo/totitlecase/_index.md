@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfo::ToTitleCase 方法"
 linktitle: "ToTitleCase"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TextInfo::ToTitleCase 方法。在 C++ 中将字符串转换为标题大小写（已全部大写的缩写除外）。"
+description: "System::Globalization::TextInfo::ToTitleCase 方法。在 C++ 中将字符串转换为标题大小写（已是大写的缩写除外）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.globalization/textinfo/totitlecase/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/textinfo/totitlecase/
 ## TextInfo::ToTitleCase method
 
 
-将字符串转换为标题大小写（已全部大写的首字母缩写除外）。
+将字符串转换为标题大小写（已全部大写的缩写除外）。
 
 ```cpp
 String System::Globalization::TextInfo::ToTitleCase(String str) const
@@ -25,7 +25,7 @@ String System::Globalization::TextInfo::ToTitleCase(String str) const
 
 大小写转换结果。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

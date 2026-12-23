@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbDataReader::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbDataReader::Ptr typedef。 在 C++ 中的 RTTI 信息。"
+description: "System::Data::Common::DbDataReader::Ptr typedef。C++ 中的 RTTI 信息。"
 type: docs
 weight: 400
 url: /zh/cpp/system.data.common/dbdatareader/ptr/
@@ -20,7 +20,7 @@ typedef SharedPtr<DbDataReader> System::Data::Common::DbDataReader::Ptr
 
 
 指针类型。
-## 另见
+## 另请参阅
 
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

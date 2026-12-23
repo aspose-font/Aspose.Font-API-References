@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::get_PixelFormat 方法"
+title: "System::Drawing::Bitmap::get_PixelFormat method"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::get_PixelFormat 方法。返回当前对象表示的图像的像素格式，使用 C++。"
+description: "System::Drawing::Bitmap::get_PixelFormat 方法。 在 C++ 中返回当前对象表示的图像的像素格式。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/bitmap/get_pixelformat/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/bitmap/get_pixelformat/
 virtual Imaging::PixelFormat System::Drawing::Bitmap::get_PixelFormat() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

@@ -2,7 +2,7 @@
 title: "System::TimeZone::get_CurrentTimeZone 方法"
 linktitle: "get_CurrentTimeZone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZone::get_CurrentTimeZone 方法。返回一个表示当前时区的 TimeZone 类的新实例（在 C++ 中）。"
+description: "System::TimeZone::get_CurrentTimeZone 方法。返回一个表示当前时区的 TimeZone 类的新实例（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system/timezone/get_currenttimezone/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezone/get_currenttimezone/
 static TimeZonePtr System::TimeZone::get_CurrentTimeZone()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZonePtr](../../timezoneptr/)
 * Class [TimeZone](../)

@@ -17,7 +17,7 @@ static SharedPtr<Font> System::Drawing::SystemFonts::get_StatusFont()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Font](../../font/)

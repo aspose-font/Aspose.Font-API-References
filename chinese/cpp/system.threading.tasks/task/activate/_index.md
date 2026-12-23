@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::Task::Activate 方法"
 linktitle: "激活"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::Activate 方法. 激活任务以在调度程序上执行（C++）。"
+description: "System::Threading::Tasks::Task::Activate 方法. 在 C++ 中激活任务以在调度程序上执行。"
 type: docs
 weight: 300
 url: /zh/cpp/system.threading.tasks/task/activate/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/activate/
 void System::Threading::Tasks::Task::Activate(const SharedPtr<TaskScheduler> &scheduler=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../../taskscheduler/)

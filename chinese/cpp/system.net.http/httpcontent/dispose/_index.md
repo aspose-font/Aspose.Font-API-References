@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpContent::Dispose 方法. 释放当前实例. 此方法还会释放由 ''ReadAsStream'' 返回的流以及在 C++ 中创建的内存缓冲区."
+description: "System::Net::Http::HttpContent::Dispose 方法。释放当前实例。此方法还会释放由 ''ReadAsStream'' 返回的流以及在 C++ 中创建的内存缓冲区。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http/httpcontent/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpcontent/dispose/
 void System::Net::Http::HttpContent::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpContent](../)
 * Namespace [System::Net::Http](../../)

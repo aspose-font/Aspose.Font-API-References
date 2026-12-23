@@ -4,7 +4,7 @@ linktitle: "ThreadStart"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::ThreadStart typedef。C++ 中没有参数的线程函数。"
 type: docs
-weight: 2300
+weight: 2600
 url: /zh/cpp/system.threading/threadstart/
 ---
 ## ThreadStart typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.threading/threadstart/
 [Thread](../thread/) function with no parameters.
 
 ```cpp
-using System::Threading::ThreadStart =  System::MulticastDelegate<void()>
+using System::Threading::ThreadStart = System::MulticastDelegate<void()>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Threading](../)
 * Library [Aspose.Font for C++](../../)

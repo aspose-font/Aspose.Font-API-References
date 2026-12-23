@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/addissuerserial/
 void System::Security::Cryptography::Xml::KeyInfoX509Data::AddIssuerSerial(String issuerName, String serialNumber)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [KeyInfoX509Data](../)

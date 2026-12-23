@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::CancelPendingRequests 方法"
 linktitle: "CancelPendingRequests"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClient::CancelPendingRequests 方法。取消 C++ 中的所有挂起请求。"
+description: "System::Net::Http::HttpClient::CancelPendingRequests 方法. 在 C++ 中取消所有挂起的请求。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http/httpclient/cancelpendingrequests/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpclient/cancelpendingrequests/
 void System::Net::Http::HttpClient::CancelPendingRequests()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpClient](../)
 * Namespace [System::Net::Http](../../)

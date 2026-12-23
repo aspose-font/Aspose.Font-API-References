@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ProxyAuthorization 字段"
 linktitle: "ProxyAuthorization"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::ProxyAuthorization 字段。C++ 中的 ''Proxy-Authorization'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::ProxyAuthorization 字段。该 ''Proxy-Authorization'' 标头名称在 C++ 中。"
 type: docs
 weight: 4100
 url: /zh/cpp/system.net/httpknownheadernames/proxyauthorization/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/proxyauthorization/
 ## ProxyAuthorization field
 
 
-该 'Proxy-Authorization' 头部名称。
+该 'Proxy-Authorization' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyAuthorization
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNode::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlNode::Clone 方法。创建此节点在 C++ 中的副本。"
 type: docs
@@ -21,7 +21,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::Clone()
 
 克隆的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../)

@@ -19,10 +19,10 @@ virtual void System::Collections::ObjectModel::Collection<T>::idx_set(int index,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 设置值的索引。 |
-| 值 | T | 在指定索引处设置的值。 |
+| index | int | 在[Index](../../../system/index/)处设置值。 |
+| value | T | 在指定索引处设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

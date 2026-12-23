@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_Protected 方法"
 linktitle: "get_Protected"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Protected 方法。获取一个标志，指示密钥是否在 C++ 中受到复制保护。"
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Protected 方法。获取一个标志，指示密钥是否受保护以防复制（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_protected/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_protected/
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Protected() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspKeyContainerInfo](../)
 * Namespace [System::Security::Cryptography](../../)

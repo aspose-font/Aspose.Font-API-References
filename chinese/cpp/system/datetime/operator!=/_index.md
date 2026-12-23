@@ -2,7 +2,7 @@
 title: "System::DateTime::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::operator!= 方法。确定当前对象和指定的 DateTime 对象是否表示不同的日期和时间值（C++）。"
+description: "System::DateTime::operator!= 方法。确定当前对象和指定的 DateTime 对象在 C++ 中是否表示不同的日期和时间值。"
 type: docs
 weight: 3100
 url: /zh/cpp/system/datetime/operator!=/
@@ -25,9 +25,8 @@ bool System::DateTime::operator!=(DateTime other) const
 
 如果当前对象和指定对象表示不同的日期和时间值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,7 @@ bool System::DateTime::operator!=(DateTime other) const
 bool System::DateTime::operator!=(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

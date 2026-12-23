@@ -1,10 +1,10 @@
 ---
-title: "System::DynamicCast 方法"
+title: "System::DynamicCast method"
 linktitle: "动态转换"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicCast 方法。在 C++ 中对 Exception 对象执行动态转换。"
+description: "System::DynamicCast 方法。对 C++ 中的 Exception 对象执行动态转换。"
 type: docs
-weight: 17000
+weight: 18500
 url: /zh/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
@@ -33,7 +33,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -49,8 +49,8 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -71,38 +71,7 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 ## System::DynamicCast(SmartPtr\<TFrom\>) method
 
 
-通过转换解箱装箱的枚举。
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| TTo | 目标枚举类型。 |
-| TFrom | 源指向对象的类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | 指向要从中解箱数据的对象的指针。 |
-
-### ReturnValue
-
-已解箱的枚举值。
-
-## Deprecated
-保留用于向后兼容。请改用 ExplicitCast。
-
-## 另见
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-将对象动态强制转换为 [Exception](../exception/) 对象。
+对对象执行动态强制转换为 [Exception](../exception/) 对象。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
@@ -125,16 +94,47 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+通过转换解箱装箱的枚举。
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| TTo | 目标枚举类型。 |
+| TFrom | 源指向的类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | 指向要从中解箱数据的对象的指针。 |
+
+### ReturnValue
+
+已解箱的枚举值。
+
+## Deprecated
+保留用于向后兼容。请改用 ExplicitCast。
+
+## 另请参阅
+
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-对空对象执行动态转换。
+对 null 对象执行动态转换。
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -143,7 +143,7 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
+| TTo | 目标指向的类型。 |
 
 ### ReturnValue
 
@@ -152,7 +152,7 @@ nullptr。
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -182,14 +182,14 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(TFrom) method
 
 
-将 IntPtr 动态转换为指针。
+从 IntPtr 到指针执行动态转换。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value &&std::is_same<IntPtr, TFrom>::value, TTo>::type System::DynamicCast(TFrom value) noexcept
@@ -203,7 +203,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | TFrom | 源 IntPtr 值。 |
+| value | TFrom | 源 IntPtr 值。 |
 
 ### ReturnValue
 
@@ -212,7 +212,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

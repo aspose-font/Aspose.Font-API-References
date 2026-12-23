@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::GetAwaiter 方法"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::GetAwaiter 方法. 获取此任务的 awaiter，以便在 C++ 中与 Await 一起使用。"
+description: "System::Threading::Tasks::Task::GetAwaiter 方法. 获取此任务的 awaiter，以在 C++ 中与 Await 一起使用。"
 type: docs
-weight: 1900
+weight: 2000
 url: /zh/cpp/system.threading.tasks/task/getawaiter/
 ---
 ## Task::GetAwaiter method
@@ -21,7 +21,7 @@ Runtime::CompilerServices::TaskAwaiter System::Threading::Tasks::Task::GetAwaite
 
 [Runtime::CompilerServices::TaskAwaiter](../../../system.runtime.compilerservices/taskawaiter/) An awaiter instance
 
-## 另见
+## 另请参阅
 
 * Class [TaskAwaiter](../../../system.runtime.compilerservices/taskawaiter/)
 * Class [Task](../)

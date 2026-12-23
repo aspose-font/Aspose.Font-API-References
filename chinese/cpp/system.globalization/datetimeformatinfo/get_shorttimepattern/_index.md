@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_ShortTimePattern 方法"
 linktitle: "get_ShortTimePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_ShortTimePattern 方法。获取 C++ 中的短时间模式。"
+description: "System::Globalization::DateTimeFormatInfo::get_ShortTimePattern 方法。获取 C++ 中的短时间格式。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_shorttimepattern/
@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_ShortTimePattern() const
 
 格式字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

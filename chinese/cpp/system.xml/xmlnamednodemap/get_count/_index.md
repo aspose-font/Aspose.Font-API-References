@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamedNodeMap::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamedNodeMap::get_Count 方法。 在 C++ 中返回 XmlNamedNodeMap 中的节点数量。"
+description: "System::Xml::XmlNamedNodeMap::get_Count 方法。返回 C++ 中 XmlNamedNodeMap 的节点数量。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlnamednodemap/get_count/
@@ -21,7 +21,7 @@ virtual int32_t System::Xml::XmlNamedNodeMap::get_Count()
 
 节点的数量。
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamedNodeMap](../)
 * Namespace [System::Xml](../../)

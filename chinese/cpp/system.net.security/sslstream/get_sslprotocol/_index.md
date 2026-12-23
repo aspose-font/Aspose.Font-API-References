@@ -21,7 +21,7 @@ virtual System::Security::Authentication::SslProtocols System::Net::Security::Ss
 
 SSL 协议。
 
-## 另见
+## 另请参阅
 
 * Enum [SslProtocols](../../../system.security.authentication/sslprotocols/)
 * Class [SslStream](../)

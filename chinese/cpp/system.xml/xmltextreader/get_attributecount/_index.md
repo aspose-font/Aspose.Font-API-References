@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/get_attributecount/
 ## XmlTextReader::get_AttributeCount method
 
 
-返回当前节点的属性数量。
+返回当前节点上的属性数量。
 
 ```cpp
 int32_t System::Xml::XmlTextReader::get_AttributeCount() override
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlTextReader::get_AttributeCount() override
 
 当前节点上的属性数量。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

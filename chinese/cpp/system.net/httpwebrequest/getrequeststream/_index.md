@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::GetRequestStream 方法"
 linktitle: "GetRequestStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::GetRequestStream 方法。返回用于在 C++ 中向资源写入数据的流。"
+description: "System::Net::HttpWebRequest::GetRequestStream 方法。返回用于向资源写入数据的流（C++）。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.net/httpwebrequest/getrequeststream/
@@ -21,7 +21,7 @@ System::SharedPtr<System::IO::Stream> System::Net::HttpWebRequest::GetRequestStr
 
 用于向资源写入数据的流。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection class"
+title: "System::Text::RegularExpressions::GroupCollection 类"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection 类。单次匹配中捕获组的列表。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Text::RegularExpressions::GroupCollection 类。单次匹配中捕获组的列表。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text.regularexpressions/groupcollection/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text.regularexpressions/groupcollection/
 ## GroupCollection class
 
 
-单次匹配中的捕获组列表。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+单次匹配中捕获组的列表。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针在函数参数中传递。
 
 ```cpp
 class GroupCollection : public System::Collections::Generic::List<GroupPtr>
@@ -38,7 +38,7 @@ class GroupCollection : public System::Collections::Generic::List<GroupPtr>
 | 类型定义 | 描述 |
 | --- | --- |
 | [Base](./base/) | [Base](./base/) 类。 |
-## 另见
+## 另请参阅
 
 * Class [List](../../system.collections.generic/list/)
 * Namespace [System::Text::RegularExpressions](../)

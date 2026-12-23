@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/istringindexadapter/removeitem/
 virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem(int32_t index)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IStringIndexAdapter](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

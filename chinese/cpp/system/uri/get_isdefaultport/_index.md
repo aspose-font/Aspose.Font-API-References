@@ -2,7 +2,7 @@
 title: "System::Uri::get_IsDefaultPort 方法"
 linktitle: "get_IsDefaultPort"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_IsDefaultPort 方法。确定当前对象表示的 URI 是否具有该 URI 方案的默认端口，在 C++ 中。"
+description: "System::Uri::get_IsDefaultPort 方法。确定当前对象表示的 URI 是否对其方案具有默认端口，在 C++ 中。"
 type: docs
 weight: 1200
 url: /zh/cpp/system/uri/get_isdefaultport/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_isdefaultport/
 bool System::Uri::get_IsDefaultPort() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

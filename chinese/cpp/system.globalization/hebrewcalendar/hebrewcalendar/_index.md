@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/hebrewcalendar/hebrewcalendar/
 System::Globalization::HebrewCalendar::HebrewCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)

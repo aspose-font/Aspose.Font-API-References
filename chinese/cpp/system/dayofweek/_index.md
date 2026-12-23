@@ -4,13 +4,13 @@ linktitle: "DayOfWeek"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::DayOfWeek 枚举。表示 C++ 中一周中的某天的枚举。"
 type: docs
-weight: 8100
+weight: 9000
 url: /zh/cpp/system/dayofweek/
 ---
 ## DayOfWeek enum
 
 
-表示一周中某天的枚举。
+表示一周中的某天的枚举。
 
 ```cpp
 enum class DayOfWeek : int
@@ -28,7 +28,7 @@ enum class DayOfWeek : int
 | 星期五 | 5 |  |
 | 星期六 | 6 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

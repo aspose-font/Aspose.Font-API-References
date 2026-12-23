@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/matrix/get_isinvertible/
 bool System::Drawing::Drawing2D::Matrix::get_IsInvertible() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)

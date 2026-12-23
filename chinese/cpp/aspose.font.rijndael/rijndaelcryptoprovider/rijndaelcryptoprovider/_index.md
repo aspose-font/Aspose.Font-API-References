@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider constructor"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider 构造函数"
 linktitle: "RijndaelCryptoProvider"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Rijndael::RijndaelCryptoProvider 类的 RijndaelCryptoProvider 构造函数。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.rijndael/rijndaelcryptoprovider/rijndaelcryptoprovider/
 Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RijndaelCryptoProvider](../)
 * Namespace [Aspose::Font::Rijndael](../../)

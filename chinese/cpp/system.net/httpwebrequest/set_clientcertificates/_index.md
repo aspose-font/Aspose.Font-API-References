@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_ClientCertificates 方法"
 linktitle: "set_ClientCertificates"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::set_ClientCertificates 方法。设置与当前请求关联的证书集合（C++）。"
+description: "System::Net::HttpWebRequest::set_ClientCertificates 方法。设置与当前请求关联的证书集合（在 C++ 中）。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.net/httpwebrequest/set_clientcertificates/
@@ -19,9 +19,9 @@ virtual void System::Net::HttpWebRequest::set_ClientCertificates(System::SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | 必须设置的值。 |
+| value | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509CertificateCollection](../../../system.security.cryptography.x509certificates/x509certificatecollection/)

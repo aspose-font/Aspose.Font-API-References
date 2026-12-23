@@ -13,13 +13,12 @@ url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/compareto/
 
 
 ```cpp
-int32_t Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo(System::SharedPtr<CompositeGlyphComponent> other)
+int32_t Aspose::Font::Glyphs::CompositeGlyphComponent::CompareTo(const System::SharedPtr<CompositeGlyphComponent> &other)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CompositeGlyphComponent](../)
 * Class [CompositeGlyphComponent](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

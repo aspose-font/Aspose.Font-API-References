@@ -19,9 +19,9 @@ virtual int32_t System::Net::Security::SslStream::get_CipherStrength()
 
 ### ReturnValue
 
-所使用的加密算法的强度。
+使用的加密算法的强度。
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

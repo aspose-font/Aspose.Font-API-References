@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/encoderparameter/get_numberofvalues/
 int System::Drawing::Imaging::EncoderParameter::get_NumberOfValues() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EncoderParameter](../)
 * Namespace [System::Drawing::Imaging](../../)

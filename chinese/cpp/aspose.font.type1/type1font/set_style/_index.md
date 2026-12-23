@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1Font::set_Style 方法"
 linktitle: "set_Style"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Type1::Type1Font::set_Style 方法。获取字体样式。这是由字体文件提供的原始字符串值。Style 设置器在 C++ 中尚未实现。"
+description: "Aspose::Font::Type1::Type1Font::set_Style 方法。获取字体样式。这是由字体文件提供的原始字符串值。C++ 中尚未实现 Style 的 setter。"
 type: docs
 weight: 1800
 url: /zh/cpp/aspose.font.type1/type1font/set_style/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1font/set_style/
 void Aspose::Font::Type1::Type1Font::set_Style(System::String value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Type1Font](../)

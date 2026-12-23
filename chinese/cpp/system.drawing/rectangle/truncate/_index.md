@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::Truncate 方法"
-linktitle: "截断"
+linktitle: "Truncate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Rectangle::Truncate 方法。通过将指定的 RectangleF 对象的位置信息和大小值截断为下一个更低的整数值，在 C++ 中构造一个 Rectangle 对象。"
+description: "System::Drawing::Rectangle::Truncate 方法。通过截断 RectangleF 对象的位置和大小值到下一个更低的整数值，在 C++ 中构造一个 Rectangle 对象。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.drawing/rectangle/truncate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/rectangle/truncate/
 ## Rectangle::Truncate method
 
 
-通过将指定的 [RectangleF](../../rectanglef/) 对象的位置信息和大小值截断为下一个更低的整数值，构造一个 [Rectangle](../) 对象。
+构造一个 [Rectangle](../) 对象，从指定的 [RectangleF](../../rectanglef/) 对象，通过截断 [RectangleF](../../rectanglef/) 对象的位置和大小值到下一个更低的整数值。
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Truncate(const RectangleF &rect)
@@ -25,10 +25,8 @@ static Rectangle System::Drawing::Rectangle::Truncate(const RectangleF &rect)
 
 从 **rect** 构造的 [Rectangle](../) 对象
 
-## 另见
+## 另请参阅
 
-* Class [Rectangle](../)
-* Class [RectangleF](../../rectanglef/)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

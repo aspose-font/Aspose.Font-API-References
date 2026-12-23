@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/addcertificate/
 void System::Security::Cryptography::Xml::KeyInfoX509Data::AddCertificate(SharedPtr<X509Certificates::X509Certificate> certificate)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../../../system.security.cryptography.x509certificates/x509certificate/)

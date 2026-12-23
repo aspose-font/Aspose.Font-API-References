@@ -2,9 +2,9 @@
 title: "System::Text::EncodingDecoder 类"
 linktitle: "EncodingDecoder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncodingDecoder 类。使用编码对象进行解码的解码器。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Text::EncodingDecoder 类。使用编码对象进行解码的解码器。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 1700
+weight: 1800
 url: /zh/cpp/system.text/encodingdecoder/
 ---
 ## EncodingDecoder class
@@ -22,7 +22,7 @@ class EncodingDecoder : public System::Text::Decoder
 | --- | --- |
 | [Convert](./convert/)(const uint8_t *, int, char_t *, int, bool, int\&, int\&, bool\&) override | 将字节转换为字符。 |
 | [Convert](./convert/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, int, bool, int\&, int\&, bool\&) override | 将字节转换为字符。 |
-## 另见
+## 另请参阅
 
 * Class [Decoder](../decoder/)
 * Namespace [System::Text](../)

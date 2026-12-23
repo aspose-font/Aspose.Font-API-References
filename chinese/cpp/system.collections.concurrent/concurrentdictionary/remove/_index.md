@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Concurrent::ConcurrentDictionary::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::Remove 方法。删除 C++ 中容器的元素。"
+description: "System::Collections::Concurrent::ConcurrentDictionary::Remove 方法。删除 C++ 中容器中的元素。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.concurrent/concurrentdictionary/remove/
@@ -19,13 +19,13 @@ virtual bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 要删除元素的键。 |
+| key | const TKey\& | 要删除元素的键。 |
 
 ### ReturnValue
 
 如果找到并删除了元素则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ConcurrentDictionary](../)
 * Namespace [System::Collections::Concurrent](../../)

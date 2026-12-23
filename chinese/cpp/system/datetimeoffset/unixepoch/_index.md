@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/unixepoch/
 static const DateTimeOffset System::DateTimeOffset::UnixEpoch
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

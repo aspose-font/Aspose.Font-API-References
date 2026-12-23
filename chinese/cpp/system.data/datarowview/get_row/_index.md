@@ -23,8 +23,8 @@ System::SharedPtr<System::Data::DataRow> System::Data::DataRowView::get_Row()
 ## 备注
 
 
-获取通过视图可用的行。
-## 另见
+获取视图中可用的行。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataRow](../../datarow/)

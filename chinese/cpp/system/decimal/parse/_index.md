@@ -2,7 +2,7 @@
 title: "System::Decimal::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Parse 方法。将十进制数字的字符串表示转换为等效的 Decimal 类实例（在 C++ 中）。"
+description: "System::Decimal::Parse 方法。将十进制数字的字符串表示转换为 C++ 中等价的 Decimal 类实例。"
 type: docs
 weight: 4200
 url: /zh/cpp/system/decimal/parse/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/parse/
 ## Decimal::Parse(const String\&) method
 
 
-将十进制数字的字符串表示转换为等效的 [Decimal](../) 类实例。
+将十进制数字的字符串表示转换为等价的 [Decimal](../) 类实例。
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s)
@@ -25,9 +25,8 @@ static Decimal System::Decimal::Parse(const String &s)
 
 一个新的 [Decimal](../) 类实例，表示与指定字符串所表示的值等价的值。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static Decimal System::Decimal::Parse(const String &s)
 ## Decimal::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-使用指定的格式提供程序，将十进制数字的字符串表示转换为等效的 [Decimal](../) 类实例。
+使用指定的格式提供程序，将十进制数字的字符串表示转换为等价的 [Decimal](../) 类实例。
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatProvider> &provider)
@@ -51,9 +50,8 @@ static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatPr
 
 一个新的 [Decimal](../) 类实例，表示与指定字符串所表示的值等价的值
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -63,7 +61,7 @@ static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatPr
 ## Decimal::Parse(const String\&, Globalization::NumberStyles) method
 
 
-使用指定的样式，将十进制数的字符串表示转换为等价的 [Decimal](../) 类实例。
+使用指定的样式，将十进制数字的字符串表示转换为等价的 [Decimal](../) 类实例。
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyles styles)
@@ -73,15 +71,14 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 要转换的十进制值的字符串表示 |
-| styles | Globalization::NumberStyles | 一个枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 到 [Decimal](../) 对象的转换信息 |
+| styles | Globalization::NumberStyles | 一个位组合的枚举值，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 转换为 [Decimal](../) 对象的信息 |
 
 ### ReturnValue
 
 一个新的 [Decimal](../) 类实例，表示与指定字符串所表示的值等价的值
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Class [Decimal](../)
@@ -90,7 +87,7 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 ## Decimal::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-使用指定的样式和格式提供程序，将十进制数的字符串表示转换为等价的 [Decimal](../) 类实例。
+使用指定的样式和格式提供程序，将十进制数的字符串表示转换为等效的 [Decimal](../) 类实例。
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -100,16 +97,15 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 要转换的十进制值的字符串表示 |
-| styles | Globalization::NumberStyles | 一个枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 到 [Decimal](../) 对象的转换信息 |
+| styles | Globalization::NumberStyles | 一个位组合的枚举值，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 转换为 [Decimal](../) 对象的信息 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 格式提供程序 |
 
 ### ReturnValue
 
 一个新的 [Decimal](../) 类实例，表示与指定字符串所表示的值等价的值
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)

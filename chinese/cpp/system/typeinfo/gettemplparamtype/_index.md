@@ -4,7 +4,7 @@ linktitle: "GetTemplParamType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::GetTemplParamType 方法。获取 C++ 中的模板参数类型描述符。"
 type: docs
-weight: 4100
+weight: 4400
 url: /zh/cpp/system/typeinfo/gettemplparamtype/
 ---
 ## TypeInfo::GetTemplParamType method
@@ -16,9 +16,8 @@ url: /zh/cpp/system/typeinfo/gettemplparamtype/
 TypeInfo System::TypeInfo::GetTemplParamType() const
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

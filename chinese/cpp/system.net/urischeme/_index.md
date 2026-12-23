@@ -4,7 +4,7 @@ linktitle: "UriScheme"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::UriScheme 类。表示 URI 的方案。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 3400
+weight: 3500
 url: /zh/cpp/system.net/urischeme/
 ---
 ## UriScheme class
@@ -25,7 +25,7 @@ class UriScheme : public System::Object
 | static [SchemeDelimiter](./schemedelimiter/) | 表示方案分隔符的字符串。 |
 | static [Ws](./ws/) | WS 的字符串表示。 |
 | static [Wss](./wss/) | WSS 的字符串表示。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Net](../)

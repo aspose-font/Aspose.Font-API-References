@@ -20,7 +20,7 @@ static System::SharedPtr<ICredentials> System::Net::CredentialCache::get_Default
 
 
 返回应用程序的系统凭据。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../icredentials/)

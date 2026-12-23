@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.drawing2d/colorblend/get_colors/
 ## ColorBlend::get_Colors method
 
 
-返回一个颜色数组，用于在渐变的相应位置使用。
+返回沿渐变对应位置使用的颜色数组。
 
 ```cpp
 ArrayPtr<Color> System::Drawing::Drawing2D::ColorBlend::get_Colors()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Color](../../../system.drawing/color/)

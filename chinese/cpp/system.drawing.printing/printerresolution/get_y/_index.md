@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PrinterResolution::get_Y 方法"
 linktitle: "get_Y"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PrinterResolution::get_Y 方法。返回垂直分辨率（C++）。"
+description: "System::Drawing::Printing::PrinterResolution::get_Y 方法。返回 C++ 中的垂直分辨率。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.printing/printerresolution/get_y/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/printerresolution/get_y/
 int System::Drawing::Printing::PrinterResolution::get_Y() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrinterResolution](../)
 * Namespace [System::Drawing::Printing](../../)

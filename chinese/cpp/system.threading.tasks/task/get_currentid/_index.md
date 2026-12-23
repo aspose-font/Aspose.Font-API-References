@@ -4,7 +4,7 @@ linktitle: "get_CurrentId"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Threading::Tasks::Task 类的 get_CurrentId 方法。"
 type: docs
-weight: 2700
+weight: 2800
 url: /zh/cpp/system.threading.tasks/task/get_currentid/
 ---
 ## Task::get_CurrentId method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/get_currentid/
 static Nullable<int32_t> System::Threading::Tasks::Task::get_CurrentId()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [Task](../)

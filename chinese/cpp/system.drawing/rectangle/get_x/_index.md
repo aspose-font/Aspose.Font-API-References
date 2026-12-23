@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/rectangle/get_x/
 ## Rectangle::get_X method
 
 
-返回当前对象所表示的矩形左上角的 X 坐标。
+返回由当前对象表示的矩形左上角的 X 坐标。
 
 ```cpp
 int System::Drawing::Rectangle::get_X() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)

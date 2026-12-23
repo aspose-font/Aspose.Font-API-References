@@ -24,7 +24,7 @@ enum class XmlSchemaForm
 | 已限定 | 1 | 元素和属性必须使用命名空间前缀进行限定。 |
 | 未限定 | 2 | 元素和属性不需要使用命名空间前缀进行限定。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Schema](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName 方法"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName method"
 linktitle: "GetName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName 方法。 在 C++ 中获取当前证书颁发给的主体的名称。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName 方法。 在 C++ 中获取当前证书颁发给的主体名称。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getname/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getna
 ## X509Certificate::GetName method
 
 
-获取颁发当前证书的主体名称。
+获取当前证书颁发给的主体的名称。
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetName() const
@@ -21,7 +21,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 主体的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)

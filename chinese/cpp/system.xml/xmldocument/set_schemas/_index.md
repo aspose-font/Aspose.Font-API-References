@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocument/set_schemas/
 ## XmlDocument::set_Schemas method
 
 
-设置与此[XmlDocument](../)关联的 XmlSchemaSet 对象。
+设置与此 [XmlDocument](../) 关联的 XmlSchemaSet 对象。
 
 ```cpp
 void System::Xml::XmlDocument::set_Schemas(const SharedPtr<Schema::XmlSchemaSet> &value)
@@ -19,9 +19,9 @@ void System::Xml::XmlDocument::set_Schemas(const SharedPtr<Schema::XmlSchemaSet>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Schema::XmlSchemaSet\>\& | 要设置的值。 |
+| value | const SharedPtr\<Schema::XmlSchemaSet\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../../../system.xml.schema/xmlschemaset/)

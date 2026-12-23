@@ -17,7 +17,7 @@ IntPtr System::Drawing::Graphics::GetHdc()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

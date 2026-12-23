@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_antiquewhite/
 static SharedPtr<Brush> System::Drawing::Brushes::get_AntiqueWhite()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

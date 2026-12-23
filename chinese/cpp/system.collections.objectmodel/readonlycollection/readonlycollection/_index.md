@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection 构造函数"
-linktitle: "只读集合"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructor"
+linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection 构造函数。将只读集合包装在特定集合周围（C++）。"
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructor。将只读集合包装在 C++ 中的特定集合周围。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.objectmodel/readonlycollection/readonlycollection/
@@ -21,7 +21,7 @@ System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(cons
 | --- | --- | --- |
 | list | const SharedPtr\<Generic::IList\<T\>\>\& | [Collection](../../collection/) 用于包装。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

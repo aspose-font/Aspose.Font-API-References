@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::ImportNode 方法"
 linktitle: "ImportNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::ImportNode 方法。将节点从另一个文档导入到当前文档（C++）。"
+description: "System::Xml::XmlDocument::ImportNode 方法。在 C++ 中将另一个文档的节点导入到当前文档。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.xml/xmldocument/importnode/
@@ -19,14 +19,14 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ImportNode(SharedPtr<XmlNod
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | SharedPtr\<XmlNode\> | 正在导入的节点。 |
-| deep | bool | **true** 表示执行深度克隆；否则为 **false**。 |
+| node | SharedPtr\<XmlNode\> | 正在导入的节点。 |
+| 深层 | bool | **true** 表示执行深度克隆；否则为 **false**。 |
 
 ### ReturnValue
 
 已导入的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

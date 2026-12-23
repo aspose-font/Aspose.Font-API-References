@@ -4,7 +4,7 @@ linktitle: "Byte"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Byte 类。包含在 C++ 中处理无符号 8 位整数的方法。"
 type: docs
-weight: 1100
+weight: 1300
 url: /zh/cpp/system/byte/
 ---
 ## Byte class
@@ -84,7 +84,7 @@ System::OverflowException: Value was either too large or too small for an UInt8
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

@@ -19,9 +19,9 @@ virtual SharedPtr<XmlDocumentType> System::Xml::XmlDocument::get_DocumentType()
 
 ### ReturnValue
 
-包含 DocumentType（DOCTYPE 声明）的[XmlNode](../../xmlnode/)。
+包含 DocumentType（DOCTYPE 声明）的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocumentType](../../xmldocumenttype/)

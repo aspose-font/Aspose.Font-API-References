@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::set_Proxy 方法"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::set_Proxy 方法。设置 C++ 中的 HTTP 代理。"
+description: "System::Net::WebRequest::set_Proxy 方法。设置 HTTP 代理（C++）。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.net/webrequest/set_proxy/
@@ -19,9 +19,9 @@ virtual void System::Net::WebRequest::set_Proxy(System::SharedPtr<IWebProxy> val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<IWebProxy\> | 要设置的代理。 |
+| value | System::SharedPtr\<IWebProxy\> | 要设置的代理。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../iwebproxy/)

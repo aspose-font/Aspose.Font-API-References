@@ -21,7 +21,7 @@ virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExcha
 
 算法名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)

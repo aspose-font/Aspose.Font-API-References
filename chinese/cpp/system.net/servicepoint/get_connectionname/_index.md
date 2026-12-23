@@ -21,7 +21,7 @@ String System::Net::ServicePoint::get_ConnectionName()
 
 连接名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ServicePoint](../)

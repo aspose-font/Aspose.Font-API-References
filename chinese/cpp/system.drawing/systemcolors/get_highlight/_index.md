@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_Highlight 方法"
 linktitle: "get_Highlight"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_Highlight 方法。返回一个 Color 对象，表示已选择项的背景颜色（C++）。"
+description: "System::Drawing::SystemColors::get_Highlight 方法。返回一个 Color 对象，表示已选择项''的背景颜色（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing/systemcolors/get_highlight/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/systemcolors/get_highlight/
 ## SystemColors::get_Highlight method
 
 
-返回一个 [Color](../../color/) 对象，表示已选择项的背景颜色。
+返回一个表示所选项目背景颜色的 [Color](../../color/) 对象。
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Highlight()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/int32/tryparse/
 static bool System::Int32::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::CultureInfo> &culture, int32_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -34,7 +34,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 static bool System::Int32::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::NumberFormatInfo> &nfi, int32_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -46,7 +46,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 ## Int32::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int32_t\&) method
 
 
-将包含数字字符串表示的指定字符串转换为等效的 32 位有符号整数，使用提供的格式信息和数字样式。
+使用提供的格式信息和数字样式，将包含数字字符串表示的指定字符串转换为等价的 32 位有符号整数。
 
 ```cpp
 static bool System::Int32::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, int32_t &result)
@@ -55,16 +55,16 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
-| styles | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，指定数字字符串表示的允许样式。 |
+| value | const String\& | 待转换的字符串。 |
+| 样式 | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，用于指定数字字符串表示的允许样式。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 | result | int32_t\& | 指向存放转换结果的 32 位有符号整数变量的引用。 |
 
 ### ReturnValue
 
-如果转换成功则为 True，否则为 False。
+如果转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -82,7 +82,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 static bool System::Int32::TryParse(const String &value, Globalization::NumberStyles styles, std::nullptr_t, int32_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -92,7 +92,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 ## Int32::TryParse(const String\&, int32_t\&) method
 
 
-将包含数字字符串表示的指定字符串转换为等效的 32 位有符号整数。
+将包含数字字符串表示的指定字符串转换为等价的 32 位有符号整数。
 
 ```cpp
 static bool System::Int32::TryParse(const String &value, int32_t &result)
@@ -101,14 +101,14 @@ static bool System::Int32::TryParse(const String &value, int32_t &result)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 | result | int32_t\& | 指向存放转换结果的 32 位有符号整数变量的引用。 |
 
 ### ReturnValue
 
-如果转换成功则为 True，否则为 False。
+如果转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int32](../)

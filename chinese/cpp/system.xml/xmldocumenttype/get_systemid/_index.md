@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentType::get_SystemId 方法"
 linktitle: "get_SystemId"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentType::get_SystemId 方法。返回 C++ 中 DOCTYPE 声明的系统标识符的值。"
+description: "System::Xml::XmlDocumentType::get_SystemId 方法。返回 C++ 中 DOCTYPE 声明上的系统标识符的值。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmldocumenttype/get_systemid/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocumenttype/get_systemid/
 ## XmlDocumentType::get_SystemId method
 
 
-返回 DOCTYPE 声明上的系统标识符的值。
+返回 DOCTYPE 声明中系统标识符的值。
 
 ```cpp
 String System::Xml::XmlDocumentType::get_SystemId()
@@ -21,7 +21,7 @@ String System::Xml::XmlDocumentType::get_SystemId()
 
 DOCTYPE 上的系统标识符。如果没有系统标识符，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocumentType](../)

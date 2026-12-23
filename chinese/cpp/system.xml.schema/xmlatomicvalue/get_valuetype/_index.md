@@ -19,9 +19,9 @@ TypeInfo System::Xml::Schema::XmlAtomicValue::get_ValueType() override
 
 ### ReturnValue
 
-已验证的 XML 元素或属性的类型。默认值是 [String](../../../system/string/)。
+验证的 XML 元素或属性的类型。默认值是 [String](../../../system/string/)。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlAtomicValue](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::EndPoint::GetImpl 方法"
+title: "System::Net::EndPoint::GetImpl method"
 linktitle: "GetImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::EndPoint::GetImpl 方法。返回在 C++ 中的实现指针。"
+description: "System::Net::EndPoint::GetImpl method. 返回指向实现的指针（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/endpoint/getimpl/
@@ -19,9 +19,9 @@ virtual ImplPtr System::Net::EndPoint::GetImpl() const =0
 
 ### ReturnValue
 
-实现的指针。
+指向实现的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [ImplPtr](../implptr/)
 * Class [EndPoint](../)

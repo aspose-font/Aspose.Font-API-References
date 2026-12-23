@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_MaxServicePointIdleTime 方法"
 linktitle: "set_MaxServicePointIdleTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime 方法。设置 ServicePoint 类实例在 C++ 中的最大空闲时间。"
+description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime 方法。设置 C++ 中 ServicePoint-class 实例的最大空闲时间。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
@@ -19,9 +19,9 @@ static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要设置的值。 |
+| value | int32_t | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

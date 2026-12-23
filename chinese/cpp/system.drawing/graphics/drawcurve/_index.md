@@ -23,7 +23,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -46,11 +46,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 用于绘制样条曲线的笔 |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
-| offset | int32_t | 相对于 **points** 数组中第一个元素的偏移量 |
-| numberOfSegments | int32_t | 要包含在曲线中的段数 |
+| offset | int32_t | 相对于 **points** 数组中第一个元素的偏移 |
+| numberOfSegments | int32_t | 曲线中包含的段数 |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -75,7 +75,7 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -98,11 +98,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 用于绘制样条曲线的笔 |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) 用于确定样条曲线的点集合 |
-| offset | int32_t | 相对于 **points** 数组中第一个元素的偏移量 |
-| numberOfSegments | int32_t | 要包含在曲线中的段数 |
+| offset | int32_t | 相对于 **points** 数组中第一个元素的偏移 |
+| numberOfSegments | int32_t | 曲线中包含的段数 |
 | 张力 | float | 指定样条曲线张力的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

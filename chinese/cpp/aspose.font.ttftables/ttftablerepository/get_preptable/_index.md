@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_preptable/
 System::SharedPtr<TtfPrepTable> Aspose::Font::TtfTables::TtfTableRepository::get_PrepTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfPrepTable](../../ttfpreptable/)

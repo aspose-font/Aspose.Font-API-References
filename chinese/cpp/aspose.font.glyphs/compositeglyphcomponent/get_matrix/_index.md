@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Matrix 方法"
 linktitle: "get_Matrix"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Matrix 方法。获取 C++ 中的组件变换矩阵。"
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Matrix 方法。获取组件的变换矩阵，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/get_matrix/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/get_matrix/
 System::SharedPtr<TransformationMatrix> Aspose::Font::Glyphs::CompositeGlyphComponent::get_Matrix() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../../../aspose.font/transformationmatrix/)

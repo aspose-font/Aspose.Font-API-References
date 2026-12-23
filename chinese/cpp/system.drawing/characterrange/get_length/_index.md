@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/characterrange/get_length/
 ## CharacterRange::get_Length method
 
 
-返回当前对象所表示范围中的字符数。
+返回当前对象所表示范围的字符数。
 
 ```cpp
 int32_t System::Drawing::CharacterRange::get_Length() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)

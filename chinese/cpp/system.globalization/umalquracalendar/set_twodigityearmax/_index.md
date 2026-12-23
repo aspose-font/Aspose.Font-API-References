@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/umalquracalendar/set_twodigityearmax/
 ## UmAlQuraCalendar::set_TwoDigitYearMax method
 
 
-设置可以用两位数字表示的最后一年。
+设置可用两位数表示的最后一年。
 
 ```cpp
 void System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax(int value) override
@@ -19,9 +19,9 @@ void System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax(int value) ove
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 100 年范围的最后一年。 |
+| value | int | 100 年范围的最后一年。 |
 
-## 另见
+## 另请参阅
 
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)

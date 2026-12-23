@@ -26,9 +26,9 @@ enum class WriteState
 | Attribute | 3 | 指示正在写入属性值。 |
 | Content | 4 | 指示正在写入元素内容。 |
 | Closed | 5 | 指示已调用 [XmlWriter::Close](../xmlwriter/close/) 方法。 |
-| Error | 6 | 抛出了异常，导致 [XmlWriter](../xmlwriter/) 处于无效状态。您可以调用 [XmlWriter::Close](../xmlwriter/close/) 方法将 [XmlWriter](../xmlwriter/) 设置为 [WriteState::Closed](./) 状态。对其他任何 [XmlWriter](../xmlwriter/) 方法的调用都会导致 InvalidOperationException。 |
+| Error | 6 | 抛出了异常，使得 [XmlWriter](../xmlwriter/) 处于无效状态。您可以调用 [XmlWriter::Close](../xmlwriter/close/) 方法将 [XmlWriter](../xmlwriter/) 设置为 [WriteState::Closed](./) 状态。对其他任何 [XmlWriter](../xmlwriter/) 方法的调用都会导致 InvalidOperationException。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

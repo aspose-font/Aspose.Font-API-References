@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::HttpClient 构造函数"
 linktitle: "HttpClient"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClient::HttpClient 构造函数。 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::HttpClient::HttpClient 构造函数。构造一个新的实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http/httpclient/httpclient/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpclient/httpclient/
 System::Net::Http::HttpClient::HttpClient()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpClient](../)
 * Namespace [System::Net::Http](../../)
@@ -35,7 +35,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | --- | --- | --- |
 | 处理程序 | System::SharedPtr\<HttpMessageHandler\> | 用于发送请求的 HTTP 处理程序。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMessageHandler](../../httpmessagehandler/)
@@ -57,7 +57,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | 处理程序 | System::SharedPtr\<HttpMessageHandler\> | 用于发送请求的 HTTP 处理程序。 |
 | disposeHandler | bool | 指示在释放此实例时是否必须释放处理程序的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMessageHandler](../../httpmessagehandler/)

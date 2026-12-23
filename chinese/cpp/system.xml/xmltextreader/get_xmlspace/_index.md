@@ -19,9 +19,9 @@ System::Xml::XmlSpace System::Xml::XmlTextReader::get_XmlSpace() override
 
 ### ReturnValue
 
-是 [XmlSpace](../../xmlspace/) 值之一。如果不存在 **xml:space** 范围，则此值默认使用 [XmlSpace::None](../../xmlspace/)。
+取自 [XmlSpace](../../xmlspace/) 的一个值。如果不存在 **xml:space** 范围，则此值默认是 [XmlSpace::None](../../xmlspace/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSpace](../../xmlspace/)
 * Class [XmlTextReader](../)

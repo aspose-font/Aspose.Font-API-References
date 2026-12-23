@@ -19,9 +19,9 @@ void System::Net::Sockets::UdpClient::set_Client(System::SharedPtr<Socket> value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Socket\> | 必须设置的值。 |
+| value | System::SharedPtr\<Socket\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

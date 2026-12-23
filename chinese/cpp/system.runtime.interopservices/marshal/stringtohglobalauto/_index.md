@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto 方法"
 linktitle: "StringToHGlobalAuto"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto 方法。将指定字符串的内容复制到未托管内存中，如有需要在 C++ 中转换为 ANSI 格式。"
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto 方法。将指定字符串的内容复制到非托管内存中，如有需要在 C++ 中转换为 ANSI 格式。"
 type: docs
-weight: 1500
+weight: 1700
 url: /zh/cpp/system.runtime.interopservices/marshal/stringtohglobalauto/
 ---
 ## Marshal::StringToHGlobalAuto method
@@ -25,7 +25,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAuto(con
 
 非托管内存中的地址。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Marshal](../)

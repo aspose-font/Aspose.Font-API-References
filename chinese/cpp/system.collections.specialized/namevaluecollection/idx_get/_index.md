@@ -19,13 +19,13 @@ String System::Collections::Specialized::NameValueCollection::idx_get(const Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 条目名称。 |
+| name | const String\& | 条目名称。 |
 
 ### ReturnValue
 
 指定索引处值的副本。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

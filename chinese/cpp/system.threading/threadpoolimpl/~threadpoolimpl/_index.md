@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl 方法"
 linktitle: "~ThreadPoolImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl 方法。析构函数。如果线程尚未终止，则在 C++ 中加入所有线程。"
+description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl 方法。析构函数。若线程尚未终止，则在 C++ 中等待所有线程结束。"
 type: docs
 weight: 200
 url: /zh/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
 System::Threading::ThreadPoolImpl::~ThreadPoolImpl()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPoolImpl](../)
 * Namespace [System::Threading](../../)

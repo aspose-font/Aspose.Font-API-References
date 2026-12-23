@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PageSettings::get_HardMarginX 方法"
 linktitle: "get_HardMarginX"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PageSettings::get_HardMarginX 方法。未实现（C++）。"
+description: "System::Drawing::Printing::PageSettings::get_HardMarginX 方法。未在 C++ 中实现。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.printing/pagesettings/get_hardmarginx/
@@ -17,7 +17,7 @@ float System::Drawing::Printing::PageSettings::get_HardMarginX()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PageSettings](../)
 * Namespace [System::Drawing::Printing](../../)

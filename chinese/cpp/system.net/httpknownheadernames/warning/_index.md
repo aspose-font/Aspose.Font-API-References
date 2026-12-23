@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/warning/
 ## Warning field
 
 
-'Warning' 标头名称。
+该 'Warning' 头部名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Warning
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

@@ -19,9 +19,9 @@ String System::Xml::XmlAttribute::get_LocalName() override
 
 ### ReturnValue
 
-属性节点去除前缀后的名称。在下面的示例 **<book bk:genre= 'novel'>** 中，属性的 **LocalName** 为 **genre**。
+去除前缀后的属性节点名称。在下面的示例 **<book bk:genre= 'novel'>** 中，属性的 **LocalName** 为 **genre**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlAttribute](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschematype/get_ismixed/
 ## XmlSchemaType::get_IsMixed method
 
 
-返回指示此类型是否具有混合内容模型的值。此调用仅在复合类型中有效。
+返回一个值，指示此类型是否具有混合内容模型。此调用仅在复杂类型中有效。
 
 ```cpp
 virtual bool System::Xml::Schema::XmlSchemaType::get_IsMixed()
@@ -21,7 +21,7 @@ virtual bool System::Xml::Schema::XmlSchemaType::get_IsMixed()
 
 **true** if the type has a mixed content model; otherwise, **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

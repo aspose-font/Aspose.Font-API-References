@@ -21,7 +21,7 @@ class XmlLinkedNode : public System::Xml::XmlNode
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 此类实例的共享指针别名。 |
-## 另见
+## 另请参阅
 
 * Class [XmlNode](../xmlnode/)
 * Namespace [System::Xml](../)

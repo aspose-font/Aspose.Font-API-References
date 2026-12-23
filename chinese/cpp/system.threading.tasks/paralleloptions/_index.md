@@ -27,7 +27,7 @@ class ParallelOptions : public System::Object
 | [set_CancellationToken](./set_cancellationtoken/)(const CancellationToken\&) | 设置与此 [ParallelOptions](./) 实例关联的 [CancellationToken](../../system.threading/cancellationtoken/)。 |
 | [set_MaxDegreeOfParallelism](./set_maxdegreeofparallelism/)(int32_t) | 设置此 [ParallelOptions](./) 实例启用的最大并行度。 |
 | [set_TaskScheduler](./set_taskscheduler/)(const SharedPtr\<TaskScheduler\>\&) | 设置与此 [ParallelOptions](./) 实例关联的 [TaskScheduler](../taskscheduler/)。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Threading::Tasks](../)

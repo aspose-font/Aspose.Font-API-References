@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_StatusCode 方法"
 linktitle: "get_StatusCode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpResponseMessage::get_StatusCode 方法。 在 C++ 中获取 HTTP 状态码。"
+description: "System::Net::Http::HttpResponseMessage::get_StatusCode 方法。获取 C++ 中的 HTTP 状态码。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http/httpresponsemessage/get_statuscode/
@@ -21,7 +21,7 @@ HttpStatusCode System::Net::Http::HttpResponseMessage::get_StatusCode() const
 
 HTTP 状态码。
 
-## 另见
+## 另请参阅
 
 * Enum [HttpStatusCode](../../../system.net/httpstatuscode/)
 * Class [HttpResponseMessage](../)

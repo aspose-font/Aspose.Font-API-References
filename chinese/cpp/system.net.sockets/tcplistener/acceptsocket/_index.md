@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::AcceptSocket method"
+title: "System::Net::Sockets::TcpListener::AcceptSocket 方法"
 linktitle: "AcceptSocket"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpListener::AcceptSocket 方法。接受挂起的连接请求并返回用于在 C++ 中发送和接收数据的套接字。"
+description: "System::Net::Sockets::TcpListener::AcceptSocket 方法。接受挂起的连接请求并返回用于发送和接收数据的 socket，在 C++ 中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.sockets/tcplistener/acceptsocket/
@@ -19,9 +19,9 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::AcceptSocket()
 
 ### ReturnValue
 
-用于发送和接收数据的套接字。
+用于发送和接收数据的 socket。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

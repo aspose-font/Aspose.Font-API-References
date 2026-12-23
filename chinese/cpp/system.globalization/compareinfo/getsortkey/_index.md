@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::GetSortKey 方法"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CompareInfo::GetSortKey 方法。获取指定字符串的 SortKey 对象（C++）。"
+description: "System::Globalization::CompareInfo::GetSortKey 方法。获取指定字符串在 C++ 中的 SortKey 对象。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/compareinfo/getsortkey/
@@ -19,13 +19,13 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 输入字符串。 |
+| value | const String\& | 输入字符串。 |
 
 ### ReturnValue
 
 [SortKey](../../sortkey/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [SortKeyPtr](../../sortkeyptr/)
 * Class [String](../../../system/string/)
@@ -44,14 +44,14 @@ virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 输入字符串。 |
-| 选项 | CompareOptions | 比较选项。 |
+| value | const String\& | 输入字符串。 |
+| options | CompareOptions | 比较选项。 |
 
 ### ReturnValue
 
 [SortKey](../../sortkey/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [SortKeyPtr](../../sortkeyptr/)
 * Class [String](../../../system/string/)

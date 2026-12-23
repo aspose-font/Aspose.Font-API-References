@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/canserialize/
 virtual bool System::Xml::Serialization::XmlSerializerImplementation::CanSerialize(const TypeInfo &type)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlSerializerImplementation](../)

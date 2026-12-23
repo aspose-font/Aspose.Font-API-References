@@ -21,7 +21,7 @@ int64_t System::DateTimeOffset::ToUnixTimeMilliseconds() const
 
 自 1970-01-01 起经过的毫秒数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

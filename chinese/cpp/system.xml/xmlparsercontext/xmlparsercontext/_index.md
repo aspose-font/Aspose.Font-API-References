@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::XmlParserContext 构造函数"
 linktitle: "XmlParserContext"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::XmlParserContext 构造函数。初始化 XmlParserContext 类的一个新实例，使用指定的 XmlNameTable、XmlNamespaceManager、基础 URI、xml:lang、xml:space 和文档类型值（C++）。"
+description: "System::Xml::XmlParserContext::XmlParserContext 构造函数。 在 C++ 中使用指定的 XmlNameTable、XmlNamespaceManager、基础 URI、xml:lang、xml:space 和文档类型值初始化 XmlParserContext 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlparsercontext/xmlparsercontext/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlparsercontext/xmlparsercontext/
 ## XmlParserContext::XmlParserContext(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace) constructor
 
 
-初始化 [XmlParserContext](../) 类的一个新实例，使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、基础 URI、**xml:lang**、**xml:space** 和文档类型值。
+使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、基础 URI、**xml:lang**、**xml:space** 和文档类型值初始化 [XmlParserContext](../) 类的新实例。
 
 ```cpp
 System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &nt, const SharedPtr<XmlNamespaceManager> &nsMgr, const String &docTypeName, const String &pubId, const String &sysId, const String &internalSubset, const String &baseURI, const String &xmlLang, System::Xml::XmlSpace xmlSpace)
@@ -19,7 +19,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果它是 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
+| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果此值为 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
 | nsMgr | const SharedPtr\<XmlNamespaceManager\>\& | 用于查找命名空间信息的 [XmlNamespaceManager](../../xmlnamespacemanager/)，或 **nullptr**。 |
 | docTypeName | const String\& | 文档类型声明的名称。 |
 | pubId | const String\& | 公共标识符。 |
@@ -29,7 +29,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 | xmlLang | const String\& | **xml:lang** 的作用域。 |
 | xmlSpace | System::Xml::XmlSpace | 一个指示 **xml:space** 范围的 [XmlSpace](../../xmlspace/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)
@@ -42,7 +42,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 ## XmlParserContext::XmlParserContext(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, const String\&, const String\&, const String\&, const String\&, const String\&, System::Xml::XmlSpace, const SharedPtr\<System::Text::Encoding\>\&) constructor
 
 
-初始化 [XmlParserContext](../) 类的一个新实例，使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、基础 URI、**xml:lang**、**xml:space**、编码和文档类型值。
+使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、基础 URI、**xml:lang**、**xml:space**、编码和文档类型值初始化 [XmlParserContext](../) 类的新实例。
 
 ```cpp
 System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &nt, const SharedPtr<XmlNamespaceManager> &nsMgr, const String &docTypeName, const String &pubId, const String &sysId, const String &internalSubset, const String &baseURI, const String &xmlLang, System::Xml::XmlSpace xmlSpace, const SharedPtr<System::Text::Encoding> &enc)
@@ -51,7 +51,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果它是 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
+| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果此值为 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
 | nsMgr | const SharedPtr\<XmlNamespaceManager\>\& | 用于查找命名空间信息的 [XmlNamespaceManager](../../xmlnamespacemanager/)，或 **nullptr**。 |
 | docTypeName | const String\& | 文档类型声明的名称。 |
 | pubId | const String\& | 公共标识符。 |
@@ -62,7 +62,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 | xmlSpace | System::Xml::XmlSpace | 一个指示 **xml:space** 范围的 [XmlSpace](../../xmlspace/) 值。 |
 | enc | const SharedPtr\<System::Text::Encoding\>\& | 指示编码设置的 Encoding 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)
@@ -76,7 +76,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 ## XmlParserContext::XmlParserContext(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, System::Xml::XmlSpace) constructor
 
 
-初始化 [XmlParserContext](../) 类的一个新实例，使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、**xml:lang** 和 **xml:space** 值。
+使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、**xml:lang** 和 **xml:space** 值初始化 [XmlParserContext](../) 类的新实例。
 
 ```cpp
 System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &nt, const SharedPtr<XmlNamespaceManager> &nsMgr, const String &xmlLang, System::Xml::XmlSpace xmlSpace)
@@ -85,12 +85,12 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果它是 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
+| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果此值为 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
 | nsMgr | const SharedPtr\<XmlNamespaceManager\>\& | 用于查找命名空间信息的 [XmlNamespaceManager](../../xmlnamespacemanager/)，或 **nullptr**。 |
 | xmlLang | const String\& | **xml:lang** 的作用域。 |
 | xmlSpace | System::Xml::XmlSpace | 一个指示 **xml:space** 范围的 [XmlSpace](../../xmlspace/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)
@@ -103,7 +103,7 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 ## XmlParserContext::XmlParserContext(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlNamespaceManager\>\&, const String\&, System::Xml::XmlSpace, const SharedPtr\<System::Text::Encoding\>\&) constructor
 
 
-初始化 [XmlParserContext](../) 类的一个新实例，使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、**xml:lang**、**xml:space** 和编码。
+使用指定的 [XmlNameTable](../../xmlnametable/)、[XmlNamespaceManager](../../xmlnamespacemanager/)、**xml:lang**、**xml:space** 和编码初始化 [XmlParserContext](../) 类的新实例。
 
 ```cpp
 System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &nt, const SharedPtr<XmlNamespaceManager> &nsMgr, const String &xmlLang, System::Xml::XmlSpace xmlSpace, const SharedPtr<System::Text::Encoding> &enc)
@@ -112,13 +112,13 @@ System::Xml::XmlParserContext::XmlParserContext(const SharedPtr<XmlNameTable> &n
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果它是 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
+| nt | const SharedPtr\<XmlNameTable\>\& | 用于原子化字符串的 [XmlNameTable](../../xmlnametable/)。如果此值为 **nullptr**，则使用用于构造 **nsMgr** 的名称表。有关原子化字符串的更多信息，请参阅 [XmlNameTable](../../xmlnametable/)。 |
 | nsMgr | const SharedPtr\<XmlNamespaceManager\>\& | 用于查找命名空间信息的 [XmlNamespaceManager](../../xmlnamespacemanager/)，或 **nullptr**。 |
 | xmlLang | const String\& | **xml:lang** 的作用域。 |
 | xmlSpace | System::Xml::XmlSpace | 一个指示 **xml:space** 范围的 [XmlSpace](../../xmlspace/) 值。 |
 | enc | const SharedPtr\<System::Text::Encoding\>\& | 指示编码设置的 Encoding 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

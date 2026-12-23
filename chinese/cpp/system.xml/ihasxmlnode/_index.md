@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/ihasxmlnode/
 ## IHasXmlNode class
 
 
-使类能够从当前上下文或位置返回 [XmlNode](../xmlnode/)。
+使类能够从当前上下文或位置返回一个 [XmlNode](../xmlnode/)。
 
 ```cpp
 class IHasXmlNode : public virtual System::Object
@@ -21,7 +21,7 @@ class IHasXmlNode : public virtual System::Object
 | 方法 | 描述 |
 | --- | --- |
 | virtual [GetNode](./getnode/)() | 返回当前位置信息的 [XmlNode](../xmlnode/)。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml](../)

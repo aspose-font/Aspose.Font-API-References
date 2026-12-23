@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::VerifyData 方法"
 linktitle: "VerifyData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::VerifyData 方法。验证指定数据的签名在 C++ 中是否有效。"
+description: "System::Security::Cryptography::DSA::VerifyData 方法。验证 C++ 中指定数据的签名是否有效。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography/dsa/verifydata/
@@ -23,7 +23,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)
@@ -42,12 +42,12 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)
@@ -69,7 +69,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

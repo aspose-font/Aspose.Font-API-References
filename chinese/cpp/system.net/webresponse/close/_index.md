@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebResponse::Close 方法。 在 C++ 中关闭响应流。"
+description: "System::Net::WebResponse::Close 方法。关闭 C++ 中的响应流。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/webresponse/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webresponse/close/
 virtual void System::Net::WebResponse::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebResponse](../)
 * Namespace [System::Net](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/readonlycollection/valuetype/
 typedef T System::Collections::ObjectModel::ReadOnlyCollection< T >::ValueType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

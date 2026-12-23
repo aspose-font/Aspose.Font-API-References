@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::RemoveAttributeAt 方法"
 linktitle: "RemoveAttributeAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlElement::RemoveAttributeAt 方法。删除元素中具有指定索引的属性节点。（如果被删除的属性具有默认值，则会立即替换）在 C++ 中。"
+description: "System::Xml::XmlElement::RemoveAttributeAt 方法。 在 C++ 中从元素中删除具有指定索引的属性节点。（如果已删除的属性具有默认值，则会立即替换）"
 type: docs
 weight: 2000
 url: /zh/cpp/system.xml/xmlelement/removeattributeat/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlelement/removeattributeat/
 ## XmlElement::RemoveAttributeAt method
 
 
-从元素中移除具有指定索引的属性节点。（如果被移除的属性有默认值，则会立即替换）。
+从元素中删除具有指定索引的属性节点。（如果被删除的属性具有默认值，则会立即被替换）。
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
@@ -23,9 +23,9 @@ virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
 
 ### ReturnValue
 
-被删除的属性节点；如果给定索引处没有节点，则返回 **nullptr**。
+已删除的属性节点，或 **nullptr**（如果给定索引处没有节点）。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::Restore 方法"
-linktitle: "恢复"
+linktitle: "Restore"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Graphics::Restore 方法。将此对象的状态从已保存的状态中恢复（在 C++ 中）。"
 type: docs
@@ -21,7 +21,7 @@ void System::Drawing::Graphics::Restore(const SharedPtr<Drawing2D::GraphicsState
 | --- | --- | --- |
 | graphicsState | const SharedPtr\<Drawing2D::GraphicsState\>\& | 要恢复的状态 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsState](../../../system.drawing.drawing2d/graphicsstate/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern 方法"
 linktitle: "set_LongTimePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern 方法。设置 C++ 中的长时间格式。"
+description: "System::Globalization::DateTimeFormatInfo::set_LongTimePattern 方法。 在 C++ 中设置长时间格式。"
 type: docs
 weight: 5300
 url: /zh/cpp/system.globalization/datetimeformatinfo/set_longtimepattern/
@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_LongTimePattern(const String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 格式字符串。 |
+| value | const String\& | 格式字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

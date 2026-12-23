@@ -19,13 +19,13 @@ System::String System::Collections::Specialized::StringCollection::idx_get(int i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取字符串的索引。 |
+| index | int | [Index](../../../system/index/) 用于获取字符串。 |
 
 ### ReturnValue
 
 [String](../../../system/string/) at specified position.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

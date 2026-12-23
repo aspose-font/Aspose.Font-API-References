@@ -2,7 +2,7 @@
 title: "System::Data::DataTable::get_DataSet 方法"
 linktitle: "get_DataSet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::DataTable::get_DataSet 方法。获取 C++ 中表所属的数据集。"
+description: "System::Data::DataTable::get_DataSet 方法. 获取该表所属的数据集（在 C++ 中）."
 type: docs
 weight: 200
 url: /zh/cpp/system.data/datatable/get_dataset/
@@ -19,9 +19,9 @@ System::SharedPtr<DataSet> System::Data::DataTable::get_DataSet()
 
 ### ReturnValue
 
-父数据集对象。
+父数据集对象.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataSet](../../dataset/)

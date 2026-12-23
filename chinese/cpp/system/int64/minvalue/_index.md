@@ -16,7 +16,7 @@ url: /zh/cpp/system/int64/minvalue/
 static int64_t System::Int64::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Int64](../)
 * Namespace [System](../../)

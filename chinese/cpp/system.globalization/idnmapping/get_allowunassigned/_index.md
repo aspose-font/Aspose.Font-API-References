@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping::get_AllowUnassigned 方法"
 linktitle: "get_AllowUnassigned"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::IdnMapping::get_AllowUnassigned 方法。获取指示在操作中是否使用未分配代码点的标志（C++）。"
+description: "System::Globalization::IdnMapping::get_AllowUnassigned 方法。获取指示在 C++ 中操作是否使用未分配代码点的标志。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/idnmapping/get_allowunassigned/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/idnmapping/get_allowunassigned/
 bool System::Globalization::IdnMapping::get_AllowUnassigned() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)

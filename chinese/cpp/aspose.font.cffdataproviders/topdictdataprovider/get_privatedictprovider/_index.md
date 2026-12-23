@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider 方法"
 linktitle: "get_PrivateDictProvider"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider 方法。获取 Private DICT 的提供程序，如果当前顶层字典不存在 Private 字典，则返回 NULL。"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider 方法。获取 Private DICT 的提供程序；如果当前顶层字典不存在 Private 字典，则返回 NULL（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictprovider/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictpro
 ## TopDictDataProvider::get_PrivateDictProvider method
 
 
-获取 Private DICT 的提供程序，如果当前顶层字典不存在 Private 字典，则返回 NULL。
+获取 Private DICT 的提供程序，如果当前顶层字典不存在 Private 字典则返回 NULL。
 
 ```cpp
 System::SharedPtr<PrivateDictDataProvider> Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PrivateDictDataProvider](../../privatedictdataprovider/)

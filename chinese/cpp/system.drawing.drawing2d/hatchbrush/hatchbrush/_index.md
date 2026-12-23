@@ -19,14 +19,14 @@ System::Drawing::Drawing2D::HatchBrush::HatchBrush(HatchStyle hatch_style, Color
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| hatch_style | HatchStyle | 指定画刷的网格样式 |
-| fore_color | Color | 画刷的前景色 |
-| back_color | Color | 画刷的背景色 |
+| hatch_style | HatchStyle | 指定画刷的交叉线样式 |
+| fore_color | 颜色 | 画刷的前景色 |
+| back_color | 颜色 | 画刷的背景色 |
 ## 备注
 
 
-构造一个新的 [HatchBrush](../) 类实例，该实例表示具有指定网格样式、前景色和背景色的画刷。
-## 另见
+构造一个新的 [HatchBrush](../) 类实例，该实例表示具有指定图案样式、前景色和背景色的画笔。
+## 另请参阅
 
 * Enum [HatchStyle](../../hatchstyle/)
 * Class [Color](../../../system.drawing/color/)

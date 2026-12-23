@@ -23,11 +23,10 @@ bool System::Drawing::CharacterRange::operator==(const CharacterRange &cr) const
 
 ### ReturnValue
 
-如果 **cr** 和当前对象都表示相同的范围，则为 True；否则为 false
+如果 **cr** 和当前对象都表示相同的范围，则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [CharacterRange](../)
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

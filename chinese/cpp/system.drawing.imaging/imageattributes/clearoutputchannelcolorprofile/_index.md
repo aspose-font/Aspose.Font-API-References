@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::ClearOutputChannelColorProfile(C
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_DefaultConnectionLimit 方法"
 linktitle: "get_DefaultConnectionLimit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::get_DefaultConnectionLimit 方法。 获取在 C++ 中由 ServicePoint-class 实例允许的最大并发连接数。"
+description: "System::Net::ServicePointManager::get_DefaultConnectionLimit 方法。获取在 C++ 中 ServicePoint 类实例允许的最大并发连接数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/servicepointmanager/get_defaultconnectionlimit/
@@ -19,9 +19,9 @@ static int32_t System::Net::ServicePointManager::get_DefaultConnectionLimit()
 
 ### ReturnValue
 
-由 ServicePoint-class 实例允许的最大并发连接数。
+ServicePoint 类实例允许的最大并发连接数。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

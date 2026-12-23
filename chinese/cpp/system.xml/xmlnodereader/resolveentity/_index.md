@@ -17,7 +17,7 @@ void System::Xml::XmlNodeReader::ResolveEntity() override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

@@ -19,16 +19,15 @@ static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| algName | const String\& | 应为 "Rijndael", "TripleDES" 或 "RC2"。 |
+| algName | const String\& | 应为 "Rijndael"、"TripleDES" 或 "RC2"。 |
 
 ### ReturnValue
 
 新创建的算法。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

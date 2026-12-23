@@ -21,7 +21,7 @@ int System::Globalization::SortVersion::get_FullVersion()
 
 完整版本号。
 
-## 另见
+## 另请参阅
 
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)

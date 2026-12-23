@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/get_sendchunked/
 ## HttpWebRequest::get_SendChunked method
 
 
-获取一个指示数据是否必须分段发送的值。
+获取指示数据是否必须分段发送的值。
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_SendChunked()
@@ -21,7 +21,7 @@ virtual bool System::Net::HttpWebRequest::get_SendChunked()
 
 指示是否必须将数据分段发送的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

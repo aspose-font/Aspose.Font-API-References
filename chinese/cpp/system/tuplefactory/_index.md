@@ -1,10 +1,10 @@
 ---
-title: "System::TupleFactory class"
+title: "System::TupleFactory 类"
 linktitle: "TupleFactory"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TupleFactory class. 提供用于在 C++ 中创建元组对象的静态方法。"
+description: "System::TupleFactory 类. 提供用于在 C++ 中创建元组对象的静态方法。"
 type: docs
-weight: 6500
+weight: 7400
 url: /zh/cpp/system/tuplefactory/
 ---
 ## TupleFactory class
@@ -50,7 +50,7 @@ Item 3: 64
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

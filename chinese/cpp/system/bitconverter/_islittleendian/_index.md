@@ -21,7 +21,7 @@ static bool System::BitConverter::_IsLittleEndian()
 
 如果架构是小端则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [BitConverter](../)
 * Namespace [System](../../)

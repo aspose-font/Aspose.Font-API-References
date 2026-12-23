@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::set_Timeout 方法"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClient::set_Timeout 方法。设置在请求超时之前等待的时间跨度（在 C++ 中）。"
+description: "System::Net::Http::HttpClient::set_Timeout 方法。设置在 C++ 中请求超时前等待的时间间隔。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.http/httpclient/set_timeout/
@@ -19,9 +19,9 @@ void System::Net::Http::HttpClient::set_Timeout(TimeSpan value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | TimeSpan | 将要设置的值。 |
+| value | TimeSpan | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [HttpClient](../)

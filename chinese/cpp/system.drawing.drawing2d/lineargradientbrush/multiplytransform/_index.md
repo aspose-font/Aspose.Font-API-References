@@ -19,10 +19,10 @@ void System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform(const Sh
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SharedPtr\<Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
-| 顺序 | MatrixOrder | 指定操作的顺序 |
+| matrix | const SharedPtr\<Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
+| order | MatrixOrder | 指定操作的顺序 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../matrix/)

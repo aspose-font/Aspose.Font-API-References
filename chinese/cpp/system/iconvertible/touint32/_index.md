@@ -2,7 +2,7 @@
 title: "System::IConvertible::ToUInt32 方法"
 linktitle: "ToUInt32"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IConvertible::ToUInt32 方法。使用指定的区域特定格式化信息（C++），将此实例的值转换为等效的 32 位无符号整数。"
+description: "System::IConvertible::ToUInt32 方法。将此实例的值转换为等效的 32 位 uint32_teger，使用在 C++ 中指定的特定文化的格式化信息。"
 type: docs
 weight: 1600
 url: /zh/cpp/system/iconvertible/touint32/
@@ -19,13 +19,13 @@ virtual uint32_t System::IConvertible::ToUInt32(System::SharedPtr<System::IForma
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | 提供区域特定格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
+| provider | System::SharedPtr\<System::IFormatProvider\> | 提供特定文化格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
 
 ### ReturnValue
 
-等同于此实例值的 32 位无符号整数值。
+一个等同于此实例值的 32 位无符号整数值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/sizef/sizef/
 System::Drawing::SizeF::SizeF()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
@@ -24,7 +24,7 @@ System::Drawing::SizeF::SizeF()
 ## SizeF::SizeF(const PointF\&) constructor
 
 
-构造一个新的 [SizeF](../) 对象，并分别使用指定点的 X 和 Y 坐标值来初始化其宽度和高度值。
+构造一个新的 [SizeF](../) 对象，并将其宽度和高度值分别初始化为指定点的 X 和 Y 坐标值。
 
 ```cpp
 System::Drawing::SizeF::SizeF(const PointF &point)
@@ -35,7 +35,7 @@ System::Drawing::SizeF::SizeF(const PointF &point)
 | --- | --- | --- |
 | point | const PointF\& | 一个 [Point](../../point/) 对象，其 X 和 Y 坐标用于初始化正在创建的 [SizeF](../) 对象的宽度和高度值。 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../pointf/)
 * Class [SizeF](../)
@@ -53,10 +53,10 @@ System::Drawing::SizeF::SizeF(float width, float height)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| width | float | 宽度的值 |
-| height | float | 高度的值 |
+| 宽度 | float | 宽度的值。 |
+| 高度 | float | 高度的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)

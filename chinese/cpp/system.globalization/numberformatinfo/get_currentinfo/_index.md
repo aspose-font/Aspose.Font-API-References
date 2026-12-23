@@ -21,7 +21,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::get_CurrentI
 
 格式信息对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [NumberFormatInfoPtr](../../numberformatinfoptr/)
 * Class [NumberFormatInfo](../)

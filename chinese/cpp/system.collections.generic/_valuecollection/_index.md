@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/_valuecollection/
 ## _ValueCollection class
 
 
-对 [Dictionary](../dictionary/) 的值集合。引用集合，不进行任何复制。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+[Dictionary](../dictionary/) 的值集合。引用集合，不进行任何复制。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 template<typename Dict>class _ValueCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::mapped_type>
@@ -37,7 +37,7 @@ template<typename Dict>class _ValueCollection : public System::Collections::Gene
 | --- | --- |
 | [TValue](./tvalue/) | 值类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseKVCollection](../basekvcollection/)
 * Namespace [System::Collections::Generic](../)

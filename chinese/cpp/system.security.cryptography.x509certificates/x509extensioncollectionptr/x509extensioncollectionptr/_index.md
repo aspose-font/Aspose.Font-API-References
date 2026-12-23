@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr()=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509ExtensionCollectionPtr](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
@@ -35,7 +35,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X5
 | --- | --- | --- |
 | obj | const SharedPtr\<X509ExtensionCollection\>\& | 要指向的证书集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509ExtensionCollection](../../x509extensioncollection/)

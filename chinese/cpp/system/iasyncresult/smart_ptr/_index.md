@@ -1,8 +1,8 @@
 ---
-title: "System::IAsyncResult::smart_ptr typedef"
+title: "System::IAsyncResult::smart_ptr 类型别名"
 linktitle: "smart_ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IAsyncResult::smart_ptr typedef。C++ 中指向 IAsyncResult 的共享指针。"
+description: "System::IAsyncResult::smart_ptr 类型别名。C++ 中指向 IAsyncResult 的共享指针。"
 type: docs
 weight: 600
 url: /zh/cpp/system/iasyncresult/smart_ptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/iasyncresult/smart_ptr/
 typedef SharedPtr<IAsyncResult> System::IAsyncResult::smart_ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IAsyncResult](../)
 * Namespace [System](../../)

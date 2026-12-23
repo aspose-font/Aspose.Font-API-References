@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_Namespaces 方法"
+title: "System::Xml::XmlTextReader::set_Namespaces method"
 linktitle: "set_Namespaces"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::set_Namespaces 方法。设置一个值，指示是否在 C++ 中启用命名空间支持。"
+description: "System::Xml::XmlTextReader::set_Namespaces method. 设置一个值，指示是否启用命名空间支持（C++）。"
 type: docs
 weight: 5600
 url: /zh/cpp/system.xml/xmltextreader/set_namespaces/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/set_namespaces/
 ## XmlTextReader::set_Namespaces method
 
 
-设置一个值，指示是否启用命名空间支持。
+设置一个值，指示是否进行命名空间支持。
 
 ```cpp
 void System::Xml::XmlTextReader::set_Namespaces(bool value)
@@ -19,9 +19,9 @@ void System::Xml::XmlTextReader::set_Namespaces(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

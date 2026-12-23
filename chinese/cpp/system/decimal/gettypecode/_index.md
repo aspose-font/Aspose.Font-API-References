@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/gettypecode/
 TypeCode System::Decimal::GetTypeCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [TypeCode](../../typecode/)
 * Class [Decimal](../)

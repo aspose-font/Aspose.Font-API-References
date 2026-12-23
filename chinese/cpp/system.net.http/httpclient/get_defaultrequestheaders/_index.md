@@ -24,7 +24,7 @@ System::SharedPtr<Headers::HttpRequestHeaders> System::Net::Http::HttpClient::ge
 
 
 获取每个请求发送的标头。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpRequestHeaders](../../../system.net.http.headers/httprequestheaders/)

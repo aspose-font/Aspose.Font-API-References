@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageFormatConverter::ImageFormatConverter constructor"
+title: "System::Drawing::ImageFormatConverter::ImageFormatConverter 构造函数"
 linktitle: "ImageFormatConverter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::ImageFormatConverter::ImageFormatConverter constructor. 在 C++ 中构造 ImageFormatConverter 的新实例。"
+description: "System::Drawing::ImageFormatConverter::ImageFormatConverter 构造函数。在 C++ 中构造 ImageFormatConverter 的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/imageformatconverter/imageformatconverter/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/imageformatconverter/imageformatconverter/
 System::Drawing::ImageFormatConverter::ImageFormatConverter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ImageFormatConverter](../)
 * Namespace [System::Drawing](../../)

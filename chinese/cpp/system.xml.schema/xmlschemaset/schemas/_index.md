@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Schemas 方法"
-linktitle: "架构"
+linktitle: "Schemas"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaSet::Schemas 方法。 在 C++ 中返回 XmlSchemaSet 中所有 XML Schema 定义语言 (XSD) 架构的集合。"
 type: docs
@@ -21,7 +21,7 @@ SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema
 
 一个 IList 对象，包含已添加到 [XmlSchemaSet](../) 的所有架构。如果未向 [XmlSchemaSet](../) 添加任何架构，则返回空集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)
@@ -41,13 +41,13 @@ SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetNamespace | String | 架构的 **targetNamespace** 属性。 |
+| targetNamespace | 字符串 | 架构 **targetNamespace** 属性。 |
 
 ### ReturnValue
 
 一个 IList 对象，包含已添加到 [XmlSchemaSet](../) 且属于给定命名空间的所有架构。如果未向 [XmlSchemaSet](../) 添加任何架构，则返回空集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

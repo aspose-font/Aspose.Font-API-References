@@ -2,9 +2,9 @@
 title: "System::TypeInfo::GetMember 方法"
 linktitle: "GetMember"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::GetMember 方法。获取在 C++ 中具有指定名称的成员列表。"
+description: "System::TypeInfo::GetMember 方法。获取 C++ 中具有指定名称的成员列表。"
 type: docs
-weight: 3800
+weight: 4000
 url: /zh/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method
@@ -19,13 +19,13 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::GetMember(
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 要获取的成员名称。 |
+| name | const String\& | 要获取的成员名称。 |
 
 ### ReturnValue
 
 [Array](../../array/) of member descriptors (empty if no member is found).
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)

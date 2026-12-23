@@ -26,7 +26,7 @@ static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStri
 
 [StringComparer](../../../system/stringcomparer/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [StringComparerPtr](../../../system/stringcomparerptr/)
 * Typedef [CompareInfoPtr](../../compareinfoptr/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::ConfiguredResultValueTaskAwaitable(const Threading::Tasks::ResultValueTask<T> &task, bool continueOnCapturedContext)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../../../system.threading.tasks/resultvaluetask/)
 * Class [ConfiguredResultValueTaskAwaitable](../)

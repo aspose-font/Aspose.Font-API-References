@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate 方法"
 linktitle: "get_MustRevalidate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate 方法。获取用于确定服务器在缓存条目变为陈旧时是否需要重新验证的值（C++）。"
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate 方法。获取决定服务器在缓存条目变陈旧时是否需要重新验证的值（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_mustrevalidate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_mustrevalidate/
 ## CacheControlHeaderValue::get_MustRevalidate method
 
 
-获取确定服务器在缓存条目变为陈旧时是否需要重新验证的值。
+获取决定服务器在缓存条目变为陈旧时是否需要重新验证的值。
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate()
@@ -19,9 +19,9 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_MustRevalidate()
 
 ### ReturnValue
 
-用于确定服务器在缓存条目变为陈旧时是否需要重新验证的值。
+决定服务器在缓存条目变陈旧时是否需要重新验证的值。
 
-## 另见
+## 另请参阅
 
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

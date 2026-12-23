@@ -16,7 +16,7 @@ url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/gettype/
 const TypeInfo & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::GetType() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)

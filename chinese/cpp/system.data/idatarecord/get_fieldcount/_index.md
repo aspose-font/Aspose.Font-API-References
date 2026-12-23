@@ -23,8 +23,8 @@ virtual int32_t System::Data::IDataRecord::get_FieldCount()=0
 ## 备注
 
 
-获取记录中的字段数量。
-## 另见
+获取记录中字段的数量。
+## 另请参阅
 
 * Class [IDataRecord](../)
 * Namespace [System::Data](../../)

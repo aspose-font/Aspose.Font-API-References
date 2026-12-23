@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash 方法"
 linktitle: "SignHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash 方法。计算在 C++ 中指定输入值的签名。"
+description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash 方法。计算 C++ 中指定输入值的签名。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/signhash/
@@ -26,7 +26,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignHash(
 
 [DSA](../../dsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_glyphidtype/
 Aspose::Font::Glyphs::GlyphIdType Aspose::Font::Cff::CffFont::get_GlyphIdType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [GlyphIdType](../../../aspose.font.glyphs/glyphidtype/)
 * Class [CffFont](../)

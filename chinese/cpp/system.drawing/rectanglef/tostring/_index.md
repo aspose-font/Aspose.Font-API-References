@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::RectangleF::ToString 方法。返回当前对象在 C++ 中的字符串表示。"
+description: "System::Drawing::RectangleF::ToString 方法。返回当前对象的字符串表示（C++）。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.drawing/rectanglef/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/rectanglef/tostring/
 System::String System::Drawing::RectangleF::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RectangleF](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberStyles enum"
 linktitle: "NumberStyles"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberStyles enum. C++ 解析时允许的数字样式。"
+description: "System::Globalization::NumberStyles enum. 在 C++ 中解析时允许的数字样式。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.globalization/numberstyles/
@@ -20,10 +20,10 @@ enum class NumberStyles : int32_t
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 无 | 0 | 不允许非数字符号。 |
-| AllowLeadingWhite | 1 | 允许前导空白。 |
-| AllowTrailingWhite | 2 | 允许尾随空白。 |
-| AllowLeadingSign | 4 | 允许前置符号。 |
+| 无 | 0 | 没有非数字符号。 |
+| AllowLeadingWhite | 1 | 允许前导空格。 |
+| AllowTrailingWhite | 2 | 允许尾随空格。 |
+| AllowLeadingSign | 4 | 允许前导符号。 |
 | 整数 | n/a | 默认整数格式化。 |
 | AllowTrailingSign | 8 | 允许尾随符号。 |
 | AllowParentheses | 16 | 允许对负值使用括号。 |
@@ -38,7 +38,7 @@ enum class NumberStyles : int32_t
 | AllowHexSpecifier | 512 | 允许十六进制数字。 |
 | HexNumber | n/a | 默认十六进制数字格式。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName method"
+title: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName 方法"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName 方法。返回给定元素在 C++ 中的实际限定名称。"
@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_Qualified
 
 ### ReturnValue
 
-元素的限定名称。对 **QualifiedName** 值的编译后解释。
+元素的限定名称。**QualifiedName** 值的编译后解释。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

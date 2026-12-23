@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontdefinition/get_filedefinitions/
 System::ArrayPtr<System::SharedPtr<FontFileDefinition>> Aspose::Font::Sources::FontDefinition::get_FileDefinitions() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

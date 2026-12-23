@@ -17,7 +17,7 @@ void System::Drawing::Graphics::DrawImageUnscaledAndClipped(const SharedPtr<Imag
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/versionattributename/
 static const String System::Net::Cookie::VersionAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

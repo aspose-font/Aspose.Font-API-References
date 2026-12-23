@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::DefaultComparer 类"
 linktitle: "DefaultComparer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DefaultComparer 类。默认比较器类。使用 operator < 和 operator == 来比较值。此类的对象只能使用 System::MakeObject() 函数进行分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Collections::Generic::DefaultComparer 类。默认比较器类。使用运算符 < 和运算符 == 来比较值。此类的对象只能通过 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections.generic/defaultcomparer/
@@ -10,10 +10,10 @@ url: /zh/cpp/system.collections.generic/defaultcomparer/
 ## DefaultComparer class
 
 
-默认比较器类。使用 operator < 和 operator == 来比较值。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数进行分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+默认比较器类。使用运算符 < 和运算符 == 来比较值。此类的对象只能通过 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
-template<class T>class DefaultComparer : public System::Collections::Generic::IComparer<T>
+template<class T,typename>class DefaultComparer : public System::Collections::Generic::IComparer<T>
 ```
 
 
@@ -32,7 +32,7 @@ template<class T>class DefaultComparer : public System::Collections::Generic::IC
 | [BaseType](./basetype/) | 已实现的接口。 |
 | [ThisType](./thistype/) | 当前类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [IComparer](../icomparer/)
 * Namespace [System::Collections::Generic](../)

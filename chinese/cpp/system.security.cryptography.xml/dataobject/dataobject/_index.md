@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dataobject/dataobject/
 System::Security::Cryptography::Xml::DataObject::DataObject()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DataObject](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

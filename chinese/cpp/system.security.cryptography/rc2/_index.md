@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RC2 类"
 linktitle: "RC2"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RC2 类。RC2 对称算法基类。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Security::Cryptography::RC2 类。RC2 对称算法基类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.security.cryptography/rc2/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rc2/
 class RC2 : public System::Security::Cryptography::SymmetricAlgorithm
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../symmetricalgorithm/)
 * Namespace [System::Security::Cryptography](../)

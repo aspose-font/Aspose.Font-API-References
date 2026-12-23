@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_commonfontssettings/
 System::SharedPtr<CffFontsSettings> Aspose::Font::Cff::CffFont::get_CommonFontsSettings() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CffFontsSettings](../../cfffontssettings/)

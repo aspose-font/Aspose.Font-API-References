@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::ResetTransform 方法"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::ResetTransform 方法。重置当前对象的变换矩阵，使其成为单位矩阵（C++）。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::ResetTransform 方法。重置当前对象''的变换矩阵，使其成为单位矩阵（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/resettransform/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/resettransform/
 void System::Drawing::Drawing2D::PathGradientBrush::ResetTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PathGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

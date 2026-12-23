@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType 方法"
 linktitle: "set_PaintType"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType 方法。获取/设置 C++ 中的 PaintType。"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType 方法. 获取/设置 PaintType 在 C++ 中。"
 type: docs
 weight: 4200
 url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_painttype/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_painttype/
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

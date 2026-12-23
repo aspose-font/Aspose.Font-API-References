@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_uniqueid/
 ## TopDictDataProvider::get_UniqueId method
 
 
-获取/设置 UniqueID.
+获取/设置 UniqueID。
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

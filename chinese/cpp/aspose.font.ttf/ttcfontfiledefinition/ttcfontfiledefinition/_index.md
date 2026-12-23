@@ -13,18 +13,18 @@ url: /zh/cpp/aspose.font.ttf/ttcfontfiledefinition/ttcfontfiledefinition/
 仅使用文件内容创建文件定义。
 
 ```cpp
-Aspose::Font::Ttf::TtcFontFileDefinition::TtcFontFileDefinition(int32_t fontIndex, System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource, int64_t offset)
+Aspose::Font::Ttf::TtcFontFileDefinition::TtcFontFileDefinition(int32_t fontIndex, const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource, int64_t offset)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontIndex | int32_t | TTC 字体集合中字体的索引。 |
-| fileExtension | System::String | 字体文件集合的扩展名。 |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | 字体文件集合的来源。 |
+| fileExtension | const System::String\& | 字体文件集合的扩展名。 |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | 字体文件集合的来源。 |
 | offset | int64_t | 字体文件集合中字体数据的偏移量，参见 OpenType [Font](../../../aspose.font/font/) 文件规范中的 TTC Header、Offset Table。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

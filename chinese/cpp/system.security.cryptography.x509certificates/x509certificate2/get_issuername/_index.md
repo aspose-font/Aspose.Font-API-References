@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName 方法"
 linktitle: "get_IssuerName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName 方法。获取在 C++ 中签发证书的实体名称。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName 方法。获取在 C++ 中颁发证书的实体名称。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_issuername/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_IssuerName method
 
 
-获取颁发证书的实体名称。
+获取颁发证书的主体名称。
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName() const
@@ -21,7 +21,7 @@ SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificate
 
 发行者名称对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X500DistinguishedName](../../x500distinguishedname/)

@@ -2,7 +2,7 @@
 title: "System::Uri::UnescapeDataString 方法"
 linktitle: "UnescapeDataString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::UnescapeDataString 方法。对指定的转义字符串进行反转义（C++）。"
+description: "System::Uri::UnescapeDataString 方法。对指定的已转义字符串在 C++ 中进行反转义。"
 type: docs
 weight: 4500
 url: /zh/cpp/system/uri/unescapedatastring/
@@ -23,9 +23,9 @@ static String System::Uri::UnescapeDataString(const String &stringToUnescape)
 
 ### ReturnValue
 
-一个新字符串，包含 **stringToUnescape** 的未转义表示
+一个包含 **stringToUnescape** 的未转义表示的新字符串
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

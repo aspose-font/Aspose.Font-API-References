@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemaset/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSet::Ptr =  SharedPtr<XmlSchemaSet>
+using System::Xml::Schema::XmlSchemaSet::Ptr = SharedPtr<XmlSchemaSet>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle 方法"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle 方法。返回一个边界矩形（C++）。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle 方法。返回 C++ 中的边界矩形。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/
 RectangleF System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../../system.drawing/rectanglef/)
 * Class [LinearGradientBrush](../)

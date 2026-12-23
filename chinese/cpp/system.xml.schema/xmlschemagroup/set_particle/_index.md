@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaGroup::set_Particle 方法"
 linktitle: "set_Particle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaGroup::set_Particle 方法。设置 XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一（C++）。"
+description: "System::Xml::Schema::XmlSchemaGroup::set_Particle 方法。 在 C++ 中设置 XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemagroup/set_particle/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaGroup::set_Particle(const SharedPtr<XmlSchema
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaGroupBase\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaGroupBase\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaGroupBase](../../xmlschemagroupbase/)

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::get_Count 方法. 获取 C++ 中集合的元素数量。"
+description: "System::Collections::Specialized::StringCollection::get_Count 方法. 在 C++ 中获取集合中元素的数量。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.collections.specialized/stringcollection/get_count/
@@ -21,7 +21,7 @@ int System::Collections::Specialized::StringCollection::get_Count() const
 
 实际元素计数。
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageCodecInfo::get_MimeType 方法"
 linktitle: "get_MimeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::get_MimeType 方法。返回当前对象所表示的编解码器的多用途互联网邮件扩展（MIME）类型，在 C++ 中。"
+description: "System::Drawing::Imaging::ImageCodecInfo::get_MimeType 方法。返回当前对象所表示的编解码器的多用途互联网邮件扩展（MIME）类型（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing.imaging/imagecodecinfo/get_mimetype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/imagecodecinfo/get_mimetype/
 System::String System::Drawing::Imaging::ImageCodecInfo::get_MimeType()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ImageCodecInfo](../)

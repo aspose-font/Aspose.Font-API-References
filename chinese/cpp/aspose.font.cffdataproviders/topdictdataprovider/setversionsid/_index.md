@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/setversionsid/
 ## TopDictDataProvider::SetVersionSid method
 
 
-在 CFF Top DICT 数据中更新 version 字段（operator）的 SID（字符串标识符）值。
+更新 CFF 顶层 DICT 数据中 version 字段（运算符）的 SID（字符串标识符）值。
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersionSid(int32_t sid)
@@ -21,7 +21,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersionSid(int32_t 
 | --- | --- | --- |
 | sid | int32_t | version 字段（运算符）的新 SID 值 |
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

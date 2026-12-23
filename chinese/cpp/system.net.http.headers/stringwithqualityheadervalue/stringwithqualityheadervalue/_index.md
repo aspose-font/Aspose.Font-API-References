@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue 构造函数"
 linktitle: "StringWithQualityHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/stringwithqualityheadervalue/stringwithqualityheadervalue/
@@ -19,9 +19,9 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 该值。 |
+| value | 字符串 | 该值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)
@@ -39,10 +39,10 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 该值。 |
+| value | 字符串 | 该值。 |
 | 质量 | double | 质量。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)

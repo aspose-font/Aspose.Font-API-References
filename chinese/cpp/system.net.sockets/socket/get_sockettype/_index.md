@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_SocketType 方法"
 linktitle: "get_SocketType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_SocketType 方法。 返回 C++ 中的套接字类型。"
+description: "System::Net::Sockets::Socket::get_SocketType 方法。返回套接字类型（C++）。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.net.sockets/socket/get_sockettype/
@@ -21,7 +21,7 @@ System::Net::Sockets::SocketType System::Net::Sockets::Socket::get_SocketType()
 
 套接字类型。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketType](../../sockettype/)
 * Class [Socket](../)

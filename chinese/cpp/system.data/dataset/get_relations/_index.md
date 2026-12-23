@@ -21,7 +21,7 @@ System::SharedPtr<DataRelationCollection> System::Data::DataSet::get_Relations()
 
 表关系集合对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataRelationCollection](../../datarelationcollection/)

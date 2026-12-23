@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType 方法"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType 方法。当在派生类中被覆盖时，获取该项在 C++ 中的类型。"
+description: "System::Xml::Schema::XmlSchemaDatatype::get_ValueType 方法。若在派生类中被重写，则获取该项的类型（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemadatatype/get_valuetype/
@@ -21,7 +21,7 @@ virtual TypeInfo System::Xml::Schema::XmlSchemaDatatype::get_ValueType()=0
 
 该项的类型。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlSchemaDatatype](../)

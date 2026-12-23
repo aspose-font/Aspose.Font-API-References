@@ -21,7 +21,7 @@ SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificate
 
 主题名称对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X500DistinguishedName](../../x500distinguishedname/)

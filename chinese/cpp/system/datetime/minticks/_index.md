@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/minticks/
 static int64_t System::DateTime::MinTicks
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

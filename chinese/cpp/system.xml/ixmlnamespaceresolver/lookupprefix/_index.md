@@ -23,9 +23,9 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupPrefix(const String &na
 
 ### ReturnValue
 
-映射到该命名空间 URI 的前缀；如果命名空间 URI 未映射到前缀，则为 **nullptr**。
+映射到该命名空间 URI 的前缀；如果该命名空间 URI 未映射到前缀，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../)

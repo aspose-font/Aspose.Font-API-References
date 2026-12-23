@@ -2,7 +2,7 @@
 title: "System::Globalization::ChineseLunisolarCalendar::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ChineseLunisolarCalendar::GetEra 方法。获取指定时间点的纪元（era），适用于 C++。"
+description: "System::Globalization::ChineseLunisolarCalendar::GetEra 方法。获取指定时间点的时代（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/chineselunisolarcalendar/getera/
@@ -25,7 +25,7 @@ int System::Globalization::ChineseLunisolarCalendar::GetEra(DateTime time) const
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ChineseLunisolarCalendar](../)

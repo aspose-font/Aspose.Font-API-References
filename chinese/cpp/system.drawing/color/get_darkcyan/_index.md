@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_darkcyan/
 static Color System::Drawing::Color::get_DarkCyan()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

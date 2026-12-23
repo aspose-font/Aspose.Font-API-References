@@ -2,7 +2,7 @@
 title: "System::Globalization::DaylightTime::get_Delta 方法"
 linktitle: "get_Delta"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DaylightTime::get_Delta 方法。获取标准时间和夏令时之间的差异（C++）。"
+description: "System::Globalization::DaylightTime::get_Delta 方法。获取标准时间与夏令时之间的差异（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.globalization/daylighttime/get_delta/
@@ -21,7 +21,7 @@ TimeSpan System::Globalization::DaylightTime::get_Delta() const
 
 标准时间与夏令时之间的差异。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [DaylightTime](../)

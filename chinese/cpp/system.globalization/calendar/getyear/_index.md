@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetYear 方法"
 linktitle: "GetYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetYear 方法。获取指定时间点的年份（C++）。"
+description: "System::Globalization::Calendar::GetYear 方法。 在 C++ 中获取指定时间点的年份。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.globalization/calendar/getyear/
@@ -25,7 +25,7 @@ virtual int System::Globalization::Calendar::GetYear(DateTime time) const
 
 传入时间点的年份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

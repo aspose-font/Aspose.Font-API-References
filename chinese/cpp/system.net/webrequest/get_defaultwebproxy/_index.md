@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::get_DefaultWebProxy 方法"
+title: "System::Net::WebRequest::get_DefaultWebProxy method"
 linktitle: "get_DefaultWebProxy"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebRequest::get_DefaultWebProxy 方法。获取 C++ 中的全局 HTTP 代理。"
@@ -21,7 +21,7 @@ static System::SharedPtr<IWebProxy> System::Net::WebRequest::get_DefaultWebProxy
 
 全局 HTTP 代理。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../iwebproxy/)

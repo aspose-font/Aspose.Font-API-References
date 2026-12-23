@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetMonthsInYear 方法"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetMonthsInYear 方法。获取指定年份在 C++ 中的月份数。"
+description: "System::Globalization::Calendar::GetMonthsInYear 方法。获取 C++ 中指定年份的月份数。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.globalization/calendar/getmonthsinyear/
@@ -19,13 +19,13 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 
 ### ReturnValue
 
 指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
@@ -42,14 +42,14 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year, int era) 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

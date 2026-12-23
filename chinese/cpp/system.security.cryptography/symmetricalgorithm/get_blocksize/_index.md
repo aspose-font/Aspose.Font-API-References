@@ -21,7 +21,7 @@ virtual int System::Security::Cryptography::SymmetricAlgorithm::get_BlockSize()
 
 块大小（位）。
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

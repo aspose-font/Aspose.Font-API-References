@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/urischemehttp/
 static const String System::Uri::UriSchemeHttp
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

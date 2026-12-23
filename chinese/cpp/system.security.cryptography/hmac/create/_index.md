@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMAC::Create 方法"
+title: "System::Security::Cryptography::HMAC::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::HMAC::Create 方法。未在 C++ 中实现。"
+description: "System::Security::Cryptography::HMAC::Create method. 未在 C++ 中实现。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/hmac/create/
@@ -17,7 +17,7 @@ static SharedPtr<HMAC> System::Security::Cryptography::HMAC::Create()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HMAC](../)

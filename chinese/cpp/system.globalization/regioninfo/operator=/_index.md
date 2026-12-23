@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/regioninfo/operator=/
 RegionInfo & System::Globalization::RegionInfo::operator=(const RegionInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [RegionInfo](../)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

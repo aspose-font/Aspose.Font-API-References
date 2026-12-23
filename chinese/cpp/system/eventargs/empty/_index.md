@@ -1,8 +1,8 @@
 ---
 title: "System::EventArgs::Empty 字段"
-linktitle: "Empty"
+linktitle: "空"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EventArgs::Empty 字段。一个静态成员，表示 C++ 中的 “empty” EventArgs 共享指针（空指针）。"
+description: "System::EventArgs::Empty 字段。C++ 中表示 “空” EventArgs 共享指针（空指针）的静态成员。"
 type: docs
 weight: 200
 url: /zh/cpp/system/eventargs/empty/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/eventargs/empty/
 ## Empty field
 
 
-一个静态成员，表示 “empty” [EventArgs](../) 共享指针（空指针）。
+表示 “空” [EventArgs](../) 共享指针（空指针）的静态成员。
 
 ```cpp
 static EventArgsPtr System::EventArgs::Empty
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EventArgs](../)
 * Namespace [System](../../)

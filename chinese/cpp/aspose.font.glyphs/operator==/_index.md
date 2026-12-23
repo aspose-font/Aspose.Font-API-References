@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::operator== 方法"
+title: "Aspose::Font::Glyphs::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::operator== 方法。若两个字形 ID 在 C++ 中相等则返回 true。"
+description: "Aspose::Font::Glyphs::operator== 方法。若两个字形 ID 在 C++ 中相等，则返回 true。"
 type: docs
 weight: 1600
 url: /zh/cpp/aspose.font.glyphs/operator==/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.glyphs/operator==/
 ## Aspose::Font::Glyphs::operator==(const System::SharedPtr\<GlyphId\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-如果两个字形 ID 相等则返回 true。
+如果两个字形 ID 相等，则返回 true。
 
 ```cpp
 bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, const System::SharedPtr<System::Object> &obj2)
@@ -26,7 +26,7 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, co
 
 比较结果。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [GlyphId](../glyphid/)
@@ -36,7 +36,7 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphId> &obj1, co
 ## Aspose::Font::Glyphs::operator==(const System::SharedPtr\<GlyphUInt32Id\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-等号运算符实现。
+相等运算符的实现。
 
 ```cpp
 bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphUInt32Id> &obj1, const System::SharedPtr<System::Object> &obj2)
@@ -52,7 +52,7 @@ bool Aspose::Font::Glyphs::operator==(const System::SharedPtr<GlyphUInt32Id> &ob
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [GlyphUInt32Id](../glyphuint32id/)

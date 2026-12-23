@@ -24,7 +24,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMessageHandler](../../httpmessagehandler/)
@@ -46,7 +46,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 | 处理程序 | System::SharedPtr\<HttpMessageHandler\> | 用于发送请求的 HTTP 处理程序。 |
 | disposeHandler | bool | 指示在释放此实例时是否必须释放处理程序的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMessageHandler](../../httpmessagehandler/)

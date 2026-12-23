@@ -19,9 +19,9 @@ bool System::Threading::Thread::get_IsBackground()
 
 ### ReturnValue
 
-如果线程是后台线程则为 true，否则为 false。
+如果线程是后台线程，则为 True；否则为 False。
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

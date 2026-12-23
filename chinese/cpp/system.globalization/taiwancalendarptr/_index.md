@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/taiwancalendarptr/
 typedef SharedPtr<TaiwanCalendar> System::Globalization::TaiwanCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

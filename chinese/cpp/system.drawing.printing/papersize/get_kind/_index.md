@@ -19,9 +19,9 @@ PaperKind System::Drawing::Printing::PaperSize::get_Kind() const
 
 ### ReturnValue
 
-[System::Drawing::Printing::PaperKind](../../paperkind/) 的一个值。
+[System::Drawing::Printing::PaperKind](../../paperkind/) 的其中一个值。
 
-## 另见
+## 另请参阅
 
 * Enum [PaperKind](../../paperkind/)
 * Class [PaperSize](../)

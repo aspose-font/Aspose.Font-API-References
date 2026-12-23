@@ -28,9 +28,9 @@ CancellationTokenRegistration System::Threading::CancellationToken::Register(con
 
 
 
-如果已请求取消，回调将立即被调用。
+如果已经请求了取消，回调将立即被调用。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenRegistration](../../cancellationtokenregistration/)
 * Typedef [Action](../../../system/action/)

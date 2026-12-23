@@ -2,7 +2,7 @@
 title: "System::TypeInfo::AddAttribute 方法"
 linktitle: "AddAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::AddAttribute 方法。将指定的属性添加到类型的属性列表中（C++）。"
+description: "System::TypeInfo::AddAttribute 方法。在 C++ 中，将指定的属性添加到 type'' 的属性列表中。"
 type: docs
 weight: 500
 url: /zh/cpp/system/typeinfo/addattribute/
@@ -19,11 +19,10 @@ void System::TypeInfo::AddAttribute(const ObjectPtr &attribute)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| attribute | const ObjectPtr\& | 对表示待添加属性的对象的常量引用 |
+| attribute | const ObjectPtr\& | 对表示要添加的属性的对象的常量引用 |
 
-## 另见
+## 另请参阅
 
-* Class [SmartPtr](../../smartptr/)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

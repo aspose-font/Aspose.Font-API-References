@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemanotation/xmlschemanotation/
 System::Xml::Schema::XmlSchemaNotation::XmlSchemaNotation()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaNotation](../)
 * Namespace [System::Xml::Schema](../../)

@@ -2,7 +2,7 @@
 title: "System::Version::get_MinorRevision 方法"
 linktitle: "get_MinorRevision"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::get_MinorRevision 方法。返回 C++ 中修订号的低 16 位值。"
+description: "System::Version::get_MinorRevision 方法. 返回 C++ 中修订号的低 16 位值。"
 type: docs
 weight: 800
 url: /zh/cpp/system/version/get_minorrevision/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/get_minorrevision/
 int16_t System::Version::get_MinorRevision() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version](../)
 * Namespace [System](../../)

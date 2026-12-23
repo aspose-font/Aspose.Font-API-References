@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Id 方法"
+title: "System::Xml::Schema::XmlSchema::get_Id method"
 linktitle: "get_Id"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::get_Id 方法。返回在 C++ 中的字符串 ID。"
+description: "System::Xml::Schema::XmlSchema::get_Id method. 返回字符串 ID（C++）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml.schema/xmlschema/get_id/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchema::get_Id()
 
 字符串的 ID。默认值为 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchema](../)

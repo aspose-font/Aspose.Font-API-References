@@ -20,7 +20,7 @@ static const int32_t System::Net::ServicePointManager::DefaultNonPersistentConne
 
 
 默认的非持久连接数。
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

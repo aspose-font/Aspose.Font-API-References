@@ -20,7 +20,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 
 
 构造函数。使用默认参数。
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -37,9 +37,9 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | const RSAParameters\& | 算法参数。 |
+| 参数 | const RSAParameters\\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -58,7 +58,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 | --- | --- | --- |
 | 参数 | const SharedPtr\<CspParameters\>\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspParameters](../../cspparameters/)
@@ -79,7 +79,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 | --- | --- | --- |
 | key_size | int32_t | 以位为单位的密钥大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -99,7 +99,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 | key_size | int32_t | 以位为单位的密钥大小。 |
 | 参数 | const SharedPtr\<CspParameters\>\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspParameters](../../cspparameters/)

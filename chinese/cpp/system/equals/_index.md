@@ -1,16 +1,16 @@
 ---
-title: "System::Equals 方法"
+title: "System::Equals method"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Equals 方法。 在 C++ 中通过对两个值应用 operator==() 来判断它们是否相等。"
+description: "System::Equals method. 在 C++ 中通过对两个值应用 operator==() 来确定它们是否相等。"
 type: docs
-weight: 18300
+weight: 19800
 url: /zh/cpp/system/equals/
 ---
 ## System::Equals method
 
 
-通过对两个值应用 [operator==()](../operator==/) 来判断它们是否相等。
+通过对两个值应用 [operator==()](../operator==/) 来确定它们是否相等。
 
 ```cpp
 template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)
@@ -31,7 +31,7 @@ template<typename TA,typename TB> bool System::Equals(const TA &a, const TB &b)
 
 对 **a** 和 **b** 应用 [operator==()](../operator==/) 所返回的布尔值
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

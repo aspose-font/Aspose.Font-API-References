@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle 方法"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle method"
 linktitle: "set_Particle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle 方法。设置 XmlSchemaGroupRef、XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle method。设置 XmlSchemaGroupRef、XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_particle/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/set_particle/
 ## XmlSchemaComplexContentRestriction::set_Particle method
 
 
-设置以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+设置以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle(const SharedPtr<XmlSchemaParticle> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexContentRestriction::set_Particle(const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaParticle\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaParticle\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

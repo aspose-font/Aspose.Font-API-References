@@ -20,16 +20,15 @@ static bool System::Guid::TryParse(const String &input, Guid &g)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const String\& | 要转换的字符串 |
-| g | Guid\& | 如果成功，则输出 [Guid](../) 对象。 |
+| g | Guid\& | 如果成功，输出 [Guid](../) 对象。 |
 
 ### ReturnValue
 
-如果输入字符串表示有效的 [Guid](../)，则为 true，否则为 false。
+如果输入字符串表示有效的 [Guid](../)，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

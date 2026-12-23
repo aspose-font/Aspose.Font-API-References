@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/get_majorrevision/
 int16_t System::Version::get_MajorRevision() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version](../)
 * Namespace [System](../../)

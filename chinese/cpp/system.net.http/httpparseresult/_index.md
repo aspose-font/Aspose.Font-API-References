@@ -20,11 +20,11 @@ enum class HttpParseResult
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 已解析 | 0 | 解析成功完成。 |
-| 未解析 | 1 | 要解析的字符串以无效字符开头。 |
-| 无效格式 | 2 | 要解析的字符串格式无效。 |
+| 已解析 | 0 | 解析已成功完成。 |
+| NotParsed | 1 | 要解析的字符串以无效字符开头。 |
+| InvalidFormat | 2 | 要解析的字符串格式无效。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Http](../)
 * Library [Aspose.Font for C++](../../)

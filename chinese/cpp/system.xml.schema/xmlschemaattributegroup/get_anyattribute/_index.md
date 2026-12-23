@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute 方法"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute method. 返回 C++ 中属性组的 XmlSchemaAnyAttribute 组件。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute 方法。返回 C++ 中属性组的 XmlSchemaAnyAttribute 组件。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_anyattribute/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaAttributeGroup::g
 
 ### ReturnValue
 
-万维网 [Web](../../../system.web/) 联盟 (W3C) **anyAttribute** 元素。
+万维 [Web](../../../system.web/) 联盟 (W3C) **anyAttribute** 元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

@@ -19,9 +19,9 @@ virtual void System::Object::SetTemplateWeakPtr(uint32_t argument)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | uint32_t | 要视为弱指针的模板参数的索引。 |
+| argument | uint32_t | [Index](../../index/) 用于将模板参数视为弱指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

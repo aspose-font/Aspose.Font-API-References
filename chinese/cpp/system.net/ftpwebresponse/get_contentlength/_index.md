@@ -20,7 +20,7 @@ int64_t System::Net::FtpWebResponse::get_ContentLength() override
 
 
 未实现。
-## 另见
+## 另请参阅
 
 * Class [FtpWebResponse](../)
 * Namespace [System::Net](../../)

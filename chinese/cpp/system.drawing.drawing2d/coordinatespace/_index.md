@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CoordinateSpace enum"
+title: "System::Drawing::Drawing2D::CoordinateSpace 枚举"
 linktitle: "CoordinateSpace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::CoordinateSpace enum. 指定在 C++ 中如何评估坐标。"
+description: "System::Drawing::Drawing2D::CoordinateSpace 枚举。指定在 C++ 中如何评估坐标。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.drawing.drawing2d/coordinatespace/
@@ -21,10 +21,10 @@ enum class CoordinateSpace
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | World | 0 | 坐标位于世界坐标上下文中。 |
-| 页面 | 1 | 坐标位于页面坐标上下文中。 |
-| 设备 | 2 | 指定坐标位于设备坐标上下文中。 |
+| Page | 1 | 坐标位于页面坐标上下文中。 |
+| Device | 2 | 指定坐标位于设备坐标上下文中。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

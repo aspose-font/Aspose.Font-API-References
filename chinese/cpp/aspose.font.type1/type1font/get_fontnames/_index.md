@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1font/get_fontnames/
 System::SharedPtr<MultiLanguageString> Aspose::Font::Type1::Type1Font::get_FontNames() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)

@@ -19,13 +19,13 @@ bool System::Collections::ObjectModel::Collection<T>::Contains(const T &item) co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的。 |
+| item | const T\& | 要查找的。 |
 
 ### ReturnValue
 
-如果项目存在则为 true，否则为 false。
+如果项存在则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

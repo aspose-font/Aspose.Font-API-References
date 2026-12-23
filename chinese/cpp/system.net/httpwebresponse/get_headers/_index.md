@@ -21,7 +21,7 @@ System::SharedPtr<WebHeaderCollection> System::Net::HttpWebResponse::get_Headers
 
 与当前响应关联的标头集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

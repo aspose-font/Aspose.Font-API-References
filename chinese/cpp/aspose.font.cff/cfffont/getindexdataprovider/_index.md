@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::GetIndexDataProvider 方法"
 linktitle: "GetIndexDataProvider"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Cff::CffFont::GetIndexDataProvider 方法。获取指定 CFF INDEX 结构类型的提供程序（在 C++ 中）。"
+description: "Aspose::Font::Cff::CffFont::GetIndexDataProvider 方法。获取 C++ 中指定 CFF INDEX 结构类型的提供程序。"
 type: docs
 weight: 1900
 url: /zh/cpp/aspose.font.cff/cfffont/getindexdataprovider/
@@ -25,7 +25,7 @@ System::SharedPtr<CffDataProviders::ICffIndexDataProvider> Aspose::Font::Cff::Cf
 
 实现 [ICffIndexDataProvider](../) 接口
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICffIndexDataProvider](../../../aspose.font.cffdataproviders/icffindexdataprovider/)

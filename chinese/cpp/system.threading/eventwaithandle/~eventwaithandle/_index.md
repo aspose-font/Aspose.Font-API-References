@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/eventwaithandle/~eventwaithandle/
 System::Threading::EventWaitHandle::~EventWaitHandle()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EventWaitHandle](../)
 * Namespace [System::Threading](../../)

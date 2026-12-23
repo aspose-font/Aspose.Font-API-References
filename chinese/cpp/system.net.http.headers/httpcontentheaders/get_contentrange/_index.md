@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange 方法"
 linktitle: "get_ContentRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange 方法。获取 ''Content-Range'' 标头的值。"
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange 方法。获取 C++ 中 ''Content-Range'' 标头的值。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http.headers/httpcontentheaders/get_contentrange/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/get_contentrange/
 ## HttpContentHeaders::get_ContentRange method
 
 
-获取 'Content-Range' 标头的值。
+获取 'Content-Range' 头的值。
 
 ```cpp
 System::SharedPtr<ContentRangeHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentRange()
@@ -21,7 +21,7 @@ System::SharedPtr<ContentRangeHeaderValue> System::Net::Http::Headers::HttpConte
 
 ‘Content-Range’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ContentRangeHeaderValue](../../contentrangeheadervalue/)

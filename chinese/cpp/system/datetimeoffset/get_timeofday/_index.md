@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_TimeOfDay 方法"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::get_TimeOfDay 方法。获取当前对象的时间（C++）。"
+description: "System::DateTimeOffset::get_TimeOfDay 方法。获取当前对象的时间（TimeOfDay），使用 C++。"
 type: docs
 weight: 2700
 url: /zh/cpp/system/datetimeoffset/get_timeofday/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_timeofday/
 TimeSpan System::DateTimeOffset::get_TimeOfDay() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)

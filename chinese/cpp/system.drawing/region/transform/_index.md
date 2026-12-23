@@ -19,9 +19,9 @@ void System::Drawing::Region::Transform(const SharedPtr<Drawing2D::Matrix> &matr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SharedPtr\<Drawing2D::Matrix\>\& | 变换矩阵 |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | 变换矩阵 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)
@@ -40,9 +40,9 @@ void System::Drawing::Region::Transform(const SkMatrix &matrix)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SkMatrix\& | 变换矩阵 |
+| matrix | const SkMatrix\& | 变换矩阵 |
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)

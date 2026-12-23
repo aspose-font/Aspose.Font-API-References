@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_encoding/
 System::SharedPtr<IFontEncoding> Aspose::Font::Cff::CffFont::get_Encoding() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFontEncoding](../../../aspose.font/ifontencoding/)

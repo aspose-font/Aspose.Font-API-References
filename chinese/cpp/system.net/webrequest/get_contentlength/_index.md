@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_ContentLength 方法"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::get_ContentLength 方法。获取要在 C++ 中发送的请求数据的字节数。"
+description: "System::Net::WebRequest::get_ContentLength 方法。获取要发送的请求数据的字节数（C++）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net/webrequest/get_contentlength/
@@ -21,7 +21,7 @@ virtual int64_t System::Net::WebRequest::get_ContentLength()
 
 要发送的请求数据的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

@@ -21,7 +21,7 @@ System::SharedPtr<Aspose::Font::CffDataProviders::TopDictDataProvider> Aspose::F
 
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TopDictDataProvider](../../../aspose.font.cffdataproviders/topdictdataprovider/)

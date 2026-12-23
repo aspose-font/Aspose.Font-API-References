@@ -2,15 +2,15 @@
 title: "System::String::TrimEnd 方法"
 linktitle: "TrimEnd"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::TrimEnd 方法。移除 C++ 中字符串末尾的所有空白字符。"
+description: "System::String::TrimEnd 方法。移除字符串末尾的所有空白字符（在 C++ 中）。"
 type: docs
-weight: 5900
+weight: 6000
 url: /zh/cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
 
 
-删除字符串结尾的所有空白字符。
+删除字符串末尾的所有空白字符。
 
 ```cpp
 String System::String::TrimEnd() const
@@ -21,16 +21,15 @@ String System::String::TrimEnd() const
 
 [String](../) with no whitespaces at beginning.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(char_t) const method
 
 
-删除字符串结尾传入字符的所有出现。
+删除字符串末尾传入字符的所有出现。
 
 ```cpp
 String System::String::TrimEnd(char_t ch) const
@@ -39,22 +38,21 @@ String System::String::TrimEnd(char_t ch) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ch | char_t | 要移除的符号。 |
+| ch | char_t | 要删除的符号。 |
 
 ### ReturnValue
 
-移除结果。
+删除结果。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
 
 
-删除字符串结尾传入字符集的所有出现。
+删除字符串末尾传入字符的所有出现。
 
 ```cpp
 String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
@@ -63,15 +61,14 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 用于移除的字符数组。 |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 要删除的字符数组。 |
 
 ### ReturnValue
 
 [String](../) without removed characters.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 ## String::TrimEnd(const String\&) const method
 
 
-删除字符串结尾传入字符集的所有出现。
+删除字符串末尾传入字符的所有出现。
 
 ```cpp
 String System::String::TrimEnd(const String &anyOf) const
@@ -88,15 +85,14 @@ String System::String::TrimEnd(const String &anyOf) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| anyOf | const String\& | [String](../) 用于移除的字符。 |
+| anyOf | const String\& | [String](../) 要删除的字符。 |
 
 ### ReturnValue
 
 [String](../) without removed characters.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

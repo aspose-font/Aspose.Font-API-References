@@ -2,9 +2,9 @@
 title: "System::ValueTuple::operator= 方法"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ValueTuple::operator= 方法。在 C++ 中将对象解构为此值元组。"
+description: "System::ValueTuple::operator= 方法。将对象解构为此值元组（C++）。"
 type: docs
-weight: 600
+weight: 800
 url: /zh/cpp/system/valuetuple/operator=/
 ---
 ## ValueTuple::operator=(const SharedPtr\<T\>\&) method
@@ -21,9 +21,8 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 | --- | --- | --- |
 | deconstructiblePtr | const SharedPtr\<T\>\& | 要解构的对象 |
 
-## 另见
+## 另请参阅
 
-* Class [ValueTuple](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -37,9 +36,8 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 template<typename ...> ValueTuple & System::ValueTuple<Args>::operator=(const ValueTuple<OtherArgs...> &otherTuple)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

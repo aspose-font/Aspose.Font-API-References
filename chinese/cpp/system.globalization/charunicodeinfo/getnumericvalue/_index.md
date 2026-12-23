@@ -2,7 +2,7 @@
 title: "System::Globalization::CharUnicodeInfo::GetNumericValue 方法"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CharUnicodeInfo::GetNumericValue 方法。获取与指定字符关联的数值（在 C++ 中）。"
+description: "System::Globalization::CharUnicodeInfo::GetNumericValue 方法。获取 C++ 中与指定字符关联的数值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/charunicodeinfo/getnumericvalue/
@@ -23,9 +23,9 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(char16_t c
 
 ### ReturnValue
 
-数值或 -1（如果指定字符不是数字字符）。
+数值，若指定字符不是数字字符则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [CharUnicodeInfo](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 
 ### ReturnValue
 
-数值或 -1（如果指定字符不是数字字符）。
+数值，若指定字符不是数字字符则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CharUnicodeInfo](../)

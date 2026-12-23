@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName 方法"
 linktitle: "set_FullName"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName 方法。获取/设置 FullName（C++）。"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName 方法。获取/设置 C++ 中的 FullName。"
 type: docs
 weight: 3800
 url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fullname/
 获取/设置 FullName。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FullName(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

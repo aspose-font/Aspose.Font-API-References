@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= 方法"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= 方法。将指定对象所代表的委托集合分配给当前对象。结果是两个对象指向同一委托集合（C++）。"
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= 方法。将指定对象所表示的委托集合分配给当前对象。结果是两个对象指向同一委托集合（在 C++ 中）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate\&) method
 
 
-将由指定对象表示的委托集合分配给当前对象。结果是两个对象指向同一委托集合。
+将指定对象所代表的委托集合赋给当前对象。结果是两个对象指向相同的委托集合。
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate &o)
@@ -19,9 +19,9 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | 包含要分配给当前对象的委托集合的 MulticastDelegate 类实例。 |
+| o | const MulticastDelegate\& | 一个包含要分配给当前对象的委托集合的 MulticastDelegate 类实例。 |
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -38,9 +38,9 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | 用于移动委托集合的 MulticastDelegate 类实例。 |
+| o | MulticastDelegate\&& | 一个用于移动委托集合的 MulticastDelegate 类实例。 |
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

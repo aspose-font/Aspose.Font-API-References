@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading/mutex/set/
 ## Mutex::Set method
 
 
-将互斥体设置为已发信号状态。未实现。
+将互斥锁设置为已发信号状态。未实现。
 
 ```cpp
 virtual bool System::Threading::Mutex::Set()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Mutex](../)
 * Namespace [System::Threading](../../)

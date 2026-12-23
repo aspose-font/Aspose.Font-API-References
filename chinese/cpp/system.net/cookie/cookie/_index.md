@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::Cookie 构造函数"
 linktitle: "Cookie"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::Cookie 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::Cookie::Cookie 构造函数。在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/cookie/cookie/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/cookie/
 System::Net::Cookie::Cookie()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)
@@ -33,10 +33,10 @@ System::Net::Cookie::Cookie(String name, String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | Cookie 的名称。 |
-| 值 | String | Cookie 的值。 |
+| name | 字符串 | 该 cookie 的名称。 |
+| value | 字符串 | 该 cookie 的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)
@@ -54,11 +54,11 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | Cookie 名称。 |
-| 值 | String | Cookie 值。 |
-| 路径 | String | 'Path' 属性的值。 |
+| name | 字符串 | Cookie 名称。 |
+| value | 字符串 | Cookie 值。 |
+| path | 字符串 | 'Path' 属性的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)
@@ -76,12 +76,12 @@ System::Net::Cookie::Cookie(String name, String value, String path, String domai
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | Cookie 的名称。 |
-| 值 | String | Cookie 的值。 |
-| 路径 | String | 'Path' 属性的值。 |
-| 域 | String | 'Domain' 属性的值。 |
+| name | 字符串 | 该 cookie 的名称。 |
+| value | 字符串 | 该 cookie 的值。 |
+| path | 字符串 | 'Path' 属性的值。 |
+| 域 | 字符串 | 'Domain' 属性的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

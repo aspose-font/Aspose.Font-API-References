@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimestyles/
 ## DateTimeStyles enum
 
 
-定义日期和时间格式选项。位标志。
+定义日期和时间格式化选项。位标志。
 
 ```cpp
 enum class DateTimeStyles : int32_t
@@ -25,13 +25,13 @@ enum class DateTimeStyles : int32_t
 | AllowTrailingWhite | 2 | 忽略尾随空白字符。 |
 | AllowInnerWhite | 4 | 忽略内部空白字符。 |
 | AllowWhiteSpaces | n/a | 忽略所有空白字符。 |
-| NoCurrentDateDefault | 8 | 在解析日期/时间字符串时，如果年份/月份/日期全部缺失，则将默认日期设置为 0001/1/1，而不是当前的年份/月份/日期。 |
+| NoCurrentDateDefault | 8 | 在解析日期/时间字符串时，如果年、月、日全部缺失，则将默认日期设置为 0001/1/1，而不是当前的年/月/日。 |
 | AdjustToUniversal | 16 | 在解析日期/时间字符串时，如果存在时区指定符（"GMT","Z","+xxxx","-xxxx"），我们将根据 GMT 调整解析后的时间。 |
 | AssumeLocal | 32 | 如果未提供时区，则使用本地时区。 |
 | AssumeUniversal | 64 | 如果未提供时区，则使用 UTC。 |
 | RoundtripKind | 128 | 尝试保留输入是未指定、本地还是 UTC。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

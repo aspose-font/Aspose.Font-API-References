@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_SecurityProtocol 方法"
 linktitle: "get_SecurityProtocol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::get_SecurityProtocol 方法。获取当前实例在 C++ 中管理的 ServicePoint 类实例使用的安全协议类型。"
+description: "System::Net::ServicePointManager::get_SecurityProtocol 方法。获取当前实例在 C++ 中管理的 ServicePoint-class 实例所使用的安全协议类型。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net/servicepointmanager/get_securityprotocol/
@@ -19,9 +19,9 @@ static SecurityProtocolType System::Net::ServicePointManager::get_SecurityProtoc
 
 ### ReturnValue
 
-当前实例管理的 ServicePoint 类实例使用的安全协议类型。
+当前实例管理的 ServicePoint-class 实例使用的安全协议类型。
 
-## 另见
+## 另请参阅
 
 * Enum [SecurityProtocolType](../../securityprotocoltype/)
 * Class [ServicePointManager](../)

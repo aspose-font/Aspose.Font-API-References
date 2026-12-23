@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/groupcollection/base/
 typedef System::Collections::Generic::List<GroupPtr> System::Text::RegularExpressions::GroupCollection::Base
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

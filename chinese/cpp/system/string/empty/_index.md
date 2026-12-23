@@ -1,10 +1,10 @@
 ---
 title: "System::String::Empty 字段"
-linktitle: "Empty"
+linktitle: "空"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::Empty 字段。C++ 中的空字符串。"
 type: docs
-weight: 7400
+weight: 7500
 url: /zh/cpp/system/string/empty/
 ---
 ## Empty field
@@ -16,7 +16,7 @@ url: /zh/cpp/system/string/empty/
 static const String System::String::Empty
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

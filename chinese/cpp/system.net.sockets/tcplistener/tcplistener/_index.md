@@ -19,9 +19,9 @@ System::Net::Sockets::TcpListener::TcpListener(int32_t port)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| port | int32_t | 用于监听的端口号。 |
+| 端口 | int32_t | 用于监听的端口号。 |
 
-## 另见
+## 另请参阅
 
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
@@ -39,9 +39,9 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> loca
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | localaddr | System::SharedPtr\<IPAddress\> | 本地 IP 地址。 |
-| port | int32_t | 用于监听的端口号。 |
+| 端口 | int32_t | 用于监听的端口号。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)
@@ -62,7 +62,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPEndPoint> loc
 | --- | --- | --- |
 | localEP | System::SharedPtr\<IPEndPoint\> | 监听套接字必须绑定的本地端点。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPEndPoint](../../../system.net/ipendpoint/)

@@ -17,7 +17,7 @@ PrintRange System::Drawing::Printing::PrinterSettings::get_PrintRange()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [PrintRange](../../printrange/)
 * Class [PrinterSettings](../)

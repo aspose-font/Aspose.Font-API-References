@@ -19,9 +19,9 @@ void System::Drawing::Imaging::ColorMatrix::set_Matrix40(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要设置的值 |
+| value | float | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)

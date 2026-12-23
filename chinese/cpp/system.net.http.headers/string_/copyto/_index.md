@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/copyto/
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::CopyTo(System::ArrayPtr<String> array, int32_t arrayIndex) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

@@ -2,7 +2,7 @@
 title: "System::SmartPtr::IsShared 方法"
 linktitle: "IsShared"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::IsShared 方法。检查指针在 C++ 中是否处于共享模式。"
+description: "System::SmartPtr::IsShared 方法。检查指针是否处于共享模式（在 C++ 中）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system/smartptr/isshared/
@@ -21,7 +21,7 @@ bool System::SmartPtr<T>::IsShared() const
 
 如果指针处于共享模式则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

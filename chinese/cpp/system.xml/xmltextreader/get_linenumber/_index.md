@@ -19,9 +19,9 @@ int32_t System::Xml::XmlTextReader::get_LineNumber() override
 
 ### ReturnValue
 
-当前的行号。
+当前行号。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

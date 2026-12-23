@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::PushScope 方法"
 linktitle: "PushScope"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamespaceManager::PushScope 方法。将在 C++ 中将命名空间作用域压入堆栈。"
+description: "System::Xml::XmlNamespaceManager::PushScope 方法。在 C++ 中将命名空间作用域压入堆栈。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml/xmlnamespacemanager/pushscope/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlnamespacemanager/pushscope/
 virtual void System::Xml::XmlNamespaceManager::PushScope()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamespaceManager](../)
 * Namespace [System::Xml](../../)

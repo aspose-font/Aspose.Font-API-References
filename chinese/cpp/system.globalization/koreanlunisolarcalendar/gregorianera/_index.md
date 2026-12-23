@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/koreanlunisolarcalendar/gregorianera/
 static int System::Globalization::KoreanLunisolarCalendar::GregorianEra
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KoreanLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

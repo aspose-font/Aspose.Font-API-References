@@ -19,9 +19,9 @@ void System::Collections::ObjectModel::Collection<T>::SetTemplateWeakPtr(uint32_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | uint32_t | 应该为 0，因为只存在一个模板参数。 |
+| 参数 | uint32_t | 因为只存在一个模板参数，应该为 0。 |
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

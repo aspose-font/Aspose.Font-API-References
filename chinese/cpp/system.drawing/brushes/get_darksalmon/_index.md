@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_darksalmon/
 ## Brushes::get_DarkSalmon method
 
 
-返回十六进制值为 #FFE9967A 的实心填充颜色.
+返回十六进制值为 #FFE9967A 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkSalmon()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

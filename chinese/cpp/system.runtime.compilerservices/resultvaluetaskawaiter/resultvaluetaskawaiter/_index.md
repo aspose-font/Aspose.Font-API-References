@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/resultvaluetaskawaiter/resultvaluet
 System::Runtime::CompilerServices::ResultValueTaskAwaiter<T>::ResultValueTaskAwaiter(Threading::Tasks::ResultValueTask<T> task)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../../../system.threading.tasks/resultvaluetask/)
 * Class [ResultValueTaskAwaiter](../)

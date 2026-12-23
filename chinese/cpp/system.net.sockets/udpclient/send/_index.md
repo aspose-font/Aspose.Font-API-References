@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::UdpClient::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Sockets::UdpClient::Send 方法。向远程主机发送 UDP 数据报（在 C++ 中）。"
 type: docs
@@ -19,14 +19,14 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dgram | System::ArrayPtr\<uint8_t\> | 一个用于发送的 [Byte](../../../system/byte/) 类型数组。 |
+| dgram | System::ArrayPtr\<uint8_t\> | 要发送的 [Byte](../../../system/byte/) 类型数组。 |
 | 字节 | int32_t | 数据报中的字节数。 |
 
 ### ReturnValue
 
 已发送的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UdpClient](../)
@@ -44,16 +44,16 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dgram | System::ArrayPtr\<uint8_t\> | 用于发送的 [Byte](../../../system/byte/) 类型数组 |
+| dgram | System::ArrayPtr\<uint8_t\> | 要发送的 [Byte](../../../system/byte/) 类型数组 |
 | 字节 | int32_t | 数据报中的字节数。 |
-| hostname | String | 远程主机的名称。 |
-| port | int32_t | 远程端口号。 |
+| 主机名 | 字符串 | 远程主机的名称。 |
+| 端口 | int32_t | 远程端口号。 |
 
 ### ReturnValue
 
 已发送的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -72,7 +72,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dgram | System::ArrayPtr\<uint8_t\> | 用于发送的 [Byte](../../../system/byte/) 类型数组 |
+| dgram | System::ArrayPtr\<uint8_t\> | 要发送的 [Byte](../../../system/byte/) 类型数组 |
 | 字节 | int32_t | 数据报中的字节数。 |
 | endPoint | System::SharedPtr\<IPEndPoint\> | 表示要发送数据报的主机和端口的 [IPEndPoint](../../../system.net/ipendpoint/)。 |
 
@@ -80,7 +80,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 
 已发送的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_ConnectionClose(Nullab
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<bool\> | 必须设置的值。 |
+| value | Nullable\<bool\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpResponseHeaders](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDefaultInstance 方法"
 linktitle: "GetDefaultInstance"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::GetDefaultInstance 方法。在 C++ 中获取默认的公历日历实例。"
+description: "System::Globalization::GregorianCalendar::GetDefaultInstance 方法。获取 C++ 中默认的公历日历实例。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/gregoriancalendar/getdefaultinstance/
 static CalendarPtr System::Globalization::GregorianCalendar::GetDefaultInstance()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [CalendarPtr](../../calendarptr/)
 * Class [GregorianCalendar](../)

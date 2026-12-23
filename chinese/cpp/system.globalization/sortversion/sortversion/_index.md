@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/sortversion/sortversion/
 System::Globalization::SortVersion::SortVersion(const SortVersion &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,13 +33,13 @@ System::Globalization::SortVersion::SortVersion(int full_version, const Guid &so
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| full_version | int | [Version](../../../system/version/) 号。 |
-| sort_id | const Guid\\& | 排序标识符。 |
+| full_version | int | [Version](../../../system/version/) 编号。 |
+| sort_id | const Guid\& | 排序标识符。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [SortVersion](../)

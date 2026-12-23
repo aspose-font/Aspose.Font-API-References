@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GetSidName 方法。"
+title: "Aspose::Font::Cff::CffEncoding::GetSidName 方法"
 linktitle: "GetSidName"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Cff::CffEncoding::GetSidName 方法。获取在 C++ 中指定的 SID 的名称。"
@@ -23,9 +23,9 @@ System::String Aspose::Font::Cff::CffEncoding::GetSidName(int32_t sid)
 
 ### ReturnValue
 
-如果找到，则从字符串 INDEX 获取名称。
+如果找到，则从字符串 INDEX 中获取名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CffEncoding](../)

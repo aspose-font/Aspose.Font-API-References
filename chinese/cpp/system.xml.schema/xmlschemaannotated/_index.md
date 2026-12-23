@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated 类"
 linktitle: "XmlSchemaAnnotated"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated 类。该类是任何可以在 C++ 中包含注释元素的元素的基类。"
+description: "System::Xml::Schema::XmlSchemaAnnotated 类。C++ 中任何可以包含注释元素的元素的基类。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaannotated/
@@ -37,7 +37,7 @@ class XmlSchemaAnnotated : public System::Xml::Schema::XmlSchemaObject
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaObject](../xmlschemaobject/)
 * Namespace [System::Xml::Schema](../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::FrameDimension::get_Guid 方法"
 linktitle: "get_Guid"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::FrameDimension::get_Guid 方法。返回与当前对象关联的 GUID，在 C++ 中。"
+description: "System::Drawing::Imaging::FrameDimension::get_Guid 方法。返回与当前对象关联的 GUID（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.imaging/framedimension/get_guid/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/framedimension/get_guid/
 System::Guid System::Drawing::Imaging::FrameDimension::get_Guid() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [FrameDimension](../)

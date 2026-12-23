@@ -22,7 +22,7 @@ void System::Threading::CancellationTokenSource::Cancel()
 
 回调在此调用期间同步执行。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)

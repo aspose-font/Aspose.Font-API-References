@@ -26,7 +26,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyData(const 
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -48,7 +48,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -67,12 +67,12 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)
@@ -94,7 +94,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

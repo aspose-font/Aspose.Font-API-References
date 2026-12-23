@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Point::Offset 方法"
-linktitle: "偏移"
+linktitle: "Offset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Point::Offset 方法。通过指定的值在 C++ 中偏移当前对象所表示的 X 和 Y 坐标值。"
+description: "System::Drawing::Point::Offset 方法。通过指定的值偏移当前对象表示的 X 和 Y 坐标值，使用 C++。"
 type: docs
 weight: 900
 url: /zh/cpp/system.drawing/point/offset/
@@ -22,7 +22,7 @@ void System::Drawing::Point::Offset(int dx, int dy)
 | dx | int | 用于偏移 X 坐标值的值 |
 | dy | int | 用于偏移 Y 坐标值的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
@@ -30,7 +30,7 @@ void System::Drawing::Point::Offset(int dx, int dy)
 ## Point::Offset(Point) method
 
 
-分别使用指定的 [Point](../) 对象所表示的 X 和 Y 坐标值，对当前对象所表示的 X 和 Y 坐标进行偏移。
+对应地使用指定的 [Point](../) 对象表示的 X 和 Y 坐标值，对当前对象表示的 X 和 Y 坐标进行偏移。
 
 ```cpp
 void System::Drawing::Point::Offset(Point point)
@@ -41,9 +41,8 @@ void System::Drawing::Point::Offset(Point point)
 | --- | --- | --- |
 | point | Point | 指定用于偏移 X 和 Y 坐标值的 [Point](../) 对象 |
 
-## 另见
+## 另请参阅
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

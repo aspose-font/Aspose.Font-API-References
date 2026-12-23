@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1font/get_glyphidtype/
 ## Type1Font::get_GlyphIdType method
 
 
-Glyph id 类型规范。
+字形 ID 类型规范。
 
 ```cpp
 Aspose::Font::Glyphs::GlyphIdType Aspose::Font::Type1::Type1Font::get_GlyphIdType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [GlyphIdType](../../../aspose.font.glyphs/glyphidtype/)
 * Class [Type1Font](../)

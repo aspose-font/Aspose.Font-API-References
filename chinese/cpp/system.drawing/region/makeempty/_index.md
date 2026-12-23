@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::MakeEmpty 方法"
 linktitle: "MakeEmpty"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Region::MakeEmpty 方法。将当前对象初始化为空内部（C++）。"
+description: "System::Drawing::Region::MakeEmpty 方法。将当前对象初始化为空内部（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing/region/makeempty/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/region/makeempty/
 void System::Drawing::Region::MakeEmpty()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)

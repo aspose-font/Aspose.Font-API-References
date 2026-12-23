@@ -19,9 +19,9 @@ int System::Security::Cryptography::HashAlgorithm::get_OutputBlockSize() overrid
 
 ### ReturnValue
 
-输出块的字节数。
+输出块中的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [HashAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

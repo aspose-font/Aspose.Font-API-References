@@ -23,9 +23,9 @@ DayOfWeek System::Globalization::TaiwanCalendar::GetDayOfWeek(DateTime time) con
 
 ### ReturnValue
 
-传入时间点对应的星期几。
+传入时间点的星期几。
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../../system/dayofweek/)
 * Class [DateTime](../../../system/datetime/)

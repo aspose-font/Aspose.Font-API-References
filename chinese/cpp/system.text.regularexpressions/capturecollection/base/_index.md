@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection::Base typedef"
 linktitle: "Base"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Base typedef。C++ 中的基类型。"
+description: "System::Text::RegularExpressions::CaptureCollection::Base typedef。C++ 中的基础类型。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.text.regularexpressions/capturecollection/base/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/capturecollection/base/
 typedef System::Collections::Generic::List<CapturePtr> System::Text::RegularExpressions::CaptureCollection::Base
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CaptureCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

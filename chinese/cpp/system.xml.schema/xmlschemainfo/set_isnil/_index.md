@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemainfo/set_isnil/
 ## XmlSchemaInfo::set_IsNil method
 
 
-设置一个值，指示此已验证 XML 节点的值是否为 **nil**。
+设置一个值，指示此已验证的 XML 节点的值是否为 **nil**。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_IsNil(bool value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaInfo::set_IsNil(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaInfo](../)
 * Namespace [System::Xml::Schema](../../)

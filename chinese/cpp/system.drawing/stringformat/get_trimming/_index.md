@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/stringformat/get_trimming/
 ## StringFormat::get_Trimming method
 
 
-返回指示字符串裁剪方式的值。
+返回指示字符串修剪方式的值。
 
 ```cpp
 StringTrimming System::Drawing::StringFormat::get_Trimming() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [StringTrimming](../../stringtrimming/)
 * Class [StringFormat](../)

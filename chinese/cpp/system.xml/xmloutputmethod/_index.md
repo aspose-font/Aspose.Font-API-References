@@ -20,12 +20,12 @@ enum class XmlOutputMethod
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Xml | 0 | 按照 XML 1.0 规则进行序列化。 |
-| Html | 1 | 按照 XSLT 指定的 HTML 规则进行序列化。 |
+| Xml | 0 | 根据 XML 1.0 规则进行序列化。 |
+| Html | 1 | 根据 XSLT 指定的 HTML 规则进行序列化。 |
 | Text | 2 | 仅序列化文本块。 |
-| AutoDetect | 3 | 在运行时使用 XSLT 规则在 [XmlOutputMethod::Xml](./) 和 [XmlOutputMethod::Html](./) 输出方法之间进行选择。 |
+| AutoDetect | 3 | 使用 XSLT 规则在运行时在 [XmlOutputMethod::Xml](./) 和 [XmlOutputMethod::Html](./) 输出方法之间进行选择。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

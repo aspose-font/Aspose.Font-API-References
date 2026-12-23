@@ -2,7 +2,7 @@
 title: "System::Net::PathList::GetCookiesCount 方法"
 linktitle: "GetCookiesCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::PathList::GetCookiesCount 方法。返回在 C++ 中所有集合项的 cookie 数量。"
+description: "System::Net::PathList::GetCookiesCount 方法。返回所有集合项的 cookie 数量（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/pathlist/getcookiescount/
@@ -21,7 +21,7 @@ int32_t System::Net::PathList::GetCookiesCount()
 
 所有集合项的 cookie 数量。
 
-## 另见
+## 另请参阅
 
 * Class [PathList](../)
 * Namespace [System::Net](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredtaskawaitable/getawaiter/
 Runtime::CompilerServices::TaskAwaiter System::Runtime::CompilerServices::ConfiguredTaskAwaitable::GetAwaiter() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TaskAwaiter](../../taskawaiter/)
 * Class [ConfiguredTaskAwaitable](../)

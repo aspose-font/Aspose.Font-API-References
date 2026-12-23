@@ -16,7 +16,7 @@ XML 架构命名空间。此字段为常量。
 static const String System::Xml::Schema::XmlSchema::Namespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchema](../)
 * Namespace [System::Xml::Schema](../../)

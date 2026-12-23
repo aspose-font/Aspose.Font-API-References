@@ -2,7 +2,7 @@
 title: "System::Xml::XmlUrlResolver::set_Proxy 方法"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlUrlResolver::set_Proxy 方法。为底层 WebRequest 对象设置网络代理（在 C++ 中）。"
+description: "System::Xml::XmlUrlResolver::set_Proxy 方法。为底层 WebRequest 对象设置网络代理，在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlurlresolver/set_proxy/
@@ -19,9 +19,9 @@ void System::Xml::XmlUrlResolver::set_Proxy(const SharedPtr<Net::IWebProxy> &val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Net::IWebProxy\>\& | 要设置的值。 |
+| value | const SharedPtr\<Net::IWebProxy\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../../system.net/iwebproxy/)

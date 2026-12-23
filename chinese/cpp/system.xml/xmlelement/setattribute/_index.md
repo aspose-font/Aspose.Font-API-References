@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::SetAttribute 方法"
+title: "System::Xml::XmlElement::SetAttribute method"
 linktitle: "SetAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlElement::SetAttribute 方法。设置具有指定本地名称和命名空间 URI 的属性值（在 C++ 中）。"
+description: "System::Xml::XmlElement::SetAttribute method。在 C++ 中设置具有指定本地名称和命名空间 URI 的属性值。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.xml/xmlelement/setattribute/
@@ -19,15 +19,15 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
-| 值 | String | 要为属性设置的值。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
+| value | 字符串 | 要为属性设置的值。 |
 
 ### ReturnValue
 
 属性值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlElement](../)
@@ -45,10 +45,10 @@ virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 要创建或修改的属性名称。这是一个限定名称。如果名称包含冒号，则会解析为前缀和本地名称部分。 |
-| 值 | String | 要为属性设置的值。 |
+| name | 字符串 | 要创建或修改的属性名称。这是一个限定名称。如果名称包含冒号，则会解析为前缀和本地名称部分。 |
+| value | 字符串 | 要为属性设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlElement](../)

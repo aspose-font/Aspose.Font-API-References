@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfhmtxtable/get_tag/
 static System::String Aspose::Font::TtfTables::TtfHmtxTable::get_Tag()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfHmtxTable](../)

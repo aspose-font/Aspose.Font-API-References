@@ -2,7 +2,7 @@
 title: "System::Drawing::PointF::operator bool 方法"
 linktitle: "operator bool"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::PointF::operator bool 方法。在 C++ 中始终返回 true。"
+description: "System::Drawing::PointF::operator bool 方法。始终在 C++ 中返回 true。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/pointf/operatorbool/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pointf/operatorbool/
 System::Drawing::PointF::operator bool()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem 方法"
 linktitle: "RemoveNamedItem"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamedNodeMap::RemoveNamedItem 方法。 在 C++ 中删除具有匹配的 XmlNode::get_LocalName 和 XmlNode::get_NamespaceURI 值的节点。"
+description: "System::Xml::XmlNamedNodeMap::RemoveNamedItem 方法。删除具有匹配的 XmlNode::get_LocalName 和 XmlNode::get_NamespaceURI 值的节点（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml/xmlnamednodemap/removenameditem/
@@ -19,14 +19,14 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 要删除的节点的本地名称。 |
-| namespaceURI | String | 要删除的节点的命名空间 URI。 |
+| localName | 字符串 | 要删除的节点的本地名称。 |
+| namespaceURI | 字符串 | 要删除的节点的命名空间 URI。 |
 
 ### ReturnValue
 
-已删除的 [XmlNode](../../xmlnode/)；如果未找到匹配的节点，则为 **nullptr**。
+被删除的 [XmlNode](../../xmlnode/)，如果未找到匹配的节点则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)
@@ -37,7 +37,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 ## XmlNamedNodeMap::RemoveNamedItem(String) method
 
 
-从 [XmlNamedNodeMap](../) 中删除节点。
+从 [XmlNamedNodeMap](../) 中删除该节点。
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String name)
@@ -46,13 +46,13 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| name | String | 要删除的节点的限定名称。该名称与匹配节点的 [XmlNode::get_Name](../../xmlnode/get_name/) 值进行匹配。 |
+| name | String | 要删除的节点的限定名称。该名称会与匹配节点的 [XmlNode::get_Name](../../xmlnode/get_name/) 值进行匹配。 |
 
 ### ReturnValue
 
-从此 [XmlNamedNodeMap](../) 中删除的 [XmlNode](../../xmlnode/)；如果未找到匹配的节点，则为 **nullptr**。
+从此 [XmlNamedNodeMap](../) 中删除的 [XmlNode](../../xmlnode/)，如果未找到匹配的节点则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

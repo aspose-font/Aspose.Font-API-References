@@ -19,9 +19,9 @@ void System::Net::HttpWebRequest::set_Proxy(System::SharedPtr<IWebProxy> value) 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<IWebProxy\> | 要设置的代理。 |
+| value | System::SharedPtr\<IWebProxy\> | 要设置的代理。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../iwebproxy/)

@@ -20,7 +20,7 @@ System::Security::Cryptography::Oid::Oid()
 
 
 默认构造函数。
-## 另见
+## 另请参阅
 
 * Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -39,10 +39,9 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | 要复制数据的标识符。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -60,7 +59,7 @@ System::Security::Cryptography::Oid::Oid(const String &oid)
 | --- | --- | --- |
 | oid | const String\& | [String](../../../system/string/) 对象标识符的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Oid](../)
@@ -81,7 +80,7 @@ System::Security::Cryptography::Oid::Oid(const String &value, const String &frie
 | value | const String\& | [String](../../../system/string/) 对象标识符的值。 |
 | friendly_name | const String\& | 用户友好对象名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Oid](../)

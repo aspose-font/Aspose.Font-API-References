@@ -4,7 +4,7 @@ linktitle: "StringToHGlobalAnsi"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi 方法。将指定字符串的内容复制到 C++ 中的非托管内存。"
 type: docs
-weight: 1400
+weight: 1600
 url: /zh/cpp/system.runtime.interopservices/marshal/stringtohglobalansi/
 ---
 ## Marshal::StringToHGlobalAnsi method
@@ -25,7 +25,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi(con
 
 非托管内存中的地址。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Marshal](../)

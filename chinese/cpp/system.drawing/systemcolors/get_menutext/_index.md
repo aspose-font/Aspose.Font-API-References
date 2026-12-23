@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_MenuText 方法"
 linktitle: "get_MenuText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_MenuText 方法。返回一个 Color 对象，表示 C++ 中菜单中文本的颜色。"
+description: "System::Drawing::SystemColors::get_MenuText 方法。返回一个 Color 对象，表示菜单中文本的颜色（在 C++ 中）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.drawing/systemcolors/get_menutext/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_menutext/
 static Color System::Drawing::SystemColors::get_MenuText()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

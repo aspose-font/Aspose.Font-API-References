@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_FileName 方法"
 linktitle: "get_FileName"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_FileName 方法。获取 C++ 中的 Font 文件名。"
+description: "Aspose::Font::Sources::FontFileDefinition::get_FileName 方法. 获取 C++ 中的字体文件名。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_filename/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_filename/
 System::String Aspose::Font::Sources::FontFileDefinition::get_FileName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FontFileDefinition](../)

@@ -21,7 +21,7 @@ System::Xml::ConformanceLevel System::Xml::XmlWriterSettings::get_ConformanceLev
 
 枚举值之一，用于指定符合级别（文档、片段或自动检测）。默认值是 [ConformanceLevel::Document](../../conformancelevel/)。
 
-## 另见
+## 另请参阅
 
 * Enum [ConformanceLevel](../../conformancelevel/)
 * Class [XmlWriterSettings](../)

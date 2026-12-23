@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider constructor"
+title: "Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider 构造函数"
 linktitle: "CffTopDictDataProvider"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::CffDataProviders::CffTopDictDataProvider 类的 CffTopDictDataProvider 构造函数。"
@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/cfftopdictdataprovider/cfftopdictdatap
 
 
 ```cpp
-Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(System::SharedPtr<Cff::Internals::CffCidChildFont> font)
+Aspose::Font::CffDataProviders::CffTopDictDataProvider::CffTopDictDataProvider(const System::SharedPtr<Cff::Internals::CffCidChildFont> &font)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CffTopDictDataProvider](../)

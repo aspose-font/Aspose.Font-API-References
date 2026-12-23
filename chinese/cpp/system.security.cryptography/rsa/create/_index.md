@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::Create 方法. 在 C++ 中创建默认的 RSA 算法实现。"
+description: "System::Security::Cryptography::RSA::Create 方法。在 C++ 中创建默认的 RSA 算法实现。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.security.cryptography/rsa/create/
@@ -16,17 +16,16 @@ url: /zh/cpp/system.security.cryptography/rsa/create/
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RSA::Create(const RSAParameters\&) method
 
 
-创建默认的 [RSA](../) 算法实现，并使用指定的参数。
+创建默认的 [RSA](../) 算法实现，使用指定的参数。
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParameters &parameters)
@@ -37,10 +36,9 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const RSAParam
 | --- | --- | --- |
 | parameters | const RSAParameters\& | 用于 [RSA](../) 算法的参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -56,12 +54,11 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| alg_name | const String\& | 必须是 "System.Security.Cryptography.RSACryptoServiceProvider"。 |
+| alg_name | const String\& | 必须为 "System.Security.Cryptography.RSACryptoServiceProvider"。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [String](../../../system/string/)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -69,7 +66,7 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(const String &
 ## RSA::Create(int32_t) method
 
 
-创建默认的 [RSA](../) 算法实现，并使用指定的密钥大小。
+创建默认的 [RSA](../) 算法实现，使用指定的密钥大小。
 
 ```cpp
 static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_size_in_bits)
@@ -80,10 +77,9 @@ static SharedPtr<RSA> System::Security::Cryptography::RSA::Create(int32_t key_si
 | --- | --- | --- |
 | key_size_in_bits | int32_t | 密钥大小（以位为单位）。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSA](../)
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

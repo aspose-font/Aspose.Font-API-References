@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlDocumentType::get_NodeType() override
 
 对于 DocumentType 节点，此值为 [XmlNodeType::DocumentType](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlDocumentType](../)

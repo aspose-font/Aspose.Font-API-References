@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames 方法"
 linktitle: "set_ShortestDayNames"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames 方法。 在 C++ 中设置可能的最短星期名称。"
+description: "System::Globalization::DateTimeFormatInfo::set_ShortestDayNames 方法。 在 C++ 中设置最短的星期名称。"
 type: docs
 weight: 5900
 url: /zh/cpp/system.globalization/datetimeformatinfo/set_shortestdaynames/
@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_ShortestDayNames(const Array
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 可能的最短星期名称，起始于星期日。 |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 最短的星期名称，起始于星期日。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

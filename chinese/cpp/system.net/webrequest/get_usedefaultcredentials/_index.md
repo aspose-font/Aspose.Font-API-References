@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::get_UseDefaultCredentials 方法"
+title: "System::Net::WebRequest::get_UseDefaultCredentials method"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebRequest::get_UseDefaultCredentials 方法。获取一个值，指示在 C++ 中 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性。"
@@ -21,7 +21,7 @@ virtual bool System::Net::WebRequest::get_UseDefaultCredentials()
 
 指示 'Credential' 属性是否等于 'DefaultCredentials' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

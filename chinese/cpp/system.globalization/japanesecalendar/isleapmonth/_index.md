@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::IsLeapMonth method"
+title: "System::Globalization::JapaneseCalendar::IsLeapMonth 方法"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapMonth method. 检查该月份是否为闰月（C++）。"
+description: "System::Globalization::JapaneseCalendar::IsLeapMonth 方法。检查 C++ 中的月份是否为闰月。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.globalization/japanesecalendar/isleapmonth/
@@ -26,7 +26,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -51,7 +51,7 @@ bool System::Globalization::JapaneseCalendar::IsLeapMonth(int year, int month, i
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)

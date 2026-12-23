@@ -20,7 +20,7 @@ static const int32_t System::Net::IPEndPoint::MinPort
 
 
 最小端口号。
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)

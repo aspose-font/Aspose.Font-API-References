@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/set_contentlength/
 ## HttpContentHeaders::set_ContentLength method
 
 
-设置 'Content-Length' 标头的值。
+设置 'Content-Length' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentLength(Nullable<int64_t> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLength(Nullable<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<int64_t\> | 将要设置的值。 |
+| value | Nullable\<int64_t\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpContentHeaders](../)

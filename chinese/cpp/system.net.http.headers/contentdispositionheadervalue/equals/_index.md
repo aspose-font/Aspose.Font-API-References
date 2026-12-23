@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals method"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals method. 在 C++ 中使用 C# Object.Equals 语义比较对象。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Equals 方法。使用 C# Object.Equals 语义在 C++ 中比较对象。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/equals/
@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::ContentDispositionHeaderValue::Equals(System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于比较当前对象。 |
+| obj | System::SharedPtr\<Object\> | 用于比较当前对象的 [Object](../../../system/object/)。 |
 
 ### ReturnValue
 
 如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,13 +19,13 @@ virtual T System::Collections::ObjectModel::Collection<T>::idx_get(int index) co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取值的索引。 |
+| index | int | 用于获取值的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
 指定索引处值的副本。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

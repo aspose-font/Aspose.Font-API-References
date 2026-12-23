@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Thread::get_Name 方法。获取 C++ 中的线程名称。"
+description: "System::Threading::Thread::get_Name 方法。获取线程名称（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.threading/thread/get_name/
@@ -21,7 +21,7 @@ System::String System::Threading::Thread::get_Name()
 
 [Thread](../) name.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Thread](../)

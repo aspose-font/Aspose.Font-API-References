@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetThreshold 方法"
+title: "System::Drawing::Imaging::ImageAttributes::SetThreshold method"
 linktitle: "SetThreshold"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::ImageAttributes::SetThreshold 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetThreshold(float threshold, Co
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

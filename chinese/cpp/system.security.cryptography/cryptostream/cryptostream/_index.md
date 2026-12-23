@@ -20,10 +20,10 @@ System::Security::Cryptography::CryptoStream::CryptoStream(const SharedPtr<Syste
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 流 | const SharedPtr\<System::IO::Stream\>\& | 要包装的流。 |
-| 转换 | const SharedPtr\<ICryptoTransform\>\& | 用于在发送/读取流时处理数据的转换函数。 |
-| mode | CryptoStreamMode | 流方向。 |
+| transform | const SharedPtr\<ICryptoTransform\>\& | 在发送/读取数据到/从流时使用的转换函数。 |
+| 模式 | CryptoStreamMode | 流方向。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

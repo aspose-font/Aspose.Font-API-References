@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_month/
 int System::DateTimeOffset::get_Month() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

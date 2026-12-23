@@ -10,13 +10,13 @@ url: /zh/cpp/system/array/data/
 ## Array::data() method
 
 
-返回用于存储数组元素的内部数据结构的引用。
+返回对用于存储数组元素的内部数据结构的引用。
 
 ```cpp
 vector_t & System::Array<T>::data()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -24,13 +24,13 @@ vector_t & System::Array<T>::data()
 ## Array::data() const method
 
 
-返回用于存储数组元素的内部数据结构的常量引用。
+返回对用于存储数组元素的内部数据结构的常量引用。
 
 ```cpp
 const vector_t & System::Array<T>::data() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

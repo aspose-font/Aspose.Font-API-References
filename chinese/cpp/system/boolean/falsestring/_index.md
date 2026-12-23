@@ -2,7 +2,7 @@
 title: "System::Boolean::FalseString 字段"
 linktitle: "FalseString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Boolean::FalseString 字段。 C++ 中 ''false'' 布尔值的字符串表示。"
+description: "System::Boolean::FalseString 字段。 在 C++ 中布尔值 ''false'' 的字符串表示。"
 type: docs
 weight: 300
 url: /zh/cpp/system/boolean/falsestring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/boolean/falsestring/
 static const String System::Boolean::FalseString
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Boolean](../)
 * Namespace [System](../../)

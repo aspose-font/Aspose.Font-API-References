@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapData::set_Height 方法"
 linktitle: "set_Height"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::BitmapData::set_Height 方法。设置图像的像素高度（C++）。"
+description: "System::Drawing::Imaging::BitmapData::set_Height 方法。设置图像的高度（以像素为单位），使用 C++。"
 type: docs
 weight: 600
 url: /zh/cpp/system.drawing.imaging/bitmapdata/set_height/
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::BitmapData::set_Height(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 要设置的值 |
+| value | int | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BitmapData](../)
 * Namespace [System::Drawing::Imaging](../../)

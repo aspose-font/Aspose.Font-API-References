@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::~Matrix 方法"
 linktitle: "~Matrix"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::Matrix::~Matrix 方法。在 C++ 中的析构函数。"
+description: "System::Drawing::Drawing2D::Matrix::~Matrix 方法。C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.drawing2d/matrix/~matrix/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/matrix/~matrix/
 virtual System::Drawing::Drawing2D::Matrix::~Matrix()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)

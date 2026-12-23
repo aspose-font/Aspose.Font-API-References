@@ -1,8 +1,8 @@
 ---
 title: "System::Net::CookieCollection::TimeStamp 方法"
-linktitle: "TimeStamp"
+linktitle: "时间戳"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::TimeStamp 方法。 根据指定的场景更新时间戳并在 C++ 中返回新值。"
+description: "System::Net::CookieCollection::TimeStamp 方法。根据指定场景更新时间戳并返回新的值（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net/cookiecollection/timestamp/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookiecollection/timestamp/
 ## CookieCollection::TimeStamp method
 
 
-根据指定场景更新时间戳并返回新值。
+根据指定的场景更新时间戳并返回新值。
 
 ```cpp
 DateTime System::Net::CookieCollection::TimeStamp(CookieCollection::Stamp how)
@@ -25,7 +25,7 @@ DateTime System::Net::CookieCollection::TimeStamp(CookieCollection::Stamp how)
 
 新的时间戳值。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Enum [Stamp](../stamp/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/networkstream/get_writetimeout/
 int32_t System::Net::Sockets::NetworkStream::get_WriteTimeout() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

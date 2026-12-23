@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/printersettings/set_printername/
 void System::Drawing::Printing::PrinterSettings::set_PrinterName(const String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PrinterSettings](../)

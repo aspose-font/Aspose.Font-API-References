@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash 方法"
 linktitle: "GetCertHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash 方法。获取当前对象的哈希值，返回字节数组（在 C++ 中）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHash 方法。获取当前对象的哈希，以字节数组形式（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getcerthash/
@@ -21,7 +21,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 哈希值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 哈希值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)

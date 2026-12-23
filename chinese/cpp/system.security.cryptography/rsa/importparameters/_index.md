@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::ImportParameters 方法"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::ImportParameters 方法。从数据结构中导入所有参数（C++）。"
+description: "System::Security::Cryptography::RSA::ImportParameters 方法。从数据结构中在 C++ 中导入所有参数。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security.cryptography/rsa/importparameters/
@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::RSA::ImportParameters(RSAParameters
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | RSAParameters | 用于导入参数的结构。 |
+| 参数 | RSAParameters | 用于导入参数的结构体。 |
 
-## 另见
+## 另请参阅
 
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)

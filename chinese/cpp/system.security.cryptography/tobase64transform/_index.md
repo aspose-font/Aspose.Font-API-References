@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform 类"
 linktitle: "ToBase64Transform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform 类。将 CryptoStream 类实例转换为 base 64。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Security::Cryptography::ToBase64Transform 类。将 CryptoStream 类的实例转换为 base 64。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 5000
 url: /zh/cpp/system.security.cryptography/tobase64transform/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/tobase64transform/
 ## ToBase64Transform class
 
 
-将 [CryptoStream](../cryptostream/) 类实例转换为 base 64。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+将 [CryptoStream](../cryptostream/) 类的实例转换为 base 64。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class ToBase64Transform : public System::Security::Cryptography::ICryptoTransform
@@ -27,9 +27,9 @@ class ToBase64Transform : public System::Security::Cryptography::ICryptoTransfor
 | virtual [get_InputBlockSize](./get_inputblocksize/)() | 输入块大小。 |
 | virtual [get_OutputBlockSize](./get_outputblocksize/)() | 输出块大小。 |
 | [TransformBlock](./transformblock/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, System::ArrayPtr\<uint8_t\>, int32_t) | 处理数据块并将数据复制到输出数组。 |
-| [TransformFinalBlock](./transformfinalblock/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t) | 处理最后一个数据块并计算输出值。 |
+| [TransformFinalBlock](./transformfinalblock/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t) | 处理最后一块数据并计算输出值。 |
 | virtual [~ToBase64Transform](./~tobase64transform/)() | 析构函数。 |
-## 另见
+## 另请参阅
 
 * Class [ICryptoTransform](../icryptotransform/)
 * Namespace [System::Security::Cryptography](../)

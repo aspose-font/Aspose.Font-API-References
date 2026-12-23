@@ -1,10 +1,10 @@
 ---
-title: "System::ForceStaticCast 方法"
+title: "System::ForceStaticCast method"
 linktitle: "强制静态转换"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ForceStaticCast 方法。 在 C++ 中对 SmartPtr 对象执行真实的 static_cast。"
+description: "System::ForceStaticCast method. 在 C++ 中对 SmartPtr 对象执行真实的 static_cast。"
 type: docs
-weight: 20500
+weight: 22000
 url: /zh/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 如果允许转换则返回转换结果，否则行为未定义。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)

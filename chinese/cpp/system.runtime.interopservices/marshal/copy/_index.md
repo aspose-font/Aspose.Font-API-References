@@ -1,8 +1,8 @@
 ---
 title: "System::Runtime::InteropServices::Marshal::Copy 方法"
-linktitle: "Copy"
+linktitle: "复制"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::Copy 方法。实现了在 C++ 中的 public static void Copy(char[] source, int startIndex, IntPtr destination, int length)。"
+description: "System::Runtime::InteropServices::Marshal::Copy 方法。实现了 C++ 中的 public static void Copy(char[] source, int startIndex, IntPtr destination, int length)。"
 type: docs
 weight: 200
 url: /zh/cpp/system.runtime.interopservices/marshal/copy/
@@ -19,16 +19,16 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | 参数 | 描述 |
 | --- | --- |
-| 容器 | 源容器类型。 |
+| container | 源容器类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const container\& | 源数据指针。 |
+| source | const container\& | 源数据指针。 |
 | startIndex | int | 源起始索引。 |
 | destination | IntPtr | 目标数据指针。 |
 | 长度 | int | 要复制的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)
@@ -45,16 +45,16 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | 参数 | 描述 |
 | --- | --- |
-| 容器 | 源容器类型。 |
+| container | 源容器类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const container\& | 源数据指针。 |
+| source | const container\& | 源数据指针。 |
 | startIndex | int | 源起始索引。 |
 | destination | void * | 目标数据指针。 |
 | 长度 | int | 要复制的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)
@@ -71,16 +71,16 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | 参数 | 描述 |
 | --- | --- |
-| 容器 | 目标容器类型。 |
+| container | 目标容器类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const IntPtr | 源数据指针。 |
-| destination | container\&& | 要复制数据的容器。 |
+| source | const IntPtr | 源数据指针。 |
+| destination | container\&& | 用于复制数据的容器。 |
 | startIndex | int | 源起始索引。 |
 | 长度 | int | 要复制的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)
@@ -97,16 +97,16 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | 参数 | 描述 |
 | --- | --- |
-| 容器 | 目标容器类型。 |
+| container | 目标容器类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const void * | 源数据指针。 |
-| destination | container\&& | 要复制数据的容器。 |
+| source | const void * | 源数据指针。 |
+| destination | container\&& | 用于复制数据的容器。 |
 | startIndex | int | 源起始索引。 |
 | 长度 | int | 要复制的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

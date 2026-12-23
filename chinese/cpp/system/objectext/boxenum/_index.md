@@ -10,7 +10,7 @@ url: /zh/cpp/system/objectext/boxenum/
 ## ObjectExt::BoxEnum method
 
 
-将枚举类型装箱，以便作为 [Object](../../object/) 传播。
+将枚举类型装箱，以便在 C++ 中作为 [Object](../../object/) 传播。
 
 ```cpp
 template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::BoxEnum(T enumValue)
@@ -19,17 +19,17 @@ template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::
 
 | 参数 | 描述 |
 | --- | --- |
-| T | [Enum](../../enum/) 类型进行装箱。 |
+| T | [Enum](../../enum/) 要装箱的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| enumValue | T | [Enum](../../enum/) 值进行装箱。 |
+| enumValue | T | [Enum](../../enum/) 要装箱的值。 |
 
 ### ReturnValue
 
-装箱的枚举值。
+已装箱的枚举值。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [BoxedValueBase](../../boxedvaluebase/)

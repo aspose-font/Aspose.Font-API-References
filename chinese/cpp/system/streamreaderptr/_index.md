@@ -2,21 +2,21 @@
 title: "System::StreamReaderPtr typedef"
 linktitle: "StreamReaderPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StreamReaderPtr typedef。一个别名，指向 C++ 中 System::IO::StreamReader 类实例的智能指针。"
+description: "System::StreamReaderPtr typedef。智能指针的别名，指向 C++ 中 System::IO::StreamReader 类的实例。"
 type: docs
-weight: 13000
+weight: 14300
 url: /zh/cpp/system/streamreaderptr/
 ---
 ## StreamReaderPtr typedef
 
 
-一个指向 [System::IO::StreamReader](../../system.io/streamreader/) 类实例的智能指针别名。
+智能指针的别名，指向 [System::IO::StreamReader](../../system.io/streamreader/) 类的实例。
 
 ```cpp
 typedef System::SmartPtr<System::IO::StreamReader> System::StreamReaderPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

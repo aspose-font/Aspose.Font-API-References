@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing 方法"
 linktitle: "get_MinRightSideBearing"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing 方法。获取在 C++ 中的 MinRightSideBearing 值。"
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing 方法。获取 MinRightSideBearing 值（C++）。"
 type: docs
 weight: 1100
 url: /zh/cpp/aspose.font.ttftables/ttfhheatable/get_minrightsidebearing/
@@ -20,7 +20,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_MinRightSideBearing() const
 
 
 该 MinRightSideBearing 值。
-## 另见
+## 另请参阅
 
 * Class [TtfHheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

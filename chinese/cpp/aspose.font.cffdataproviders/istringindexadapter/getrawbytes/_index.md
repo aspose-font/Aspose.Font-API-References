@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/istringindexadapter/getrawbytes/
 virtual System::ArrayPtr<uint8_t> Aspose::Font::CffDataProviders::IStringIndexAdapter::GetRawBytes()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IStringIndexAdapter](../)

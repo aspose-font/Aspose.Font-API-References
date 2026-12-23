@@ -19,9 +19,9 @@ void System::UriBuilder::set_Port(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | URI 的端口号 |
+| value | int | URI 的端口号 |
 
-## 另见
+## 另请参阅
 
 * Class [UriBuilder](../)
 * Namespace [System](../../)

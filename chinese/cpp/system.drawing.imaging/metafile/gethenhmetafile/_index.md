@@ -17,7 +17,7 @@ IntPtr System::Drawing::Imaging::Metafile::GetHenhmetafile()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Metafile](../)
 * Namespace [System::Drawing::Imaging](../../)

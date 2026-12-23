@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_Desktop 方法"
 linktitle: "get_Desktop"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_Desktop 方法。返回一个 Color 对象，表示 C++ 中桌面的颜色。"
+description: "System::Drawing::SystemColors::get_Desktop 方法。返回一个 Color 对象，表示桌面的颜色（在 C++ 中）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.drawing/systemcolors/get_desktop/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_desktop/
 static Color System::Drawing::SystemColors::get_Desktop()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

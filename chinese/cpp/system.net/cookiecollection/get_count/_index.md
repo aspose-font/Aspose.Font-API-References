@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::get_Count 方法。获取 C++ 中集合的元素数量。"
+description: "System::Net::CookieCollection::get_Count 方法。获取集合中元素的数量（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/cookiecollection/get_count/
@@ -21,7 +21,7 @@ int32_t System::Net::CookieCollection::get_Count() const override
 
 元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)

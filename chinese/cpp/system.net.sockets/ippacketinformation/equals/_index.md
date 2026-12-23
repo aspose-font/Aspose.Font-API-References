@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::Equals method"
+title: "System::Net::Sockets::IPPacketInformation::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::IPPacketInformation::Equals 方法。 在 C++ 中使用 C# Object.Equals 语义比较两个对象。"
+description: "System::Net::Sockets::IPPacketInformation::Equals 方法。使用 C# Object.Equals 语义在 C++ 中比较两个对象。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.sockets/ippacketinformation/equals/
@@ -25,10 +25,9 @@ bool System::Net::Sockets::IPPacketInformation::Equals(System::SharedPtr<Object>
 
 如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

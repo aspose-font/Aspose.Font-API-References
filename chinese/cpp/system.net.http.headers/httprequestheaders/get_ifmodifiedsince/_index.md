@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince 方法"
 linktitle: "get_IfModifiedSince"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince method. 获取 C++ 中 ''If-Modified-Since'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfModifiedSince 方法。获取 C++ 中 ''If-Modified-Since'' 标头的值。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_ifmodifiedsince/
@@ -21,7 +21,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_IfM
 
 'If-Modified-Since' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

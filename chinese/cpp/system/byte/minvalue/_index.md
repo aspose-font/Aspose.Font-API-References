@@ -2,7 +2,7 @@
 title: "System::Byte::MinValue 字段"
 linktitle: "MinValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Byte::MinValue 字段。C++ 中可能的最小值。"
+description: "System::Byte::MinValue 字段。C++ 中的最小可能值。"
 type: docs
 weight: 400
 url: /zh/cpp/system/byte/minvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/byte/minvalue/
 static uint8_t System::Byte::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Byte](../)
 * Namespace [System](../../)

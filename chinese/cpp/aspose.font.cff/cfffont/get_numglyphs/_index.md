@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/get_numglyphs/
 int32_t Aspose::Font::Cff::CffFont::get_NumGlyphs() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)

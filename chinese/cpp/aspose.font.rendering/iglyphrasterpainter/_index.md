@@ -22,7 +22,7 @@ class IGlyphRasterPainter : public Aspose::Font::Rendering::IGlyphPainter
 | --- | --- |
 | virtual [DrawPixel](./drawpixel/)(int32_t, int32_t, int32_t) |  |
 | virtual [SetRasterGridProperties](./setrastergridproperties/)(int32_t, int32_t, int32_t, int32_t) |  |
-## 另见
+## 另请参阅
 
 * Class [IGlyphPainter](../iglyphpainter/)
 * Namespace [Aspose::Font::Rendering](../)

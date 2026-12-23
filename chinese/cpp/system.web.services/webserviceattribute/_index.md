@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute 类"
+title: "System::Web::Services::WebServiceAttribute class"
 linktitle: "WebServiceAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceAttribute 类。向 XML Web 服务添加额外信息。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，否则会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给函数（C++）。"
+description: "System::Web::Services::WebServiceAttribute class. 为 XML Web 服务添加额外信息。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services/webserviceattribute/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services/webserviceattribute/
 ## WebServiceAttribute class
 
 
-向 XML [Web](../../system.web/) 服务添加额外信息。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，否则会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+为 XML [Web](../../system.web/) 服务添加额外信息。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class WebServiceAttribute : public System::Attribute
@@ -32,7 +32,7 @@ class WebServiceAttribute : public System::Attribute
 | 字段 | 描述 |
 | --- | --- |
 | static [DefaultNamespace](./defaultnamespace/) | RTTI 信息。 |
-## 另见
+## 另请参阅
 
 * Class [Attribute](../../system/attribute/)
 * Namespace [System::Web::Services](../)

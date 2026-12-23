@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport 构造函数"
+title: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport constructor"
 linktitle: "XmlSchemaImport"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport 构造函数。初始化 XmlSchemaImport 类在 C++ 中的新实例。"
+description: "System::Xml::Schema::XmlSchemaImport::XmlSchemaImport constructor。初始化 XmlSchemaImport 类在 C++ 中的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaimport/xmlschemaimport/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaimport/xmlschemaimport/
 System::Xml::Schema::XmlSchemaImport::XmlSchemaImport()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaImport](../)
 * Namespace [System::Xml::Schema](../../)

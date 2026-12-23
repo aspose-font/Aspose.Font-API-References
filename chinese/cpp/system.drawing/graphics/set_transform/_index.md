@@ -19,9 +19,9 @@ void System::Drawing::Graphics::set_Transform(const SharedPtr<Drawing2D::Matrix>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SharedPtr\<Drawing2D::Matrix\>\& | 要设置的值 |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)

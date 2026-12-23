@@ -2,7 +2,7 @@
 title: "System::Decimal::~Decimal 方法"
 linktitle: "~Decimal"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::~Decimal 方法。 C++ 中的析构函数。"
+description: "System::Decimal::~Decimal 方法。C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system/decimal/~decimal/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/~decimal/
 System::Decimal::~Decimal()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

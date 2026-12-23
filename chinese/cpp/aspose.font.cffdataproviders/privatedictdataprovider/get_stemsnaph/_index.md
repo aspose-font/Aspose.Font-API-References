@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH 方法"
 linktitle: "get_StemSnapH"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH 方法。 在 C++ 中获取/设置 StemSnapH。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH 方法。获取/设置 C++ 中的 StemSnapH。"
 type: docs
 weight: 1600
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stemsnaph/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stemsnaph/
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StemSnapH()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateDictDataProvider](../)

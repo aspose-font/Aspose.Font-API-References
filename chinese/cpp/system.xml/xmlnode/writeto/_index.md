@@ -19,9 +19,9 @@ virtual void System::Xml::XmlNode::WriteTo(const SharedPtr<XmlWriter> &w)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | 要保存到的 [XmlWriter](../../xmlwriter/)。 |
+| w | const SharedPtr\<XmlWriter\>\& | 您想要保存到的 [XmlWriter](../../xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../xmlwriter/)

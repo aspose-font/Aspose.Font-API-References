@@ -2,15 +2,15 @@
 title: "System::Reflection::BindingFlags 枚举"
 linktitle: "BindingFlags"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::BindingFlags 枚举。定义 C++ 中成员和类型的查找模式及绑定方式。"
+description: "System::Reflection::BindingFlags 枚举。定义在 C++ 中成员和类型的查找模式及绑定方式。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system.reflection/bindingflags/
 ---
 ## BindingFlags enum
 
 
-定义成员和类型的查找模式及绑定方式。
+定义成员和类型的查找模式及绑定。
 
 ```cpp
 enum class BindingFlags
@@ -20,7 +20,7 @@ enum class BindingFlags
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 默认 | 0 | 无特殊选项。 |
+| Default | 0 | 没有特殊选项。 |
 | IgnoreCase | 1 | 在查找项时忽略名称的大小写。 |
 | DeclaredOnly | 2 | 仅查找在该类型中声明的成员，而非基类型中的成员。 |
 | Instance | 4 | 遍历实例成员。 |
@@ -41,7 +41,7 @@ enum class BindingFlags
 | OptionalParamBinding | 262144 | 根据参数数量选择重载。 |
 | IgnoreReturn | 16777216 | 忽略 COM 互操作返回值。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Reflection](../)
 * Library [Aspose.Font for C++](../../)

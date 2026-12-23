@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecurityElement::Copy 方法"
-linktitle: "Copy"
+linktitle: "复制"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::Copy 方法。克隆 C++ 中的标签。"
+description: "System::Security::SecurityElement::Copy 方法。在 C++ 中克隆标签。"
 type: docs
 weight: 500
 url: /zh/cpp/system.security/securityelement/copy/
@@ -21,9 +21,8 @@ SecurityElement System::Security::SecurityElement::Copy()
 
 标签副本。
 
-## 另见
+## 另请参阅
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -25,7 +25,7 @@ virtual ECParameters System::Security::Cryptography::ECDsa::ExportExplicitParame
 
 导出的参数结构。
 
-## 另见
+## 另请参阅
 
 * Class [ECDsa](../)
 * Namespace [System::Security::Cryptography](../../)

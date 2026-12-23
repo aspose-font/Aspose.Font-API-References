@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_InnerXml 方法"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_InnerXml 方法。 在 C++ 中返回表示当前节点子节点的标记。"
+description: "System::Xml::XmlDocument::get_InnerXml 方法。返回表示当前节点子节点的标记，使用 C++。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.xml/xmldocument/get_innerxml/
@@ -21,7 +21,7 @@ String System::Xml::XmlDocument::get_InnerXml() override
 
 当前节点子节点的标记。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

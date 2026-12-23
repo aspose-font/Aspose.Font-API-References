@@ -2,7 +2,7 @@
 title: "System::Span::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Span::Clear 方法。通过将所有元素设置为 C++ 中的默认值来清除 Span 的内容。"
+description: "System::Span::Clear 方法。通过在 C++ 中将所有元素设置为默认值来清除 Span 的内容。"
 type: docs
 weight: 100
 url: /zh/cpp/system/span/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/span/clear/
 void System::Span<T>::Clear() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Span](../)
 * Namespace [System](../../)

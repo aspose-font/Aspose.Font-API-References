@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::CreateSpecificCulture 方法"
 linktitle: "CreateSpecificCulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::CreateSpecificCulture 方法。通过名称在 C++ 中创建区域性。"
+description: "System::Globalization::CultureInfo::CreateSpecificCulture 方法。通过名称在 C++ 中创建区域。"
 type: docs
 weight: 3500
 url: /zh/cpp/system.globalization/cultureinfo/createspecificculture/
@@ -19,13 +19,13 @@ static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 预定义的区域性名称或现有区域性对象的名称。 |
+| name | const String\& | 预定义的区域名称或现有区域对象的名称。 |
 
 ### ReturnValue
 
 区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [String](../../../system/string/)

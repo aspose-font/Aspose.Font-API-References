@@ -2,7 +2,7 @@
 title: "System::String::IsAsciiString 方法"
 linktitle: "IsAsciiString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::IsAsciiString 方法。指示在 C++ 中 String 是否仅包含 ASCII 符号。"
+description: "System::String::IsAsciiString 方法。指示字符串是否仅包含 ASCII 符号（在 C++ 中）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/string/isasciistring/
@@ -19,9 +19,9 @@ bool System::String::IsAsciiString() const
 
 ### ReturnValue
 
-如果字符串是 ASCII 字符串则为 True。
+如果字符串是 ASCII 字符串则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

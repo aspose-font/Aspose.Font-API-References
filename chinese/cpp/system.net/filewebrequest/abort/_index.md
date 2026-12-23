@@ -1,8 +1,8 @@
 ---
 title: "System::Net::FileWebRequest::Abort 方法"
-linktitle: "Abort"
+linktitle: "中止"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::Abort 方法。中止当前请求（C++）。"
+description: "System::Net::FileWebRequest::Abort 方法。中止 C++ 中的当前请求。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/filewebrequest/abort/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/filewebrequest/abort/
 void System::Net::FileWebRequest::Abort() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)

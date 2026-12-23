@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::MoveToFirstAttribute 方法"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::MoveToFirstAttribute 方法。在 C++ 中移动到第一个属性。"
+description: "System::Xml::XmlTextReader::MoveToFirstAttribute 方法。将移动到 C++ 中的第一个属性。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.xml/xmltextreader/movetofirstattribute/
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::MoveToFirstAttribute() override
 
 **true** if an attribute exists (the reader moves to the first attribute); otherwise, **false** (the position of the reader does not change).
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

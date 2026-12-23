@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/cultureinfo/clearcacheddata/
 void System::Globalization::CultureInfo::ClearCachedData()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

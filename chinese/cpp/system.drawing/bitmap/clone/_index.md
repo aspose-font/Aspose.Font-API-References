@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Bitmap::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Bitmap::Clone 方法。 在 C++ 中创建当前对象的副本。"
 type: docs
@@ -21,7 +21,7 @@ virtual SharedPtr<Image> System::Drawing::Bitmap::Clone() override
 
 当前对象的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -40,17 +40,16 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(Rectangle rect, Imaging::PixelF
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | 矩形 | 指定要复制的区域的矩形 |
+| rect | 矩形 | 指定要复制区域的矩形 |
 | format | Imaging::PixelFormat | 新 [Bitmap](../) 的像素格式 |
 
 ### ReturnValue
 
 已创建的 [Bitmap](../) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [Rectangle](../../rectangle/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)
@@ -68,17 +67,16 @@ SharedPtr<Bitmap> System::Drawing::Bitmap::Clone(RectangleF rect, Imaging::Pixel
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | RectangleF | 指定要复制的区域的矩形 |
+| rect | RectangleF | 指定要复制区域的矩形 |
 | format | Imaging::PixelFormat | 新 [Bitmap](../) 的像素格式 |
 
 ### ReturnValue
 
 已创建的 [Bitmap](../) 对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../)
 * Class [RectangleF](../../rectanglef/)
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

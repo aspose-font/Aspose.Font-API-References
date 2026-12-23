@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlCharacterData::get_InnerText method"
+title: "System::Xml::XmlCharacterData::get_InnerText 方法"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlCharacterData::get_InnerText 方法。返回节点及其所有子节点的连接值（C++）。"
@@ -21,7 +21,7 @@ String System::Xml::XmlCharacterData::get_InnerText() override
 
 节点及其所有子节点的连接值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

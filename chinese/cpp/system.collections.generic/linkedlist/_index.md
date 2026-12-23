@@ -4,7 +4,7 @@ linktitle: "LinkedList"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::LinkedList 类。LinkedList 在 C++ 中的前向声明。"
 type: docs
-weight: 3100
+weight: 3500
 url: /zh/cpp/system.collections.generic/linkedlist/
 ---
 ## LinkedList class
@@ -43,28 +43,28 @@ template<typename T>class LinkedList : public virtual System::Object,
 | [cbegin](./cbegin/)() const | 获取指向集合的第一个 const 限定元素的迭代器。 |
 | [cend](./cend/)() const | 获取指向集合末尾之后的不存在的 const 限定元素的迭代器。 |
 | [Clear](./clear/)() override | 删除列表中的所有元素。 |
-| [Contains](./contains/)(const T\&) const override | 检查列表中是否存在 **element**。 |
+| [Contains](./contains/)(const T\&) const override | 检查 **element** 是否存在于列表中。 |
 | [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | 将容器数据复制到现有数组元素中。 |
-| [crbegin](./crbegin/)() const | 获取指向集合中最后一个 const 限定元素的逆向迭代器（逆向的第一个）。 |
-| [crend](./crend/)() const | 获取指向集合起始之前的不存在的 const 限定元素的逆向迭代器。 |
-| [end](./end/)() | 获取指向集合末尾之后的不存在的元素的迭代器。 |
-| [end](./end/)() const | 获取指向 const 限定集合末尾之后的不存在的元素的迭代器。 |
+| [crbegin](./crbegin/)() const | 获取指向集合中最后一个 const 限定元素的反向迭代器（反向的第一个）。 |
+| [crend](./crend/)() const | 获取指向集合起始前的不存在的 const 限定元素的反向迭代器。 |
+| [end](./end/)() | 获取指向集合末尾之后的不存在元素的迭代器。 |
+| [end](./end/)() const | 获取指向 const 限定集合末尾之后的不存在元素的迭代器。 |
 | [Find](./find/)(const T\&) const | 在列表中执行 **element** 的正向查找。 |
 | [FindLast](./findlast/)(const T\&) const | 在列表中执行 **element** 的反向查找。 |
 | [get_Count](./get_count/)() const override | 获取列表中元素的数量。 |
-| [get_First](./get_first/)() const | 获取列表中第一个元素的指针。 |
-| [get_Last](./get_last/)() const | 获取列表中最后一个元素的指针。 |
+| [get_First](./get_first/)() const | 获取指向列表中第一个元素的指针。 |
+| [get_Last](./get_last/)() const | 获取指向列表中最后一个元素的指针。 |
 | [GetEnumerator](./getenumerator/)() override | 获取枚举器以遍历当前的 [LinkedList](./)。 |
 | [LinkedList](./linkedlist/)() | 创建空的 [LinkedList](./)。 |
 | [LinkedList](./linkedlist/)(const SharedPtr\<IEnumerable\<T\>\>\&) | 拷贝构造函数。 |
-| [rbegin](./rbegin/)() | 获取指向集合中最后一个元素的逆向迭代器（逆向的第一个）。 |
-| [rbegin](./rbegin/)() const | 获取指向 const 限定集合中最后一个元素的逆向迭代器（逆向的第一个）。 |
+| [rbegin](./rbegin/)() | 获取指向集合最后一个元素的逆向迭代器（逆向中的第一个）。 |
+| [rbegin](./rbegin/)() const | 获取指向 const 限定集合最后一个元素的逆向迭代器（逆向中的第一个）。 |
 | [Remove](./remove/)(const T\&) override | 从列表中移除指定 **element** 的第一次出现。 |
 | [Remove](./remove/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | 从列表中移除节点。 |
 | [RemoveFirst](./removefirst/)() | 从列表中移除第一个节点。 |
 | [RemoveLast](./removelast/)() | 从列表中移除最后一个节点。 |
-| [rend](./rend/)() | 获取指向集合起始之前的不存在的元素的逆向迭代器。 |
-| [rend](./rend/)() const | 获取指向 const 限定集合起始之前的不存在的元素的逆向迭代器。 |
+| [rend](./rend/)() | 获取指向集合起始前的不存在元素的逆向迭代器。 |
+| [rend](./rend/)() const | 获取指向 const 限定集合起始前的不存在元素的逆向迭代器。 |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | 获取当前容器的 begin const 迭代器的实现。 |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | 获取当前容器的 begin 迭代器的实现。 |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | 获取当前容器的 end const 迭代器的实现。 |
@@ -81,7 +81,7 @@ template<typename T>class LinkedList : public virtual System::Object,
 ## 备注
 
 
-链表容器。实现了对 std::list 的包装。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+链表容器。实现了对 std::list 的包装。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 
 ```cpp
@@ -116,7 +116,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [ICollection](../icollection/)

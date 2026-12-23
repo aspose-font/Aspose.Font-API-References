@@ -10,7 +10,7 @@ url: /zh/cpp/system.runtime.serialization/formatterconverter/toint64/
 ## FormatterConverter::ToInt64 method
 
 
-将一个值转换为 int64_t。
+将值转换为 int64_t。
 
 ```cpp
 int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::SharedPtr<Object> value) override
@@ -19,16 +19,15 @@ int64_t System::Runtime::Serialization::FormatterConverter::ToInt64(System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Object\> | 待转换的对象。 |
+| value | System::SharedPtr\<Object\> | 要转换的对象。 |
 
 ### ReturnValue
 
-已转换的值。
+转换后的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dsakeyvalue/dsakeyvalue/
 System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DSAKeyValue](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue()
 System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue(SharedPtr<DSA> key)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../../../system.security.cryptography/dsa/)

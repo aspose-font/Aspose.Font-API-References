@@ -19,9 +19,9 @@ void System::Net::Http::Headers::ObjectCollection<T>::SetTemplateWeakPtr(uint32_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | uint32_t | 要视为弱指针的模板参数的索引。 |
+| argument | uint32_t | [Index](../../../system/index/) 将模板参数视为弱指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [ObjectCollection](../)
 * Namespace [System::Net::Http::Headers](../../)

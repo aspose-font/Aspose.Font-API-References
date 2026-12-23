@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue 构造函数"
 linktitle: "EntityTagHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue 构造函数。构造 C++ 中的新实例。"
+description: "System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/entitytagheadervalue/entitytagheadervalue/
@@ -19,9 +19,9 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标签 | String | EntityTagHeaderValue 类实例的字符串表示形式。 |
+| 标签 | 字符串 | EntityTagHeaderValue 类实例的字符串表示形式。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [EntityTagHeaderValue](../)
@@ -39,10 +39,10 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标签 | String | EntityTagHeaderValue 类实例的字符串表示形式。 |
+| 标签 | 字符串 | EntityTagHeaderValue 类实例的字符串表示形式。 |
 | isWeak | bool | 指示当前实例是否为弱验证器的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [EntityTagHeaderValue](../)

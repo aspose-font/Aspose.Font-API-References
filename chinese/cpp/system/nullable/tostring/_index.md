@@ -19,9 +19,9 @@ String System::Nullable<T>::ToString() const
 
 ### ReturnValue
 
-当前对象表示的值的字符串表示，如果当前对象表示的值为 null，则为空字符串
+当前对象表示的值的字符串表示，如果该值为 null，则为空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Nullable](../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource 方法"
 linktitle: "get_StreamSource"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource 方法。获取 C++ 中的流源。"
+description: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource 方法. 获取 C++ 中的流源。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_streamsource/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontfiledefinition/get_streamsource/
 System::SharedPtr<Aspose::Font::Sources::StreamSource> Aspose::Font::Sources::FontFileDefinition::get_StreamSource() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StreamSource](../../streamsource/)

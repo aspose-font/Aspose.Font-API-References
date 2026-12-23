@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructor"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue 构造函数"
 linktitle: "ContentDispositionHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue constructor. 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue 构造函数。构造一个新的实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispositionheadervalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispos
 System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,9 +33,9 @@ System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHea
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| dispositionType | String | 一个处置类型。 |
+| dispositionType | 字符串 | 一种处置类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)

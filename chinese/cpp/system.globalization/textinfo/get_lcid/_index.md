@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/textinfo/get_lcid/
 ## TextInfo::get_LCID method
 
 
-获取区域标识符。
+获取区域设置标识符。
 
 ```cpp
 int System::Globalization::TextInfo::get_LCID() const
@@ -21,7 +21,7 @@ int System::Globalization::TextInfo::get_LCID() const
 
 区域标识符。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)

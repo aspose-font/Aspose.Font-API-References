@@ -21,7 +21,7 @@ virtual XmlTypeCode System::Xml::Schema::XmlSchemaDatatype::get_TypeCode()
 
 简单类型的 [XmlTypeCode](../../xmltypecode/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlTypeCode](../../xmltypecode/)
 * Class [XmlSchemaDatatype](../)

@@ -20,14 +20,14 @@ enum class MetafileType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Invalid | 0 | 无效的元文件。 |
+| 无效 | 0 | 无效的元文件。 |
 | Wmf | 1 | 标准 WMF。 |
 | WmfPlaceable | 2 | 可放置的 [Metafile](../metafile/) 格式。 |
 | Emf | 3 | EMF（非 EMF+）。 |
-| EmfPlusOnly | 4 | EMF+（不含双向、向后兼容记录）。 |
-| EmfPlusDual | 5 | EMF+（包含双向、向后兼容记录）。 |
+| EmfPlusOnly | 4 | 不含双向、向下兼容记录的 EMF+。 |
+| EmfPlusDual | 5 | EMF+ 具有双重、向下兼容的记录。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

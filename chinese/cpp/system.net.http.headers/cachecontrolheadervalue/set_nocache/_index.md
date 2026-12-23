@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache 方法"
 linktitle: "set_NoCache"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache 方法。设置决定客户端是否接受缓存响应的值（C++）。"
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache 方法。 设置决定客户端是否接受缓存响应的值（在 C++ 中）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/set_nocache/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/set_nocache/
 ## CacheControlHeaderValue::set_NoCache method
 
 
-设置确定客户端是否接受缓存响应的值。
+设置决定客户端是否接受缓存响应的值。
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache(bool value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache(bool value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 将要设置的值。 |
+| value | bool | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

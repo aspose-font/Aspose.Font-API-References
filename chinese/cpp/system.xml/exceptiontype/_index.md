@@ -23,7 +23,7 @@ enum class ExceptionType
 | ArgumentException | 0 |  |
 | XmlException | 1 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

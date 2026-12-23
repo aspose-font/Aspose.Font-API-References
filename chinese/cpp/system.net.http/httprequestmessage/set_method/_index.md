@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http/httprequestmessage/set_method/
 ## HttpRequestMessage::set_Method method
 
 
-设置 HTTP 请求方法。
+设置 HTTP 请求的方法。
 
 ```cpp
 void System::Net::Http::HttpRequestMessage::set_Method(System::SharedPtr<HttpMethod> value)
@@ -19,9 +19,9 @@ void System::Net::Http::HttpRequestMessage::set_Method(System::SharedPtr<HttpMet
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<HttpMethod\> | 将要设置的值。 |
+| value | System::SharedPtr\<HttpMethod\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../../httpmethod/)

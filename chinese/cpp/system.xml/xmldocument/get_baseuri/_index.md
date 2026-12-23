@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_BaseURI 方法"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_BaseURI 方法。返回当前节点在 C++ 中的基础 URI。"
+description: "System::Xml::XmlDocument::get_BaseURI 方法。返回当前节点的基础 URI，适用于 C++。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmldocument/get_baseuri/
@@ -19,9 +19,9 @@ String System::Xml::XmlDocument::get_BaseURI() override
 
 ### ReturnValue
 
-加载节点的来源位置。
+节点加载的来源位置。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

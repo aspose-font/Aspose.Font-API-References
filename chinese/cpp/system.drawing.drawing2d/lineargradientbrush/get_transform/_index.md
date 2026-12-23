@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform 方法"
 linktitle: "get_Transform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform 方法。 返回一个 Matrix 对象的副本，该对象指定当前对象所表示的刷子的几何变换（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform 方法。 在 C++ 中返回一个 Matrix 对象的副本，该对象指定当前对象所表示的刷子的几何变换。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
 ## LinearGradientBrush::get_Transform method
 
 
-返回一个 [Matrix](../../matrix/) 对象的副本，该对象指定当前对象所表示的刷子的几何变换。
+返回一个[Matrix](../../matrix/)对象的副本，该对象指定当前对象所表示的刷子的几何变换。
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::LinearGradientBrush::get_Transform() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../matrix/)

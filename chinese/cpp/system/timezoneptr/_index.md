@@ -4,7 +4,7 @@ linktitle: "TimeZonePtr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TimeZonePtr typedef。C++ 中指向 TimeZone 类实例的共享指针。"
 type: docs
-weight: 13500
+weight: 14800
 url: /zh/cpp/system/timezoneptr/
 ---
 ## TimeZonePtr typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneptr/
 typedef SharedPtr<TimeZone> System::TimeZonePtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

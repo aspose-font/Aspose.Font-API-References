@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_orchid/
 static Color System::Drawing::Color::get_Orchid()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

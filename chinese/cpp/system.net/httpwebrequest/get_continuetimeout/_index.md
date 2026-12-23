@@ -19,9 +19,9 @@ int32_t System::Net::HttpWebRequest::get_ContinueTimeout()
 
 ### ReturnValue
 
-等待收到 100-Continue 状态码的超时时间。
+等待 100-Continue 状态码返回的超时时间。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

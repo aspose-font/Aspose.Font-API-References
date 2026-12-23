@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding 方法"
 linktitle: "RegisterEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding 方法。为 C++ 中的面向消费者的字体注册编码。"
+description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding 方法。为面向消费者的字体在 C++ 中注册编码。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
@@ -13,16 +13,16 @@ url: /zh/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 为面向消费者的字体注册编码。
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) 名称。 |
-| encoding | System::ArrayPtr\<System::String\> | 编码。 |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) 名称。 |
+| encoding | const System::ArrayPtr\<System::String\>\& | 编码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)

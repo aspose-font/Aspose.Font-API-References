@@ -2,7 +2,7 @@
 title: "System::BoxedValueBase::GetUnsignedLongLongValue 方法"
 linktitle: "GetUnsignedLongLongValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::BoxedValueBase::GetUnsignedLongLongValue 方法。将当前对象表示的装箱值转换为 C++ 中的 64 位整数值。"
+description: "System::BoxedValueBase::GetUnsignedLongLongValue 方法。将当前对象表示的装箱值转换为 C++ 中的 64 位整数。"
 type: docs
 weight: 200
 url: /zh/cpp/system/boxedvaluebase/getunsignedlonglongvalue/
@@ -19,9 +19,9 @@ virtual uint64_t System::BoxedValueBase::GetUnsignedLongLongValue() const =0
 
 ### ReturnValue
 
-与当前对象表示的装箱值等价的 64 位整数值
+等同于当前对象表示的装箱值的 64 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BoxedValueBase](../)
 * Namespace [System](../../)

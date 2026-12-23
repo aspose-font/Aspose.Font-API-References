@@ -21,7 +21,7 @@ String System::Xml::XmlQualifiedName::ToString() const override
 
 [XmlQualifiedName](../) 的字符串值，格式为 **namespace:localname**。如果对象未定义命名空间，此方法仅返回本地名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlQualifiedName](../)
@@ -39,14 +39,14 @@ static String System::Xml::XmlQualifiedName::ToString(const String &name, const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 对象的名称。 |
+| name | const String\& | 对象的名称。 |
 | ns | const String\& | 对象的命名空间。 |
 
 ### ReturnValue
 
 [XmlQualifiedName](../) 的字符串值，格式为 **namespace:localname**。如果对象未定义命名空间，此方法仅返回本地名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlQualifiedName](../)

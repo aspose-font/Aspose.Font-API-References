@@ -4,7 +4,7 @@ linktitle: "ValueIterator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::ValueIterator 类。提供在 C++ 中访问值的字典迭代器。"
 type: docs
-weight: 4800
+weight: 5300
 url: /zh/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class
@@ -28,13 +28,13 @@ template<typename Dict>class ValueIterator : public System::Details::NativeItera
 | [CloneIterator](./cloneiterator/)() const override | 克隆当前迭代器。 |
 | [DecrementIterator](./decrementiterator/)() override | 将迭代器向后移动一步。 |
 | [IncrementIterator](./incrementiterator/)() override | 将迭代器向前移动一步。 |
-| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | 将迭代器按指定的步数移动。 |
+| [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | 将迭代器移动指定的步数。 |
 | [ValueIterator](./valueiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | 构造函数。 |
 | [ValueIterator](./valueiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | 构造函数。 |
 | [ValueIterator](./valueiterator/)(ValueIterator\&&) | 移动构造函数。 |
 | virtual [~ValueIterator](./~valueiterator/)() | 析构函数。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

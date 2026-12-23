@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::Ptr typedef。它是指向该类实例的共享指针的别名（C++）。"
+description: "System::Xml::XmlEntity::Ptr typedef。此别名是指向该类实例的共享指针（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmlentity/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlentity/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlEntity::Ptr =  SharedPtr<XmlEntity>
+using System::Xml::XmlEntity::Ptr = SharedPtr<XmlEntity>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlEntity](../)
 * Namespace [System::Xml](../../)

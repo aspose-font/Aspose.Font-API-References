@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::ExecuteNonQuery 方法"
 linktitle: "ExecuteNonQuery"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::ExecuteNonQuery 方法。执行 C++ 中的非查询命令。"
+description: "System::Data::Common::DbCommand::ExecuteNonQuery 方法。执行非查询命令（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data.common/dbcommand/executenonquery/
@@ -21,7 +21,7 @@ virtual int System::Data::Common::DbCommand::ExecuteNonQuery()=0
 
 受影响的行数。
 
-## 另见
+## 另请参阅
 
 * Class [DbCommand](../)
 * Namespace [System::Data::Common](../../)

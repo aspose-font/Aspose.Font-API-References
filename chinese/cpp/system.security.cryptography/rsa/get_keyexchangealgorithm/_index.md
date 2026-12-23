@@ -24,7 +24,7 @@ String System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm() override
 
 
 检查与对象关联的密钥交换算法。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RSA](../)

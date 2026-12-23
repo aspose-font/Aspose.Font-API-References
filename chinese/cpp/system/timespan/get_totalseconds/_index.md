@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::get_TotalSeconds 方法"
+title: "System::TimeSpan::get_TotalSeconds method"
 linktitle: "get_TotalSeconds"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TimeSpan::get_TotalSeconds 方法。返回当前 TimeSpan 对象以整数和小数秒表示的值（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/get_totalseconds/
 double System::TimeSpan::get_TotalSeconds() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

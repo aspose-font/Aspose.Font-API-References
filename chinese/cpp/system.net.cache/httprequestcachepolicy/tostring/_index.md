@@ -2,7 +2,7 @@
 title: "System::Net::Cache::HttpRequestCachePolicy::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::ToString 方法。 类似 C# Object.ToString() 方法。 在 C++ 中实现将自定义对象转换为字符串的功能。"
+description: "System::Net::Cache::HttpRequestCachePolicy::ToString 方法。相当于 C# Object.ToString() 方法。允许在 C++ 中将自定义对象转换为字符串。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.cache/httprequestcachepolicy/tostring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.cache/httprequestcachepolicy/tostring/
 ## HttpRequestCachePolicy::ToString method
 
 
-类似 C# [Object.ToString()](../../../system/object/tostring/) 方法。 实现将自定义对象转换为字符串的功能。
+相当于 C# [Object.ToString()](../../../system/object/tostring/) 方法。允许将自定义对象转换为字符串。
 
 ```cpp
 String System::Net::Cache::HttpRequestCachePolicy::ToString() const override
@@ -21,7 +21,7 @@ String System::Net::Cache::HttpRequestCachePolicy::ToString() const override
 
 [String](../../../system/string/) representation as provided by final class.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpRequestCachePolicy](../)

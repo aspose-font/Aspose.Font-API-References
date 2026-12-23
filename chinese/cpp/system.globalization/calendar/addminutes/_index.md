@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddMinutes 方法"
 linktitle: "AddMinutes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddMinutes 方法。向时间点添加分钟（C++）。"
+description: "System::Globalization::Calendar::AddMinutes 方法。向 C++ 中的时间点添加分钟。"
 type: docs
 weight: 500
 url: /zh/cpp/system.globalization/calendar/addminutes/
@@ -26,7 +26,7 @@ virtual DateTime System::Globalization::Calendar::AddMinutes(DateTime time, int 
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

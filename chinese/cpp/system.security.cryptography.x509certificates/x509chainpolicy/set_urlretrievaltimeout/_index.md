@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/set_u
 void System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_UrlRetrievalTimeout(TimeSpan value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [X509ChainPolicy](../)

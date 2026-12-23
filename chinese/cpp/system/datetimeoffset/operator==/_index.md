@@ -23,11 +23,10 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-如果当前对象和指定对象表示相同的日期和时间值，则为 true；否则为 false
+如果当前对象和指定的对象表示相同的日期和时间值，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,7 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 bool System::DateTimeOffset::operator==(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

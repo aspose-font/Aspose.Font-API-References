@@ -10,7 +10,7 @@ url: /zh/cpp/system/guid/tobytearray/
 ## Guid::ToByteArray method
 
 
-将当前对象所表示的 GUID 转换为字节数组。
+将当前对象表示的 GUID 转换为字节数组。
 
 ```cpp
 ArrayPtr<uint8_t> System::Guid::ToByteArray() const
@@ -21,7 +21,7 @@ ArrayPtr<uint8_t> System::Guid::ToByteArray() const
 
 一个字节数组，包含构成当前对象所表示的 GUID 的字节
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Guid](../)

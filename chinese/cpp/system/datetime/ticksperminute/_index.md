@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/ticksperminute/
 static int64_t System::DateTime::TicksPerMinute
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

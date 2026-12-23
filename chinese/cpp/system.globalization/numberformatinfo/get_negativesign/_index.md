@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_NegativeSign() const
 
 负号。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

@@ -21,7 +21,7 @@ int System::Drawing::Imaging::ColorPalette::get_Flags() const
 
 1 - 颜色值包含 alpha 信息；2 - 颜色为灰度值；3 - 颜色为半色调值
 
-## 另见
+## 另请参阅
 
 * Class [ColorPalette](../)
 * Namespace [System::Drawing::Imaging](../../)

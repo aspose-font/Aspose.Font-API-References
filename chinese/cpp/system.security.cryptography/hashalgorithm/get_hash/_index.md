@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::get_Hash method"
+title: "System::Security::Cryptography::HashAlgorithm::get_Hash 方法"
 linktitle: "get_Hash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_Hash method. 在 C++ 中获取计算的哈希码值。"
+description: "System::Security::Cryptography::HashAlgorithm::get_Hash 方法。获取在 C++ 中计算的哈希码值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/hashalgorithm/get_hash/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/hashalgorithm/get_hash/
 ## HashAlgorithm::get_Hash method
 
 
-获取已计算哈希码的值。
+获取计算得到的散列码值。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::get_Hash()
@@ -21,7 +21,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::get_Has
 
 哈希码值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HashAlgorithm](../)

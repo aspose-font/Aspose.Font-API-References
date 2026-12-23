@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendarTypes 枚举"
 linktitle: "GregorianCalendarTypes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendarTypes 枚举。C++ 中的公历类型。"
+description: "System::Globalization::GregorianCalendarTypes 枚举。C++ 中公历日历的类型。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.globalization/gregoriancalendartypes/
@@ -20,14 +20,14 @@ enum class GregorianCalendarTypes : int32_t
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 本地化 | n/a | 特定地区的公历。 |
-| USEnglish | n/a | 美国英语公历。 |
-| MiddleEastFrench | n/a | 中东法语公历。 |
-| Arabic | n/a | 阿拉伯语公历。 |
-| TransliteratedEnglish | n/a | 音译英语公历。 |
-| TransliteratedFrench | n/a | 音译法语公历。 |
+| 本地化 | n/a | 特定地区的公历日历。 |
+| USEnglish | n/a | 美国英语公历日历。 |
+| MiddleEastFrench | n/a | 中东法语公历日历。 |
+| Arabic | n/a | 阿拉伯语公历日历。 |
+| TransliteratedEnglish | n/a | 音译英语公历日历。 |
+| TransliteratedFrench | n/a | 音译法语公历日历。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

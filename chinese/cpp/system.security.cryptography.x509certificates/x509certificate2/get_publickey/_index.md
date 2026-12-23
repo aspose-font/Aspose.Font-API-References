@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey 方法"
 linktitle: "get_PublicKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey 方法。获取证书 PublicKey 对象（C++）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey 方法。获取在 C++ 中的证书 PublicKey 对象。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_publickey/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_PublicKey method
 
 
-获取证书 [PublicKey](../../publickey/) 对象。
+获取一个证书 [PublicKey](../../publickey/) 对象。
 
 ```cpp
 SharedPtr<PublicKey> System::Security::Cryptography::X509Certificates::X509Certificate2::get_PublicKey() const
@@ -21,7 +21,7 @@ SharedPtr<PublicKey> System::Security::Cryptography::X509Certificates::X509Certi
 
 一个 [PublicKey](../../publickey/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PublicKey](../../publickey/)

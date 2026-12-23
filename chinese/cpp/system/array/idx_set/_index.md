@@ -19,10 +19,10 @@ virtual void System::Array<T>::idx_set(int index, T value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要设置值的索引 |
-| 值 | T | 在指定索引处设置的值 |
+| index | int | [Index](../../index/) 用于设置值的位置 |
+| value | T | 要在指定索引处设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

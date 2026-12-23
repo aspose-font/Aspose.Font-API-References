@@ -16,7 +16,7 @@ url: /zh/cpp/system/int32/minvalue/
 static int32_t System::Int32::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Int32](../)
 * Namespace [System](../../)

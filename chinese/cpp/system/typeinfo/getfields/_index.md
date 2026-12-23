@@ -2,21 +2,21 @@
 title: "System::TypeInfo::GetFields 方法"
 linktitle: "GetFields"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::GetFields 方法。使用指定的绑定约束在 C++ 中搜索当前类型定义的字段。"
+description: "System::TypeInfo::GetFields 方法。搜索当前类型定义的字段，使用 C++ 中指定的绑定约束。"
 type: docs
-weight: 3400
+weight: 3600
 url: /zh/cpp/system/typeinfo/getfields/
 ---
 ## TypeInfo::GetFields method
 
 
-使用指定的绑定约束搜索为当前 Type 定义的字段。
+搜索为当前 Type 定义的字段，使用指定的绑定约束。
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::FieldInfo>> System::TypeInfo::GetFields(System::Reflection::BindingFlags bindingAttr) const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)

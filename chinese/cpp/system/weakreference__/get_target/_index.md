@@ -21,7 +21,7 @@ const WeakPtr<Object> & System::WeakReference<>::get_Target() const
 
 [Object](../../object/) referenced by the current [WeakReference](../../weakreference/) object.
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../../weakptr/)
 * Class [Object](../../object/)

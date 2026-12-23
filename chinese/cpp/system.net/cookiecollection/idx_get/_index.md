@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::idx_get 方法。返回 C++ 中 cookie 集合中指定索引处的 cookie。"
+description: "System::Net::CookieCollection::idx_get 方法。返回指定索引处的 cookie（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net/cookiecollection/idx_get/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookiecollection/idx_get/
 ## CookieCollection::idx_get(int32_t) method
 
 
-返回位于指定索引的 cookie 集合中的 cookie。
+返回 cookie 集合中指定索引处的 cookie。
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
@@ -25,7 +25,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
 
 指定索引处的 cookie。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)
@@ -35,7 +35,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(int32_t index)
 ## CookieCollection::idx_get(String) method
 
 
-根据指定名称返回 cookie 集合中的 cookie。
+通过指定名称返回 cookie 集合中的 cookie。
 
 ```cpp
 System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
@@ -44,13 +44,13 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 必须返回的 cookie 的名称。 |
+| name | 字符串 | 必须返回的 cookie 的名称。 |
 
 ### ReturnValue
 
-从 cookie 集合中按指定名称获取的 cookie（如果找到），否则为 nullptr。
+在 cookie 集合中按指定名称查找的 cookie，如果未找到则返回 nullptr。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

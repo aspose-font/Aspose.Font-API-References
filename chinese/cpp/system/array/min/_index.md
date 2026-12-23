@@ -2,7 +2,7 @@
 title: "System::Array::Min 方法"
 linktitle: "Min"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::Min 方法。使用 operator<() 比较元素，在 C++ 中查找数组中的最小元素。"
+description: "System::Array::Min 方法。使用 operator<() 比较元素，在 C++ 中查找数组中最小的元素。"
 type: docs
 weight: 3400
 url: /zh/cpp/system/array/min/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/array/min/
 ## Array::Min method
 
 
-使用 [operator<()](../../operator_/) 比较元素，查找数组中的最小元素。
+使用 [operator<()](../../operator_/) 比较元素，查找数组中最小的元素。
 
 ```cpp
 UnderlyingType System::Array<T>::Min() const
@@ -21,7 +21,7 @@ UnderlyingType System::Array<T>::Min() const
 
 数组中最小元素的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)

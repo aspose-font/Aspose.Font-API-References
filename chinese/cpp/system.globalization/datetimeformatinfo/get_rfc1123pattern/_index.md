@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern() const
 
 格式字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

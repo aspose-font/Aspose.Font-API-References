@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.exceptions/fontconversionexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontConversionException =  System::ExceptionWrapper<Details_FontConversionException>
+using Aspose::Font::Exceptions::FontConversionException = System::ExceptionWrapper<Details_FontConversionException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Exceptions](../)
 * Library [Aspose.Font for C++](../../)

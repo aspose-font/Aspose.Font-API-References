@@ -19,9 +19,9 @@ System::SharedPtr<Uri> System::Net::Http::Headers::HttpContentHeaders::get_Conte
 
 ### ReturnValue
 
-'Content-Location' 标头的值。
+‘Content-Location’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

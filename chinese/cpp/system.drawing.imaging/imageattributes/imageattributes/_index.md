@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/imageattributes/imageattributes/
 System::Drawing::Imaging::ImageAttributes::ImageAttributes()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ImageAttributes](../)
 * Namespace [System::Drawing::Imaging](../../)

@@ -24,7 +24,7 @@ enum class XmlStandalone
 | 是 | 1 |  |
 | 否 | 2 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

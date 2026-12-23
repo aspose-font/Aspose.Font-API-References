@@ -21,7 +21,7 @@ String System::Security::SecureString::ToUnsecureString() const
 
 不安全的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecureString](../)

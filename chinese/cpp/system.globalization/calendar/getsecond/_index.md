@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetSecond 方法"
 linktitle: "GetSecond"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetSecond 方法。获取指定时间点的秒数（C++）。"
+description: "System::Globalization::Calendar::GetSecond 方法。获取 C++ 中指定时间点的秒数。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.globalization/calendar/getsecond/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/calendar/getsecond/
 ## Calendar::GetSecond method
 
 
-获取指定时间点的秒数。
+获取指定时间点的秒。
 
 ```cpp
 virtual int System::Globalization::Calendar::GetSecond(DateTime time) const
@@ -25,7 +25,7 @@ virtual int System::Globalization::Calendar::GetSecond(DateTime time) const
 
 传入时间点的秒数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

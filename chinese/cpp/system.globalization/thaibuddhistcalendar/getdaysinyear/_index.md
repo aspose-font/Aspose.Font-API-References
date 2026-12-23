@@ -19,13 +19,13 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 
 ### ReturnValue
 
 指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [ThaiBuddhistCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -42,14 +42,14 @@ int System::Globalization::ThaiBuddhistCalendar::GetDaysInYear(int year, int era
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [ThaiBuddhistCalendar](../)
 * Namespace [System::Globalization](../../)

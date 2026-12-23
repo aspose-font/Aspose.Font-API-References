@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Write 方法"
-linktitle: "Write"
+title: "System::Security::Cryptography::CryptoStream::Write method"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CryptoStream::Write 方法。向流写入数据（C++）。"
+description: "System::Security::Cryptography::CryptoStream::Write method。将数据写入 C++ 中的流。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.security.cryptography/cryptostream/write/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/cryptostream/write/
 ## CryptoStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-将数据写入流。
+向流写入数据。
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -23,7 +23,7 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 | offset | int32_t | 源缓冲区中的偏移量。 |
 | count | int32_t | 要写入的字节数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [CryptoStream](../)
@@ -32,7 +32,7 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 ## CryptoStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-将数据写入流。
+向流写入数据。
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -45,7 +45,7 @@ void System::Security::Cryptography::CryptoStream::Write(const System::Details::
 | offset | int32_t | 源缓冲区中的偏移量。 |
 | count | int32_t | 要写入的字节数。 |
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -21,7 +21,7 @@ virtual int System::Net::HttpWebRequest::get_MaximumAutomaticRedirections()
 
 允许的最大重定向次数。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

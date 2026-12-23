@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Point::Empty 字段"
-linktitle: "Empty"
+title: "System::Drawing::Point::Empty field"
+linktitle: "空"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Point::Empty 字段。一个空的 Point 类实例，其 X 和 Y 坐标值在 C++ 中为 0。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/point/empty/
 static const Point System::Drawing::Point::Empty
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Object::SharedCount method"
+title: "System::Object::SharedCount 方法"
 linktitle: "SharedCount"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Object::SharedCount 方法。获取 C++ 中共享引用计数器的当前值。"
@@ -25,7 +25,7 @@ int System::Object::SharedCount() const
 
 实现。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

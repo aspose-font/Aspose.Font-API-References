@@ -19,9 +19,9 @@ void System::Drawing::StringFormat::set_LineAlignment(StringAlignment value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | StringAlignment | 要设置的值 |
+| value | StringAlignment | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [StringAlignment](../../stringalignment/)
 * Class [StringFormat](../)

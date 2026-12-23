@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::GetInstance 方法"
 linktitle: "GetInstance"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::GetInstance 方法。获取与格式提供程序关联的格式化程序（C++）。"
+description: "System::Globalization::NumberFormatInfo::GetInstance 方法。获取 C++ 中与格式提供程序关联的格式化程序。"
 type: docs
 weight: 6200
 url: /zh/cpp/system.globalization/numberformatinfo/getinstance/
@@ -25,7 +25,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::GetInstance(
 
 与格式提供程序关联的格式化程序，如果不可用则使用当前线程的格式。
 
-## 另见
+## 另请参阅
 
 * Typedef [NumberFormatInfoPtr](../../numberformatinfoptr/)
 * Typedef [IFormatProviderPtr](../../../system/iformatproviderptr/)

@@ -21,7 +21,7 @@ String System::Globalization::TextInfo::get_CultureName() const
 
 文化名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

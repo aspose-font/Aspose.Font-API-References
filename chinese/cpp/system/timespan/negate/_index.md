@@ -1,8 +1,8 @@
 ---
 title: "System::TimeSpan::Negate 方法"
-linktitle: "取负"
+linktitle: "取反"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::Negate 方法。返回一个新的 TimeSpan 实例，表示当前 TimeSpan 对象在 C++ 中的取反值。"
+description: "System::TimeSpan::Negate 方法。返回一个新的 TimeSpan 实例，表示 C++ 中当前 TimeSpan 对象所表示的取反值。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/timespan/negate/
@@ -10,15 +10,14 @@ url: /zh/cpp/system/timespan/negate/
 ## TimeSpan::Negate method
 
 
-返回一个表示当前 [TimeSpan](../) 对象取反值的新 [TimeSpan](../) 实例。
+返回一个新的 [TimeSpan](../) 对象实例，表示当前 [TimeSpan](../) 对象所表示的取反值。
 
 ```cpp
 TimeSpan System::TimeSpan::Negate() const
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

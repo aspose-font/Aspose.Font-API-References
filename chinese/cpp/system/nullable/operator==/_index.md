@@ -2,7 +2,7 @@
 title: "System::Nullable::operator== 方法"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Nullable::operator== 方法。确定当前对象表示的值是否等于在 C++ 中指定的 Nullable 对象表示的值。"
+description: "System::Nullable::operator== 方法。确定当前对象表示的值是否等于 C++ 中指定的 Nullable 对象表示的值。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/nullable/operator==/
@@ -29,9 +29,8 @@ template<typename T1> bool System::Nullable<T>::operator==(const Nullable<T1> &o
 
 如果当前对象表示的值等于指定的 [Nullable](../) 对象表示的值，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -57,7 +56,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 如果当前对象表示的值等于指定的值，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -76,7 +75,7 @@ bool System::Nullable<T>::operator==(std::nullptr_t) const
 
 如果当前对象表示的值为 null，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/get_accept/
 ## HttpWebRequest::get_Accept method
 
 
-获取 'Accept' HTTP 标头的值。
+获取 'Accept' HTTP 头部的值。
 
 ```cpp
 String System::Net::HttpWebRequest::get_Accept()
@@ -19,9 +19,9 @@ String System::Net::HttpWebRequest::get_Accept()
 
 ### ReturnValue
 
-'Accept' HTTP 标头值。
+‘Accept’ HTTP 标头值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

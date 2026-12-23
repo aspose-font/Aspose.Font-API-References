@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::get_HijriAdjustment 方法"
 linktitle: "get_HijriAdjustment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HijriCalendar::get_HijriAdjustment 方法。获取 hijri 调整（C++）。"
+description: "System::Globalization::HijriCalendar::get_HijriAdjustment 方法。获取在 C++ 中的 Hijri 调整值。"
 type: docs
 weight: 500
 url: /zh/cpp/system.globalization/hijricalendar/get_hijriadjustment/
@@ -19,9 +19,9 @@ int System::Globalization::HijriCalendar::get_HijriAdjustment() const
 
 ### ReturnValue
 
-整数范围从 -2 到 2。
+整数范围为 -2 到 2。
 
-## 另见
+## 另请参阅
 
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)
