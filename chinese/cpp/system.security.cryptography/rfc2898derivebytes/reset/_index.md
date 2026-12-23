@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rfc2898derivebytes/reset/
 virtual void System::Security::Cryptography::Rfc2898DeriveBytes::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rfc2898DeriveBytes](../)
 * Namespace [System::Security::Cryptography](../../)

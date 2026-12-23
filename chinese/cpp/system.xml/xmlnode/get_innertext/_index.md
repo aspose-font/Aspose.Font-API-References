@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnode/get_innertext/
 ## XmlNode::get_InnerText method
 
 
-返回节点及其所有子节点的连接值。
+返回该节点及其所有子节点的连接值。
 
 ```cpp
 virtual String System::Xml::XmlNode::get_InnerText()
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlNode::get_InnerText()
 
 节点及其所有子节点的连接值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

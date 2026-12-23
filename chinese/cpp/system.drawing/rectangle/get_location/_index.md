@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::get_Location 方法"
 linktitle: "get_Location"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Rectangle::get_Location 方法。返回一个 Point 类的实例，指定当前对象所表示的矩形左上角的位置（C++）。"
+description: "System::Drawing::Rectangle::get_Location 方法。 在 C++ 中返回一个 Point 类的实例，该实例指定当前对象所表示的矩形左上角的位置。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/rectangle/get_location/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/rectangle/get_location/
 ## Rectangle::get_Location method
 
 
-返回一个 [Point](../../point/) 类的实例，指定当前对象所表示的矩形左上角的位置。
+返回一个 [Point](../../point/) 类的实例，该实例指定当前对象所表示的矩形左上角的位置。
 
 ```cpp
 Point System::Drawing::Rectangle::get_Location() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../point/)
 * Class [Rectangle](../)

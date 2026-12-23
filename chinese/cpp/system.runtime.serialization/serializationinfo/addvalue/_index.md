@@ -19,10 +19,10 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 值名称。 |
-| 值 | bool | 要放置的值。 |
+| name | const System::String\& | 值名称。 |
+| value | bool | 要放置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SerializationInfo](../)
@@ -31,7 +31,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-写入 object 值。未实现。
+写入对象值。未实现。
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, const System::SharedPtr<System::Object> &value)
@@ -40,10 +40,10 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 值名称。 |
-| 值 | const System::SharedPtr\<System::Object\>\& | 要放置的值。 |
+| name | const System::String\& | 值名称。 |
+| value | const System::SharedPtr\<System::Object\>\& | 要放置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -54,7 +54,7 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 ## SerializationInfo::AddValue(const System::String\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-写入具有指定类型的 object 值。未实现。
+写入具有指定类型的对象值。未实现。
 
 ```cpp
 void System::Runtime::Serialization::SerializationInfo::AddValue(const System::String &name, const System::SharedPtr<System::Object> &value, const System::TypeInfo &type)
@@ -63,11 +63,11 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 值名称。 |
-| 值 | const System::SharedPtr\<System::Object\>\& | 要放置的值。 |
+| name | const System::String\& | 值名称。 |
+| value | const System::SharedPtr\<System::Object\>\& | 要放置的值。 |
 | 类型 | const System::TypeInfo\& | 要放置的值的类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -88,10 +88,10 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 值名称。 |
-| 值 | float | 要放置的值。 |
+| name | const System::String\& | 值名称。 |
+| value | float | 要放置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SerializationInfo](../)
@@ -109,10 +109,10 @@ void System::Runtime::Serialization::SerializationInfo::AddValue(const System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 值名称。 |
-| 值 | short | 要放置的值。 |
+| name | const System::String\& | 值名称。 |
+| value | short | 要放置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SerializationInfo](../)

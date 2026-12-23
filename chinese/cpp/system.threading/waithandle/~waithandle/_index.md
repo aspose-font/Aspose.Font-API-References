@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/waithandle/~waithandle/
 virtual System::Threading::WaitHandle::~WaitHandle()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

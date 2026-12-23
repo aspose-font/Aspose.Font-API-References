@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::Contains 方法。确定在 C++ 中指定的限定名称是否存在于集合中。"
+description: "System::Xml::Schema::XmlSchemaObjectTable::Contains 方法。确定指定的限定名称是否存在于 C++ 中的集合中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaobjecttable/contains/
@@ -25,7 +25,7 @@ bool System::Xml::Schema::XmlSchemaObjectTable::Contains(const SharedPtr<XmlQual
 
 **true** if the qualified name specified exists in the collection; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

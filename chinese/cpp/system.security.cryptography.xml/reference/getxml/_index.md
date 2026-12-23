@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/getxml/
 SharedPtr<System::Xml::XmlElement> System::Security::Cryptography::Xml::Reference::GetXml()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

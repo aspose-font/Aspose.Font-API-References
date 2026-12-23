@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::Clear 方法。禁止在 C++ 中从集合中删除元素。"
+description: "System::Text::RegularExpressions::GroupCollection::Clear 方法。在 C++ 中禁用从集合中删除元素。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text.regularexpressions/groupcollection/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/groupcollection/clear/
 void System::Text::RegularExpressions::GroupCollection::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

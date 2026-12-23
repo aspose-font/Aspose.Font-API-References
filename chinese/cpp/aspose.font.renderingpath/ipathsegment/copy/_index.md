@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::IPathSegment::Copy 方法"
-linktitle: "Copy"
+linktitle: "复制"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::IPathSegment::Copy 方法。创建该段对象在 C++ 中的副本。"
+description: "Aspose::Font::RenderingPath::IPathSegment::Copy 方法。创建段对象在 C++ 中的副本。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.renderingpath/ipathsegment/copy/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<IPathSegment> Aspose::Font::RenderingPath::IPathSegmen
 
 段对象的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPathSegment](../)

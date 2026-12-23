@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri 方法"
+title: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri method"
 linktitle: "set_SourceUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri 方法。设置在 C++ 中被验证的 XML 节点的源 URI。"
+description: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri method. 设置在 C++ 中被验证的 XML 节点的源 URI。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml.schema/xmlschemavalidator/set_sourceuri/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaValidator::set_SourceUri(const SharedPtr<Uri>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Uri\>\& | 要设置的值。 |
+| value | const SharedPtr\<Uri\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

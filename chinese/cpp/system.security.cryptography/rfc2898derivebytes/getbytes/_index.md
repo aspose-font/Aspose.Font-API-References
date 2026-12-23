@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes 方法"
 linktitle: "GetBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes 方法。用伪随机密钥字节填充 C++ 中现有的数组元素。"
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes 方法. 在 C++ 中用伪随机密钥字节填充已有的数组元素。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/
 ## Rfc2898DeriveBytes::GetBytes method
 
 
-用伪随机密钥字节填充现有数组元素。
+使用伪随机密钥字节填充现有数组元素。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes(int32_t cb) override
@@ -21,7 +21,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::Rfc2898DeriveBytes::Ge
 | --- | --- | --- |
 | cb | int32_t | 要生成的密钥字节数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Rfc2898DeriveBytes](../)

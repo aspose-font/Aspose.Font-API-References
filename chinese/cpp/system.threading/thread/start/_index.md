@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/thread/start/
 void System::Threading::Thread::Start()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
@@ -33,9 +33,9 @@ void System::Threading::Thread::Start(const System::SharedPtr<System::Object> &o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| o | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 作为参数传递给线程函数。 |
+| o | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 用作传递给线程函数的参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

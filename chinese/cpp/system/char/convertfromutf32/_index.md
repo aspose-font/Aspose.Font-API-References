@@ -23,9 +23,9 @@ static String System::Char::ConvertFromUtf32(uint32_t utf32)
 
 ### ReturnValue
 
-表示指定 UTF-32 代码单元的 [System::String](../../string/) 类的实例。
+表示指定 UTF-32 代码单元的 [System::String](../../string/) 类实例。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Char](../)

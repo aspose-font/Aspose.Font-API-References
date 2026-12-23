@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::IsLeapDay 方法"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HebrewCalendar::IsLeapDay 方法。检查 C++ 中的日期是否为闰日。"
+description: "System::Globalization::HebrewCalendar::IsLeapDay 方法。检查日期是否为闰日（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/hebrewcalendar/isleapday/
@@ -21,13 +21,13 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
+| 天 | int | 天。 |
 
 ### ReturnValue
 
-如果指定的日期是闰年则返回 true，否则返回 false。
+如果指定日期是闰日则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -46,14 +46,14 @@ bool System::Globalization::HebrewCalendar::IsLeapDay(int year, int month, int d
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
+| 天 | int | 天。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
-如果指定的日期是闰年则返回 true，否则返回 false。
+如果指定日期是闰日则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)

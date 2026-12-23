@@ -4,7 +4,7 @@ linktitle: "迭代器"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::BaseSet::iterator typedef。C++ 中的迭代器类型。"
 type: docs
-weight: 2300
+weight: 2400
 url: /zh/cpp/system.collections.generic/baseset/iterator/
 ---
 ## iterator typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/baseset/iterator/
 迭代器类型。
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::iterator =  typename set_t::iterator
+using System::Collections::Generic::BaseSet< T, SET_T >::iterator = typename set_t::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

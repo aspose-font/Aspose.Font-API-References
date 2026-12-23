@@ -21,7 +21,7 @@ System::SharedPtr<Security::Cryptography::X509Certificates::X509CertificateColle
 
 客户端证书的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509CertificateCollection](../../../system.security.cryptography.x509certificates/x509certificatecollection/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawLine 方法"
 linktitle: "DrawLine"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::DrawLine 方法。使用指定的笔在 C++ 中绘制指定的直线。"
+description: "System::Drawing::Graphics::DrawLine 方法。使用指定的笔在 C++ 中绘制指定的线条。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing/graphics/drawline/
@@ -19,13 +19,13 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, float x1, fl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | const SharedPtr\<Pen\>\& | 一个 [Pen](../../pen/) 对象，用于指定要绘制的线的图形属性 |
-| x1 | float | 绘制线段的第一个点的 X 坐标 |
-| y1 | float | 绘制线段的第一个点的 Y 坐标 |
-| x2 | float | 绘制线段的第二个点的 X 坐标 |
-| y2 | float | 绘制线段的第二个点的 Y 坐标 |
+| pen | const SharedPtr\<Pen\>\& | 一个指定要绘制的线条的图形属性的 [Pen](../../pen/) 对象 |
+| x1 | float | 定义要绘制的线条的第一个点的 X 坐标 |
+| y1 | float | 定义要绘制的线条的第一个点的 Y 坐标 |
+| x2 | float | 定义要绘制的线条的第二个点的 X 坐标 |
+| y2 | float | 定义要绘制的线条的第二个点的 Y 坐标 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -44,13 +44,13 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, int x1, int 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | const SharedPtr\<Pen\>\& | 一个 [Pen](../../pen/) 对象，用于指定要绘制的线的图形属性 |
-| x1 | int | 绘制线段的第一个点的 X 坐标 |
-| y1 | int | 绘制线段的第一个点的 Y 坐标 |
-| x2 | int | 绘制线段的第二个点的 X 坐标 |
-| y2 | int | 绘制线段的第二个点的 Y 坐标 |
+| pen | const SharedPtr\<Pen\>\& | 一个指定要绘制的线条的图形属性的 [Pen](../../pen/) 对象 |
+| x1 | int | 定义要绘制的线条的第一个点的 X 坐标 |
+| y1 | int | 定义要绘制的线条的第一个点的 Y 坐标 |
+| x2 | int | 定义要绘制的线条的第二个点的 X 坐标 |
+| y2 | int | 定义要绘制的线条的第二个点的 Y 坐标 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -69,11 +69,11 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, Point pt1, P
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | const SharedPtr\<Pen\>\& | 一个 [Pen](../../pen/) 对象，用于指定要绘制的线的图形属性 |
-| pt1 | Point | 绘制线段的第一个点 |
-| pt2 | Point | 绘制线段的第二个点 |
+| pen | const SharedPtr\<Pen\>\& | 一个指定要绘制的线条的图形属性的 [Pen](../../pen/) 对象 |
+| pt1 | Point | 定义要绘制的线条的第一个点 |
+| pt2 | Point | 定义要绘制的线条的第二个点 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -93,11 +93,11 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, PointF pt1, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pen | const SharedPtr\<Pen\>\& | 一个 [Pen](../../pen/) 对象，用于指定要绘制的线的图形属性 |
-| pt1 | PointF | 绘制线段的第一个点 |
-| pt2 | PointF | 绘制线段的第二个点 |
+| pen | const SharedPtr\<Pen\>\& | 一个指定要绘制的线条的图形属性的 [Pen](../../pen/) 对象 |
+| pt1 | PointF | 定义要绘制的线条的第一个点 |
+| pt2 | PointF | 定义要绘制的线条的第二个点 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

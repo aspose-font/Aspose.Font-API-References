@@ -21,7 +21,7 @@ TaskPtr System::Threading::Tasks::ValueTask::AsTask() const
 
 [TaskPtr](../../../system/taskptr/) A shared pointer to a [Task](../../task/) that represents this operation.
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Class [ValueTask](../)

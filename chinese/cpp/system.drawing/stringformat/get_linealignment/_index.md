@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/stringformat/get_linealignment/
 StringAlignment System::Drawing::StringFormat::get_LineAlignment() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [StringAlignment](../../stringalignment/)
 * Class [StringFormat](../)

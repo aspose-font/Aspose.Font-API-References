@@ -19,9 +19,9 @@ void System::Net::Http::HttpClient::set_MaxResponseContentBufferSize(int64_t val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 将要设置的值。 |
+| value | int64_t | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpClient](../)
 * Namespace [System::Net::Http](../../)

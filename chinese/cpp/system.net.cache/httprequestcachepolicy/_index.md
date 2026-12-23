@@ -2,7 +2,7 @@
 title: "System::Net::Cache::HttpRequestCachePolicy 类"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cache::HttpRequestCachePolicy 类。表达 RFC2616 HTTP 缓存语义的 HTTP 缓存策略。该类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Net::Cache::HttpRequestCachePolicy 类。表示 RFC2616 HTTP 缓存语义的 HTTP 缓存策略。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.cache/httprequestcachepolicy/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.cache/httprequestcachepolicy/
 ## HttpRequestCachePolicy class
 
 
-表达 RFC2616 HTTP 缓存语义的 HTTP 缓存策略。该类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+表示 RFC2616 HTTP 缓存语义的 HTTP 缓存策略。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class HttpRequestCachePolicy : public System::Net::Cache::RequestCachePolicy
@@ -33,7 +33,7 @@ class HttpRequestCachePolicy : public System::Net::Cache::RequestCachePolicy
 | [HttpRequestCachePolicy](./httprequestcachepolicy/)(DateTime) | 构造一个新实例。 |
 | [HttpRequestCachePolicy](./httprequestcachepolicy/)(HttpCacheAgeControl, TimeSpan, TimeSpan, DateTime) | 构造一个新实例。 |
 | [ToString](./tostring/)() const override | 相当于 C# 的 [Object.ToString()](../../system/object/tostring/) 方法。用于将自定义对象转换为字符串。 |
-## 另见
+## 另请参阅
 
 * Class [RequestCachePolicy](../requestcachepolicy/)
 * Namespace [System::Net::Cache](../)

@@ -19,13 +19,13 @@ SharedPtr<X509Certificate> & System::Security::Cryptography::X509Certificates::X
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| idx | int | 要获取的证书索引。 |
+| idx | int | [Index](../../../system/index/) 要获取的证书索引。 |
 
 ### ReturnValue
 
 指定位置的证书。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate](../../x509certificate/)

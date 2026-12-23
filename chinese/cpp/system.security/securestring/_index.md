@@ -2,7 +2,7 @@
 title: "System::Security::SecureString 类"
 linktitle: "SecureString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString 类。安全字符串，表示应保密的文本。此类 DON''T ENCRYPTING 内部数据。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给函数（C++）。"
+description: "System::Security::SecureString 类。安全字符串，表示应保密的文本。此类不对内部数据进行加密。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security/securestring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security/securestring/
 ## SecureString class
 
 
-安全字符串，表示应保密的文本。此类 DON'T ENCRYPTING 内部数据。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+安全字符串，表示应保密的文本。此类不会对内部数据进行加密。此类的对象应仅通过 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class SecureString : public System::IDisposable
@@ -34,9 +34,9 @@ class SecureString : public System::IDisposable
 | [SecureString](./securestring/)(const char16_t *, int32_t) | 构造函数。 |
 | [SecureString](./securestring/)(const SecureString\&) |  |
 | [SetAt](./setat/)(int32_t, char16_t) | 替换指定位置的现有字符。 |
-| [ToUnsecureString](./tounsecurestring/)() const | 将此安全字符串的内容复制到不安全的 [String](../../system/string/) 对象中。请谨慎使用。 |
+| [ToUnsecureString](./tounsecurestring/)() const | 将此安全字符串的内容复制到非安全的 [String](../../system/string/) 对象中。使用时请谨慎。 |
 | [~SecureString](./~securestring/)() | 析构函数。 |
-## 另见
+## 另请参阅
 
 * Class [IDisposable](../../system/idisposable/)
 * Namespace [System::Security](../)

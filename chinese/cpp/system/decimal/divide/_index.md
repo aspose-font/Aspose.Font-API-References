@@ -2,7 +2,7 @@
 title: "System::Decimal::Divide 方法"
 linktitle: "除法"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Divide 方法。 在 C++ 中将两个指定的 Decimal 值相除。"
+description: "System::Decimal::Divide 方法。对两个指定的 Decimal 值进行除法运算（在 C++ 中）。"
 type: docs
 weight: 3500
 url: /zh/cpp/system/decimal/divide/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/divide/
 ## Decimal::Divide method
 
 
-将两个指定的 [Decimal](../) 值相除。
+对两个指定的 [Decimal](../) 值进行除法运算。
 
 ```cpp
 static Decimal System::Decimal::Divide(const Decimal &d1, const Decimal &d2)
@@ -26,9 +26,8 @@ static Decimal System::Decimal::Divide(const Decimal &d1, const Decimal &d2)
 
 将 **d1** 除以 **d2** 的结果。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

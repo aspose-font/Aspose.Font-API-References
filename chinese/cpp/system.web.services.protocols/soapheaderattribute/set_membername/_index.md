@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName 方法"
 linktitle: "set_MemberName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName 方法。设置用于在 C++ 中接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。"
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName 方法。设置用于在 C++ 中接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。"
 type: docs
 weight: 600
 url: /zh/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapheaderattribute/set_membername/
 ## SoapHeaderAttribute::set_MemberName method
 
 
-设置用于接收 SOAP 标头内容的 XML SOAP 服务的成员变量名称。
+设置用于接收 SOAP 头内容的 XML SOAP 服务的成员变量名称。
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(String value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapHeaderAttribute::set_MemberName(Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapHeaderAttribute](../)

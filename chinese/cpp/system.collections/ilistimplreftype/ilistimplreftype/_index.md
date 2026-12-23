@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::IListImplRefType 构造函数"
 linktitle: "IListImplRefType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplRefType::IListImplRefType 构造函数。创建 C++ 中的新对象实例。"
+description: "System::Collections::IListImplRefType::IListImplRefType 构造函数。创建一个新的对象实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections/ilistimplreftype/ilistimplreftype/
@@ -19,9 +19,9 @@ System::Collections::IListImplRefType<T>::IListImplRefType(System::SharedPtr<Sys
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 列表 | System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\> | 用于包装的通用集合 |
+| 列表 | System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<T\>\>\> | 要包装的通用集合 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

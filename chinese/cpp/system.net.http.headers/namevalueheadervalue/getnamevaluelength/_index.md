@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength 方法"
 linktitle: "GetNameValueLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength 方法。 在 C++ 中将从指定索引开始的传入字符串转换为 NameValueHeaderValue 类的实例。"
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength 方法。将从指定索引开始的传入字符串转换为 C++ 中的 NameValueHeaderValue 类实例。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http.headers/namevalueheadervalue/getnamevaluelength/
@@ -19,21 +19,20 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
+| 输入 | 字符串 | 要解析的字符串。 |
 | startIndex | int32_t | 用于解析的起始位置。 |
 | nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | 用于创建 [NameValueHeaderValue](../) 类新实例的函数。 |
-| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 已解析对象将被分配的实例。 |
+| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 将分配已解析对象的实例。 |
 
 ### ReturnValue
 
 返回已解析子字符串的长度，否则返回 0。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,19 +48,18 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
+| 输入 | 字符串 | 要解析的字符串。 |
 | startIndex | int32_t | 用于解析的起始位置。 |
-| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 已解析对象将被分配的实例。 |
+| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 将分配已解析对象的实例。 |
 
 ### ReturnValue
 
 返回已解析子字符串的长度，否则返回 0。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

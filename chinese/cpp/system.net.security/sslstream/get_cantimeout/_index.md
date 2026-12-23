@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanTimeout 方法"
 linktitle: "get_CanTimeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::get_CanTimeout 方法。获取一个值，决定当前流在 C++ 中是否可以超时。"
+description: "System::Net::Security::SslStream::get_CanTimeout 方法. 获取一个值，用于确定当前流在 C++ 中是否可以超时。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.net.security/sslstream/get_cantimeout/
@@ -19,9 +19,9 @@ bool System::Net::Security::SslStream::get_CanTimeout() const override
 
 ### ReturnValue
 
-当当前流可以超时时为 True，否则为 False。
+当当前流可以超时时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

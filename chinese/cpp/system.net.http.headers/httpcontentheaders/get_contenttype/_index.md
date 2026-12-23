@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/get_contenttype/
 ## HttpContentHeaders::get_ContentType method
 
 
-获取 'Content-Type' 标头的值。
+获取 'Content-Type' 头的值。
 
 ```cpp
 System::SharedPtr<MediaTypeHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentType()
@@ -19,9 +19,9 @@ System::SharedPtr<MediaTypeHeaderValue> System::Net::Http::Headers::HttpContentH
 
 ### ReturnValue
 
-'Content-Type' 标头的值。
+'Content-Type' 标头的一个值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MediaTypeHeaderValue](../../mediatypeheadervalue/)

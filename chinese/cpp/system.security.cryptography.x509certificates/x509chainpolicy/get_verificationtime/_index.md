@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_v
 DateTime System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationTime()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [X509ChainPolicy](../)

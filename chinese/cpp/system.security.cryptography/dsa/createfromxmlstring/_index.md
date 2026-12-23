@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::CreateFromXmlString 方法"
 linktitle: "CreateFromXmlString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::CreateFromXmlString 方法。创建默认的 DSA 算法实现，使用在 C++ 中指定的 XML 编码参数。"
+description: "System::Security::Cryptography::DSA::CreateFromXmlString 方法。在 C++ 中使用指定的 XML 编码参数创建默认的 DSA 算法实现。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography/dsa/createfromxmlstring/
@@ -19,12 +19,11 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| xml_string | const String\& | 用于 [DSA](../) 算法的参数。 |
+| xml_string | const String\& | [DSA](../) 算法的参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1Encoding::DecodeToGid 方法"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Type1::Type1Encoding::DecodeToGid 方法。将 Gid 解码为 unicode。Glyph id 是字形的唯一编号，取决于字体类型。例如：Type1 的 id 是字形名称，属于 (GlyphStringId) 类的实例。TTF 的 id 是整数索引，属于 (GlyphUInt32Id) 类的实例，在 C++ 中。"
+description: "Aspose::Font::Type1::Type1Encoding::DecodeToGid 方法。将 Gid 解码为 Unicode。Glyph id 是字形的唯一编号，取决于字体类型。例如：Type1 的 id 是字形名称，是 (GlyphStringId) 类的实例。TTF 的 id 是整数索引，是 (GlyphUInt32Id) 类在 C++ 中的实例。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.type1/type1encoding/decodetogid/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.type1/type1encoding/decodetogid/
 ## Type1Encoding::DecodeToGid method
 
 
-将 Gid 解码为 unicode。Glyph id 是字形的唯一编号，取决于字体类型。例如： [Type1](../../) 的 id 是字形名称，属于 ([GlyphStringId](../)) 类的实例。TTF 的 id 是整数索引，属于 ([GlyphUInt32Id](../)) 类的实例。
+将 Gid 解码为 Unicode。Glyph id 是字形的唯一编号，取决于字体类型。例如：[Type1](../../) 的 id 是字形名称，是 ([GlyphStringId](../)) 类的实例。TTF 的 id 是整数索引，是 ([GlyphUInt32Id](../)) 类的实例。
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGid(uint32_t charCode) override
@@ -25,7 +25,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToG
 
 与传入的字符代码相关的字形标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/graphics/drawimageabort/
 ## DrawImageAbort typedef
 
 
-用于 DrawImage 方法参数的回调函数对象的类型。
+用于 DrawImage 方法的回调函数对象的类型。
 
 ```cpp
-using System::Drawing::Graphics::DrawImageAbort =  std::function<bool(IntPtr ptr)>
+using System::Drawing::Graphics::DrawImageAbort = std::function<bool(IntPtr ptr)>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

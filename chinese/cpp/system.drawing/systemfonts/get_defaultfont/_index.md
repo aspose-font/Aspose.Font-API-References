@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemfonts/get_defaultfont/
 static SharedPtr<Font> System::Drawing::SystemFonts::get_DefaultFont()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Font](../../font/)

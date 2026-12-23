@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection 构造函数"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action method"
 linktitle: "get_Action"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection 构造函数。初始化 SoapHeaderCollection 类的新实例（C++）。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action method. C++ 中的 RTTI 信息。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_action/
@@ -23,8 +23,8 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Action
 ## 备注
 
 
-初始化 [SoapHeaderCollection](../) 类的新实例。
-## 另见
+获取 'SOAPAction' 属性的值。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapDocumentMethodAttribute](../)

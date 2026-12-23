@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/rectangle/get_top/
 ## Rectangle::get_Top method
 
 
-返回当前对象所表示的矩形顶部边缘的 Y 坐标。
+返回由当前对象表示的矩形顶部边缘的 Y 坐标。
 
 ```cpp
 int System::Drawing::Rectangle::get_Top() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)

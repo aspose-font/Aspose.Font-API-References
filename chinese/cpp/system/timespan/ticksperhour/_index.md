@@ -10,13 +10,13 @@ url: /zh/cpp/system/timespan/ticksperhour/
 ## TicksPerHour field
 
 
-每小时的 100 纳秒间隔数。
+一小时中 100 纳秒间隔的数量。
 
 ```cpp
 static int64_t System::TimeSpan::TicksPerHour
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::get_IsNode 方法"
 linktitle: "get_IsNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_IsNode 方法. 返回一个值，指示已验证的 XML 元素或属性是 XPath 节点还是原子值（在 C++ 中）."
+description: "System::Xml::Schema::XmlAtomicValue::get_IsNode 方法。返回一个值，指示已验证的 XML 元素或属性是 XPath 节点还是原子值（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlatomicvalue/get_isnode/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlatomicvalue/get_isnode/
 ## XmlAtomicValue::get_IsNode method
 
 
-返回一个值，指示已验证的 XML 元素或属性是 [XPath](../../../system.xml.xpath/) 节点还是原子值.
+返回一个值，指示已验证的 XML 元素或属性是 [XPath](../../../system.xml.xpath/) 节点还是原子值。
 
 ```cpp
 bool System::Xml::Schema::XmlAtomicValue::get_IsNode() override
@@ -21,7 +21,7 @@ bool System::Xml::Schema::XmlAtomicValue::get_IsNode() override
 
 **true** if the validated XML element or attribute is an [XPath](../../../system.xml.xpath/) node; **false** if the validated XML element or attribute is an atomic value.
 
-## 另见
+## 另请参阅
 
 * Class [XmlAtomicValue](../)
 * Namespace [System::Xml::Schema](../../)

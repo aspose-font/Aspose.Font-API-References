@@ -19,9 +19,9 @@ virtual float System::Xml::XmlReader::ReadContentAsFloat()
 
 ### ReturnValue
 
-当前位置的文本内容，以单精度浮点数表示。
+当前位置的文本内容，作为单精度浮点数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

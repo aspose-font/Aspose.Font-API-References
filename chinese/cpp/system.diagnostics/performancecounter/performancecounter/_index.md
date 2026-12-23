@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/performancecounter/performancecounter/
 System::Diagnostics::PerformanceCounter::PerformanceCounter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PerformanceCounter](../)
 * Namespace [System::Diagnostics](../../)
@@ -30,7 +30,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter()
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PerformanceCounter](../)
@@ -39,13 +39,13 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &catego
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&, const String\&, const String\&) constructor
 
 
-创建特定实例名称的性能计数器。
+创建特定类别和实例名称的性能计数器。
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name, const String &instance_name, const String &machine_name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PerformanceCounter](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/_keycollection/idx_get/
 TKey System::Collections::Generic::_KeyCollection<Dict>::idx_get(int index) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TKey](../tkey/)
 * Class [_KeyCollection](../)

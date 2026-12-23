@@ -19,13 +19,13 @@ virtual System::SharedPtr<System::Object> System::Data::IDataRecord::idx_get(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | const int32_t | 获取字段值的索引。 |
+| index | const int32_t | 使用 [Index](../../../system/index/) 获取字段值。 |
 
 ### ReturnValue
 
-装箱的字段值。
+已装箱的字段值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

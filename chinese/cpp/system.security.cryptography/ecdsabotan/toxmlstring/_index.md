@@ -25,7 +25,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(bool include_priv
 
 XML 编码的参数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ECDsaBotan](../)
@@ -49,7 +49,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(ECKeyXmlFormat fo
 
 XML 编码的参数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [ECKeyXmlFormat](../../eckeyxmlformat/)

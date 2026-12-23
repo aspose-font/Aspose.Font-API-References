@@ -1,8 +1,8 @@
 ---
 title: "System::SmartPtr::reset 方法"
-linktitle: "reset"
+linktitle: "重置"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::reset 方法。使指针指向 C++ 中的 nullptr。"
+description: "System::SmartPtr::reset 方法。使指针指向 nullptr（在 C++ 中）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system/smartptr/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/smartptr/reset/
 void System::SmartPtr<T>::reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -35,7 +35,7 @@ void System::SmartPtr<T>::reset(Pointee_ *ptr)
 | --- | --- | --- |
 | ptr | Pointee_ * | 指向新引用对象的原始指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Pointee_](../pointee_/)
 * Class [SmartPtr](../)

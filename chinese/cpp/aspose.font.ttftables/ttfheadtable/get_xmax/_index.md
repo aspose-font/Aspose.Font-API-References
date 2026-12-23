@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax 方法"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax method"
 linktitle: "get_XMax"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax 方法。获取 C++ 中所有字形边界框的 FWord xMax。"
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax 方法。获取所有字形边界框的 FWord xMax（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfheadtable/get_xmax/
 ## TtfHeadTable::get_XMax method
 
 
-获取所有字形包围盒的 FWord xMax。
+获取所有字形边界框的 FWord xMax。
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_XMax() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfHeadTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

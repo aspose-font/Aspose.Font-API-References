@@ -30,9 +30,9 @@ class CurveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y1](./get_y1/)() const | 获取坐标 y1。 |
 | [get_Y2](./get_y2/)() const | 获取坐标 y2。 |
 | [get_Y3](./get_y3/)() const | 获取坐标 y3。 |
-| [Shift](./shift/)(double, double) override | 执行 x 和 y 坐标的平移。 |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | 使用变换矩阵转换坐标。 |
-## 另见
+| [Shift](./shift/)(double, double) override | 按 x 和 y 坐标执行平移。 |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | 使用变换矩阵转换坐标。 |
+## 另请参阅
 
 * Class [IPathSegment](../ipathsegment/)
 * Namespace [Aspose::Font::RenderingPath](../)

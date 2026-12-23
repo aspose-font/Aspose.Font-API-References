@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/getchildindex/
 int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child) const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)
@@ -33,7 +33,7 @@ int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const Syst
 virtual int System::Windows::Forms::Control::ControlCollection::GetChildIndex(const System::SharedPtr<Control> &child, bool throwException) const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/chineselunisolarcalendar/get_maxsupporteddatet
 DateTime System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ChineseLunisolarCalendar](../)

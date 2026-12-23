@@ -21,13 +21,13 @@ class ElapsedEventArgs : public System::EventArgs
 | 方法 | 描述 |
 | --- | --- |
 | [ElapsedEventArgs](./elapsedeventargs/)(int32_t, int32_t) | RTTI 信息。 |
-| [get_SignalTime](./get_signaltime/)() | 获取单个时间。 |
+| [get_SignalTime](./get_signaltime/)() | 获取信号时间。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "empty" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
-## 另见
+| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "空" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
+## 另请参阅
 
 * Class [EventArgs](../../system/eventargs/)
 * Namespace [System::Timers](../)

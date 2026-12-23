@@ -25,7 +25,7 @@ virtual ArrayPtr<uint8_t> System::IO::BinaryReader::ReadBytes(int count)
 
 包含已读取字节的字节数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BinaryReader](../)

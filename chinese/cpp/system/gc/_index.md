@@ -2,15 +2,15 @@
 title: "System::GC 类"
 linktitle: "GC"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::GC 类。表示一种模拟的垃圾回收，实际上更像一个不执行任何操作的存根。这是一个静态类型，没有实例服务。您绝不应以任何方式在 C++ 中创建其实例。"
+description: "System::GC 类。表示一种模拟的垃圾回收，实际上更像一个不执行任何操作的存根。这是一个静态类型，没有实例服务。您绝不应该以任何方式在 C++ 中创建其实例。"
 type: docs
-weight: 2900
+weight: 3100
 url: /zh/cpp/system/gc/
 ---
 ## GC class
 
 
-表示一种模拟的垃圾回收，它更像一个实际上不执行任何操作的存根。这是一个没有实例服务的静态类型。您绝不应以任何方式创建其实例。
+表示一种模拟的垃圾回收，它更像一个实际上不执行任何操作的存根。这是一个没有实例服务的静态类型。任何方式都不应创建其实例。
 
 ```cpp
 class GC : public System::Object
@@ -22,7 +22,7 @@ class GC : public System::Object
 | --- | --- |
 | static [GetTotalAllocatedBytes](./gettotalallocatedbytes/)(bool) | 返回已分配的总字节数。 |
 | static [GetTotalMemory](./gettotalmemory/)(bool) | 返回当前进程当前已分配的私有内存字节数。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Namespace [System](../)

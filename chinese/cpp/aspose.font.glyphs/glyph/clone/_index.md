@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Glyphs::Glyph::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::Glyph::Clone 方法。返回字形的副本（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::Glyph::Clone 方法。返回字形的副本，在 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.glyphs/glyph/clone/
@@ -21,7 +21,7 @@ System::SharedPtr<System::Object> Aspose::Font::Glyphs::Glyph::Clone() override
 
 复制自 [Glyph](../)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

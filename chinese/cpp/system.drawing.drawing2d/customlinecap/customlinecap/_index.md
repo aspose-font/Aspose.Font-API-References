@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::CustomLineCap 构造函数"
 linktitle: "CustomLineCap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::CustomLineCap 构造函数。构造一个新的 CustomLineCap 类实例，该实例表示具有指定属性的用户定义线帽（C++）。"
+description: "System::Drawing::Drawing2D::CustomLineCap::CustomLineCap 构造函数。构造一个新的 CustomLineCap 类实例，该实例表示具有指定属性的用户定义线帽，在 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/customlinecap/customlinecap/
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::CustomLineCap::CustomLineCap(const SharedPtr<Graphic
 | baseCap | LineCap | 创建自定义帽的基础线帽 |
 | baseInset | float | 指定线条与帽之间的距离 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsPath](../../graphicspath/)

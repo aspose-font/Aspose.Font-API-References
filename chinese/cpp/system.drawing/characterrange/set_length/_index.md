@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/characterrange/set_length/
 ## CharacterRange::set_Length method
 
 
-返回当前对象所表示范围中的字符数。
+返回当前对象所表示范围的字符数。
 
 ```cpp
 void System::Drawing::CharacterRange::set_Length(int32_t length)
@@ -21,7 +21,7 @@ void System::Drawing::CharacterRange::set_Length(int32_t length)
 | --- | --- | --- |
 | 长度 | int32_t | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)

@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stemsnapv/
 获取/设置 StemSnapV。
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StemSnapV(const System::ArrayPtr<int32_t> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateDictDataProvider](../)

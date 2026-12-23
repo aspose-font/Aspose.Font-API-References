@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::get_NamespaceManager 方法"
 linktitle: "get_NamespaceManager"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::get_NamespaceManager 方法。 在 C++ 中返回 XmlNamespaceManager。"
+description: "System::Xml::XmlParserContext::get_NamespaceManager 方法。在 C++ 中返回 XmlNamespaceManager。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlparsercontext/get_namespacemanager/
@@ -21,7 +21,7 @@ SharedPtr<XmlNamespaceManager> System::Xml::XmlParserContext::get_NamespaceManag
 
 该 [XmlNamespaceManager](../../xmlnamespacemanager/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNamespaceManager](../../xmlnamespacemanager/)

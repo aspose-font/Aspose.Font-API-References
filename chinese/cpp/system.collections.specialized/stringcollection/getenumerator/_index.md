@@ -21,7 +21,7 @@ SharedPtr<Generic::IEnumerator<System::String>> System::Collections::Specialized
 
 新创建的枚举器，用于遍历当前集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs 方法"
 linktitle: "set_MaxOccurs"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs 方法。设置粒子在 C++ 中可以出现的最大次数。"
+description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs 方法。 设置粒子在 C++ 中可能出现的最大次数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaparticle/set_maxoccurs/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs(Decimal value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Decimal | 要设置的值。 |
+| value | Decimal | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [XmlSchemaParticle](../)

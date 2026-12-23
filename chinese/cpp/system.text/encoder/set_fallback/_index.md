@@ -19,9 +19,9 @@ void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const EncoderFallbackPtr\& | 回退对象。 |
+| value | const EncoderFallbackPtr\& | 回退对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackPtr](../../../system/encoderfallbackptr/)
 * Class [Encoder](../)

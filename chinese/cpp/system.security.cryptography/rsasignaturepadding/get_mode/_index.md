@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rsasignaturepadding/get_mode/
 RSASignaturePaddingMode System::Security::Cryptography::RSASignaturePadding::get_Mode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [RSASignaturePaddingMode](../../rsasignaturepaddingmode/)
 * Class [RSASignaturePadding](../)

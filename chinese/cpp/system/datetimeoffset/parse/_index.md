@@ -25,9 +25,8 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 [DateTimeOffset](../) that is equivalent to the **input**.
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -46,15 +45,14 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) 用于转换。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 格式提供程序。 |
-| styles | Globalization::DateTimeStyles | 日期和时间格式化样式。 |
+| 样式 | Globalization::DateTimeStyles | 日期和时间的格式化样式。 |
 
 ### ReturnValue
 
 [DateTimeOffset](../) that is equivalent to the **input**.
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

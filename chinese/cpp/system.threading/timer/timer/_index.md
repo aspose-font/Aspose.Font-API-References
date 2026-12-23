@@ -19,9 +19,9 @@ System::Threading::Timer::Timer(TimerCallback callback)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | TimerCallback | 计时器调用的函数。 |
+| callback | TimerCallback | 计时器调用的函数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [TimerCallback](../../timercallback/)
 * Class [Timer](../)
@@ -39,12 +39,12 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | TimerCallback | 计时器调用的函数。 |
+| callback | TimerCallback | 计时器调用的函数。 |
 | state | const System::SharedPtr\<System::Object\>\& | 回调函数参数。 |
-| dueTime | int64_t | 首次调用回调函数之前的 [Timeout](../../timeout/)，单位为毫秒；负值不会在创建后安排计时器，因此可以稍后重新安排。 |
-| period | int64_t | [Timeout](../../timeout/) 在回调函数连续调用之间的时间（毫秒）；非正值表示计时器只会执行一次。 |
+| dueTime | int64_t | [Timeout](../../timeout/) 在首次调用回调函数之前，以毫秒为单位；负值不会在创建后调度计时器，因此可以稍后重新调度。 |
+| period | int64_t | [Timeout](../../timeout/) 在连续回调函数调用之间的时间（毫秒）；非正值表示计时器只会执行一次。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [TimerCallback](../../timercallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -64,12 +64,12 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | TimerCallback | 计时器调用的函数。 |
+| callback | TimerCallback | 计时器调用的函数。 |
 | state | const System::SharedPtr\<System::Object\>\& | 回调函数参数。 |
-| dueTime | System::TimeSpan | 首次调用回调函数之前的 [Timeout](../../timeout/)；负值不会在创建后安排计时器，因此可以稍后重新安排。 |
-| period | System::TimeSpan | [Timeout](../../timeout/) 在回调函数连续调用之间的时间；非正值表示计时器只会执行一次。 |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) 在首次调用回调函数之前；负值不会在创建后调度计时器，因此可以稍后重新调度。 |
+| period | System::TimeSpan | [Timeout](../../timeout/) 在连续回调函数调用之间；非正值表示计时器只会执行一次。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [TimerCallback](../../timercallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

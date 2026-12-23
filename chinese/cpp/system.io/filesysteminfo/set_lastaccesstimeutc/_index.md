@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_LastAccessTimeUtc 方法"
-linktitle: "set_LastAccessTimeUtc"
+title: "Finalize"
+linktitle: "System::IO::FileSystemInfo::Finalize 方法。在 C++ 中不执行任何操作。"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileSystemInfo::set_LastAccessTimeUtc 方法。设置当前对象所代表实体的最后访问时间（UTC 时间），在 C++ 中。"
+description: "System::IO::FileSystemInfo::Refresh 方法"
 type: docs
 weight: 1900
 url: /zh/cpp/system.io/filesysteminfo/set_lastaccesstimeutc/
@@ -19,9 +19,9 @@ void System::IO::FileSystemInfo::set_LastAccessTimeUtc(DateTime value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | DateTime | 一个表示要设置为 UTC 时间的 [DateTime](../../../system/datetime/) 对象 |
+| value | DateTime | 一个表示要设置为 UTC 时间的时间的 [DateTime](../../../system/datetime/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [FileSystemInfo](../)

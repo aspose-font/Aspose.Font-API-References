@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/process/start/
 bool System::Diagnostics::Process::Start()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)
@@ -24,7 +24,7 @@ bool System::Diagnostics::Process::Start()
 ## Process::Start(const SharedPtr\<ProcessStartInfo\>\&) method
 
 
-使用指定的路径和参数启动进程。
+使用指定路径和参数启动进程。
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::Start(const SharedPtr<ProcessStartInfo> &start_info)
@@ -39,7 +39,7 @@ static SharedPtr<Process> System::Diagnostics::Process::Start(const SharedPtr<Pr
 
 [Object](../../../system/object/) attached to newly started process.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Process](../)
@@ -50,7 +50,7 @@ static SharedPtr<Process> System::Diagnostics::Process::Start(const SharedPtr<Pr
 ## Process::Start(const String\&, const String\&) method
 
 
-使用指定的路径和参数启动进程。
+使用指定路径和参数启动进程。
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::Start(const String &filename, const String &arguments=String::Empty)
@@ -66,7 +66,7 @@ static SharedPtr<Process> System::Diagnostics::Process::Start(const String &file
 
 [Object](../../../system/object/) attached to newly started process.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Process](../)

@@ -19,9 +19,9 @@ void System::IO::MemoryStream::set_Capacity(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 要设置的新容量（字节） |
+| value | int | 要设置的新的字节容量 |
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

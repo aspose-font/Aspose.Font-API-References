@@ -2,9 +2,9 @@
 title: "System::Array::ConvertAll 方法"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::ConvertAll 方法。构造一个新的 Array 对象，并使用指定的转换器委托在 C++ 中将指定数组的元素转换为 OutputType 类型后填充进去。"
+description: "System::Array::ConvertAll 方法。构造一个新的 Array 对象，并使用指定的转换器委托在 C++ 中将指定数组的元素转换为 OutputType 类型后填充该对象。"
 type: docs
-weight: 4800
+weight: 5000
 url: /zh/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
@@ -20,7 +20,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 | 参数 | 描述 |
 | --- | --- |
 | InputType | 输入数组中元素的类型 |
-| OutputType | 结果数组中元素的类型 |
+| OutputType | 结果数组的元素类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -29,9 +29,9 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 
 ### ReturnValue
 
-一个新数组，包含与 **input_array** 的值等价的 **OutputType** 类型的值
+一个新数组，包含与 **input_array** 的值等价的 **OutputType** 类型值
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [Converter](../../converter/)
@@ -41,7 +41,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-构造一个新的 [Array](../) 对象，并使用指定的转换函数对象将指定数组的元素转换为 **OutputType** 类型后填充它。
+构造一个新的 [Array](../) 对象，并使用指定的转换器函数对象将指定数组的元素转换为 **OutputType** 类型后填充进去。
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)
@@ -51,18 +51,18 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 | 参数 | 描述 |
 | --- | --- |
 | InputType | 输入数组中元素的类型 |
-| OutputType | 结果数组中元素的类型 |
+| OutputType | 结果数组的元素类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | input_array | ArrayPtr\<InputType\> | 一个 [Array](../) 对象 |
-| converter | std::function\<OutputType(InputType)> | 一个用于将输入数组的每个元素转换为 **OutputType** 类型等价值的函数对象 |
+| 转换器 | std::function\<OutputType(InputType)> | 用于将输入数组的每个元素转换为 **OutputType** 类型等价值的函数对象 |
 
 ### ReturnValue
 
-一个新数组，包含与 **input_array** 的值等价的 **OutputType** 类型的值
+一个新数组，包含与 **input_array** 的值等价的 **OutputType** 类型值
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Array](../)

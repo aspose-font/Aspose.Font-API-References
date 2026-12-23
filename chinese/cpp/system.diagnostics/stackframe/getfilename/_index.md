@@ -21,7 +21,7 @@ virtual System::String System::Diagnostics::StackFrame::GetFileName()
 
 文件名
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StackFrame](../)

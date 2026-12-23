@@ -2,7 +2,7 @@
 title: "System::DateTime::get_Hour 方法"
 linktitle: "get_Hour"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::get_Hour 方法。返回当前对象在 C++ 中表示的日期和时间值的小时部分。"
+description: "System::DateTime::get_Hour 方法。返回当前对象在 C++ 中表示的日期时间值的小时部分。"
 type: docs
 weight: 1700
 url: /zh/cpp/system/datetime/get_hour/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/get_hour/
 int System::DateTime::get_Hour() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

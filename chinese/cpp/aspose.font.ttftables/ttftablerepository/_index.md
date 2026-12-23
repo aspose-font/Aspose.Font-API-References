@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository class"
+title: "Aspose::Font::TtfTables::TtfTableRepository 类"
 linktitle: "TtfTableRepository"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository class. 表示 C++ 中 TTF 表的存储库。"
+description: "Aspose::Font::TtfTables::TtfTableRepository 类。表示 C++ 中 TTF 表的仓库。"
 type: docs
 weight: 1900
 url: /zh/cpp/aspose.font.ttftables/ttftablerepository/
@@ -39,7 +39,7 @@ class TtfTableRepository : public System::Object
 | [get_StatTable](./get_stattable/)() const | 获取 STAT 表。 |
 | [get_VheaTable](./get_vheatable/)() const | 获取 vhea 表。 |
 | [get_VmtxTable](./get_vmtxtable/)() const | 获取 vmtx 表。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::TtfTables](../)

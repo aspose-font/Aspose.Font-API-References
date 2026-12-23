@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/set_type/
 ## PropertyItem::set_Type method
 
 
-设置当前对象表示的属性的类型（单位：字节）。
+设置当前对象所表示属性的类型（字节）。
 
 ```cpp
 void System::Drawing::Imaging::PropertyItem::set_Type(int16_t value)
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::PropertyItem::set_Type(int16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int16_t | 要设置的值 |
+| value | int16_t | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [PropertyItem](../)
 * Namespace [System::Drawing::Imaging](../../)

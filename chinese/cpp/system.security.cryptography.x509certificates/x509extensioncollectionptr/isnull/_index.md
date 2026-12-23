@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509extensioncollecti
 bool System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509ExtensionCollectionPtr](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

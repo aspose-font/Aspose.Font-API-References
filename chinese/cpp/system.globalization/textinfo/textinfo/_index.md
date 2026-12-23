@@ -16,9 +16,8 @@ RTTI 信息。
 System::Globalization::TextInfo::TextInfo(const TextInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TextInfo](../)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

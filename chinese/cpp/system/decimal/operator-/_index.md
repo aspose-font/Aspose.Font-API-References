@@ -2,7 +2,7 @@
 title: "System::Decimal::operator- 方法"
 linktitle: "operator-"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::operator- 方法。返回一个新的 Decimal 类实例，表示对当前对象所表示的值取负后的结果（C++）。"
+description: "System::Decimal::operator- 方法。返回一个新的 Decimal 类实例，表示对当前对象所表示的值取负后得到的值（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system/decimal/operator-/
@@ -10,22 +10,21 @@ url: /zh/cpp/system/decimal/operator-/
 ## Decimal::operator-() const method
 
 
-返回一个新的 [Decimal](../) 类实例，表示对当前对象所表示的值取负后的结果。
+返回一个新的 [Decimal](../) 类实例，表示对当前对象所表示的值取负后得到的值。
 
 ```cpp
 Decimal System::Decimal::operator-() const
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::operator-(const Decimal\&) const method
 
 
-返回一个新的 [Decimal](../) 类实例，表示从当前对象所表示的值中减去指定对象所表示的值后的结果。
+返回一个新的 [Decimal](../) 类实例，表示从当前对象所表示的值中减去指定对象所表示的值的结果。
 
 ```cpp
 Decimal System::Decimal::operator-(const Decimal &d) const
@@ -38,11 +37,10 @@ Decimal System::Decimal::operator-(const Decimal &d) const
 
 ### ReturnValue
 
-一个新的 [Decimal](../) 类实例，表示从当前对象所表示的值中减去指定对象所表示的值后的结果。
+一个新的 [Decimal](../) 类实例，表示从当前对象所表示的值中减去指定对象所表示的值的结果。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

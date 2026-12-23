@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_IsReadOnly 方法"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_IsReadOnly 方法。检查 C++ 中的编码是否为只读。"
+description: "System::Text::Encoding::get_IsReadOnly 方法。检查在 C++ 中编码是否为只读。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.text/encoding/get_isreadonly/
@@ -19,9 +19,9 @@ bool System::Text::Encoding::get_IsReadOnly()
 
 ### ReturnValue
 
-如果编码为只读则为 True，否则为 False。
+如果编码是只读则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

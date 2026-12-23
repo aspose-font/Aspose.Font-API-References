@@ -23,9 +23,9 @@ virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T ob
 
 ### ReturnValue
 
-已为 **obj** 计算哈希码。
+为 **obj** 计算的哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections::Generic](../../)

@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::TypeInternal::get_FullName 方法"
 linktitle: "get_FullName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::MemberInfo::TypeInternal::get_FullName 方法。获取 C++ 中的类型完整名称。"
+description: "System::Reflection::MemberInfo::TypeInternal::get_FullName 方法。获取 C++ 中类型的完整名称。"
 type: docs
 weight: 100
 url: /zh/cpp/system.reflection/memberinfo/typeinternal/get_fullname/
@@ -19,9 +19,9 @@ const String & System::Reflection::MemberInfo::TypeInternal::get_FullName() cons
 
 ### ReturnValue
 
-类型完整名称。
+类型的完整名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../../system/string/)
 * Class [TypeInternal](../)

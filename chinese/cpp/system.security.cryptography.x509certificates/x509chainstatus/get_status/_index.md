@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatus/get_s
 X509ChainStatusFlags System::Security::Cryptography::X509Certificates::X509ChainStatus::get_Status()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [X509ChainStatusFlags](../../x509chainstatusflags/)
 * Class [X509ChainStatus](../)

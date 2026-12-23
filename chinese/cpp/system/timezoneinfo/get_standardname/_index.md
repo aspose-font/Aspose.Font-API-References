@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::get_StandardName 方法"
 linktitle: "get_StandardName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::get_StandardName 方法。获取当前时区标准时间的名称，使用 C++。"
+description: "System::TimeZoneInfo::get_StandardName 方法。获取当前时区标准时间的名称（C++）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system/timezoneinfo/get_standardname/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_standardname/
 String System::TimeZoneInfo::get_StandardName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeZoneInfo](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/unmanagedmemorystream/get_capacity/
 virtual int64_t System::IO::UnmanagedMemoryStream::get_Capacity() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

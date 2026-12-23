@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::cbegin 方法"
 linktitle: "cbegin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::cbegin 方法。获取集合中第一个 const 限定元素的迭代器（C++）。"
+description: "System::Collections::Generic::BaseSet::cbegin 方法。获取 C++ 中集合的第一个 const 限定元素的迭代器。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/baseset/cbegin/
@@ -21,7 +21,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::cbegin() const n
 
 指向哈希集合中第一个 const 限定元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [BaseSet](../)

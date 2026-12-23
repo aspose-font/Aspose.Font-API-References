@@ -21,7 +21,7 @@ static const DecoderFallbackPtr System::Text::DecoderFallback::get_ExceptionFall
 
 回退对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackPtr](../../../system/decoderfallbackptr/)
 * Class [DecoderFallback](../)

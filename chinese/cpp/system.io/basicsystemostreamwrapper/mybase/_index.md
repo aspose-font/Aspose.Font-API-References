@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemostreamwrapper/mybase/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mybase =  std::basic_ostream<char_type, traits_type>
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::Mybase = std::basic_ostream<char_type, traits_type>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)

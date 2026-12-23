@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_NameTable 方法"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::get_NameTable 方法。当在派生类中重写时，获取与此实现关联的 XmlNameTable（C++）。"
+description: "System::Xml::XmlReader::get_NameTable 方法。当在派生类中被重写时，获取与此实现关联的 XmlNameTable（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmlreader/get_nametable/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/get_nametable/
 ## XmlReader::get_NameTable method
 
 
-当在派生类中重写时，获取与此实现关联的 [XmlNameTable](../../xmlnametable/)。
+当在派生类中被重写时，获取与此实现关联的 [XmlNameTable](../../xmlnametable/)。
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
@@ -19,9 +19,9 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
 
 ### ReturnValue
 
-用于在节点内获取字符串原子化版本的 [XmlNameTable](../../xmlnametable/)。
+此 [XmlNameTable](../../xmlnametable/) 使您能够获取节点内字符串的原子化版本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

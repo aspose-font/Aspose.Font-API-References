@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontfactory/fontfactory/
 Aspose::Font::FontFactory::FontFactory()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontFactory](../)
 * Namespace [Aspose::Font](../../)

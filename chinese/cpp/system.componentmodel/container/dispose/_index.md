@@ -19,8 +19,8 @@ void System::ComponentModel::Container::Dispose()
 ## 备注
 
 
-Disposable 模式支持；不执行任何操作。
-## 另见
+可释放模式支持；不执行任何操作。
+## 另请参阅
 
 * Class [Container](../)
 * Namespace [System::ComponentModel](../../)
@@ -28,7 +28,7 @@ Disposable 模式支持；不执行任何操作。
 ## Container::Dispose(bool) method
 
 
-Disposable 模式支持；不执行任何操作。
+可释放模式支持；不执行任何操作。
 
 ```cpp
 void System::ComponentModel::Container::Dispose(bool disposing)
@@ -37,9 +37,9 @@ void System::ComponentModel::Container::Dispose(bool disposing)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| disposing | bool | 指示 [Dispose()](./) 方法是从 [Dispose()](./) 方法本身调用，而不是从终结器调用；此信息被忽略。 |
+| disposing | bool | 指示 [Dispose()](./) 方法是从另一个 [Dispose()](./) 方法调用，而不是从终结器调用；此信息被忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [Container](../)
 * Namespace [System::ComponentModel](../../)

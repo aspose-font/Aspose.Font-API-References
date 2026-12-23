@@ -1,6 +1,6 @@
 ---
 title: "System::Linq::IOrderedEnumerable::Comparator typedef"
-linktitle: "Comparator"
+linktitle: "比较器"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Linq::IOrderedEnumerable::Comparator typedef。C++ 中的 RTTI 信息。"
 type: docs
@@ -13,10 +13,10 @@ url: /zh/cpp/system.linq/iorderedenumerable/comparator/
 RTTI 信息。
 
 ```cpp
-using System::Linq::IOrderedEnumerable< T >::Comparator =  std::function<bool(const T&, const T&)>
+using System::Linq::IOrderedEnumerable< T >::Comparator = std::function<bool(const T&, const T&)>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_ 类"
 linktitle: "Rectangle_"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Screen::Rectangle_ 类。描述具有位置和大小的矩形。此类型应在栈上分配，并通过值或引用传递给函数。绝不要在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
+description: "System::Windows::Forms::Screen::Rectangle_ 类。描述具有位置和尺寸的矩形。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
 type: docs
 weight: 300
 url: /zh/cpp/system.windows.forms/screen/rectangle_/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.windows.forms/screen/rectangle_/
 ## Rectangle_ class
 
 
-描述具有位置和大小的矩形。此类型应在栈上分配，并通过值或引用传递给函数。绝不要使用 [System::SmartPtr](../../../system/smartptr/) 类来管理此类型的对象。
+描述具有位置和尺寸的矩形。此类型应在栈上分配，并通过值或引用传递给函数。切勿使用 [System::SmartPtr](../../../system/smartptr/) 类来管理此类型的对象。
 
 ```cpp
 class Rectangle_
@@ -26,7 +26,7 @@ class Rectangle_
 | [get_X](./get_x/)() const | 获取左侧位置。 |
 | [get_Y](./get_y/)() const | 获取顶部位置。 |
 | [Rectangle_](./rectangle_/)(int, int, int, int) | 构造函数。 |
-## 另见
+## 另请参阅
 
 * Class [Screen](../)
 * Namespace [System::Windows::Forms](../../)

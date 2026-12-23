@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/methodbase/methodbase/
 System::Reflection::MethodBase::MethodBase()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MethodBase](../)
 * Namespace [System::Reflection](../../)

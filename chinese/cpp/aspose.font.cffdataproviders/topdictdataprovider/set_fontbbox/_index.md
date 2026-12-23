@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontbbox/
 获取/设置 [FontBBox](../../../aspose.font/fontbbox/)。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(System::SharedPtr<Aspose::Font::FontBBox> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontBBox(const System::SharedPtr<Aspose::Font::FontBBox> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontBBox](../../../aspose.font/fontbbox/)

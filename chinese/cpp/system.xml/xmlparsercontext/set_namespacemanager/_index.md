@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_NamespaceManager 方法"
+title: "System::Xml::XmlParserContext::set_NamespaceManager method"
 linktitle: "set_NamespaceManager"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::set_NamespaceManager 方法。设置 C++ 中的 XmlNamespaceManager。"
+description: "System::Xml::XmlParserContext::set_NamespaceManager 方法。 在 C++ 中设置 XmlNamespaceManager。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.xml/xmlparsercontext/set_namespacemanager/
@@ -19,9 +19,9 @@ void System::Xml::XmlParserContext::set_NamespaceManager(const SharedPtr<XmlName
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlNamespaceManager\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlNamespaceManager\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNamespaceManager](../../xmlnamespacemanager/)

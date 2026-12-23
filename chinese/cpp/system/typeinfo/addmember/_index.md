@@ -2,7 +2,7 @@
 title: "System::TypeInfo::AddMember 方法"
 linktitle: "AddMember"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::AddMember 方法。将指定的成员添加到类型的成员列表中（在 C++ 中）。"
+description: "System::TypeInfo::AddMember 方法。将指定的成员添加到 C++ 中类型的成员列表中。"
 type: docs
 weight: 700
 url: /zh/cpp/system/typeinfo/addmember/
@@ -21,7 +21,7 @@ void System::TypeInfo::AddMember(const SharedPtr<System::Reflection::MemberInfo>
 | --- | --- | --- |
 | 成员 | const SharedPtr\<System::Reflection::MemberInfo\>\& | 要添加的成员。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [MemberInfo](../../../system.reflection/memberinfo/)

@@ -19,9 +19,9 @@ System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::
 
 ### ReturnValue
 
-'Content-Language' 标头的值。
+‘Content-Language’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

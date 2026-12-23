@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::FontStyle 枚举"
+title: "Aspose::Font::FontStyle enum"
 linktitle: "FontStyle"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::FontStyle 枚举。指定 C++ 中的字体样式。"
@@ -20,11 +20,11 @@ enum class FontStyle
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Regular | n/a | 指定常规的 [Font](../font/) 样式。 |
-| Bold | n/a | 指定粗体的 [Font](../font/) 样式。 |
-| Italic | n/a | 指定斜体的 [Font](../font/) 样式。 |
+| Regular | n/a | 指定常规 [Font](../font/) 样式。 |
+| Bold | n/a | 指定粗体 [Font](../font/) 样式。 |
+| Italic | n/a | 指定斜体 [Font](../font/) 样式。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font](../)
 * Library [Aspose.Font for C++](../../)

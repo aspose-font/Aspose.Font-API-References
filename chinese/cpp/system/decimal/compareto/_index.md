@@ -25,9 +25,8 @@ int System::Decimal::CompareTo(const Decimal &d) const
 
 -1 if the value represented by the current object is less than the value represented by **d**; 0 if the values are equal; 1 if the value represented by the current object is greater than the value represented by **d**
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

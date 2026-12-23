@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_PeachPuff 方法"
 linktitle: "get_PeachPuff"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_PeachPuff 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFFFDAB9，使用 C++。"
+description: "System::Drawing::Color::get_PeachPuff 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFFFDAB9，在 C++ 中。"
 type: docs
 weight: 12900
 url: /zh/cpp/system.drawing/color/get_peachpuff/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_peachpuff/
 static Color System::Drawing::Color::get_PeachPuff()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

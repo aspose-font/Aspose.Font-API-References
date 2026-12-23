@@ -21,7 +21,7 @@ int64_t System::Net::Security::SslStream::get_Position() const override
 
 流的当前位置。
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontmetrics/get_descender/
 double Aspose::Font::FontMetrics::get_Descender() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

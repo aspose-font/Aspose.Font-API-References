@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::AddFirst 方法"
 linktitle: "AddFirst"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::AddFirst 方法。将 newNode 添加到列表的开头，在 C++ 中。"
+description: "System::Collections::Generic::LinkedList::AddFirst 方法。将 newNode 添加到 C++ 中列表的开头。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/linkedlist/addfirst/
@@ -21,7 +21,7 @@ void System::Collections::Generic::LinkedList<T>::AddFirst(const SharedPtr<Linke
 | --- | --- | --- |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | 要添加的新节点。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)
@@ -40,13 +40,13 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddFir
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 元素 | const T\& | 要添加的元素。 |
+| element | const T\& | 要添加的元素。 |
 
 ### ReturnValue
 
 新节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)

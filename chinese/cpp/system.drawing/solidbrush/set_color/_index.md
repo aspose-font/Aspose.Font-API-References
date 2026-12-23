@@ -2,7 +2,7 @@
 title: "System::Drawing::SolidBrush::set_Color 方法"
 linktitle: "set_Color"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SolidBrush::set_Color 方法。设置此画刷的颜色（C++）。"
+description: "System::Drawing::SolidBrush::set_Color 方法。设置此画笔的颜色（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing/solidbrush/set_color/
@@ -19,9 +19,9 @@ void System::Drawing::SolidBrush::set_Color(Color color)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 颜色 | Color | 要设置的颜色 |
+| 颜色 | 颜色 | 要设置的颜色 |
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SolidBrush](../)

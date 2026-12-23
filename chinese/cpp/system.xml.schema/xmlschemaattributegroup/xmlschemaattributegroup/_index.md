@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup 构造函数"
 linktitle: "XmlSchemaAttributeGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup 构造函数。 在 C++ 中初始化 XmlSchemaAttributeGroup 类的新实例。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup 构造函数。初始化 C++ 中 XmlSchemaAttributeGroup 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/xmlschemaattributegroup/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/xmlschemaattributegroup/
 System::Xml::Schema::XmlSchemaAttributeGroup::XmlSchemaAttributeGroup()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAttributeGroup](../)
 * Namespace [System::Xml::Schema](../../)

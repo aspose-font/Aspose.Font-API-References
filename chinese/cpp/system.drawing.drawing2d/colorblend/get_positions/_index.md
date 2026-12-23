@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/colorblend/get_positions/
 ArrayPtr<float> System::Drawing::Drawing2D::ColorBlend::get_Positions()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ColorBlend](../)

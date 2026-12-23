@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/get_endcap/
 Drawing2D::LineCap System::Drawing::Pen::get_EndCap() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * Class [Pen](../)

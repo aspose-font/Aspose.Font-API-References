@@ -21,7 +21,7 @@ void System::Drawing::Pen::set_Color(const Color &color)
 | --- | --- | --- |
 | 颜色 | const Color\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [Pen](../)

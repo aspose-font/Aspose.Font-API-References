@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::AddSchema 方法"
+title: "System::Xml::Schema::XmlSchemaValidator::AddSchema method"
 linktitle: "AddSchema"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidator::AddSchema 方法。向用于验证的模式集合中添加一个 XML Schema Definition Language (XSD) 架构（适用于 C++）。"
+description: "System::Xml::Schema::XmlSchemaValidator::AddSchema method. 在 C++ 中向用于验证的模式集合添加一个 XML Schema Definition Language (XSD) 架构。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemavalidator/addschema/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemavalidator/addschema/
 ## XmlSchemaValidator::AddSchema method
 
 
-向用于验证的模式集合中添加一个 XML [Schema](../../) 定义语言 (XSD) 架构。
+向用于验证的模式集合添加一个 XML [Schema](../../) 定义语言 (XSD) 架构。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::AddSchema(const SharedPtr<XmlSchema> &schema)
@@ -21,7 +21,7 @@ void System::Xml::Schema::XmlSchemaValidator::AddSchema(const SharedPtr<XmlSchem
 | --- | --- | --- |
 | schema | const SharedPtr\<XmlSchema\>\& | 一个要添加到用于验证的模式集合中的 [XmlSchema](../../xmlschema/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

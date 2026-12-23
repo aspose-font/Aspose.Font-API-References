@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/touint16/
 static uint16_t System::Decimal::ToUInt16(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

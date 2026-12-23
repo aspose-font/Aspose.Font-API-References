@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute 构造函数"
 linktitle: "XmlSchemaAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute 构造函数。初始化 XmlSchemaAttribute 类的新实例，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute 构造函数。初始化在 C++ 中的 XmlSchemaAttribute 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/xmlschemaattribute/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml.schema/xmlschemaattribute/xmlschemaattribute/
 ## XmlSchemaAttribute::XmlSchemaAttribute constructor
 
 
-初始化 [XmlSchemaAttribute](../) 类的新实例。
+初始化一个新的 [XmlSchemaAttribute](../) 类实例。
 
 ```cpp
 System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAttribute](../)
 * Namespace [System::Xml::Schema](../../)

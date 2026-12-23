@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/getheaderstringwithoutspecial/
 String System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::GetHeaderStringWithoutSpecial()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [String >](../)

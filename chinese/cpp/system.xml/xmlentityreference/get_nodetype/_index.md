@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntityReference::get_NodeType 方法"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntityReference::get_NodeType 方法。 在 C++ 中返回节点的类型。"
+description: "System::Xml::XmlEntityReference::get_NodeType 方法。在 C++ 中返回节点的类型。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmlentityreference/get_nodetype/
@@ -19,9 +19,9 @@ XmlNodeType System::Xml::XmlEntityReference::get_NodeType() override
 
 ### ReturnValue
 
-节点类型。对于 [XmlEntityReference](../) 节点，值为 [XmlNodeType::EntityReference](../../xmlnodetype/)。
+节点类型。对于 [XmlEntityReference](../) 节点，其值为 [XmlNodeType::EntityReference](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlEntityReference](../)

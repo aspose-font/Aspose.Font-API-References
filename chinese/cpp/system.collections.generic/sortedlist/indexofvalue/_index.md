@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::IndexOfValue 方法"
 linktitle: "IndexOfValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::IndexOfValue 方法。在 C++ 中查找特定值。"
+description: "System::Collections::Generic::SortedList::IndexOfValue 方法。查找 C++ 中的特定值。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/sortedlist/indexofvalue/
@@ -19,13 +19,13 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | TValue | 要查找的值。 |
+| value | TValue | 要查找的值。 |
 
 ### ReturnValue
 
-指定值首次出现的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of the first occurrence of specified value or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

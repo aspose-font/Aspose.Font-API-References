@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::GetUtcOffsetNoThrow 方法"
 linktitle: "GetUtcOffsetNoThrow"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::GetUtcOffsetNoThrow 方法。计算指定日期和时间在此时区与 UTC 时区之间的差异。仅供 C++ 内部使用。"
+description: "System::TimeZoneInfo::GetUtcOffsetNoThrow 方法。计算指定日期和时间在此时区与 UTC 时区之间的差异。仅供内部使用（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system/timezoneinfo/getutcoffsetnothrow/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timezoneinfo/getutcoffsetnothrow/
 ## TimeZoneInfo::GetUtcOffsetNoThrow method
 
 
-计算指定日期和时间在此时区与 UTC 时区之间的时间差。仅供内部使用。
+计算此时区时间与 UTC 时区时间在指定日期时间上的差异。仅供内部使用。
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffsetNoThrow(DateTime date_time) const
@@ -25,7 +25,7 @@ TimeSpan System::TimeZoneInfo::GetUtcOffsetNoThrow(DateTime date_time) const
 
 时区之间的时间差。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../../datetime/)

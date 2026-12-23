@@ -16,7 +16,7 @@ url: /zh/cpp/system/random/isnull/
 bool System::Random::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Random](../)
 * Namespace [System](../../)

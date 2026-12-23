@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffontmetrics/get_ascender/
 double Aspose::Font::Cff::CffFontMetrics::get_Ascender() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CffFontMetrics](../)
 * Namespace [Aspose::Font::Cff](../../)

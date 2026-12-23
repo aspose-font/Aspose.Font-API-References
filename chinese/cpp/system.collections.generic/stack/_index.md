@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::Stack 类"
-linktitle: "Stack"
+linktitle: "栈"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Stack 类。Stack 类在 C++ 中的前向声明。"
+description: "System::Collections::Generic::Stack 类。C++ 中的 Stack 类前向声明。"
 type: docs
-weight: 4600
+weight: 5100
 url: /zh/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -32,15 +32,15 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | virtual [Contains](./contains/)(const T\&) const | 检查容器中是否存在特定项；使用运算符 == 进行比较。 |
 | [data](./data/)() | 内部数据结构访问器。 |
 | [data](./data/)() const | 内部数据结构访问器。 |
-| virtual [get_Count](./get_count/)() const | 获取栈中元素的数量。 |
-| [GetEnumerator](./getenumerator/)() override | 获取枚举器以遍历当前栈。 |
-| [Peek](./peek/)() | 获取栈顶元素，但保持在栈中。 |
-| [Pop](./pop/)() | 获取栈顶元素。 |
-| [Push](./push/)(const T\&) | 放置栈顶元素。 |
-| [Stack](./stack/)() | 构造空栈。 |
-| [Stack](./stack/)(int) | 构造空栈。 |
+| virtual [get_Count](./get_count/)() const | 获取堆栈中元素的数量。 |
+| [GetEnumerator](./getenumerator/)() override | 获取枚举器以遍历当前堆栈。 |
+| [Peek](./peek/)() | 从堆栈顶部获取元素，但保持在堆栈中。 |
+| [Pop](./pop/)() | 从堆栈顶部获取元素。 |
+| [Push](./push/)(const T\&) | 将元素放入堆栈顶部。 |
+| [Stack](./stack/)() | 构造空堆栈。 |
+| [Stack](./stack/)(int) | 构造空堆栈。 |
 | [Stack](./stack/)(IEnumerablePtr) | 拷贝构造函数。 |
-| virtual [ToArray](./toarray/)() | 将栈转换为数组。 |
+| virtual [ToArray](./toarray/)() | 将堆栈转换为数组。 |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | 获取当前容器的 begin const 迭代器的实现。 |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | 获取当前容器的 begin 迭代器的实现。 |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | 获取当前容器的 end const 迭代器的实现。 |
@@ -77,19 +77,19 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &stack)
 
 int main()
 {
-  // 创建 Stack 类实例。
+  // 创建 Stack 类的实例。
   auto stack = MakeObject<Stack<int>>();
 
-  // 填充栈。
+  // 填充堆栈。
   stack->Push(1);
   stack->Push(2);
   stack->Push(3);
 
-  // 打印栈的最后一个项目。Peek 方法不会从栈中移除项目。
+  // 打印堆栈的最后一个项目。Peek 方法不会从堆栈中移除项目。
   std::cout << stack->Peek() << std::endl;
   PrintItems(stack);
 
-  // 打印栈的最后一个项目。Pop 方法会从栈中移除项目。
+  // 打印堆栈的最后一个项目。Pop 方法会从堆栈中移除项目。
   std::cout << stack->Pop() << std::endl;
   PrintItems(stack);
 
@@ -104,7 +104,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../ienumerable/)
 * Namespace [System::Collections::Generic](../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.collections.generic/basedictionary/basedictionary/
 ## BaseDictionary::BaseDictionary() constructor
 
 
-创建空的数据结构。
+创建空数据结构。
 
 ```cpp
 System::Collections::Generic::BaseDictionary<Map>::BaseDictionary()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)
@@ -33,9 +33,9 @@ System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(BaseType *src)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| src | BaseType * | [Object](../../../system/object/) 用于复制数据的来源。 |
+| src | BaseType * | [Object](../../../system/object/) 用于复制数据的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [BaseType](../basetype/)
 * Class [BaseDictionary](../)
@@ -57,10 +57,10 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| src | BaseType * | [Object](../../../system/object/) 用于复制数据的来源。 |
+| src | BaseType * | [Object](../../../system/object/) 用于复制数据的对象。 |
 | args | const Args\&... | 转发给底层映射构造函数的参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [BaseType](../basetype/)
 * Class [BaseDictionary](../)
@@ -84,7 +84,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 | --- | --- | --- |
 | args | int | 转发给底层映射的参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

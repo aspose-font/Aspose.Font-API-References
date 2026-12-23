@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/stringformat/stringformat/
 System::Drawing::StringFormat::StringFormat()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
@@ -33,12 +33,11 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| format | const SharedPtr\<StringFormat\>\& | 一个用于复制的 [StringFormat](../) 对象 |
+| format | const SharedPtr\<StringFormat\>\& | 用于复制的 [StringFormat](../) 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -54,10 +53,10 @@ System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t l
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| options | StringFormatFlags | 一个由 [StringFormatFlags](../../stringformatflags/) 枚举值按位组合而成的值，用于指定被创建对象所表示的字符串格式 |
+| options | StringFormatFlags | 一个位组合的 [StringFormatFlags](../../stringformatflags/) 枚举值，用于指定被创建对象所表示的字符串格式 |
 | 语言 | int32_t | 文本的语言 |
 
-## 另见
+## 另请参阅
 
 * Enum [StringFormatFlags](../../stringformatflags/)
 * Class [StringFormat](../)

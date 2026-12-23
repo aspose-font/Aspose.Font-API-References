@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey 方法"
 linktitle: "set_PrivateKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey 方法。设置或清除与证书关联的私钥（在 C++ 中）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey 方法。设置或清除与证书关联的私钥（C++）。"
 type: docs
-weight: 2800
+weight: 2200
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method
@@ -19,9 +19,9 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Pri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<AsymmetricAlgorithm\>\& | 私钥对象（或 nullptr 以取消设置）。 |
+| value | const SharedPtr\<AsymmetricAlgorithm\>\& | 私钥对象（如果要取消设置则为 nullptr）。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)

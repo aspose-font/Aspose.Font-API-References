@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::IndexOf 方法"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::IndexOf 方法。在 C++ 中查找集合中的控件。"
+description: "System::Windows::Forms::Control::ControlCollection::IndexOf 方法。 在 C++ 中在集合中查找控件。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.windows.forms/control/controlcollection/indexof/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/indexof/
 virtual int System::Windows::Forms::Control::ControlCollection::IndexOf(const System::SharedPtr<Control> &control) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

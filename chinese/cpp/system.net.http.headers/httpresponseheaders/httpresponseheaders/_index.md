@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders 构造函数"
 linktitle: "HttpResponseHeaders"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders 构造函数。构造 C++ 中的新实例。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/httpresponseheaders/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/httpresponseheaders/
 System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponseHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

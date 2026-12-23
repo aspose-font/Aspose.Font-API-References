@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddWeeks 方法"
 linktitle: "AddWeeks"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddWeeks 方法。向 C++ 中的时间点添加周数。"
+description: "System::Globalization::Calendar::AddWeeks 方法。 在 C++ 中向时间点添加周数。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/calendar/addweeks/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/calendar/addweeks/
 ## Calendar::AddWeeks method
 
 
-向时间点添加周数。
+向时间点添加周。
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int weeks) const
@@ -26,7 +26,7 @@ virtual DateTime System::Globalization::Calendar::AddWeeks(DateTime time, int we
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

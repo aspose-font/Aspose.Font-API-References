@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Concat 方法"
 linktitle: "LINQ_Concat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Concat 方法。在 C++ 中连接两个序列。"
+description: "System::Collections::Generic::IEnumerable::LINQ_Concat 方法。将在 C++ 中连接两个序列。"
 type: docs
-weight: 1000
+weight: 1100
 url: /zh/cpp/system.collections.generic/ienumerable/linq_concat/
 ---
 ## IEnumerable::LINQ_Concat method
@@ -19,13 +19,13 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 序列 | SharedPtr\<IEnumerable\<T\>\> | 该序列将与当前序列进行连接。 |
+| 序列 | SharedPtr\<IEnumerable\<T\>\> | 序列将与当前序列连接。 |
 
 ### ReturnValue
 
-一个包含两个输入序列的连接元素的 [IEnumerable](../)。
+一个 [IEnumerable](../) 包含两个输入序列的连接元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)

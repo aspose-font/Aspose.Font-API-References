@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClient::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Http::HttpClient::Send 方法。发送指定的 HTTP 请求（在 C++ 中）。"
 type: docs
@@ -22,7 +22,7 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpClient::Send(Syste
 | 请求 | System::SharedPtr\<HttpRequestMessage\> | 必须发送的 HTTP 请求。 |
 | completionOption | HttpCompletionOption | 指示何时完成操作的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpResponseMessage](../../httpresponsemessage/)

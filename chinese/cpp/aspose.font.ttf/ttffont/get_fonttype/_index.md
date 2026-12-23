@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_fonttype/
 Aspose::Font::FontType Aspose::Font::Ttf::TtfFont::get_FontType() override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [TtfFont](../)

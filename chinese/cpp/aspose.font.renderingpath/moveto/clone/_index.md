@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::MoveTo::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::MoveTo::Clone 方法。在 C++ 中创建一个新对象，该对象是当前实例的副本。"
+description: "Aspose::Font::RenderingPath::MoveTo::Clone 方法。创建一个新对象，该对象是当前实例的副本（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.renderingpath/moveto/clone/
@@ -19,9 +19,9 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::MoveTo::Clone() o
 
 ### ReturnValue
 
-一个复制此实例的新对象。
+一个此实例的副本的新对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

@@ -17,7 +17,7 @@ static ArrayPtr<String> System::IO::Directory::GetLogicalDrives()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/path/getrandomfilename/
 ## Path::GetRandomFileName method
 
 
-返回随机生成的文件名。
+返回一个随机生成的文件名。
 
 ```cpp
 static String System::IO::Path::GetRandomFileName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Path](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::Contains 方法。检查元素是否存在于列表中，在 C++ 中。"
+description: "System::Collections::Generic::LinkedList::Contains 方法。检查元素是否存在于 C++ 中的列表中。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.collections.generic/linkedlist/contains/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/contains/
 ## LinkedList::Contains method
 
 
-检查列表中是否存在 **element**。
+检查 **element** 是否存在于列表中。
 
 ```cpp
 bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) const override
@@ -19,13 +19,13 @@ bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 元素 | const T\& | 要查找的元素。 |
+| element | const T\& | 要查找的元素。 |
 
 ### ReturnValue
 
-如果找到 **element** 则为 true，否则为 false。
+如果找到 **element** 则为真，否则为假。
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

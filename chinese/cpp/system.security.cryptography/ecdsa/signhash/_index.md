@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::SignHash method"
+title: "System::Security::Cryptography::ECDsa::SignHash 方法"
 linktitle: "SignHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsa::SignHash method. 在 C++ 中计算指定输入值的签名。"
+description: "System::Security::Cryptography::ECDsa::SignHash 方法。计算指定输入值在 C++ 中的签名。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/ecdsa/signhash/
@@ -25,7 +25,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignHash(const ByteA
 
 指定哈希的 ECDSA 签名。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsa](../)

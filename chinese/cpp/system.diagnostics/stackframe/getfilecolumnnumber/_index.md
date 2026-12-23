@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackFrame::GetFileColumnNumber 方法"
 linktitle: "GetFileColumnNumber"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::StackFrame::GetFileColumnNumber 方法。获取 C++ 中的 colnum 编号。"
+description: "System::Diagnostics::StackFrame::GetFileColumnNumber 方法。获取 C++ 中的列号。"
 type: docs
 weight: 300
 url: /zh/cpp/system.diagnostics/stackframe/getfilecolumnnumber/
@@ -19,9 +19,9 @@ virtual int System::Diagnostics::StackFrame::GetFileColumnNumber()
 
 ### ReturnValue
 
-colnum 编号
+该列号
 
-## 另见
+## 另请参阅
 
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)

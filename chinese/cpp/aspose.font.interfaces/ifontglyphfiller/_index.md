@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Interfaces::IFontGlyphFiller 类"
+title: "Aspose::Font::Interfaces::IFontGlyphFiller class"
 linktitle: "IFontGlyphFiller"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Interfaces::IFontGlyphFiller 类。"
@@ -20,10 +20,10 @@ class IFontGlyphFiller : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| virtual [AddGlyph](./addglyph/)(System::SharedPtr\<Glyphs::Glyph\>) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t, System::String) |  |
-## 另见
+| virtual [AddGlyph](./addglyph/)(const System::SharedPtr\<Glyphs::Glyph\>\&) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t, const System::String\&) |  |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::Interfaces](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyValuePair::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::KeyValuePair::GetHashCode 方法。通过对键和值的哈希进行异或来计算键值对的哈希值（在 C++ 中）。"
+description: "System::Collections::Generic::KeyValuePair::GetHashCode 方法。通过对 key''s 和 value''s 的哈希进行异或来计算键值对的哈希，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/keyvaluepair/gethashcode/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/keyvaluepair/gethashcode/
 ## KeyValuePair::GetHashCode method
 
 
-通过对键的哈希值和值的哈希值进行异或来计算键值对的哈希。
+通过对键和值的哈希进行异或运算来计算键值对的哈希。
 
 ```cpp
 int System::Collections::Generic::KeyValuePair<TKey, TValue>::GetHashCode() const
@@ -21,7 +21,7 @@ int System::Collections::Generic::KeyValuePair<TKey, TValue>::GetHashCode() cons
 
 生成的哈希值。
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)

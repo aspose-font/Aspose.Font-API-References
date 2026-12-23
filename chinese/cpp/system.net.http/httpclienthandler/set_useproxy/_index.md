@@ -19,9 +19,9 @@ void System::Net::Http::HttpClientHandler::set_UseProxy(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 将要设置的值。 |
+| value | bool | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpClientHandler](../)
 * Namespace [System::Net::Http](../../)

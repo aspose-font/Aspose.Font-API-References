@@ -21,7 +21,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &input)
 | --- | --- | --- |
 | 输入 | const SharedPtr\<IO::Stream\>\& | 包含要读取的 XML 数据的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -43,7 +43,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &input, co
 | 输入 | const SharedPtr\<IO::Stream\>\& | 包含要读取的 XML 数据的流。 |
 | nt | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -65,9 +65,9 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &xmlFragme
 | --- | --- | --- |
 | xmlFragment | const SharedPtr\<IO::Stream\>\& | 包含要解析的 XML 片段的流。 |
 | fragType | XmlNodeType | XML 片段的 [XmlNodeType](../../xmlnodetype/)。这也决定了片段可以包含的内容。 |
-| context | const SharedPtr\<XmlParserContext\>\& | 用于解析 **xmlFragment** 的 [XmlParserContext](../../xmlparsercontext/)。其中包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围。 |
+| context | const SharedPtr\<XmlParserContext\>\& | 用于解析 **xmlFragment** 的 [XmlParserContext](../../xmlparsercontext/)。这包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -88,9 +88,9 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的 TextReader。 |
+| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取的包含 XML 数据的 TextReader。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextReader](../../../system.io/textreader/)
@@ -109,10 +109,10 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的 TextReader。 |
+| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取的包含 XML 数据的 TextReader。 |
 | nt | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextReader](../../../system.io/textreader/)
@@ -132,9 +132,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 包含 XML 数据的文件的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 将设置为此值。 |
+| url | const String\& | 包含 XML 数据的文件的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 被设置为此值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)
@@ -152,10 +152,10 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 将设置为此值。 |
+| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 被设置为此值。 |
 | 输入 | const SharedPtr\<IO::Stream\>\& | 包含要读取的 XML 数据的流。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -175,11 +175,11 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 将设置为此值。如果 **url** 为 **nullptr**，则 **BaseURI** 设置为 [String::Empty](../../../system/string/empty/)。 |
+| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 被设置为此值。如果 **url** 为 **nullptr**，则 **BaseURI** 被设置为 [String::Empty](../../../system/string/empty/)。 |
 | 输入 | const SharedPtr\<IO::Stream\>\& | 包含要读取的 XML 数据的流。 |
 | nt | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -200,10 +200,10 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 将设置为此值。 |
-| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的 TextReader。 |
+| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 被设置为此值。 |
+| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取的包含 XML 数据的 TextReader。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -223,11 +223,11 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 将设置为此值。如果 **url** 为 **nullptr**，则 **BaseURI** 设置为 [String::Empty](../../../system/string/empty/)。 |
-| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的 TextReader。 |
+| url | const String\& | 用于解析外部资源的 URL。 [XmlTextReader::get_BaseURI](../get_baseuri/) 被设置为此值。如果 **url** 为 **nullptr**，则 **BaseURI** 被设置为 [String::Empty](../../../system/string/empty/)。 |
+| 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取的包含 XML 数据的 TextReader。 |
 | nt | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -248,10 +248,10 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<Xml
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| url | const String\& | 包含要读取的 XML 数据的文件的 URL。 |
+| url | const String\& | 用于读取的包含 XML 数据的文件的 URL。 |
 | nt | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -272,10 +272,10 @@ System::Xml::XmlTextReader::XmlTextReader(const String &xmlFragment, XmlNodeType
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | xmlFragment | const String\& | 包含要解析的 XML 片段的字符串。 |
-| fragType | XmlNodeType | XML 片段的 [XmlNodeType](../../xmlnodetype/)。这也决定了片段字符串可以包含的内容。 |
-| context | const SharedPtr\<XmlParserContext\>\& | 用于解析 **xmlFragment** 的 [XmlParserContext](../../xmlparsercontext/)。其中包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围。 |
+| fragType | XmlNodeType | [XmlNodeType](../../xmlnodetype/) 表示 XML 片段的类型。这也决定了片段字符串可以包含的内容。 |
+| context | const SharedPtr\<XmlParserContext\>\& | 用于解析 **xmlFragment** 的 [XmlParserContext](../../xmlparsercontext/)。这包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [XmlNodeType](../../xmlnodetype/)

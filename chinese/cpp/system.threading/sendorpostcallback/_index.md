@@ -4,7 +4,7 @@ linktitle: "SendOrPostCallback"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Threading::SendOrPostCallback typedef。"
 type: docs
-weight: 2200
+weight: 2500
 url: /zh/cpp/system.threading/sendorpostcallback/
 ---
 ## SendOrPostCallback typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.threading/sendorpostcallback/
 
 
 ```cpp
-using System::Threading::SendOrPostCallback =  System::MulticastDelegate<void(System::SharedPtr<Object>)>
+using System::Threading::SendOrPostCallback = System::MulticastDelegate<void(System::SharedPtr<Object>)>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Threading](../)
 * Library [Aspose.Font for C++](../../)

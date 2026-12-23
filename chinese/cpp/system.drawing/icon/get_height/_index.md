@@ -2,7 +2,7 @@
 title: "System::Drawing::Icon::get_Height 方法"
 linktitle: "get_Height"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Icon::get_Height 方法。返回 C++ 中图标的高度。"
+description: "System::Drawing::Icon::get_Height 方法。返回图标的高度（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing/icon/get_height/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/icon/get_height/
 int32_t System::Drawing::Icon::get_Height() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Icon](../)
 * Namespace [System::Drawing](../../)

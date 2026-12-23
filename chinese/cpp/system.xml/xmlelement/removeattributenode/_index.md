@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttributeNode 方法"
+title: "System::Xml::XmlElement::RemoveAttributeNode method"
 linktitle: "RemoveAttributeNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlElement::RemoveAttributeNode 方法。移除指定的 XmlAttribute（在 C++ 中）。"
+description: "System::Xml::XmlElement::RemoveAttributeNode 方法。 在 C++ 中删除指定的 XmlAttribute。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.xml/xmlelement/removeattributenode/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlelement/removeattributenode/
 ## XmlElement::RemoveAttributeNode(SharedPtr\<XmlAttribute\>) method
 
 
-移除指定的 [XmlAttribute](../../xmlattribute/)。
+删除指定的 [XmlAttribute](../../xmlattribute/)。
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(SharedPtr<XmlAttribute> oldAttr)
@@ -19,13 +19,13 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oldAttr | SharedPtr\<XmlAttribute\> | 要移除的 [XmlAttribute](../../xmlattribute/) 节点。如果被移除的属性具有默认值，则会立即被替换。 |
+| oldAttr | SharedPtr\<XmlAttribute\> | 要删除的 [XmlAttribute](../../xmlattribute/) 节点。如果已删除的属性具有默认值，则会立即替换。 |
 
 ### ReturnValue
 
-被移除的 [XmlAttribute](../../xmlattribute/) 或 **nullptr**（如果 **oldAttr** 不是 [XmlElement](../) 的属性节点）。
+已删除的 [XmlAttribute](../../xmlattribute/) 或 **nullptr**（如果 **oldAttr** 不是 [XmlElement](../) 的属性节点）。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)
@@ -35,7 +35,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Sha
 ## XmlElement::RemoveAttributeNode(String, String) method
 
 
-移除由本地名称和命名空间 URI 指定的 [XmlAttribute](../../xmlattribute/)。(如果被移除的属性具有默认值，则会立即被替换)。
+删除由本地名称和命名空间 URI 指定的 [XmlAttribute](../../xmlattribute/)。 （如果已删除的属性具有默认值，则会立即替换）。
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(String localName, String namespaceURI)
@@ -44,14 +44,14 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::RemoveAttributeNode(Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
-已删除的 [XmlAttribute](../../xmlattribute/)；如果 [XmlElement](../) 没有匹配的属性节点，则返回 **nullptr**。
+已删除的 [XmlAttribute](../../xmlattribute/) 或 **nullptr**（如果 [XmlElement](../) 没有匹配的属性节点）。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

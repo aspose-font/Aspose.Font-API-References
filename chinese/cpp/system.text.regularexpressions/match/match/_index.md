@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Match::Match 构造函数"
 linktitle: "Match"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match::Match 构造函数。 在 C++ 中的构造函数。"
+description: "System::Text::RegularExpressions::Match::Match 构造函数。C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/match/match/
@@ -19,11 +19,11 @@ System::Text::RegularExpressions::Match::Match(const UStringPtr &source, int ind
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const UStringPtr\& | 源字符串。 |
+| source | const UStringPtr\& | 源字符串。 |
 | index | int | [Match](../) 起始索引。 |
 | length | int | [Match](../) 长度。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [UStringPtr](../../ustringptr/)
 * Class [Match](../)

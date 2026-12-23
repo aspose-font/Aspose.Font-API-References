@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/invalidatabletracker/checkvalidity/
 ## InvalidatableTracker::CheckValidity method
 
 
-检查被跟踪对象的状态是否已更改。
+检查已跟踪对象的状态是否已更改。
 
 ```cpp
 bool System::Collections::InvalidatableTracker::CheckValidity() const
@@ -19,9 +19,9 @@ bool System::Collections::InvalidatableTracker::CheckValidity() const
 
 ### ReturnValue
 
-如果被跟踪对象的状态未更改，则为 True；否则为 false。
+如果被跟踪对象的状态未更改则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [InvalidatableTracker](../)
 * Namespace [System::Collections](../../)

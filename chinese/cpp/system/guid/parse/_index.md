@@ -25,9 +25,8 @@ static Guid System::Guid::Parse(const String &input)
 
 一个表示与 **input** 所表示的 GUID 等价的 [Guid](../) 对象
 
-## 另见
+## 另请参阅
 
-* Class [Guid](../)
 * Class [String](../../string/)
 * Class [Guid](../)
 * Namespace [System](../../)

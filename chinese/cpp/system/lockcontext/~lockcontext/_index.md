@@ -2,7 +2,7 @@
 title: "System::LockContext::~LockContext 方法"
 linktitle: "~LockContext"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::LockContext::~LockContext 方法。在 C++ 中，如果对象尚未锁定，则解锁对象。"
+description: "System::LockContext::~LockContext 方法。若对象尚未锁定，则在 C++ 中解锁对象。"
 type: docs
 weight: 200
 url: /zh/cpp/system/lockcontext/~lockcontext/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/lockcontext/~lockcontext/
 System::LockContext::~LockContext()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LockContext](../)
 * Namespace [System](../../)

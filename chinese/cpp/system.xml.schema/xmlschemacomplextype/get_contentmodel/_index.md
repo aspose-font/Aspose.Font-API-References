@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel 方法"
 linktitle: "get_ContentModel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel 方法。返回此 complex type 的后编译 XmlSchemaContentModel（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentModel 方法。返回此复合类型在 C++ 中的后编译 XmlSchemaContentModel。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_contentmodel/
 ## XmlSchemaComplexType::get_ContentModel method
 
 
-返回此 complex type 的后编译 [XmlSchemaContentModel](../../xmlschemacontentmodel/)。
+返回此复合类型的后编译 [XmlSchemaContentModel](../../xmlschemacontentmodel/)。
 
 ```cpp
 SharedPtr<XmlSchemaContentModel> System::Xml::Schema::XmlSchemaComplexType::get_ContentModel()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaContentModel> System::Xml::Schema::XmlSchemaComplexType::get_
 
 内容模型类型是以下之一的 [XmlSchemaSimpleContent](../../xmlschemasimplecontent/) 或 [XmlSchemaComplexContent](../../xmlschemacomplexcontent/) 类。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaContentModel](../../xmlschemacontentmodel/)

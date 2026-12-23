@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes 方法"
 linktitle: "GetRawBytes"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes 方法。获取 C++ 中 CFF INDEX 结构的所有字节。"
@@ -21,7 +21,7 @@ System::ArrayPtr<uint8_t> Aspose::Font::CffDataProviders::StringIndexDataProvide
 
 CFF INDEX 结构的字节
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringIndexDataProvider](../)

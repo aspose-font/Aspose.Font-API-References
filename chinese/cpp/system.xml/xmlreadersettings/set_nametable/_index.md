@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_NameTable 方法"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReaderSettings::set_NameTable 方法。设置用于原子化字符串比较的 XmlNameTable（C++）。"
+description: "System::Xml::XmlReaderSettings::set_NameTable 方法。设置用于原子化字符串比较的 XmlNameTable，适用于 C++。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.xml/xmlreadersettings/set_nametable/
@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_NameTable(const SharedPtr<XmlNameTable>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlNameTable\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlNameTable\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

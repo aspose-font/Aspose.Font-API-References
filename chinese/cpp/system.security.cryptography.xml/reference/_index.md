@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Reference 类"
 linktitle: "Reference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Xml::Reference 类。促进 XML 签名的创建。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Security::Cryptography::Xml::Reference 类。用于创建 XML 签名。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给函数（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography.xml/reference/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/
 ## Reference class
 
 
-促进 XML 签名的创建。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+用于创建 XML 签名。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class Reference : public System::Object
@@ -38,7 +38,7 @@ class Reference : public System::Object
 | [set_TransformChain](./set_transformchain/)(SharedPtr\<TransformChain\>) |  |
 | [set_Type](./set_type/)(String) |  |
 | [set_Uri](./set_uri/)(String) |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Security::Cryptography::Xml](../)

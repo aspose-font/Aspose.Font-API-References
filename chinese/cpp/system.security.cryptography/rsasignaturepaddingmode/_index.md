@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSASignaturePaddingMode 枚举"
 linktitle: "RSASignaturePaddingMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSASignaturePaddingMode 枚举。用于在 C++ 中进行 RSA 签名创建或验证操作的填充模式。"
+description: "System::Security::Cryptography::RSASignaturePaddingMode 枚举。用于 C++ 中 RSA 签名创建或验证操作的填充模式。"
 type: docs
 weight: 6100
 url: /zh/cpp/system.security.cryptography/rsasignaturepaddingmode/
@@ -20,10 +20,10 @@ enum class RSASignaturePaddingMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Pkcs1 | 0 | PKCS #1 v1.5。 |
+| Pkcs1 | 0 | PKCS #1 v1.5. |
 | Pss | 1 | 概率签名方案。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::DynamicWeakPtr 构造函数"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr 构造函数。复制构造 C++ 中的智能指针。"
+description: "System::DynamicWeakPtr::DynamicWeakPtr 构造函数。在 C++ 中复制构造智能指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -19,9 +19,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | 用于复制被指对象信息的智能指针。 |
+| ptr | const DynamicWeakPtr_\& | 智能指针用于复制 pointee 信息的来源。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
 * Class [DynamicWeakPtr](../)
@@ -43,11 +43,10 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | 用于复制被指对象信息的智能指针。 |
+| x | const SmartPtr\<Q\>\& | 智能指针用于复制 pointee 信息的来源。 |
 
-## 另见
+## 另请参阅
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,9 +62,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | 用于复制被指对象信息的智能指针。 |
+| ptr | const SmartPtr_\& | 智能指针用于复制 pointee 信息的来源。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [DynamicWeakPtr](../)
@@ -83,9 +82,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 对象 | Pointee_ * | Pointee. |
+| 对象 | Pointee_ * | 指向对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Pointee_](../pointee_/)
 * Class [DynamicWeakPtr](../)
@@ -103,9 +102,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | SmartPtr_\&& | 用于移动被指对象信息的智能指针。调用后将不可用。 |
+| x | SmartPtr_\&& | 智能指针用于移动指向对象的信息。调用后将不可用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [DynamicWeakPtr](../)
@@ -120,7 +119,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(std::nullptr_t=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::UnScale 方法"
 linktitle: "UnScale"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TransformationMatrix::UnScale 方法。将 x1 和 y1 缩放回原始值，并在 C++ 中返回变换矩阵之前的 x 和 y。"
+description: "Aspose::Font::TransformationMatrix::UnScale 方法。将 x1 和 y1 缩放回去，并在 C++ 中返回变换矩阵之前的 x 和 y。"
 type: docs
 weight: 1900
 url: /zh/cpp/aspose.font/transformationmatrix/unscale/
@@ -21,10 +21,10 @@ void Aspose::Font::TransformationMatrix::UnScale(double x1, double y1, double &x
 | --- | --- | --- |
 | x1 | double | 坐标 x1。 |
 | y1 | double | 坐标 y1。 |
-| x | double\& | 坐标 x 已缩放回原始值。 |
-| y | double\& | 坐标 y 已缩放回原始值。 |
+| x | double\& | 坐标 x 已缩放回去。 |
+| y | double\& | 坐标 y 已缩放回去。 |
 
-## 另见
+## 另请参阅
 
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)

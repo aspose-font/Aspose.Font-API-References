@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::GroupCollection 构造函数"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::GroupCollection 构造函数。C++ 中的构造函数。"
+description: "System::Text::RegularExpressions::GroupCollection::GroupCollection 构造函数。在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/groupcollection/groupcollection/
@@ -21,7 +21,7 @@ System::Text::RegularExpressions::GroupCollection::GroupCollection(const WeakPtr
 | --- | --- | --- |
 | match | const WeakPtr\<Match\>\& | [Match](../../match/) 用于捕获组。 |
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../../../system/weakptr/)
 * Class [Match](../../match/)

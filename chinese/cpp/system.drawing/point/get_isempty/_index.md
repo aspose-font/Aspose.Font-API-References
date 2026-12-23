@@ -21,7 +21,7 @@ bool System::Drawing::Point::get_IsEmpty() const
 
 如果当前对象表示的 X 和 Y 坐标均为 0，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

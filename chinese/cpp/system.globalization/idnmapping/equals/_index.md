@@ -19,16 +19,15 @@ bool System::Globalization::IdnMapping::Equals(SharedPtr<Object> value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SharedPtr\<Object\> | 要与当前对象比较的对象。 |
+| value | SharedPtr\<Object\> | 要与当前对象比较的对象。 |
 
 ### ReturnValue
 
 如果两个对象相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -21,7 +21,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 当前证书的生效日期。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::get_Max 方法"
+title: "System::Collections::Generic::SortedSet::get_Max method"
 linktitle: "get_Max"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedSet::get_Max 方法。获取 C++ 中 SortedSet 的最大值。"
+description: "System::Collections::Generic::SortedSet::get_Max method. 在 C++ 中获取 SortedSet 的最大值。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/sortedset/get_max/
@@ -19,9 +19,9 @@ T System::Collections::Generic::SortedSet<T>::get_Max() const
 
 ### ReturnValue
 
-[SortedSet](../) 中的最大值。
+在 [SortedSet](../) 中的最大值。
 
-## 另见
+## 另请参阅
 
 * Class [SortedSet](../)
 * Namespace [System::Collections::Generic](../../)

@@ -24,7 +24,7 @@ enum class PrintAction
 | PrintToPreview | 1 | [Printing](../) 预览。 |
 | PrintToPrinter | 2 | [Printing](../) 到打印机。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Printing](../)
 * Library [Aspose.Font for C++](../../)

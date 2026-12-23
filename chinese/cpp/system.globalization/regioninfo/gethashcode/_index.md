@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/regioninfo/gethashcode/
 ## RegionInfo::GetHashCode method
 
 
-C# [Object.GetHashCode()](../../../system/object/gethashcode/) 方法的类似实现。支持对自定义对象进行哈希处理。
+相当于 C# 的 [Object.GetHashCode()](../../../system/object/gethashcode/) 方法。支持对自定义对象进行哈希。
 
 ```cpp
 int System::Globalization::RegionInfo::GetHashCode() const override
@@ -21,7 +21,7 @@ int System::Globalization::RegionInfo::GetHashCode() const override
 
 由相应类计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)

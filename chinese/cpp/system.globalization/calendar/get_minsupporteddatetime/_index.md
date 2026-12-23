@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_MinSupportedDateTime 方法"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::get_MinSupportedDateTime 方法。日历在 C++ 中支持的最小时间点。"
+description: "System::Globalization::Calendar::get_MinSupportedDateTime 方法。 在 C++ 中日历支持的最小时间点。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.globalization/calendar/get_minsupporteddatetime/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/calendar/get_minsupporteddatetime/
 virtual DateTime System::Globalization::Calendar::get_MinSupportedDateTime() const =0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/lastmodified/
 ## LastModified field
 
 
-该 'Last-Modified' 头部名称。
+该 'Last-Modified' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::LastModified
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

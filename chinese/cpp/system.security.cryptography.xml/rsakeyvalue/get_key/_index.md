@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/rsakeyvalue/get_key/
 SharedPtr<RSA> System::Security::Cryptography::Xml::RSAKeyValue::get_Key()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RSA](../../../system.security.cryptography/rsa/)

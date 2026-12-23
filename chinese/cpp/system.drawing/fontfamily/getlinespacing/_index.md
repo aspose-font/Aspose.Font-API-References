@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::GetLineSpacing 方法"
+title: "System::Drawing::FontFamily::GetLineSpacing method"
 linktitle: "GetLineSpacing"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::FontFamily::GetLineSpacing 方法。返回当前对象所表示的字体族在指定字体样式下的行间距（C++）。"
+description: "System::Drawing::FontFamily::GetLineSpacing 方法。返回当前对象所表示的字体系列在指定字体样式下的行间距（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.drawing/fontfamily/getlinespacing/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/fontfamily/getlinespacing/
 ## FontFamily::GetLineSpacing method
 
 
-返回当前对象所表示的字体族在指定字体样式下的行间距。
+返回当前对象所表示的字体系列在指定字体样式下的行间距。
 
 ```cpp
 int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
@@ -23,9 +23,9 @@ int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
 
 ### ReturnValue
 
-当前对象所表示的字体族在指定字体样式下的行间距。
+当前对象所表示的字体系列在指定字体样式下的行间距。
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../fontstyle/)
 * Class [FontFamily](../)

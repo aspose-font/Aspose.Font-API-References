@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReaderSettings::Reset 方法。将设置类的成员重置为其默认值（C++）。"
+description: "System::Xml::XmlReaderSettings::Reset 方法。将设置类的成员重置为其默认值，适用于 C++。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.xml/xmlreadersettings/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/reset/
 void System::Xml::XmlReaderSettings::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

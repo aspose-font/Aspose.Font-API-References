@@ -20,10 +20,10 @@ enum class GlyphIdType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| ASCIIStringName | 0 | ASCII 字形名称。 |
+| ASCIIStringName | 0 | ASCII 字符串字形名称。 |
 | Int32Index | 1 | 整数字形索引。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Glyphs](../)
 * Library [Aspose.Font for C++](../../)

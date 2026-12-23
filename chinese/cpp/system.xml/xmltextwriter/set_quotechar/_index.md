@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::set_QuoteChar(char16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char16_t | 要设置的值。 |
+| value | char16_t | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::TryParse 方法"
 linktitle: "TryParse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::TryParse 方法。尝试使用指定的格式提供程序和格式样式在 C++ 中将指定的字符串转换为 DateTimeOffset 对象。"
+description: "System::DateTimeOffset::TryParse 方法。尝试在 C++ 中使用指定的格式提供程序和格式样式将指定的字符串转换为 DateTimeOffset 对象。"
 type: docs
 weight: 5700
 url: /zh/cpp/system/datetimeoffset/tryparse/
@@ -21,20 +21,19 @@ static bool System::DateTimeOffset::TryParse(const String &input, const SharedPt
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) 用于转换。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 格式提供程序。 |
-| styles | Globalization::DateTimeStyles | 日期和时间格式化样式。 |
-| result | DateTimeOffset\& | [DateTimeOffset](../) 与 **input** 等价。 |
+| 样式 | Globalization::DateTimeStyles | 日期和时间的格式化样式。 |
+| result | DateTimeOffset\& | [DateTimeOffset](../) 等价于 **input** 的对象。 |
 
 ### ReturnValue
 
 如果 **input** 转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,16 +50,15 @@ static bool System::DateTimeOffset::TryParse(const String &input, DateTimeOffset
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) 用于转换。 |
-| result | DateTimeOffset\& | [DateTimeOffset](../) 与 **input** 等价。 |
+| result | DateTimeOffset\& | [DateTimeOffset](../) 等价于 **input** 的对象。 |
 
 ### ReturnValue
 
 如果 **input** 转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

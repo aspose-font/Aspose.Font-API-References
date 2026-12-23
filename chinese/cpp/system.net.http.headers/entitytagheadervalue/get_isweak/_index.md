@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak 方法"
 linktitle: "get_IsWeak"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak 方法。获取一个值，指示当前实例在 C++ 中是否为弱验证器。"
+description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak 方法。 获取指示当前实例是否为弱验证器的值（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/entitytagheadervalue/get_isweak/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/entitytagheadervalue/get_isweak/
 ## EntityTagHeaderValue::get_IsWeak method
 
 
-获取一个值，用于指示当前实例是否为弱验证器。
+获取指示当前实例是否为弱验证器的值。
 
 ```cpp
 bool System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak()
@@ -21,7 +21,7 @@ bool System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak()
 
 指示当前实例是否为弱验证器的值。
 
-## 另见
+## 另请参阅
 
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

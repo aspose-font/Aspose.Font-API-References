@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/colorblend/colorblend/
 System::Drawing::Drawing2D::ColorBlend::ColorBlend()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ColorBlend](../)
 * Namespace [System::Drawing::Drawing2D](../../)
@@ -35,7 +35,7 @@ System::Drawing::Drawing2D::ColorBlend::ColorBlend(int count)
 | --- | --- | --- |
 | count | int | Colors 和 Positions 数组中的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [ColorBlend](../)
 * Namespace [System::Drawing::Drawing2D](../../)

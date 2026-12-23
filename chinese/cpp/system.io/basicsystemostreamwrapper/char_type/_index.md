@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemostreamwrapper/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::char_type = Elem
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/asciiencoding/ascii_code_page/
 ## ASCII_CODE_PAGE field
 
 
-RTTI。
+RTTI.
 
 ```cpp
 static int System::Text::ASCIIEncoding::ASCII_CODE_PAGE
@@ -19,8 +19,8 @@ static int System::Text::ASCIIEncoding::ASCII_CODE_PAGE
 ## 备注
 
 
-由 [Windows](../../../system.windows/) 用于 \"ASCII\" 的魔数。
-## 另见
+由 [Windows](../../../system.windows/) 用于 "ASCII" 的魔数。
+## 另请参阅
 
 * Class [ASCIIEncoding](../)
 * Namespace [System::Text](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::GetTypoLineGap 方法"
 linktitle: "GetTypoLineGap"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontMetrics::GetTypoLineGap 方法。返回特定字体大小的行间距（在 C++ 中）。"
+description: "Aspose::Font::FontMetrics::GetTypoLineGap 方法。返回特定 Font 大小的行间距，适用于 C++。"
 type: docs
 weight: 1800
 url: /zh/cpp/aspose.font/fontmetrics/gettypolinegap/
@@ -25,7 +25,7 @@ double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
 
 行间距值。
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

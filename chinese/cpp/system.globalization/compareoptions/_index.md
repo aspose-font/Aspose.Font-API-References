@@ -20,7 +20,7 @@ enum class CompareOptions : int32_t
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 无 | 0 | 无特殊选项。 |
+| 无 | 0 | 没有特殊选项。 |
 | IgnoreCase | 1 | 忽略大小写。 |
 | IgnoreNonSpace | 2 | 忽略非间距组合字符，例如变音符号。 |
 | IgnoreSymbols | 4 | 包括空格、标点符号等。 |
@@ -28,9 +28,9 @@ enum class CompareOptions : int32_t
 | IgnoreWidth | 16 | 在比较字符串时忽略字符宽度。 |
 | OrdinalIgnoreCase | 268435456 | 忽略大小写差异的序数比较。 |
 | StringSort | 536870912 | 使用字符串排序算法比较字符。 |
-| Ordinal | 1073741824 | 在第一次比较时直接比较 UTF 代码。 |
+| Ordinal | 1073741824 | 首次比较时直接比较 UTF 代码。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::get_To 方法"
 linktitle: "get_To"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::get_To 方法。返回数据发送必须停止的位置（在 C++ 中）。"
+description: "System::Net::Http::Headers::RangeItemHeaderValue::get_To 方法。返回在 C++ 中数据发送必须停止的位置。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/rangeitemheadervalue/get_to/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/rangeitemheadervalue/get_to/
 ## RangeItemHeaderValue::get_To method
 
 
-返回数据发送必须停止的位置。
+返回必须停止发送数据的位置。
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::RangeItemHeaderValue::get_To()
@@ -21,7 +21,7 @@ Nullable<int64_t> System::Net::Http::Headers::RangeItemHeaderValue::get_To()
 
 数据发送必须停止的位置。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [RangeItemHeaderValue](../)

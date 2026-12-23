@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::IsReadOnly 方法"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::IsReadOnly 方法。将集合标记为只读（在 C++ 中）。"
+description: "System::Text::RegularExpressions::GroupCollection::IsReadOnly 方法。将集合标记为只读（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.text.regularexpressions/groupcollection/isreadonly/
@@ -21,7 +21,7 @@ bool System::Text::RegularExpressions::GroupCollection::IsReadOnly() const
 
 始终返回 true。
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

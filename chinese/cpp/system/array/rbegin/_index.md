@@ -4,13 +4,13 @@ linktitle: "rbegin"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::rbegin 方法。返回一个反向迭代器，指向反转容器的第一个元素。它对应于未反转容器的最后一个元素。如果容器为空，返回的迭代器等于 C++ 中的 rend()。"
 type: docs
-weight: 3600
+weight: 3700
 url: /zh/cpp/system/array/rbegin/
 ---
 ## Array::rbegin() const method
 
 
-返回一个指向反向容器第一个元素的逆向迭代器。它对应于非反向容器的最后一个元素。如果容器为空，返回的迭代器等于 [rend()](../rend/)。
+返回一个指向已反转容器第一个元素的逆向迭代器。它对应于未反转容器的最后一个元素。如果容器为空，返回的迭代器等于 [rend()](../rend/)。
 
 ```cpp
 const_reverse_iterator System::Array<T>::rbegin() const noexcept
@@ -19,9 +19,9 @@ const_reverse_iterator System::Array<T>::rbegin() const noexcept
 
 ### ReturnValue
 
-指向 const 限定容器最后一个元素的迭代器。
+一个指向 const 限定容器最后一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_reverse_iterator](../const_reverse_iterator/)
 * Class [Array](../)
@@ -30,7 +30,7 @@ const_reverse_iterator System::Array<T>::rbegin() const noexcept
 ## Array::rbegin() method
 
 
-返回一个指向反向容器第一个元素的逆向迭代器。它对应于非反向容器的最后一个元素。如果容器为空，返回的迭代器等于 [rend()](../rend/)。
+返回一个指向已反转容器第一个元素的逆向迭代器。它对应于未反转容器的最后一个元素。如果容器为空，返回的迭代器等于 [rend()](../rend/)。
 
 ```cpp
 reverse_iterator System::Array<T>::rbegin() noexcept
@@ -39,9 +39,9 @@ reverse_iterator System::Array<T>::rbegin() noexcept
 
 ### ReturnValue
 
-指向容器最后一个元素的迭代器。
+一个指向容器最后一个元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [reverse_iterator](../reverse_iterator/)
 * Class [Array](../)

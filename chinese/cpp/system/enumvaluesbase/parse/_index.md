@@ -2,7 +2,7 @@
 title: "System::EnumValuesBase::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EnumValuesBase::Parse 方法。返回一个对象，该对象表示具有指定名称的指定枚举类型的枚举常量的值（C++）。"
+description: "System::EnumValuesBase::Parse 方法。返回一个对象，该对象表示在 C++ 中指定枚举类型的具有指定名称的枚举常量的值。"
 type: docs
 weight: 400
 url: /zh/cpp/system/enumvaluesbase/parse/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/enumvaluesbase/parse/
 ## EnumValuesBase::Parse method
 
 
-返回一个对象，该对象表示具有指定名称的指定枚举类型的枚举常量值。
+返回一个对象，表示具有指定名称的指定枚举类型的枚举常量的值。
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, const String &str, bool ignoreCase)
@@ -21,13 +21,13 @@ static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, con
 | --- | --- | --- |
 | type | const TypeInfo\& | 表示要返回的枚举值类型的 [TypeInfo](../../typeinfo/) 对象 |
 | str | const String\& | 枚举常量的名称 |
-| ignoreCase | bool | 指定在解释枚举常量名称时是否应忽略大小写。 |
+| ignoreCase | bool | 指定在解释枚举常量名称时是否应忽略大小写 |
 
 ### ReturnValue
 
 一个对象，表示名称在 **str** 中指定的枚举常量的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

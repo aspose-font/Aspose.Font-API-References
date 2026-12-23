@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::GetNearestColor 方法"
+title: "System::Drawing::Graphics::GetNearestColor method"
 linktitle: "GetNearestColor"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Graphics::GetNearestColor 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ Color System::Drawing::Graphics::GetNearestColor(Color color)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [Graphics](../)

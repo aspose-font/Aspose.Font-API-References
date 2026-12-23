@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::set_Connection 方法"
 linktitle: "set_Connection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::set_Connection 方法。获取与命令关联的 C++ 数据库连接。"
+description: "System::Data::Common::DbCommand::set_Connection 方法。获取与命令关联的数据库连接（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.data.common/dbcommand/set_connection/
@@ -19,9 +19,9 @@ virtual void System::Data::Common::DbCommand::set_Connection(SharedPtr<System::D
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SharedPtr\<System::Data::Common::DbConnection\> | 数据库连接。 |
+| value | SharedPtr\<System::Data::Common::DbConnection\> | 数据库连接。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DbConnection](../../dbconnection/)

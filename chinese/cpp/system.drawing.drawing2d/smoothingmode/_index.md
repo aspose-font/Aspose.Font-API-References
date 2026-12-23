@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::SmoothingMode 枚举"
 linktitle: "SmoothingMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::SmoothingMode 枚举。指定在 C++ 中对线条、曲线以及填充区域的边缘应用何种平滑（抗锯齿）类型。"
+description: "System::Drawing::Drawing2D::SmoothingMode 枚举。指定在 C++ 中对线条、曲线和填充区域的边缘应用何种平滑（抗锯齿）处理。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.drawing.drawing2d/smoothingmode/
@@ -20,14 +20,14 @@ enum class SmoothingMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Invalid | n/a | 无效值。 |
-| 默认 | n/a | 默认模式，不使用抗锯齿。 |
+| 无效 | n/a | 无效值。 |
+| Default | n/a | 默认模式，不进行抗锯齿。 |
 | HighSpeed | n/a | 无抗锯齿，高速。 |
 | HighQuality | n/a | 抗锯齿渲染，低速。 |
 | 无 | n/a | 无抗锯齿。 |
 | AntiAlias | n/a | 抗锯齿渲染。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

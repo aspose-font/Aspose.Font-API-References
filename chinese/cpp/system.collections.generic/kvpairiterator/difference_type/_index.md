@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KVPairIterator::difference_type typedef"
 linktitle: "difference_type"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 System::Collections::Generic::KVPairIterator 类的 System::Collections::Generic::KVPairIterator::difference_type typedef。"
+description: "如何在 C++ 中使用 System::Collections::Generic::KVPairIterator 类的 difference_type typedef。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/kvpairiterator/difference_type/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/kvpairiterator/difference_type/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::difference_type =  std::ptrdiff_t
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::difference_type = std::ptrdiff_t
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)

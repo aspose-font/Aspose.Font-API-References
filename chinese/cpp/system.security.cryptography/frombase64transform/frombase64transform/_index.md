@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/frombase64transform/frombase64transfor
 System::Security::Cryptography::FromBase64Transform::FromBase64Transform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FromBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -35,7 +35,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBas
 | --- | --- | --- |
 | 空白字符 | FromBase64TransformMode | 指定是否使用空白字符处理模式 |
 
-## 另见
+## 另请参阅
 
 * Enum [FromBase64TransformMode](../../frombase64transformmode/)
 * Class [FromBase64Transform](../)

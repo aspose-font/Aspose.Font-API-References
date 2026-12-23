@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/assembly/assembly/
 System::Reflection::Assembly::Assembly()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/characterrange/get_first/
 int32_t System::Drawing::CharacterRange::get_First() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)

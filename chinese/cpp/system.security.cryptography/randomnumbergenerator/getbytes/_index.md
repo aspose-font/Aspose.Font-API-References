@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RandomNumberGenerator::GetBytes 方法"
 linktitle: "GetBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes 方法。用随机字节填充 C++ 中现有的数组元素。"
+description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes 方法。用随机字节填充现有数组元素（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
@@ -21,7 +21,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 | --- | --- | --- |
 | 字节 | ArrayPtr\<uint8_t\> | 要填充的字节数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RandomNumberGenerator](../)
@@ -43,7 +43,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 | offset | int | 切片起始索引。 |
 | count | int | 切片大小。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RandomNumberGenerator](../)
@@ -63,7 +63,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 | --- | --- | --- |
 | 字节 | System::Details::ArrayView\<uint8_t\> | 要填充的字节数组视图。 |
 
-## 另见
+## 另请参阅
 
 * Class [RandomNumberGenerator](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -80,11 +80,11 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 字节 | System::Details::ArrayView\<uint8_t\> | 字节数组视图用于填充切片。 |
+| 字节 | System::Details::ArrayView\<uint8_t\> | 要填充切片的字节数组视图。 |
 | offset | int | 切片起始索引。 |
 | count | int | 切片大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [RandomNumberGenerator](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -103,7 +103,7 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 | --- | --- | --- |
 | 字节 | System::Details::StackArray\<uint8_t, N\>\& | 要填充的字节栈数组。 |
 
-## 另见
+## 另请参阅
 
 * Class [RandomNumberGenerator](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -120,11 +120,11 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 字节 | System::Details::StackArray\<uint8_t, N\>\& | 字节栈数组用于填充切片。 |
+| 字节 | System::Details::StackArray\<uint8_t, N\>\& | 要填充切片的字节栈数组。 |
 | offset | int | 切片起始索引。 |
 | count | int | 切片大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [RandomNumberGenerator](../)
 * Namespace [System::Security::Cryptography](../../)

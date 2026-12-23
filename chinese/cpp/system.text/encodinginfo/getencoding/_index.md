@@ -2,7 +2,7 @@
 title: "System::Text::EncodingInfo::GetEncoding 方法"
 linktitle: "GetEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncodingInfo::GetEncoding 方法。 在 C++ 中获取由信息描述的编码。"
+description: "System::Text::EncodingInfo::GetEncoding 方法。获取 C++ 中由信息描述的编码。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text/encodinginfo/getencoding/
@@ -21,7 +21,7 @@ EncodingPtr System::Text::EncodingInfo::GetEncoding()
 
 [Encoding](../../encoding/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [EncodingInfo](../)

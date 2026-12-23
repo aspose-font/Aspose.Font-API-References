@@ -21,7 +21,7 @@ System::Net::Http::Headers::HttpContentHeaders::HttpContentHeaders(HeaderFunc<Nu
 | --- | --- | --- |
 | calculateLengthFunc | HeaderFunc\<Nullable\<int64_t\>\> | 用于计算内容长度的函数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [HeaderFunc](../../headerfunc/)
 * Class [Nullable](../../../system/nullable/)

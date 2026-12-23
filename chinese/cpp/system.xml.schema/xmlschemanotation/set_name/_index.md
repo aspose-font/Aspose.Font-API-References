@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemanotation/set_name/
 ## XmlSchemaNotation::set_Name method
 
 
-设置符号的名称。
+设置标记的名称。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaNotation::set_Name(const String &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaNotation::set_Name(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaNotation](../)

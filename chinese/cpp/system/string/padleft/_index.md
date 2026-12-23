@@ -2,9 +2,9 @@
 title: "System::String::PadLeft 方法"
 linktitle: "PadLeft"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::PadLeft 方法。 在 C++ 中为原始字符串的左侧添加填充。"
+description: "System::String::PadLeft 方法。在 C++ 中向原始字符串左侧添加填充。"
 type: docs
-weight: 3500
+weight: 3600
 url: /zh/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
@@ -19,16 +19,15 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| totalWidth | int | 要插入的填充字符数量。 |
+| totalWidth | int | 要插入的填充字符数。 |
 | c | char_t | 填充字符。 |
 
 ### ReturnValue
 
 [String](../) with padding inserted.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

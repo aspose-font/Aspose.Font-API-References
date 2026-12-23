@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute 构造函数"
 linktitle: "XmlSchemaAnyAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute 构造函数。初始化 XmlSchemaAnyAttribute 类的新实例（C++）。"
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute 构造函数。初始化 XmlSchemaAnyAttribute 类的一个新实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/xmlschemaanyattribute/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/xmlschemaanyattribute/
 ## XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructor
 
 
-初始化 [XmlSchemaAnyAttribute](../) 类的新实例。
+初始化 [XmlSchemaAnyAttribute](../) 类的一个新实例。
 
 ```cpp
 System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnyAttribute](../)
 * Namespace [System::Xml::Schema](../../)

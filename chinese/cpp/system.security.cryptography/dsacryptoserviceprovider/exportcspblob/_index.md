@@ -25,7 +25,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::ExportCsp
 
 包含密钥信息的 blob。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)

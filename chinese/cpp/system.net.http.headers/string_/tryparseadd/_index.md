@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/tryparseadd/
 bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::TryParseAdd(String input)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [String >](../)

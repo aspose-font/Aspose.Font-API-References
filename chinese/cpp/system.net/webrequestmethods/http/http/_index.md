@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Http::Http 构造函数"
 linktitle: "Http"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequestMethods::Http::Http 构造函数。已删除的 C++ 默认构造函数。"
+description: "System::Net::WebRequestMethods::Http::Http 构造函数。已删除的默认构造函数（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/webrequestmethods/http/http/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webrequestmethods/http/http/
 System::Net::WebRequestMethods::Http::Http()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Http](../)
 * Class [WebRequestMethods](../../)

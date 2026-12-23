@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Host 字段"
 linktitle: "Host"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::Host 字段。C++ 中的 ''Host'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::Host 字段. C++ 中的 ''Host'' 标头名称。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.net/httpknownheadernames/host/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/host/
 ## Host field
 
 
-该 'Host' 标头名称。
+'Host' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Host
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

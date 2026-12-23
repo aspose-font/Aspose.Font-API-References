@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/get_textrenderinghint/
 Text::TextRenderingHint System::Drawing::Graphics::get_TextRenderingHint()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * Class [Graphics](../)

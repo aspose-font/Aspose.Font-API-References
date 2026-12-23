@@ -21,7 +21,7 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ‘Trailer’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

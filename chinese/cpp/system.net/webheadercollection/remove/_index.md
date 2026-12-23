@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebHeaderCollection::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebHeaderCollection::Remove 方法。移除在 C++ 中指定 request''s 标头。"
+description: "System::Net::WebHeaderCollection::Remove 方法。 在 C++ 中移除指定请求的头部。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net/webheadercollection/remove/
@@ -19,9 +19,9 @@ void System::Net::WebHeaderCollection::Remove(HttpRequestHeader header)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpRequestHeader | 要移除的标头。 |
+| header | HttpRequestHeader | 要删除的标头。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpRequestHeader](../../httprequestheader/)
 * Class [WebHeaderCollection](../)
@@ -39,9 +39,9 @@ void System::Net::WebHeaderCollection::Remove(HttpResponseHeader header)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpResponseHeader | 要移除的标头。 |
+| header | HttpResponseHeader | 要删除的标头。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpResponseHeader](../../httpresponseheader/)
 * Class [WebHeaderCollection](../)
@@ -59,9 +59,9 @@ void System::Net::WebHeaderCollection::Remove(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebHeaderCollection](../)

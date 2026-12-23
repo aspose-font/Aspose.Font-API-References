@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transformchain/transformchain/
 System::Security::Cryptography::Xml::TransformChain::TransformChain()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransformChain](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/color/toargb/
 int System::Drawing::Color::ToArgb() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading/threadpool/setmaxthreads/
 ## ThreadPool::SetMaxThreads method
 
 
-设置池拥有的线程数量。
+设置池拥有的线程数。
 
 ```cpp
 static bool System::Threading::ThreadPool::SetMaxThreads(int wt, int cpt)
@@ -19,14 +19,14 @@ static bool System::Threading::ThreadPool::SetMaxThreads(int wt, int cpt)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 工作线程 | int | 工作线程的最大数量。 |
-| cpt | int | 最大数量的 [IO](../../../system.io/) 线程。 |
+| wt | int | 最大工作线程数。 |
+| cpt | int | 最大 [IO](../../../system.io/) 线程数。 |
 
 ### ReturnValue
 
-如果参数被接受则为 True，否则为 false。
+如果接受参数则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)

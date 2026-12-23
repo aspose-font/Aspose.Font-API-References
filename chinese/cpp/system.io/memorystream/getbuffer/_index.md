@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/memorystream/getbuffer/
 virtual ArrayPtr<uint8_t> System::IO::MemoryStream::GetBuffer()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [MemoryStream](../)

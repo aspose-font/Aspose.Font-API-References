@@ -21,17 +21,17 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
-| 小时 | int | 小时. |
-| 分钟 | int | 分钟. |
-| 秒 | int | 秒. |
-| 毫秒 | int | 毫秒. |
+| 天 | int | 天。 |
+| 小时 | int | 小时。 |
+| 分钟 | int | 分钟。 |
+| 秒 | int | 秒。 |
+| 毫秒 | int | 毫秒。 |
 
 ### ReturnValue
 
 [DateTime](../../../system/datetime/) object that has specified components.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)
@@ -51,18 +51,18 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
-| 小时 | int | 小时. |
-| 分钟 | int | 分钟. |
-| 秒 | int | 秒. |
-| 毫秒 | int | 毫秒. |
+| 天 | int | 天。 |
+| 小时 | int | 小时。 |
+| 分钟 | int | 分钟。 |
+| 秒 | int | 秒。 |
+| 毫秒 | int | 毫秒。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 [DateTime](../../../system/datetime/) object that has specified components.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

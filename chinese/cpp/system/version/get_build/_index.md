@@ -2,7 +2,7 @@
 title: "System::Version::get_Build 方法"
 linktitle: "get_Build"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::get_Build 方法。返回 C++ 中的构建号。"
+description: "System::Version::get_Build 方法. 返回 C++ 中的生成号。"
 type: docs
 weight: 400
 url: /zh/cpp/system/version/get_build/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/get_build/
 int System::Version::get_Build() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version](../)
 * Namespace [System](../../)

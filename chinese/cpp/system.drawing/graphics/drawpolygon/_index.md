@@ -20,9 +20,9 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 绘制多边形时使用的笔 |
-| points | const ArrayPtr\<Point\>\& | 定义多边形的顶点的 [Array](../../../system/array/) |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) 定义多边形的顶点数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -44,9 +44,9 @@ void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const Arr
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 笔 | const SharedPtr\<Pen\>\& | 绘制多边形时使用的笔 |
-| points | const ArrayPtr\<PointF\>\& | 定义多边形的顶点的 [Array](../../../system/array/) |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) 定义多边形的顶点数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_AllowAutoRedirect 方法"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::set_AllowAutoRedirect 方法。设置一个指示请求是否应遵循重定向的值（在 C++ 中）。"
+description: "System::Net::HttpWebRequest::set_AllowAutoRedirect 方法。设置一个值，指示请求是否应在 C++ 中遵循重定向。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.net/httpwebrequest/set_allowautoredirect/
@@ -19,9 +19,9 @@ virtual void System::Net::HttpWebRequest::set_AllowAutoRedirect(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

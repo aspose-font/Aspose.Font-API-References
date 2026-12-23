@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/copyto/
 virtual void System::Windows::Forms::Control::ControlCollection::CopyTo(System::ArrayPtr<System::SharedPtr<Control>> array, int arrayIndex) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../../system/sharedptr/)

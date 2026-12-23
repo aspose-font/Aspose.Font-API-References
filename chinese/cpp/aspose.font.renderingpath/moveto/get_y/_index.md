@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::MoveTo::get_Y 方法"
 linktitle: "get_Y"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::MoveTo::get_Y 方法。获取坐标 y 在 C++ 中。"
+description: "Aspose::Font::RenderingPath::MoveTo::get_Y 方法。获取 C++ 中的坐标 y。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.renderingpath/moveto/get_y/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/moveto/get_y/
 double Aspose::Font::RenderingPath::MoveTo::get_Y() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MoveTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

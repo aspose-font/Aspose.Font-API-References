@@ -19,13 +19,13 @@ static String System::Xml::XmlConvert::DecodeName(const String &name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 要转换的名称。 |
+| name | const String\& | 要转换的名称。 |
 
 ### ReturnValue
 
 已解码的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

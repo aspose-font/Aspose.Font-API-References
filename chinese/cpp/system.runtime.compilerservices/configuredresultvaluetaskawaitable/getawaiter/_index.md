@@ -13,12 +13,12 @@ url: /zh/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 
 
 ```cpp
-Runtime::CompilerServices::ResultTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
+Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ResultTaskAwaiter](../../resulttaskawaiter/)
+* Class [ResultValueTaskAwaiter](../../resultvaluetaskawaiter/)
 * Class [ConfiguredResultValueTaskAwaitable](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

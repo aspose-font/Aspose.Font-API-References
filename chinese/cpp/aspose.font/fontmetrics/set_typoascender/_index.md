@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontmetrics/set_typoascender/
 void Aspose::Font::FontMetrics::set_TypoAscender(double value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontMetrics](../)
 * Namespace [Aspose::Font](../../)

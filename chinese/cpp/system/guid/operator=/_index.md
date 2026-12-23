@@ -25,9 +25,8 @@ Guid & System::Guid::operator=(const Guid &guid)
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

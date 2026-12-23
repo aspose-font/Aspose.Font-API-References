@@ -27,13 +27,18 @@ class Timer : public System::ComponentModel::Component
 | [get_Interval](./get_interval/)() const | 获取计时器间隔。 |
 | [get_IsStopped](./get_isstopped/)() const | 检查计时器是否已停止。 |
 | [set_AutoReset](./set_autoreset/)(bool) | 将计时器设置为自动重置模式或关闭该模式。 |
-| [set_Enabled](./set_enabled/)(bool) | 启动或停止计时器。如果计时器已经在执行，启动计时器不会重新计时。 |
+| [set_Enabled](./set_enabled/)(bool) | 启动或停止计时器。如果计时器已在运行，启动计时器不会重新计时。 |
 | [set_Interval](./set_interval/)(double) | 设置计时器间隔。 |
-| [Start](./start/)() | 启动计时器。如果计时器已经在执行，计时不会重新开始。 |
+| [Start](./start/)() | 启动计时器。如果计时器已经在运行，则不会重新计时。 |
 | [Stop](./stop/)() | 停止计时器。 |
 | [Timer](./timer/)() | RTTI 信息。 |
-| [Timer](./timer/)(double) | 构造具有指定间隔的已停止计时器。 |
-## 另见
+| [Timer](./timer/)(double) | 使用指定的间隔构造已停止的计时器。 |
+## 字段
+
+| 字段 | 描述 |
+| --- | --- |
+| [Elapsed](./elapsed/) | 计时器调用的回调函数。 |
+## 另请参阅
 
 * Class [Component](../../system.componentmodel/component/)
 * Namespace [System::Timers](../)

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_CommentUri 方法"
 linktitle: "get_CommentUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::get_CommentUri 方法。获取 ''CommentURL'' 属性的值（C++）。"
+description: "System::Net::Cookie::get_CommentUri 方法。获取 C++ 中 ''CommentURL'' 属性的值。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/cookie/get_commenturi/
@@ -19,9 +19,9 @@ System::SharedPtr<Uri> System::Net::Cookie::get_CommentUri() const
 
 ### ReturnValue
 
-'CommentURL' 属性的值。
+‘CommentURL’ 属性的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

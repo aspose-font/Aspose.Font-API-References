@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault 方法"
 linktitle: "LINQ_ElementAtOrDefault"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault 方法。返回 C++ 中序列中指定索引处的元素。"
+description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault 方法。返回序列中指定索引处的元素（C++）。"
 type: docs
-weight: 1400
+weight: 1600
 url: /zh/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
@@ -19,13 +19,13 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于获取元素。 |
 
 ### ReturnValue
 
-如果未找到，则返回指定索引处的元素或默认构造的值。
+指定索引处的元素，若未找到则返回默认构造的值。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)

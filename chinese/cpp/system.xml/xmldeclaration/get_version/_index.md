@@ -21,7 +21,7 @@ String System::Xml::XmlDeclaration::get_Version()
 
 该值始终为 **1.0**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

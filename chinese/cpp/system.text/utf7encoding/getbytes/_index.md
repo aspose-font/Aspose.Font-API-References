@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/utf7encoding/getbytes/
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars)
@@ -25,7 +25,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 [Buffer](../../../system/buffer/) that holds representation of characters being encoded.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -34,7 +34,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index) override
@@ -46,14 +46,14 @@ int System::Text::UTF7Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index,
 | chars | ArrayPtr\<char_t\> | 要编码的字符。 |
 | char_index | int | 字符切片起始位置。 |
 | char_count | int | 要转换的字符数。 |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| bytes | ArrayPtr\<uint8_t\> | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | byte_index | int | 输出缓冲区偏移量。 |
 
 ### ReturnValue
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -62,7 +62,7 @@ int System::Text::UTF7Encoding::GetBytes(ArrayPtr<char_t> chars, int char_index,
 ## UTF7Encoding::GetBytes(ArrayPtr\<char_t\>, int, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int index, int count)
@@ -79,7 +79,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 
 [Buffer](../../../system/buffer/) that holds representation of characters being encoded.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -88,7 +88,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 ## UTF7Encoding::GetBytes(const char_t *, int, uint8_t *, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(const char_t *chars, int char_count, uint8_t *bytes, int byte_count) override
@@ -99,14 +99,14 @@ int System::Text::UTF7Encoding::GetBytes(const char_t *chars, int char_count, ui
 | --- | --- | --- |
 | chars | const char_t * | 要编码的字符。 |
 | char_count | int | 要转换的字符数。 |
-| bytes | uint8_t * | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| bytes | uint8_t * | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | byte_count | int | 输出缓冲区大小。 |
 
 ### ReturnValue
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
@@ -114,7 +114,7 @@ int System::Text::UTF7Encoding::GetBytes(const char_t *chars, int char_count, ui
 ## UTF7Encoding::GetBytes(const String\&) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
@@ -123,13 +123,13 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| s | const String\& | [String](../../../system/string/) 用于编码。 |
+| s | const String\& | 用于编码的 [String](../../../system/string/)。 |
 
 ### ReturnValue
 
 [Buffer](../../../system/buffer/) that holds representation of characters being encoded.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -139,7 +139,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const String &s)
 ## UTF7Encoding::GetBytes(const String\&, int, int, ArrayPtr\<uint8_t\>, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 int System::Text::UTF7Encoding::GetBytes(const String &s, int char_index, int char_count, ArrayPtr<uint8_t> bytes, int byte_index) override
@@ -148,17 +148,17 @@ int System::Text::UTF7Encoding::GetBytes(const String &s, int char_index, int ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| s | const String\& | [String](../../../system/string/) 用于编码。 |
+| s | const String\& | 用于编码的 [String](../../../system/string/)。 |
 | char_index | int | 字符切片起始位置。 |
 | char_count | int | 要转换的字符数。 |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| bytes | ArrayPtr\<uint8_t\> | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | byte_index | int | 输出缓冲区偏移量。 |
 
 ### ReturnValue
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -168,7 +168,7 @@ int System::Text::UTF7Encoding::GetBytes(const String &s, int char_index, int ch
 ## UTF7Encoding::GetBytes(const System::Details::ArrayView\<char_t\>\&, int, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::ArrayView<char_t> &chars, int index, int count)
@@ -185,7 +185,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 
 [Buffer](../../../system/buffer/) that holds representation of characters being encoded.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -194,7 +194,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 ## UTF7Encoding::GetBytes(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -211,7 +211,7 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 
 [Buffer](../../../system/buffer/) that holds representation of characters being encoded.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -220,7 +220,7 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 ## UTF7Encoding::GetBytes(System::Details::ArrayView\<char_t\>, int, int, System::Details::ArrayView\<uint8_t\>, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> chars, int char_index, int char_count, System::Details::ArrayView<uint8_t> bytes, int byte_index)
@@ -232,14 +232,14 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 | chars | System::Details::ArrayView\<char_t\> | 要编码的字符。 |
 | char_index | int | 字符切片起始位置。 |
 | char_count | int | 要转换的字符数。 |
-| bytes | System::Details::ArrayView\<uint8_t\> | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| bytes | System::Details::ArrayView\<uint8_t\> | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | byte_index | int | 输出缓冲区偏移量。 |
 
 ### ReturnValue
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
@@ -247,7 +247,7 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 ## UTF7Encoding::GetBytes(System::Details::StackArray\<char_t, SC\>\&, int, int, System::Details::StackArray\<uint8_t, SB\>\&, int) method
 
 
-获取对字符缓冲区进行编码后产生的字节。
+获取对字符缓冲区编码后产生的字节。
 
 ```cpp
 template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::Details::StackArray<char_t, SC> &chars, int char_index, int char_count, System::Details::StackArray<uint8_t, SB> &bytes, int byte_index)
@@ -259,14 +259,14 @@ template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::D
 | chars | System::Details::StackArray\<char_t, SC\>\& | 要编码的字符。 |
 | char_index | int | 字符切片起始位置。 |
 | char_count | int | 要转换的字符数。 |
-| bytes | System::Details::StackArray\<uint8_t, SB\>\& | [Buffer](../../../system/buffer/) 用于放置字符。 |
+| bytes | System::Details::StackArray\<uint8_t, SB\>\& | 用于放置字符的 [Buffer](../../../system/buffer/)。 |
 | byte_index | int | 输出缓冲区偏移量。 |
 
 ### ReturnValue
 
 已写入的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

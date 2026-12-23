@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::Contains 方法。检查项目是否存在于 C++ 中的集合。"
+description: "System::Collections::Specialized::NameValueCollection::Contains 方法。检查项是否存在于 C++ 中的集合。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.specialized/namevaluecollection/contains/
@@ -19,13 +19,13 @@ virtual bool System::Collections::Specialized::NameValueCollection::Contains(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const String\& | 要查找的。 |
+| item | const String\& | 要查找的。 |
 
 ### ReturnValue
 
-如果项目存在则为 true，否则为 false。
+如果项存在则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::EncodingDecoder::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncodingDecoder::Convert 方法。将字节转换为字符（在 C++ 中）。"
+description: "System::Text::EncodingDecoder::Convert 方法。将字节转换为 C++ 中的字符。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/encodingdecoder/convert/
@@ -28,9 +28,9 @@ void System::Text::EncodingDecoder::Convert(ArrayPtr<uint8_t> bytes, int byteInd
 | flush | bool | 如果为 true，则在计算后清除内部解码器状态。 |
 | bytesUsed | int\& | 用于存储已读取字节计数的变量引用。 |
 | charsUsed | int\& | 用于存储已写入字符计数的变量引用。 |
-| completed | bool\& | 如果输入缓冲区已耗尽则设为 true，否则设为 false 的变量引用。 |
+| completed | bool\& | 引用变量，如果输入缓冲区已耗尽则设为 true，否则设为 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [EncodingDecoder](../)
@@ -55,9 +55,9 @@ void System::Text::EncodingDecoder::Convert(const uint8_t *bytes, int byteCount,
 | flush | bool | 如果为 true，则在计算后清除内部解码器状态。 |
 | bytesUsed | int\& | 用于存储已读取字节计数的变量引用。 |
 | charsUsed | int\& | 用于存储已写入字符计数的变量引用。 |
-| completed | bool\& | 如果输入缓冲区已耗尽则设为 true，否则设为 false 的变量引用。 |
+| completed | bool\& | 引用变量，如果输入缓冲区已耗尽则设为 true，否则设为 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [EncodingDecoder](../)
 * Namespace [System::Text](../../)

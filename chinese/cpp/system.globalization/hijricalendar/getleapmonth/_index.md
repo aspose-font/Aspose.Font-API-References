@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -38,9 +38,9 @@ int System::Globalization::HijriCalendar::GetLeapMonth(int year, int era) const 
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)

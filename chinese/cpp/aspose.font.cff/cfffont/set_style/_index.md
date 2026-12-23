@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::set_Style 方法"
 linktitle: "set_Style"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Cff::CffFont::set_Style 方法。设置字体样式。这是由 C++ 中的字体文件提供的原始字符串值。"
+description: "Aspose::Font::Cff::CffFont::set_Style 方法。设置字体样式。这是由字体文件提供的原始字符串值（C++）。"
 type: docs
 weight: 2300
 url: /zh/cpp/aspose.font.cff/cfffont/set_style/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cff/cfffont/set_style/
 void Aspose::Font::Cff::CffFont::set_Style(System::String value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CffFont](../)

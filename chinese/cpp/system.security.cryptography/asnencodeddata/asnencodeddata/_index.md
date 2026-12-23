@@ -19,9 +19,9 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | 以原始字节格式编码的数据。 |
+| raw_data | const ByteArrayPtr\& | 原始字节格式的编码数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [AsnEncodedData](../)
@@ -39,15 +39,14 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<A
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) 用于复制数据的来源。 |
+| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) 用于复制数据的对象。 |
 ## 备注
 
 
 拷贝构造函数。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../)
 * Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,10 +62,10 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 编码数据的标识符。 |
-| raw_data | const ByteArrayPtr\& | 以原始字节格式编码的数据。 |
+| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 已编码数据的标识符。 |
+| raw_data | const ByteArrayPtr\& | 原始字节格式的编码数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../oid/)
@@ -86,10 +85,10 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oid | const String\& | [Object](../../../system/object/) 编码数据的标识符。 |
-| raw_data | const ByteArrayPtr\& | 以原始字节格式编码的数据。 |
+| oid | const String\& | [Object](../../../system/object/) 已编码数据的标识符。 |
+| raw_data | const ByteArrayPtr\& | 原始字节格式的编码数据。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Reader 方法"
 linktitle: "get_Reader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_Reader 方法。返回用于构造此 XmlValidatingReader 的 XmlReader（在 C++ 中）。"
+description: "System::Xml::XmlValidatingReader::get_Reader 方法。返回用于在 C++ 中构造此 XmlValidatingReader 的 XmlReader。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_reader/
@@ -21,7 +21,7 @@ SharedPtr<XmlReader> System::Xml::XmlValidatingReader::get_Reader()
 
 构造函数中指定的 [XmlReader](../../xmlreader/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../xmlreader/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/scopedculture/operator-_/
 Globalization::CultureInfo * System::ScopedCulture::operator->()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ScopedCulture](../)
@@ -31,7 +31,7 @@ Globalization::CultureInfo * System::ScopedCulture::operator->()
 const Globalization::CultureInfo * System::ScopedCulture::operator->() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ScopedCulture](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::Close 方法。将 C++ 中的 XmlReader::get_ReadState 更改为 Closed。"
+description: "System::Xml::XmlTextReader::Close 方法。在 C++ 中将 XmlReader::get_ReadState 更改为 Closed。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml/xmltextreader/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmltextreader/close/
 void System::Xml::XmlTextReader::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

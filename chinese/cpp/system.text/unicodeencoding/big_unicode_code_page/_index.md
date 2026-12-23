@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/unicodeencoding/big_unicode_code_page/
 static int System::Text::UnicodeEncoding::BIG_UNICODE_CODE_PAGE
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)

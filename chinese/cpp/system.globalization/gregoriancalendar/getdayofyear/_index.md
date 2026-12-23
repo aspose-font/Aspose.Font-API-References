@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDayOfYear 方法"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::GetDayOfYear 方法。获取指定时间点的年中的天数（在 C++ 中）。"
+description: "System::Globalization::GregorianCalendar::GetDayOfYear 方法。获取指定时间点的年度天数（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/gregoriancalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/gregoriancalendar/getdayofyear/
 ## GregorianCalendar::GetDayOfYear method
 
 
-获取指定时间点的年中天。
+获取指定时间点的年中天数。
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetDayOfYear(DateTime time) const override
@@ -23,9 +23,9 @@ int System::Globalization::GregorianCalendar::GetDayOfYear(DateTime time) const 
 
 ### ReturnValue
 
-传入时间点对应的一年中的第几天。
+传入时间点的年中天数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [GregorianCalendar](../)

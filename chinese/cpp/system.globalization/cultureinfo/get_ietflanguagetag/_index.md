@@ -21,7 +21,7 @@ String System::Globalization::CultureInfo::get_IetfLanguageTag() const
 
 语言标签。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)

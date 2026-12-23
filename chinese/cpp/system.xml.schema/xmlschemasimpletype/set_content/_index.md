@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleType::set_Content 方法"
 linktitle: "set_Content"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleType::set_Content 方法。在 C++ 中设置 XmlSchemaSimpleTypeUnion、XmlSchemaSimpleTypeList 或 XmlSchemaSimpleTypeRestriction 之一。"
+description: "System::Xml::Schema::XmlSchemaSimpleType::set_Content 方法。设置 C++ 中的 XmlSchemaSimpleTypeUnion、XmlSchemaSimpleTypeList 或 XmlSchemaSimpleTypeRestriction 之一。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemasimpletype/set_content/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemasimpletype/set_content/
 ## XmlSchemaSimpleType::set_Content method
 
 
-设置以下之一 [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/)、[XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/)、或 [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/)。
+设置以下之一：[XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/)、[XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/) 或 [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/)。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleType::set_Content(const SharedPtr<XmlSchemaSimpleTypeContent> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleType::set_Content(const SharedPtr<XmlSc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaSimpleTypeContent\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaSimpleTypeContent\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleTypeContent](../../xmlschemasimpletypecontent/)

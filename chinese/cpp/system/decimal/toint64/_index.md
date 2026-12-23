@@ -16,9 +16,8 @@ url: /zh/cpp/system/decimal/toint64/
 static int64_t System::Decimal::ToInt64(Decimal value)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

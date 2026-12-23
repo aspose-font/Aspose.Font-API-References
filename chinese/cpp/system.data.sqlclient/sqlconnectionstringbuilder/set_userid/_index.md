@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID 方法"
 linktitle: "set_UserID"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID 方法。设置用于连接的用户 ID（在 C++ 中）。"
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID 方法。设置用于连接的用户 ID，在 C++ 中使用。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_userid/
@@ -19,9 +19,9 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID(const Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 用户 ID 字符串。 |
+| value | const String\& | 用户 ID 字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SqlConnectionStringBuilder](../)

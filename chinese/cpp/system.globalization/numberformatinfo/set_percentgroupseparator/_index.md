@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator 方法"
 linktitle: "set_PercentGroupSeparator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator 方法。设置 C++ 中百分比值的组分隔符。"
+description: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator 方法。在 C++ 中设置百分比值的组分隔符。"
 type: docs
 weight: 5200
 url: /zh/cpp/system.globalization/numberformatinfo/set_percentgroupseparator/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSeparator(const St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 百分比值的组分隔符。 |
+| value | const String\& | 百分比值中的组分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

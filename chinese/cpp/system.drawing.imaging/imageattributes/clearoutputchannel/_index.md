@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel 方法"
 linktitle: "ClearOutputChannel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel 方法。C++ 中未实现。"
+description: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel 方法。未在 C++ 中实现。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing.imaging/imageattributes/clearoutputchannel/
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::ClearOutputChannel(ColorAdjustTy
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

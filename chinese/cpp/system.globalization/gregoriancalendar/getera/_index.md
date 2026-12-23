@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::GetEra 方法。获取 C++ 中指定时间点的纪元。"
+description: "System::Globalization::GregorianCalendar::GetEra 方法。获取指定时间点的时代（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/gregoriancalendar/getera/
@@ -25,7 +25,7 @@ int System::Globalization::GregorianCalendar::GetEra(DateTime time) const overri
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [GregorianCalendar](../)

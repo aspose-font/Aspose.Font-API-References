@@ -22,7 +22,7 @@ Aspose::Font::RenderingPath::MoveTo::MoveTo(double x, double y)
 | x | double | 坐标 x。 |
 | y | double | 坐标 y。 |
 
-## 另见
+## 另请参阅
 
 * Class [MoveTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

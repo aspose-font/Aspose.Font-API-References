@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator(const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const String\& | [Decimal](../../../system/decimal/) 在百分比值中的分隔符。 |
+| value | const String\& | 百分比值中的 [Decimal](../../../system/decimal/) 分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

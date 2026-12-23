@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/type/
 static const TypeInfo & System::Decimal::Type()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [Decimal](../)

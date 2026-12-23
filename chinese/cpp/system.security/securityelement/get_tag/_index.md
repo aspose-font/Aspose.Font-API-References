@@ -21,7 +21,7 @@ String System::Security::SecurityElement::get_Tag()
 
 标签名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

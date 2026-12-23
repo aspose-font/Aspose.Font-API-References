@@ -2,21 +2,21 @@
 title: "System::EventArgsPtr typedef"
 linktitle: "EventArgsPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EventArgsPtr typedef。共享指针，指向 C++ 中 EventArgs 类的实例。"
+description: "System::EventArgsPtr typedef。C++ 中 EventArgs 类实例的共享指针。"
 type: docs
-weight: 11400
+weight: 12600
 url: /zh/cpp/system/eventargsptr/
 ---
 ## EventArgsPtr typedef
 
 
-共享指针，指向 [EventArgs](../eventargs/) 类的实例。
+指向 [EventArgs](../eventargs/) 类实例的共享指针。
 
 ```cpp
 typedef SharedPtr<EventArgs> System::EventArgsPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

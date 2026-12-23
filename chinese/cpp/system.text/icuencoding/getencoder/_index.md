@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetEncoder 方法"
-linktitle: "获取编码器"
+title: "System::Text::ICUEncoding::GetEncoder method"
+linktitle: "GetEncoder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetEncoder 方法。获取一个在 C++ 中将请求转发给此对象的编码器。"
+description: "System::Text::ICUEncoding::GetEncoder method. 在 C++ 中获取一个将请求转发到此对象的编码器。"
 type: docs
 weight: 700
 url: /zh/cpp/system.text/icuencoding/getencoder/
@@ -21,7 +21,7 @@ EncoderPtr System::Text::ICUEncoding::GetEncoder() override
 
 新创建的编码器。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderPtr](../../../system/encoderptr/)
 * Class [ICUEncoding](../)

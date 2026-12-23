@@ -16,7 +16,7 @@ url: /zh/cpp/system/weakreference__/weakreference/
 System::WeakReference<>::WeakReference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakReference<>](../)
 * Namespace [System](../../)
@@ -35,7 +35,7 @@ System::WeakReference<>::WeakReference(const SmartPtr<Object> &data)
 | --- | --- | --- |
 | data | const SmartPtr\<Object\>\& | 用于存储的 [Object](../../object/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
@@ -57,7 +57,7 @@ System::WeakReference<>::WeakReference(const SmartPtr<Object> &data, bool trackR
 | data | const SmartPtr\<Object\>\& | 用于存储的 [Object](../../object/)。 |
 | trackResurrection | bool | 已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
@@ -67,13 +67,13 @@ System::WeakReference<>::WeakReference(const SmartPtr<Object> &data, bool trackR
 ## WeakReference<>::WeakReference(std::nullptr_t) method
 
 
-使用 nullptr 的构造函数。
+从 nullptr 的构造函数。
 
 ```cpp
 System::WeakReference<>::WeakReference(std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakReference<>](../)
 * Namespace [System](../../)

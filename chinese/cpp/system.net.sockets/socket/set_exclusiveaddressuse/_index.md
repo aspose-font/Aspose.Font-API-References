@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/set_exclusiveaddressuse/
 ## Socket::set_ExclusiveAddressUse method
 
 
-设置一个值，指示是否只能有一个进程将套接字绑定到端口。
+设置一个值，以指示是否只能有一个进程将套接字绑定到端口。
 
 ```cpp
 void System::Net::Sockets::Socket::set_ExclusiveAddressUse(bool value)
@@ -19,9 +19,9 @@ void System::Net::Sockets::Socket::set_ExclusiveAddressUse(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

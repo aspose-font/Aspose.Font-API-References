@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_IsCanceled 方法"
 linktitle: "get_IsCanceled"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::get_IsCanceled 方法. 获取任务是否因取消而完成（C++）。"
+description: "System::Threading::Tasks::Task::get_IsCanceled 方法。获取任务是否因取消而完成（在 C++ 中）。"
 type: docs
-weight: 1400
+weight: 1500
 url: /zh/cpp/system.threading.tasks/task/get_iscanceled/
 ---
 ## Task::get_IsCanceled method
@@ -19,9 +19,9 @@ bool System::Threading::Tasks::Task::get_IsCanceled() const
 
 ### ReturnValue
 
-bool 如果任务已取消则为 True
+bool 如果任务已取消则为 true
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)

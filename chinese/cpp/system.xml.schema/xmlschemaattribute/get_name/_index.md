@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaAttribute::get_Name()
 
 属性的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAttribute](../)

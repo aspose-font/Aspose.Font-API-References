@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateCDataSection 方法"
 linktitle: "CreateCDataSection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::CreateCDataSection 方法。创建一个包含指定数据的 XmlCDataSection（在 C++ 中）。"
+description: "System::Xml::XmlDocument::CreateCDataSection 方法。在 C++ 中创建一个包含指定数据的 XmlCDataSection。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmldocument/createcdatasection/
@@ -19,13 +19,13 @@ virtual SharedPtr<XmlCDataSection> System::Xml::XmlDocument::CreateCDataSection(
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| data | const String\& | 新建的 [XmlCDataSection](../../xmlcdatasection/) 的内容。 |
+| data | const String\& | 新 [XmlCDataSection](../../xmlcdatasection/) 的内容。 |
 
 ### ReturnValue
 
 新的 [XmlCDataSection](../../xmlcdatasection/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlCDataSection](../../xmlcdatasection/)

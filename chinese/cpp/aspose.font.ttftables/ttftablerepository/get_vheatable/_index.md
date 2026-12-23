@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable 方法"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable method"
 linktitle: "get_VheaTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable 方法。获取 vhea 表（C++）。"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable 方法。获取 C++ 中的 vhea 表。"
 type: docs
 weight: 1800
 url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_vheatable/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_vheatable/
 System::SharedPtr<TtfVheaTable> Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfVheaTable](../../ttfvheatable/)

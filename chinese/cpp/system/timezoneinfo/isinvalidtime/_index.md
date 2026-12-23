@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::IsInvalidTime 方法"
 linktitle: "IsInvalidTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::IsInvalidTime 方法。检查在 C++ 中指定的日期和时间是否无效。"
+description: "System::TimeZoneInfo::IsInvalidTime 方法。检查指定的日期和时间在 C++ 中是否无效。"
 type: docs
 weight: 3000
 url: /zh/cpp/system/timezoneinfo/isinvalidtime/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timezoneinfo/isinvalidtime/
 ## TimeZoneInfo::IsInvalidTime method
 
 
-检查指定的日期和时间是否无效。
+检查指定的日期时间是否无效。
 
 ```cpp
 bool System::TimeZoneInfo::IsInvalidTime(DateTime date_time) const
@@ -25,7 +25,7 @@ bool System::TimeZoneInfo::IsInvalidTime(DateTime date_time) const
 
 如果 date_time 无效，则为 True。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TimeZoneInfo](../)

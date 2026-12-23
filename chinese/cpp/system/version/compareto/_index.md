@@ -2,7 +2,7 @@
 title: "System::Version::CompareTo 方法"
 linktitle: "CompareTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::CompareTo 方法。比较当前对象和指定对象在 C++ 中表示的版本。"
+description: "System::Version::CompareTo 方法. 比较当前对象和指定对象在 C++ 中表示的版本。"
 type: docs
 weight: 200
 url: /zh/cpp/system/version/compareto/
@@ -25,9 +25,8 @@ int System::Version::CompareTo(const Version &ver) const
 
 -1 if the version number represented by the current object is less than that represented by **ver**; 0 if the version numbers are equal; 1 if the version number represented by the current object is greater than the value represented by **ver**
 
-## 另见
+## 另请参阅
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

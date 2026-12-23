@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/loadinnerxml/
 virtual void System::Security::Cryptography::Xml::Transform::LoadInnerXml(SharedPtr<System::Xml::XmlNodeList> nodeList)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNodeList](../../../system.xml/xmlnodelist/)

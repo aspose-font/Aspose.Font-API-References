@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorChannelFlag 枚举"
 linktitle: "ColorChannelFlag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ColorChannelFlag 枚举. 指定 C++ 中 CMYK 颜色空间的颜色通道。"
+description: "System::Drawing::Imaging::ColorChannelFlag 枚举。指定 C++ 中 CMYK 颜色空间的颜色通道。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.drawing.imaging/colorchannelflag/
@@ -26,7 +26,7 @@ enum class ColorChannelFlag
 | ColorChannelK | 3 | 黑色通道。 |
 | ColorChannelLast | 4 | 应使用最后选择的通道。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml.schema/xmlschemawhitespacefacet/xmlschemawhitespacefacet
 ## XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet constructor
 
 
-初始化 [XmlSchemaWhiteSpaceFacet](../) 类的一个新实例。
+初始化 [XmlSchemaWhiteSpaceFacet](../) 类的新实例。
 
 ```cpp
 System::Xml::Schema::XmlSchemaWhiteSpaceFacet::XmlSchemaWhiteSpaceFacet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaWhiteSpaceFacet](../)
 * Namespace [System::Xml::Schema](../../)

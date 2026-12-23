@@ -21,7 +21,7 @@ virtual String System::Globalization::RegionInfo::get_CurrencySymbol() const
 
 货币符号。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RegionInfo](../)

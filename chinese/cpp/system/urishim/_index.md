@@ -1,10 +1,10 @@
 ---
-title: "System::UriShim class"
+title: "System::UriShim 类"
 linktitle: "UriShim"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::UriShim class。C++ 中的服务类。"
+description: "System::UriShim 类。C++ 中的服务类。"
 type: docs
-weight: 7000
+weight: 7900
 url: /zh/cpp/system/urishim/
 ---
 ## UriShim class
@@ -24,7 +24,7 @@ class UriShim
 | static [HexEscape](./hexescape/)(char16_t) | 将字符转换为转义的十六进制形式。 |
 | static [HexUnescape](./hexunescape/)(const String\&, int32_t\&) | 将字符从转义的十六进制形式转换回来。 |
 | static [IsHexEncoding](./ishexencoding/)(const String\&, int32_t) | 检查给定的模式是否为转义的十六进制形式。 |
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

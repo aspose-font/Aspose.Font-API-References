@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::ConfigureAwait 方法"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ResultTask::ConfigureAwait 方法。配置在 C++ 中此结果任务的 await 在上下文捕获方面的行为。"
+description: "System::Threading::Tasks::ResultTask::ConfigureAwait 方法。配置在 C++ 中此结果任务的 await 行为，特别是上下文捕获方式。"
 type: docs
 weight: 300
 url: /zh/cpp/system.threading.tasks/resulttask/configureawait/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/resulttask/configureawait/
 ## ResultTask::ConfigureAwait method
 
 
-配置对该结果任务的 await 在上下文捕获方面的行为方式。
+配置对该结果任务的 await 行为，以决定上下文捕获方式。
 
 ```cpp
 Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::Tasks::ResultTask<T>::ConfigureAwait(bool continueOnCapturedContext) const
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::T
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | 是否在捕获的上下文中继续 |
+| continueOnCapturedContext | bool | 是否在捕获的上下文中继续执行 |
 
 ### ReturnValue
 
@@ -30,7 +30,7 @@ Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::T
 
 这使得对 async/await 模式的上下文流进行细粒度控制
 
-## 另见
+## 另请参阅
 
 * Class [ConfiguredResultTaskAwaitable](../../../system.runtime.compilerservices/configuredresulttaskawaitable/)
 * Class [ResultTask](../)

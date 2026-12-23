@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_Socket method"
+title: "System::Net::Sockets::NetworkStream::get_Socket 方法"
 linktitle: "get_Socket"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::get_Socket 方法。获取底层的 Socket（在 C++ 中）。"
+description: "System::Net::Sockets::NetworkStream::get_Socket 方法。获取底层的 Socket，在 C++ 中。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net.sockets/networkstream/get_socket/
@@ -21,7 +21,7 @@ System::SharedPtr<System::Net::Sockets::Socket> System::Net::Sockets::NetworkStr
 
 一个表示底层网络连接的 [Socket](../../socket/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

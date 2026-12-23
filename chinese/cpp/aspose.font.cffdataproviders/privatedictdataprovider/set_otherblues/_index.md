@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_otherblues
 获取/设置 OtherBlues。
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_OtherBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_OtherBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateDictDataProvider](../)

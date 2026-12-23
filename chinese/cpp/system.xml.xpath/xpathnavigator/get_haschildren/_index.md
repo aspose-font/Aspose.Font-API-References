@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_HasChildren 方法"
 linktitle: "get_HasChildren"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::get_HasChildren 方法。 返回一个值，指示当前节点在 C++ 中是否具有任何子节点。"
+description: "System::Xml::XPath::XPathNavigator::get_HasChildren 方法。返回一个值，指示当前节点在 C++ 中是否具有任何子节点。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.xml.xpath/xpathnavigator/get_haschildren/
@@ -21,7 +21,7 @@ virtual bool System::Xml::XPath::XPathNavigator::get_HasChildren()
 
 **true** if the current node has any child nodes; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)

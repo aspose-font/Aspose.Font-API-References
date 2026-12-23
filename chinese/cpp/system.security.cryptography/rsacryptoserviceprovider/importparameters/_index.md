@@ -21,7 +21,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters(
 | --- | --- | --- |
 | parameters | RSAParameters | [Data](../../../system.data/) 结构，包含 CSP 参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

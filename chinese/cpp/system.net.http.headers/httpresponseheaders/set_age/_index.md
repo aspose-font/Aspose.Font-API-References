@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<TimeSpan\> | 必须设置的值。 |
+| value | Nullable\<TimeSpan\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [TimeSpan](../../../system/timespan/)

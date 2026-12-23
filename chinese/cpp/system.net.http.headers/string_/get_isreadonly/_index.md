@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/get_isreadonly/
 bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::get_IsReadOnly()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)

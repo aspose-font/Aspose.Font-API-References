@@ -25,7 +25,7 @@ static int8_t System::Xml::XmlConvert::ToSByte(const String &s)
 
 字符串的 **[SByte](../../../system/sbyte/)** 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

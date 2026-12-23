@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/color/tostring/
 String System::Drawing::Color::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Color](../)

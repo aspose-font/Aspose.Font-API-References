@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob 方法"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob 方法。从 C++ 中的数据块导入密钥信息。"
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspBlob 方法。导入 C++ 中数据块的密钥信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/icspasymmetricalgorithm/importcspblob/
@@ -21,7 +21,7 @@ virtual void System::Security::Cryptography::ICspAsymmetricAlgorithm::ImportCspB
 | --- | --- | --- |
 | raw_data | ByteArrayPtr | 先前导入的 CSP 数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ICspAsymmetricAlgorithm](../)

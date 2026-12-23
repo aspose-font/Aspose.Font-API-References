@@ -21,7 +21,7 @@ String System::Xml::Xsl::Runtime::StringConcat::get_Delimiter()
 
 字符串分隔符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringConcat](../)

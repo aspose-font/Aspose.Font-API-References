@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/credentialcache/credentialcache/
 System::Net::CredentialCache::CredentialCache()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CredentialCache](../)
 * Namespace [System::Net](../../)

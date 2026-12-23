@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ActiveBorder 方法"
 linktitle: "get_ActiveBorder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_ActiveBorder 方法。返回一个 Color 对象，表示活动窗口边框的颜色（C++）。"
+description: "System::Drawing::SystemColors::get_ActiveBorder 方法。返回一个 Color 对象，表示活动窗口''的边框颜色（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/systemcolors/get_activeborder/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/systemcolors/get_activeborder/
 ## SystemColors::get_ActiveBorder method
 
 
-返回一个 [Color](../../color/) 对象，表示活动窗口边框的颜色。
+返回一个 [Color](../../color/) 对象，表示活动窗口的边框颜色。
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ActiveBorder()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

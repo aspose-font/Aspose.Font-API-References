@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoderexceptionfallbackbuffer/encoderexceptionfallback
 System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EncoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)

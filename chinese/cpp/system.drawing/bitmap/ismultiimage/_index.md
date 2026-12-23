@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Bitmap::IsMultiImage method"
+title: "System::Drawing::Bitmap::IsMultiImage 方法"
 linktitle: "IsMultiImage"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Bitmap::IsMultiImage 方法。返回原始格式是否为多图像（C++）。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/bitmap/ismultiimage/
 virtual bool System::Drawing::Bitmap::IsMultiImage() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Bitmap](../)
 * Namespace [System::Drawing](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::Bitmap 构造函数"
 linktitle: "Bitmap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::Bitmap 构造函数。在 C++ 中从指定的现有图像构造一个新的 Bitmap 对象。"
+description: "System::Drawing::Bitmap::Bitmap 构造函数。 在 C++ 中从指定的现有图像构造一个新的 Bitmap 对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/bitmap/bitmap/
@@ -21,7 +21,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original)
 | --- | --- | --- |
 | 原始 | const SharedPtr\<Image\>\& | 用于创建位图图像的现有图像 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -43,7 +43,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 | 原始 | const SharedPtr\<Image\>\& | 用于创建位图图像的现有图像 |
 | size | const Size\& | 新图像的尺寸 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -64,10 +64,10 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 原始 | const SharedPtr\<Image\>\& | 用于创建位图图像的现有图像 |
-| width | int | 新图像的宽度 |
-| height | int | 新图像的高度 |
+| 宽度 | int | 新图像的宽度 |
+| 高度 | int | 新图像的高度 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -89,7 +89,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 | 流 | const SharedPtr\<System::IO::Stream\>\& | 包含图像数据的流 |
 | useIcm | bool | IGNORED |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -99,7 +99,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 ## Bitmap::Bitmap(const String\&) constructor
 
 
-从指定的文件构造一个新的 [Bitmap](../) 对象。
+从指定文件构造一个新的 [Bitmap](../) 对象。
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename)
@@ -110,7 +110,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename)
 | --- | --- | --- |
 | filename | const String\& | 包含图像数据的文件名 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Bitmap](../)
@@ -119,7 +119,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename)
 ## Bitmap::Bitmap(const String\&, bool) constructor
 
 
-从指定的文件构造一个新的 [Bitmap](../) 对象。
+从指定文件构造一个新的 [Bitmap](../) 对象。
 
 ```cpp
 System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
@@ -131,7 +131,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
 | filename | const String\& | 包含图像数据的文件名 |
 | useIcm | bool | IGNORED |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Bitmap](../)
@@ -149,11 +149,11 @@ System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat form
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| width | int | 图像的宽度 |
-| height | int | 图像的高度 |
+| 宽度 | int | 图像的宽度 |
+| 高度 | int | 图像的高度 |
 | 格式 | Imaging::PixelFormat | 图像的像素格式 |
 
-## 另见
+## 另请参阅
 
 * Enum [PixelFormat](../../../system.drawing.imaging/pixelformat/)
 * Class [Bitmap](../)

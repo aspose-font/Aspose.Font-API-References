@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay 方法"
 linktitle: "get_OneWay"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay 方法。获取一个值，以指示客户端在 C++ 中是否不等待服务器完成方法处理。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay 方法。获取一个值，以指示在 C++ 中客户端是否不等待服务器完成方法的处理。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_oneway/
@@ -19,9 +19,9 @@ bool System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay()
 
 ### ReturnValue
 
-一个指示客户端是否不等待服务器完成方法处理的值。
+指示客户端是否不等待服务器完成方法处理的值。
 
-## 另见
+## 另请参阅
 
 * Class [SoapDocumentMethodAttribute](../)
 * Namespace [System::Web::Services::Protocols](../../)

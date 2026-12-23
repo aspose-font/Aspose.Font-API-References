@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 constructor"
+title: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 构造函数"
 linktitle: "Version16Dot16"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 构造函数。C++ 中的构造函数。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttfcommon/version16dot16/version16dot16/
 Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version16Dot16](../)
 * Namespace [Aspose::Font::TtfCommon](../../)
@@ -36,7 +36,7 @@ Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16(uint16_t majorNumber, ui
 | majorNumber | uint16_t | 主版本号 |
 | minorNumber | uint16_t | 次版本号 |
 
-## 另见
+## 另请参阅
 
 * Class [Version16Dot16](../)
 * Namespace [Aspose::Font::TtfCommon](../../)

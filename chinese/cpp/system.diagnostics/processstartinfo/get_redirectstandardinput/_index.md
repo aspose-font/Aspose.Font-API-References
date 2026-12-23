@@ -19,9 +19,9 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardInput() const
 
 ### ReturnValue
 
-如果为 true，则重定向标准输入；否则为 false。
+如果为 true，则重定向标准输入；否则不重定向。
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

@@ -21,7 +21,7 @@ String System::Collections::Generic::KeyValuePair<TKey, TValue>::ToString() cons
 
 [String](../../../system/string/) representation of key-value type.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [KeyValuePair](../)

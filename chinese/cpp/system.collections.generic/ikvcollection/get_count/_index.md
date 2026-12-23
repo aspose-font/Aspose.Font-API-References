@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IKVCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IKVCollection::get_Count 方法。在 C++ 中获取容器中元素的数量。"
+description: "System::Collections::Generic::IKVCollection::get_Count 方法。获取容器中元素的数量（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/ikvcollection/get_count/
@@ -21,7 +21,7 @@ virtual int System::Collections::Generic::IKVCollection<T>::get_Count() const ov
 
 容器元素的实际数量。
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

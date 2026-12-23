@@ -21,11 +21,11 @@ class FontFactory : public Aspose::Font::Licensing::IVentureLicenseTarget
 | 方法 | 描述 |
 | --- | --- |
 | [FontFactory](./fontfactory/)() | 构造函数。 |
-| [Open](./open/)(System::SharedPtr\<Sources::FontDefinition\>) | 使用 FontDefinition 对象打开字体。 |
-| [Open](./open/)(FontType, System::SharedPtr\<Sources::StreamSource\>) | 使用字体类型和流源打开字体。 |
-| [Open](./open/)(FontType, System::String) | 使用字体类型和字体文件名打开字体。 |
-| [Open](./open/)(FontType, System::ArrayPtr\<uint8_t\>) | 使用字体类型和字体数据字节数组打开字体。 |
-## 另见
+| [Open](./open/)(const System::SharedPtr\<Sources::FontDefinition\>\&) | 使用 FontDefinition 对象打开字体。 |
+| [Open](./open/)(FontType, const System::SharedPtr\<Sources::StreamSource\>\&) | 打开字体，使用字体类型和流源。 |
+| [Open](./open/)(FontType, const System::String\&) | 打开字体，使用字体类型和字体文件名。 |
+| [Open](./open/)(FontType, const System::ArrayPtr\<uint8_t\>\&) | 打开字体，使用字体类型和字体数据字节数组。 |
+## 另请参阅
 
 * Class [IVentureLicenseTarget](../../aspose.font.licensing/iventurelicensetarget/)
 * Namespace [Aspose::Font](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/get_normalization/
 ## XmlTextReader::get_Normalization method
 
 
-返回一个值，指示是否规范化空白和属性值。
+返回一个值，指示是否规范化空白字符和属性值。
 
 ```cpp
 bool System::Xml::XmlTextReader::get_Normalization()
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::get_Normalization()
 
 **true** to normalize; otherwise, **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

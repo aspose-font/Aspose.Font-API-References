@@ -4,7 +4,7 @@ linktitle: "get_BaseType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_BaseType 方法。返回 C++ 中的基类型描述符。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system/typeinfo/get_basetype/
 ---
 ## TypeInfo::get_BaseType method
@@ -21,9 +21,8 @@ TypeInfo System::TypeInfo::get_BaseType() const
 
 指向基类型描述符的指针，如果未找到则为 null。
 
-## 另见
+## 另请参阅
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

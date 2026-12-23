@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_basefontname/
 System::String Aspose::Font::CffDataProviders::TopDictDataProvider::get_BaseFontName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

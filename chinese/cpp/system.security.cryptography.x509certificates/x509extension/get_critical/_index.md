@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical 方法"
 linktitle: "get_Critical"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical 方法。检查扩展在 C++ 中是否为关键。"
+description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical 方法。检查在 C++ 中该扩展是否为关键。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography.x509certificates/x509extension/get_critical/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509extension/get_cri
 ## X509Extension::get_Critical method
 
 
-检查扩展是否为关键的。
+检查扩展是否为关键。
 
 ```cpp
 bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critical() const
@@ -19,9 +19,9 @@ bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critic
 
 ### ReturnValue
 
-如果扩展为关键，则为 True；否则为 false。
+如果扩展是关键，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

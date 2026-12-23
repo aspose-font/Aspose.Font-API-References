@@ -2,7 +2,7 @@
 title: "System::Globalization::ChineseLunisolarCalendarPtr typedef"
 linktitle: "ChineseLunisolarCalendarPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ChineseLunisolarCalendarPtr typedef. ChineseLunisolarCalendar 指针类型（C++）。"
+description: "System::Globalization::ChineseLunisolarCalendarPtr typedef. ChineseLunisolarCalendar 在 C++ 中的指针类型。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.globalization/chineselunisolarcalendarptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/chineselunisolarcalendarptr/
 typedef SharedPtr<ChineseLunisolarCalendar> System::Globalization::ChineseLunisolarCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

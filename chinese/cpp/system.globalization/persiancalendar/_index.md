@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar 类"
 linktitle: "PersianCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::PersianCalendar 类。波斯历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Globalization::PersianCalendar 类。波斯历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.globalization/persiancalendar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/persiancalendar/
 ## PersianCalendar class
 
 
-波斯历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+波斯历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class PersianCalendar : public System::Globalization::Calendar
@@ -46,7 +46,7 @@ class PersianCalendar : public System::Globalization::Calendar
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [PersianEra](./persianera/) | 当前波斯纪元。 |
-## 另见
+## 另请参阅
 
 * Class [Calendar](../calendar/)
 * Namespace [System::Globalization](../)

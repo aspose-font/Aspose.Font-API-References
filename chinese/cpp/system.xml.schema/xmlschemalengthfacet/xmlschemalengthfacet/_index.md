@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet 构造函数"
 linktitle: "XmlSchemaLengthFacet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet 构造函数。初始化 XmlSchemaLengthFacet 类的新实例（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet 构造函数。初始化 XmlSchemaLengthFacet 类的新实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemalengthfacet/xmlschemalengthfacet/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemalengthfacet/xmlschemalengthfacet/
 System::Xml::Schema::XmlSchemaLengthFacet::XmlSchemaLengthFacet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaLengthFacet](../)
 * Namespace [System::Xml::Schema](../../)

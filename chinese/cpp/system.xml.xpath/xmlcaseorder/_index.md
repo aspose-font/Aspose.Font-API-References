@@ -24,7 +24,7 @@ enum class XmlCaseOrder
 | UpperFirst | 1 | 大写字母排在小写字母之前。 |
 | LowerFirst | 2 | 小写字母排在大写字母之前。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::XPath](../)
 * Library [Aspose.Font for C++](../../)

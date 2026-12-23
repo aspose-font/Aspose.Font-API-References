@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/chineselunisolarcalendar/chineselunisolarcalen
 System::Globalization::ChineseLunisolarCalendar::ChineseLunisolarCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ChineseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

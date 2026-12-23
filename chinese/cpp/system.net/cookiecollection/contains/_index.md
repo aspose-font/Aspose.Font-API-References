@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::Contains 方法"
+title: "System::Net::CookieCollection::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::Contains 方法。 在 C++ 中检查集合是否包含指定的 cookie。"
+description: "System::Net::CookieCollection::Contains method. 检查集合中是否包含指定的 cookie（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/cookiecollection/contains/
@@ -19,13 +19,13 @@ bool System::Net::CookieCollection::Contains(const System::SharedPtr<Cookie> &co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Cookie | const System::SharedPtr\<Cookie\>\& | 要检查的 cookie。 |
+| cookie | const System::SharedPtr\<Cookie\>\& | 要检查的 cookie。 |
 
 ### ReturnValue
 
-如果集合包含指定的 cookie，则为 true；否则为 false。
+当集合包含指定的 cookie 时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

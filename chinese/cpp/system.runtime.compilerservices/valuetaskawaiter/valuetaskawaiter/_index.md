@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/valuetaskawaiter/valuetaskawaiter/
 System::Runtime::CompilerServices::ValueTaskAwaiter::ValueTaskAwaiter(Threading::Tasks::ValueTask task)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTask](../../../system.threading.tasks/valuetask/)
 * Class [ValueTaskAwaiter](../)

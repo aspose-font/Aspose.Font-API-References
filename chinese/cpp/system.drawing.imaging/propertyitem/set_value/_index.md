@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/set_value/
 ## PropertyItem::set_Value method
 
 
-设置当前对象表示的属性的类型（单位：字节）。
+设置当前对象所表示属性的类型（字节）。
 
 ```cpp
 void System::Drawing::Imaging::PropertyItem::set_Value(const System::ArrayPtr<uint8_t> &value)
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::PropertyItem::set_Value(const System::ArrayPtr<ui
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const System::ArrayPtr\<uint8_t\>\& | 要设置的值 |
+| value | const System::ArrayPtr\<uint8_t\>\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PropertyItem](../)

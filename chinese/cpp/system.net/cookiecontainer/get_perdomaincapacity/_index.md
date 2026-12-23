@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::get_PerDomainCapacity 方法"
+title: "System::Net::CookieContainer::get_PerDomainCapacity method"
 linktitle: "get_PerDomainCapacity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieContainer::get_PerDomainCapacity 方法。获取每个域的集合容量（C++）。"
+description: "System::Net::CookieContainer::get_PerDomainCapacity method. 获取每个域的集合容量（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net/cookiecontainer/get_perdomaincapacity/
@@ -21,7 +21,7 @@ int32_t System::Net::CookieContainer::get_PerDomainCapacity()
 
 每个域的集合容量。
 
-## 另见
+## 另请参阅
 
 * Class [CookieContainer](../)
 * Namespace [System::Net](../../)

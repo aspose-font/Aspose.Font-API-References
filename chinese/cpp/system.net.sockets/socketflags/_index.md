@@ -24,13 +24,13 @@ enum class SocketFlags
 | OutOfBand | 1 | 正在处理带外数据。 |
 | Peek | 2 | 窥视传入的消息。 |
 | DontRoute | 4 | 在不使用路由表的情况下发送消息。 |
-| Truncated | 256 | 消息太大，无法放入指定的缓冲区。已被截断。 |
+| 已截断 | 256 | 消息太大，无法放入指定的缓冲区。已被截断。 |
 | ControlDataTruncated | 512 | 控制数据大于 64 KB，无法放入内部缓冲区。已被截断。 |
 | Broadcast | 1024 | 广播数据包。 |
-| Multicast | 2048 | 多播数据包。 |
-| 部分 | 32768 | 部分发送或接收的消息。 |
+| 多播 | 2048 | 多播数据包。 |
+| 部分 | 32768 | 消息发送或接收时仅部分完成。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

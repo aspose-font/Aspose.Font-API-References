@@ -1,0 +1,27 @@
+---
+title: "System::Text::Json::Serialization::Converters::IDictionaryConverter::OnWriteResume 方法"
+linktitle: "OnWriteResume"
+second_title: "Aspose.Font 适用于 C++"
+description: "如何在 C++ 中使用 System::Text::Json::Serialization::Converters::IDictionaryConverter 类的 OnWriteResume 方法。"
+type: docs
+weight: 300
+url: /zh/cpp/system.text.json.serialization.converters/idictionaryconverter/onwriteresume/
+---
+## IDictionaryConverter::OnWriteResume method
+
+
+
+
+```cpp
+bool System::Text::Json::Serialization::Converters::IDictionaryConverter<TDictionary>::OnWriteResume(System::SharedPtr<Utf8JsonWriter> writer, TDictionary value, System::SharedPtr<JsonSerializerOptions> options, WriteStack &state) override
+```
+
+## 另请参阅
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Utf8JsonWriter](../../../system.text.json/utf8jsonwriter/)
+* Class [JsonSerializerOptions](../../../system.text.json/jsonserializeroptions/)
+* Class [WriteStack](../../../system.text.json/writestack/)
+* Class [IDictionaryConverter](../)
+* Namespace [System::Text::Json::Serialization::Converters](../../)
+* Library [Aspose.Font for C++](../../../)

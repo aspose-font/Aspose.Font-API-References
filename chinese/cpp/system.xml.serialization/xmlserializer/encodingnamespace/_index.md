@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializer/encodingnamespace/
 static const String System::Xml::Serialization::XmlSerializer::EncodingNamespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)

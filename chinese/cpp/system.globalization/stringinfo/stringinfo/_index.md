@@ -20,7 +20,7 @@ System::Globalization::StringInfo::StringInfo()
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
@@ -37,9 +37,9 @@ System::Globalization::StringInfo::StringInfo(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const String\& | 用于初始化此 [StringInfo](../) 对象， |
+| value | const String\& | 用于初始化此 [StringInfo](../) 对象的字符串， |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)
@@ -54,9 +54,8 @@ System::Globalization::StringInfo::StringInfo(const String &value)
 System::Globalization::StringInfo::StringInfo(const StringInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

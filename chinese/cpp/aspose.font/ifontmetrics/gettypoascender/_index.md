@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::GetTypoAscender 方法"
 linktitle: "GetTypoAscender"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::IFontMetrics::GetTypoAscender 方法。返回特定 Font 大小的排版上升线（C++）。"
+description: "Aspose::Font::IFontMetrics::GetTypoAscender 方法。返回特定 Font 大小的排版上升线，使用 C++。"
 type: docs
 weight: 1600
 url: /zh/cpp/aspose.font/ifontmetrics/gettypoascender/
@@ -25,7 +25,7 @@ virtual double Aspose::Font::IFontMetrics::GetTypoAscender(double fontSize)=0
 
 排版上升线值。
 
-## 另见
+## 另请参阅
 
 * Class [IFontMetrics](../)
 * Namespace [Aspose::Font](../../)

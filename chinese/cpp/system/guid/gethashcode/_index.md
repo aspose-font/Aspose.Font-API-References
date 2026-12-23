@@ -10,13 +10,13 @@ url: /zh/cpp/system/guid/gethashcode/
 ## Guid::GetHashCode method
 
 
-返回当前对象的哈希码。
+返回当前对象的哈希代码。
 
 ```cpp
 int System::Guid::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)

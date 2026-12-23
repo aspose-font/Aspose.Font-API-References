@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_version/
 ## TopDictDataProvider::set_Version method
 
 
-获取/设置 version.
+获取/设置 version。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Version(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

@@ -21,7 +21,7 @@ bool System::Nullable<T>::IsNull() const
 
 如果当前对象表示空值，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

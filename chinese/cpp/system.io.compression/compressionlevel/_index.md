@@ -1,30 +1,22 @@
 ---
-title: "System::IO::Compression::CompressionLevel 枚举"
+title: "System::IO::Compression::CompressionLevel typedef"
 linktitle: "CompressionLevel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Compression::CompressionLevel 枚举。指定用于指示压缩操作是侧重速度还是压缩体积的值（C++）。"
+description: "System::IO::Compression::CompressionLevel typedef. 在 C++ 中，Aspose::Zip::CompressionLevel 枚举的别名。"
 type: docs
-weight: 100
+weight: 200
 url: /zh/cpp/system.io.compression/compressionlevel/
 ---
-## CompressionLevel enum
+## CompressionLevel typedef
 
 
-指定指示压缩操作是侧重速度还是压缩大小的值。
+**Aspose::Zip::CompressionLevel** 枚举的别名。
 
 ```cpp
-enum class CompressionLevel
+using System::IO::Compression::CompressionLevel = Aspose::Zip::CompressionLevel
 ```
 
-### 值
-
-| 名称 | 值 | 描述 |
-| --- | --- | --- |
-| Optimal | 0 |  |
-| Fastest | 1 |  |
-| NoCompression | 2 |  |
-
-## 另见
+## 另请参阅
 
 * Namespace [System::IO::Compression](../)
 * Library [Aspose.Font for C++](../../)

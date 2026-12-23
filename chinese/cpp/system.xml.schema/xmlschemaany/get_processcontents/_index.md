@@ -19,9 +19,9 @@ XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAny::get_ProcessContent
 
 ### ReturnValue
 
-[XmlSchemaContentProcessing](../../xmlschemacontentprocessing/) 值之一。如果未指定 **processContents** 属性，默认值为 **Strict**。
+[XmlSchemaContentProcessing](../../xmlschemacontentprocessing/) 的一个取值。如果未指定 **processContents** 属性，默认值为 **Strict**。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/)
 * Class [XmlSchemaAny](../)

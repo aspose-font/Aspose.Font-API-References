@@ -25,7 +25,7 @@ virtual bool System::Xml::Schema::XmlSchemaDatatype::IsDerivedFrom(SharedPtr<Xml
 
 始终返回 **false**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaDatatype](../)

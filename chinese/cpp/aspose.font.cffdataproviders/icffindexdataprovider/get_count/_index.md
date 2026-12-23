@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count method"
+title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count 方法。C++ 中 CFF INDEX 结构中对象的数量。"
@@ -16,7 +16,7 @@ CFF INDEX 结构中的对象数量。
 virtual int32_t Aspose::Font::CffDataProviders::ICffIndexDataProvider::get_Count()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICffIndexDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

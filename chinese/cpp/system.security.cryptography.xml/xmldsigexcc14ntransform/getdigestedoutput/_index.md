@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/getdigeste
 ArrayPtr<uint8_t> System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::GetDigestedOutput(SharedPtr<HashAlgorithm> hash) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

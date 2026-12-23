@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::get_Length 方法"
 linktitle: "get_Length"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString::get_Length 方法。获取此安全字符串在 C++ 中的字符数量。"
+description: "System::Security::SecureString::get_Length 方法。获取此安全字符串中的字符数（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security/securestring/get_length/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security/securestring/get_length/
 int32_t System::Security::SecureString::get_Length() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

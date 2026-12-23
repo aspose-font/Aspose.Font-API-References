@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_Form 方法"
 linktitle: "get_Form"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_Form 方法。返回属性的形式，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaAttribute::get_Form 方法。返回属性的形式在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_form/
@@ -21,7 +21,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchemaAttribute::get_Form()
 
 是 [XmlSchemaForm](../../xmlschemaform/) 值之一。默认值是包含该属性的模式元素的 [XmlSchema::get_AttributeFormDefault](../../xmlschema/get_attributeformdefault/) 值。可选。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaForm](../../xmlschemaform/)
 * Class [XmlSchemaAttribute](../)

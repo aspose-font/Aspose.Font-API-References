@@ -21,7 +21,7 @@ Guid System::Globalization::SortVersion::get_SortId()
 
 此对象的唯一标识符。
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [SortVersion](../)

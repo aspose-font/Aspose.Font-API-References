@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/thistype/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisType =  BasicSTDOStreamWrapper<T>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::ThisType = BasicSTDOStreamWrapper<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

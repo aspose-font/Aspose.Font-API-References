@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::operator+= 方法"
 linktitle: "operator+="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SizeF::operator+= 方法。在 C++ 中，将指定 SizeF 对象的宽度和高度值分别加到当前 SizeF 对象的宽度和高度值上。"
+description: "System::Drawing::SizeF::operator+= 方法。将指定 SizeF 对象的宽度和高度值分别加到当前 SizeF 对象的宽度和高度值上（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.drawing/sizef/operator+=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/sizef/operator+=/
 ## SizeF::operator+= method
 
 
-将指定的 [SizeF](../) 对象的宽度和高度值分别添加到当前 [SizeF](../) 对象的宽度和高度值中。
+将指定的 [SizeF](../) 对象的宽度和高度值分别加到当前 [SizeF](../) 对象的宽度和高度值上。
 
 ```cpp
 SizeF & System::Drawing::SizeF::operator+=(const SizeF &size)
@@ -25,9 +25,8 @@ SizeF & System::Drawing::SizeF::operator+=(const SizeF &size)
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

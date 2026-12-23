@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_NumGlyphs 方法"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_NumGlyphs 方法。获取 uint16 numGlyphs 在 C++ 中的 Font 的字形数量。"
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_NumGlyphs 方法。获取 uint16 numGlyphs 字体中字形的数量（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_numglyphs/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_numglyphs/
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_NumGlyphs() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfMaxpTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

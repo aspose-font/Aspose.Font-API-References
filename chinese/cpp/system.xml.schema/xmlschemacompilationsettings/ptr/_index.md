@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef。此别名是该类实例的共享指针，在 C++ 中使用。"
+description: "System::Xml::Schema::XmlSchemaCompilationSettings::Ptr typedef。此别名表示该类实例在 C++ 中的共享指针。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemacompilationsettings/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr =  SharedPtr<XmlSchemaCompilationSettings>
+using System::Xml::Schema::XmlSchemaCompilationSettings::Ptr = SharedPtr<XmlSchemaCompilationSettings>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaCompilationSettings](../)
 * Namespace [System::Xml::Schema](../../)

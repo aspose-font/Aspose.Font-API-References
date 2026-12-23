@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_metricdataformat/
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfVheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

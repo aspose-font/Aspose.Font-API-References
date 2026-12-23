@@ -24,7 +24,7 @@ System::String System::Data::DataColumn::get_ColumnName()
 
 
 获取列名。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DataColumn](../)

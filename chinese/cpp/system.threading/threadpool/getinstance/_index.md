@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPool::GetInstance 方法"
 linktitle: "GetInstance"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::ThreadPool::GetInstance 方法。RTTI 信息（在 C++ 中）。"
+description: "System::Threading::ThreadPool::GetInstance 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 200
 url: /zh/cpp/system.threading/threadpool/getinstance/
@@ -23,8 +23,8 @@ static ThreadPoolImpl & System::Threading::ThreadPool::GetInstance()
 ## 备注
 
 
-实现实例，持有作业列表和其他参数。
-## 另见
+实现实例，保存作业列表及其他参数。
+## 另请参阅
 
 * Class [ThreadPoolImpl](../../threadpoolimpl/)
 * Class [ThreadPool](../)

@@ -19,9 +19,9 @@ RegexOptions System::Text::RegularExpressions::Regex::get_Options()
 
 ### ReturnValue
 
-创建正则表达式时使用的选项。
+正则表达式选项是使用以下方式创建的。
 
-## 另见
+## 另请参阅
 
 * Enum [RegexOptions](../../regexoptions/)
 * Class [Regex](../)

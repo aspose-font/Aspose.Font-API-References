@@ -21,7 +21,7 @@ bool System::Diagnostics::ProcessStartInfo::get_CreateNoWindow() const
 
 如果为 true，则不创建窗口；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

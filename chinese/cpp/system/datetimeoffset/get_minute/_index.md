@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_Minute 方法"
 linktitle: "get_Minute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::get_Minute 方法。获取当前对象的分钟组件（C++）。"
+description: "System::DateTimeOffset::get_Minute 方法。获取当前对象的分钟组件，使用 C++。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/datetimeoffset/get_minute/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_minute/
 int System::DateTimeOffset::get_Minute() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

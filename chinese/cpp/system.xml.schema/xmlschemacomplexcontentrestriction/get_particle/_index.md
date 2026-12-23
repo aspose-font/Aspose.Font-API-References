@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Particle 方法"
+title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Particle method"
 linktitle: "get_Particle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Particle 方法。返回 XmlSchemaGroupRef、XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Particle method。返回 XmlSchemaGroupRef、XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_particle/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_particle/
 ## XmlSchemaComplexContentRestriction::get_Particle method
 
 
-返回以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+返回以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_Particle()
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexContentRestric
 
 ### ReturnValue
 
-以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

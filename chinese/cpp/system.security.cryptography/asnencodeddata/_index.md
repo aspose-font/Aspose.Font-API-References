@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData class"
+title: "System::Security::Cryptography::AsnEncodedData 类"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::AsnEncodedData 类。ASN.1 编码数据。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Security::Cryptography::AsnEncodedData 类。ASN.1 编码数据。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/asnencodeddata/
@@ -24,13 +24,13 @@ class AsnEncodedData : public System::Object
 | [AsnEncodedData](./asnencodeddata/)(const ByteArrayPtr\&) | 构造函数。 |
 | [AsnEncodedData](./asnencodeddata/)(const SharedPtr\<Oid\>\&, const ByteArrayPtr\&) | 构造函数。 |
 | [AsnEncodedData](./asnencodeddata/)(const String\&, const ByteArrayPtr\&) | 构造函数。 |
-| virtual [CopyFrom](./copyfrom/)(const SharedPtr\<AsnEncodedData\>\&) | 从不同的对象复制数据。 |
+| virtual [CopyFrom](./copyfrom/)(const SharedPtr\<AsnEncodedData\>\&) | 从不同对象复制数据。 |
 | virtual [Format](./format/)(bool) const | 以人类可读的形式格式化数据。 |
-| [get_Oid](./get_oid/)() const | 获取已编码数据的对象标识符。 |
+| [get_Oid](./get_oid/)() const | 获取编码数据的对象标识符。 |
 | [get_RawData](./get_rawdata/)() const | 获取原始编码数据。 |
 | [set_Oid](./set_oid/)(const SharedPtr\<Oid\>\&) | 设置已编码数据的对象标识符。 |
-| [set_RawData](./set_rawdata/)(const ByteArrayPtr\&) | 设置原始编码数据。 |
-## 另见
+| [set_RawData](./set_rawdata/)(const ByteArrayPtr\&) | 设置原始已编码数据。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Security::Cryptography](../)

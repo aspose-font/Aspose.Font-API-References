@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplValueType::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplValueType::GetEnumerator 方法。IEnumerable.GetEnumerator() 实现 返回一个在 C++ 中遍历集合的枚举器。"
+description: "System::Collections::IListImplValueType::GetEnumerator 方法。 IEnumerable.GetEnumerator() 实现，返回一个遍历集合的枚举器，在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections/ilistimplvaluetype/getenumerator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/ilistimplvaluetype/getenumerator/
 virtual SharedPtr<System::Collections::IEnumerator> System::Collections::IListImplValueType<T>::GetEnumerator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font/icallbackstartendoperations/endcallbackoperation/
 
 
 ```cpp
-virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(System::SharedPtr<ICallbackOperationParams> args)=0
+virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(const System::SharedPtr<ICallbackOperationParams> &args)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICallbackOperationParams](../../icallbackoperationparams/)

@@ -21,7 +21,7 @@ String System::Globalization::TextElementEnumerator::GetTextElement() const
 
 当前元素。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextElementEnumerator](../)

@@ -21,7 +21,7 @@ System::String System::BoxedEnum<E, UT>::ToString() const override
 
 [String](../../string/) representation of the boxed value
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [BoxedEnum](../)

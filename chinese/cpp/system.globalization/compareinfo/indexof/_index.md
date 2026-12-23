@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::IndexOf 方法"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CompareInfo::IndexOf 方法。在 C++ 中查找指定字符。"
+description: "System::Globalization::CompareInfo::IndexOf 方法。查找 C++ 中指定的字符。"
 type: docs
 weight: 900
 url: /zh/cpp/system.globalization/compareinfo/indexof/
@@ -19,14 +19,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -44,15 +44,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
-| 选项 | CompareOptions | 查找选项。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -71,15 +71,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -97,16 +97,16 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| 选项 | CompareOptions | 查找选项。 |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -125,16 +125,16 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| count | int | 源字符串中的字符数。 |
+| count | int | Number of characters in source string. |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -152,17 +152,17 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | char16_t | 字符。 |
+| source | const String\& | 源字符串。 |
+| value | char16_t | 字符。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| count | int | 源字符串中的字符数。 |
-| 选项 | CompareOptions | 查找选项。 |
+| count | int | Number of characters in source string. |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -181,14 +181,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -206,15 +206,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
-| 选项 | CompareOptions | 查找选项。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -233,15 +233,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -259,16 +259,16 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| 选项 | CompareOptions | 查找选项。 |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -287,16 +287,16 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| count | int | 源字符串中的字符数。 |
+| count | int | Number of characters in source string. |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -314,17 +314,17 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 值 | const String\& | 查找值。 |
+| source | const String\& | 源字符串。 |
+| value | const String\& | 查找值。 |
 | start_index | int | 在源字符串中查找的起始索引。 |
-| count | int | 源字符串中的字符数。 |
-| 选项 | CompareOptions | 查找选项。 |
+| count | int | Number of characters in source string. |
+| options | CompareOptions | 查找选项。 |
 
 ### ReturnValue
 
-在源字符串中查找值的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)

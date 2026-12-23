@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/font/get_fontname/
 System::String Aspose::Font::Font::get_FontName() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Font](../)

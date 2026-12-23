@@ -21,8 +21,8 @@ class TtcFontFileDefinition : public Aspose::Font::Sources::FontFileDefinition
 | 方法 | 描述 |
 | --- | --- |
 | [get_FontIndex](./get_fontindex/)() const | 获取 TTC [Font](../../aspose.font/font/) 中的 [Font](../../aspose.font/font/) 索引。 |
-| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) | 仅使用文件内容创建文件定义。 |
-## 另见
+| [TtcFontFileDefinition](./ttcfontfiledefinition/)(int32_t, const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) | 仅使用文件内容创建文件定义。 |
+## 另请参阅
 
 * Class [FontFileDefinition](../../aspose.font.sources/fontfiledefinition/)
 * Namespace [Aspose::Font::Ttf](../)

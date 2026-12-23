@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookie/get_expired/
 ## Cookie::get_Expired method
 
 
-获取一个值，指示 cookie 是否已过期。
+获取指示 Cookie 是否已过期的值。
 
 ```cpp
 bool System::Net::Cookie::get_Expired()
@@ -21,7 +21,7 @@ bool System::Net::Cookie::get_Expired()
 
 一个指示 cookie 是否已过期的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

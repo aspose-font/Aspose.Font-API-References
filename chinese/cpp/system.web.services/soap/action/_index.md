@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Action 字段"
 linktitle: "Action"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap::Action 字段。C++ 中 ''SOAPAction'' 属性名称的字符串表示。"
+description: "System::Web::Services::Soap::Action 字段。 在 C++ 中 ''SOAPAction'' 属性名称的字符串表示形式。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services/soap/action/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/action/
 ## Action field
 
 
-‘SOAPAction’ 属性名称的字符串表示。
+‘SOAPAction’ 属性名称的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::Action
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

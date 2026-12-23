@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::BitVector32::Section::Section 构造函数"
 linktitle: "Section"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::BitVector32::Section::Section 构造函数。创建空对象（C++）。"
+description: "System::Collections::Specialized::BitVector32::Section::Section 构造函数。在 C++ 中创建空对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.specialized/bitvector32/section/section/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/bitvector32/section/section/
 System::Collections::Specialized::BitVector32::Section::Section()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Section](../)
 * Class [BitVector32](../../)
@@ -25,7 +25,7 @@ System::Collections::Specialized::BitVector32::Section::Section()
 ## Section::Section(int16_t, int16_t) constructor
 
 
-创建具有指定掩码和偏移量的 [Section](../) 对象。
+使用指定的掩码和偏移量创建 [Section](../) 对象。
 
 ```cpp
 System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, int16_t offset)
@@ -34,10 +34,10 @@ System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mask | int16_t | 指定的掩码 |
+| 掩码 | int16_t | 指定的掩码 |
 | offset | int16_t | 指定的偏移量 |
 
-## 另见
+## 另请参阅
 
 * Class [Section](../)
 * Class [BitVector32](../../)

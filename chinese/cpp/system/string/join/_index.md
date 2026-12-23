@@ -4,7 +4,7 @@ linktitle: "Join"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::Join 方法。使用字符串作为分隔符在 C++ 中连接数组。"
 type: docs
-weight: 7300
+weight: 7400
 url: /zh/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
@@ -19,19 +19,17 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| separator | const String\& | [String](../) 用于在连接时放置在数组元素之间。 |
-| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | [Array](../../array/) 要连接的部分数组。 |
+| separator | const String\& | 在连接数组元素时放置在它们之间的 [String](../)。 |
+| parts | const ArrayPtr\<SharedPtr\<Object\>\>\& | 要连接的 [Array](../../array/) 部分。 |
 
 ### ReturnValue
 
 [String](../) representing joint elements.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,18 +45,17 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| separator | const String\& | [String](../) 用于在连接时放置在数组元素之间。 |
-| parts | const ArrayPtr\<String\>\& | [Array](../../array/) 要连接的部分数组。 |
-| startIndex | int | 数组中开始连接的起始索引。 |
+| separator | const String\& | 在连接数组元素时放置在它们之间的 [String](../)。 |
+| parts | const ArrayPtr\<String\>\& | 要连接的 [Array](../../array/) 部分。 |
+| startIndex | int | 开始连接的数组的起始索引。 |
 | count | int | 要连接的数组元素数量。-1 表示“直到数组结束”。 |
 
 ### ReturnValue
 
 [String](../) representing joint array elements.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -75,16 +72,15 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| separator | const String\& | [String](../) 用于在连接时放置在数组元素之间。 |
-| 部分 | const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\& | - 部分 可枚举对象 |
+| separator | const String\& | 在连接数组元素时放置在它们之间的 [String](../)。 |
+| 部分 | const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\& | - 部分可枚举对象 |
 
 ### ReturnValue
 
 [String](../) representing joint elements.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -102,18 +98,17 @@ static String System::String::Join(const String &separator, const System::Detail
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| separator | const String\& | [String](../) 用于在连接时放置在数组元素之间。 |
-| 部分 | const System::Details::ArrayView\<String\>\& | 要连接的部分的 ArrayView。 |
-| startIndex | int | 数组中开始连接的起始索引。 |
+| separator | const String\& | 在连接数组元素时放置在它们之间的 [String](../)。 |
+| 部分 | const System::Details::ArrayView\<String\>\& | 用于连接的部件的 ArrayView。 |
+| startIndex | int | 开始连接的数组的起始索引。 |
 | count | int | 要连接的数组元素数量。-1 表示“直到数组结束”。 |
 
 ### ReturnValue
 
 [String](../) representing joint array elements.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

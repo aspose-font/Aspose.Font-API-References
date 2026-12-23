@@ -19,9 +19,9 @@ virtual int System::Security::Cryptography::ICryptoTransform::get_OutputBlockSiz
 
 ### ReturnValue
 
-输出块的字节数。
+输出块中的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [ICryptoTransform](../)
 * Namespace [System::Security::Cryptography](../../)

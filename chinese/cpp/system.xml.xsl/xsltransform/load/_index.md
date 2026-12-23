@@ -19,9 +19,9 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是[XmlNode](../../../system.xml/xmlnode/)（通常是[XmlDocument](../../../system.xml/xmldocument/)），也可以是包含 XSLT 样式表的 XPathDocument。 |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 一个实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含 XSLT 样式表的 XPathDocument。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -40,10 +40,10 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是[XmlNode](../../../system.xml/xmlnode/)（通常是[XmlDocument](../../../system.xml/xmldocument/)），也可以是包含 XSLT 样式表的 XPathDocument。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的[XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 一个实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含 XSLT 样式表的 XPathDocument。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的 [XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -63,9 +63,9 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 样式表 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含 XSLT 样式表的 XPathNavigator 对象。 |
+| 样式表 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 一个包含 XSLT 样式表的 XPathNavigator 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -84,10 +84,10 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 样式表 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含 XSLT 样式表的 XPathNavigator 对象。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的[XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| 样式表 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 一个包含 XSLT 样式表的 XPathNavigator 对象。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的 [XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -98,7 +98,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 ## XslTransform::Load(const SharedPtr\<XmlReader\>\&) method
 
 
-加载包含在[XmlReader](../../../system.xml/xmlreader/)中的 XSLT 样式表。
+加载包含在 [XmlReader](../../../system.xml/xmlreader/) 中的 XSLT 样式表。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet)
@@ -107,9 +107,9 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | 包含 XSLT 样式表的[XmlReader](../../../system.xml/xmlreader/)对象。 |
+| stylesheet | const SharedPtr\<XmlReader\>\& | 一个包含 XSLT 样式表的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -119,7 +119,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 ## XslTransform::Load(const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-加载包含在[XmlReader](../../../system.xml/xmlreader/)中的 XSLT 样式表。
+加载包含在 [XmlReader](../../../system.xml/xmlreader/) 中的 XSLT 样式表。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -128,10 +128,10 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | 包含 XSLT 样式表的[XmlReader](../../../system.xml/xmlreader/)对象。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的[XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| stylesheet | const SharedPtr\<XmlReader\>\& | 一个包含 XSLT 样式表的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的 [XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则不会解析外部资源。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -153,7 +153,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url)
 | --- | --- | --- |
 | url | const String\& | 指定要加载的 XSLT 样式表的 URL。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XslTransform](../)
@@ -172,9 +172,9 @@ void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<Sys
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | url | const String\& | 指定要加载的 XSLT 样式表的 URL。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载样式表以及 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的[XmlResolver](../../../system.xml/xmlresolver/)。如果此值为 **nullptr**，则使用默认的 [XmlUrlResolver](../../../system.xml/xmlurlresolver/)（不带用户凭据）打开样式表。默认的 [XmlUrlResolver](../../../system.xml/xmlurlresolver/) 不用于解析样式表中的任何外部资源，因此 **xsl:import** 和 **xsl:include** 元素不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于加载样式表以及在 **xsl:import** 和 **xsl:include** 元素中引用的任何样式表的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则使用默认的 [XmlUrlResolver](../../../system.xml/xmlurlresolver/)，该解析器没有用户凭据，用于打开样式表。默认的 [XmlUrlResolver](../../../system.xml/xmlurlresolver/) 不用于解析样式表中的任何外部资源，因此 **xsl:import** 和 **xsl:include** 元素不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

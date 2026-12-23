@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue 构造函数"
+title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue constructor"
 linktitle: "ProductHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue 构造函数。构造一个新的 C++ 实例。"
+description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue constructor. 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/productheadervalue/productheadervalue/
@@ -19,9 +19,9 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 产品令牌名称。 |
+| name | 字符串 | 产品标记的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)
@@ -39,10 +39,10 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 产品令牌名称。 |
-| 版本 | String | 产品令牌版本。 |
+| name | 字符串 | 产品标记的名称。 |
+| 版本 | 字符串 | 产品标记的版本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)

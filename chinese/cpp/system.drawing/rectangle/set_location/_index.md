@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/rectangle/set_location/
 ## Rectangle::set_Location method
 
 
-设置当前对象所表示矩形左上角的位置。
+设置当前对象表示的矩形左上角的位置。
 
 ```cpp
 void System::Drawing::Rectangle::set_Location(Point value)
@@ -19,9 +19,9 @@ void System::Drawing::Rectangle::set_Location(Point value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Point | 要设置的值 |
+| value | Point | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../point/)
 * Class [Rectangle](../)

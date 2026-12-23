@@ -10,13 +10,13 @@ url: /zh/cpp/system.text/icuencoding/getbytecount/
 ## ICUEncoding::GetByteCount(ArrayPtr\<char_t\>) method
 
 
-RTTI。
+RTTI.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -25,13 +25,13 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
 ## ICUEncoding::GetByteCount(ArrayPtr\<char_t\>, int, int) method
 
 
-RTTI。
+RTTI.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int index, int count)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)
@@ -56,7 +56,7 @@ int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) over
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
@@ -64,13 +64,13 @@ int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) over
 ## ICUEncoding::GetByteCount(const String\&) method
 
 
-RTTI。
+RTTI.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(const String &s)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ICUEncoding](../)
@@ -79,13 +79,13 @@ virtual int System::Text::Encoding::GetByteCount(const String &s)
 ## ICUEncoding::GetByteCount(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-RTTI。
+RTTI.
 
 ```cpp
 template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Details::StackArray<char_t, N> &chars, int index, int count)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)
@@ -93,13 +93,13 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 ## ICUEncoding::GetByteCount(System::Details::ArrayView\<char_t\>, int, int) method
 
 
-RTTI。
+RTTI.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char_t> chars, int index, int count)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../)
 * Namespace [System::Text](../../)

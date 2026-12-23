@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Add 方法"
-linktitle: "Add"
+title: "Aspose::Font::Glyphs::GlyphIdList::Add method"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Add 方法。向列表中添加字形 ID（C++）。"
+description: "Aspose::Font::Glyphs::GlyphIdList::Add method. 将字形 ID 添加到 C++ 中的列表。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.glyphs/glyphidlist/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.glyphs/glyphidlist/add/
 ## GlyphIdList::Add method
 
 
-向列表添加字形 ID。
+向列表中添加字形 ID。
 
 ```cpp
 void Aspose::Font::Glyphs::GlyphIdList::Add(const System::SharedPtr<GlyphId> &glyphId) override
@@ -21,7 +21,7 @@ void Aspose::Font::Glyphs::GlyphIdList::Add(const System::SharedPtr<GlyphId> &gl
 | --- | --- | --- |
 | glyphId | const System::SharedPtr\<GlyphId\>\& | 字形标识符 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../glyphid/)

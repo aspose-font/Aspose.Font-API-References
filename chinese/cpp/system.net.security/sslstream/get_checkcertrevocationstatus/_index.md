@@ -19,9 +19,9 @@ virtual bool System::Net::Security::SslStream::get_CheckCertRevocationStatus()
 
 ### ReturnValue
 
-一个值，指示在证书验证期间是否检查证书吊销列表。
+指示在证书验证期间是否检查证书吊销列表的值
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

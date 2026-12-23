@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::BaseSet::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::Remove 方法。从 C++ 中的集合中移除元素。"
+description: "System::Collections::Generic::BaseSet::Remove 方法。从集合中删除元素（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/baseset/remove/
@@ -19,13 +19,13 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Remove(const T &item) over
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要移除的元素。 |
+| item | const T\& | 要删除的元素。 |
 
 ### ReturnValue
 
-如果找到并删除了元素则返回 true，否则返回 false。
+如果找到并删除了元素则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

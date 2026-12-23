@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Tasks::TaskScheduler 类"
-linktitle: "任务调度器"
+linktitle: "TaskScheduler"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Tasks::TaskScheduler 类。表示一个处理在 C++ 中将任务排入线程队列的底层工作对象。"
 type: docs
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/taskscheduler/
 ## TaskScheduler class
 
 
-表示一个处理将任务排队到线程的底层工作的对象。
+表示一个处理将任务排入线程队列的底层工作的对象。
 
 ```cpp
 class TaskScheduler : public System::Object
@@ -25,7 +25,7 @@ class TaskScheduler : public System::Object
 | static [get_Default](./get_default/)() | 获取框架提供的默认 [TaskScheduler](./) 实例。 |
 | [get_Id](./get_id/)() const | 获取此 [TaskScheduler](./) 的唯一标识符。 |
 | virtual [get_MaximumConcurrencyLevel](./get_maximumconcurrencylevel/)() const | 指示此 [TaskScheduler](./) 能够支持的最大并发级别。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Threading::Tasks](../)

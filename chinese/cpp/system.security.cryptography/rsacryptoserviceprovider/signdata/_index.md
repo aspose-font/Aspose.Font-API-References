@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::SignData 方法"
 linktitle: "SignData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::SignData 方法。计算指定输入值的签名（在 C++ 中）。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::SignData 方法。计算指定输入值在 C++ 中的签名。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/signdata/
@@ -26,11 +26,10 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 [RSA](../../rsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,11 +54,10 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 [RSA](../../rsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -82,12 +80,11 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::SignData(
 
 [RSA](../../rsa/) signature for specified data.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Element::FaultDetail 字段"
 linktitle: "FaultDetail"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap12::Element::FaultDetail 字段. 在 C++ 中，''Detail'' 元素名称的字符串表示形式。"
+description: "System::Web::Services::Soap12::Element::FaultDetail 字段。 在 C++ 中，''Detail'' 元素名称的字符串表示。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services/soap12/element/faultdetail/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap12/element/faultdetail/
 ## FaultDetail field
 
 
-'Detail' 元素名称的字符串表示形式。
+‘Detail’ 元素名称的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultDetail
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Element](../)
 * Class [Soap12](../../)

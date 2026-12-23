@@ -2,7 +2,7 @@
 title: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer 方法"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer 方法。在 C++ 中创建回退缓冲区。"
+description: "System::Text::DecoderExceptionFallback::CreateFallbackBuffer 方法。创建 C++ 中的回退缓冲区。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/decoderexceptionfallback/createfallbackbuffer/
@@ -21,7 +21,7 @@ virtual DecoderFallbackBufferPtr System::Text::DecoderExceptionFallback::CreateF
 
 新创建的回退缓冲区对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackBufferPtr](../../../system/decoderfallbackbufferptr/)
 * Class [DecoderExceptionFallback](../)

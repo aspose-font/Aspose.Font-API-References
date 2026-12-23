@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::Dictionary 构造函数"
 linktitle: "Dictionary"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::Dictionary 构造函数. C++ 中创建空字典。"
+description: "System::Collections::Generic::Dictionary::Dictionary 构造函数。创建 C++ 中的空字典。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/dictionary/dictionary/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/dictionary/
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)
@@ -24,7 +24,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary()
 ## Dictionary::Dictionary(const map_t\&) constructor
 
 
-从映射复制数据。
+从 map 复制数据。
 
 ```cpp
 System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const map_t &map)
@@ -33,9 +33,9 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const map_t &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 映射 | const map_t\& | 要从中复制数据的映射。 |
+| map | const map_t\& | 用于复制数据的映射。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [map_t](../map_t/)
 * Class [Dictionary](../)
@@ -53,9 +53,9 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) 要从中复制数据。 |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../) 用于复制数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../idictionary/)
@@ -77,7 +77,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 | src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | 源字典。 |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) 要使用的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../idictionary/)
@@ -99,7 +99,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 | --- | --- | --- |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) 使用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEqualityComparer](../../iequalitycomparer/)
@@ -118,9 +118,9 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| capacity | int | 要分配的容量；已忽略。 |
+| 容量 | int | 要分配的容量；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)
@@ -140,7 +140,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(int capacity,
 | capacity | int | [Dictionary](../) 创建后的容量；已忽略。 |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) 使用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEqualityComparer](../../iequalitycomparer/)

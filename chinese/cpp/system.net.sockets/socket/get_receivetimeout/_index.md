@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ReceiveTimeout 方法"
 linktitle: "get_ReceiveTimeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_ReceiveTimeout 方法。获取在 C++ 中 ''Receive'' 调用超时的时间段。"
+description: "System::Net::Sockets::Socket::get_ReceiveTimeout 方法。获取在 C++ 中 ''Receive'' 调用将在其后超时的时间段。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.net.sockets/socket/get_receivetimeout/
@@ -19,9 +19,9 @@ int32_t System::Net::Sockets::Socket::get_ReceiveTimeout()
 
 ### ReturnValue
 
-在此时间段后，'Receive' 调用将超时。
+在此之后，'Receive' 调用将超时的时间段。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

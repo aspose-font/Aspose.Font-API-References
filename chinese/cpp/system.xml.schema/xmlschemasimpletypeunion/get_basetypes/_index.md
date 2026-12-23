@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes method"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes 方法"
 linktitle: "get_BaseTypes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes 方法。返回基类型的集合（C++）。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes 方法。返回基类型的集合，使用 C++。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypeunion/get_basetypes/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeUni
 
 simple 类型基值的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

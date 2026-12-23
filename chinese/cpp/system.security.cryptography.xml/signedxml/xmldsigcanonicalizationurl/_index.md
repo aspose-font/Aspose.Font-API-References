@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/xmldsigcanonicalizationu
 static const String System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationUrl
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

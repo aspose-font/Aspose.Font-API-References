@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping::GetAscii 方法"
 linktitle: "GetAscii"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::IdnMapping::GetAscii 方法。将 Unicode 域名转换为 C++ 中的 ASCII 等价形式。"
+description: "System::Globalization::IdnMapping::GetAscii 方法。将 Unicode 域名转换为 C++ 中的 ascii 等价。"
 type: docs
 weight: 500
 url: /zh/cpp/system.globalization/idnmapping/getascii/
@@ -23,9 +23,9 @@ String System::Globalization::IdnMapping::GetAscii(const String &unicode) const
 
 ### ReturnValue
 
-Unicode 字符串的 ASCII 等价形式。
+unicode 字符串的 ascii 等价。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IdnMapping](../)
@@ -48,9 +48,9 @@ String System::Globalization::IdnMapping::GetAscii(const String &unicode, int in
 
 ### ReturnValue
 
-Unicode 字符串的 ASCII 等价形式。
+unicode 字符串的 ascii 等价。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IdnMapping](../)
@@ -74,9 +74,9 @@ String System::Globalization::IdnMapping::GetAscii(const String &unicode, int in
 
 ### ReturnValue
 
-Unicode 字符串的 ASCII 等价形式。
+unicode 字符串的 ascii 等价。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IdnMapping](../)

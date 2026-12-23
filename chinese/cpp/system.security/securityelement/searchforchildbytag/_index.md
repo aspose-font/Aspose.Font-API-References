@@ -25,9 +25,8 @@ SecurityElement System::Security::SecurityElement::SearchForChildByTag(const Str
 
 子元素，如果未找到则为 null。
 
-## 另见
+## 另请参阅
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

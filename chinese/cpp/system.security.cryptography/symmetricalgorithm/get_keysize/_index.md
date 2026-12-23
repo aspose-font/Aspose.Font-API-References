@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize 方法"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize 方法。获取 C++ 中加密操作的密钥大小。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize 方法。获取加密操作的密钥大小（在 C++ 中）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/get_keysize/
@@ -21,7 +21,7 @@ virtual int System::Security::Cryptography::SymmetricAlgorithm::get_KeySize()
 
 以位为单位的密钥大小。
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

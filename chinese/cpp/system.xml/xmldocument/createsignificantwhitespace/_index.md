@@ -25,7 +25,7 @@ virtual SharedPtr<XmlSignificantWhitespace> System::Xml::XmlDocument::CreateSign
 
 一个新的 [XmlSignificantWhitespace](../../xmlsignificantwhitespace/) 节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSignificantWhitespace](../../xmlsignificantwhitespace/)

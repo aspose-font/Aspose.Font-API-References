@@ -21,10 +21,10 @@ class FieldInfo : public System::Reflection::MemberInfo
 | 方法 | 描述 |
 | --- | --- |
 | [get_FieldType](./get_fieldtype/)() | 获取属性类型。 |
-| [get_IsStatic](./get_isstatic/)() | 获取指示该字段是否为静态的值。 |
+| [get_IsStatic](./get_isstatic/)() | 获取指示字段是否为静态的值。 |
 | [GetValue](./getvalue/)(const System::SharedPtr\<System::Object\>\&) | 从特定对象获取属性值。 |
 | [SetValue](./setvalue/)(const System::SharedPtr\<System::Object\>\&, const System::SharedPtr\<System::Object\>\&) | 将属性值设置到特定对象。 |
-## 另见
+## 另请参阅
 
 * Class [MemberInfo](../memberinfo/)
 * Namespace [System::Reflection](../)

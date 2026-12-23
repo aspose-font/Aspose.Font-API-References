@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_NativeName 方法"
 linktitle: "get_NativeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::RegionInfo::get_NativeName 方法。获取 C++ 中的本地区域名称。"
+description: "System::Globalization::RegionInfo::get_NativeName 方法。获取本地区域名称（C++）。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/regioninfo/get_nativename/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/regioninfo/get_nativename/
 ## RegionInfo::get_NativeName method
 
 
-获取地区的本地名称。
+获取本地区域名称。
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_NativeName() const
@@ -19,9 +19,9 @@ virtual String System::Globalization::RegionInfo::get_NativeName() const
 
 ### ReturnValue
 
-区域名称。
+地区名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RegionInfo](../)

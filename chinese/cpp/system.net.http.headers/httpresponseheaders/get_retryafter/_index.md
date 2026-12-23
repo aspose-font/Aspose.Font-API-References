@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_retryafter/
 ## HttpResponseHeaders::get_RetryAfter method
 
 
-获取 'Retry-After' 标头的值。
+获取 'Retry-After' 头的值。
 
 ```cpp
 System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_RetryAfter()
@@ -19,9 +19,9 @@ System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::HttpRes
 
 ### ReturnValue
 
-'Retry-After' 标头的值。
+'Retry-After' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RetryConditionHeaderValue](../../retryconditionheadervalue/)

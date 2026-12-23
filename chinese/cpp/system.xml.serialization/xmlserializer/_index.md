@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializer 类"
 linktitle: "XmlSerializer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Serialization::XmlSerializer 类。执行对象到 XML 文档的序列化和反序列化。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Xml::Serialization::XmlSerializer 类。执行对象到 XML 文档的序列化和反序列化。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.serialization/xmlserializer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializer/
 ## XmlSerializer class
 
 
-执行对象在 XML 文档中的序列化和反序列化。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+执行对象到 XML 文档的序列化和反序列化。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class XmlSerializer : public System::Object
@@ -38,9 +38,9 @@ class XmlSerializer : public System::Object
 | 字段 | 描述 |
 | --- | --- |
 | static [EncodingNamespace](./encodingnamespace/) | 编码命名空间名称。 |
-| static [WsdlNamespace](./wsdlnamespace/) | RTTI。 |
+| static [WsdlNamespace](./wsdlnamespace/) | RTTI. |
 | static [WsdlTypesNamespace](./wsdltypesnamespace/) | WSDL 类型命名空间名称。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml::Serialization](../)

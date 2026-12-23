@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/stringbuilder/stringbuilder/
 System::Text::StringBuilder::StringBuilder()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -35,7 +35,7 @@ System::Text::StringBuilder::StringBuilder(const String &str)
 | --- | --- | --- |
 | str | const String\& | 初始值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
@@ -53,10 +53,10 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 初始值。 |
-| capacity | int | 初始字符串容量。 |
+| value | const String\& | 初始值。 |
+| 容量 | int | 初始字符串容量。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
@@ -74,12 +74,12 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 初始值。 |
-| startIndex | int | 初始值切片的起始索引。 |
-| 长度 | int | 初始值切片长度。 |
-| capacity | int | 初始字符串容量。 |
+| value | const String\& | 初始值。 |
+| startIndex | int | [Index](../../../system/index/) 初始值切片的起始位置。 |
+| 长度 | int | 初始值切片的长度。 |
+| 容量 | int | 初始字符串容量。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
@@ -97,9 +97,9 @@ System::Text::StringBuilder::StringBuilder(int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| capacity | int | 初始字符串容量。 |
+| 容量 | int | 初始字符串容量。 |
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

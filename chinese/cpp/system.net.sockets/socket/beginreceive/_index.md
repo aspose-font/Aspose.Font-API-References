@@ -23,21 +23,20 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginReceive(Syste
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | size | int32_t | 从 'offset' 参数开始的指定数组中的字节数。 |
 | socketFlags | SocketFlags | 接收行为。 |
-| 回调 | AsyncCallback | 当操作完成时将被调用的回调。 |
+| callback | AsyncCallback | 操作完成时将被调用的回调函数。 |
 | state | System::SharedPtr\<Object\> | 用户提供的数据，用于唯一标识每个异步接收操作。 |
 
 ### ReturnValue
 
-一个 [IAsyncResult](../../../system/iasyncresult/) 对象，表示已启动的异步接收操作。
+一个表示已启动的异步接收操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

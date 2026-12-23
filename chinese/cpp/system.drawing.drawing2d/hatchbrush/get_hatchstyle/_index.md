@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle 方法"
 linktitle: "get_HatchStyle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle 方法。返回一个指示此画刷的交叉线样式的值（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle 方法。返回一个指示此画笔图案样式的值（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing.drawing2d/hatchbrush/get_hatchstyle/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/hatchbrush/get_hatchstyle/
 HatchStyle System::Drawing::Drawing2D::HatchBrush::get_HatchStyle() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [HatchStyle](../../hatchstyle/)
 * Class [HatchBrush](../)

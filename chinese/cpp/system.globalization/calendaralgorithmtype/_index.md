@@ -20,12 +20,12 @@ enum class CalendarAlgorithmType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| LunarCalendar | 0 | 基于阴历的日历。 |
-| LunisolarCalendar | 1 | 基于阴历和阳历的日历。 |
+| LunarCalendar | 0 | 基于月相的日历。 |
+| LunisolarCalendar | 1 | 基于月亮和太阳的日历。 |
 | SolarCalendar | 2 | 阳历。 |
 | 未知 | 3 | 未知日历。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

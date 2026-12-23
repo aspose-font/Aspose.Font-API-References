@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientmode/
 ## LinearGradientMode enum
 
 
-表示线性渐变的方向。
+表示线性渐变方向。
 
 ```cpp
 enum class LinearGradientMode
@@ -22,10 +22,10 @@ enum class LinearGradientMode
 | --- | --- | --- |
 | 水平 | 0 | 从左到右。 |
 | 垂直 | 1 | 从下到上。 |
-| ForwardDiagonal | 2 | 从左上角到右下角。 |
-| BackwardDiagonal | 3 | 从右上角到左下角。 |
+| 正向对角线 | 2 | 从左上角到右下角。 |
+| 反向对角线 | 3 | 从右上角到左下角。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

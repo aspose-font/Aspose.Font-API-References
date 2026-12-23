@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::MaxValue 字段"
-linktitle: "MaxValue"
+linktitle: "最大值"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::MaxValue 字段。 在 C++ 中，DateTime 类的一个实例，表示可能的最大日期时间值。"
+description: "System::DateTime::MaxValue 字段。一个 DateTime 类的实例，表示 C++ 中可能的最大日期时间值。"
 type: docs
 weight: 7300
 url: /zh/cpp/system/datetime/maxvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/maxvalue/
 static const DateTime System::DateTime::MaxValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

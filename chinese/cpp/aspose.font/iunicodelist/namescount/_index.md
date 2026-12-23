@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/iunicodelist/namescount/
 virtual int32_t Aspose::Font::IUnicodeList::NamesCount(uint32_t code)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IUnicodeList](../)
 * Namespace [Aspose::Font](../../)

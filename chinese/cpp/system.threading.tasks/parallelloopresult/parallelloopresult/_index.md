@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult 构造函数"
 linktitle: "ParallelLoopResult"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult 构造函数。在 C++ 中构造一个 ParallelLoopResult。"
+description: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult 构造函数。 在 C++ 中构造一个 ParallelLoopResult。"
 type: docs
 weight: 100
 url: /zh/cpp/system.threading.tasks/parallelloopresult/parallelloopresult/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/parallelloopresult/parallelloopresult/
 System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ParallelLoopResult](../)
 * Namespace [System::Threading::Tasks](../../)

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Cff::CffFont::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Cff::CffFont::Convert 方法。将字体转换为 C++ 中的另一种格式。"
+description: "Aspose::Font::Cff::CffFont::Convert 方法。将字体转换为另一种格式（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.cff/cfffont/convert/
@@ -27,12 +27,11 @@ System::SharedPtr<Font> Aspose::Font::Cff::CffFont::Convert(Aspose::Font::FontTy
 ## 备注
 
 
-注意：目前仅支持 TTF [Font](../../../aspose.font/font/) 类型。
+注意：TTF [Font](../../../aspose.font/font/) 类型目前仅受支持。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../../aspose.font/font/)
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [CffFont](../)
 * Namespace [Aspose::Font::Cff](../../)

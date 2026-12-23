@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection 方法"
 linktitle: "get_GammaCorrection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection 方法。返回一个值，指示此画刷是否已启用伽马校正（C++）。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection 方法。返回一个指示此画笔是否启用了伽马校正的值（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_gammacorrection/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_gammacorrection/
 ## LinearGradientBrush::get_GammaCorrection method
 
 
-返回一个值，指示此画刷已启用伽马校正。
+返回一个值，指示此画笔已启用伽马校正。
 
 ```cpp
 bool System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

@@ -19,10 +19,10 @@ void System::Drawing::StringFormat::SetDigitSubstitution(int32_t language, Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 语言 | int32_t | 用于在本地数字被替换为西方数字时使用的语言。 |
+| 语言 | int32_t | 当本地数字被替换为西方数字时使用的语言。 |
 | 替换 | StringDigitSubstitute | 指定数字的显示方式 |
 
-## 另见
+## 另请参阅
 
 * Enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * Class [StringFormat](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/colormatrix/colormatrix/
 System::Drawing::Imaging::ColorMatrix::ColorMatrix()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)
@@ -33,9 +33,9 @@ System::Drawing::Imaging::ColorMatrix::ColorMatrix(const System::ArrayPtr<System
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | 一个包含用于初始化矩阵的值的二维数组 |
+| matrix | const System::ArrayPtr\<System::ArrayPtr\<float\>\>\& | 一个包含用于初始化矩阵的值的二维数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ColorMatrix](../)

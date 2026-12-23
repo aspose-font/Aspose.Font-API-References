@@ -2,7 +2,7 @@
 title: "System::WeakReference< T >::WeakReference 方法"
 linktitle: "WeakReference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::WeakReference< T >::WeakReference 方法。C++ 中的默认构造函数。"
+description: "System::WeakReference< T >::WeakReference 方法。默认构造函数（C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system/weakreference_t_/weakreference/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/weakreference_t_/weakreference/
 System::WeakReference<T>::WeakReference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)
@@ -35,7 +35,7 @@ System::WeakReference<T>::WeakReference(const SmartPtr<T> &data)
 | --- | --- | --- |
 | data | const SmartPtr\<T\>\& | 用于存储的 [Object](../../object/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [WeakReference< T >](../)
@@ -56,7 +56,7 @@ System::WeakReference<T>::WeakReference(const SmartPtr<T> &data, bool trackResur
 | data | const SmartPtr\<T\>\& | 用于存储的 [Object](../../object/)。 |
 | trackResurrection | bool | 已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [WeakReference< T >](../)
@@ -65,13 +65,13 @@ System::WeakReference<T>::WeakReference(const SmartPtr<T> &data, bool trackResur
 ## WeakReference< T >::WeakReference(std::nullptr_t) method
 
 
-使用 nullptr 的构造函数。
+从 nullptr 的构造函数。
 
 ```cpp
 System::WeakReference<T>::WeakReference(std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor"
-linktitle: "枚举器"
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator 构造函数"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor。在 C++ 中创建枚举器。"
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator 构造函数。创建 C++ 中的枚举器。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
@@ -19,12 +19,11 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| list | const SharedPtr\<LinkedList\<T\>\>\& | 用于遍历的 [List](../../../list/)。 |
+| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) 用于遍历。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

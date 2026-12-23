@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/enumerator/enumeratorty
 typedef SortedDictionary<TKey,TValue>::Enumerator System::Collections::Generic::SortedDictionary< TKey, TValue >::Enumerator::EnumeratorType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [SortedDictionary](../../)

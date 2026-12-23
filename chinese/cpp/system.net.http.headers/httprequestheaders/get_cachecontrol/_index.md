@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl 方法"
 linktitle: "get_CacheControl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl 方法. 获取 C++ 中 ''Cache-Control'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl 方法。获取 C++ 中 ''Cache-Control'' 头的值。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_cachecontrol/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/get_cachecontrol/
 ## HttpRequestHeaders::get_CacheControl method
 
 
-获取 'Cache-Control' 标头的值。
+获取 'Cache-Control' 头部的值。
 
 ```cpp
 System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl()
@@ -19,9 +19,9 @@ System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::HttpReque
 
 ### ReturnValue
 
-'Cache-Control' 标头的值。
+'Cache-Control' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CacheControlHeaderValue](../../cachecontrolheadervalue/)

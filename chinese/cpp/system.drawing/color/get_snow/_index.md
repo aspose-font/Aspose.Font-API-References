@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Snow 方法"
 linktitle: "get_Snow"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_Snow 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFFFFAFA（C++）。"
+description: "System::Drawing::Color::get_Snow 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFFFFAFA（在 C++ 中）。"
 type: docs
 weight: 14800
 url: /zh/cpp/system.drawing/color/get_snow/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_snow/
 static Color System::Drawing::Color::get_Snow()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

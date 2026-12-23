@@ -21,7 +21,7 @@ ArrayPtr<int> System::Globalization::NumberFormatInfo::get_NumberGroupSizes() co
 
 [Array](../../../system/array/) of digits per group, left to right; each element must be 1 to 9, last one can be 0 which means "combine all"; last element repeats.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [NumberFormatInfo](../)

@@ -21,7 +21,7 @@ void System::Drawing::CharacterRange::set_First(int32_t first)
 | --- | --- | --- |
 | 第一个 | int32_t | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)

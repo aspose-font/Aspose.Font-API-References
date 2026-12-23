@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/get_output
 ArrayPtr<TypeInfo> System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::get_OutputTypes() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TypeInfo](../../../system/typeinfo/)

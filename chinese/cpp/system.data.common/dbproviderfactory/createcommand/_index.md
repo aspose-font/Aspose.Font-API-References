@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbProviderFactory::CreateCommand 方法"
 linktitle: "CreateCommand"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbProviderFactory::CreateCommand 方法。C++ 中的 RTTI 信息。"
+description: "System::Data::Common::DbProviderFactory::CreateCommand 方法。RTTI 信息（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data.common/dbproviderfactory/createcommand/
@@ -24,7 +24,7 @@ virtual SharedPtr<DbCommand> System::Data::Common::DbProviderFactory::CreateComm
 
 
 创建要发送到数据库的命令。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DbCommand](../../dbcommand/)

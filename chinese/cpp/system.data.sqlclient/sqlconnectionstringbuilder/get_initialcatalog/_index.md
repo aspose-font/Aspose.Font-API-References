@@ -21,7 +21,7 @@ String System::Data::SqlClient::SqlConnectionStringBuilder::get_InitialCatalog()
 
 数据库名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SqlConnectionStringBuilder](../)

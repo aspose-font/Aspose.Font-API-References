@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId method"
 linktitle: "GetNameRecordsByNameId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId 方法。返回所有 NameRecord 结构，其 NameId 字段等于传入的 nameId 值。如果未找到记录，将返回空数组（在 C++ 中）。"
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId method. 返回所有 NameId 字段等于传入的 nameId 值的 NameRecord 结构。如果未找到记录，将在 C++ 中返回空数组。"
 type: docs
 weight: 900
 url: /zh/cpp/aspose.font.ttftables/ttfnametable/getnamerecordsbynameid/
@@ -23,9 +23,9 @@ System::ArrayPtr<System::SharedPtr<TtfNameTable::NameRecord>> Aspose::Font::TtfT
 
 ### ReturnValue
 
-包含 [NameRecord](../namerecord/) 结构的数组
+由 [NameRecord](../namerecord/) 结构组成的数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

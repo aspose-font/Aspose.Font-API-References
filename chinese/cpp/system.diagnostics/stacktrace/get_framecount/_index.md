@@ -10,7 +10,7 @@ url: /zh/cpp/system.diagnostics/stacktrace/get_framecount/
 ## StackTrace::get_FrameCount method
 
 
-获取堆栈跟踪中帧的数量。
+获取堆栈跟踪中帧的计数。
 
 ```cpp
 int System::Diagnostics::StackTrace::get_FrameCount() const
@@ -21,7 +21,7 @@ int System::Diagnostics::StackTrace::get_FrameCount() const
 
 可用的帧数。
 
-## 另见
+## 另请参阅
 
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)

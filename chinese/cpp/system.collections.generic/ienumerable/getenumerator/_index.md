@@ -21,7 +21,7 @@ virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IEnumerable<T>::
 
 指向新创建的枚举器对象的指针，可用于遍历接口对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

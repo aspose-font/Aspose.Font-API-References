@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern 方法"
 linktitle: "get_LongTimePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern 方法。获取 C++ 中的长时间格式。"
+description: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern 方法. 获取 C++ 中的长时间格式。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_longtimepattern/
@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_LongTimePattern() const
 
 格式字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::HtmlDecode 方法"
 linktitle: "HtmlDecode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::HtmlDecode 方法。对 C++ 中的 Html 片段进行解码。"
+description: "System::Web::HttpUtility::HtmlDecode 方法。 在 C++ 中对 Html 片段进行解码。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web/httputility/htmldecode/
@@ -25,7 +25,7 @@ static String System::Web::HttpUtility::HtmlDecode(const String &str)
 
 已解码的 Html 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpUtility](../)
@@ -46,7 +46,7 @@ static void System::Web::HttpUtility::HtmlDecode(const String &str, const Shared
 | str | const String\& | 要解码的 Html 片段。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 用于输出的 TextWriter 对象。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -22,7 +22,7 @@ class ICffIndexDataProvider : public virtual System::Object
 | --- | --- |
 | virtual [get_Count](./get_count/)() | CFF INDEX 结构中的对象数量。 |
 | virtual [GetRawBytes](./getrawbytes/)() | 获取 CFF INDEX 结构的所有字节。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::CffDataProviders](../)

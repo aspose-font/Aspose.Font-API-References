@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::SetClip 方法"
+title: "System::Drawing::Graphics::SetClip method"
 linktitle: "SetClip"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::SetClip 方法。将当前 Graphics 对象表示的绘图表面的剪裁区域设置为指定操作的结果，该操作将当前剪裁区域与由图形路径指定的区域合并（在 C++ 中）。"
+description: "System::Drawing::Graphics::SetClip 方法。将当前 Graphics 对象所表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与由图形路径指定的区域合并（在 C++ 中）。"
 type: docs
 weight: 8600
 url: /zh/cpp/system.drawing/graphics/setclip/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphics/setclip/
 ## Graphics::SetClip(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) method
 
 
-将当前 [Graphics](../) 对象表示的绘图表面的剪裁区域设置为指定操作的结果，该操作将当前剪裁区域与由图形路径指定的区域合并。
+将当前 [Graphics](../) 对象所表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与由图形路径指定的区域合并。
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath> &path, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -19,10 +19,10 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 指定要合并的区域 |
-| combineMode | Drawing2D::CombineMode | 指定组合操作 |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | 指定要合并的区域 |
+| combineMode | Drawing2D::CombineMode | 指定合并操作 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsPath](../../../system.drawing.drawing2d/graphicspath/)
@@ -40,10 +40,9 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -51,7 +50,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Graphics::SetClip(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) method
 
 
-将当前 [Graphics](../) 对象表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定区域合并。
+将当前 [Graphics](../) 对象所表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定的区域合并。
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -60,13 +59,12 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 区域 | const SharedPtr\<Region\>\& | 指定要合并的区域 |
-| combineMode | Drawing2D::CombineMode | 指定组合操作 |
+| region | const SharedPtr\<Region\>\& | 指定要合并的区域 |
+| combineMode | Drawing2D::CombineMode | 指定合并操作 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -74,7 +72,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Graphics::SetClip(Rectangle, Drawing2D::CombineMode) method
 
 
-将当前 [Graphics](../) 对象表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定区域合并。
+将当前 [Graphics](../) 对象所表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定的区域合并。
 
 ```cpp
 void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -84,9 +82,9 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | rect | 矩形 | 指定要合并的区域 |
-| combineMode | Drawing2D::CombineMode | 指定组合操作 |
+| combineMode | Drawing2D::CombineMode | 指定合并操作 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../rectangle/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
@@ -96,7 +94,7 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 ## Graphics::SetClip(RectangleF, Drawing2D::CombineMode) method
 
 
-将当前 [Graphics](../) 对象表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定区域合并。
+将当前 [Graphics](../) 对象所表示的绘图表面的裁剪区域设置为指定操作的结果，该操作将当前裁剪区域与指定的区域合并。
 
 ```cpp
 void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -106,9 +104,9 @@ void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | rect | RectangleF | 指定要合并的区域 |
-| combineMode | Drawing2D::CombineMode | 指定组合操作 |
+| combineMode | Drawing2D::CombineMode | 指定合并操作 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)

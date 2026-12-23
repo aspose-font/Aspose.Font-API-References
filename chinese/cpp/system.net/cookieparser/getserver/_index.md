@@ -21,7 +21,7 @@ System::SharedPtr<Cookie> System::Net::CookieParser::GetServer()
 
 服务器 cookie。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

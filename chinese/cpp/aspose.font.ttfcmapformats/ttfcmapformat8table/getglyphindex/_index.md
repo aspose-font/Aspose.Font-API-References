@@ -25,7 +25,7 @@ uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormat8Table::GetGlyphIndex(uint32
 
 字形索引。
 
-## 另见
+## 另请参阅
 
 * Class [TtfCMapFormat8Table](../)
 * Namespace [Aspose::Font::TtfCMapFormats](../../)

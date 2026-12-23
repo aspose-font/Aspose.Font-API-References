@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font/meteredbillingservice/get_instance/
 static System::SharedPtr<MeteredBillingService> Aspose::Font::MeteredBillingService::get_Instance()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MeteredBillingService](../)
 * Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

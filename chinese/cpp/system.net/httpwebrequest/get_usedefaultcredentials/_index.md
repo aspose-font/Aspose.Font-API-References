@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_UseDefaultCredentials 方法"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_UseDefaultCredentials 方法。获取一个指示 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性的值（在 C++ 中）。"
+description: "System::Net::HttpWebRequest::get_UseDefaultCredentials 方法。获取一个值，指示 ''Credential'' 属性是否等于 ''DefaultCredentials'' 属性（在 C++ 中）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.net/httpwebrequest/get_usedefaultcredentials/
@@ -21,7 +21,7 @@ bool System::Net::HttpWebRequest::get_UseDefaultCredentials() override
 
 指示 'Credential' 属性是否等于 'DefaultCredentials' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

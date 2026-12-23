@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/calendar/get_maxsupporteddatetime/
 virtual DateTime System::Globalization::Calendar::get_MaxSupportedDateTime() const =0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

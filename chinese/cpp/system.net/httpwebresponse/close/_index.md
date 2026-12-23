@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/httpwebresponse/close/
 void System::Net::HttpWebResponse::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebResponse](../)
 * Namespace [System::Net](../../)

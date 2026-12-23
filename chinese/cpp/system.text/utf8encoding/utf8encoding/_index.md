@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/utf8encoding/utf8encoding/
 System::Text::UTF8Encoding::UTF8Encoding()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
@@ -36,7 +36,7 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_identifie
 | encoder_should_emit_utf8_identifier | bool | 是否插入 BOM。 |
 | throw_on_invalid_bytes | bool | 是否在遇到无效字节时抛出异常，而不是替换它们。 |
 
-## 另见
+## 另请参阅
 
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
@@ -55,7 +55,7 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_idetifier
 | --- | --- | --- |
 | encoder_should_emit_utf8_idetifier | bool | 是否插入 BOM。 |
 
-## 另见
+## 另请参阅
 
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)

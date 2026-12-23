@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::ToString method"
+title: "System::IO::DirectoryInfo::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::DirectoryInfo::ToString method. 返回一个字符串，包含当前对象在 C++ 中表示的路径。"
+description: "System::IO::DirectoryInfo::ToString 方法。返回一个字符串，包含当前对象在 C++ 中表示的路径。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.io/directoryinfo/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/directoryinfo/tostring/
 String System::IO::DirectoryInfo::ToString() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)

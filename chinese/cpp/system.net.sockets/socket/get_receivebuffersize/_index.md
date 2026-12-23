@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::Socket::get_ReceiveBufferSize()
 
 接收缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

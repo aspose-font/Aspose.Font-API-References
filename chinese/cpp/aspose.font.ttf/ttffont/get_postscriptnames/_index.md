@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_postscriptnames/
 System::SharedPtr<MultiLanguageString> Aspose::Font::Ttf::TtfFont::get_PostscriptNames() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)

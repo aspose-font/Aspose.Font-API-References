@@ -21,9 +21,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform(float d
 | --- | --- | --- |
 | dx | float | 矩阵平移的 X 值 |
 | dy | float | 矩阵平移的 Y 值 |
-| 顺序 | Drawing2D::MatrixOrder | 指定操作的顺序 |
+| order | Drawing2D::MatrixOrder | 指定操作的顺序 |
 
-## 另见
+## 另请参阅
 
 * Enum [MatrixOrder](../../matrixorder/)
 * Class [LinearGradientBrush](../)

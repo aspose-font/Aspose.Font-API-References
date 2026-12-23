@@ -2,9 +2,9 @@
 title: "System::ScopedCulture 类"
 linktitle: "ScopedCulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ScopedCulture 类。表示在 C++ 中作用域内使用的区域性设置。"
+description: "System::ScopedCulture 类。表示在 C++ 中作用域内使用的区域性。"
 type: docs
-weight: 5400
+weight: 6200
 url: /zh/cpp/system/scopedculture/
 ---
 ## ScopedCulture class
@@ -26,7 +26,7 @@ class ScopedCulture
 | explicit [ScopedCulture](./scopedculture/)(const String\&) |  |
 | [ScopedCulture](./scopedculture/)(const ScopedCulture\&) |  |
 | [~ScopedCulture](./~scopedculture/)() |  |
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Resources::ResourceManager::GetString 方法"
+title: "System::Resources::ResourceManager::GetString method"
 linktitle: "GetString"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Resources::ResourceManager::GetString 方法。获取 C++ 中的字符串资源。"
@@ -19,13 +19,13 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 资源名称。 |
+| name | 字符串 | 资源名称。 |
 
 ### ReturnValue
 
 [String](../../../system/string/) resource value.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ResourceManager](../)
@@ -43,14 +43,14 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 资源名称。 |
-| 文化 | SharedPtr\<System::Globalization::CultureInfo\> | 在资源查找和解码期间使用的区域性。 |
+| name | 字符串 | 资源名称。 |
+| 文化 | SharedPtr\<System::Globalization::CultureInfo\> | 在资源查找和解码期间使用的 Culture。 |
 
 ### ReturnValue
 
 [String](../../../system/string/) resource value.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

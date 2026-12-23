@@ -1,10 +1,10 @@
 ---
-title: "System::IAsyncResultPtr 类型别名"
+title: "System::IAsyncResultPtr typedef"
 linktitle: "IAsyncResultPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IAsyncResultPtr 类型别名。C++ 中指向 IAsyncResult 的共享指针。"
+description: "System::IAsyncResultPtr typedef。C++ 中指向 IAsyncResult 的共享指针。"
 type: docs
-weight: 12200
+weight: 13500
 url: /zh/cpp/system/iasyncresultptr/
 ---
 ## IAsyncResultPtr typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system/iasyncresultptr/
 typedef SharedPtr<IAsyncResult> System::IAsyncResultPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::EndPoint::Create 方法"
+title: "System::Net::EndPoint::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::EndPoint::Create 方法。使用指定的套接字地址在 C++ 中创建 EndPoint 类的新实例。"
+description: "System::Net::EndPoint::Create method. 使用指定的套接字地址在 C++ 中创建 EndPoint 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/endpoint/create/
@@ -25,7 +25,7 @@ virtual System::SharedPtr<EndPoint> System::Net::EndPoint::Create(System::Shared
 
 新创建的 EndPoint 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../)

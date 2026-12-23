@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CredentialCache::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::CredentialCache::Add 方法。将指定的网络凭据添加到 C++ 中的缓存。"
 type: docs
@@ -19,12 +19,12 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | String | 与凭据关联的主机名。 |
-| port | int32_t | 端口号。 |
-| authenticationType | String | 身份验证方案。 |
-| credential | System::SharedPtr\<NetworkCredential\> | 要添加的凭据。 |
+| 主机 | 字符串 | 与凭据关联的主机名。 |
+| 端口 | int32_t | 端口号。 |
+| authenticationType | 字符串 | 身份验证方案。 |
+| 凭据 | System::SharedPtr\<NetworkCredential\> | 要添加的凭据。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -44,11 +44,11 @@ void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uriPrefix | System::SharedPtr\<Uri\> | 与凭据关联的资源 URI 前缀。 |
-| authenticationType | String | 身份验证方案。 |
-| credential | System::SharedPtr\<NetworkCredential\> | 要添加的凭据。 |
+| uriPrefix | System::SharedPtr\<Uri\> | 与凭据关联的资源的 URI 前缀。 |
+| authenticationType | 字符串 | 身份验证方案。 |
+| 凭据 | System::SharedPtr\<NetworkCredential\> | 要添加的凭据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

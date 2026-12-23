@@ -24,9 +24,9 @@ ValueTaskAwaiter 此任务的 awaiter 实例。
 
 
 
-此方法使能够使用 Await 方法与 [ValueTask](../) 一起使用。
+此方法使得可以在 [ValueTask](../) 上使用 Await 方法。
 
-## 另见
+## 另请参阅
 
 * Class [ValueTaskAwaiter](../../../system.runtime.compilerservices/valuetaskawaiter/)
 * Class [ValueTask](../)

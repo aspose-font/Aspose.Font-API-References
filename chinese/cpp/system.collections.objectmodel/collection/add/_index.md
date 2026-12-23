@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::Collection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::ObjectModel::Collection::Add 方法。向 C++ 中的容器添加值。"
 type: docs
@@ -19,9 +19,9 @@ virtual void System::Collections::ObjectModel::Collection<T>::Add(const T &item)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要添加的项。 |
+| item | const T\& | 要添加的项。 |
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

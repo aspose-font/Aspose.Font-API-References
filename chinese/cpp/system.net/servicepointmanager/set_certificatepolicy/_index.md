@@ -19,9 +19,9 @@ static void System::Net::ServicePointManager::set_CertificatePolicy(System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<ICertificatePolicy\> | 要设置的值。 |
+| value | System::SharedPtr\<ICertificatePolicy\> | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ServicePointManager](../)

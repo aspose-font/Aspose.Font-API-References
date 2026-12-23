@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::XmlNamespaceManager 构造函数"
 linktitle: "XmlNamespaceManager"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamespaceManager::XmlNamespaceManager 构造函数。在 C++ 中使用指定的 XmlNameTable 初始化 XmlNamespaceManager 类的新实例。"
+description: "System::Xml::XmlNamespaceManager::XmlNamespaceManager 构造函数。使用指定的 XmlNameTable 在 C++ 中初始化 XmlNamespaceManager 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlnamespacemanager/xmlnamespacemanager/
@@ -21,7 +21,7 @@ System::Xml::XmlNamespaceManager::XmlNamespaceManager(const SharedPtr<XmlNameTab
 | --- | --- | --- |
 | nameTable | const SharedPtr\<XmlNameTable\>\& | 要使用的 [XmlNameTable](../../xmlnametable/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

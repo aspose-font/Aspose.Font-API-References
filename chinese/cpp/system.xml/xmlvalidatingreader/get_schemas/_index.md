@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Schemas 方法"
 linktitle: "get_Schemas"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_Schemas 方法。返回用于验证的 XmlSchemaCollection（在 C++ 中）。"
+description: "System::Xml::XmlValidatingReader::get_Schemas 方法。返回一个用于在 C++ 中进行验证的 XmlSchemaCollection。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_schemas/
@@ -21,7 +21,7 @@ SharedPtr<Schema::XmlSchemaCollection> System::Xml::XmlValidatingReader::get_Sch
 
 用于验证的 XmlSchemaCollection。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaCollection](../../../system.xml.schema/xmlschemacollection/)

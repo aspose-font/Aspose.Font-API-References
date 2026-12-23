@@ -26,10 +26,9 @@ static const SharedPtr<SynchronizationContext> & System::Threading::Synchronizat
 
 如果未为当前线程设置同步上下文，则返回 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -21,10 +21,10 @@ class IGlyphAccessor : public virtual System::Object
 | 方法 | 描述 |
 | --- | --- |
 | virtual [get_GlyphIdType](./get_glyphidtype/)() | [Glyph](../glyph/) id 类型规范。 |
-| virtual [GetAllGlyphIds](./getallglyphids/)() | 返回所有字形 ID，可在 [Font](../../aspose.font/font/) 中获取。 [Glyph](../glyph/) ID 是字形的唯一编号，取决于字体类型。例如： [Type1](../../aspose.font.type1/) 的 ID 是字形名称，是 ([GlyphStringId](../glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，是 ([GlyphUInt32Id](../glyphuint32id/)) 类的实例。 |
-| virtual [GetGlyphById](./getglyphbyid/)(System::SharedPtr\<GlyphId\>) | 根据字形 ID 返回字形。 [Glyph](../glyph/) ID 是字形的唯一编号，取决于字体类型。[GlyphId](../glyphid/) - 派生对象。例如： [Type1](../../aspose.font.type1/) 的 ID 是字形名称，是 ([GlyphStringId](../glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，是 ([GlyphUInt32Id](../glyphuint32id/)) 类的实例。 |
-| virtual [GetGlyphsForText](./getglyphsfortext/)(System::String) | 获取文本的字形表示。 |
-## 另见
+| virtual [GetAllGlyphIds](./getallglyphids/)() | 返回所有字形 ID，可在 [Font](../../aspose.font/font/) 中获取。[Glyph](../glyph/) ID 是字形的唯一编号，取决于字体类型。例如：[Type1](../../aspose.font.type1/) 的 ID 是字形名称，属于 ([GlyphStringId](../glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，属于 ([GlyphUInt32Id](../glyphuint32id/)) 类的实例。 |
+| virtual [GetGlyphById](./getglyphbyid/)(const System::SharedPtr\<GlyphId\>\&) | 根据字形 ID 返回字形。[Glyph](../glyph/) ID 是字形的唯一编号，取决于字体类型。[GlyphId](../glyphid/) - 派生对象。例如：[Type1](../../aspose.font.type1/) 的 ID 是字形名称，属于 ([GlyphStringId](../glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，属于 ([GlyphUInt32Id](../glyphuint32id/)) 类的实例。 |
+| virtual [GetGlyphsForText](./getglyphsfortext/)(const System::String\&) | 获取文本的字形表示。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::Glyphs](../)

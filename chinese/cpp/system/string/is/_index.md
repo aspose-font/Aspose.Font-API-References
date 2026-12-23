@@ -19,13 +19,13 @@ bool System::String::Is(const System::TypeInfo &target) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| target | const System::TypeInfo\& | [TypeInfo](../../typeinfo/) 用于对照检查。 |
+| target | const System::TypeInfo\& | [TypeInfo](../../typeinfo/) 用于检查的对象。 |
 
 ### ReturnValue
 
-如果目标是 [String](../) 类的 [TypeInfo](../../typeinfo/)，则为 true，否则为 false。
+如果目标是 [String](../) 类的 [TypeInfo](../../typeinfo/) 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [String](../)

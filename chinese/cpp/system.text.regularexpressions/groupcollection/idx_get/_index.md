@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::idx_get 方法。C++ 中的组访问器。"
+description: "System::Text::RegularExpressions::GroupCollection::idx_get 方法。在 C++ 中的组访问器。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text.regularexpressions/groupcollection/idx_get/
@@ -25,7 +25,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(int index) c
 
 [Group](../../group/) with specified index.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [GroupCollection](../)
@@ -49,7 +49,7 @@ virtual GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(Stri
 
 [Group](../../group/) with specified name.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [String](../../../system/string/)

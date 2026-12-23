@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/encoderparameter/get_encoder/
 EncoderPtr System::Drawing::Imaging::EncoderParameter::get_Encoder() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderPtr](../../encoderptr/)
 * Class [EncoderParameter](../)

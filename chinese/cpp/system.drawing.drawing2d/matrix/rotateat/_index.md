@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::RotateAt method"
+title: "System::Drawing::Drawing2D::Matrix::RotateAt 方法"
 linktitle: "RotateAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::Matrix::RotateAt 方法。 在 C++ 中，围绕指定点按指定角度顺时针旋转当前对象所表示的矩阵。"
+description: "System::Drawing::Drawing2D::Matrix::RotateAt 方法。将当前对象表示的矩阵顺时针围绕指定点按指定角度旋转（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing.drawing2d/matrix/rotateat/
@@ -19,10 +19,10 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 角度 | float | 旋转矩阵的角度 |
+| angle | float | 旋转矩阵的角度 |
 | 点 | const PointF\& | 指定旋转中心 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [Matrix](../)
@@ -40,11 +40,11 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 角度 | float | 旋转矩阵的角度 |
+| angle | float | 旋转矩阵的角度 |
 | 点 | const PointF\& | 指定旋转中心 |
-| 顺序 | MatrixOrder | 旋转应用的顺序 |
+| order | MatrixOrder | 应用旋转的顺序 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Enum [MatrixOrder](../../matrixorder/)

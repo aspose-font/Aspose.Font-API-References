@@ -2,7 +2,7 @@
 title: "System::String::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::GetHashCode 方法。 对包含的字符串进行哈希。 在 ICU 中实现，在 C++ 中的哈希值与 C# 不匹配。"
+description: "System::String::GetHashCode 方法。对包含的字符串进行哈希。实现于 ICU，未匹配 C# 在 C++ 中的哈希。"
 type: docs
 weight: 1400
 url: /zh/cpp/system/string/gethashcode/
@@ -21,7 +21,7 @@ int System::String::GetHashCode() const
 
 计算得到的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

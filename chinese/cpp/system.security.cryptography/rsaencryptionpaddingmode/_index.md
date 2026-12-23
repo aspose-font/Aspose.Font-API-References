@@ -20,10 +20,10 @@ enum class RSAEncryptionPaddingMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Pkcs1 | 0 | PKCS #1 v1.5。 |
-| Oaep | 1 | 最佳非对称加密填充。 |
+| Pkcs1 | 0 | PKCS #1 v1.5. |
+| Oaep | 1 | 最优非对称加密填充。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

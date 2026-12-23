@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapData::set_PixelFormat 方法"
 linktitle: "set_PixelFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::BitmapData::set_PixelFormat 方法。设置位图图像的像素格式（C++）。"
+description: "System::Drawing::Imaging::BitmapData::set_PixelFormat 方法。设置位图图像的像素格式，使用 C++。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing.imaging/bitmapdata/set_pixelformat/
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::BitmapData::set_PixelFormat(PixelFormat value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | PixelFormat | 要设置的值 |
+| value | PixelFormat | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [PixelFormat](../../pixelformat/)
 * Class [BitmapData](../)

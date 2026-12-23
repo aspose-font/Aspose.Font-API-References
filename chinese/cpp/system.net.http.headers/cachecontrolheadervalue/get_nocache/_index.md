@@ -24,7 +24,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache()
 
 
 获取决定客户端是否接受缓存响应的值。
-## 另见
+## 另请参阅
 
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

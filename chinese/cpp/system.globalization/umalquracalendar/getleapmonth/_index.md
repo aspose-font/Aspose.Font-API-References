@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::GetLeapMonth 方法"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::UmAlQuraCalendar::GetLeapMonth 方法。C++ 中的 RTTI 信息。"
+description: "System::Globalization::UmAlQuraCalendar::GetLeapMonth 方法。 C++ 中的 RTTI 信息。"
 type: docs
 weight: 800
 url: /zh/cpp/system.globalization/umalquracalendar/getleapmonth/
@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -38,9 +38,9 @@ int System::Globalization::UmAlQuraCalendar::GetLeapMonth(int year, int era) con
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)

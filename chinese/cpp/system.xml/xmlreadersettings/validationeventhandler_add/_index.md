@@ -19,9 +19,9 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_a
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | 参数... | 绑定的或静态的方法，或 ValidationEventHandler 实例。 |
+| value | 参数... | 绑定的或静态的方法，或 ValidationEventHandler 实例。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

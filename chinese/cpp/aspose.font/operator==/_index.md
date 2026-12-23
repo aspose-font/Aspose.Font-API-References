@@ -2,7 +2,7 @@
 title: "Aspose::Font::operator== 方法"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::operator== 方法。C++ 中相等运算符的实现。"
+description: "Aspose::Font::operator== 方法。C++ 中的相等运算符实现。"
 type: docs
 weight: 3900
 url: /zh/cpp/aspose.font/operator==/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font/operator==/
 ## Aspose::Font::operator==(const System::SharedPtr\<MultiLanguageString\>\&, const System::String\&) method
 
 
-等号运算符实现。
+相等运算符的实现。
 
 ```cpp
 bool Aspose::Font::operator==(const System::SharedPtr<MultiLanguageString> &obj1, const System::String &obj2)
@@ -19,14 +19,14 @@ bool Aspose::Font::operator==(const System::SharedPtr<MultiLanguageString> &obj1
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj1 | const System::SharedPtr\<MultiLanguageString\>\& | 第一个要比较的对象 |
-| obj2 | const System::String\& | 第二个要比较的对象 |
+| obj1 | const System::SharedPtr\<MultiLanguageString\>\& | 第一个比较对象 |
+| obj2 | const System::String\& | 第二个比较对象 |
 
 ### ReturnValue
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [MultiLanguageString](../multilanguagestring/)
@@ -36,7 +36,7 @@ bool Aspose::Font::operator==(const System::SharedPtr<MultiLanguageString> &obj1
 ## Aspose::Font::operator==(const System::String\&, const System::SharedPtr\<MultiLanguageString\>\&) method
 
 
-等号运算符实现。
+相等运算符的实现。
 
 ```cpp
 bool Aspose::Font::operator==(const System::String &obj1, const System::SharedPtr<MultiLanguageString> &obj2)
@@ -52,7 +52,7 @@ bool Aspose::Font::operator==(const System::String &obj1, const System::SharedPt
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Class [String](../../system/string/)
 * Typedef [SharedPtr](../../system/sharedptr/)

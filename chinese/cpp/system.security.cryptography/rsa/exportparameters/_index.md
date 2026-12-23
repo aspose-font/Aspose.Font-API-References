@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::ExportParameters 方法"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::ExportParameters 方法。导出所有参数（C++）。"
+description: "System::Security::Cryptography::RSA::ExportParameters 方法。在 C++ 中导出所有参数。"
 type: docs
 weight: 500
 url: /zh/cpp/system.security.cryptography/rsa/exportparameters/
@@ -25,7 +25,7 @@ virtual RSAParameters System::Security::Cryptography::RSA::ExportParameters(bool
 
 导出的参数结构。
 
-## 另见
+## 另请参阅
 
 * Class [RSA](../)
 * Namespace [System::Security::Cryptography](../../)

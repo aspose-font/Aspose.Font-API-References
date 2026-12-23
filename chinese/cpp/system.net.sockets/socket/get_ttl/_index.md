@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_Ttl 方法"
 linktitle: "get_Ttl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_Ttl 方法。获取 TTL 值（C++）。"
+description: "System::Net::Sockets::Socket::get_Ttl 方法。在 C++ 中获取 TTL 值。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.net.sockets/socket/get_ttl/
@@ -21,7 +21,7 @@ int16_t System::Net::Sockets::Socket::get_Ttl()
 
 TTL 值。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

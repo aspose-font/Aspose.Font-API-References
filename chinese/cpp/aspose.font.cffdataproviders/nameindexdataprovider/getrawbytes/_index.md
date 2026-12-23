@@ -21,7 +21,7 @@ System::ArrayPtr<uint8_t> Aspose::Font::CffDataProviders::NameIndexDataProvider:
 
 CFF INDEX 结构的字节
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [NameIndexDataProvider](../)

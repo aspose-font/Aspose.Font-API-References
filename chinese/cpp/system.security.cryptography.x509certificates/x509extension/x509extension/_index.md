@@ -20,15 +20,14 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | encoded_extension | const SharedPtr\<AsnEncodedData\>\& | 与证书关联的已编码数据。 |
-| 关键 | bool | 关键性标志。 |
+| critical | bool | 关键性标志。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,11 +43,11 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 与扩展关联的标识符。 |
+| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 标识符与扩展关联。 |
 | raw_data | const ByteArrayPtr\& | 与证书关联的原始数据。 |
-| 关键 | bool | 关键性标志。 |
+| critical | bool | 关键性标志。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../../system.security.cryptography/oid/)
@@ -68,11 +67,11 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| oid | const String\& | [Object](../../../system/object/) 与扩展关联的标识符。 |
+| oid | const String\& | [Object](../../../system/object/) 标识符与扩展关联。 |
 | raw_data | const ByteArrayPtr\& | 与证书关联的原始数据。 |
-| 关键 | bool | 关键性标志。 |
+| critical | bool | 关键性标志。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

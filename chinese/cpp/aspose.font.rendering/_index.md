@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Rendering"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Rendering 命名空间。"
 type: docs
-weight: 1200
+weight: 1400
 url: /zh/cpp/aspose.font.rendering/
 ---
 

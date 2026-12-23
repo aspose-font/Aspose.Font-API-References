@@ -2,7 +2,7 @@
 title: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName 方法"
 linktitle: "get_DomainName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName 方法。返回本地计算机在 C++ 中注册的域。"
+description: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName 方法。返回本地计算机注册的域（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.networkinformation/ipglobalproperties/get_domainname/
@@ -21,7 +21,7 @@ virtual String System::Net::NetworkInformation::IPGlobalProperties::get_DomainNa
 
 本地计算机注册的域。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IPGlobalProperties](../)

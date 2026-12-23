@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfposttable/get_underlinethickness/
 int16_t Aspose::Font::TtfTables::TtfPostTable::get_UnderlineThickness()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfPostTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

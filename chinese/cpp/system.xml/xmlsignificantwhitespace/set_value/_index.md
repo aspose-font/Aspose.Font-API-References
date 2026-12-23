@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::set_Value 方法"
 linktitle: "set_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlSignificantWhitespace::set_Value 方法。设置 C++ 中节点的值。"
+description: "System::Xml::XmlSignificantWhitespace::set_Value 方法。设置节点的值（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml/xmlsignificantwhitespace/set_value/
@@ -19,9 +19,9 @@ void System::Xml::XmlSignificantWhitespace::set_Value(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSignificantWhitespace](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendarPtr 类型定义"
+title: "System::Globalization::PersianCalendarPtr typedef"
 linktitle: "PersianCalendarPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::PersianCalendarPtr 类型定义。PersianCalendar 在 C++ 中的指针类型。"
+description: "System::Globalization::PersianCalendarPtr typedef。C++ 中的 PersianCalendar 指针类型。"
 type: docs
 weight: 5800
 url: /zh/cpp/system.globalization/persiancalendarptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/persiancalendarptr/
 typedef SharedPtr<PersianCalendar> System::Globalization::PersianCalendarPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

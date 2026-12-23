@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap12/encoding/
 ## Encoding field
 
 
-属性 'xmlns:SOAP-ENC' 的值。
+‘xmlns:SOAP-ENC’ 属性的值。
 
 ```cpp
 static const String System::Web::Services::Soap12::Encoding
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap12](../)
 * Namespace [System::Web::Services](../../)

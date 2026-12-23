@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/getserializer/
 virtual System::SharedPtr<XmlSerializer> System::Xml::Serialization::XmlSerializerImplementation::GetSerializer(const TypeInfo &type)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSerializer](../../xmlserializer/)

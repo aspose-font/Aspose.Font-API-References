@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::UnicodeToGid 方法。"
+title: "Aspose::Font::Cff::CffEncoding::UnicodeToGid 方法"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Cff::CffEncoding::UnicodeToGid 方法。解码 Unicode 并返回字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。CFF Font 的字形 ID 可以是 C++ 中的 (GlyphStringId) 类或 (GlyphUInt32Id) 类的实例。"
+description: "Aspose::Font::Cff::CffEncoding::UnicodeToGid 方法。将 unicode 解码并返回 glyph id。Glyph id 是字形的唯一编号，取决于字体类型。CFF 字体的 glyph id 可以是 C++ 中的 (GlyphStringId) 类或 (GlyphUInt32Id) 类的实例。"
 type: docs
 weight: 900
 url: /zh/cpp/aspose.font.cff/cffencoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.cff/cffencoding/unicodetogid/
 ## CffEncoding::UnicodeToGid method
 
 
-解码 Unicode 并返回字形 ID。字形 ID 是字形的唯一编号，取决于字体类型。CFF [Font](../../../aspose.font/font/) 的字形 ID 可以是 ([GlyphStringId](../)) 类或 ([GlyphUInt32Id](../)) 类的实例。
+将 unicode 解码并返回 glyph id。Glyph id 是字形的唯一编号，取决于字体类型。CFF [Font](../../../aspose.font/font/) glyph id 可以是 ([GlyphStringId](../)) 类或 ([GlyphUInt32Id](../)) 类的实例。
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::UnicodeToGid(uint32_t unicode) override
@@ -25,7 +25,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::UnicodeToGid(
 
 与传入的 Unicode 相关的字形标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

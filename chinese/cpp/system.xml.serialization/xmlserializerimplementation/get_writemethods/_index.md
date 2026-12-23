@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/get_writemetho
 virtual System::SharedPtr<Collections::Generic::Dictionary<String, String>> System::Xml::Serialization::XmlSerializerImplementation::get_WriteMethods()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../../system.collections.generic/dictionary/)

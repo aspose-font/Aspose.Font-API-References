@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::FromXmlString 方法"
+title: "System::Security::Cryptography::RSA::FromXmlString method"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::FromXmlString 方法。使用 XML 编码参数在 C++ 中初始化对象。"
+description: "System::Security::Cryptography::RSA::FromXmlString method. 使用 XML 编码参数在 C++ 中初始化对象。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/rsa/fromxmlstring/
@@ -19,9 +19,9 @@ void System::Security::Cryptography::RSA::FromXmlString(String xml_string) overr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| xml_string | String | XML 格式的参数。 |
+| xml_string | 字符串 | XML 格式的参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RSA](../)

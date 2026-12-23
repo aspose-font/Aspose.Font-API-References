@@ -17,7 +17,7 @@ void System::Drawing::Graphics::DrawBezier(const SharedPtr<Pen> &pen, const Poin
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -35,7 +35,7 @@ void System::Drawing::Graphics::DrawBezier(const SharedPtr<Pen> &pen, const Poin
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -53,7 +53,7 @@ void System::Drawing::Graphics::DrawBezier(const SharedPtr<Pen> &pen, float x1, 
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

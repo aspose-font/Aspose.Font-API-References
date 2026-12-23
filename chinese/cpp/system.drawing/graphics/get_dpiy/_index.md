@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/get_dpiy/
 float System::Drawing::Graphics::get_DpiY()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

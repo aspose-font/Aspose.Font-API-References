@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/servicepointmanager/set_enablednsroundrobin/
 ## ServicePointManager::set_EnableDnsRoundRobin method
 
 
-设置一个值，以指示 DNS 解析是否在适用的 IP 地址之间轮转。
+设置一个值，指示 DNS 解析是否在适用的 IP 地址之间轮转。
 
 ```cpp
 static void System::Net::ServicePointManager::set_EnableDnsRoundRobin(bool value)
@@ -19,9 +19,9 @@ static void System::Net::ServicePointManager::set_EnableDnsRoundRobin(bool value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

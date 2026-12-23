@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_Url 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_Url method"
 linktitle: "get_Url"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Url 方法。获取 XML Web 服务的 URL，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Url method. 获取在 C++ 中的 XML Web 服务 URL。"
 type: docs
 weight: 800
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_url/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_url/
 ## WebClientProtocol::get_Url method
 
 
-获取 XML [Web](../../../system.web/) 服务的 URL。
+获取 XML [Web](../../../system.web/) 服务 URL。
 
 ```cpp
 String System::Web::Services::Protocols::WebClientProtocol::get_Url()
@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::WebClientProtocol::get_Url()
 
 XML [Web](../../../system.web/) 服务 URL。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebClientProtocol](../)

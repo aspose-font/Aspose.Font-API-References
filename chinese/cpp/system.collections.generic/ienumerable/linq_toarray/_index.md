@@ -4,7 +4,7 @@ linktitle: "LINQ_ToArray"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_ToArray 方法。在 C++ 中从序列创建数组。"
 type: docs
-weight: 2900
+weight: 3600
 url: /zh/cpp/system.collections.generic/ienumerable/linq_toarray/
 ---
 ## IEnumerable::LINQ_ToArray method
@@ -21,7 +21,7 @@ System::ArrayPtr<T> System::Collections::Generic::IEnumerable<T>::LINQ_ToArray()
 
 [Array](../../../system/array/) that contains all elements of current sequence.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IEnumerable](../)

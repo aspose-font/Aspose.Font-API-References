@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetDirectoryRoot 方法"
 linktitle: "GetDirectoryRoot"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Directory::GetDirectoryRoot 方法。返回指定路径的根目录（C++）。"
+description: "System::IO::Directory::GetDirectoryRoot 方法。返回指定路径的根目录，在 C++ 中。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.io/directory/getdirectoryroot/
@@ -19,13 +19,13 @@ static String System::IO::Directory::GetDirectoryRoot(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要获取根目录的路径 |
+| path | const String\& | 用于获取根目录的路径 |
 
 ### ReturnValue
 
-**path** 中根目录的名称
+在 **path** 中根目录的名称
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Directory](../)

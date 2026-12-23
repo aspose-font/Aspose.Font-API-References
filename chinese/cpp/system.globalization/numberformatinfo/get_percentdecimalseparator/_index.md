@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator 方法"
 linktitle: "get_PercentDecimalSeparator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator 方法。获取 C++ 中百分比值的小数分隔符。"
+description: "System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator 方法。获取百分比值中的小数分隔符（C++）。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.globalization/numberformatinfo/get_percentdecimalseparator/
@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_PercentDecimalSeparator() co
 
 [Decimal](../../../system/decimal/) separator in percent values.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

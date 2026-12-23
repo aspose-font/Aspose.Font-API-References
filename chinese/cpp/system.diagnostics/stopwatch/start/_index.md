@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stopwatch/start/
 void System::Diagnostics::Stopwatch::Start()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

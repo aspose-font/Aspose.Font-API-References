@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::KeyCollection 类型别名"
+title: "System::Collections::Generic::SortedDictionary::KeyCollection typedef"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::KeyCollection 类型别名。C++ 中的键集合类型。"
+description: "System::Collections::Generic::SortedDictionary::KeyCollection typedef。键集合类型（C++）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.collections.generic/sorteddictionary/keycollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/keycollection/
 typedef ICollection<TKey> System::Collections::Generic::SortedDictionary< TKey, TValue >::KeyCollection
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedDictionary](../)
 * Namespace [System::Collections::Generic](../../)

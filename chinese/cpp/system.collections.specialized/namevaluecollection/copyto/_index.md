@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::CopyTo 方法"
 linktitle: "CopyTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::CopyTo 方法。将集合元素复制到 C++ 中现有数组元素中。"
+description: "System::Collections::Specialized::NameValueCollection::CopyTo 方法。将集合元素复制到 C++ 中的现有数组元素。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.specialized/namevaluecollection/copyto/
@@ -22,7 +22,7 @@ void System::Collections::Specialized::NameValueCollection::CopyTo(System::Array
 | 数组 | System::ArrayPtr\<String\> | 目标数组。 |
 | arrayIndex | int32_t | 目标数组起始索引。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

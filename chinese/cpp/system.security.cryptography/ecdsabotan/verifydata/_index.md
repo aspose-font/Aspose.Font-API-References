@@ -22,7 +22,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -44,7 +44,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -63,11 +63,11 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -86,12 +86,12 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 已签名的数据。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 要进行哈希的字节数。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -112,7 +112,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 | 流 | const StreamPtr\& | 已签名的数据。 |
 | 签名 | const ByteArrayPtr\& | 签名数据。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
@@ -135,7 +135,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 | 签名 | const ByteArrayPtr\& | 签名数据。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。若签名有效返回 true，否则返回 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [StreamPtr](../../../system/streamptr/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::ValueCollection 类型定义"
+title: "System::Collections::Generic::Dictionary::ValueCollection typedef"
 linktitle: "ValueCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::ValueCollection 类型定义。用于在 C++ 中提取的值集合。"
+description: "System::Collections::Generic::Dictionary::ValueCollection typedef。C++ 中用于提取的值集合。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/dictionary/valuecollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/valuecollection/
 typedef ICollection<TValue> System::Collections::Generic::Dictionary< TKey, TValue >::ValueCollection
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

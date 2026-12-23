@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_OwnerDocument 方法"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::get_OwnerDocument 方法。在 C++ 中返回当前节点所属的 XmlDocument。"
+description: "System::Xml::XmlDocument::get_OwnerDocument 方法。返回当前节点所属的 XmlDocument（在 C++ 中）。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.xml/xmldocument/get_ownerdocument/
@@ -21,10 +21,9 @@ SharedPtr<XmlDocument> System::Xml::XmlDocument::get_OwnerDocument() override
 
 对于 [XmlDocument](../) 节点（[XmlDocument::get_NodeType](../get_nodetype/) 等于 [XmlNodeType::Document](../../xmlnodetype/)），此方法始终返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlDocument](../)
 * Class [XmlDocument](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::IEnumeratorPtr 类型别名"
+title: "System::Collections::Generic::SortedDictionary::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::IEnumeratorPtr 类型别名。C++ 中的枚举器类型。"
+description: "System::Collections::Generic::SortedDictionary::IEnumeratorPtr typedef。C++ 中的枚举器类型。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.generic/sorteddictionary/ienumeratorptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/ienumeratorptr/
 typedef SharedPtr< IEnumerator<KVPair> > System::Collections::Generic::SortedDictionary< TKey, TValue >::IEnumeratorPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedDictionary](../)
 * Namespace [System::Collections::Generic](../../)

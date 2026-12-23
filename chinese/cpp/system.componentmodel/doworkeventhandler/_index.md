@@ -13,10 +13,10 @@ url: /zh/cpp/system.componentmodel/doworkeventhandler/
 处理 DoWork 事件的处理程序类型。
 
 ```cpp
-using System::ComponentModel::DoWorkEventHandler =  System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
+using System::ComponentModel::DoWorkEventHandler = System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::ComponentModel](../)
 * Library [Aspose.Font for C++](../../)

@@ -17,7 +17,7 @@ Drawing2D::PenType System::Drawing::Pen::get_PenType() const
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [PenType](../../../system.drawing.drawing2d/pentype/)
 * Class [Pen](../)

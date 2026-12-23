@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Type method"
+title: "System::Object::Type 方法"
 linktitle: "类型"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Object::Type method. 在 C++ 中实现 C# typeof(System.Object) 结构。"
+description: "System::Object::Type 方法。实现 C++ 中的 C# typeof(System.Object) 构造。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/object/type/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/object/type/
 ## Object::Type method
 
 
-实现 C# typeof([System.Object](../)) 结构。
+实现 C# typeof([System.Object](../)) 构造。
 
 ```cpp
 static const TypeInfo & System::Object::Type()
@@ -21,7 +21,7 @@ static const TypeInfo & System::Object::Type()
 
 [TypeInfo](../../typeinfo/) object which describes [System::Object](../) type.
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [Object](../)

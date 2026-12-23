@@ -20,7 +20,7 @@ System::SharedPtr<System::Collections::IList> System::Collections::Generic::List
 
 
 [IListWrapper](../../../system.collections/ilistwrapper/) interface implementation 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections/ilist/)

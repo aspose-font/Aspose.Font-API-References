@@ -19,13 +19,13 @@ T System::Collections::Generic::List<T>::FindLast(System::Predicate<T> match)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | 用于检查元素的 [Predicate](../../../system/predicate/)。 |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) 用于检查元素。 |
 
 ### ReturnValue
 
 匹配元素的值，如果未找到则为 nullptr。
 
-## 另见
+## 另请参阅
 
 * Typedef [Predicate](../../../system/predicate/)
 * Class [List](../)

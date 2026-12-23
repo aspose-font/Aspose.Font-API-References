@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_CheckCharacters 方法"
 linktitle: "get_CheckCharacters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriterSettings::get_CheckCharacters 方法。返回一个值，指示在 C++ 中 XML 写入器是否应检查以确保文档中的所有字符符合 W3C 的 \"2.2 Characters\" 部分。"
+description: "System::Xml::XmlWriterSettings::get_CheckCharacters 方法。返回一个值，指示 XML 编写器是否应检查以确保文档中的所有字符符合 W3C 的 \"2.2 Characters\" 部分（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlwritersettings/get_checkcharacters/
@@ -21,7 +21,7 @@ bool System::Xml::XmlWriterSettings::get_CheckCharacters()
 
 **true** to do character checking; otherwise, **false**. The default is **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

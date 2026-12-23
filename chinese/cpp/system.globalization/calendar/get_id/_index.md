@@ -19,9 +19,9 @@ virtual Details::CalendarId System::Globalization::Calendar::get_ID() const
 
 ### ReturnValue
 
-日历定义的标识符。
+标识符由日历定义。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

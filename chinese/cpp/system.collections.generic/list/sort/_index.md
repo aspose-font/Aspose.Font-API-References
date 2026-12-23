@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::Sort method"
+title: "System::Collections::Generic::List::Sort 方法"
 linktitle: "排序"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::List::Sort 方法。 在 C++ 中使用默认比较器对列表中的元素进行排序。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/sort/
 void System::Collections::Generic::List<T>::Sort()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)
@@ -33,9 +33,9 @@ void System::Collections::Generic::List<T>::Sort(Comparison<T> comparison, bool)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| comparison | Comparison\<T\> | 要使用的 [Comparison](../../../system/comparison/)。 |
+| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) 用于比较。 |
 
-## 另见
+## 另请参阅
 
 * Class [Comparison](../../../system/comparison/)
 * Class [List](../)
@@ -55,7 +55,7 @@ void System::Collections::Generic::List<T>::Sort(const SharedPtr<System::Collect
 | --- | --- | --- |
 | 比较器 | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | 要使用的比较器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)
@@ -78,7 +78,7 @@ void System::Collections::Generic::List<T>::Sort(int index, int count, SharedPtr
 | count | int | 切片大小。 |
 | 比较器 | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | 要使用的比较器。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)

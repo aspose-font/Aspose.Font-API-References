@@ -21,7 +21,7 @@ System::SharedPtr<Uri> System::Net::Http::HttpRequestMessage::get_RequestUri()
 
 请求资源的 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

@@ -19,16 +19,15 @@ String System::String::Insert(int startIndex, const String &value) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startIndex | int | 在此字符串中开始插入的索引。 |
-| 值 | const String\& | 插入字符串。 |
+| startIndex | int | 在此字符串中开始插入的 [Index](../../index/)。 |
+| value | const String\& | 插入的字符串。 |
 
 ### ReturnValue
 
 [String](../) with insertion done.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

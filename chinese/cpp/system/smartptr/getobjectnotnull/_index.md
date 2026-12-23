@@ -21,7 +21,7 @@ T * System::SmartPtr<T>::GetObjectNotNull() const
 
 指向被引用对象的原始指针。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

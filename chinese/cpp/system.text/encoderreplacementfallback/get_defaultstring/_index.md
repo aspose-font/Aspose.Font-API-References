@@ -21,7 +21,7 @@ const String & System::Text::EncoderReplacementFallback::get_DefaultString() con
 
 替换字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [EncoderReplacementFallback](../)

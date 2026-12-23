@@ -2,7 +2,7 @@
 title: "System::Data::DataColumnCollection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::DataColumnCollection::get_Count 方法。C++ 中的 RTTI 信息。"
+description: "System::Data::DataColumnCollection::get_Count 方法. RTTI 信息（在 C++ 中）."
 type: docs
 weight: 100
 url: /zh/cpp/system.data/datacolumncollection/get_count/
@@ -19,12 +19,12 @@ int32_t System::Data::DataColumnCollection::get_Count()
 
 ### ReturnValue
 
-现有列的数量。
+现有列的数量.
 ## 备注
 
 
-获取集合中列的数量。
-## 另见
+获取集合中列的数量.
+## 另请参阅
 
 * Class [DataColumnCollection](../)
 * Namespace [System::Data](../../)

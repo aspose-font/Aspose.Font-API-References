@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_CustomStartCap 方法"
 linktitle: "set_CustomStartCap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pen::set_CustomStartCap 方法。 在 C++ 中设置自定义起始线帽。"
+description: "System::Drawing::Pen::set_CustomStartCap 方法。设置自定义起始线帽（C++）。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.drawing/pen/set_customstartcap/
@@ -19,9 +19,9 @@ void System::Drawing::Pen::set_CustomStartCap(const SharedPtr<Drawing2D::CustomL
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Drawing2D::CustomLineCap\>\& | 要设置的值 |
+| value | const SharedPtr\<Drawing2D::CustomLineCap\>\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CustomLineCap](../../../system.drawing.drawing2d/customlinecap/)

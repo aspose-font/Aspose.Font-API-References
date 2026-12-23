@@ -19,10 +19,10 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValue::AxisValue(uint16_t axisIndex, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| axisIndex | uint16_t | 指向轴记录数组的零基索引，用于标识此值适用的轴。 必须小于 designAxisCount。 |
-| 值 | float | 此属性值的数值。 |
+| axisIndex | uint16_t | 指向轴记录数组的零基索引，标识此值适用的轴。必须小于 designAxisCount。 |
+| value | float | 此属性值的数值。 |
 
-## 另见
+## 另请参阅
 
 * Class [AxisValue](../)
 * Class [TtfStatTable](../../)

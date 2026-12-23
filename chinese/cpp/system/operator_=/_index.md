@@ -4,7 +4,7 @@ linktitle: "operator<="
 second_title: "Aspose.Font 适用于 C++"
 description: "System::operator<= 方法。通过在 C++ 中对这些值应用 operator<=()，确定指定的值是否小于或等于由指定的 Nullable 对象表示的值。"
 type: docs
-weight: 32000
+weight: 34000
 url: /zh/cpp/system/operator_=/
 ---
 ## System::operator<=(const T1\&, const Nullable\<T2\>\&) method
@@ -29,9 +29,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果第一个比较对象小于或等于第二个比较对象，则为 true；否则为 false
+如果第一个比较数小于或等于第二个比较数，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -45,7 +45,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 bool System::operator<=(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -59,7 +59,7 @@ bool System::operator<=(std::nullptr_t, const DateTimeOffset &)
 template<typename T> bool System::operator<=(std::nullptr_t, const Nullable<T> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -73,7 +73,7 @@ template<typename T> bool System::operator<=(std::nullptr_t, const Nullable<T> &
 bool System::operator<=(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -87,18 +87,18 @@ bool System::operator<=(std::nullptr_t, DateTime)
 bool System::operator<=(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
 title: System::operator>= 方法
-链接标题: operator>=
-次标题: Aspose.Font for C++
+linktitle: operator>=
+second_title: Aspose.Font 用于 C++
 description: 'System::operator>= 方法。通过在 C++ 中对这些值应用 operator>=()，确定指定的值是否大于或等于由指定的 Nullable 对象表示的值。'
-类型: 文档
-权重: 34700
+type: 文档
+weight: 36700
 url: /cpp/system/operator_=/
 ---
 ## System::operator>=(const T1\&, const Nullable\<T2\>\&) method
@@ -123,9 +123,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果第一个比较对象大于或等于第二个比较对象，则为 true；否则为 false
+如果第一个比较数大于或等于第二个比较数，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -139,7 +139,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 bool System::operator>=(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -153,7 +153,7 @@ bool System::operator>=(std::nullptr_t, const DateTimeOffset &)
 template<typename T> bool System::operator>=(std::nullptr_t, const Nullable<T> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -167,7 +167,7 @@ template<typename T> bool System::operator>=(std::nullptr_t, const Nullable<T> &
 bool System::operator>=(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -181,7 +181,7 @@ bool System::operator>=(std::nullptr_t, DateTime)
 bool System::operator>=(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)

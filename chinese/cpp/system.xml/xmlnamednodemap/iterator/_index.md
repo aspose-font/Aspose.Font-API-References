@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlnamednodemap/iterator/
 迭代器类型。
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::iterator =  SmallXmlNodeList::Iterator
+using System::Xml::XmlNamedNodeMap::iterator = SmallXmlNodeList::Iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamedNodeMap](../)
 * Namespace [System::Xml](../../)

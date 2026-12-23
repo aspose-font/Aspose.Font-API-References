@@ -21,7 +21,7 @@ class PathSegmentCollection : public System::Collections::Generic::List<System::
 | 方法 | 描述 |
 | --- | --- |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | 将第 n 个模板参数设置为弱指针（而不是共享指针）。允许在容器中将指针切换为弱模式。 |
-## 另见
+## 另请参阅
 
 * Class [List](../../system.collections.generic/list/)
 * Namespace [Aspose::Font::RenderingPath](../)

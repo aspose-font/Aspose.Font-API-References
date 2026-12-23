@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::AddInitializer 方法"
+title: "System::Collections::Generic::List::AddInitializer method"
 linktitle: "AddInitializer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::AddInitializer 方法。 向列表添加元素；在 C++ 中翻译初始化器时使用。"
+description: "System::Collections::Generic::List::AddInitializer 方法。向列表添加元素；在 C++ 中翻译初始化器时使用。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/list/addinitializer/
@@ -22,7 +22,7 @@ void System::Collections::Generic::List<T>::AddInitializer(int size, const T *in
 | size | int | 要插入的元素数量。 |
 | 初始化 | const T * | 要插入的元素。 |
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

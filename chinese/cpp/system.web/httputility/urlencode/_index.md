@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlEncode 方法"
 linktitle: "UrlEncode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::UrlEncode 方法。对 C++ 中的 URI 片段进行编码。"
+description: "System::Web::HttpUtility::UrlEncode 方法。 在 C++ 中对 URI 片段进行编码。"
 type: docs
 weight: 500
 url: /zh/cpp/system.web/httputility/urlencode/
@@ -25,7 +25,7 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -52,7 +52,7 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -71,13 +71,13 @@ static String System::Web::HttpUtility::UrlEncode(String str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | String | 要编码的 URI 片段。 |
+| str | 字符串 | 要编码的 URI 片段。 |
 
 ### ReturnValue
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpUtility](../)
@@ -95,14 +95,14 @@ static String System::Web::HttpUtility::UrlEncode(String str, const System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | String | 要编码的 URI 片段。 |
+| str | 字符串 | 要编码的 URI 片段。 |
 | e | const System::SharedPtr\<Text::Encoding\>\& | 要使用的编码。 |
 
 ### ReturnValue
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

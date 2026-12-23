@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IListImplRefType::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplRefType::Remove 方法。删除 C++ 中列表中指定项的第一次出现。"
+description: "System::Collections::IListImplRefType::Remove 方法。删除列表中特定项的第一次出现（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections/ilistimplreftype/remove/
@@ -19,9 +19,9 @@ virtual void System::Collections::IListImplRefType<T>::Remove(SharedPtr<System::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | SharedPtr\<System::Object\> | 要移除的项。 |
+| item | SharedPtr\<System::Object\> | 要删除的项。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

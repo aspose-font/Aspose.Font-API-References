@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_UseNagleAlgorithm 方法"
 linktitle: "get_UseNagleAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePoint::get_UseNagleAlgorithm 方法。获取一个指示当前实例管理的连接是否使用 Nagle 算法的值（在 C++ 中）。"
+description: "System::Net::ServicePoint::get_UseNagleAlgorithm 方法。获取指示当前实例管理的连接是否使用 Nagle 算法的值，在 C++ 中。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net/servicepoint/get_usenaglealgorithm/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/servicepoint/get_usenaglealgorithm/
 ## ServicePoint::get_UseNagleAlgorithm method
 
 
-获取指示当前实例管理的连接是否使用 Nagle 算法的值。
+获取一个值，指示当前实例管理的连接是否使用 Nagle 算法。
 
 ```cpp
 bool System::Net::ServicePoint::get_UseNagleAlgorithm()
@@ -21,7 +21,7 @@ bool System::Net::ServicePoint::get_UseNagleAlgorithm()
 
 指示当前实例管理的连接是否使用 Nagle 算法的值。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePoint](../)
 * Namespace [System::Net](../../)

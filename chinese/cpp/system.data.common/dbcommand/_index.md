@@ -24,9 +24,9 @@ class DbCommand : public System::Object
 | virtual [ExecuteReader](./executereader/)() | 执行查询命令。 |
 | virtual [get_CommandText](./get_commandtext/)() const | RTTI 信息。 |
 | virtual [get_Connection](./get_connection/)() const | 获取与命令关联的数据库连接。 |
-| virtual [set_CommandText](./set_commandtext/)(String) const | 设置数据库命令文本。 |
+| virtual [set_CommandText](./set_commandtext/)(String) const | 设置 DB 命令文本。 |
 | virtual [set_Connection](./set_connection/)(SharedPtr\<System::Data::Common::DbConnection\>) | 获取与命令关联的数据库连接。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Data::Common](../)

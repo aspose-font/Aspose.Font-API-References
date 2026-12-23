@@ -27,7 +27,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -56,7 +56,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -83,7 +83,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

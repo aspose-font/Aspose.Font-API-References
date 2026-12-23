@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match 类"
+title: "System::Text::RegularExpressions::Match class"
 linktitle: "Match"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Match 类。对字符串的正则表达式的单次匹配。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Text::RegularExpressions::Match class。正则表达式在字符串上的单次匹配。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.text.regularexpressions/match/
@@ -28,7 +28,7 @@ class Match : public System::Text::RegularExpressions::Group
 | [NextMatch](./nextmatch/)() | 遍历匹配项。 |
 | virtual [Result](./result/)(const String\&) | 通过将子匹配引用替换为其值来格式化字符串。 |
 | [SetMappedIndexes](./setmappedindexes/)(const std::vector\<int\>\&) |  |
-## 另见
+## 另请参阅
 
 * Class [Group](../group/)
 * Namespace [System::Text::RegularExpressions](../)

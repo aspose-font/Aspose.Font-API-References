@@ -21,7 +21,7 @@ void System::Globalization::StringInfo::set_String(const String &value)
 | --- | --- | --- |
 | value | const String\& | [String](../../../system/string/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)

@@ -19,13 +19,13 @@ static UriHostNameType System::Uri::CheckHostName(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 要测试的主机名 |
+| name | 字符串 | 要测试的主机名 |
 
 ### ReturnValue
 
 指定主机名的类型
 
-## 另见
+## 另请参阅
 
 * Enum [UriHostNameType](../../urihostnametype/)
 * Class [String](../../string/)

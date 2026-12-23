@@ -1,5 +1,5 @@
 ---
-title: "System::Net::IPAddress::set_ScopeId method"
+title: "System::Net::IPAddress::set_ScopeId 方法"
 linktitle: "set_ScopeId"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::IPAddress::set_ScopeId 方法。设置 C++ 中 IPv6 地址的作用域标识符。"
@@ -19,9 +19,9 @@ void System::Net::IPAddress::set_ScopeId(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 必须设置的值。 |
+| value | int64_t | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

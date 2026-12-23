@@ -17,7 +17,7 @@ void System::Drawing::Pen::SetLineCap(Drawing2D::LineCap startCap, Drawing2D::Li
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * Enum [DashCap](../../../system.drawing.drawing2d/dashcap/)

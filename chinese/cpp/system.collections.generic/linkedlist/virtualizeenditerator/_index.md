@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::virtualizeEndIterator method"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::virtualizeEndIterator method. 获取当前容器的结束迭代器实现（C++）。"
+description: "System::Collections::Generic::LinkedList::virtualizeEndIterator 方法。获取当前容器在 C++ 中的结束迭代器实现。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.collections.generic/linkedlist/virtualizeenditerator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Link
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

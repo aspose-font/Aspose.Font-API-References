@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::IList::RemoveAt 方法"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IList::RemoveAt 方法。在 C++ 中删除指定索引处的元素。"
+description: "System::Collections::Generic::IList::RemoveAt 方法。删除 C++ 中指定索引处的元素。"
 type: docs
-weight: 600
+weight: 700
 url: /zh/cpp/system.collections.generic/ilist/removeat/
 ---
 ## IList::RemoveAt method
 
 
-移除指定索引处的元素。
+在指定索引处移除元素。
 
 ```cpp
 virtual void System::Collections::Generic::IList<T>::RemoveAt(int index)=0
@@ -19,9 +19,9 @@ virtual void System::Collections::Generic::IList<T>::RemoveAt(int index)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要删除元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于删除元素。 |
 
-## 另见
+## 另请参阅
 
 * Class [IList](../)
 * Namespace [System::Collections::Generic](../../)

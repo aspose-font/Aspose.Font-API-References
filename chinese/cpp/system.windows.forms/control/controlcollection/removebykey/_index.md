@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/removebykey/
 virtual void System::Windows::Forms::Control::ControlCollection::RemoveByKey(System::String key)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../../system/string/)
 * Class [ControlCollection](../)

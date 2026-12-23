@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteStartDocument 方法"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteStartDocument 方法。当在派生类中重写时，使用 C++ 写入版本为 \"1.0\" 的 XML 声明。"
+description: "System::Xml::XmlWriter::WriteStartDocument 方法。 当在派生类中重写时，在 C++ 中写入版本为 \\\"1.0\\\" 的 XML 声明。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.xml/xmlwriter/writestartdocument/
@@ -17,7 +17,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument()=0
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
@@ -36,7 +36,7 @@ virtual void System::Xml::XmlWriter::WriteStartDocument(bool standalone)=0
 | --- | --- | --- |
 | standalone | bool | 如果 **true**，则写入 "standalone=yes"；如果 **false**，则写入 "standalone=no"。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)

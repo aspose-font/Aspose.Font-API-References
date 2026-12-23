@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::ValueCollection 类型定义"
+title: "System::Collections::Generic::BaseDictionary::ValueCollection typedef"
 linktitle: "ValueCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseDictionary::ValueCollection 类型定义。C++ 中的值集合。"
+description: "System::Collections::Generic::BaseDictionary::ValueCollection typedef。C++ 中的值集合。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.collections.generic/basedictionary/valuecollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/basedictionary/valuecollection/
 typedef ICollection<mapped_t> System::Collections::Generic::BaseDictionary< Map >::ValueCollection
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

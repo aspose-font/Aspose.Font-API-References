@@ -19,9 +19,9 @@ void System::Diagnostics::ProcessStartInfo::set_RedirectStandardError(bool value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则错误输出被重定向；否则不重定向。 |
+| value | bool | 如果为 true，则错误输出被重定向；否则不重定向。 |
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

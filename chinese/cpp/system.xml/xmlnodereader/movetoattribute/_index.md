@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::MoveToAttribute 方法"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::MoveToAttribute 方法。将指针移动到 C++ 中具有指定索引的属性。"
+description: "System::Xml::XmlNodeReader::MoveToAttribute 方法。将指针移动到具有指定索引的属性（C++）。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.xml/xmlnodereader/movetoattribute/
@@ -21,7 +21,7 @@ void System::Xml::XmlNodeReader::MoveToAttribute(int32_t attributeIndex) overrid
 | --- | --- | --- |
 | attributeIndex | int32_t | 属性的索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)
@@ -38,13 +38,13 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的限定名称。 |
+| name | 字符串 | 属性的限定名称。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the reader's position does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNodeReader](../)
@@ -62,14 +62,14 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceUR
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| name | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 **true** if the attribute is found; otherwise, **false**. If **false**, the reader's position does not change.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNodeReader](../)

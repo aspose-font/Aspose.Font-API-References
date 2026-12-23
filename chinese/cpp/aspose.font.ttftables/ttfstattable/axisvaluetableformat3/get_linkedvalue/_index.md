@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method"
 linktitle: "get_LinkedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue 方法。此值在 C++ 中用于样式关联映射的数值。"
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method. 在 C++ 中，此值的样式链接映射的数值。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_linkedvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_linked
 float Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AxisValueTableFormat3](../)
 * Class [TtfStatTable](../../)

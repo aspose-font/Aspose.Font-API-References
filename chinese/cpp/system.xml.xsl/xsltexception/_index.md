@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.xsl/xsltexception/
 
 
 ```cpp
-using System::Xml::Xsl::XsltException =  System::ExceptionWrapper<Details_XsltException>
+using System::Xml::Xsl::XsltException = System::ExceptionWrapper<Details_XsltException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Xsl](../)
 * Library [Aspose.Font for C++](../../)

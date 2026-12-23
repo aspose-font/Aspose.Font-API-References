@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/~graphics/
 System::Drawing::Graphics::~Graphics()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

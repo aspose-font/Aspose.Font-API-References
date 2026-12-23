@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchema::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::Write 方法。将 XML 模式写入提供的数据流，使用 C++。"
+description: "System::Xml::Schema::XmlSchema::Write 方法。将 XML Schema 写入提供的数据流，在 C++ 中。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.xml.schema/xmlschema/write/
@@ -21,7 +21,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
 | --- | --- | --- |
 | 流 | const SharedPtr\<IO::Stream\>\& | 提供的数据流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -41,9 +41,9 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 流 | const SharedPtr\<IO::Stream\>\& | 提供的数据流。 |
-| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 该 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
+| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 此 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -65,7 +65,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 | --- | --- | --- |
 | writer | const SharedPtr\<IO::TextWriter\>\& | 用于写入的 [IO::TextWriter](../../../system.io/textwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
@@ -85,9 +85,9 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | writer | const SharedPtr\<IO::TextWriter\>\& | 用于写入的 [IO::TextWriter](../../../system.io/textwriter/)。 |
-| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 该 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
+| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 此 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
@@ -109,7 +109,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
 | --- | --- | --- |
 | writer | const SharedPtr\<XmlWriter\>\& | 用于写入的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
@@ -129,9 +129,9 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer, c
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | writer | const SharedPtr\<XmlWriter\>\& | 用于写入的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
-| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 该 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
+| namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | 此 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)

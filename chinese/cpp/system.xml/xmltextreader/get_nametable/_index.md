@@ -19,9 +19,9 @@ SharedPtr<XmlNameTable> System::Xml::XmlTextReader::get_NameTable() override
 
 ### ReturnValue
 
-用于在节点内获取字符串原子化版本的 [XmlNameTable](../../xmlnametable/)。
+此 [XmlNameTable](../../xmlnametable/) 使您能够获取节点内字符串的原子化版本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

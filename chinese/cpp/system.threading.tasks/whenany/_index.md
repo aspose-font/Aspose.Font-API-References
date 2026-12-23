@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAny 方法"
+title: "System::Threading::Tasks::WhenAny method"
 linktitle: "WhenAny"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::WhenAny 方法。创建一个任务，当任意提供的任务完成时即完成（C++）。"
+description: "System::Threading::Tasks::WhenAny 方法。创建一个任务，当任意提供的任务完成时在 C++ 中完成。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.threading.tasks/whenany/
@@ -23,13 +23,13 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const ArrayPtr\\<RTaskPtr\\<TResult\\>\\>\\& | 需要等待完成的任务。 |
+| 任务 | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个任务，当任意任务完成时返回第一个已完成的任务。
+当任意任务完成时返回第一个已完成任务的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [ArrayPtr](../../system/arrayptr/)
@@ -47,13 +47,13 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const ArrayPtr<TaskPtr> &tas
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const ArrayPtr\\<TaskPtr\\>\\& | 需要等待完成的任务。 |
+| 任务 | const ArrayPtr\<TaskPtr\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个任务，表示所提供任务之一的完成。
+表示所提供任务之一完成的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [TaskPtr](../../system/taskptr/)
@@ -76,13 +76,13 @@ template<typename TResult> RTaskPtr<RTaskPtr<TResult>> System::Threading::Tasks:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | 需要等待完成的任务。 |
+| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个任务，当任意任务完成时返回第一个已完成的任务。
+当任意任务完成时返回第一个已完成任务的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [SharedPtr](../../system/sharedptr/)
@@ -101,13 +101,13 @@ RTaskPtr<TaskPtr> System::Threading::Tasks::WhenAny(const SharedPtr<Collections:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | 需要等待完成的任务。 |
+| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个任务，表示所提供任务之一的完成。
+表示所提供任务之一完成的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [TaskPtr](../../system/taskptr/)

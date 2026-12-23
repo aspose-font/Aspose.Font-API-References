@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Thread::Abort 方法"
-linktitle: "Abort"
+linktitle: "中止"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Thread::Abort 方法。中止线程。在 C++ 中未实现。"
 type: docs
@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading/thread/abort/
 ## Thread::Abort method
 
 
-中止线程。未实现。
+中止线程。（未实现）
 
 ```cpp
 void System::Threading::Thread::Abort()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

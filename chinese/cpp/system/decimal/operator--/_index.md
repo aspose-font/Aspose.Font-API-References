@@ -21,9 +21,8 @@ Decimal & System::Decimal::operator--()
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

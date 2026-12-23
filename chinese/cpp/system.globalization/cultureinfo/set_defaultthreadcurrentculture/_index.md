@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture 方法"
 linktitle: "set_DefaultThreadCurrentCulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture 方法。设置 C++ 中当前应用程序域的默认文化。"
+description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture 方法。设置 C++ 中当前应用程序域的默认区域设置。"
 type: docs
 weight: 4800
 url: /zh/cpp/system.globalization/cultureinfo/set_defaultthreadcurrentculture/
@@ -19,9 +19,9 @@ static void System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture(
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const CultureInfoPtr\& | 区域对象。 |
+| value | const CultureInfoPtr\& | 区域对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

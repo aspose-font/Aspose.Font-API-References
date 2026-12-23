@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::IsXmlSurrogatePair 方法"
 linktitle: "IsXmlSurrogatePair"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlConvert::IsXmlSurrogatePair 方法。检查传入的代理字符对是否为有效的 XML 字符（C++）。"
+description: "System::Xml::XmlConvert::IsXmlSurrogatePair 方法。检查传入的代理字符对是否是 C++ 中有效的 XML 字符。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
 ## XmlConvert::IsXmlSurrogatePair method
 
 
-检查传入的代理对字符是否为有效的 XML 字符。
+检查传入的代理对字符是否是有效的 XML 字符。
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlSurrogatePair(char16_t lowChar, char16_t highChar)
@@ -26,7 +26,7 @@ static bool System::Xml::XmlConvert::IsXmlSurrogatePair(char16_t lowChar, char16
 
 **true** if the passed in surrogate pair of characters is a valid XML character; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlConvert](../)
 * Namespace [System::Xml](../../)

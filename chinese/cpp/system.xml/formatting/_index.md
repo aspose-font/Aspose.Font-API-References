@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Formatting 枚举"
-linktitle: "格式化"
+linktitle: "Formatting"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Formatting 枚举。指定在 C++ 中 XmlTextWriter 的格式化选项。"
 type: docs
@@ -23,7 +23,7 @@ enum class Formatting
 | 无 | 0 | 未应用任何特殊格式化。这是默认设置。 |
 | Indented | 1 | 根据 [XmlTextWriter::set_Indentation](../xmltextwriter/set_indentation/) 和 [XmlTextWriter::set_IndentChar](../xmltextwriter/set_indentchar/) 设置，使子元素缩进。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

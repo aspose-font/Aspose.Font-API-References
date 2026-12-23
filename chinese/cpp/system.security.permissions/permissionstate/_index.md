@@ -20,10 +20,10 @@ enum class PermissionState
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Unrestricted | 1 | 对受权限保护的资源拥有完全访问权限。 |
-| 无 | 0 | 对受权限保护的资源没有访问权限。 |
+| 无限制 | 1 | 对权限保护的资源拥有完全访问权限。 |
+| 无 | 0 | 对权限保护的资源没有访问权限。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Permissions](../)
 * Library [Aspose.Font for C++](../../)

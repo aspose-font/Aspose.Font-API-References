@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stdvw/
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdVW()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

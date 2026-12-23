@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::KeyCollection typedef"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseDictionary::KeyCollection typedef。确保在 C++ 中对底层存储类型使用正确的分配器。"
+description: "System::Collections::Generic::BaseDictionary::KeyCollection typedef。确保在 C++ 中使用正确的分配器与底层存储类型。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.collections.generic/basedictionary/keycollection/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/basedictionary/keycollection/
 ## KeyCollection typedef
 
 
-确保对底层存储类型使用正确的分配器。
+确保我们对底层存储类型使用正确的分配器。
 
 ```cpp
 typedef ICollection<key_t> System::Collections::Generic::BaseDictionary< Map >::KeyCollection
@@ -20,7 +20,7 @@ typedef ICollection<key_t> System::Collections::Generic::BaseDictionary< Map >::
 
 
 键的集合。
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

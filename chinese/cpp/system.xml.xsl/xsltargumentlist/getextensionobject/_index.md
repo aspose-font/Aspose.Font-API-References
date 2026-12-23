@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject 方法"
 linktitle: "GetExtensionObject"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject 方法。 在 C++ 中返回与给定命名空间关联的对象。"
+description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject 方法。返回与给定命名空间关联的对象（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
@@ -25,10 +25,9 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const S
 
 命名空间 URI 对象，若未找到则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

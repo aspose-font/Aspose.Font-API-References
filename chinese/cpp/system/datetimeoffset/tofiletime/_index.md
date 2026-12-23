@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ToFileTime 方法"
 linktitle: "ToFileTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::ToFileTime 方法。将当前对象转换为 Windows 文件时间（C++）。"
+description: "System::DateTimeOffset::ToFileTime 方法。将当前对象转换为 C++ 中的 Windows 文件时间。"
 type: docs
 weight: 4200
 url: /zh/cpp/system/datetimeoffset/tofiletime/
@@ -21,7 +21,7 @@ int64_t System::DateTimeOffset::ToFileTime() const
 
 当前 [DateTimeOffset](../) 对象以 Windows 文件时间表示。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

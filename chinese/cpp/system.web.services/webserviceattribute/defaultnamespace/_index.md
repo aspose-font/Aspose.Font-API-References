@@ -20,7 +20,7 @@ static const String System::Web::Services::WebServiceAttribute::DefaultNamespace
 
 
 ‘Namespace’ 属性的默认值。
-## 另见
+## 另请参阅
 
 * Class [WebServiceAttribute](../)
 * Namespace [System::Web::Services](../../)

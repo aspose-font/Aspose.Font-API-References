@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebresponse/get_cookies/
 ## HttpWebResponse::get_Cookies method
 
 
-返回与网络响应关联的 Cookie。
+返回与网络响应关联的 cookie。
 
 ```cpp
 virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Cookies()
@@ -21,7 +21,7 @@ virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Co
 
 与 Web 响应关联的 Cookie。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieCollection](../../cookiecollection/)

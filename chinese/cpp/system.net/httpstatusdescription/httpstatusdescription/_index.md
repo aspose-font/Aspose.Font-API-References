@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/httpstatusdescription/httpstatusdescription/
 System::Net::HttpStatusDescription::HttpStatusDescription()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpStatusDescription](../)
 * Namespace [System::Net](../../)

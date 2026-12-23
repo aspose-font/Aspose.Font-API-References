@@ -19,13 +19,13 @@ bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &it
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const TKey\& | 要查找的项。 |
+| item | const TKey\& | 要查找的项。 |
 
 ### ReturnValue
 
-若找到项则为 true，否则为 false。
+如果找到该项则返回 True，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [TKey](../tkey/)
 * Class [_KeyCollection](../)

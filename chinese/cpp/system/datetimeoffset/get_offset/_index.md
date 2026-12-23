@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_Offset 方法"
 linktitle: "get_Offset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::get_Offset 方法。获取相对于 UTC 的偏移量（C++）。"
+description: "System::DateTimeOffset::get_Offset 方法。 在 C++ 中获取相对于 UTC 的偏移量。"
 type: docs
 weight: 2400
 url: /zh/cpp/system/datetimeoffset/get_offset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_offset/
 TimeSpan System::DateTimeOffset::get_Offset() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)

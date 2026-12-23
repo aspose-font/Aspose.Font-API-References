@@ -19,13 +19,13 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 要设置元素的位置。 |
-| 值 | TValue | 在特定位置设置的值。 |
+| key | const TKey\& | 要设置元素的位置。 |
+| value | TValue | 在特定位置设置的值。 |
 ## 备注
 
 
 在特定位置设置元素。
-## 另见
+## 另请参阅
 
 * Class [ConcurrentDictionary](../)
 * Namespace [System::Collections::Concurrent](../../)

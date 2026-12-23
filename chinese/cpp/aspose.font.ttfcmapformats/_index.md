@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::TtfCMapFormats"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::TtfCMapFormats 命名空间。"
 type: docs
-weight: 1800
+weight: 2000
 url: /zh/cpp/aspose.font.ttfcmapformats/
 ---
 

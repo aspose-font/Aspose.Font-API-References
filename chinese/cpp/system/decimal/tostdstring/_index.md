@@ -10,13 +10,13 @@ url: /zh/cpp/system/decimal/tostdstring/
 ## Decimal::ToStdString method
 
 
-返回一个 std::string 实例，其中包含对象所表示的值的字符串表示。
+返回一个 std::string 实例，其中包含对象表示的值的字符串表示。
 
 ```cpp
 std::string System::Decimal::ToStdString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

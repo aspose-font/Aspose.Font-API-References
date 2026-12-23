@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName 方法"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName 方法。在 C++ 中设置证书''的友好名称。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName 方法。在 C++ 中设置证书的友好名称。"
 type: docs
-weight: 2700
+weight: 2100
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/set_friendlyname/
 ---
 ## X509Certificate2::set_FriendlyName method
@@ -19,9 +19,9 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::set_Fri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 证书的友好名称。 |
+| value | const String\& | 证书的友好名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate2](../)

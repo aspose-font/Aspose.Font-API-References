@@ -19,9 +19,9 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_NewParent()
 
 ### ReturnValue
 
-操作完成后 **ParentNode** 的值。如果节点被移除，此方法返回 **nullptr**。对于属性节点，此方法返回 [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/) 的值。
+操作完成后 **ParentNode** 的值。如果节点正被删除，则此方法返回 **nullptr**。对于属性节点，此方法返回 [XmlAttribute::get_OwnerElement](../../xmlattribute/get_ownerelement/) 的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

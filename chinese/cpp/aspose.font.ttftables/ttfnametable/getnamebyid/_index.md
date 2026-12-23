@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetNameById 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameById method"
 linktitle: "GetNameById"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetNameById 方法。返回通过 nameId 找到的名称，如果未找到则返回 null（在 C++ 中）。"
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameById 方法。返回通过 nameId 找到的名称；如果未找到，则返回 null（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/aspose.font.ttftables/ttfnametable/getnamebyid/
@@ -23,9 +23,9 @@ System::String Aspose::Font::TtfTables::TtfNameTable::GetNameById(TtfNameTable::
 
 ### ReturnValue
 
-名称
+name
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [NameId](../nameid/)

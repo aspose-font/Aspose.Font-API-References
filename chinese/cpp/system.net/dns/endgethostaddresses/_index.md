@@ -2,7 +2,7 @@
 title: "System::Net::Dns::EndGetHostAddresses 方法"
 linktitle: "EndGetHostAddresses"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Dns::EndGetHostAddresses 方法。等待在 C++ 中创建新 IPHostEntry-class 实例的指定异步操作完成。"
+description: "System::Net::Dns::EndGetHostAddresses 方法。等待在 C++ 中创建新 IPHostEntry 类实例的指定异步操作完成。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/dns/endgethostaddresses/
@@ -23,9 +23,9 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::EndGetHo
 
 ### ReturnValue
 
-一个新创建的 IPHostEntry-class 实例。
+新创建的 IPHostEntry 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

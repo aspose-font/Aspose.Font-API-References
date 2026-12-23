@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings 方法"
 linktitle: "get_TopSideBearings"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings 方法。获取顶部侧边距。C++ 中字形的顶部侧边距数组。"
+description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings 方法。获取顶部侧边距。数组包含 C++ 中字形的顶部侧边距。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfvmtxtable/get_topsidebearings/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfvmtxtable/get_topsidebearings/
 ## TtfVmtxTable::get_TopSideBearings method
 
 
-获取顶部侧边距。数组包含字形的顶部侧边距。
+获取顶部侧边距。字形的顶部侧边距数组。
 
 ```cpp
 System::ArrayPtr<int16_t> Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfVmtxTable](../)

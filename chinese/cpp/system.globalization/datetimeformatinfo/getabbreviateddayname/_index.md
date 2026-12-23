@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/getabbreviateddayname/
 ## DateTimeFormatInfo::GetAbbreviatedDayName method
 
 
-获取星期的缩写名称。
+获取缩写星期名称。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetAbbreviatedDayName(DayOfWeek day_of_week) const
@@ -19,13 +19,13 @@ String System::Globalization::DateTimeFormatInfo::GetAbbreviatedDayName(DayOfWee
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| day_of_week | DayOfWeek | 要获取名称的天。 |
+| day_of_week | DayOfWeek | 要获取名称的星期。 |
 
 ### ReturnValue
 
 星期名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [DayOfWeek](../../../system/dayofweek/)

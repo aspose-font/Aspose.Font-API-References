@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_LightGray 方法"
 linktitle: "get_LightGray"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_LightGray 方法。返回一种颜色，其 ARGB 十六进制值为 #FFD3D3D3（C++）。"
+description: "System::Drawing::Color::get_LightGray 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFD3D3D3，使用 C++。"
 type: docs
 weight: 8900
 url: /zh/cpp/system.drawing/color/get_lightgray/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_lightgray/
 static Color System::Drawing::Color::get_LightGray()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

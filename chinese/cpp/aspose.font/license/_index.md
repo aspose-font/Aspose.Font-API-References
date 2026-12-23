@@ -2,7 +2,7 @@
 title: "Aspose::Font::License 类"
 linktitle: "License"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::License 类。提供在 C++ 中对组件授权的方法。"
+description: "Aspose::Font::License 类。提供在 C++ 中授权组件的方法。"
 type: docs
 weight: 2400
 url: /zh/cpp/aspose.font/license/
@@ -23,9 +23,9 @@ class License : public System::Object
 | [get_Embedded](./get_embedded/)() const | [License](./) 编号已作为嵌入资源添加。 |
 | [License](./license/)() | 初始化此类的新实例。 |
 | [set_Embedded](./set_embedded/)(bool) | [License](./) 编号已作为嵌入资源添加。 |
-| [SetLicense](./setlicense/)(System::String) | 为组件授权。 |
-| [SetLicense](./setlicense/)(System::SharedPtr\<System::IO::Stream\>) | 为组件授权。 |
-## 另见
+| [SetLicense](./setlicense/)(const System::String\&) | 授权组件。 |
+| [SetLicense](./setlicense/)(const System::SharedPtr\<System::IO::Stream\>\&) | 授权组件。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

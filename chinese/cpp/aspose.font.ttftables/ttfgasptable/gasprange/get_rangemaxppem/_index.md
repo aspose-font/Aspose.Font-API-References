@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM 方法"
 linktitle: "get_RangeMaxPPEM"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM 方法。范围的上限，以 PPEM 为单位（C++）。"
+description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM 方法。C++ 中以 PPEM 为单位的范围上限。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttftables/ttfgasptable/gasprange/get_rangemaxppem/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfgasptable/gasprange/get_rangemaxppem/
 uint16_t Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeMaxPPEM() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GaspRange](../)
 * Class [TtfGaspTable](../../)

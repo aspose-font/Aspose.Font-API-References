@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::Translate 方法"
 linktitle: "Translate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Region::Translate 方法。按指定的量移动区域的坐标（C++）。"
+description: "System::Drawing::Region::Translate 方法。将区域的坐标按指定的量移动（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing/region/translate/
@@ -22,7 +22,7 @@ void System::Drawing::Region::Translate(float dx, float dy)
 | dx | float | 指定水平移动区域的量 |
 | dy | float | 指定垂直移动区域的量 |
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
@@ -42,7 +42,7 @@ void System::Drawing::Region::Translate(int dx, int dy)
 | dx | int | 指定水平移动区域的量 |
 | dy | int | 指定垂直移动区域的量 |
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)

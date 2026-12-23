@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/get_expires/
 ## HttpContentHeaders::get_Expires method
 
 
-获取 'Expires' 标头的值。
+获取 'Expires' 头的值。
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_Expires()
@@ -19,9 +19,9 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_Exp
 
 ### ReturnValue
 
-'Expires' 标头的值。
+'Expires' 标头的一个值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

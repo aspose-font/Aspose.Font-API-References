@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetDaysInYear 方法"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetDaysInYear 方法。获取特定年份的天数（C++）。"
+description: "System::Globalization::Calendar::GetDaysInYear 方法。获取 C++ 中特定年份的天数。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.globalization/calendar/getdaysinyear/
@@ -19,13 +19,13 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 
 ### ReturnValue
 
 指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
@@ -42,14 +42,14 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year, int era) co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 要获取天数的年份。 |
+| 年份 | int | 获取天数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

@@ -16,10 +16,9 @@ url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/unregistermappi
 void System::Web::Services::Protocols::HttpWebClientProtocol::UnregisterMapping(System::SharedPtr<Object> userState)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpWebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

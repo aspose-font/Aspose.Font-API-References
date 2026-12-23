@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_descent/
 ## TtfVheaTable::get_Descent method
 
 
-获取 Descent。以 FUnits 为单位，从中心线到下一行上升的距离。
+获取 Descent。距离（以 FUnits 为单位）从中心线到下一行的上升。
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_Descent()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfVheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

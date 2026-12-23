@@ -21,7 +21,7 @@ void System::Security::SecureString::RemoveAt(int32_t index)
 | --- | --- | --- |
 | 索引 | int32_t | 字符的位置。 |
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

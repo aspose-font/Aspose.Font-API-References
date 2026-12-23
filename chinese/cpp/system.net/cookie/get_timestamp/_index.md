@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_TimeStamp 方法"
 linktitle: "get_TimeStamp"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::get_TimeStamp 方法。返回 C++ 中 cookie 创建的时间。"
+description: "System::Net::Cookie::get_TimeStamp 方法。在 C++ 中返回 cookie 创建的时间。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.net/cookie/get_timestamp/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookie/get_timestamp/
 ## Cookie::get_TimeStamp method
 
 
-返回 cookie 创建的时间。
+返回 Cookie 创建的时间。
 
 ```cpp
 DateTime System::Net::Cookie::get_TimeStamp() const
@@ -21,7 +21,7 @@ DateTime System::Net::Cookie::get_TimeStamp() const
 
 cookie 创建的时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Cookie](../)

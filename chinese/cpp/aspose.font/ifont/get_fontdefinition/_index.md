@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifont/get_fontdefinition/
 virtual System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::IFont::get_FontDefinition()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontDefinition](../../../aspose.font.sources/fontdefinition/)

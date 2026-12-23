@@ -17,7 +17,7 @@ System::Threading::CancellationTokenSource::CancellationTokenSource()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)

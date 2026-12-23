@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::GetHashCode 方法。返回 C++ 中对象的哈希码。"
+description: "System::Globalization::CultureInfo::GetHashCode 方法。返回对象的哈希码（C++）。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.globalization/cultureinfo/gethashcode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/cultureinfo/gethashcode/
 int System::Globalization::CultureInfo::GetHashCode() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

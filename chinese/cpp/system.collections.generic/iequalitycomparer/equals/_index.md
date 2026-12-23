@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::IEqualityComparer::Equals 方法"
+title: "System::Collections::Generic::IEqualityComparer::Equals method"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::IEqualityComparer::Equals 方法。C++ 中的 RTTI 信息。"
@@ -24,12 +24,12 @@ virtual bool System::Collections::Generic::IEqualityComparer<T>::Equals(T x, T y
 
 ### ReturnValue
 
-如果对象被视为相等则为真，否则为假。
+如果对象被视为相等则为 true，否则为 false。
 ## 备注
 
 
 检查两个对象是否相等。
-## 另见
+## 另请参阅
 
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections::Generic](../../)

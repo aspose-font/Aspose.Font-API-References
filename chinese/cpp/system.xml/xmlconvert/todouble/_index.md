@@ -19,13 +19,13 @@ static double System::Xml::XmlConvert::ToDouble(String s)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| s | String | 待转换的字符串。 |
+| s | 字符串 | 待转换的字符串。 |
 
 ### ReturnValue
 
 字符串的 [Double](../../../system/double/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

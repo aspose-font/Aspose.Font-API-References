@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaAnnotation::get_Id()
 
 ### ReturnValue
 
-字符串 id。默认值为 [String::Empty](../../../system/string/empty/)。可选。
+字符串 id。默认值是 [String::Empty](../../../system/string/empty/)。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAnnotation](../)

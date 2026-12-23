@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transformchain/get_count/
 int32_t System::Security::Cryptography::Xml::TransformChain::get_Count()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransformChain](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

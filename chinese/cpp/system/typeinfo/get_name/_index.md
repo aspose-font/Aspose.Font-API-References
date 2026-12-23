@@ -4,7 +4,7 @@ linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_Name 方法。返回当前对象在 C++ 中表示的类型名称。"
 type: docs
-weight: 2600
+weight: 2800
 url: /zh/cpp/system/typeinfo/get_name/
 ---
 ## TypeInfo::get_Name method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/get_name/
 String System::TypeInfo::get_Name() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TypeInfo](../)

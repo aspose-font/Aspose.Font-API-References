@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::ReadInt32 方法"
 linktitle: "ReadInt32"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::ReadInt32 方法。读取 C++ 中内存中的 int。"
+description: "System::Runtime::InteropServices::Marshal::ReadInt32 方法。在 C++ 中，从内存读取 int。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system.runtime.interopservices/marshal/readint32/
 ---
 ## Marshal::ReadInt32 method
@@ -19,14 +19,14 @@ static int32_t System::Runtime::InteropServices::Marshal::ReadInt32(IntPtr ptr, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | IntPtr | 内存缓冲区。 |
-| offset | int | 内存缓冲区的偏移。 |
+| ptr | IntPtr | [Memory](../../../system/memory/) 缓冲区。 |
+| offset | int | 内存缓冲区的偏移量。 |
 
 ### ReturnValue
 
 读取值。
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

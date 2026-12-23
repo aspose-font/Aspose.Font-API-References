@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaparticle/get_maxoccursstring/
 ## XmlSchemaParticle::get_MaxOccursString method
 
 
-以字符串值返回数字。粒子可以出现的最大次数。
+以字符串值返回该数字。粒子可以出现的最大次数。
 
 ```cpp
 String System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString()
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString()
 
 ### ReturnValue
 
-该数字的字符串值。[String::Empty](../../../system/string/empty/) 表示 **MaxOccurs** 等于默认值。默认值为 **nullptr**。
+该数字以字符串形式表示。[String::Empty](../../../system/string/empty/) 表示 **MaxOccurs** 等于默认值。默认值为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaParticle](../)

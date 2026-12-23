@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::idx_set 方法"
+title: "System::Collections::Specialized::StringCollection::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::idx_set 方法。在 C++ 中设置指定位置的值。"
+description: "System::Collections::Specialized::StringCollection::idx_set method. 在指定位置设置值（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.collections.specialized/stringcollection/idx_set/
@@ -19,10 +19,10 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要设置字符串的索引。 |
-| value | const System::String\& | [String](../../../system/string/) 要在指定索引设置的值。 |
+| index | int | [Index](../../../system/index/) 用于设置字符串。 |
+| value | const System::String\& | [String](../../../system/string/) 用于在指定索引处设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

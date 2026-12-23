@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/addreference/
 void System::Security::Cryptography::Xml::SignedXml::AddReference(SharedPtr<Reference> reference)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Reference](../../reference/)
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

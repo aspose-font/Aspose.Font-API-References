@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/metafile/~metafile/
 virtual System::Drawing::Imaging::Metafile::~Metafile()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Metafile](../)
 * Namespace [System::Drawing::Imaging](../../)

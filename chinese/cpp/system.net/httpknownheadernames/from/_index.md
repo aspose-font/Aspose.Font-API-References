@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/from/
 ## From field
 
 
-该 'From' 标头名称。
+'From' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::From
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

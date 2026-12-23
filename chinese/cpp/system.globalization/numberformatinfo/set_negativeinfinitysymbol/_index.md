@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol 方法"
 linktitle: "set_NegativeInfinitySymbol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol 方法。设置 C++ 中的负无穷符号。"
+description: "System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol 方法。设置负无穷符号（C++）。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.globalization/numberformatinfo/set_negativeinfinitysymbol/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 负无穷符号。 |
+| value | const String\& | 负无穷符号。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

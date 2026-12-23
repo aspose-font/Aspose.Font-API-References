@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims 方法"
+title: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims method"
 linktitle: "get_EmitConformanceClaims"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims 方法。获取一个值，指示绑定是否发出合规声明（C++）。"
+description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims method. 获取一个值，以指示绑定在 C++ 中是否发出合规声明。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services/webservicebindingattribute/get_emitconformanceclaims/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services/webservicebindingattribute/get_emitconformancec
 ## WebServiceBindingAttribute::get_EmitConformanceClaims method
 
 
-获取指示绑定是否发出合规声明的值。
+获取指示绑定是否发出符合性声明的值。
 
 ```cpp
 bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims()
@@ -21,7 +21,7 @@ bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaim
 
 指示绑定是否发出合规声明的值。
 
-## 另见
+## 另请参阅
 
 * Class [WebServiceBindingAttribute](../)
 * Namespace [System::Web::Services](../../)

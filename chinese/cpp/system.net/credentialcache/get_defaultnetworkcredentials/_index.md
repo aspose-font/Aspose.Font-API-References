@@ -2,7 +2,7 @@
 title: "System::Net::CredentialCache::get_DefaultNetworkCredentials 方法"
 linktitle: "get_DefaultNetworkCredentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CredentialCache::get_DefaultNetworkCredentials 方法。返回当前用户或应用程序在 C++ 中的网络凭据。"
+description: "System::Net::CredentialCache::get_DefaultNetworkCredentials 方法。返回 C++ 中当前用户或应用程序的网络凭据。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
 static System::SharedPtr<NetworkCredential> System::Net::CredentialCache::get_DefaultNetworkCredentials()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [NetworkCredential](../../networkcredential/)

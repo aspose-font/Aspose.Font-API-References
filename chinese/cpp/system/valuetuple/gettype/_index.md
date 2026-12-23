@@ -16,7 +16,7 @@ url: /zh/cpp/system/valuetuple/gettype/
 const TypeInfo & System::ValueTuple<Args>::GetType() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [ValueTuple](../)

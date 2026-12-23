@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_PositiveSign 方法"
 linktitle: "set_PositiveSign"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_PositiveSign 方法。设置正号（C++）。"
+description: "System::Globalization::NumberFormatInfo::set_PositiveSign 方法。设置 C++ 中的正号。"
 type: docs
 weight: 5900
 url: /zh/cpp/system.globalization/numberformatinfo/set_positivesign/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_PositiveSign(const String &val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 正号。 |
+| value | const String\& | 正号。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

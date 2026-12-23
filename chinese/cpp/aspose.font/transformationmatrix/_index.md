@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix class"
+title: "Aspose::Font::TransformationMatrix 类"
 linktitle: "TransformationMatrix"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TransformationMatrix 类。表示 3x3 变换矩阵 | A B 0 | | C D 0 | | TX TY 1 |（C++ 中）。"
+description: "Aspose::Font::TransformationMatrix 类。表示 3x3 变换矩阵 | A B 0 | | C D 0 | | TX TY 1 |，使用 C++。"
 type: docs
 weight: 3000
 url: /zh/cpp/aspose.font/transformationmatrix/
@@ -33,20 +33,20 @@ class TransformationMatrix : public System::ICloneable
 | [set_B](./set_b/)(double) | 设置 B 变换矩阵的值。 |
 | [set_C](./set_c/)(double) | 设置 C 变换矩阵的值。 |
 | [set_D](./set_d/)(double) | 设置 D 变换矩阵的值。 |
-| [set_TX](./set_tx/)(double) | 设置 TX 变换矩阵的值。 |
-| [set_TY](./set_ty/)(double) | 设置 TY 变换矩阵的值。 |
+| [set_TX](./set_tx/)(double) | 设置 TX 变换矩阵值。 |
+| [set_TY](./set_ty/)(double) | 设置 TY 变换矩阵值。 |
 | [ToArray](./toarray/)() | 分配新数组，复制变换矩阵并返回它。 |
-| [Transform](./transform/)(double, double, double\&, double\&) | 使用变换矩阵对 x 和 y 进行变换：x1 = A*x + C*y + TX; y1 = B*x + D*y + TY。 |
-| [TransformationMatrix](./transformationmatrix/)() | 创建标准的 1 对 1 变换矩阵：[ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]。 |
-| [TransformationMatrix](./transformationmatrix/)(const System::ArrayPtr\<double\>\&) | 接受具有以下数组表示形式的变换矩阵: [ A B C D TX TY ]。 |
+| [Transform](./transform/)(double, double, double\&, double\&) | 使用变换矩阵转换 x 和 y：x1 = A*x + C*y + TX; y1 = B*x + D*y + TY。 |
+| [TransformationMatrix](./transformationmatrix/)() | 创建标准 1 对 1 变换矩阵：[ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]。 |
+| [TransformationMatrix](./transformationmatrix/)(const System::ArrayPtr\<double\>\&) | 接受具有以下数组表示的变换矩阵：[ A B C D TX TY ]。 |
 | [TransformationMatrix](./transformationmatrix/)(double, double, double, double, double, double) | 创建变换矩阵 [ A B C D TX TY ]。 |
 | [UnScale](./unscale/)(double, double, double\&, double\&) | 将 x1 和 y1 缩放回原始值，并返回变换矩阵之前的 x 和 y。 |
-| [UnTransform](./untransform/)(double, double, double\&, double\&) | 将 x1 和 y1 逆变换，并返回变换矩阵之前的 x 和 y。 |
+| [UnTransform](./untransform/)(double, double, double\&, double\&) | 将 x1 和 y1 逆向变换，并返回变换矩阵之前的 x 和 y。 |
 ## 备注
 
 
-按以下方式转换坐标: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY。
-## 另见
+以以下方式转换坐标：x1 = A*x + C*y + TX; y1 = B*x + D*y + TY。
+## 另请参阅
 
 * Class [ICloneable](../../system/icloneable/)
 * Namespace [Aspose::Font](../)

@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::FreeHGlobal(IntPtr addres
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | IntPtr | 指向已分配内存的指针。 |
+| address | IntPtr | 指向已分配内存的指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

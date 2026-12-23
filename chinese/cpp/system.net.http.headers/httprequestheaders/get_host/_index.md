@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Host 方法"
 linktitle: "get_Host"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Host 方法。获取 C++ 中 ''Host'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Host 方法。获取 ''Host'' 头的值（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_host/
@@ -19,9 +19,9 @@ String System::Net::Http::Headers::HttpRequestHeaders::get_Host()
 
 ### ReturnValue
 
-'Host' 标头的值。
+‘Host’ 头的一个值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpRequestHeaders](../)

@@ -4,7 +4,7 @@ linktitle: "System::Security::Authentication"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Security::Authentication 命名空间。"
 type: docs
-weight: 5900
+weight: 6400
 url: /zh/cpp/system.security.authentication/
 ---
 

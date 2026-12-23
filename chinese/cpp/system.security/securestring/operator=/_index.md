@@ -16,9 +16,8 @@ url: /zh/cpp/system.security/securestring/operator=/
 SecureString & System::Security::SecureString::operator=(const SecureString &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [SecureString](../)
 * Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

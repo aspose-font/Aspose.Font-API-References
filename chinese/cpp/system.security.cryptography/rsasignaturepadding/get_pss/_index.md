@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography/rsasignaturepadding/get_pss/
 static SharedPtr<RSASignaturePadding> System::Security::Cryptography::RSASignaturePadding::get_Pss()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSASignaturePadding](../)
 * Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,9 +19,9 @@ void System::Net::Http::HttpRequestMessage::set_Content(System::SharedPtr<HttpCo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<HttpContent\> | 将要设置的值。 |
+| value | System::SharedPtr\<HttpContent\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContent](../../httpcontent/)

@@ -16,9 +16,8 @@ url: /zh/cpp/system/timezoneinfo/transitiontime/operator!=/
 bool System::TimeZoneInfo::TransitionTime::operator!=(const TransitionTime &other) const
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TransitionTime](../)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)
 * Namespace [System](../../../)

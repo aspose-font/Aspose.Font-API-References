@@ -2,7 +2,7 @@
 title: "System::Net::CookieParser::Get 方法"
 linktitle: "获取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieParser::Get 方法。返回基于指定字符串的实例（C++）。"
+description: "System::Net::CookieParser::Get 方法。返回基于指定字符串的实例（C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/cookieparser/get/
@@ -21,7 +21,7 @@ System::SharedPtr<Cookie> System::Net::CookieParser::Get()
 
 基于指定字符串的实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

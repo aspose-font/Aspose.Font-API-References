@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/memorystream/close/
 virtual void System::IO::MemoryStream::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

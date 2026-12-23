@@ -1,8 +1,8 @@
 ---
 title: "System::Decimal::Ceiling 方法"
-linktitle: "Ceiling"
+linktitle: "向上取整"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Ceiling 方法。返回大于或等于 C++ 中指定值的最小整数值。"
+description: "System::Decimal::Ceiling 方法。返回大于或等于指定值的最小整数值（C++）。"
 type: docs
 weight: 3300
 url: /zh/cpp/system/decimal/ceiling/
@@ -25,9 +25,8 @@ static Decimal System::Decimal::Ceiling(const Decimal &d)
 
 大于或等于 **d** 的最小整数值
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

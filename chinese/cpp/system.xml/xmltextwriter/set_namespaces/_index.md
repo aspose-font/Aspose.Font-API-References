@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextwriter/set_namespaces/
 ## XmlTextWriter::set_Namespaces method
 
 
-设置一个值，指示是否启用命名空间支持。
+设置一个值，指示是否进行命名空间支持。
 
 ```cpp
 void System::Xml::XmlTextWriter::set_Namespaces(bool value)
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::set_Namespaces(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

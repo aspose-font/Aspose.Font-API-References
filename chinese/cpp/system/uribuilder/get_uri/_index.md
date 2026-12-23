@@ -2,7 +2,7 @@
 title: "System::UriBuilder::get_Uri 方法"
 linktitle: "get_Uri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::UriBuilder::get_Uri 方法。返回由当前对象构建的 Uri 对象（C++）。"
+description: "System::UriBuilder::get_Uri 方法。返回由当前对象构造的 Uri 对象（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system/uribuilder/get_uri/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/uribuilder/get_uri/
 ## UriBuilder::get_Uri method
 
 
-返回由当前对象构建的 [Uri](../../uri/) 对象。
+返回由当前对象构造的 [Uri](../../uri/) 对象。
 
 ```cpp
 SharedPtr<Uri> System::UriBuilder::get_Uri() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../../uri/)

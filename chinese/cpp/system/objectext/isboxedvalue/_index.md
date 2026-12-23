@@ -4,7 +4,7 @@ linktitle: "IsBoxedValue"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ObjectExt::IsBoxedValue 方法。检查对象在 C++ 中是否为装箱值。"
 type: docs
-weight: 1200
+weight: 1300
 url: /zh/cpp/system/objectext/isboxedvalue/
 ---
 ## ObjectExt::IsBoxedValue method
@@ -25,7 +25,7 @@ static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
 
 如果 **obj** 是装箱值则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)

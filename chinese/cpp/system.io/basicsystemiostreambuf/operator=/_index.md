@@ -19,15 +19,14 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemIOStreamBuf\&& | [Object](../../../system/object/) 待移动 |
 
 ### ReturnValue
 
 *this
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,9 +39,8 @@ BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::opera
 BasicSystemIOStreamBuf & System::IO::BasicSystemIOStreamBuf<Elem, Traits>::operator=(const BasicSystemIOStreamBuf &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

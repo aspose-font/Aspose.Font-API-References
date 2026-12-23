@@ -19,9 +19,9 @@ void System::Collections::Specialized::StringCollection::RemoveAt(int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要删除元素的索引。 |
+| index | int | [Index](../../../system/index/) 用于删除元素。 |
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

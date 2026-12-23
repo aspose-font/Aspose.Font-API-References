@@ -2,15 +2,15 @@
 title: "System::Cast 方法"
 linktitle: "Cast"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Cast 方法。对 C++ 中的 SmartPtr 对象执行强制转换。"
+description: "System::Cast 方法。对 C++ 中的 SmartPtr 对象执行类型转换。"
 type: docs
-weight: 15400
+weight: 16700
 url: /zh/cpp/system/cast/
 ---
 ## System::Cast method
 
 
-对 [SmartPtr](../smartptr/) 对象执行强制转换。
+对 [SmartPtr](../smartptr/) 对象执行类型转换。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::Cast(SmartPtr<TFrom> const &obj)
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 如果允许转换，则返回转换结果。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)

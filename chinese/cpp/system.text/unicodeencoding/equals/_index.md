@@ -19,16 +19,15 @@ bool System::Text::UnicodeEncoding::Equals(SharedPtr<Object> obj) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) 用于比较的对象。 |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) 用于比较。 |
 
 ### ReturnValue
 
-如果两个对象具有相同的编码则返回 true，否则返回 false。
+如果两个对象具有相同的编码则为真，否则为假。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

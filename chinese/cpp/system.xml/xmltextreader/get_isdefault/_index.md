@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_IsDefault 方法"
+title: "System::Xml::XmlTextReader::get_IsDefault method"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_IsDefault 方法。返回一个值，指示当前节点是否为从 DTD 或模式中定义的默认值生成的属性（C++）。"
+description: "System::Xml::XmlTextReader::get_IsDefault 方法。返回一个值，指示当前节点是否为从 DTD 或模式中定义的默认值生成的属性（在 C++ 中）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.xml/xmltextreader/get_isdefault/
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::get_IsDefault() override
 
 此方法始终返回 **false**。（[XmlTextReader](../) 不会展开默认属性。）
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

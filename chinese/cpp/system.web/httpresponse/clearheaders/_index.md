@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/clearheaders/
 void System::Web::HttpResponse::ClearHeaders()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponse](../)
 * Namespace [System::Web](../../)

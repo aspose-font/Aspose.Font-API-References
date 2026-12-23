@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacompilationsettings/xmlschemacompilation
 System::Xml::Schema::XmlSchemaCompilationSettings::XmlSchemaCompilationSettings()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaCompilationSettings](../)
 * Namespace [System::Xml::Schema](../../)

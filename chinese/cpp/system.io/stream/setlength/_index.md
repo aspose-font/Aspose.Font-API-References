@@ -2,7 +2,7 @@
 title: "System::IO::Stream::SetLength 方法"
 linktitle: "SetLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Stream::SetLength 方法。设置当前对象在 C++ 中表示的流的长度。"
+description: "System::IO::Stream::SetLength 方法。设置当前对象所表示的流的长度（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.io/stream/setlength/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/stream/setlength/
 ## Stream::SetLength method
 
 
-设置当前对象所表示的流的长度。
+设置当前对象表示的流的长度。
 
 ```cpp
 virtual void System::IO::Stream::SetLength(int64_t value)=0
@@ -19,9 +19,9 @@ virtual void System::IO::Stream::SetLength(int64_t value)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要设置的字节长度 |
+| value | int64_t | 要设置的字节长度 |
 
-## 另见
+## 另请参阅
 
 * Class [Stream](../)
 * Namespace [System::IO](../../)

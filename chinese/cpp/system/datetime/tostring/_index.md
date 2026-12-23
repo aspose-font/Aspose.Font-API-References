@@ -2,7 +2,7 @@
 title: "System::DateTime::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::ToString 方法。返回当前对象所表示的日期和时间值的字符串表示形式，使用当前文化定义的格式约定（C++）。"
+description: "System::DateTime::ToString 方法。返回当前对象所表示的日期和时间值的字符串表示，使用当前文化定义的格式约定（在 C++ 中）。"
 type: docs
 weight: 5200
 url: /zh/cpp/system/datetime/tostring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/datetime/tostring/
 ## DateTime::ToString() const method
 
 
-返回当前对象所表示的日期时间值的字符串表示，使用当前文化定义的格式约定。
+返回当前对象所表示的日期和时间值的字符串表示，使用当前文化定义的格式约定。
 
 ```cpp
 String System::DateTime::ToString() const
@@ -19,9 +19,9 @@ String System::DateTime::ToString() const
 
 ### ReturnValue
 
-当前对象所表示的值的字符串表示形式
+当前对象所表示的值的字符串表示
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)
@@ -36,7 +36,7 @@ String System::DateTime::ToString() const
 String System::DateTime::ToString(const SharedPtr<Globalization::CultureInfo> &culture) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -53,7 +53,7 @@ String System::DateTime::ToString(const SharedPtr<Globalization::CultureInfo> &c
 String System::DateTime::ToString(const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -64,7 +64,7 @@ String System::DateTime::ToString(const SharedPtr<Globalization::DateTimeFormatI
 ## DateTime::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-返回当前对象所表示的日期时间值的字符串表示，使用指定的格式信息。
+返回当前对象所表示的日期和时间值的字符串表示，使用指定的格式信息。
 
 ```cpp
 String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -77,9 +77,9 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 
 ### ReturnValue
 
-当前对象所表示的值的字符串表示形式，按照 **formatProvider** 提供的格式信息进行格式化。
+当前对象所表示的值的字符串表示，按照 **formatProvider** 提供的格式信息进行格式化。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +90,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 ## DateTime::ToString(const String\&) const method
 
 
-返回当前对象所表示的日期时间值的字符串表示，使用指定的格式以及当前文化定义的格式约定。
+返回当前对象所表示的日期和时间值的字符串表示，使用指定的格式以及当前文化定义的格式约定。
 
 ```cpp
 String System::DateTime::ToString(const String &format) const
@@ -103,9 +103,9 @@ String System::DateTime::ToString(const String &format) const
 
 ### ReturnValue
 
-当前对象所表示的值的字符串表示形式，按照 **format** 定义的格式和当前文化进行格式化。
+当前对象所表示的值的字符串表示，按照 **format** 定义的格式以及当前文化进行格式化。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)
@@ -120,7 +120,7 @@ String System::DateTime::ToString(const String &format) const
 String System::DateTime::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -137,7 +137,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<Globaliz
 String System::DateTime::ToString(const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -148,7 +148,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<Globaliz
 ## DateTime::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-返回当前对象所表示的日期时间值的字符串表示，使用指定的格式信息。
+返回当前对象所表示的日期和时间值的字符串表示，使用指定的格式信息。
 
 ```cpp
 String System::DateTime::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -162,9 +162,9 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 
 ### ReturnValue
 
-当前对象所表示的值的字符串表示形式，按照 **provider** 提供的格式信息和格式字符串 **format** 进行格式化。
+当前对象所表示的值的字符串表示，按照 **provider** 提供的格式信息和格式字符串 **format** 进行格式化。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -181,7 +181,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 String System::DateTime::ToString(const String &format, std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)
@@ -196,7 +196,7 @@ String System::DateTime::ToString(const String &format, std::nullptr_t) const
 String System::DateTime::ToString(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)

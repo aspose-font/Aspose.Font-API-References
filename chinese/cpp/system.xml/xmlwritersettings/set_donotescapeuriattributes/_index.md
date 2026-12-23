@@ -19,9 +19,9 @@ void System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要设置的值。 |
+| value | bool | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

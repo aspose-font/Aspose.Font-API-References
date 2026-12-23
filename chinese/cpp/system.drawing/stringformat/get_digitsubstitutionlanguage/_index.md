@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/stringformat/get_digitsubstitutionlanguage/
 ## StringFormat::get_DigitSubstitutionLanguage method
 
 
-返回指示在将本地数字替换为西方数字时使用的语言的值。
+返回指示在本地数字被替换为西方数字时使用的语言的值。
 
 ```cpp
 int32_t System::Drawing::StringFormat::get_DigitSubstitutionLanguage() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)

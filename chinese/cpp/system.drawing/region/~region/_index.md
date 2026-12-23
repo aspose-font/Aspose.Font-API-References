@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/region/~region/
 virtual System::Drawing::Region::~Region()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Region](../)
 * Namespace [System::Drawing](../../)

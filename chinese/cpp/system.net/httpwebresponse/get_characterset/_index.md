@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/httpwebresponse/get_characterset/
 System::String System::Net::HttpWebResponse::get_CharacterSet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebResponse](../)

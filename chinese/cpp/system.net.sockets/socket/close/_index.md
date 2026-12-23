@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Close 方法。关闭 C++ 中的套接字连接。"
+description: "System::Net::Sockets::Socket::Close 方法。 在 C++ 中关闭套接字连接。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net.sockets/socket/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/socket/close/
 void System::Net::Sockets::Socket::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
@@ -24,7 +24,7 @@ void System::Net::Sockets::Socket::Close()
 ## Socket::Close(int) method
 
 
-在指定的超时时间内关闭套接字连接，以允许发送排队的数据。
+使用指定的超时关闭套接字连接，以允许发送排队的数据。
 
 ```cpp
 void System::Net::Sockets::Socket::Close(int timeout)
@@ -35,7 +35,7 @@ void System::Net::Sockets::Socket::Close(int timeout)
 | --- | --- | --- |
 | 超时 | int | 等待的毫秒数。 |
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

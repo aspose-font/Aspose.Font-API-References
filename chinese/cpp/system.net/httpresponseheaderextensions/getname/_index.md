@@ -2,7 +2,7 @@
 title: "System::Net::HttpResponseHeaderExtensions::GetName 方法"
 linktitle: "GetName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpResponseHeaderExtensions::GetName 方法。 在 C++ 中的 RTTI 信息。"
+description: "System::Net::HttpResponseHeaderExtensions::GetName 方法。在 C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/httpresponseheaderextensions/getname/
@@ -19,7 +19,7 @@ static String System::Net::HttpResponseHeaderExtensions::GetName(HttpResponseHea
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpResponseHeader | 必须返回其名称的标头。 |
+| header | HttpResponseHeader | 必须返回其名称的标头。 |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ static String System::Net::HttpResponseHeaderExtensions::GetName(HttpResponseHea
 
 
 返回指定标头的名称。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [HttpResponseHeader](../../httpresponseheader/)

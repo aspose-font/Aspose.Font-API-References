@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyName::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::AssemblyName::get_Version 方法。获取程序集版本（在 C++ 中）。"
+description: "System::Reflection::AssemblyName::get_Version 方法。用于在 C++ 中获取程序集版本。"
 type: docs
 weight: 300
 url: /zh/cpp/system.reflection/assemblyname/get_version/
@@ -21,7 +21,7 @@ Version System::Reflection::AssemblyName::get_Version()
 
 [Assembly](../../assembly/) version.
 
-## 另见
+## 另请参阅
 
 * Class [Version](../../../system/version/)
 * Class [AssemblyName](../)

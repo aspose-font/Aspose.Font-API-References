@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnection::Open 方法"
 linktitle: "Open"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbConnection::Open 方法。打开 C++ 中的数据库连接。"
+description: "System::Data::Common::DbConnection::Open 方法。打开在 C++ 中的数据库连接。"
 type: docs
 weight: 200
 url: /zh/cpp/system.data.common/dbconnection/open/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.data.common/dbconnection/open/
 virtual void System::Data::Common::DbConnection::Open()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DbConnection](../)
 * Namespace [System::Data::Common](../../)

@@ -23,9 +23,9 @@ static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(char16_t
 
 ### ReturnValue
 
-十进制数字值；如果指定字符不是十进制数字，则返回 -1。
+十进制数字值，若指定字符不是十进制数字则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [CharUnicodeInfo](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(const St
 
 ### ReturnValue
 
-十进制数字值；如果指定字符不是十进制数字，则返回 -1。
+十进制数字值，若指定字符不是十进制数字则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CharUnicodeInfo](../)

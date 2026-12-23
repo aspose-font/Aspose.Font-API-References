@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_NativeDigits 方法"
 linktitle: "get_NativeDigits"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_NativeDigits 方法。获取数字符号（0 到 9）（C++）。"
+description: "System::Globalization::NumberFormatInfo::get_NativeDigits 方法。获取 C++ 中的数字符号 (0 到 9)。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/numberformatinfo/get_nativedigits/
@@ -21,7 +21,7 @@ ArrayPtr<String> System::Globalization::NumberFormatInfo::get_NativeDigits() con
 
 [Array](../../../system/array/) of digit symbols.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

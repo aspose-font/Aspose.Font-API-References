@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_SeaShell 方法"
 linktitle: "get_SeaShell"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::get_SeaShell 方法。返回一种颜色，其 ARGB 十六进制值为 #FFFFF5EE，使用 C++。"
+description: "System::Drawing::Color::get_SeaShell 方法。返回一种颜色，其 ARGB 值的十六进制表示为 #FFFFF5EE，适用于 C++。"
 type: docs
 weight: 14200
 url: /zh/cpp/system.drawing/color/get_seashell/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_seashell/
 static Color System::Drawing::Color::get_SeaShell()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

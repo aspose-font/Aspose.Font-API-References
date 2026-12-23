@@ -19,9 +19,9 @@ void System::Threading::Thread::set_IsBackground(bool is_background)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| is_background | bool | 如果为 true，则将线程设为后台；否则设为前台。 |
+| is_background | bool | 如果为 true，则将线程设置为后台；否则设置为前台。 |
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

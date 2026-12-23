@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlNode::get_HasChildNodes()
 
 **true** if the node has child nodes; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNode](../)
 * Namespace [System::Xml](../../)

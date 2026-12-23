@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute 方法"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute 方法。返回 complex type 的 XmlSchemaAnyAttribute 组件的值（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute 方法。返回复合类型的 XmlSchemaAnyAttribute 组件的值（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_anyattribute/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_anyattribute/
 ## XmlSchemaComplexType::get_AnyAttribute method
 
 
-返回 complex type 的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件的值。
+返回复合类型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件的值。
 
 ```cpp
 SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute()
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaComplexType::get_
 
 ### ReturnValue
 
-复杂类型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件。
+复合类型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

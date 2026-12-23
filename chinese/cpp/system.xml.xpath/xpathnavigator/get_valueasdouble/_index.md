@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble 方法"
 linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble 方法。返回当前节点的值，类型为 Double，使用 C++。"
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble 方法。返回当前节点的值，作为 Double（C++）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.xml.xpath/xpathnavigator/get_valueasdouble/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xpath/xpathnavigator/get_valueasdouble/
 ## XPathNavigator::get_ValueAsDouble method
 
 
-返回当前节点的值，类型为 [Double](../../../system/double/)。
+返回当前节点的值，作为 [Double](../../../system/double/)。
 
 ```cpp
 double System::Xml::XPath::XPathNavigator::get_ValueAsDouble() override
@@ -19,9 +19,9 @@ double System::Xml::XPath::XPathNavigator::get_ValueAsDouble() override
 
 ### ReturnValue
 
-当前节点的值，类型为 [Double](../../../system/double/)。
+当前节点的值，作为 [Double](../../../system/double/)。
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)

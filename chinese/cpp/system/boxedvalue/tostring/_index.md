@@ -2,7 +2,7 @@
 title: "System::BoxedValue::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::BoxedValue::ToString 方法。将当前对象表示的装箱值转换为 C++ 中的字符串。"
+description: "System::BoxedValue::ToString 方法。将当前对象表示的已装箱值转换为 C++ 中的字符串。"
 type: docs
 weight: 900
 url: /zh/cpp/system/boxedvalue/tostring/
@@ -21,7 +21,7 @@ String System::BoxedValue<T>::ToString() const override
 
 [String](../../string/) representation of the boxed value represented by current object
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [BoxedValue](../)

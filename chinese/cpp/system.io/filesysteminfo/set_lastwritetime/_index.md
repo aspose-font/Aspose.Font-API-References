@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_LastWriteTime 方法"
 linktitle: "set_LastWriteTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileSystemInfo::set_LastWriteTime 方法。将当前对象表示的实体的最后写入时间设置为 C++ 中的本地时间。"
+description: "System::IO::FileSystemInfo::set_LastWriteTime 方法。将 C++ 中当前对象所表示实体的最后写入时间设置为本地时间。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.io/filesysteminfo/set_lastwritetime/
@@ -21,7 +21,7 @@ void System::IO::FileSystemInfo::set_LastWriteTime(DateTime value)
 | --- | --- | --- |
 | value | DateTime | 一个表示要设置为本地时间的时间的 [DateTime](../../../system/datetime/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [FileSystemInfo](../)

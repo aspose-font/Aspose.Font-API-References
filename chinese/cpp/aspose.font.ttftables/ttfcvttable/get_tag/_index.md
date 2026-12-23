@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfcvttable/get_tag/
 static System::String Aspose::Font::TtfTables::TtfCvtTable::get_Tag()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfCvtTable](../)

@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::operator[] 方法"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::operator[] 方法。C++ 中的组访问器。"
+description: "System::Text::RegularExpressions::GroupCollection::operator[] 方法。在 C++ 中的组访问器。"
 type: docs
 weight: 800
 url: /zh/cpp/system.text.regularexpressions/groupcollection/operator[]/
@@ -25,7 +25,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::operator[](const Str
 
 [Group](../../group/) with specified name.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [String](../../../system/string/)
@@ -41,7 +41,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::operator[](const Str
 vector_t::reference System::Collections::Generic::List<GroupPtr>::operator[](int index)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)
@@ -55,7 +55,7 @@ vector_t::reference System::Collections::Generic::List<GroupPtr>::operator[](int
 vector_t::const_reference System::Collections::Generic::List<GroupPtr>::operator[](int index) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollection](../)
 * Namespace [System::Text::RegularExpressions](../../)

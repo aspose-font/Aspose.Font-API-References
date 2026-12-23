@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IKVCollection::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IKVCollection::Contains 方法。检查项目是否存在于 C++ 中的容器里。"
+description: "System::Collections::Generic::IKVCollection::Contains 方法。检查项是否存在于 C++ 中的容器。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/ikvcollection/contains/
@@ -19,13 +19,13 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Contains(const T &i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的项。 |
+| item | const T\& | 要查找的项。 |
 
 ### ReturnValue
 
-若找到项则为 true，否则为 false。
+如果找到该项则返回 True，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

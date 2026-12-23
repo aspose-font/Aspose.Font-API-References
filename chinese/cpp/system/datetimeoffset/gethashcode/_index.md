@@ -19,9 +19,9 @@ int System::DateTimeOffset::GetHashCode() const
 
 ### ReturnValue
 
-32 位有符号整数哈希码。
+一个 32 位有符号整数哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

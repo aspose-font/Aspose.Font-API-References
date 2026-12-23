@@ -2,7 +2,7 @@
 title: "System::Net::WebClient::set_Encoding 方法"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebClient::set_Encoding 方法。 在 C++ 中设置用于下载或上传字符串的编码。"
+description: "System::Net::WebClient::set_Encoding 方法。在 C++ 中设置用于下载或上传字符串的编码。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/webclient/set_encoding/
@@ -21,7 +21,7 @@ void System::Net::WebClient::set_Encoding(const SharedPtr<Text::Encoding> &encod
 | --- | --- | --- |
 | encoding | const SharedPtr\<Text::Encoding\>\& | 要设置的编码。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGaspTable::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::get_Version 方法。获取 C++ 中的表版本。"
+description: "Aspose::Font::TtfTables::TtfGaspTable::get_Version 方法。获取表的版本，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttftables/ttfgasptable/get_version/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfgasptable/get_version/
 uint16_t Aspose::Font::TtfTables::TtfGaspTable::get_Version()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfGaspTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

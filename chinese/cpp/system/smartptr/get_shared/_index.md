@@ -2,7 +2,7 @@
 title: "System::SmartPtr::get_shared 方法"
 linktitle: "get_shared"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::get_shared 方法。获取指向的对象，但断言指针处于共享模式（C++）。"
+description: "System::SmartPtr::get_shared 方法。获取指向的对象，但断言指针处于共享模式（在 C++ 中）。"
 type: docs
 weight: 1200
 url: /zh/cpp/system/smartptr/get_shared/
@@ -21,7 +21,7 @@ Pointee_ * System::SmartPtr<T>::get_shared() const
 
 指向被引用对象的原始指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [Pointee_](../pointee_/)
 * Class [SmartPtr](../)

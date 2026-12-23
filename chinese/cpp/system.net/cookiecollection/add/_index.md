@@ -1,8 +1,8 @@
 ---
 title: "System::Net::CookieCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::Add 方法。 在 C++ 中向集合添加 cookie。"
+description: "System::Net::CookieCollection::Add 方法。向集合中添加一个 cookie（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/cookiecollection/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookiecollection/add/
 ## CookieCollection::Add(const System::SharedPtr\<Cookie\>\&) method
 
 
-向集合中添加一个 Cookie。
+向集合添加 cookie。
 
 ```cpp
 void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie) override
@@ -19,9 +19,9 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Cookie | const System::SharedPtr\<Cookie\>\& | 要添加的 Cookie。 |
+| cookie | const System::SharedPtr\<Cookie\>\& | 要添加的 cookie。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)
@@ -40,12 +40,11 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Cookies | System::SharedPtr\<CookieCollection\> | 将从中复制 cookie 到当前集合的集合。 |
+| cookies | System::SharedPtr\<CookieCollection\> | 将从中复制 cookie 到当前集合的集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

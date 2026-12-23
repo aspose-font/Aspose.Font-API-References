@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/basicstdistreamwrapper/basicstdistreamwrapper/
 System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const BasicSTDIStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSTDIStreamWrapper](../)
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,9 +34,9 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::bas
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | std::basic_istream\<char_type, traits_type\>\& | 对流的引用 |
-| mode | STDIOStreamWrappingMode | 包装模式 |
+| 模式 | STDIOStreamWrappingMode | 包装模式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [char_type](../char_type/)
 * Typedef [traits_type](../traits_type/)

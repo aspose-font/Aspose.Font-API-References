@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/toshortdatestring/
 String System::DateTime::ToShortDateString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)

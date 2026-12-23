@@ -24,7 +24,7 @@ String System::Security::Cryptography::ECDsa::get_KeyExchangeAlgorithm() overrid
 
 
 获取要使用的密钥交换算法。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ECDsa](../)

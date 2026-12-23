@@ -4,7 +4,7 @@ linktitle: "迭代器"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::iterator typedef。C++ 中的迭代器类型。"
 type: docs
-weight: 6400
+weight: 6600
 url: /zh/cpp/system/array/iterator/
 ---
 ## iterator typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/iterator/
 typedef vector_t::iterator System::Array< T >::iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

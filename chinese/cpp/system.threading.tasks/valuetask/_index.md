@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ValueTask 类"
 linktitle: "ValueTask"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ValueTask 类。提供 C++ 中异步操作的可等待结果。"
+description: "System::Threading::Tasks::ValueTask 类。提供异步操作在 C++ 中可等待的结果。"
 type: docs
 weight: 800
 url: /zh/cpp/system.threading.tasks/valuetask/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/valuetask/
 ## ValueTask class
 
 
-提供异步操作的可等待结果。
+提供异步操作的可 await 结果。
 
 ```cpp
 class ValueTask : public System::IEquatable<ValueTask>,
@@ -30,11 +30,11 @@ class ValueTask : public System::IEquatable<ValueTask>,
 | [get_IsCompletedSuccessfully](./get_iscompletedsuccessfully/)() const | 获取一个值，指示任务是否成功完成。 |
 | [get_IsFaulted](./get_isfaulted/)() const | 获取一个值，指示任务是否因未处理的异常而完成。 |
 | [GetAwaiter](./getawaiter/)() const | 获取此任务的 awaiter，以支持 await 表达式。 |
-| [operator!=](./operator!=/)(const ValueTask\&) const | 用于 [ValueTask](./) 的不等运算符。 |
-| [operator==](./operator==/)(const ValueTask\&) const | 用于 [ValueTask](./) 的等于运算符。 |
+| [operator!=](./operator!=/)(const ValueTask\&) const | 不等于运算符用于 [ValueTask](./)。 |
+| [operator==](./operator==/)(const ValueTask\&) const | 用于 [ValueTask](./) 的相等运算符。 |
 | [ValueTask](./valuetask/)() | 构造一个空的、未初始化的 [ValueTask](./)。 |
 | [ValueTask](./valuetask/)(const TaskPtr\&) | 从指向 [Task](../task/) 的共享指针构造一个 [ValueTask](./)。 |
-## 另见
+## 另请参阅
 
 * Class [IEquatable](../../system/iequatable/)
 * Namespace [System::Threading::Tasks](../)

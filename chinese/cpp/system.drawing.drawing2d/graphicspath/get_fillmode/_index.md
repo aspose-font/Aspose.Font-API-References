@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode 方法"
 linktitle: "get_FillMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode 方法。返回当前对象的填充模式（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode 方法。返回当前对象的填充模式（C++）。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/get_fillmode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/get_fillmode/
 FillMode System::Drawing::Drawing2D::GraphicsPath::get_FillMode()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FillMode](../../fillmode/)
 * Class [GraphicsPath](../)

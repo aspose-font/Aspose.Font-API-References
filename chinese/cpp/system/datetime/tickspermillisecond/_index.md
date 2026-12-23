@@ -2,7 +2,7 @@
 title: "System::DateTime::TicksPerMillisecond 字段"
 linktitle: "TicksPerMillisecond"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::TicksPerMillisecond 字段。C++ 中每毫秒的刻度数。"
+description: "System::DateTime::TicksPerMillisecond 字段。每毫秒的滴答数（C++）。"
 type: docs
 weight: 7900
 url: /zh/cpp/system/datetime/tickspermillisecond/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/tickspermillisecond/
 static int64_t System::DateTime::TicksPerMillisecond
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/encoderfallbackbuffer/get_remaining/
 ## EncoderFallbackBuffer::get_Remaining method
 
 
-获取剩余待处理字符的计数。
+获取剩余待处理的字符计数。
 
 ```cpp
 virtual int System::Text::EncoderFallbackBuffer::get_Remaining() const =0
@@ -19,9 +19,9 @@ virtual int System::Text::EncoderFallbackBuffer::get_Remaining() const =0
 
 ### ReturnValue
 
-当前缓冲区中的字符数量。
+缓冲区中当前的字符数。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderFallbackBuffer](../)
 * Namespace [System::Text](../../)

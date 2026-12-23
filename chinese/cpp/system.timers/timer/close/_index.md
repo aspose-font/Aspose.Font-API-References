@@ -2,7 +2,7 @@
 title: "System::Timers::Timer::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::Timer::Close 方法。停止计时器，释放 C++ 中分配的资源。"
+description: "System::Timers::Timer::Close 方法。停止计时器，释放已分配的资源。"
 type: docs
 weight: 200
 url: /zh/cpp/system.timers/timer/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.timers/timer/close/
 void System::Timers::Timer::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::get_Encoding 方法"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::get_Encoding 方法。返回 C++ 中的编码类型。"
+description: "System::Xml::XmlParserContext::get_Encoding 方法。 在 C++ 中返回编码类型。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlparsercontext/get_encoding/
@@ -21,7 +21,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlParserContext::get_Encoding()
 
 一个指示编码类型的 Encoding 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

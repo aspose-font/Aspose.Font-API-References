@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/resettransform/
 void System::Drawing::Pen::ResetTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Pen](../)
 * Namespace [System::Drawing](../../)

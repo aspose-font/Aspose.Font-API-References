@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlimplementation/xmlimplementation/
 System::Xml::XmlImplementation::XmlImplementation()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlImplementation](../)
 * Namespace [System::Xml](../../)
@@ -35,7 +35,7 @@ System::Xml::XmlImplementation::XmlImplementation(const SharedPtr<XmlNameTable> 
 | --- | --- | --- |
 | nt | const SharedPtr\<XmlNameTable\>\& | 一个 [XmlNameTable](../../xmlnametable/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

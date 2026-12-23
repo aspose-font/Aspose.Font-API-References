@@ -4,7 +4,7 @@ linktitle: "动态指针转换"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::dynamic_pointer_cast 方法。使用 C++ 中的 dynamic_cast 对智能指针进行转换。"
 type: docs
-weight: 16900
+weight: 18400
 url: /zh/cpp/system/dynamic_pointer_cast/
 ---
 ## System::dynamic_pointer_cast method
@@ -24,13 +24,13 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | SmartPtr\<X\> const\& | 源指针。 |
+| x | SmartPtr\\<X\\> const\\& | 源指针。 |
 
 ### ReturnValue
 
 转换后的指针。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)

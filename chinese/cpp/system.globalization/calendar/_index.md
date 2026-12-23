@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar class"
+title: "System::Globalization::Calendar 类"
 linktitle: "Calendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar 类。日历定义了日期的处理、计算、格式化等方式。仅在非只读对象上启用设置操作。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Globalization::Calendar 类。日历定义了日期的处理、计算、格式化等方式。仅在非只读对象上启用设置操作。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.globalization/calendar/
@@ -25,8 +25,8 @@ class Calendar : public System::ICloneable
 | virtual [AddMilliseconds](./addmilliseconds/)(DateTime, double) const | 向时间点添加毫秒。 |
 | virtual [AddMinutes](./addminutes/)(DateTime, int) const | 向时间点添加分钟。 |
 | virtual [AddMonths](./addmonths/)(DateTime, int) const | 向时间点添加月份。 |
-| virtual [AddSeconds](./addseconds/)(DateTime, int) const | 向时间点添加秒数。 |
-| virtual [AddWeeks](./addweeks/)(DateTime, int) const | 向时间点添加周数。 |
+| virtual [AddSeconds](./addseconds/)(DateTime, int) const | 向时间点添加秒。 |
+| virtual [AddWeeks](./addweeks/)(DateTime, int) const | 向时间点添加周。 |
 | virtual [AddYears](./addyears/)(DateTime, int) const | 向时间点添加年份。 |
 | [Calendar](./calendar/)(const Calendar\&) | RTTI 信息。 |
 | virtual [get_AlgorithmType](./get_algorithmtype/)() const | 获取算法类型。 |
@@ -37,10 +37,10 @@ class Calendar : public System::ICloneable
 | [get_IsReadOnly](./get_isreadonly/)() const | 检查日历是否为只读。 |
 | virtual [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const | 日历支持的最大时间点。 |
 | virtual [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const | 日历支持的最小时间点。 |
-| virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | 获取可以用两位数字表示的最后一年。 |
-| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | 获取指定时间点的月份中的天。 |
+| virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | 获取可用两位数表示的最后一年。 |
+| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | 获取指定时间点的月份中的天数。 |
 | virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | 获取指定时间点的星期几。 |
-| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | 获取指定时间点的年中天。 |
+| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | 获取指定时间点的年中天数。 |
 | virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | 获取特定月份的天数。 |
 | virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | 获取特定月份的天数。 |
 | virtual [GetDaysInYear](./getdaysinyear/)(int) const | 获取特定年份的天数。 |
@@ -54,8 +54,8 @@ class Calendar : public System::ICloneable
 | virtual [GetMonth](./getmonth/)(DateTime) const | 获取指定时间点的月份。 |
 | virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | 获取指定年份的月份数。 |
 | virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | 获取指定年份的月份数。 |
-| virtual [GetSecond](./getsecond/)(DateTime) const | 获取指定时间点的秒数。 |
-| virtual [GetWeekOfYear](./getweekofyear/)(DateTime, CalendarWeekRule, DayOfWeek) const | 获取指定时间点的年度周数。 |
+| virtual [GetSecond](./getsecond/)(DateTime) const | 获取指定时间点的秒。 |
+| virtual [GetWeekOfYear](./getweekofyear/)(DateTime, CalendarWeekRule, DayOfWeek) const | 获取指定时间点的年份周数。 |
 | virtual [GetYear](./getyear/)(DateTime) const | 获取指定时间点的年份。 |
 | virtual [IsLeapDay](./isleapday/)(int, int, int) const | 检查该天是否为闰日。 |
 | virtual [IsLeapDay](./isleapday/)(int, int, int, int) const | 检查该天是否为闰日。 |
@@ -66,11 +66,11 @@ class Calendar : public System::ICloneable
 | [IsValidDay](./isvalidday/)(int, int, int, int) const | 检查年份、月份、日期和纪元的值。 |
 | [operator=](./operator=/)(const Calendar\&) |  |
 | static [ReadOnly](./readonly/)(const CalendarPtr\&) | 获取日历的只读版本。 |
-| virtual [set_TwoDigitYearMax](./set_twodigityearmax/)(int) | 设置可以用两位数字表示的最后一年。 |
+| virtual [set_TwoDigitYearMax](./set_twodigityearmax/)(int) | 设置可用两位数表示的最后一年。 |
 | virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int) const | 从组件构造 [DateTime](../../system/datetime/) 对象。 |
 | virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int, int) const | 从组件构造 [DateTime](../../system/datetime/) 对象。 |
-| virtual [ToFourDigitYear](./tofourdigityear/)(int) const | 使用 TwoDigitYearMax 属性将年份转换为四位数年份。 |
-## 另见
+| virtual [ToFourDigitYear](./tofourdigityear/)(int) const | 使用 TwoDigitYearMax 属性将年份转换为四位数。 |
+## 另请参阅
 
 * Class [ICloneable](../../system/icloneable/)
 * Namespace [System::Globalization](../)

@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::ITuple::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::CompilerServices::ITuple::idx_get 方法。C++ 中的 RTTI 信息。"
+description: "System::Runtime::CompilerServices::ITuple::idx_get 方法。RTTI 信息（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.runtime.compilerservices/ituple/idx_get/
@@ -23,15 +23,14 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 
 ### ReturnValue
 
-位于索引位置的 [Tuple](../../../system/tuple/) 元素。
+位于 index 位置的 [Tuple](../../../system/tuple/) 元素
 ## 备注
 
 
-返回位于索引位置的元素。
-## 另见
+返回位于 index 位置的元素
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITuple](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system/string/indexofany/
 ## String::IndexOfAny(char_t, int) const method
 
 
-字符向前查找。
+字符前向查找。
 
 ```cpp
 int System::String::IndexOfAny(char_t c, int startIndex=0) const
@@ -20,13 +20,13 @@ int System::String::IndexOfAny(char_t c, int startIndex=0) const
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | c | char_t | 要查找的字符。 |
-| startIndex | int | 开始查找的索引。 |
+| startIndex | int | [Index](../../index/) 用于指定查找起始位置。 |
 
 ### ReturnValue
 
-自 startIndex 起的第一个字符位置索引，如果未找到则为 -1。
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)
@@ -43,13 +43,13 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 要查找的字符数组。顺序不影响。 |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 用于查找的字符。顺序不重要。 |
 
 ### ReturnValue
 
-第一个匹配字符的索引，如果未找到则为 -1。
+[Index](../../index/) of the first matching character or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
@@ -67,14 +67,14 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 要查找的字符数组。顺序不影响。 |
-| startindex | int32_t | 用于开始查找的索引。 |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 用于查找的字符。顺序不重要。 |
+| startindex | int32_t | [Index](../../index/) 用于开始查找的索引。 |
 
 ### ReturnValue
 
-第一个匹配字符的索引，如果未找到则为 -1。
+[Index](../../index/) of the first matching character or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
@@ -92,15 +92,15 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 要查找的字符数组。顺序不影响。 |
-| startindex | int32_t | 用于开始查找的索引。 |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) 用于查找的字符。顺序不重要。 |
+| startindex | int32_t | [Index](../../index/) 用于开始查找的索引。 |
 | count | int32_t | 要遍历的字符数。 |
 
 ### ReturnValue
 
-第一个匹配字符的索引，如果未找到则为 -1。
+[Index](../../index/) of the first matching character or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
@@ -109,7 +109,7 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 ## String::IndexOfAny(const String\&, int) const method
 
 
-因此在此字符串中查找 str 的所有字符。如果找到第一个字符，则返回其位置，否则继续查找第二个字符，以此类推。
+因此在此查找 str 的所有字符。如果找到第一个字符，则返回其位置，否则继续查找第二个字符，依此类推。
 
 ```cpp
 int System::String::IndexOfAny(const String &str, int startIndex=0) const
@@ -123,11 +123,10 @@ int System::String::IndexOfAny(const String &str, int startIndex=0) const
 
 ### ReturnValue
 
-第一个找到的字符的索引，如果未找到则为 -1。
+[Index](../../index/) of first found character or -1 if none is found.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

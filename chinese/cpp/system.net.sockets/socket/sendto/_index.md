@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::SendTo 方法"
 linktitle: "SendTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::SendTo 方法。将指定的数据发送到 C++ 中指定的终结点。"
+description: "System::Net::Sockets::Socket::SendTo 方法。 在 C++ 中将指定的数据发送到指定的端点。"
 type: docs
 weight: 4700
 url: /zh/cpp/system.net.sockets/socket/sendto/
@@ -29,7 +29,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -59,7 +59,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, i
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -88,7 +88,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -116,7 +116,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::ArrayPtr<uint8_t> buffer, S
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -146,7 +146,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -175,7 +175,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -203,7 +203,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -230,7 +230,7 @@ int32_t System::Net::Sockets::Socket::SendTo(System::Details::ArrayView<uint8_t>
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)
@@ -259,7 +259,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -288,7 +288,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -316,7 +316,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -343,7 +343,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::SendTo(System::Detai
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)

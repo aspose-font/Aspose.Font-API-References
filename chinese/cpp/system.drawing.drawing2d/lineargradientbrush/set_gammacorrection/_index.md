@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection 方法"
 linktitle: "set_GammaCorrection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection 方法。设置此画刷的伽马校正状态（C++）。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection 方法。设置此画笔的伽马校正状态（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/set_gammacorrection/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection(bool v
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 新的伽马校正值 |
+| value | bool | 新的伽马校正值 |
 
-## 另见
+## 另请参阅
 
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)

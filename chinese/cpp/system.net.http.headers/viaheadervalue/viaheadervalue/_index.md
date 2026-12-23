@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue 构造函数"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue 构造函数。用于在 C++ 中创建新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -19,10 +19,10 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| protocolVersion | String | 协议版本。 |
-| receivedBy | String | 请求或响应接收的主机和端口。 |
+| protocolVersion | 字符串 | 协议版本。 |
+| receivedBy | 字符串 | 请求或响应收到的主机和端口。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)
@@ -40,11 +40,11 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| protocolVersion | String | 协议版本。 |
-| receivedBy | String | 请求或响应接收的主机和端口。 |
-| protocolName | String | 协议名称。 |
+| protocolVersion | 字符串 | 协议版本。 |
+| receivedBy | 字符串 | 请求或响应收到的主机和端口。 |
+| protocolName | 字符串 | 协议名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)
@@ -62,12 +62,12 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| protocolVersion | String | 协议版本。 |
-| receivedBy | String | 请求或响应接收的主机和端口。 |
-| protocolName | String | 协议名称。 |
-| comment | String | 注释。 |
+| protocolVersion | 字符串 | 协议版本。 |
+| receivedBy | 字符串 | 请求或响应收到的主机和端口。 |
+| protocolName | 字符串 | 协议名称。 |
+| comment | 字符串 | 注释。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)

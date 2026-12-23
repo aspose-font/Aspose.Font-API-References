@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Security::SslStream::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Security::SslStream::Write 方法。将指定的字节数组写入 C++ 中的流。"
 type: docs
@@ -21,7 +21,7 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer)
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | 要写入的字节数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SslStream](../)
@@ -40,10 +40,10 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer, in
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | 包含要写入字节的数组 |
-| offset | int32_t | 在 **buffer** 中子范围写入开始的 0 基索引 |
-| count | int32_t | 要写入的子范围中元素的数量 |
+| offset | int32_t | 在 **buffer** 中子范围写入开始的元素的 0 基索引 |
+| count | int32_t | 要写入的子范围中的元素数量 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SslStream](../)
@@ -63,7 +63,7 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | 要写入的字节数组。 |
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
@@ -81,10 +81,10 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | 包含要写入字节的数组 |
-| offset | int32_t | 在 **buffer** 中子范围写入开始的 0 基索引 |
-| count | int32_t | 要写入的子范围中元素的数量 |
+| offset | int32_t | 在 **buffer** 中子范围写入开始的元素的 0 基索引 |
+| count | int32_t | 要写入的子范围中的元素数量 |
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

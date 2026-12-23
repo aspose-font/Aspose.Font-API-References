@@ -4,7 +4,7 @@ linktitle: "MakeTuple"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::MakeTuple 方法。在 C++ 中创建栈上的元组。"
 type: docs
-weight: 25100
+weight: 26900
 url: /zh/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
@@ -29,7 +29,7 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 新创建的元组。
 
-## 另见
+## 另请参阅
 
 * Class [ValueTuple](../valuetuple/)
 * Namespace [System](../)

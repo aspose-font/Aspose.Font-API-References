@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::LineTo::Copy 方法"
-linktitle: "Copy"
+linktitle: "复制"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::LineTo::Copy 方法。创建该段对象在 C++ 中的副本。"
+description: "Aspose::Font::RenderingPath::LineTo::Copy 方法。在 C++ 中创建段对象的副本。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.renderingpath/lineto/copy/
@@ -21,7 +21,7 @@ System::SharedPtr<IPathSegment> Aspose::Font::RenderingPath::LineTo::Copy() over
 
 段对象的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPathSegment](../../ipathsegment/)

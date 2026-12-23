@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::set_PublicId 方法"
 linktitle: "set_PublicId"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::set_PublicId 方法。 在 C++ 中设置公共标识符。"
+description: "System::Xml::XmlParserContext::set_PublicId 方法。在 C++ 中设置公共标识符。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.xml/xmlparsercontext/set_publicid/
@@ -19,9 +19,9 @@ void System::Xml::XmlParserContext::set_PublicId(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlParserContext](../)

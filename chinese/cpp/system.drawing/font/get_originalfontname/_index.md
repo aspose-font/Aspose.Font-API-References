@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_OriginalFontName 方法"
 linktitle: "get_OriginalFontName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Font::get_OriginalFontName 方法。返回在 C++ 中最初指定的字体名称。"
+description: "System::Drawing::Font::get_OriginalFontName 方法。返回字体在 C++ 中最初指定的名称。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.drawing/font/get_originalfontname/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/font/get_originalfontname/
 String System::Drawing::Font::get_OriginalFontName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Font](../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset method"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset method。重置 C++ 中的证书状态。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset 方法。重置 C++ 中的证书状态。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/reset
 virtual void System::Security::Cryptography::X509Certificates::X509Certificate::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

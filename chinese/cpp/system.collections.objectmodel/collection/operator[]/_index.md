@@ -19,13 +19,13 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取值的索引。 |
+| index | int | 用于获取值的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
-对指定索引处的现有值的引用。
+对指定索引处现有值的引用。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)
@@ -42,13 +42,13 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取值的索引。 |
+| index | int | 用于获取值的 [Index](../../../system/index/)。 |
 
 ### ReturnValue
 
-对指定索引处的现有值的常量引用。
+对指定索引处现有值的 const 引用。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

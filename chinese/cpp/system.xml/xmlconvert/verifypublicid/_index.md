@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::VerifyPublicId 方法"
 linktitle: "VerifyPublicId"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlConvert::VerifyPublicId 方法。如果 string 参数中的所有字符都是有效的 public id 字符，则返回传入的 string 实例（在 C++ 中）。"
+description: "System::Xml::XmlConvert::VerifyPublicId 方法。如果 string 参数中的所有字符都是有效的公共 ID 字符，则返回传入的 string 实例。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.xml/xmlconvert/verifypublicid/
@@ -23,9 +23,9 @@ static String System::Xml::XmlConvert::VerifyPublicId(const String &publicId)
 
 ### ReturnValue
 
-如果参数中的所有字符都是有效的 public id 字符，则返回传入的字符串。
+如果参数中的所有字符都是有效的公共 ID 字符，则返回传入的 string。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

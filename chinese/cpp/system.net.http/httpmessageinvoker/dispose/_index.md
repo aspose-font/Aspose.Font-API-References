@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMessageInvoker::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMessageInvoker::Dispose 方法。释放当前实例。如果在 C++ 中需要，还会释放处理程序。"
+description: "System::Net::Http::HttpMessageInvoker::Dispose 方法。释放当前实例。如果需要，此方法还会在 C++ 中释放处理程序。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.http/httpmessageinvoker/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpmessageinvoker/dispose/
 void System::Net::Http::HttpMessageInvoker::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpMessageInvoker](../)
 * Namespace [System::Net::Http](../../)

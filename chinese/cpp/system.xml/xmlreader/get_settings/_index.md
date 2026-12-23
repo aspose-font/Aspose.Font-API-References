@@ -21,7 +21,7 @@ virtual SharedPtr<XmlReaderSettings> System::Xml::XmlReader::get_Settings()
 
 用于创建此读取器实例的 [XmlReaderSettings](../../xmlreadersettings/) 对象。如果此读取器不是使用 [XmlReader::Create](../create/) 方法创建的，则此方法返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReaderSettings](../../xmlreadersettings/)

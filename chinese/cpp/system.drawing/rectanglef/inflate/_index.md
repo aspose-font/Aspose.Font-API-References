@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::Inflate 方法"
 linktitle: "Inflate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::RectangleF::Inflate 方法。增加当前对象所表示的矩形的宽度和高度，同时保持矩形几何中心的位置。宽度和高度在两个方向上均按指定尺寸对象的宽度和高度值所指定的量进行相应增加（在 C++ 中）。"
+description: "System::Drawing::RectangleF::Inflate 方法。增加当前对象所表示矩形的宽度和高度，同时保持矩形几何中心的位置。宽度和高度在两个方向上均按指定尺寸对象的宽度和值对应的数值增加（C++）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.drawing/rectanglef/inflate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/rectanglef/inflate/
 ## RectangleF::Inflate(const SizeF\&) method
 
 
-在保持矩形几何中心位置不变的情况下，增加当前对象所表示的矩形的宽度和高度。宽度和高度分别按指定尺寸对象的宽度和高度值对应的量增加。
+在保持矩形几何中心位置不变的情况下，增加由当前对象表示的矩形的宽度和高度。宽度和高度分别按指定尺寸对象的宽度和值所对应的量在两个方向上增加。
 
 ```cpp
 void System::Drawing::RectangleF::Inflate(const SizeF &size)
@@ -21,7 +21,7 @@ void System::Drawing::RectangleF::Inflate(const SizeF &size)
 | --- | --- | --- |
 | size | const SizeF\& | 指定矩形宽度和高度增加量的 [SizeF](../../sizef/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [SizeF](../../sizef/)
 * Class [RectangleF](../)
@@ -30,7 +30,7 @@ void System::Drawing::RectangleF::Inflate(const SizeF &size)
 ## RectangleF::Inflate(float, float) method
 
 
-在保持矩形几何中心位置不变的情况下，增加当前对象所表示的矩形的宽度和高度。宽度和高度在两个方向上均按指定的量增加。
+在保持矩形几何中心位置不变的情况下，增加由当前对象表示的矩形的宽度和高度。宽度和高度在两个方向上均按指定的量增加。
 
 ```cpp
 void System::Drawing::RectangleF::Inflate(float width, float height)
@@ -39,10 +39,10 @@ void System::Drawing::RectangleF::Inflate(float width, float height)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| width | float | 矩形宽度在两个方向上要增加的量 |
-| height | float | 矩形高度在两个方向上要增加的量 |
+| 宽度 | float | 矩形宽度在两个方向上要增加的量 |
+| 高度 | float | 矩形高度在两个方向上要增加的量 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
@@ -50,7 +50,7 @@ void System::Drawing::RectangleF::Inflate(float width, float height)
 ## RectangleF::Inflate(const RectangleF\&, float, float) method
 
 
-在保持矩形几何中心位置不变的情况下，增加指定对象所表示的矩形的宽度和高度。宽度和高度在两个方向上均按指定的量增加。
+在保持矩形几何中心位置不变的情况下，增加由指定对象表示的矩形的宽度和高度。宽度和高度在两个方向上均按指定的量增加。
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::Inflate(const RectangleF &rect, float x, float y)
@@ -67,9 +67,8 @@ static RectangleF System::Drawing::RectangleF::Inflate(const RectangleF &rect, f
 
 表示放大后矩形的 [RectangleF](../) 对象
 
-## 另见
+## 另请参阅
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

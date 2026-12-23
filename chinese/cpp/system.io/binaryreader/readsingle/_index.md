@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/binaryreader/readsingle/
 ## BinaryReader::ReadSingle method
 
 
-从输入流读取 4 字节并将其作为单精度浮点值返回。
+从输入流读取 4 个字节，并将其作为单精度浮点值返回。
 
 ```cpp
 virtual float System::IO::BinaryReader::ReadSingle()
@@ -21,7 +21,7 @@ virtual float System::IO::BinaryReader::ReadSingle()
 
 读取的单精度浮点值
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

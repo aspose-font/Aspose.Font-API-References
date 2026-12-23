@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaobjectcollection/idx_set/
 ## XmlSchemaObjectCollection::idx_set method
 
 
-在指定的索引处设置 [XmlSchemaObject](../../xmlschemaobject/)。
+在指定索引处设置 [XmlSchemaObject](../../xmlschemaobject/)。
 
 ```cpp
 virtual void System::Xml::Schema::XmlSchemaObjectCollection::idx_set(int32_t index, SharedPtr<XmlSchemaObject> value)
@@ -19,10 +19,10 @@ virtual void System::Xml::Schema::XmlSchemaObjectCollection::idx_set(int32_t ind
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| index | int32_t | [XmlSchemaObject](../../xmlschemaobject/) 的索引。 |
-| 值 | SharedPtr\<XmlSchemaObject\> | 要设置的值。 |
+| index | int32_t | 该 [XmlSchemaObject](../../xmlschemaobject/) 的索引。 |
+| value | SharedPtr\<XmlSchemaObject\> | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObject](../../xmlschemaobject/)

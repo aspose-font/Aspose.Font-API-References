@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbConnection::get_ConnectionString method"
+title: "System::Data::Common::DbConnection::get_ConnectionString 方法"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbConnection::get_ConnectionString 方法。C++ 中的 RTTI 信息。"
+description: "System::Data::Common::DbConnection::get_ConnectionString 方法。RTTI 信息在 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.data.common/dbconnection/get_connectionstring/
@@ -24,7 +24,7 @@ virtual String System::Data::Common::DbConnection::get_ConnectionString() const 
 
 
 获取连接信息（例如服务器和端口）。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DbConnection](../)

@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_underlineposit
 ## TopDictDataProvider::get_UnderlinePosition method
 
 
-获取/设置 UnderlinePosition.
+获取/设置 UnderlinePosition。
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_UnderlinePosition()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

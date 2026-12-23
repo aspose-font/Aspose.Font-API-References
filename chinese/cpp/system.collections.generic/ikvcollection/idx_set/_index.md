@@ -19,10 +19,10 @@ virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要设置元素的索引。 |
-| 值 | T | 要设置到指定元素的值。 |
+| index | int | [Index](../../../system/index/) 要设置元素的位置。 |
+| value | T | 要设置到指定元素的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [IKVCollection](../)
 * Namespace [System::Collections::Generic](../../)

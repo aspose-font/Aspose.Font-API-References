@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadContentAsDateTime 方法"
 linktitle: "ReadContentAsDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::ReadContentAsDateTime 方法。读取当前位置的文本内容，并将其作为 C++ 中的 DateTime 对象。"
+description: "System::Xml::XmlReader::ReadContentAsDateTime 方法。读取当前位置信息的文本内容为 C++ 中的 DateTime 对象。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.xml/xmlreader/readcontentasdatetime/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/readcontentasdatetime/
 ## XmlReader::ReadContentAsDateTime method
 
 
-读取当前位置的文本内容，并将其作为一个 [DateTime](../../../system/datetime/) 对象。
+读取当前位置信息的文本内容为一个 [DateTime](../../../system/datetime/) 对象。
 
 ```cpp
 virtual DateTime System::Xml::XmlReader::ReadContentAsDateTime()
@@ -19,9 +19,9 @@ virtual DateTime System::Xml::XmlReader::ReadContentAsDateTime()
 
 ### ReturnValue
 
-文本内容作为一个 [DateTime](../../../system/datetime/) 对象。
+文本内容为一个 [DateTime](../../../system/datetime/) 对象。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [XmlReader](../)

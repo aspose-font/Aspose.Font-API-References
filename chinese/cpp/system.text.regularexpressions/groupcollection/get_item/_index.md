@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollection::get_Item 方法"
 linktitle: "get_Item"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::get_Item 方法。C++ 中的组访问器。"
+description: "System::Text::RegularExpressions::GroupCollection::get_Item 方法。在 C++ 中的组访问器。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text.regularexpressions/groupcollection/get_item/
@@ -25,7 +25,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(const Strin
 
 [Group](../../group/) with specified name.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [String](../../../system/string/)
@@ -50,7 +50,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::get_Item(int index) 
 
 [Group](../../group/) with specified index.
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [GroupCollection](../)

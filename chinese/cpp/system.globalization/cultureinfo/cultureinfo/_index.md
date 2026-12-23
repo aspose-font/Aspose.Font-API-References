@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::CultureInfo 构造函数"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::CultureInfo 构造函数。C++ 中的构造函数。"
+description: "System::Globalization::CultureInfo::CultureInfo 构造函数。 在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.globalization/cultureinfo/cultureinfo/
@@ -19,9 +19,9 @@ System::Globalization::CultureInfo::CultureInfo(const String &name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 文化名称。 |
+| name | const String\& | 文化名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)
@@ -39,10 +39,10 @@ System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_use
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 文化名称。 |
+| name | const String\& | 文化名称。 |
 | use_user_override | bool | 如果为 true，则使用用户定义的值而不是系统值；参数被忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)
@@ -65,7 +65,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture)
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
@@ -85,7 +85,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 | 文化 | int | 区域标识符。 |
 | use_user_override | bool | 如果为 true，则使用用户定义的值而不是系统值；参数被忽略。 |
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
@@ -99,7 +99,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 System::Globalization::CultureInfo::CultureInfo(std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

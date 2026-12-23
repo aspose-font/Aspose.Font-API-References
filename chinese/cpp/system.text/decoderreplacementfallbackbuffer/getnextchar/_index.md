@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallbackBuffer::GetNextChar 方法"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::GetNextChar 方法。获取 C++ 中下一个可用字符。"
+description: "System::Text::DecoderReplacementFallbackBuffer::GetNextChar 方法。获取在 C++ 中下一个可用字符。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/
@@ -19,9 +19,9 @@ virtual char_t System::Text::DecoderReplacementFallbackBuffer::GetNextChar() ove
 
 ### ReturnValue
 
-替换字符串中的下一个字符，如果已读取到末尾则为 0x00。
+替换字符串中的下一个字符，如果已读取至末尾则为 0x00。
 
-## 另见
+## 另请参阅
 
 * Class [DecoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

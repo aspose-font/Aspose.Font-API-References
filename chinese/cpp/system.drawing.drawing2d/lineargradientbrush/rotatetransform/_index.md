@@ -19,10 +19,10 @@ void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 角度 | float | 旋转矩阵的角度 |
-| 顺序 | MatrixOrder | 指定操作的顺序 |
+| angle | float | 旋转矩阵的角度 |
+| order | MatrixOrder | 指定操作的顺序 |
 
-## 另见
+## 另请参阅
 
 * Enum [MatrixOrder](../../matrixorder/)
 * Class [LinearGradientBrush](../)

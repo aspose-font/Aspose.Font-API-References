@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::Collection::get_Count 方法。在 C++ 中获取元素数量。"
+description: "System::Collections::ObjectModel::Collection::get_Count 方法。获取 C++ 中的元素数量。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections.objectmodel/collection/get_count/
@@ -21,7 +21,7 @@ int System::Collections::ObjectModel::Collection<T>::get_Count() const override
 
 活动元素计数。
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

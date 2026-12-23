@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId 方法"
 linktitle: "get_AchVendId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId 方法。获取 AchVendId 值（C++）。"
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId 方法。获取 C++ 中的 AchVendId 值。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_achvendid/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_achvendid/
 System::ArrayPtr<uint8_t> Aspose::Font::TtfTables::TtfOs2Table::get_AchVendId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfOs2Table](../)

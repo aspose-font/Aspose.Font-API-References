@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/listext/listtype/
 typedef System::Collections::Generic::List<T> System::Collections::Generic::ListExt< T >::ListType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ListExt](../)
 * Namespace [System::Collections::Generic](../../)

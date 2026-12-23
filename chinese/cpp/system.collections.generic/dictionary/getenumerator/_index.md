@@ -21,7 +21,7 @@ virtual IEnumeratorPtr System::Collections::Generic::Dictionary<TKey, TValue>::G
 
 新创建的枚举器对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumeratorPtr](../ienumeratorptr/)
 * Class [Dictionary](../)

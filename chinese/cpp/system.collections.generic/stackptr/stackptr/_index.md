@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::StackPtr::StackPtr 构造函数"
 linktitle: "StackPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::StackPtr::StackPtr 构造函数。 在 C++ 中构造空指针。"
+description: "System::Collections::Generic::StackPtr::StackPtr 构造函数。构造 C++ 中的空指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/stackptr/stackptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/stackptr/stackptr/
 System::Collections::Generic::StackPtr<T>::StackPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StackPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -24,7 +24,7 @@ System::Collections::Generic::StackPtr<T>::StackPtr()
 ## StackPtr::StackPtr(const SharedPtr\<Stack\<T\>\>\&) constructor
 
 
-构造指向特定栈的指针。
+构造引用特定堆栈的指针。
 
 ```cpp
 System::Collections::Generic::StackPtr<T>::StackPtr(const SharedPtr<Stack<T>> &obj)
@@ -35,7 +35,7 @@ System::Collections::Generic::StackPtr<T>::StackPtr(const SharedPtr<Stack<T>> &o
 | --- | --- | --- |
 | obj | const SharedPtr\<Stack\<T\>\>\& | [Stack](../../stack/) 用于引用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stack](../../stack/)

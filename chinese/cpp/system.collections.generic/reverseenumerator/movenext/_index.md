@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ReverseEnumerator::MoveNext 方法"
 linktitle: "MoveNext"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ReverseEnumerator::MoveNext 方法。枚举器式递增（在 C++ 中）。"
+description: "System::Collections::Generic::ReverseEnumerator::MoveNext 方法。C++ 中的枚举器式递增。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/reverseenumerator/movenext/
@@ -19,9 +19,9 @@ bool System::Collections::Generic::ReverseEnumerator<Container, Element>::MoveNe
 
 ### ReturnValue
 
-如果枚举器指向有效元素则为 true；如果到达容器末尾则为 false。
+如果枚举器指向有效元素则为 true；如果到达容器末端则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ReverseEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

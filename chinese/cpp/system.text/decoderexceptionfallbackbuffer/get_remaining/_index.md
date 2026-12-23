@@ -21,7 +21,7 @@ virtual int System::Text::DecoderExceptionFallbackBuffer::get_Remaining() const 
 
 始终返回 0。
 
-## 另见
+## 另请参阅
 
 * Class [DecoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)

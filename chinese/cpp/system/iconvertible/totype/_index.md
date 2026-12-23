@@ -2,7 +2,7 @@
 title: "System::IConvertible::ToType 方法"
 linktitle: "ToType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IConvertible::ToType 方法。将此实例的值转换为指定 System::Type 的 System::Object，且具有等效值，使用指定的区域特定格式化信息（C++）。"
+description: "System::IConvertible::ToType 方法。将此实例的值转换为指定 System::Type 的 System::Object，具有等效的值，使用在 C++ 中指定的特定文化的格式化信息。"
 type: docs
 weight: 1400
 url: /zh/cpp/system/iconvertible/totype/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/iconvertible/totype/
 ## IConvertible::ToType method
 
 
-将此实例的值转换为指定 System::Type 的 [System::Object](../../object/)，且具有等效值，使用指定的区域特定格式化信息。
+将此实例的值转换为指定 System::Type 的 [System::Object](../../object/)，具有等效的值，使用指定的特定文化的格式化信息。
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const TypeInfo &conversionType, System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,14 +19,14 @@ virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const Typ
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| conversionType | const TypeInfo\& | 此实例的值转换为的 System::Type。 |
-| provider | System::SharedPtr\<System::IFormatProvider\> | 提供区域特定格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
+| conversionType | const TypeInfo\& | 此实例的值将被转换为的 System::Type。 |
+| provider | System::SharedPtr\<System::IFormatProvider\> | 提供特定文化格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
 
 ### ReturnValue
 
-类型为 conversionType 的 [System::Object](../../object/) 实例，其值等同于此实例的值。
+类型为 conversionType、其值等同于此实例值的 [System::Object](../../object/) 实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)

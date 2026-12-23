@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::Compile 方法"
 linktitle: "Compile"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::Compile 方法。将 XML SchemaObject Model (SOM) 编译为用于验证的模式信息。用于检查以编程方式构建的 SOM 的语法和语义结构。语义验证检查在 C++ 编译期间执行。"
+description: "System::Xml::Schema::XmlSchema::Compile 方法。将 XML SchemaObject Model (SOM) 编译为用于验证的模式信息。用于检查以编程方式构建的 SOM 的语法和语义结构。语义验证检查在编译期间执行（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschema/compile/
@@ -21,7 +21,7 @@ void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEv
 | --- | --- | --- |
 | validationEventHandler | ValidationEventHandler | 接收有关 XML [Schema](../../) 验证错误信息的验证事件处理程序。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -42,7 +42,7 @@ void System::Xml::Schema::XmlSchema::Compile(ValidationEventHandler validationEv
 | validationEventHandler | ValidationEventHandler | 接收有关 XML [Schema](../../) 验证错误信息的验证事件处理程序。 |
 | resolver | const SharedPtr\<XmlResolver\>\& | 用于解析在 **include** 和 **import** 元素中引用的命名空间的 [XmlResolver](../../../system.xml/xmlresolver/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

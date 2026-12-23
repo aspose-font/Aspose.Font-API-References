@@ -19,13 +19,13 @@ SharedPtr<XmlNode> System::Xml::XmlDocumentType::CloneNode(bool deep) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| deep | bool | **true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。对于文档类型节点，无论参数设置如何，克隆的节点始终包括子树。 |
+| 深层 | bool | **true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。对于文档类型节点，无论参数设置如何，克隆的节点始终包含子树。 |
 
 ### ReturnValue
 
 克隆的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

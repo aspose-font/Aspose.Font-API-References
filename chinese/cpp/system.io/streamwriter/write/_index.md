@@ -1,8 +1,8 @@
 ---
 title: "System::IO::StreamWriter::Write 方法"
-linktitle: "Write"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamWriter::Write 方法。在 C++ 中将指定字符写入流。"
+description: "System::IO::StreamWriter::Write 方法。将指定字符写入流（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.io/streamwriter/write/
@@ -19,9 +19,9 @@ void System::IO::StreamWriter::Write(char_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要写入的字符 |
+| value | char_t | 要写入的字符 |
 
-## 另见
+## 另请参阅
 
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
@@ -40,7 +40,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 包含要写入字符的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StreamWriter](../)
@@ -59,10 +59,10 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 包含要写入字符的数组 |
-| 索引 | int32_t | 在 **buffer** 中子范围写入开始位置的基于 0 的索引 |
+| 索引 | int32_t | 在 **buffer** 中子范围写入开始位置的 0 基索引 |
 | count | int32_t | 要写入的子范围中的字符数；-1 表示子范围在 **buffer** 数组结束处结束 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StreamWriter](../)
@@ -82,7 +82,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 | --- | --- | --- |
 | buffer | const char_t * | 要写入的 C 字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
@@ -101,17 +101,16 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 | --- | --- | --- |
 | obj | const SharedPtr\<Object\>\& | 要写入的对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StreamWriter::Write(const String\&) method
 
 
-将指定的字符串写入流。
+将指定字符串写入流。
 
 ```cpp
 void System::IO::StreamWriter::Write(const String &value) override
@@ -120,9 +119,9 @@ void System::IO::StreamWriter::Write(const String &value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要写入的字符串 |
+| value | const String\& | 要写入的字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StreamWriter](../)
@@ -146,7 +145,7 @@ template<typename T> void System::IO::StreamWriter::Write(const System::SharedPt
 | --- | --- | --- |
 | obj | const System::SharedPtr\<T\>\& | 要写入的对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StreamWriter](../)

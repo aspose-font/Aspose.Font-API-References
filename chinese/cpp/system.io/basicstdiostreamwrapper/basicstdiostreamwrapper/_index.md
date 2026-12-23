@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper 构造函数"
 linktitle: "BasicSTDIOStreamWrapper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper 构造函数。复制构造函数。在 C++ 中已删除。"
+description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper 构造函数。拷贝构造函数。在 C++ 中已删除。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
 System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const BasicSTDIOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSTDIOStreamWrapper](../)
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,10 +34,10 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::b
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | std::basic_iostream\<char_type, traits_type\>\& | 对流的引用 |
-| mode | STDIOStreamWrappingMode | 包装模式 |
-| pref_pos | STDIOStreamPositionPreference | 如果读取位置和写入位置不同，则首选的读取和写入位置。 |
+| 模式 | STDIOStreamWrappingMode | 包装模式 |
+| pref_pos | STDIOStreamPositionPreference | 如果读写位置不同，则首选的读取和写入位置。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [char_type](../char_type/)
 * Typedef [traits_type](../traits_type/)

@@ -2,7 +2,7 @@
 title: "System::Data::DataColumnCollection::IndexOf 方法"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::DataColumnCollection::IndexOf 方法。在 C++ 中查找集合中的列。"
+description: "System::Data::DataColumnCollection::IndexOf 方法. 查找集合中的列（在 C++ 中）."
 type: docs
 weight: 300
 url: /zh/cpp/system.data/datacolumncollection/indexof/
@@ -19,13 +19,13 @@ int32_t System::Data::DataColumnCollection::IndexOf(const System::String &column
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| columnName | const System::String\& | 要查找的列的名称。 |
+| columnName | const System::String\& | 要查找的列的名称. |
 
 ### ReturnValue
 
-如果找到则返回列索引，否则返回 -1。
+如果找到则返回列索引，否则为 -1.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DataColumnCollection](../)

@@ -27,7 +27,7 @@ class FontConverter : public System::ComponentModel::TypeConverter
 | [ConvertTo](./convertto/)(const System::SharedPtr\<ComponentModel::ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) override | 将对象转换为特定类型。 |
 | [ConvertTo](./convertto/)(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) | 将对象转换为特定类型。 |
 | virtual [ConvertTo](./convertto/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) | 将对象转换为特定类型。 |
-## 另见
+## 另请参阅
 
 * Class [TypeConverter](../../system.componentmodel/typeconverter/)
 * Namespace [System::Drawing](../)

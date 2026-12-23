@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/stringreader/dispose/
 virtual void System::IO::StringReader::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringReader](../)
 * Namespace [System::IO](../../)
@@ -30,7 +30,7 @@ virtual void System::IO::StringReader::Dispose() override
 virtual void System::IO::StringReader::Dispose(bool disposing) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringReader](../)
 * Namespace [System::IO](../../)

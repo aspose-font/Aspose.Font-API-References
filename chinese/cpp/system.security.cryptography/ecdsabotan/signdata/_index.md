@@ -21,7 +21,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 输入数据数组。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -36,7 +36,7 @@ RTTI 信息。
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -55,10 +55,10 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const ByteArra
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 输入数据数组。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 用作输入数据的字节数。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -73,7 +73,7 @@ RTTI 信息。
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)
@@ -93,7 +93,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignData(const StreamPt
 | --- | --- | --- |
 | 流 | const StreamPtr\& | 二进制流。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)
@@ -109,7 +109,7 @@ RTTI 信息。
 virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)

@@ -1,6 +1,6 @@
 ---
 title: "System::Guid::Empty 字段"
-linktitle: "Empty"
+linktitle: "空"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Guid::Empty 字段。表示在 C++ 中值为 0 的 GUID。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system/guid/empty/
 static Guid System::Guid::Empty
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)

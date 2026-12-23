@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::TextureBrush 构造函数"
 linktitle: "TextureBrush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::TextureBrush::TextureBrush 构造函数。构造一个使用指定图像的 TextureBrush 类的新实例，在 C++ 中。"
+description: "System::Drawing::TextureBrush::TextureBrush 构造函数。构造一个使用指定图像的 TextureBrush 类的新实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/texturebrush/texturebrush/
@@ -19,11 +19,11 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 图像 | const SharedPtr\<Image\>\& | 用于画刷填充形状内部的图像 |
-| wrap_mode | Drawing2D::WrapMode | 指定画刷对象的平铺方式 |
-| dst_rect | 矩形 | 指定画笔的边界矩形 |
+| 图像 | const SharedPtr\<Image\>\& | 刷子用于填充形状内部的图像 |
+| wrap_mode | Drawing2D::WrapMode | 指定刷子对象的平铺方式 |
+| dst_rect | 矩形 | 指定刷子的边界矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -44,11 +44,11 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 图像 | const SharedPtr\<Image\>\& | 用于画刷填充形状内部的图像 |
-| wrap_mode | Drawing2D::WrapMode | 指定画刷对象的平铺方式 |
-| dst_rect | RectangleF | 指定画笔的边界矩形 |
+| 图像 | const SharedPtr\<Image\>\& | 刷子用于填充形状内部的图像 |
+| wrap_mode | Drawing2D::WrapMode | 指定刷子对象的平铺方式 |
+| dst_rect | RectangleF | 指定刷子的边界矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -69,10 +69,10 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 图像 | const SharedPtr\<Image\>\& | 用于画刷填充形状内部的图像 |
-| wrap_mode | Drawing2D::WrapMode | 指定画刷对象的平铺方式 |
+| 图像 | const SharedPtr\<Image\>\& | 刷子用于填充形状内部的图像 |
+| wrap_mode | Drawing2D::WrapMode | 指定刷子对象的平铺方式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -92,11 +92,11 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 图像 | const SharedPtr\<Image\>\& | 用于画刷填充形状内部的图像 |
-| dst_rect | 矩形 | 指定画笔的边界矩形 |
+| 图像 | const SharedPtr\<Image\>\& | 刷子用于填充形状内部的图像 |
+| dst_rect | 矩形 | 指定刷子的边界矩形 |
 | image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | 图像属性 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
@@ -117,11 +117,11 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 图像 | const SharedPtr\<Image\>\& | 用于画刷填充形状内部的图像 |
-| dst_rect | RectangleF | 指定画笔的边界矩形 |
+| 图像 | const SharedPtr\<Image\>\& | 刷子用于填充形状内部的图像 |
+| dst_rect | RectangleF | 指定刷子的边界矩形 |
 | image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | 图像属性 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)

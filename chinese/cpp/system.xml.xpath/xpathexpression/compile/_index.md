@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathExpression::Compile 方法"
 linktitle: "Compile"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathExpression::Compile 方法。编译指定的 XPath 表达式并返回一个表示该 XPath 表达式的 XPathExpression 对象（C++）。"
+description: "System::Xml::XPath::XPathExpression::Compile 方法。编译指定的 XPath 表达式并返回一个在 C++ 中表示该 XPath 表达式的 XPathExpression 对象。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.xpath/xpathexpression/compile/
@@ -25,7 +25,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 
 一个 [XPathExpression](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathExpression](../)
@@ -52,7 +52,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 
 一个 [XPathExpression](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathExpression](../)

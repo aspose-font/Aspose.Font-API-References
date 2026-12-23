@@ -2,7 +2,7 @@
 title: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName 方法"
 linktitle: "get_HostName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName 方法。返回本地计算机在 C++ 中的主机名。"
+description: "System::Net::NetworkInformation::IPGlobalProperties::get_HostName 方法。返回本地计算机的主机名（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.networkinformation/ipglobalproperties/get_hostname/
@@ -21,7 +21,7 @@ virtual String System::Net::NetworkInformation::IPGlobalProperties::get_HostName
 
 本地计算机的主机名。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IPGlobalProperties](../)

@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::get_Owner 方法"
 linktitle: "get_Owner"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::get_Owner 方法。获取 C++ 中集合的拥有者控件。"
+description: "System::Windows::Forms::Control::ControlCollection::get_Owner 方法。 在 C++ 中获取集合所有者控件。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.windows.forms/control/controlcollection/get_owner/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/get_owner/
 System::SharedPtr<Control> System::Windows::Forms::Control::ControlCollection::get_Owner() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

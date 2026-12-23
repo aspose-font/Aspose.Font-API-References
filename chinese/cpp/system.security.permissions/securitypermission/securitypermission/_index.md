@@ -21,7 +21,7 @@ System::Security::Permissions::SecurityPermission::SecurityPermission(Permission
 | --- | --- | --- |
 | state | PermissionState | 权限状态。 |
 
-## 另见
+## 另请参阅
 
 * Enum [PermissionState](../../permissionstate/)
 * Class [SecurityPermission](../)
@@ -41,7 +41,7 @@ System::Security::Permissions::SecurityPermission::SecurityPermission(SecurityPe
 | --- | --- | --- |
 | 标志 | SecurityPermissionFlag | 权限标志。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)
 * Class [SecurityPermission](../)

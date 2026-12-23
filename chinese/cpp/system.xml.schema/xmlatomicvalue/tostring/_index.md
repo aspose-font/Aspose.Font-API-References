@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlatomicvalue/tostring/
 ## XmlAtomicValue::ToString method
 
 
-返回已验证的 XML 元素或属性的 [String](../../../system/string/) 值。
+返回验证的 XML 元素或属性的 [String](../../../system/string/) 值。
 
 ```cpp
 String System::Xml::Schema::XmlAtomicValue::ToString() const override
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlAtomicValue::ToString() const override
 
 ### ReturnValue
 
-已验证的 XML 元素或属性的 [String](../../../system/string/) 值。
+验证的 XML 元素或属性的 [String](../../../system/string/) 值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlAtomicValue](../)

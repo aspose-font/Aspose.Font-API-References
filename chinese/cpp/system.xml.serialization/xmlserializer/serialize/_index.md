@@ -22,11 +22,10 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | 流 | System::SharedPtr\<IO::Stream\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,11 +45,10 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 | 命名空间 | System::SharedPtr\<XmlSerializerNamespaces\> | 命名空间存储。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -67,14 +65,13 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| textWriter | System::SharedPtr\<IO::TextWriter\> | 目标流。 |
+| textWriter | System::SharedPtr\\<IO::TextWriter\\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -90,15 +87,14 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| textWriter | System::SharedPtr\<IO::TextWriter\> | 目标流。 |
+| textWriter | System::SharedPtr\\<IO::TextWriter\\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 | 命名空间 | System::SharedPtr\<XmlSerializerNamespaces\> | 命名空间存储。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -118,11 +114,10 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | xmlWriter | System::SharedPtr\<XmlWriter\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -142,11 +137,10 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 | 命名空间 | System::SharedPtr\<XmlSerializerNamespaces\> | 命名空间存储。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -166,13 +160,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | xmlWriter | System::SharedPtr\<XmlWriter\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 | 命名空间 | System::SharedPtr\<XmlSerializerNamespaces\> | 命名空间存储。 |
-| encodingStyle | String | 序列化对象时使用的样式。 |
+| encodingStyle | 字符串 | 序列化对象时使用的样式。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)
@@ -193,14 +186,13 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | xmlWriter | System::SharedPtr\<XmlWriter\> | 目标流。 |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于序列化。 |
 | 命名空间 | System::SharedPtr\<XmlSerializerNamespaces\> | 命名空间存储。 |
-| encodingStyle | String | 序列化对象时使用的样式。 |
-| id | String | 在序列化时使用的[Object](../../../system/object/) 标识。 |
+| encodingStyle | 字符串 | 序列化对象时使用的样式。 |
+| id | String | [Object](../../../system/object/) 在序列化时使用的 id。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

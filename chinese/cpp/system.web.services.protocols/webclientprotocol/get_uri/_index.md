@@ -19,9 +19,9 @@ System::SharedPtr<Uri> System::Web::Services::Protocols::WebClientProtocol::get_
 
 ### ReturnValue
 
-XML [Web](../../../system.web/) 服务 URI。
+该 XML [Web](../../../system.web/) 服务 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

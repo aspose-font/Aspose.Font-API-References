@@ -4,7 +4,7 @@ linktitle: "System::Security::Permissions"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Security::Permissions 命名空间。"
 type: docs
-weight: 6400
+weight: 6900
 url: /zh/cpp/system.security.permissions/
 ---
 

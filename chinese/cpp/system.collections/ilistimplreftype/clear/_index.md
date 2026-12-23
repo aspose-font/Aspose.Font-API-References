@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/ilistimplreftype/clear/
 virtual void System::Collections::IListImplRefType<T>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IListImplRefType](../)
 * Namespace [System::Collections](../../)

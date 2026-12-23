@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::TcpListener::Stop 方法"
-linktitle: "Stop"
+linktitle: "停止"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpListener::Stop 方法。停止在 C++ 中对传入连接的监听。"
+description: "System::Net::Sockets::TcpListener::Stop 方法。在 C++ 中停止监听传入的连接。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.sockets/tcplistener/stop/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/tcplistener/stop/
 void System::Net::Sockets::TcpListener::Stop()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)

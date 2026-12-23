@@ -2,15 +2,15 @@
 title: "System::MakeScopeGuard 方法"
 linktitle: "MakeScopeGuard"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::MakeScopeGuard 方法。一个在 C++ 中创建 ScopedGuard 类实例的工厂函数。"
+description: "System::MakeScopeGuard 方法。一个工厂函数，用于在 C++ 中创建 ScopedGuard 类的实例。"
 type: docs
-weight: 24800
+weight: 26600
 url: /zh/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method
 
 
-一个创建 ScopedGuard 类实例的工厂函数。
+用于创建 ScopedGuard 类实例的工厂函数。
 
 ```cpp
 template<typename F> ScopeGuard<F> System::MakeScopeGuard(F f)
@@ -27,9 +27,9 @@ template<typename F> ScopeGuard<F> System::MakeScopeGuard(F f)
 
 ### ReturnValue
 
-ScopedGuard 类的一个新实例
+ScopedGuard 类的新实例
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

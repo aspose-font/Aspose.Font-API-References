@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrixFlag enum"
+title: "System::Drawing::Imaging::ColorMatrixFlag 枚举"
 linktitle: "ColorMatrixFlag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ColorMatrixFlag enum. 指定在 C++ 中 ImageAttributes 对象的颜色和灰度调整设置将影响的图像和颜色类型。"
+description: "System::Drawing::Imaging::ColorMatrixFlag 枚举。指定在 C++ 中 ImageAttributes 对象的颜色和灰度调整设置将影响的图像和颜色类型。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.drawing.imaging/colormatrixflag/
@@ -20,11 +20,11 @@ enum class ColorMatrixFlag
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 默认 | 0 | 颜色和灰度值均进行颜色调整。 |
-| SkipGrays | 1 | 灰度值不进行颜色调整。 |
+| Default | 0 | 颜色和灰度值均进行颜色调整。 |
+| SkipGrays | 1 | 灰度值未进行颜色调整。 |
 | AltGrays | 2 | 仅对灰度值进行颜色调整。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

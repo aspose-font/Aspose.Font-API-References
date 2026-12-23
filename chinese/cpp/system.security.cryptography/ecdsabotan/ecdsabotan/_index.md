@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan 构造函数"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan 构造函数。构造函数。使用 C++ 中的默认参数。"
+description: "System::Security::Cryptography::ECDsaBotan::ECDsaBotan 构造函数。构造函数。使用默认参数，在 C++ 中。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/ecdsabotan/ecdsabotan/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/ecdsabotan/ecdsabotan/
 System::Security::Cryptography::ECDsaBotan::ECDsaBotan()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -33,9 +33,9 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Privat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const Botan::ECDSA_PrivateKey\& | Botan 私钥。 |
+| key | const Botan::ECDSA_PrivateKey\& | Botan 私钥。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -52,9 +52,9 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const Botan::ECDSA_Public
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const Botan::ECDSA_PublicKey\& | Botan 公钥。 |
+| key | const Botan::ECDSA_PublicKey\& | Botan 公钥。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -71,9 +71,9 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECCurve &curve)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| curve | const ECCurve\& | 用于创建公钥/私钥对的曲线。 |
+| 曲线 | const ECCurve\& | 用于创建公/私钥对的曲线。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -92,7 +92,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(const ECParameters &param
 | --- | --- | --- |
 | 参数 | const ECParameters\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -111,7 +111,7 @@ System::Security::Cryptography::ECDsaBotan::ECDsaBotan(int32_t key_size)
 | --- | --- | --- |
 | key_size | int32_t | 以位为单位的密钥大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)

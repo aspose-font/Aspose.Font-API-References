@@ -1,10 +1,10 @@
 ---
-title: "System::SmartPtrMode enum"
+title: "System::SmartPtrMode 枚举"
 linktitle: "SmartPtrMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtrMode enum。SmartPtr 指针类型：weak 或 shared。定义在 C++ 中决定是否删除对象时，指针是否计入引用计数。"
+description: "System::SmartPtrMode 枚举。SmartPtr 指针类型：弱引用或共享。定义在 C++ 中决定是否删除对象时，指针是否计入引用计数。"
 type: docs
-weight: 8500
+weight: 9500
 url: /zh/cpp/system/smartptrmode/
 ---
 ## SmartPtrMode enum
@@ -20,10 +20,10 @@ enum class SmartPtrMode : char
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Shared | 0 | Shared 模式：指针参与引用计数。 |
-| Weak | 1 | Weak 模式：指针不参与引用计数。 |
+| 共享 | 0 | 共享模式：指针参与引用计数。 |
+| Weak | 1 | 弱模式：指针不参与引用计数。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

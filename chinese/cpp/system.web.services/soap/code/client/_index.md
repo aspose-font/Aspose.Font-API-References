@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Code::Client 字段"
-linktitle: "客户端"
+linktitle: "Client"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Web::Services::Soap::Code::Client 字段。 在 C++ 中 ''Client'' SOAP 代码的字符串表示。"
 type: docs
@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/code/client/
 ## Client field
 
 
-‘Client’ SOAP 代码的字符串表示。
+'Client' SOAP 代码的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::Code::Client
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Code](../)
 * Class [Soap](../../)

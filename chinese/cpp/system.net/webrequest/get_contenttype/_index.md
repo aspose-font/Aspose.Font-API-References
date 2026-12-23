@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_ContentType 方法"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::get_ContentType 方法。获取 C++ 中请求的 MIME 类型。"
+description: "System::Net::WebRequest::get_ContentType 方法。获取请求的 MIME 类型（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net/webrequest/get_contenttype/
@@ -21,7 +21,7 @@ virtual String System::Net::WebRequest::get_ContentType()=0
 
 请求的 MIME 类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)

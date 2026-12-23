@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::ValidateEndElement 方法"
 linktitle: "ValidateEndElement"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateEndElement 方法。对于具有简单内容的元素，验证元素的文本内容是否符合其数据类型；对于具有复杂内容的元素，验证当前元素的内容是否完整（C++）。"
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateEndElement 方法。对于具有简单内容的元素，验证元素的文本内容是否符合其数据类型；对于具有复杂内容的元素，验证当前元素的内容是否完整（在 C++ 中）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.xml.schema/xmlschemavalidator/validateendelement/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemavalidator/validateendelement/
 ## XmlSchemaValidator::ValidateEndElement(const SharedPtr\<XmlSchemaInfo\>\&) method
 
 
-验证具有简单内容的元素的文本内容是否符合其数据类型，并验证具有复杂内容的元素的当前内容是否完整。
+验证具有简单内容的元素的文本内容是否符合其数据类型，并验证具有复杂内容的当前元素的内容是否完整。
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(const SharedPtr<XmlSchemaInfo> &schemaInfo)
@@ -23,12 +23,11 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(co
 
 ### ReturnValue
 
-如果元素具有简单内容，则为该元素解析后的已类型化文本值。
+如果元素具有简单内容，则为元素解析后的已类型化文本值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
@@ -52,10 +51,9 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateEndElement(co
 
 元素的已解析、已类型化的简单内容。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)

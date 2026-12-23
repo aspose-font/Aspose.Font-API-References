@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/bitarray/clear/
 void System::Collections::BitArray::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

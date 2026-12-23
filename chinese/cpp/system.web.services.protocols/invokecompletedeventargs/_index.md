@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::InvokeCompletedEventArgs 类"
+title: "System::Web::Services::Protocols::InvokeCompletedEventArgs class"
 linktitle: "InvokeCompletedEventArgs"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::InvokeCompletedEventArgs 类。此类的实例作为参数传递给 InvokeCompletedEventHandler 委托。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs 类。此类的实例作为参数传递给 InvokeCompletedEventHandler 委托。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services.protocols/invokecompletedeventargs/
@@ -26,8 +26,8 @@ class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEv
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "empty" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
-## 另见
+| static [Empty](../../system/eventargs/empty/) | 一个静态成员，表示一个 "空" [EventArgs](../../system/eventargs/) 共享指针（空指针）。 |
+## 另请参阅
 
 * Class [AsyncCompletedEventArgs](../../system.componentmodel/asynccompletedeventargs/)
 * Namespace [System::Web::Services::Protocols](../)

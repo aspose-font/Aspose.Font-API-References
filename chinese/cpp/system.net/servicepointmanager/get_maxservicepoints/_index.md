@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_MaxServicePoints 方法"
 linktitle: "get_MaxServicePoints"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::get_MaxServicePoints 方法。获取当前实例在 C++ 中能够管理的 ServicePoint 类实例的最大数量。"
+description: "System::Net::ServicePointManager::get_MaxServicePoints 方法。获取当前实例在 C++ 中可以管理的 ServicePoint-class 实例的最大数量。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net/servicepointmanager/get_maxservicepoints/
@@ -19,9 +19,9 @@ static int32_t System::Net::ServicePointManager::get_MaxServicePoints()
 
 ### ReturnValue
 
-当前实例能够管理的 ServicePoint 类实例的最大数量。
+当前实例可以管理的 ServicePoint-class 实例的最大数量。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

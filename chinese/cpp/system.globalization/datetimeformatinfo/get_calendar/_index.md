@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_Calendar 方法"
 linktitle: "get_Calendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_Calendar 方法。 获取与格式化程序关联的日历，在 C++ 中。"
+description: "System::Globalization::DateTimeFormatInfo::get_Calendar 方法。获取与格式化程序关联的日历（在 C++ 中）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_calendar/
@@ -21,7 +21,7 @@ SharedPtr<Calendar> System::Globalization::DateTimeFormatInfo::get_Calendar() co
 
 [Calendar](../../calendar/) objects.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Calendar](../../calendar/)

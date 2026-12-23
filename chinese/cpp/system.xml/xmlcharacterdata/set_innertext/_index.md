@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlCharacterData::set_InnerText method"
+title: "System::Xml::XmlCharacterData::set_InnerText 方法"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::XmlCharacterData::set_InnerText 方法。设置节点及其所有子节点的连接值（C++）。"
@@ -19,9 +19,9 @@ void System::Xml::XmlCharacterData::set_InnerText(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

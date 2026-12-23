@@ -27,7 +27,7 @@ int32_t System::Net::Sockets::Socket::IOControl(int32_t ioControlCode, System::A
 
 **optionOutValue** 参数中的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Socket](../)
@@ -53,7 +53,7 @@ int32_t System::Net::Sockets::Socket::IOControl(IOControlCode ioControlCode, Sys
 
 **optionOutValue** 参数中的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [IOControlCode](../../iocontrolcode/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)

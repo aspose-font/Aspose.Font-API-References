@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializer/wsdlnamespace/
 ## WsdlNamespace field
 
 
-RTTI。
+RTTI.
 
 ```cpp
 static const String System::Xml::Serialization::XmlSerializer::WsdlNamespace
@@ -20,7 +20,7 @@ static const String System::Xml::Serialization::XmlSerializer::WsdlNamespace
 
 
 WSDL 命名空间名称。
-## 另见
+## 另请参阅
 
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)

@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/basetype/
 
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::BaseType =  STDIOStreamWrapperBase<T>
+using System::IO::BasicSTDOStreamWrapper< T, typename >::BaseType = STDIOStreamWrapperBase<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

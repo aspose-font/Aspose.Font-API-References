@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/assemblyconstants/assemblyconstants/
 Aspose::Font::AssemblyConstants::AssemblyConstants()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AssemblyConstants](../)
 * Namespace [Aspose::Font](../../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_lightcyan/
 ## Brushes::get_LightCyan method
 
 
-返回十六进制值为 #FFE0FFFF 的实心填充颜色。
+返回十六进制值为 #FFE0FFFF 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightCyan()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

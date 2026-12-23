@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::DefaultBufferSize 字段"
 linktitle: "DefaultBufferSize"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::DefaultBufferSize 字段。C++ 中读取和写入操作期间缓冲的字节数的默认值。"
+description: "System::IO::FileStream::DefaultBufferSize 字段。C++ 中读写操作期间缓冲的字节数的默认值。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.io/filestream/defaultbuffersize/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filestream/defaultbuffersize/
 static int32_t System::IO::FileStream::DefaultBufferSize
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

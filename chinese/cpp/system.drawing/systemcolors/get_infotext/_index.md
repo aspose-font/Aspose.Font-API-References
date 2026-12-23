@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_InfoText 方法"
+title: "System::Drawing::SystemColors::get_InfoText method"
 linktitle: "get_InfoText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_InfoText 方法。返回一个 Color 对象，表示工具提示文本的颜色（C++）。"
+description: "System::Drawing::SystemColors::get_InfoText method. 返回一个表示工具提示文本颜色的 Color 对象（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.drawing/systemcolors/get_infotext/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/systemcolors/get_infotext/
 ## SystemColors::get_InfoText method
 
 
-返回一个 [Color](../../color/) 对象，表示工具提示文本的颜色。
+返回一个表示工具提示文本颜色的 [Color](../../color/) 对象。
 
 ```cpp
 static Color System::Drawing::SystemColors::get_InfoText()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

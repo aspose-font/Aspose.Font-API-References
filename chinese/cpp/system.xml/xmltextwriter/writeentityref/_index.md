@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteEntityRef 方法"
 linktitle: "WriteEntityRef"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::WriteEntityRef 方法。 在 C++ 中将实体引用写为 &name;。"
+description: "System::Xml::XmlTextWriter::WriteEntityRef 方法。将实体引用写为 &name;（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.xml/xmltextwriter/writeentityref/
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteEntityRef(const String &name) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 实体引用的名称。 |
+| name | const String\& | 实体引用的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextWriter](../)

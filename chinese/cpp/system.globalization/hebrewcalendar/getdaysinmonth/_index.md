@@ -20,14 +20,14 @@ int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, i
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 年份 | int | 年份。 |
-| 月份 | int | 获取天数的月份。 |
+| 月份 | int | 要获取天数的月份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的指定月份的天数。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)

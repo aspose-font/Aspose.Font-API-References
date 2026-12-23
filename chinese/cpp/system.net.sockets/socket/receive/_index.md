@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::Receive 方法"
-linktitle: "接收"
+linktitle: "Receive"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Receive 方法。从套接字接收数据并将其写入 C++ 中指定的字节数组。"
+description: "System::Net::Sockets::Socket::Receive 方法。接收来自套接字的数据并将其写入 C++ 中指定的字节数组。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.net.sockets/socket/receive/
@@ -19,13 +19,13 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Socket](../)
@@ -43,16 +43,16 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -71,9 +71,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 | errorCode | SocketError\& | 当接收操作失败时，错误代码将被分配的输出参数。 |
 
@@ -81,7 +81,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -101,7 +101,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | size | int32_t | 要接收的字节数。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
@@ -109,7 +109,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -128,14 +128,14 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::ArrayPtr\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -154,13 +154,13 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
@@ -177,16 +177,16 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -204,9 +204,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 | errorCode | SocketError\& | 当接收操作失败时，错误代码将被分配的输出参数。 |
 
@@ -214,7 +214,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Enum [SocketError](../../socketerror/)
@@ -233,7 +233,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | size | int32_t | 要接收的字节数。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
@@ -241,7 +241,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -259,14 +259,14 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::ArrayView\<uint8_t\> | 接收的数据将被写入的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -284,13 +284,13 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被写入的字节数组。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
@@ -307,16 +307,16 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -334,9 +334,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被写入的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
-| size | int32_t | 要接收的字节数，这些字节将从 'offset' 索引开始分配到指定的字节数组。 |
+| size | int32_t | 要接收的字节数，将从 'offset' 索引分配到指定的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 | errorCode | SocketError\& | 当接收操作失败时，错误代码将被分配的输出参数。 |
 
@@ -344,7 +344,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Enum [SocketError](../../socketerror/)
@@ -363,7 +363,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被写入的字节数组。 |
 | size | int32_t | 要接收的字节数。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
@@ -371,7 +371,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -389,14 +389,14 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被分配的字节数组。 |
+| buffer | System::Details::StackArray\<uint8_t, N\>\& | 接收的数据将被写入的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -405,7 +405,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>) method
 
 
-从套接字接收数据并写入指定的字节数组集合。
+从套接字接收数据并将其写入指定的字节数组。
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers)
@@ -414,13 +414,13 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被分配的字节数组。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被写入的字节数组。 |
 
 ### ReturnValue
 
 已接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)
@@ -431,7 +431,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags) method
 
 
-从套接字接收数据并写入指定的字节数组集合。
+从套接字接收数据并将其写入指定的字节数组。
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags)
@@ -440,14 +440,14 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被分配的字节数组。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被写入的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 
 ### ReturnValue
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)
@@ -459,7 +459,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 ## Socket::Receive(System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\>, SocketFlags, SocketError\&) method
 
 
-从套接字接收数据并写入指定的字节数组集合。
+从套接字接收数据并将其写入指定的字节数组。
 
 ```cpp
 int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Generic::IList<ArraySegment<uint8_t>>> buffers, SocketFlags socketFlags, SocketError &errorCode)
@@ -468,7 +468,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被分配的字节数组。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 接收的数据将被写入的字节数组。 |
 | socketFlags | SocketFlags | 接收行为。 |
 | errorCode | SocketError\& | 当接收操作失败时，错误代码将被分配的输出参数。 |
 
@@ -476,7 +476,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 接收的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

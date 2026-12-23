@@ -21,7 +21,7 @@ virtual String System::Globalization::SortKey::get_OriginalString()
 
 用于创建此对象的原始字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SortKey](../)

@@ -25,7 +25,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 新创建的枚举器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextElementEnumerator](../../textelementenumerator/)
@@ -52,7 +52,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 新创建的枚举器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextElementEnumerator](../../textelementenumerator/)

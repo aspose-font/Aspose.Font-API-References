@@ -1,5 +1,5 @@
 ---
-title: "System::Net::IPAddress::Any field"
+title: "System::Net::IPAddress::Any 字段"
 linktitle: "任意"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::IPAddress::Any 字段。C++ 中的 RTTI 信息。"
@@ -20,7 +20,7 @@ static System::SharedPtr<IPAddress> System::Net::IPAddress::Any
 
 
 表示服务器必须监听所有网络接口的 IPv4 地址。
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

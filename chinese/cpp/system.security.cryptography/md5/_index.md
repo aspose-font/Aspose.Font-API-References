@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::MD5 类"
 linktitle: "MD5"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::MD5 类。MD5 哈希算法。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
+description: "System::Security::Cryptography::MD5 类。MD5 哈希算法。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.security.cryptography/md5/
@@ -27,7 +27,7 @@ class MD5 : public System::Security::Cryptography::HashAlgorithm
 | 类型定义 | 描述 |
 | --- | --- |
 | [ptr](./ptr/) | RTTI 信息。 |
-## 另见
+## 另请参阅
 
 * Class [HashAlgorithm](../hashalgorithm/)
 * Namespace [System::Security::Cryptography](../)

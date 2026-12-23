@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_location/
 ## HttpResponseHeaders::get_Location method
 
 
-获取 'Location' 标头的值。
+获取 'Location' 头的值。
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::Headers::HttpResponseHeaders::get_Location()
@@ -19,9 +19,9 @@ System::SharedPtr<Uri> System::Net::Http::Headers::HttpResponseHeaders::get_Loca
 
 ### ReturnValue
 
-‘Location’ 头的值。
+'Location' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

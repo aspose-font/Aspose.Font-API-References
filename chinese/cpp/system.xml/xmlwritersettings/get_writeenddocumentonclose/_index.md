@@ -21,7 +21,7 @@ bool System::Xml::XmlWriterSettings::get_WriteEndDocumentOnClose()
 
 **true** if all unclosed element tags will be closed out; otherwise, **false**. The default value is **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

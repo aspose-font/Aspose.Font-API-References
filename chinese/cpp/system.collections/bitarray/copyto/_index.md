@@ -22,7 +22,7 @@ void System::Collections::BitArray::CopyTo(System::ArrayPtr<bool> array, int arr
 | 数组 | System::ArrayPtr\<bool\> | 目标数组。 |
 | arrayIndex | int | 目标数组的起始索引。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BitArray](../)

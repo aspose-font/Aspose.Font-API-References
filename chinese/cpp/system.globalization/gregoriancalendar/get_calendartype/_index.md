@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::get_CalendarType 方法"
 linktitle: "get_CalendarType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::get_CalendarType 方法。获取 Gregorian 日历类型（在 C++ 中）。"
+description: "System::Globalization::GregorianCalendar::get_CalendarType 方法。获取 C++ 中的公历日历类型。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/gregoriancalendar/get_calendartype/
@@ -21,7 +21,7 @@ virtual GregorianCalendarTypes System::Globalization::GregorianCalendar::get_Cal
 
 [Calendar](../../calendar/) type.
 
-## 另见
+## 另请参阅
 
 * Enum [GregorianCalendarTypes](../../gregoriancalendartypes/)
 * Class [GregorianCalendar](../)

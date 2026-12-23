@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | System::SharedPtr\<AsymmetricAlgorithm\> | 持有可使用密钥的非对称算法。 |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | 持有密钥的非对称算法。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../asymmetricalgorithm/)

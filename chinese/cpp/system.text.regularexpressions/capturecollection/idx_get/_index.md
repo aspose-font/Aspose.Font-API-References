@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/capturecollection/idx_get/
 CapturePtr System::Collections::Generic::List<CapturePtr>::idx_get(int index) const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [CapturePtr](../../captureptr/)
 * Class [CaptureCollection](../)

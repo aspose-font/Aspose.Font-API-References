@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::get_Count method"
+title: "System::Collections::Generic::LinkedList::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::get_Count method. 获取列表中元素的数量（C++）。"
+description: "System::Collections::Generic::LinkedList::get_Count 方法。获取列表中元素的数量（在 C++ 中）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.collections.generic/linkedlist/get_count/
@@ -21,7 +21,7 @@ int System::Collections::Generic::LinkedList<T>::get_Count() const override
 
 列表中实际的元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

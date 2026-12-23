@@ -2,9 +2,9 @@
 title: "System::Text::StringBuilder::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::idx_get 方法。获取 C++ 中指定位置的字符。"
+description: "System::Text::StringBuilder::idx_get 方法。获取指定位置的字符（C++）。"
 type: docs
-weight: 1000
+weight: 1100
 url: /zh/cpp/system.text/stringbuilder/idx_get/
 ---
 ## StringBuilder::idx_get method
@@ -25,7 +25,7 @@ char_t System::Text::StringBuilder::idx_get(int index) const
 
 指定位置的字符。
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

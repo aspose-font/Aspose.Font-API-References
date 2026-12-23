@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/keyvaluepair/keyvaluepair/
 System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
@@ -38,9 +38,9 @@ template<typename OtherK,typename OtherV> System::Collections::Generic::KeyValue
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pair | const std::pair\<OtherK, OtherV\>\& | Pair 值。 |
+| pair | const std::pair\<OtherK, OtherV\>\& | 键值对的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
@@ -57,10 +57,10 @@ System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair(const TKe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 键。 |
-| 值 | const TValue\& | 值。 |
+| key | const TKey\& | 键。 |
+| value | const TValue\& | 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)

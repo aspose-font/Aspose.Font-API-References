@@ -21,7 +21,7 @@ String System::Net::Cookie::get_DomainKey() const
 
 域键。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

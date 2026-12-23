@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/authorization/
 ## Authorization field
 
 
-该 'Authorization' 标头名称。
+'Authorization' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Authorization
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

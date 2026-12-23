@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::IsXmlChar 方法"
 linktitle: "IsXmlChar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlConvert::IsXmlChar 方法。检查传入的字符是否为有效的 XML 字符（C++）。"
+description: "System::Xml::XmlConvert::IsXmlChar 方法。检查传入的字符是否是 C++ 中有效的 XML 字符。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml/xmlconvert/isxmlchar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlconvert/isxmlchar/
 ## XmlConvert::IsXmlChar method
 
 
-检查传入的字符是否为有效的 XML 字符。
+检查传入的字符是否是有效的 XML 字符。
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlChar(char16_t ch)
@@ -25,7 +25,7 @@ static bool System::Xml::XmlConvert::IsXmlChar(char16_t ch)
 
 **true** if the passed in character is a valid XML character; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlConvert](../)
 * Namespace [System::Xml](../../)

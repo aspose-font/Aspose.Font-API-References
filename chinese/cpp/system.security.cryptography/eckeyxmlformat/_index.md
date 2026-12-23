@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECKeyXmlFormat 枚举"
 linktitle: "ECKeyXmlFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECKeyXmlFormat 枚举。C++ 中椭圆曲线密钥的 XML 格式。"
+description: "System::Security::Cryptography::ECKeyXmlFormat 枚举. C++ 中椭圆曲线密钥的 XML 格式。"
 type: docs
 weight: 5500
 url: /zh/cpp/system.security.cryptography/eckeyxmlformat/
@@ -22,7 +22,7 @@ enum class ECKeyXmlFormat
 | --- | --- | --- |
 | Rfc4050 | 0 | RFC-4050 格式。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

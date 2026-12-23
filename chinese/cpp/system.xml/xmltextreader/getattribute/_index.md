@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::GetAttribute 方法"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::GetAttribute 方法。返回在 C++ 中具有指定索引的属性的值。"
+description: "System::Xml::XmlTextReader::GetAttribute 方法。返回 C++ 中具有指定索引的属性的值。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.xml/xmltextreader/getattribute/
@@ -25,7 +25,7 @@ String System::Xml::XmlTextReader::GetAttribute(int32_t i) override
 
 指定属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)
@@ -43,14 +43,14 @@ String System::Xml::XmlTextReader::GetAttribute(String localName, String namespa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
-指定属性的值。如果未找到该属性，则返回 **nullptr**。此方法不会移动读取器。
+指定属性的值。如果未找到属性，则返回 **nullptr**。此方法不会移动读取器。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)
@@ -68,13 +68,13 @@ String System::Xml::XmlTextReader::GetAttribute(String name) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性的限定名称。 |
+| name | 字符串 | 属性的限定名称。 |
 
 ### ReturnValue
 
 指定属性的值。如果未找到属性，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

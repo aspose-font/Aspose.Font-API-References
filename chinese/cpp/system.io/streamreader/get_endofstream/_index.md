@@ -2,7 +2,7 @@
 title: "System::IO::StreamReader::get_EndOfStream 方法"
 linktitle: "get_EndOfStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamReader::get_EndOfStream 方法。 在 C++ 中返回一个指示是否已到达流末尾的值。"
+description: "System::IO::StreamReader::get_EndOfStream 方法。返回一个值，指示在 C++ 中是否已到达流的末尾。"
 type: docs
 weight: 700
 url: /zh/cpp/system.io/streamreader/get_endofstream/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamreader/get_endofstream/
 bool System::IO::StreamReader::get_EndOfStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StreamReader](../)
 * Namespace [System::IO](../../)

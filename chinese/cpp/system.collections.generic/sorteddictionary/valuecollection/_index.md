@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::ValueCollection typedef"
 linktitle: "ValueCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::ValueCollection typedef。 C++ 中的值集合类型。"
+description: "System::Collections::Generic::SortedDictionary::ValueCollection typedef. C++ 中的值集合类型。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.collections.generic/sorteddictionary/valuecollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/valuecollection/
 typedef ICollection<TValue> System::Collections::Generic::SortedDictionary< TKey, TValue >::ValueCollection
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedDictionary](../)
 * Namespace [System::Collections::Generic](../../)

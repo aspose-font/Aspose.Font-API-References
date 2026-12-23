@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/reverse_iterator/
 typedef list_t::reverse_iterator System::Collections::Generic::LinkedList< T >::reverse_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

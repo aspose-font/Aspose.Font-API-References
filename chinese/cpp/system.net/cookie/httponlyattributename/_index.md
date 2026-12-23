@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/httponlyattributename/
 static const String System::Net::Cookie::HttpOnlyAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

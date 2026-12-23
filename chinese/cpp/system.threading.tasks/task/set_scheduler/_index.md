@@ -2,21 +2,21 @@
 title: "System::Threading::Tasks::Task::set_Scheduler 方法"
 linktitle: "set_Scheduler"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::set_Scheduler 方法。设置与此任务关联的调度程序（C++）。"
+description: "System::Threading::Tasks::Task::set_Scheduler 方法。设置与此任务关联的调度程序（在 C++ 中）。"
 type: docs
-weight: 2200
+weight: 2300
 url: /zh/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method
 
 
-设置与此任务关联的调度器。
+设置与此任务关联的调度程序。
 
 ```cpp
 void System::Threading::Tasks::Task::set_Scheduler(const SharedPtr<TaskScheduler> &scheduler)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../../taskscheduler/)

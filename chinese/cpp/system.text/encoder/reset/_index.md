@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/encoder/reset/
 virtual void System::Text::Encoder::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Text](../../)

@@ -2,7 +2,7 @@
 title: "System::Uri::get_IsLoopback 方法"
 linktitle: "get_IsLoopback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_IsLoopback 方法。确定当前对象表示的 URI 是否引用本地主机，适用于 C++。"
+description: "System::Uri::get_IsLoopback 方法。确定当前对象表示的 URI 是否引用本地主机，在 C++ 中。"
 type: docs
 weight: 1400
 url: /zh/cpp/system/uri/get_isloopback/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_isloopback/
 bool System::Uri::get_IsLoopback() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

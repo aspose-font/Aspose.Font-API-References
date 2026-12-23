@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::IntersectClip 方法"
 linktitle: "IntersectClip"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::IntersectClip 方法。将此对象的剪裁区域更新为当前剪裁区域与指定剪裁区域在 C++ 中的交集。"
+description: "System::Drawing::Graphics::IntersectClip 方法。将此对象的剪裁区域更新为当前剪裁区域与指定剪裁区域的交集（在 C++ 中）。"
 type: docs
 weight: 6200
 url: /zh/cpp/system.drawing/graphics/intersectclip/
@@ -19,12 +19,11 @@ void System::Drawing::Graphics::IntersectClip(const System::SharedPtr<Region> &r
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 区域 | const System::SharedPtr\<Region\>\& | 要进行交集的区域 |
+| region | const System::SharedPtr\<Region\>\& | 要进行交集的区域 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,9 +39,9 @@ void System::Drawing::Graphics::IntersectClip(System::Drawing::Rectangle rect)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | System::Drawing::Rectangle | 要进行交集的矩形 |
+| rect | System::Drawing::Rectangle | 要相交的矩形 |
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../rectangle/)
 * Class [Graphics](../)
@@ -60,9 +59,9 @@ void System::Drawing::Graphics::IntersectClip(System::Drawing::RectangleF rect)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | System::Drawing::RectangleF | 要进行交集的矩形 |
+| rect | System::Drawing::RectangleF | 要相交的矩形 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Class [Graphics](../)

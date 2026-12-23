@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemiostreambuf/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::char_type = Elem
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format 方法"
 linktitle: "get_Format"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format 方法。获取子表格式（C++）。"
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format 方法。获取 C++ 中的子表格式。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_format/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_f
 uint16_t Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_Format() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfCMapSubtableDescription](../)
 * Class [TtfCMapTable](../../)

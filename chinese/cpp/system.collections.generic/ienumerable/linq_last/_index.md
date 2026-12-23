@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Last method"
+title: "System::Collections::Generic::IEnumerable::LINQ_Last 方法"
 linktitle: "LINQ_Last"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Last method. 返回 C++ 中序列的最后一个元素。"
+description: "System::Collections::Generic::IEnumerable::LINQ_Last 方法。返回序列在 C++ 中的最后一个元素。"
 type: docs
-weight: 1800
+weight: 2000
 url: /zh/cpp/system.collections.generic/ienumerable/linq_last/
 ---
 ## IEnumerable::LINQ_Last method
@@ -21,7 +21,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_Last()
 
 序列中的最后一个元素。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)

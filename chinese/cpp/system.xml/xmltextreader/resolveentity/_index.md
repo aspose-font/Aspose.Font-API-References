@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmltextreader/resolveentity/
 void System::Xml::XmlTextReader::ResolveEntity() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

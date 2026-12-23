@@ -19,9 +19,9 @@ void System::Net::Sockets::Socket::set_Ttl(int16_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int16_t | 必须设置的值。 |
+| value | int16_t | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

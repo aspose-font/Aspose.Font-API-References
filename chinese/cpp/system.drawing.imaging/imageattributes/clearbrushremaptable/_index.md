@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable 方法"
 linktitle: "ClearBrushRemapTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ClearBrushRemapTable 方法。未在 C++ 中实现。"
+description: "System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable 方法。未在 C++ 中实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.imaging/imageattributes/clearbrushremaptable/
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [ImageAttributes](../)
 * Namespace [System::Drawing::Imaging](../../)

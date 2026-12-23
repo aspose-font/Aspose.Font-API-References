@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content 方法"
 linktitle: "get_Content"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content 方法。返回 XmlSchemaSimpleContentRestriction 或 XmlSchemaSimpleContentExtension 之一（C++）。"
+description: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content 方法。返回 XmlSchemaSimpleContentRestriction 或 XmlSchemaSimpleContentExtension 之一（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemasimplecontent/get_content/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaSimpleContent::get_Con
 
 ### ReturnValue
 
-包含在 [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) 或 [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/) 类中的内容。
+该内容包含在 [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) 或 [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/) 类中。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaContent](../../xmlschemacontent/)

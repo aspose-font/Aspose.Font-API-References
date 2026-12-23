@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.factories/textutilsfactory/textutilsfactory/
 Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextUtilsFactory](../)
 * Namespace [Aspose::Font::Factories](../../)

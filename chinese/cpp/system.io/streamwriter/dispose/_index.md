@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Dispose method"
+title: "System::IO::StreamWriter::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamWriter::Dispose 方法。释放当前对象使用的所有资源并在 C++ 中关闭底层流。"
+description: "System::IO::StreamWriter::Dispose 方法。释放当前对象使用的所有资源并关闭底层流（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/streamwriter/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamwriter/dispose/
 virtual void System::IO::TextWriter::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)

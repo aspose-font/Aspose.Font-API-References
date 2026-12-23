@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::ProtocolFamily 枚举"
 linktitle: "ProtocolFamily"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::ProtocolFamily enum. 枚举 C++ 中的协议族."
+description: "System::Net::Sockets::ProtocolFamily 枚举。枚举 C++ 中的协议族。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.sockets/protocolfamily/
@@ -20,18 +20,18 @@ enum class ProtocolFamily
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 未知 | n/a | 未知协议. |
-| 未指定 | n/a | 未指定的协议. |
-| Unix | n/a | Unix 本地主机协议. |
-| InterNetwork | n/a | IPv4. |
-| ImpLink | n/a | ARPANET IMP 协议. |
-| Pup | n/a | PUP 协议. |
-| Chaos | n/a | MIT CHAOS 协议. |
-| NS | n/a | Xerox NS 协议. |
-| Ipx | n/a | IPX 或 SPX 协议. |
-| Iso | n/a | ISO 协议. |
-| Osi | n/a | OSI 协议. |
-| Ecma | n/a | 欧洲计算机制造商协会 (ECMA) 协议. |
+| 未知 | n/a | 未知协议。 |
+| 未指定 | n/a | 未指定的协议。 |
+| Unix | n/a | Unix 本地到主机协议。 |
+| InterNetwork | n/a | IPv4。 |
+| ImpLink | n/a | ARPANET IMP 协议。 |
+| Pup | n/a | PUP 协议。 |
+| Chaos | n/a | MIT CHAOS 协议。 |
+| NS | n/a | Xerox NS 协议。 |
+| Ipx | n/a | IPX 或 SPX 协议。 |
+| Iso | n/a | ISO 协议。 |
+| Osi | n/a | OSI 协议。 |
+| Ecma | n/a | 欧洲计算机制造商协会 (ECMA) 协议。 |
 | DataKit | n/a | DataKit 协议。 |
 | Ccitt | n/a | CCITT 协议，例如 X.25。 |
 | Sna | n/a | IBM SNA 协议。 |
@@ -44,15 +44,15 @@ enum class ProtocolFamily
 | VoiceView | n/a | VoiceView 协议。 |
 | FireFox | n/a | FireFox 协议。 |
 | Banyan | n/a | Banyan 协议。 |
-| Atm | n/a | 本地 ATM 服务协议。 |
+| Atm | n/a | 本机 ATM 服务协议。 |
 | InterNetworkV6 | n/a | IPv6. |
-| 集群 | n/a | Microsoft Cluster 产品协议。 |
+| 集群 | n/a | Microsoft 集群产品协议。 |
 | Ieee12844 | n/a | IEEE 1284.4 工作组协议。 |
 | Irda | n/a | IrDA 协议。 |
 | NetworkDesigners | n/a | Network Designers OSI 网关启用协议。 |
 | Max | n/a | MAX 协议。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

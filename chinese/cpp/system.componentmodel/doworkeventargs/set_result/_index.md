@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/doworkeventargs/set_result/
 void System::ComponentModel::DoWorkEventArgs::set_Result(const SharedPtr<System::Object> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

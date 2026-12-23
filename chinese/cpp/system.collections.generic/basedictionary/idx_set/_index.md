@@ -19,10 +19,10 @@ void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const key_t\& | 要设置值的键。 |
-| 值 | mapped_t | 要设置的值。 |
+| key | const key_t\& | 要设置值的键。 |
+| value | mapped_t | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

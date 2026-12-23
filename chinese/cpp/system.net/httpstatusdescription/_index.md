@@ -1,10 +1,10 @@
 ---
-title: "System::Net::HttpStatusDescription class"
+title: "System::Net::HttpStatusDescription 类"
 linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpStatusDescription class。包含用于在 C++ 中获取 HTTP 状态字符串表示的实用方法。"
+description: "System::Net::HttpStatusDescription 类。包含在 C++ 中获取 HTTP 状态字符串表示的实用方法。"
 type: docs
-weight: 1800
+weight: 1900
 url: /zh/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class
@@ -23,7 +23,7 @@ class HttpStatusDescription : public System::Object
 | static [Get](./get/)(HttpStatusCode) | RTTI 信息。 |
 | static [Get](./get/)(int32_t) | 返回指定 HTTP 状态码的字符串描述。 |
 | [HttpStatusDescription](./httpstatusdescription/)() | 已删除的默认构造函数。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Net](../)

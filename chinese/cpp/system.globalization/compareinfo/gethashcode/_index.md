@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/compareinfo/gethashcode/
 ## CompareInfo::GetHashCode() const method
 
 
-C# [Object.GetHashCode()](../../../system/object/gethashcode/) 方法的类似实现。支持对自定义对象进行哈希处理。
+相当于 C# 的 [Object.GetHashCode()](../../../system/object/gethashcode/) 方法。支持对自定义对象进行哈希。
 
 ```cpp
 int System::Globalization::CompareInfo::GetHashCode() const override
@@ -21,7 +21,7 @@ int System::Globalization::CompareInfo::GetHashCode() const override
 
 由相应类计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
@@ -38,14 +38,14 @@ virtual int System::Globalization::CompareInfo::GetHashCode(const String &value,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 输入字符串。 |
+| value | const String\& | 输入字符串。 |
 | options | CompareOptions | [String](../../../system/string/) 比较选项。 |
 
 ### ReturnValue
 
 哈希码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)

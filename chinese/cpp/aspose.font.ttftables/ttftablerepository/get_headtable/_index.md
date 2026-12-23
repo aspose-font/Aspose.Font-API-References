@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable 方法"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable method"
 linktitle: "get_HeadTable"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable 方法。获取 C++ 中的 head 表。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_headtable/
 System::SharedPtr<TtfHeadTable> Aspose::Font::TtfTables::TtfTableRepository::get_HeadTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfHeadTable](../../ttfheadtable/)

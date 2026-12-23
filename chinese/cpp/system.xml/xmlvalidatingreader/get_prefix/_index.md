@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Prefix method"
+title: "System::Xml::XmlValidatingReader::get_Prefix 方法"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlValidatingReader::get_Prefix 方法。返回与当前节点关联的命名空间前缀（在 C++ 中）。"
+description: "System::Xml::XmlValidatingReader::get_Prefix 方法。返回与当前节点关联的命名空间前缀（C++）。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.xml/xmlvalidatingreader/get_prefix/
@@ -21,7 +21,7 @@ String System::Xml::XmlValidatingReader::get_Prefix() override
 
 与当前节点关联的命名空间前缀。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)

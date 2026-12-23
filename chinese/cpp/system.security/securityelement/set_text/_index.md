@@ -19,9 +19,9 @@ void System::Security::SecurityElement::set_Text(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 标签内部文本。 |
+| value | const String\& | 标签内部文本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

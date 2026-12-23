@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SimpleEnumerator::CloneIterator 方法"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SimpleEnumerator::CloneIterator 方法。在 C++ 中克隆当前迭代器。"
+description: "System::Collections::Generic::SimpleEnumerator::CloneIterator 方法。克隆 C++ 中的当前迭代器。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/simpleenumerator/cloneiterator/
@@ -19,9 +19,9 @@ System::Details::VirtualizedIteratorBase<Element> * System::Collections::Generic
 
 ### ReturnValue
 
-当前迭代器的副本.
+当前迭代器的副本。
 
-## 另见
+## 另请参阅
 
 * Class [SimpleEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

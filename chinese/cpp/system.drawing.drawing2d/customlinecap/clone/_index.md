@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Drawing2D::CustomLineCap::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::Clone 方法。返回当前对象的副本（C++）。"
+description: "System::Drawing::Drawing2D::CustomLineCap::Clone 方法。返回当前对象在 C++ 中的副本。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.drawing2d/customlinecap/clone/
@@ -16,10 +16,9 @@ url: /zh/cpp/system.drawing.drawing2d/customlinecap/clone/
 virtual SharedPtr<CustomLineCap> System::Drawing::Drawing2D::CustomLineCap::Clone()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CustomLineCap](../)
 * Class [CustomLineCap](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

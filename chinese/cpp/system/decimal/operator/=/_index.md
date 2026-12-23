@@ -2,7 +2,7 @@
 title: "System::Decimal::operator/= 方法"
 linktitle: "operator/="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::operator/= 方法。 在 C++ 中，将当前对象的值除以指定对象的值的结果赋给当前对象。"
+description: "System::Decimal::operator/= 方法。在 C++ 中，将当前对象的值除以指定对象的值后得到的结果赋给当前对象。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/decimal/operator/=/
@@ -25,9 +25,8 @@ Decimal & System::Decimal::operator/=(const Decimal &d)
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

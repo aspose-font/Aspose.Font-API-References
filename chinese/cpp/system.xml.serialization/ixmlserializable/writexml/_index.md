@@ -19,9 +19,9 @@ virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 写入器 | System::SharedPtr\<System::Xml::XmlWriter\> | 用于写入当前对象的 XML 表示的流 |
+| writer | System::SharedPtr\<System::Xml::XmlWriter\> | 写入当前对象的 XML 表示的流 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)

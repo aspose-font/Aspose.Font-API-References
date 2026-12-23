@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex 方法"
 linktitle: "GetGlyphIndex"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex 方法。获取按字形名称的字形索引，在 C++ 中。"
+description: "Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex 方法。获取按字形名称的字形索引（C++）。"
 type: docs
 weight: 1400
 url: /zh/cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
@@ -13,19 +13,19 @@ url: /zh/cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
 获取按字形名称的字形索引。
 
 ```cpp
-uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(System::String glyphName)
+uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(const System::String &glyphName)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphName | System::String | 字形名称。 |
+| glyphName | const System::String\& | 字形名称。 |
 
 ### ReturnValue
 
-字形索引。当此字体文件的字形未提供 PostScript 名称信息时，返回索引 0，即未定义字形或 \".notdef\" 字形。
+字形索引。当此字体文件的字形未提供 PostScript 名称信息时，返回索引 0，即未定义字形或 ".notdef" 字形。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfPostTable](../)

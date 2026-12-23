@@ -21,7 +21,7 @@ System::SharedPtr<ICredentials> System::Net::Http::HttpClientHandler::get_Creden
 
 身份验证信息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../../system.net/icredentials/)

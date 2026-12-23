@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::ValidationEventArgs::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::ValidationEventArgs::Ptr typedef。此别名表示指向该类实例的共享指针（C++）。"
+description: "System::Xml::Schema::ValidationEventArgs::Ptr typedef。此类实例的共享指针别名（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/validationeventargs/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/validationeventargs/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::ValidationEventArgs::Ptr =  SharedPtr<ValidationEventArgs>
+using System::Xml::Schema::ValidationEventArgs::Ptr = SharedPtr<ValidationEventArgs>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValidationEventArgs](../)
 * Namespace [System::Xml::Schema](../../)

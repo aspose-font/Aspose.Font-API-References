@@ -19,9 +19,9 @@ void System::Net::HttpWebRequest::set_Headers(System::SharedPtr<WebHeaderCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<WebHeaderCollection\> | 要设置的 HTTP 标头集合。 |
+| value | System::SharedPtr\<WebHeaderCollection\> | 要设置的 HTTP 标头集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

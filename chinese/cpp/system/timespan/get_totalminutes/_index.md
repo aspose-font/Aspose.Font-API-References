@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/get_totalminutes/
 double System::TimeSpan::get_TotalMinutes() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

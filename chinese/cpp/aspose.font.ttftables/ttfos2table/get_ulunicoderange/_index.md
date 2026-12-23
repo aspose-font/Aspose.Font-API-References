@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_ulunicoderange/
 System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TtfOs2Table](../)

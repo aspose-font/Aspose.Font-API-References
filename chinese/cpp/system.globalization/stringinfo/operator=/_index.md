@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/stringinfo/operator=/
 StringInfo & System::Globalization::StringInfo::operator=(const StringInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

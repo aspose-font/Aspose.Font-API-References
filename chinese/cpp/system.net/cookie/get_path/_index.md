@@ -21,7 +21,7 @@ String System::Net::Cookie::get_Path() const
 
 'Path' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

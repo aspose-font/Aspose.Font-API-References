@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::InsertAfter 方法"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::InsertAfter 方法。在 C++ 中将指定节点紧接在指定的参考节点之后插入。"
+description: "System::Xml::XmlNode::InsertAfter 方法。在 C++ 中将指定节点立即插入到指定参考节点之后。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.xml/xmlnode/insertafter/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnode/insertafter/
 ## XmlNode::InsertAfter method
 
 
-在指定的参考节点之后立即插入指定的节点。
+在指定的参考节点之后立即插入指定节点。
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertAfter(SharedPtr<XmlNode> newChild, SharedPtr<XmlNode> refChild)
@@ -26,7 +26,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertAfter(SharedPtr<XmlNode> 
 
 正在插入的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../)

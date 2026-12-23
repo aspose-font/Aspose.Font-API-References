@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_accessible/
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Accessible() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspKeyContainerInfo](../)
 * Namespace [System::Security::Cryptography](../../)

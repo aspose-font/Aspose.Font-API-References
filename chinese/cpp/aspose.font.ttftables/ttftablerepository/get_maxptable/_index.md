@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable 方法"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable method"
 linktitle: "get_MaxpTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable 方法。获取 maxp 表（C++）。"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable 方法。获取 C++ 中的 maxp 表。"
 type: docs
 weight: 1200
 url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_maxptable/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_maxptable/
 System::SharedPtr<TtfMaxpTable> Aspose::Font::TtfTables::TtfTableRepository::get_MaxpTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfMaxpTable](../../ttfmaxptable/)

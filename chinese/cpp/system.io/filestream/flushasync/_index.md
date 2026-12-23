@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::FlushAsync 方法"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::FlushAsync 方法。异步清除此流的所有缓冲区，使任何缓冲的数据写入底层设备，并在 C++ 中监视取消请求。"
+description: "System::IO::FileStream::FlushAsync 方法。异步清除此流的所有缓冲区，使任何缓冲数据写入底层设备，并在 C++ 中监视取消请求。"
 type: docs
 weight: 500
 url: /zh/cpp/system.io/filestream/flushasync/
@@ -19,13 +19,13 @@ TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\& | 用于监视取消请求的令牌。 |
+| cancellationToken | const Threading::CancellationToken\\& | 用于监视取消请求的令牌。 |
 
 ### ReturnValue
 
 表示异步刷新操作的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)

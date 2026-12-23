@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/istreamfontparser/parse/
 virtual void Aspose::Font::IStreamFontParser::Parse()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IStreamFontParser](../)
 * Namespace [Aspose::Font](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch 方法"
 linktitle: "GetTerrestrialBranch"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch 方法。获取地支（C++）。"
+description: "System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch 方法。获取 C++ 中的地支。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/eastasianlunisolarcalendar/getterrestrialbranch/
@@ -19,13 +19,13 @@ int System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch(int 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sexagenary_year | int | 数字范围为 1 到 60。 |
+| sexagenary_year | int | 数字从 1 到 60。 |
 
 ### ReturnValue
 
-数字范围为 1 到 12。
+数字从 1 到 12。
 
-## 另见
+## 另请参阅
 
 * Class [EastAsianLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/buildversioninfo/get_product/
 static System::String Aspose::Font::BuildVersionInfo::get_Product()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [BuildVersionInfo](../)

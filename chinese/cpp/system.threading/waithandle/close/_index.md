@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::Close method"
+title: "System::Threading::WaitHandle::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::WaitHandle::Close method. 在 C++ 中释放与句柄关联的任何资源。"
+description: "System::Threading::WaitHandle::Close 方法。释放与句柄关联的任何资源（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.threading/waithandle/close/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.threading/waithandle/close/
 ## WaitHandle::Close method
 
 
-释放与句柄关联的任何资源。
+释放与句柄关联的所有资源。
 
 ```cpp
 virtual void System::Threading::WaitHandle::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

@@ -2,7 +2,7 @@
 title: "System::Data::DataColumnCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::DataColumnCollection::idx_get 方法。在 C++ 中按索引获取列。"
+description: "System::Data::DataColumnCollection::idx_get 方法. 根据索引获取列（在 C++ 中）."
 type: docs
 weight: 200
 url: /zh/cpp/system.data/datacolumncollection/idx_get/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.data/datacolumncollection/idx_get/
 ## DataColumnCollection::idx_get method
 
 
-按索引获取列。
+根据索引获取列。
 
 ```cpp
 System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const int32_t index)
@@ -19,13 +19,13 @@ System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | const int32_t | 要检索的列索引。 |
+| index | const int32_t | 要检索的列的[Index](../../../system/index/). |
 
 ### ReturnValue
 
-指定索引的列。
+指定索引的列.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataColumn](../../datacolumn/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_second/
 int System::DateTimeOffset::get_Second() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

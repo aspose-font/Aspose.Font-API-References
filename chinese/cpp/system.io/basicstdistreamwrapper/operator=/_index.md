@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/basicstdistreamwrapper/operator=/
 BasicSTDIStreamWrapper & System::IO::BasicSTDIStreamWrapper<T, typename>::operator=(const BasicSTDIStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSTDIStreamWrapper](../)
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

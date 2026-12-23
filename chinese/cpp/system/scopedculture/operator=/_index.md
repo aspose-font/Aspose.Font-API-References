@@ -16,9 +16,8 @@ url: /zh/cpp/system/scopedculture/operator=/
 ScopedCulture & System::ScopedCulture::operator=(const ScopedCulture &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ScopedCulture](../)
 * Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ConvertAll 方法"
+title: "System::Collections::Generic::List::ConvertAll method"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::ConvertAll 方法。创建一个将元素转换为不同类型的列表（C++）。"
+description: "System::Collections::Generic::List::ConvertAll method. 在 C++ 中创建一个将元素转换为不同类型的列表。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.generic/list/convertall/
@@ -27,12 +27,11 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 ### ReturnValue
 
-一个新创建的已转换元素列表。
+新创建的已转换元素列表。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

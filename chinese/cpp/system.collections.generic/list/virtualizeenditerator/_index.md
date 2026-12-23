@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::List
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

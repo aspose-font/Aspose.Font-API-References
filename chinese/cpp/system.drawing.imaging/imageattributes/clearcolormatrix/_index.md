@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::ClearColorMatrix(ColorAdjustType
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

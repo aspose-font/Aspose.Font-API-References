@@ -21,7 +21,7 @@ bool System::Diagnostics::ProcessStartInfo::get_RedirectStandardError() const
 
 如果为 true，则错误输出被重定向；否则不重定向。
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredresulttaskawaitable/confi
 System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T>::ConfiguredResultTaskAwaitable(const RTaskPtr<T> &task, bool continueOnCapturedContext)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../../system/rtaskptr/)
 * Class [ConfiguredResultTaskAwaitable](../)

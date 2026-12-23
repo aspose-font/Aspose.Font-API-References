@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform 构造函数"
+title: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform constructor"
 linktitle: "XslCompiledTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform 构造函数。初始化 XslCompiledTransform 类在 C++ 中的新实例。"
+description: "System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform 构造函数。 在 C++ 中初始化 XslCompiledTransform 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.xsl/xslcompiledtransform/xslcompiledtransform/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.xsl/xslcompiledtransform/xslcompiledtransform/
 System::Xml::Xsl::XslCompiledTransform::XslCompiledTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XslCompiledTransform](../)
 * Namespace [System::Xml::Xsl](../../)

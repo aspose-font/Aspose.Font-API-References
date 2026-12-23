@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::CalendarWeekRule 枚举"
+title: "System::Globalization::CalendarWeekRule enum"
 linktitle: "CalendarWeekRule"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::CalendarWeekRule 枚举。如何在 C++ 中确定一年中的第一周。"
@@ -20,11 +20,11 @@ enum class CalendarWeekRule : int32_t
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| FirstDay | 0 | 一年中的第一天标志着第一周的开始。 |
-| FirstFullWeek | 1 | 一年中的第一完整周即为第一周。 |
-| FirstFourDayWeek | 2 | 一年中前四天构成的周是第一周。 |
+| FirstDay | 0 | 一年中的第一天开始第一周。 |
+| FirstFullWeek | 1 | 一年中的第一完整周是第一周。 |
+| FirstFourDayWeek | 2 | 一年中前四天的那一周是第一周。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

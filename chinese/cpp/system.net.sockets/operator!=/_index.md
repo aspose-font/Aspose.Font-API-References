@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "如何在 C++ 中使用 operator!= 方法。"
+description: "如何在 C++ 中使用 class 的 operator!= 方法。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.net.sockets/operator!=/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/operator!=/
 bool System::Net::Sockets::operator!=(IPPacketInformation left, IPPacketInformation right)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPPacketInformation](../ippacketinformation/)
 * Namespace [System::Net::Sockets](../)

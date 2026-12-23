@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_OSSupportsIPv4 方法"
 linktitle: "get_OSSupportsIPv4"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_OSSupportsIPv4 方法。返回一个值，指示操作系统和网络适配器是否支持 IPv4（C++）。"
+description: "System::Net::Sockets::Socket::get_OSSupportsIPv4 方法。返回一个值，指示操作系统和网络适配器在 C++ 中是否支持 IPv4。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.sockets/socket/get_ossupportsipv4/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/get_ossupportsipv4/
 ## Socket::get_OSSupportsIPv4 method
 
 
-返回一个指示操作系统和网络适配器是否支持 IPv4 的值。
+返回一个值，指示操作系统和网络适配器是否支持 IPv4。
 
 ```cpp
 static bool System::Net::Sockets::Socket::get_OSSupportsIPv4()
@@ -21,7 +21,7 @@ static bool System::Net::Sockets::Socket::get_OSSupportsIPv4()
 
 一个指示操作系统和网络适配器是否支持 IPv4 的值。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

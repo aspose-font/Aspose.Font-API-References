@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Size::Size 构造函数"
+title: "System::Drawing::Size::Size constructor"
 linktitle: "Size"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Size::Size 构造函数。在 C++ 中构造一个新的 Size 对象，并将其宽度和高度值初始化为 0。"
+description: "System::Drawing::Size::Size 构造函数。构造一个新的 Size 对象，并在 C++ 中将其宽度和高度值初始化为 0。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/size/size/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/size/size/
 System::Drawing::Size::Size()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
@@ -24,7 +24,7 @@ System::Drawing::Size::Size()
 ## Size::Size(const Point\&) constructor
 
 
-构造一个新的 [Size](../) 对象，并分别使用指定点的 X 和 Y 坐标值来初始化宽度和高度。
+构造一个新的 [Size](../) 对象，并将其宽度和高度值分别初始化为指定点的 X 和 Y 坐标的值。
 
 ```cpp
 System::Drawing::Size::Size(const Point &point)
@@ -33,9 +33,9 @@ System::Drawing::Size::Size(const Point &point)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| point | const Point\& | 一个 [Point](../../point/) 对象，其 X 和 Y 坐标用于初始化正在创建的 [Size](../) 对象的宽度和高度值 |
+| point | const Point\& | 一个 [Point](../../point/) 对象，其 X 和 Y 坐标用于初始化正在创建的 [Size](../) 对象的宽度和高度值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../point/)
 * Class [Size](../)
@@ -53,10 +53,10 @@ System::Drawing::Size::Size(int width, int height)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| width | int | 宽度的值 |
-| height | int | 高度的值 |
+| 宽度 | int | 宽度的值。 |
+| 高度 | int | 高度的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

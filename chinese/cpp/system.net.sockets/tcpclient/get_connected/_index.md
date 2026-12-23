@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::get_Connected 方法"
 linktitle: "get_Connected"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpClient::get_Connected 方法。返回一个值，指示在 C++ 中套接字是否已连接到远程主机。"
+description: "System::Net::Sockets::TcpClient::get_Connected 方法。返回一个值，指示套接字是否已连接到远程主机（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.sockets/tcpclient/get_connected/
@@ -21,7 +21,7 @@ bool System::Net::Sockets::TcpClient::get_Connected()
 
 一个值，指示套接字是否已连接到远程主机。
 
-## 另见
+## 另请参阅
 
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)

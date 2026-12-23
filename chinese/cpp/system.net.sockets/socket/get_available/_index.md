@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_Available 方法"
 linktitle: "get_Available"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::get_Available 方法。获取从网络接收的字节数以及可供读取的字节数（C++）。"
+description: "System::Net::Sockets::Socket::get_Available 方法。获取从网络接收的字节数以及在 C++ 中可供读取的字节数。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.net.sockets/socket/get_available/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/get_available/
 ## Socket::get_Available method
 
 
-获取从网络接收的字节数以及可供读取的字节数。
+获取从网络接收的字节数和可供读取的字节数。
 
 ```cpp
 int32_t System::Net::Sockets::Socket::get_Available()
@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::Socket::get_Available()
 
 从网络接收的字节数以及可供读取的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

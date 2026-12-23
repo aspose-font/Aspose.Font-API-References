@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetEncoding 方法"
 linktitle: "GetEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::GetEncoding 方法。 在 C++ 中通过名称获取编码。"
+description: "System::Text::Encoding::GetEncoding 方法。通过名称获取编码，在 C++ 中使用。"
 type: docs
 weight: 4100
 url: /zh/cpp/system.text/encoding/getencoding/
@@ -25,7 +25,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name)
 
 [Encoding](../) of specified name.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [String](../../../system/string/)
@@ -45,14 +45,14 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | name | const String\& | [Encoding](../) 名称。 |
-| encoder_fallback | const EncoderFallbackPtr\& | 用于编码的回退。 |
+| encoder_fallback | const EncoderFallbackPtr\& | 用于编码的回退方案。 |
 | decoder_fallback | const DecoderFallbackPtr\& | 用于解码的回退。 |
 
 ### ReturnValue
 
 [Encoding](../) of specified name.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [String](../../../system/string/)
@@ -73,13 +73,13 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| codepage | int | 代码页编号。 |
+| 代码页 | int | 代码页编号。 |
 
 ### ReturnValue
 
 [Encoding](../) of specified codepage.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [Encoding](../)
@@ -97,15 +97,15 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const Encod
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| codepage | int | 代码页编号。 |
-| encoder_fallback | const EncoderFallbackPtr\& | 用于编码的回退。 |
+| 代码页 | int | 代码页编号。 |
+| encoder_fallback | const EncoderFallbackPtr\& | 用于编码的回退方案。 |
 | decoder_fallback | const DecoderFallbackPtr\& | 用于解码的回退。 |
 
 ### ReturnValue
 
 [Encoding](../) of specified codepage.
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Typedef [EncoderFallbackPtr](../../../system/encoderfallbackptr/)

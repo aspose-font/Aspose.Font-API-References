@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFont::get_FontStyle 方法"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::IFont::get_FontStyle 方法。获取字体样式。这是在 C++ 中以通用类型计算并表示的值。"
+description: "Aspose::Font::IFont::get_FontStyle 方法。获取 字体 样式。这是在 C++ 中计算并以通用类型表示的值。"
 type: docs
 weight: 800
 url: /zh/cpp/aspose.font/ifont/get_fontstyle/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifont/get_fontstyle/
 virtual Aspose::Font::FontStyle Aspose::Font::IFont::get_FontStyle()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../fontstyle/)
 * Class [IFont](../)

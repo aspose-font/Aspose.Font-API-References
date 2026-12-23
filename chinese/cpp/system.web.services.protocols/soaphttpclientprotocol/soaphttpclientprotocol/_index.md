@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/soaphttpclient
 System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SoapHttpClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

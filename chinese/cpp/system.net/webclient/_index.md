@@ -2,9 +2,9 @@
 title: "System::Net::WebClient 类"
 linktitle: "WebClient"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebClient 类。WebClient 提供用于发送和接收数据的通用方法。该类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Net::WebClient 类。WebClient 提供用于发送和接收数据的通用方法。该类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
-weight: 3500
+weight: 3600
 url: /zh/cpp/system.net/webclient/
 ---
 ## WebClient class
@@ -29,7 +29,7 @@ class WebClient : public System::ComponentModel::Component
 | [set_UseDefaultCredentials](./set_usedefaultcredentials/)(bool) | 未实现。 |
 | [WebClient](./webclient/)() | RTTI 信息。 |
 | [~WebClient](./~webclient/)() | 销毁当前实例。 |
-## 另见
+## 另请参阅
 
 * Class [Component](../../system.componentmodel/component/)
 * Namespace [System::Net](../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr 方法"
+title: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr 方法。将第 n 个模板参数设置为弱指针（而非共享）。允许在 C++ 中将容器中的指针切换为弱模式。"
+description: "Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr method. 将第 n 个模板参数设置为弱指针（而不是共享）。允许在 C++ 中将容器中的指针切换为弱模式。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.glyphs/glyphidlist/settemplateweakptr/
@@ -21,7 +21,7 @@ void Aspose::Font::Glyphs::GlyphIdList::SetTemplateWeakPtr(uint32_t argument) ov
 | --- | --- | --- |
 | 参数 | uint32_t | 要视为弱指针的模板参数的索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [GlyphIdList](../)
 * Namespace [Aspose::Font::Glyphs](../../)

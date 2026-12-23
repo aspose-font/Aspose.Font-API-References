@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues 方法"
 linktitle: "get_OtherBlues"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues 方法。获取/设置 C++ 中的 OtherBlues。"
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues 方法。获取/设置 OtherBlues（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_otherblues/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_otherblues
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_OtherBlues()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateDictDataProvider](../)

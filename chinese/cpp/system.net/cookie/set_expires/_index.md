@@ -19,9 +19,9 @@ void System::Net::Cookie::set_Expires(DateTime value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | DateTime | 必须设置的值。 |
+| value | DateTime | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Cookie](../)

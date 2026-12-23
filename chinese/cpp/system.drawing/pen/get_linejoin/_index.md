@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_LineJoin 方法"
 linktitle: "get_LineJoin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pen::get_LineJoin 方法。返回一个值，指示此 Pen 对象绘制的线条如何连接（C++）。"
+description: "System::Drawing::Pen::get_LineJoin 方法。返回一个值，指示此 Pen 对象绘制的线条在 C++ 中如何连接。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing/pen/get_linejoin/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/get_linejoin/
 Drawing2D::LineJoin System::Drawing::Pen::get_LineJoin() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [LineJoin](../../../system.drawing.drawing2d/linejoin/)
 * Class [Pen](../)

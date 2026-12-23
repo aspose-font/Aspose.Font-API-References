@@ -1,10 +1,10 @@
 ---
 title: "System::String::Copy 方法"
-linktitle: "Copy"
+linktitle: "复制"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::Copy 方法。在 C++ 中创建字符串副本。"
 type: docs
-weight: 6500
+weight: 6600
 url: /zh/cpp/system/string/copy/
 ---
 ## String::Copy method
@@ -25,9 +25,8 @@ static String System::String::Copy(const String &str)
 
 传入字符串的副本。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

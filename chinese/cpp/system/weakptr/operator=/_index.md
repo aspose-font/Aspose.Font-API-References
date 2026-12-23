@@ -10,7 +10,7 @@ url: /zh/cpp/system/weakptr/operator=/
 ## WeakPtr::operator= method
 
 
-为弱指针赋值。调用 [SmartPtr_](../smartptr_/ )的特定赋值运算符。
+为弱指针赋值。调用 [SmartPtr_](../smartptr_/ ) 的特定赋值运算符。
 
 ```cpp
 template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
@@ -23,11 +23,10 @@ template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Q\&& | 指向要复制被指对象值的指针。 |
+| value | Q\&& | 指向要复制的被指对象值的指针。 |
 
-## 另见
+## 另请参阅
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

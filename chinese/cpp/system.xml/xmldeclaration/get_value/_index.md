@@ -19,9 +19,9 @@ String System::Xml::XmlDeclaration::get_Value() override
 
 ### ReturnValue
 
-[XmlDeclaration](../) 的内容（即位于 **<?xml** 和 **?>** 之间的所有内容）。
+[XmlDeclaration](../) 的内容（即 **<?xml** 和 **?>** 之间的所有内容）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

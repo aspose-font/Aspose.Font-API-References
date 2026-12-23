@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamedNodeMap::GetNamedItem 方法"
 linktitle: "GetNamedItem"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamedNodeMap::GetNamedItem 方法。在 C++ 中，检索具有匹配的 XmlNode::get_LocalName 和 XmlNode::get_NamespaceURI 值的节点。"
+description: "System::Xml::XmlNamedNodeMap::GetNamedItem 方法。 在 C++ 中检索具有匹配的 XmlNode::get_LocalName 和 XmlNode::get_NamespaceURI 值的节点。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml/xmlnamednodemap/getnameditem/
@@ -19,14 +19,14 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String loc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 要检索的节点的本地名称。 |
-| namespaceURI | String | 要检索的节点的命名空间统一资源标识符（URI）。 |
+| localName | 字符串 | 要检索的节点的本地名称。 |
+| namespaceURI | 字符串 | 要检索的节点的命名空间统一资源标识符（URI）。 |
 
 ### ReturnValue
 
-如果未找到匹配的节点，则返回具有匹配本地名称和命名空间 URI 的 [XmlNode](../../xmlnode/) 或 **nullptr**。
+一个具有匹配本地名称和命名空间 URI 的 [XmlNode](../../xmlnode/)，如果未找到匹配的节点则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)
@@ -50,9 +50,9 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String nam
 
 ### ReturnValue
 
-如果未找到匹配的节点，则返回具有指定名称的 [XmlNode](../../xmlnode/) 或 **nullptr**。
+具有指定名称的 [XmlNode](../../xmlnode/)，如果未找到匹配的节点则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::get_BaseAddress 方法"
 linktitle: "get_BaseAddress"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClient::get_BaseAddress 方法。获取用于发送请求的资源的基地址（在 C++ 中）。"
+description: "System::Net::Http::HttpClient::get_BaseAddress 方法. 获取用于发送请求的资源的基地址（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http/httpclient/get_baseaddress/
@@ -21,7 +21,7 @@ System::SharedPtr<Uri> System::Net::Http::HttpClient::get_BaseAddress()
 
 用于发送请求的资源的基地址。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

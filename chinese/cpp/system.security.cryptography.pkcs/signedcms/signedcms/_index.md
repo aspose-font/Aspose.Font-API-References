@@ -22,7 +22,7 @@ System::Security::Cryptography::Pkcs::SignedCms::SignedCms(const SharedPtr<Conte
 | 内容 | const SharedPtr\<ContentInfo\>\& | 要签名的内容。 |
 | 分离的 | bool | 签名是否为分离的。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ContentInfo](../../contentinfo/)

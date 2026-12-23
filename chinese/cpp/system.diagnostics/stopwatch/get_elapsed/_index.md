@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Stopwatch::get_Elapsed 方法"
 linktitle: "get_Elapsed"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Stopwatch::get_Elapsed 方法。获取当前实例在 C++ 中测量的总经过时间。"
+description: "System::Diagnostics::Stopwatch::get_Elapsed 方法。获取当前实例在 C++ 中测量的总耗时。"
 type: docs
 weight: 300
 url: /zh/cpp/system.diagnostics/stopwatch/get_elapsed/
@@ -19,9 +19,9 @@ TimeSpan System::Diagnostics::Stopwatch::get_Elapsed() const
 
 ### ReturnValue
 
-一个表示当前实例测量的总经过时间的 [TimeSpan](../../../system/timespan/)。
+一个表示当前实例测量的总耗时的 [TimeSpan](../../../system/timespan/)。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Stopwatch](../)

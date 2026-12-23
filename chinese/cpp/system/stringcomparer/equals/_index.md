@@ -19,14 +19,14 @@ virtual bool System::StringComparer::Equals(String x, String y) const override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | String | 左侧字符串值。 |
-| y | String | 右侧字符串值。 |
+| x | 字符串 | 左侧字符串值。 |
+| y | 字符串 | 右侧字符串值。 |
 
 ### ReturnValue
 
 如果字符串相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [StringComparer](../)

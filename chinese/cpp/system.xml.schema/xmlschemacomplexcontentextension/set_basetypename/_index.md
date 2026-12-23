@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName 方法"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName 方法。设置此类型通过扩展派生的复合类型的名称（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName 方法。设置此类型通过扩展派生自的复合类型的名称（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_basetypename/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

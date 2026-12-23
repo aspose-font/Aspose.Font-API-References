@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringDictionary 类"
 linktitle: "StringDictionary"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringDictionary 类。字符串到字符串的字典。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Collections::Specialized::StringDictionary 类。字符串到字符串的字典。此类的对象只能使用 System::MakeObject() 函数进行分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.specialized/stringdictionary/
@@ -21,7 +21,7 @@ class StringDictionary : public System::Collections::Generic::Dictionary<String,
 | 方法 | 描述 |
 | --- | --- |
 | [idx_get](./idx_get/)(const String\&) const override | 获取特定键的值。 |
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../../system.collections.generic/dictionary/)
 * Namespace [System::Collections::Specialized](../)

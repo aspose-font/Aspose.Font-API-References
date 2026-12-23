@@ -21,7 +21,7 @@ bool System::Web::Services::Protocols::SoapHeader::get_Relay()
 
 'relay' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [SoapHeader](../)
 * Namespace [System::Web::Services::Protocols](../../)

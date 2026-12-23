@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontBBox::get_XMin 方法"
 linktitle: "get_XMin"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontBBox::get_XMin 方法。获取在 C++ 中的 XMin 值。"
+description: "Aspose::Font::FontBBox::get_XMin 方法。获取 C++ 中的 XMin 值。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font/fontbbox/get_xmin/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/fontbbox/get_xmin/
 double Aspose::Font::FontBBox::get_XMin() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FontBBox](../)
 * Namespace [Aspose::Font](../../)

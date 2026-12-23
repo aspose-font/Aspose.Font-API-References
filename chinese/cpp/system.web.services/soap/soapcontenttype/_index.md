@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/soapcontenttype/
 ## SoapContentType field
 
 
-SOAP 内容类型的字符串表示。
+SOAP 内容类型的字符串表示形式。
 
 ```cpp
 static const String System::Web::Services::Soap::SoapContentType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

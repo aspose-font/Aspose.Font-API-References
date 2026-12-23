@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::QueuePtr::QueuePtr 构造函数"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::QueuePtr::QueuePtr 构造函数。在 C++ 中构造空指针。"
+description: "System::Collections::Generic::QueuePtr::QueuePtr 构造函数。构造 C++ 中的空指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/queueptr/queueptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/queueptr/queueptr/
 System::Collections::Generic::QueuePtr<T>::QueuePtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [QueuePtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -33,9 +33,9 @@ System::Collections::Generic::QueuePtr<T>::QueuePtr(const SharedPtr<Queue<T>> &o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) 用于指向。 |
+| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) 指向。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Queue](../../queue/)

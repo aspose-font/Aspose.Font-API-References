@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::GetAmbiguousTimeOffsets 方法"
 linktitle: "GetAmbiguousTimeOffsets"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::GetAmbiguousTimeOffsets 方法。获取在 C++ 中指定的日期和时间可以映射到的 UTC 日期和时间。"
+description: "System::TimeZoneInfo::GetAmbiguousTimeOffsets 方法。获取在 C++ 中可以映射到指定日期和时间的 UTC 日期和时间。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/timezoneinfo/getambiguoustimeoffsets/
@@ -19,13 +19,13 @@ ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeO
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| date_time_offset | const DateTimeOffset\& | 日期和时间。 |
+| date_time_offset | const DateTimeOffset\\& | 日期和时间。 |
 
 ### ReturnValue
 
 [Array](../../array/) of UTC dates and times.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [TimeSpan](../../timespan/)
@@ -51,7 +51,7 @@ ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(DateTime date_t
 
 [Array](../../array/) of UTC dates and times.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [TimeSpan](../../timespan/)

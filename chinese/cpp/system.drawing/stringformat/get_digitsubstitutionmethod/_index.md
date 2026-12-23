@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/stringformat/get_digitsubstitutionmethod/
 StringDigitSubstitute System::Drawing::StringFormat::get_DigitSubstitutionMethod() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [StringDigitSubstitute](../../stringdigitsubstitute/)
 * Class [StringFormat](../)

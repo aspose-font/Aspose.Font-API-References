@@ -21,7 +21,7 @@ System::Xml::EntityHandling System::Xml::XmlValidatingReader::get_EntityHandling
 
 [EntityHandling](../../entityhandling/) 值之一。如果未指定 [EntityHandling](../../entityhandling/)，则默认使用 [EntityHandling::ExpandEntities](../../entityhandling/)。
 
-## 另见
+## 另请参阅
 
 * Enum [EntityHandling](../../entityhandling/)
 * Class [XmlValidatingReader](../)

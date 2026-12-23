@@ -21,7 +21,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlParserContext::get_NameTable()
 
 该 [XmlNameTable](../../xmlnametable/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../xmlnametable/)

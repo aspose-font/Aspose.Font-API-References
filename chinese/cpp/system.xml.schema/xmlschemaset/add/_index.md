@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSet::Add 方法。将给定的 XmlSchema 添加到 XmlSchemaSet 中，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaSet::Add 方法。将给定的 XmlSchema 添加到 C++ 中的 XmlSchemaSet。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaset/add/
@@ -25,7 +25,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlS
 
 如果模式有效，则返回一个 [XmlSchema](../../xmlschema/) 对象。如果模式无效且指定了 [ValidationEventHandler](../../validationeventhandler/)，则返回 **nullptr** 并触发相应的验证事件。否则，将抛出 [XmlSchemaException](../../xmlschemaexception/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -46,10 +46,9 @@ void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schem
 | --- | --- | --- |
 | schemas | const SharedPtr\<XmlSchemaSet\>\& | [XmlSchemaSet](../) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaSet](../)
 * Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -65,14 +64,14 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetNamespace | String | 模式的 **targetNamespace** 值，或使用 **nullptr** 来采用模式中指定的 **targetNamespace**。 |
-| schemaDocument | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) 对象。 |
+| targetNamespace | 字符串 | 模式 **targetNamespace** 的值，或 **nullptr** 以使用模式中指定的 **targetNamespace**。 |
+| schemaDocument | const SharedPtr\<XmlReader\>\& | 此 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
 
 ### ReturnValue
 
 如果模式有效，则返回一个 [XmlSchema](../../xmlschema/) 对象。如果模式无效且指定了 [ValidationEventHandler](../../validationeventhandler/)，则返回 **nullptr** 并触发相应的验证事件。否则，将抛出 [XmlSchemaException](../../xmlschemaexception/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)
@@ -93,14 +92,14 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetNamespace | String | 模式的 **targetNamespace** 值，或使用 **nullptr** 来采用模式中指定的 **targetNamespace**。 |
+| targetNamespace | 字符串 | 模式 **targetNamespace** 的值，或 **nullptr** 以使用模式中指定的 **targetNamespace**。 |
 | schemaUri | const String\& | 指定要加载的模式的 URL。 |
 
 ### ReturnValue
 
 如果模式有效，则返回一个 [XmlSchema](../../xmlschema/) 对象。如果模式无效且指定了 [ValidationEventHandler](../../validationeventhandler/)，则返回 **nullptr** 并触发相应的验证事件。否则，将抛出 [XmlSchemaException](../../xmlschemaexception/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

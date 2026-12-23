@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeRes
 
 ### ReturnValue
 
-以下是其中一种 facet 类： [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/)。
+以下是其中一种 facet 类： [XmlSchemaLengthFacet](../../xmlschemalengthfacet/)， [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/)， [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/)， [XmlSchemaPatternFacet](../../xmlschemapatternfacet/)， [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/)， [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/)， [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/)， [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/)， [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/)， [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/)， [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/)， [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyIterator::IncrementIterator 方法"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::KeyIterator::IncrementIterator 方法。将迭代器在 C++ 中向前移动一步。"
+description: "System::Collections::Generic::KeyIterator::IncrementIterator 方法。将在 C++ 中将迭代器向前移动一步。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/keyiterator/incrementiterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/keyiterator/incrementiterator/
 void System::Collections::Generic::KeyIterator<Dict>::IncrementIterator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)

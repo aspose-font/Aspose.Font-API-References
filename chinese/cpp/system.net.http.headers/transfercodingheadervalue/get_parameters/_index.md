@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters 方法"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters 方法。 在 C++ 中返回参数。"
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters 方法. 返回 C++ 中的参数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/transfercodingheadervalue/get_parameters/
@@ -21,7 +21,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 参数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

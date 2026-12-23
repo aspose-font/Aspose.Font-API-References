@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_ltshtable/
 System::SharedPtr<TtfLtshTable> Aspose::Font::TtfTables::TtfTableRepository::get_LtshTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfLtshTable](../../ttfltshtable/)

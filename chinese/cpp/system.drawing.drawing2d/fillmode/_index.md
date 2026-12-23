@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::FillMode enum"
+title: "System::Drawing::Drawing2D::FillMode 枚举"
 linktitle: "FillMode"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Drawing2D::FillMode 枚举。指定如何在 C++ 中填充闭合路径的内部。"
@@ -20,10 +20,10 @@ enum class FillMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Alternate | 0 | Alternate 填充模式。 |
+| Alternate | 0 | 交替填充模式。 |
 | Winding | 1 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

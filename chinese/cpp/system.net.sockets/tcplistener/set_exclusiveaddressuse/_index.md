@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::set_ExclusiveAddressUse 方法"
 linktitle: "set_ExclusiveAddressUse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpListener::set_ExclusiveAddressUse 方法。设置一个值，以指示当前实例在 C++ 中是否只允许一个客户端使用端口。"
+description: "System::Net::Sockets::TcpListener::set_ExclusiveAddressUse 方法。设置一个值，以指示当前实例是否只允许一个客户端使用端口（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.sockets/tcplistener/set_exclusiveaddressuse/
@@ -19,9 +19,9 @@ void System::Net::Sockets::TcpListener::set_ExclusiveAddressUse(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)

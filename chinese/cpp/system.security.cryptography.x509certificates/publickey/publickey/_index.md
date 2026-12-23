@@ -23,7 +23,7 @@ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const Sha
 | 参数 | const SharedPtr\<AsnEncodedData\>\& | ASN.1 编码的公钥参数。 |
 | key_value | const SharedPtr\<AsnEncodedData\> | ASN.1 编码的公钥值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../../system.security.cryptography/oid/)

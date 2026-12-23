@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPrepTable 类"
 linktitle: "TtfPrepTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfPrepTable 类。表示 C++ 中 TTF Font 文件的 \"prep\" 表。"
+description: "Aspose::Font::TtfTables::TtfPrepTable 类。表示 C++ 中 TTF 字体文件的 \"prep\" 表。"
 type: docs
 weight: 1600
 url: /zh/cpp/aspose.font.ttftables/ttfpreptable/
@@ -20,9 +20,9 @@ class TtfPrepTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | 方法 | 描述 |
 | --- | --- |
-| [get_Program](./get_program/)() | 指令集合。 |
+| [get_Program](./get_program/)() | 指令集。 |
 | static [get_Tag](./get_tag/)() | 获取表标签。 |
-## 另见
+## 另请参阅
 
 * Class [TtfTableBase](../ttftablebase/)
 * Namespace [Aspose::Font::TtfTables](../)

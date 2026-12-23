@@ -4,7 +4,7 @@ linktitle: "set_Function"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Tasks::Task::set_Function 方法。设置在 C++ 中执行的内部函数。"
 type: docs
-weight: 2100
+weight: 2200
 url: /zh/cpp/system.threading.tasks/task/set_function/
 ---
 ## Task::set_Function method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/set_function/
 void System::Threading::Tasks::Task::set_Function(const FunctionT &fnc)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [FunctionT](../functiont/)
 * Class [Task](../)

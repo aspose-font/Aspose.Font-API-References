@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfgasptable/gasprange/gasprange/
 Aspose::Font::TtfTables::TtfGaspTable::GaspRange::GaspRange()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GaspRange](../)
 * Class [TtfGaspTable](../../)

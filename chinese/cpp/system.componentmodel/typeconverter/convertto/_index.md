@@ -2,7 +2,7 @@
 title: "System::ComponentModel::TypeConverter::ConvertTo 方法"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::TypeConverter::ConvertTo 方法。将对象转换为 C++ 中的特定类型。"
+description: "System::ComponentModel::TypeConverter::ConvertTo 方法。将对象转换为特定类型（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.componentmodel/typeconverter/convertto/
@@ -21,14 +21,14 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
-| destinationType | const System::TypeInfo\& | 要转换到的类型。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
+| destinationType | const System::TypeInfo\& | 要转换成的类型。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -50,14 +50,14 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
-| destinationType | const System::TypeInfo\& | 要转换到的类型。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
+| destinationType | const System::TypeInfo\& | 要转换成的类型。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

@@ -19,16 +19,15 @@ bool System::Net::Cookie::Equals(System::SharedPtr<Object> comparand) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于比较当前对象。 |
+| comparand | System::SharedPtr\<Object\> | 用于比较当前对象的 [Object](../../../system/object/)。 |
 
 ### ReturnValue
 
 如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Cookie](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

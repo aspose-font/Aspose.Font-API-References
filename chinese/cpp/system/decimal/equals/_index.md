@@ -2,7 +2,7 @@
 title: "System::Decimal::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::Equals 方法。 在 C++ 中确定当前对象和指定对象所表示的值是否相等。"
+description: "System::Decimal::Equals 方法。确定当前对象和指定对象所表示的值在 C++ 中是否相等。"
 type: docs
 weight: 400
 url: /zh/cpp/system/decimal/equals/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/equals/
 ## Decimal::Equals(const Decimal\&) const method
 
 
-确定当前对象和指定对象所表示的值是否相等。
+确定当前对象和指定对象表示的值是否相等。
 
 ```cpp
 bool System::Decimal::Equals(const Decimal &d) const
@@ -23,18 +23,17 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 ### ReturnValue
 
-如果当前对象和指定对象所表示的值相等则为 true，否则为 false
+如果当前对象和指定对象所表示的值相等，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::Equals(const SharedPtr\<Object\>\&) const method
 
 
-确定当前对象和指定对象所表示的值是否相等。
+确定当前对象和指定对象表示的值是否相等。
 
 ```cpp
 bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
@@ -47,9 +46,9 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-如果当前对象和指定对象所表示的值相等则为 true，否则为 false
+如果当前对象和指定对象所表示的值相等，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -59,7 +58,7 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 ## Decimal::Equals(const Decimal\&, const Decimal\&) method
 
 
-确定指定对象所表示的值是否相等。
+确定指定对象表示的值是否相等。
 
 ```cpp
 static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
@@ -73,11 +72,10 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 ### ReturnValue
 
-如果 **d1** 和 **d2** 所表示的值相等则为 true，否则为 false
+如果 **d1** 与 **d2** 所表示的值相等，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

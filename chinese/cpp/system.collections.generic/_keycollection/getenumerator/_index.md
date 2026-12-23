@@ -21,7 +21,7 @@ SharedPtr<IEnumerator<TKey>> System::Collections::Generic::_KeyCollection<Dict>:
 
 指向新创建的枚举器的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

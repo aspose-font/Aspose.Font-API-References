@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Prefix 字段"
 linktitle: "Prefix"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap::Prefix 字段。C++ 中的 SOAP 前缀。"
+description: "System::Web::Services::Soap::Prefix 字段。SOAP 前缀（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.web.services/soap/prefix/
@@ -16,7 +16,7 @@ SOAP 前缀。
 static const String System::Web::Services::Soap::Prefix
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

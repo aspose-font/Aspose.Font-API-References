@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::SetValue 方法"
 linktitle: "SetValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::PropertyInfo::SetValue 方法。将属性值设置为 C++ 中的特定对象。"
+description: "System::Reflection::PropertyInfo::SetValue 方法。 在 C++ 中将属性值设置为特定对象。"
 type: docs
 weight: 600
 url: /zh/cpp/system.reflection/propertyinfo/setvalue/
@@ -19,10 +19,10 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) 用于写入属性的对象。 |
-| 值 | System::SharedPtr\<System::Object\> | 要设置的属性值。 |
+| obj | System::SharedPtr\<System::Object\> | 用于写入属性的 [Object](../../../system/object/)。 |
+| value | System::SharedPtr\<System::Object\> | 要设置的属性值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -41,11 +41,11 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) 用于写入属性的对象。 |
+| obj | System::SharedPtr\<System::Object\> | 用于写入属性的 [Object](../../../system/object/)。 |
 | 索引器 | System::SharedPtr\<System::Object\> | 这些是索引属性的可选索引值。对于非索引属性，此值应为 null。 |
-| 值 | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | 要设置的属性值。 |
+| value | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | 要设置的属性值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

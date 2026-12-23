@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/screen/get_bounds/
 Rectangle_ System::Windows::Forms::Screen::get_Bounds() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../rectangle_/)
 * Class [Screen](../)

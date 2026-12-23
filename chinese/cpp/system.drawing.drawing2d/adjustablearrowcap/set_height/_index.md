@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Height 方法"
 linktitle: "set_Height"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Height 方法。 在 C++ 中设置当前对象所表示的箭头的高度。"
+description: "System::Drawing::Drawing2D::AdjustableArrowCap::set_Height 方法。设置当前对象所表示的箭头的高度（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing.drawing2d/adjustablearrowcap/set_height/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::AdjustableArrowCap::set_Height(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要设置的值 |
+| value | float | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [AdjustableArrowCap](../)
 * Namespace [System::Drawing::Drawing2D](../../)

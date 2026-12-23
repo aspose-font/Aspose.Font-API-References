@@ -4,7 +4,7 @@ linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::StringBuilder::ToString 方法。获取当前在构建器中包含的字符串（C++）。"
 type: docs
-weight: 1800
+weight: 1900
 url: /zh/cpp/system.text/stringbuilder/tostring/
 ---
 ## StringBuilder::ToString() const method
@@ -21,7 +21,7 @@ String System::Text::StringBuilder::ToString() const override
 
 [String](../../../system/string/) representation of builder's data.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
@@ -46,7 +46,7 @@ String System::Text::StringBuilder::ToString(int startIndex, int length) const
 
 [String](../../../system/string/) representation of builder's data subrange.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)

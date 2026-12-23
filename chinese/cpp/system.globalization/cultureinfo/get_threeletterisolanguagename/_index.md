@@ -21,7 +21,7 @@ virtual String System::Globalization::CultureInfo::get_ThreeLetterISOLanguageNam
 
 三字母代码。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../)

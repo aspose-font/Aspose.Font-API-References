@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathData::get_Points 方法"
 linktitle: "get_Points"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathData::get_Points 方法。 返回一个数组，包含构成路径的点（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::PathData::get_Points 方法。返回一个数组，包含构成路径的点（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.drawing2d/pathdata/get_points/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathdata/get_points/
 ArrayPtr<PointF> System::Drawing::Drawing2D::PathData::get_Points()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PointF](../../../system.drawing/pointf/)

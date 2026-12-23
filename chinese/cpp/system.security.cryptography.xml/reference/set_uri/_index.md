@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/set_uri/
 void System::Security::Cryptography::Xml::Reference::set_Uri(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Reference](../)

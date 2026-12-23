@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddSeconds 方法"
 linktitle: "AddSeconds"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddSeconds 方法。向时间点添加秒数（C++）。"
+description: "System::Globalization::Calendar::AddSeconds 方法。向 C++ 中的时间点添加秒数。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/calendar/addseconds/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/calendar/addseconds/
 ## Calendar::AddSeconds method
 
 
-向时间点添加秒数。
+向时间点添加秒。
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddSeconds(DateTime time, int seconds) const
@@ -26,7 +26,7 @@ virtual DateTime System::Globalization::Calendar::AddSeconds(DateTime time, int 
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

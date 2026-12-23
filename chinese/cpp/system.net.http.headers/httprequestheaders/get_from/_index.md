@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_From 方法"
 linktitle: "get_From"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_From 方法。获取 ''From'' 标头的值（在 C++ 中）。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_From 方法。获取 C++ 中 ''From'' 头的值。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_from/
@@ -19,9 +19,9 @@ String System::Net::Http::Headers::HttpRequestHeaders::get_From()
 
 ### ReturnValue
 
-'From' 标头的值。
+‘From’ 头的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpRequestHeaders](../)

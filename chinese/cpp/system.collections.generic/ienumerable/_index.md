@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable 类"
 linktitle: "IEnumerable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable 类。提供对包含元素进行枚举的对象的接口（C++）。"
+description: "System::Collections::Generic::IEnumerable 类。提供对包含元素进行枚举的对象接口（C++）。"
 type: docs
-weight: 2200
+weight: 2300
 url: /zh/cpp/system.collections.generic/ienumerable/
 ---
 ## IEnumerable class
@@ -24,38 +24,44 @@ template<typename T>class IEnumerable : public virtual System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| [begin](./begin/)() | 获取指向集合中第一个元素（如果存在）的迭代器。由于 [GetEnumerator()](./getenumerator/) 返回 T 的拷贝对象，不能使用此迭代器更改被引用的对象。 |
-| [begin](./begin/)() const | 获取指向集合的 const 限定实例中第一个元素（如果存在）的迭代器。 |
-| [cbegin](./cbegin/)() const | 获取指向集合中第一个 const 限定元素（如果存在）的迭代器。 |
-| [cend](./cend/)() const | 获取指向集合中最后一个 const 限定元素之后的位置的迭代器（如果存在）。 |
-| [end](./end/)() | 获取指向集合中最后一个元素之后的位置的迭代器（如果存在）。由于 [GetEnumerator()](./getenumerator/) 返回 T 的拷贝对象，不能使用此迭代器更改被引用的对象。 |
-| [end](./end/)() const | 获取指向集合的 const 限定实例中最后一个元素之后的位置的迭代器（如果存在）。 |
+| [begin](./begin/)() | 获取指向集合中第一个元素（如果有）的迭代器。由于 [GetEnumerator()](./getenumerator/) 返回 T 的拷贝对象，不能使用此迭代器更改被引用的对象。 |
+| [begin](./begin/)() const | 获取指向集合的 const 限定实例中第一个元素（如果有）的迭代器。 |
+| [cbegin](./cbegin/)() const | 获取指向集合中第一个 const 限定元素（如果有）的迭代器。 |
+| [cend](./cend/)() const | 获取指向集合中最后一个 const 限定元素（如果有）之后的迭代器。 |
+| [end](./end/)() | 获取指向集合中最后一个元素之后的位置的迭代器（如果有）。由于 [GetEnumerator()](./getenumerator/) 返回 T 的拷贝对象，不能使用此迭代器更改被引用的对象。 |
+| [end](./end/)() const | 获取指向集合的 const 限定实例中最后一个元素（如果有）之后的迭代器。 |
 | virtual [GetEnumerator](./getenumerator/)() | 获取枚举器。 |
 | [LINQ_Aggregate](./linq_aggregate/)(const Func\<T, T, T\>\&) | 对序列应用累加函数。 |
 | [LINQ_All](./linq_all/)(std::function\<bool(T)>) | 确定序列的所有元素是否满足条件。 |
 | [LINQ_Any](./linq_any/)() | 确定序列是否包含任何元素。 |
 | [LINQ_Any](./linq_any/)(std::function\<bool(T)>) | 确定序列中是否存在任何元素或满足条件的元素。 |
+| [LINQ_Average](./linq_average/)() | 计算数值序列的平均值。 |
+| [LINQ_Average](./linq_average/)(const Func\<T, ResultType\>\&) | 计算通过对输入序列的每个元素调用转换函数获得的值序列的平均值。 |
+| [LINQ_Average](./linq_average/)(const Func\<Source, ResultType\>\&) |  |
 | [LINQ_Cast](./linq_cast/)() | 将元素转换为指定类型。 |
 | [LINQ_Cast](./linq_cast/)() |  |
 | [LINQ_Concat](./linq_concat/)(SharedPtr\<IEnumerable\<T\>\>) | 连接两个序列。 |
 | [LINQ_Contains](./linq_contains/)(T) | 确定序列是否包含指定值。 |
 | [LINQ_Count](./linq_count/)() | 返回序列中元素的数量（通过直接计数计算）。 |
 | [LINQ_Count](./linq_count/)(const Func\<T, bool\>\&) | 返回满足指定条件的序列中元素的数量。 |
+| [LINQ_Distinct](./linq_distinct/)() | 使用默认相等比较器比较值，从序列中返回唯一元素。 |
 | [LINQ_ElementAt](./linq_elementat/)(int) | 返回序列中指定索引处的元素。 |
 | [LINQ_ElementAtOrDefault](./linq_elementatordefault/)(int) | 返回序列中指定索引处的元素。 |
 | [LINQ_First](./linq_first/)() | 返回序列的第一个元素。 |
 | [LINQ_First](./linq_first/)(const Func\<T, bool\>\&) | 返回满足指定条件的序列的第一个元素。 |
 | [LINQ_FirstOrDefault](./linq_firstordefault/)() | 返回序列的第一个元素，如果序列为空则返回默认值。 |
-| [LINQ_FirstOrDefault](./linq_firstordefault/)(std::function\<bool(T)>) | 返回满足条件的序列的第一个元素，如果未找到此类元素则返回默认值。 |
+| [LINQ_FirstOrDefault](./linq_firstordefault/)(std::function\<bool(T)>) | 返回满足条件的序列的第一个元素，如果未找到则返回默认值。 |
 | [LINQ_GroupBy](./linq_groupby/)(System::Func\<T, Key\>) | 对序列的元素进行分组。 |
 | [LINQ_GroupBy](./linq_groupby/)(System::Func\<T, Key\>, System::Func\<T, Element\>) | 对序列的元素进行分组。 |
 | [LINQ_GroupBy](./linq_groupby/)(System::Func\<Source, Key\>) |  |
 | [LINQ_GroupBy](./linq_groupby/)(System::Func\<Source, Key\>, System::Func\<Source, Element\>) |  |
 | [LINQ_Last](./linq_last/)() | 返回序列的最后一个元素。 |
 | [LINQ_LastOrDefault](./linq_lastordefault/)() | 返回序列的最后一个元素，如果序列为空则返回默认值。 |
-| [LINQ_Max](./linq_max/)(const Func\<T, ResultType\>\&) | 对通用序列的每个元素调用转换函数，并返回最大结果值。 |
+| [LINQ_Max](./linq_max/)() | 返回序列的最大元素。 |
+| [LINQ_Max](./linq_max/)(const Func\<T, ResultType\>\&) | 对通用序列的每个元素调用转换函数并返回产生的最大值。 |
 | [LINQ_Max](./linq_max/)(const Func\<Source, ResultType\>\&) |  |
-| [LINQ_Min](./linq_min/)(const Func\<T, ResultType\>\&) | 对通用序列的每个元素调用转换函数，并返回最小结果值。 |
+| [LINQ_Min](./linq_min/)() | 返回序列的最小元素。 |
+| [LINQ_Min](./linq_min/)(const Func\<T, ResultType\>\&) | 对通用序列的每个元素调用转换函数并返回产生的最小值。 |
 | [LINQ_Min](./linq_min/)(const Func\<Source, ResultType\>\&) |  |
 | [LINQ_OfType](./linq_oftype/)() | 根据指定类型过滤序列的元素。 |
 | [LINQ_OfType](./linq_oftype/)() |  |
@@ -68,12 +74,24 @@ template<typename T>class IEnumerable : public virtual System::Object
 | [LINQ_Select](./linq_select/)(const Func\<T, int32_t, ResultType\>\&) | 通过结合元素的索引，将序列的每个元素转换为新形式。 |
 | [LINQ_Select](./linq_select/)(const Func\<Source, Result\>\&) |  |
 | [LINQ_Select](./linq_select/)(const Func\<Source, int32_t, Result\>\&) |  |
-| [LINQ_SelectMany](./linq_selectmany/)(const Func\<T, SharedPtr\<IEnumerable\<ResultType\>\>\>\&) | 投影序列的每个元素并将生成的序列合并为一个序列。 |
+| [LINQ_SelectMany](./linq_selectmany/)(const Func\<T, SharedPtr\<IEnumerable\<ResultType\>\>\>\&) | 对序列的每个元素进行投影，并将产生的序列合并为一个序列。 |
 | [LINQ_SelectMany](./linq_selectmany/)(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) |  |
+| [LINQ_SequenceEqual](./linq_sequenceequal/)(SharedPtr\<IEnumerable\<T\>\>, const SharedPtr\<IEqualityComparer\<T\>\>\&) | 比较两个序列。 |
+| [LINQ_SequenceEqual](./linq_sequenceequal/)(SharedPtr\<IEnumerable\<T\>\>) | 比较两个序列。 |
+| [LINQ_Single](./linq_single/)() | 返回序列的唯一元素，如果元素为零个或多于一个则抛出异常。 |
+| [LINQ_Single](./linq_single/)(const Func\<T, bool\>\&) | 返回满足条件的序列唯一元素，如果此类元素为零个或多于一个则抛出异常。 |
+| [LINQ_SingleOrDefault](./linq_singleordefault/)() | 返回序列的唯一元素，如果元素为零个或多于一个则返回默认值。 |
+| [LINQ_SingleOrDefault](./linq_singleordefault/)(const Func\<T, bool\>\&) | 返回满足条件的序列唯一元素，如果此类元素为零个或多于一个则返回默认值。 |
+| [LINQ_Skip](./linq_skip/)(int32_t) | 跳过序列开头指定数量的连续元素，并返回其余部分。 |
+| [LINQ_Sum](./linq_sum/)() | 计算序列中所有元素的总和。 |
+| [LINQ_Sum](./linq_sum/)(const Func\<T, ResultType\>\&) | 计算序列中所有元素的总和。 |
+| [LINQ_Sum](./linq_sum/)(const Func\<Source, ResultType\>\&) |  |
 | [LINQ_Take](./linq_take/)(int32_t) | 返回序列开头指定数量的连续元素。 |
 | [LINQ_ToArray](./linq_toarray/)() | 从序列创建数组。 |
 | [LINQ_ToList](./linq_tolist/)() | 从序列创建一个 [List<T>](../list/)。 |
 | [LINQ_Where](./linq_where/)(std::function\<bool(T)>) | 根据指定的谓词过滤序列。 |
+| [LINQ_Zip](./linq_zip/)(SharedPtr\<IEnumerable\<TSecond\>\>, const Func\<T, TSecond, TResult\>\&) | 对两个序列的对应元素应用指定函数，生成结果序列。 |
+| [LINQ_Zip](./linq_zip/)(SharedPtr\<IEnumerable\<TSecond\>\>, const Func\<TFirst, TSecond, TResult\>\&) |  |
 | virtual [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const | 获取当前容器的 begin const 迭代器的实现。 |
 | virtual [virtualizeBeginIterator](./virtualizebeginiterator/)() | 获取当前容器的 begin 迭代器的实现。 |
 | virtual [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const | 获取当前容器的 end const 迭代器的实现。 |
@@ -89,7 +107,7 @@ template<typename T>class IEnumerable : public virtual System::Object
 | [virtualized_iterator](./virtualized_iterator/) | 内部迭代器基类型。 |
 | [virtualized_iterator_element](./virtualized_iterator_element/) | 内部迭代器元素类型。 |
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Collections::Generic](../)

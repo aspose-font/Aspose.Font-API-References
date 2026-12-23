@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_NodeType 方法"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentFragment::get_NodeType 方法。返回当前节点的类型（在 C++ 中）。"
+description: "System::Xml::XmlDocumentFragment::get_NodeType 方法。 在 C++ 中返回当前节点的类型。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmldocumentfragment/get_nodetype/
@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlDocumentFragment::get_NodeType() override
 
 对于 [XmlDocumentFragment](../) 节点，此值为 [XmlNodeType::DocumentFragment](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlDocumentFragment](../)

@@ -2,15 +2,15 @@
 title: "System::Build 方法"
 linktitle: "Build"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Build 方法。 在 C++ 中构建具有直接所有权的对象。"
+description: "System::Build 方法。 在 C++ 中直接拥有所有权地构建对象。"
 type: docs
-weight: 15100
+weight: 16400
 url: /zh/cpp/system/build/
 ---
 ## System::Build method
 
 
-构建具有直接所有权的对象。
+直接拥有所有权地构建对象。
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&... args)
@@ -24,18 +24,18 @@ template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| args | Args\\&&... | 转发给对象构造函数的参数 |
+| args | Args\&&... | 转发给对象构造函数的参数 |
 
 ### ReturnValue
 
-ObjectBuilder 配置为直接对象构造
+ObjectBuilder 已配置为直接对象构造
 ## 备注
 
 
 
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

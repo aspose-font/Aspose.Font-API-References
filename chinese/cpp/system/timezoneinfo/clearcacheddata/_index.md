@@ -10,13 +10,13 @@ url: /zh/cpp/system/timezoneinfo/clearcacheddata/
 ## TimeZoneInfo::ClearCachedData method
 
 
-清除缓存的时区数据。
+清除已缓存的时区数据。
 
 ```cpp
 static void System::TimeZoneInfo::ClearCachedData()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeZoneInfo](../)
 * Namespace [System](../../)

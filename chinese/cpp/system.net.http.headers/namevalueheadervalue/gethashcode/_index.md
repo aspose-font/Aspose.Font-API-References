@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode 方法。相当于 C# Object.GetHashCode() 方法。支持在 C++ 中对自定义对象进行哈希。"
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetHashCode 方法。 相当于 C# Object.GetHashCode() 方法。 在 C++ 中实现自定义对象的哈希。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/namevalueheadervalue/gethashcode/
 ## NameValueHeaderValue::GetHashCode() const method
 
 
-C# [Object.GetHashCode()](../../../system/object/gethashcode/) 方法的类似实现。支持对自定义对象进行哈希处理。
+相当于 C# 的 [Object.GetHashCode()](../../../system/object/gethashcode/) 方法。支持对自定义对象进行哈希。
 
 ```cpp
 int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const override
@@ -21,7 +21,7 @@ int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode() const ov
 
 由相应类计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -42,13 +42,12 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetHashCode(Sys
 
 ### ReturnValue
 
-集合中所有项的哈希码。
+所有集合项的哈希码。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

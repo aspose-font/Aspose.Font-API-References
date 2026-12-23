@@ -2,7 +2,7 @@
 title: "System::SmartPtr::operator== 方法"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::operator== 方法。检查指针在 C++ 中是否指向 nullptr。"
+description: "System::SmartPtr::operator== 方法。检查指针是否指向 nullptr（在 C++ 中）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system/smartptr/operator==/
@@ -21,7 +21,7 @@ bool System::SmartPtr<T>::operator==(std::nullptr_t) const
 
 如果指针指向 nullptr 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::XmlWriterSettings 构造函数"
 linktitle: "XmlWriterSettings"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriterSettings::XmlWriterSettings 构造函数。初始化 XmlWriterSettings 类在 C++ 中的新实例。"
+description: "System::Xml::XmlWriterSettings::XmlWriterSettings 构造函数。初始化 XmlWriterSettings 类的新实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlwritersettings/xmlwritersettings/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlwritersettings/xmlwritersettings/
 System::Xml::XmlWriterSettings::XmlWriterSettings()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

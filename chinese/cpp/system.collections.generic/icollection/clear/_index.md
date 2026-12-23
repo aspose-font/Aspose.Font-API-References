@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::Clear 方法"
+title: "System::Collections::Generic::ICollection::Clear method"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::Clear 方法。删除集合中的所有元素（C++）。"
+description: "System::Collections::Generic::ICollection::Clear method. 在 C++ 中删除集合中的所有元素。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/icollection/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/icollection/clear/
 virtual void System::Collections::Generic::ICollection<T>::Clear()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)

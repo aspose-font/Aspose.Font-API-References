@@ -4,7 +4,7 @@ linktitle: "operator<"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::operator< 方法。在 C++ 中对字符串进行顺序比较。"
 type: docs
-weight: 3000
+weight: 3100
 url: /zh/cpp/system/string/operator_/
 ---
 ## String::operator< method
@@ -23,22 +23,21 @@ bool System::String::operator<(const String &str) const
 
 ### ReturnValue
 
-如果此字符串小于 str 则为 true，否则为 false。
+如果此字符串被视为小于 str 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::String::operator> 方法
+标题: System::String::operator> 方法
 链接标题: operator>
-次标题: Aspose.Font for C++
-description: 'System::String::operator> 方法。在 C++ 中对字符串进行顺序比较。'
-类型: 文档
-权重: 3300
-url: /cpp/system/string/operator_/
+second_title: Aspose.Font 用于 C++
+描述: 'System::String::operator> 方法。在 C++ 中对字符串进行顺序比较。'
+type: 文档
+权重: 3400
+网址: /cpp/system/string/operator_/
 ---
 ## String::operator> method
 
@@ -56,11 +55,10 @@ bool System::String::operator>(const String &str) const
 
 ### ReturnValue
 
-如果此字符串大于 str 则为 true，否则为 false。
+如果此项考虑的多于 str，则返回 true；否则返回 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

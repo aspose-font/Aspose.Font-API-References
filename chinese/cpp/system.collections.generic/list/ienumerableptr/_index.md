@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::IEnumerablePtr typedef。容器持有我们在 C++ 中拥有的相同类型的元素。"
+description: "System::Collections::Generic::List::IEnumerablePtr typedef. 容器保存我们在 C++ 中持有的相同类型的元素。"
 type: docs
 weight: 5500
 url: /zh/cpp/system.collections.generic/list/ienumerableptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/ienumerableptr/
 typedef SharedPtr<IEnumerable<T> > System::Collections::Generic::List< T >::IEnumerablePtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

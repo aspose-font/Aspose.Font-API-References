@@ -19,17 +19,16 @@ String System::Runtime::Serialization::FormatterConverter::ToString(System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Object\> | 待转换的对象。 |
+| value | System::SharedPtr\<Object\> | 要转换的对象。 |
 
 ### ReturnValue
 
-已转换的值。
+转换后的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

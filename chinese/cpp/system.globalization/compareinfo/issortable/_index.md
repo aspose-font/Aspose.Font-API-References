@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::IsSortable 方法"
 linktitle: "IsSortable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CompareInfo::IsSortable 方法。检查指定字符在 C++ 中是否可排序。"
+description: "System::Globalization::CompareInfo::IsSortable 方法。检查在 C++ 中指定的字符是否可排序。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.globalization/compareinfo/issortable/
@@ -23,9 +23,9 @@ static bool System::Globalization::CompareInfo::IsSortable(char16_t ch)
 
 ### ReturnValue
 
-如果 **ch** 可排序，则为 True；否则为 false。
+如果 **ch** 可排序则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
@@ -42,13 +42,13 @@ static bool System::Globalization::CompareInfo::IsSortable(const String &text)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 文本 | const String\& | 字符串。 |
+| 文本 | const String\& | 一个字符串。 |
 
 ### ReturnValue
 
-如果 **text** 非空且 **text** 中的所有字符均可排序，则为 True；否则为 false。
+如果 **text** 不为空且 **text** 中的所有字符均可排序，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaders::Add 方法。验证新的名称-值对并将其添加到当前集合中（C++）。"
+description: "System::Net::Http::Headers::HttpHeaders::Add 方法。验证新的名称-值对并将其添加到当前集合中（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/httpheaders/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpheaders/add/
 ## HttpHeaders::Add(String, String) method
 
 
-验证新的 name-value 对并将其添加到当前集合中。
+验证一个新的名称-值对并将其添加到当前集合中。
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
@@ -19,10 +19,10 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
-| 值 | String | 标头值。 |
+| name | 字符串 | 头部名称。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpHeaders](../)
@@ -31,7 +31,7 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 ## HttpHeaders::Add(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) method
 
 
-验证新的 name-values 对并将其添加到当前集合中。
+验证一个新的名称-值对并将其添加到当前集合中。
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr<Collections::Generic::IEnumerable<String>> values)
@@ -40,10 +40,10 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 | 值 | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | 标头值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

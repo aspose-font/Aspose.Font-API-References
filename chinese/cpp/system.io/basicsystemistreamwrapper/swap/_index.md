@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIStreamWrapper::swap 方法"
 linktitle: "swap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemIStreamWrapper::swap 方法。若两者不相等，则在 C++ 中调用 swap *this 与 right。"
+description: "System::IO::BasicSystemIStreamWrapper::swap 方法。在 C++ 中，如果 *this 与 right 不相等，则调用 swap 交换它们。"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/basicsystemistreamwrapper/swap/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/basicsystemistreamwrapper/swap/
 ## BasicSystemIStreamWrapper::swap method
 
 
-调用交换 *this 和 **right**，如果它们不相等的话。
+如果两者不相等，则调用 swap *this 和 **right**。
 
 ```cpp
 void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStreamWrapper &right)
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStrea
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 右 | BasicSystemIStreamWrapper\& | 要交换的对象的右值引用 |
+| 右侧 | BasicSystemIStreamWrapper\& | 要进行 swap 的对象的右值引用 |
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

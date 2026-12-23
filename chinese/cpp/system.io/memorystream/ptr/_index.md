@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::MemoryStream::Ptr typedef。它是指向自身的共享指针的别名（C++）。"
+description: "System::IO::MemoryStream::Ptr typedef。C++ 中指向自身的共享指针别名。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.io/memorystream/ptr/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/memorystream/ptr/
 ## Ptr typedef
 
 
-一个指向自身的共享指针的别名。
+对自身的共享指针的别名。
 
 ```cpp
 typedef System::SharedPtr<System::IO::MemoryStream> System::IO::MemoryStream::Ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

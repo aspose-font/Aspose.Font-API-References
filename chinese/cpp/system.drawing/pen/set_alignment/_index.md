@@ -19,9 +19,9 @@ void System::Drawing::Pen::set_Alignment(Drawing2D::PenAlignment value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Drawing2D::PenAlignment | 要设置的值 |
+| value | Drawing2D::PenAlignment | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * Class [Pen](../)

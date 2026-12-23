@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/get_ignoreprocessinginstructions/
 ## XmlReaderSettings::get_IgnoreProcessingInstructions method
 
 
-返回一个指示是否忽略处理指令的值。
+返回一个值，指示是否忽略处理指令。
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions()
@@ -21,7 +21,7 @@ bool System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions()
 
 **true** to ignore processing instructions; otherwise **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

@@ -21,7 +21,7 @@ bool System::Collections::ObjectModel::ReadOnlyCollection<T>::get_IsReadOnly() c
 
 对于只读集合返回 true。
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

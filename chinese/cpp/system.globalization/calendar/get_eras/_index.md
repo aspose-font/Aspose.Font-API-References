@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_Eras 方法"
 linktitle: "get_Eras"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::get_Eras 方法。获取日历中存在的时代列表（C++）。"
+description: "System::Globalization::Calendar::get_Eras 方法。获取 C++ 中日历中存在的纪元列表。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/calendar/get_eras/
@@ -21,7 +21,7 @@ virtual ArrayPtr<int> System::Globalization::Calendar::get_Eras() const =0
 
 [Array](../../../system/array/) of numbers defining eras numbers.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Calendar](../)

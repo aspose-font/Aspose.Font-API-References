@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/iunicodelist/unicodetoname/
 virtual System::String Aspose::Font::IUnicodeList::UnicodeToName(uint32_t code)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IUnicodeList](../)
@@ -31,7 +31,7 @@ virtual System::String Aspose::Font::IUnicodeList::UnicodeToName(uint32_t code)=
 virtual System::String Aspose::Font::IUnicodeList::UnicodeToName(uint32_t code, int32_t nameIndex)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IUnicodeList](../)

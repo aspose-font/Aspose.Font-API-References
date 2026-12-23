@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear 方法"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear 方法。C++ 中的 RTTI 信息。"
+description: "System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear 方法。RTTI 信息在 C++ 中。"
 type: docs
 weight: 900
 url: /zh/cpp/system.globalization/taiwanlunisolarcalendar/getmonthsinyear/
@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -33,14 +33,14 @@ int System::Globalization::TaiwanLunisolarCalendar::GetMonthsInYear(int year, in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

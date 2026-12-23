@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::VarEnum 枚举"
+title: "System::Runtime::InteropServices::VarEnum enum"
 linktitle: "VarEnum"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::VarEnum 枚举。定义在 C++ 中数组元素应如何进行封送。"
+description: "System::Runtime::InteropServices::VarEnum 枚举。定义在 C++ 中应如何对数组元素进行编组。"
 type: docs
-weight: 300
+weight: 600
 url: /zh/cpp/system.runtime.interopservices/varenum/
 ---
 ## VarEnum enum
 
 
-定义数组元素应如何进行封送。
+定义数组元素的封送方式。
 
 ```cpp
 enum class VarEnum
@@ -48,10 +48,10 @@ enum class VarEnum
 | VT_PTR | 26 | 指针值。 |
 | VT_SAFEARRAY | 27 | 安全数组值。 |
 | VT_CARRAY | 28 | C 风格数组。 |
-| VT_USERDEFINED | 29 | 用户自定义类型。 |
+| VT_USERDEFINED | 29 | 用户定义的类型。 |
 | VT_LPSTR | 30 | 以空字符结尾的字符字符串。 |
 | VT_LPWSTR | 31 | 以空字符结尾的 wchar_ts 字符串。 |
-| VT_RECORD | 36 | 用户自定义类型。 |
+| VT_RECORD | 36 | 用户定义的类型。 |
 | VT_FILETIME | 64 | 文件名。 |
 | VT_BLOB | 65 | 长度前缀的字节数组。 |
 | VT_STREAM | 66 | 流名称。 |
@@ -65,7 +65,7 @@ enum class VarEnum
 | VT_ARRAY | 8192 | 安全数组。 |
 | VT_BYREF | 16384 | 引用。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Runtime::InteropServices](../)
 * Library [Aspose.Font for C++](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/readonlycollection/ienumeratorptr/
 typedef SharedPtr<System::Collections::Generic::IEnumerator<T> > System::Collections::ObjectModel::ReadOnlyCollection< T >::IEnumeratorPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

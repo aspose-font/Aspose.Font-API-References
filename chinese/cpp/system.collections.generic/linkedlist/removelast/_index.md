@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::RemoveLast 方法"
 linktitle: "RemoveLast"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::RemoveLast 方法。删除列表中最后一个节点（在 C++ 中）。"
+description: "System::Collections::Generic::LinkedList::RemoveLast 方法。删除 C++ 中列表的最后一个节点。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.collections.generic/linkedlist/removelast/
@@ -17,7 +17,7 @@ void System::Collections::Generic::LinkedList<T>::RemoveLast()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::FileWebResponse::get_ContentType 方法"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebResponse::get_ContentType 方法。返回资源的 MIME 类型（C++）。"
+description: "System::Net::FileWebResponse::get_ContentType 方法。返回资源的 MIME 类型（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/filewebresponse/get_contenttype/
@@ -21,7 +21,7 @@ String System::Net::FileWebResponse::get_ContentType() override
 
 资源的 MIME 类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FileWebResponse](../)

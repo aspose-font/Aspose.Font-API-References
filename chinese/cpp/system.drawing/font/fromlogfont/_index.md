@@ -17,11 +17,9 @@ static SharedPtr<Font> System::Drawing::Font::FromLogFont(const SharedPtr<Object
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
-* Class [Object](../../../system/object/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

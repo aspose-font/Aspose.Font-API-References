@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject 方法"
 linktitle: "get_Subject"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject method。获取 C++ 中证书的主题可辨识名称。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject 方法。获取证书中的主题可分辨名称（subject distinguished name），使用 C++。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/get_subject/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/get_s
 ## X509Certificate::get_Subject method
 
 
-从证书获取主题可分辨名称。
+从证书获取主题的可分辨名称。
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject() const
@@ -21,7 +21,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::get_Su
 
 证书的主题名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)

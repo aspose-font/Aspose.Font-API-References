@@ -17,7 +17,7 @@ int System::Drawing::Printing::PrinterSettings::get_FromPage()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PrinterSettings](../)
 * Namespace [System::Drawing::Printing](../../)

@@ -22,7 +22,7 @@ class TtfCMapFormat12Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatB
 | --- | --- |
 | [GetAllCodes](./getallcodes/)() override | 获取当前 CMap 子表中的所有代码。 |
 | [GetGlyphIndex](./getglyphindex/)(uint32_t) override | 获取给定字符代码的字形索引。 |
-## 另见
+## 另请参阅
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)
 * Namespace [Aspose::Font::TtfCMapFormats](../)

@@ -4,7 +4,7 @@ linktitle: "DecoderFallbackException"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Text::DecoderFallbackException typedef。"
 type: docs
-weight: 3000
+weight: 3300
 url: /zh/cpp/system.text/decoderfallbackexception/
 ---
 ## DecoderFallbackException typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.text/decoderfallbackexception/
 
 
 ```cpp
-using System::Text::DecoderFallbackException =  System::ExceptionWrapper<Details_DecoderFallbackException>
+using System::Text::DecoderFallbackException = System::ExceptionWrapper<Details_DecoderFallbackException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Text](../)
 * Library [Aspose.Font for C++](../../)

@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::IsMultiImage 方法"
 linktitle: "IsMultiImage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::IsMultiImage 方法。返回原始格式是否为多图像（在 C++ 中）。"
+description: "System::Drawing::Image::IsMultiImage 方法。返回原始格式是否为多图像（C++）。"
 type: docs
-weight: 2000
+weight: 2100
 url: /zh/cpp/system.drawing/image/ismultiimage/
 ---
 ## Image::IsMultiImage method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/ismultiimage/
 virtual bool System::Drawing::Image::IsMultiImage() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Image](../)
 * Namespace [System::Drawing](../../)

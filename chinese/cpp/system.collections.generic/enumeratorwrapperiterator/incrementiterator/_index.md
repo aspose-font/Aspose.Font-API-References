@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/enumeratorwrapperiterator/incrementitera
 void System::Collections::Generic::EnumeratorWrapperIterator<Element>::IncrementIterator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EnumeratorWrapperIterator](../)
 * Namespace [System::Collections::Generic](../../)

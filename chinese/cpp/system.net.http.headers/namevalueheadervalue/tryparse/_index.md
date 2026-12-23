@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueHeaderValue::TryParse 方法"
 linktitle: "TryParse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::TryParse 方法。尝试将传入的字符串转换为 C++ 中的 NameValueHeaderValue 类的实例。"
+description: "System::Net::Http::Headers::NameValueHeaderValue::TryParse 方法。尝试将传入的字符串转换为 C++ 中的 NameValueHeaderValue 类实例。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net.http.headers/namevalueheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::NameValueHeaderValue::TryParse(String in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | String | 要解析的字符串。 |
-| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 已解析对象将被分配的实例。 |
+| 输入 | 字符串 | 要解析的字符串。 |
+| parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | 将分配已解析对象的实例。 |
 
 ### ReturnValue
 
-解析成功时为 true，否则为 false。
+如果解析成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

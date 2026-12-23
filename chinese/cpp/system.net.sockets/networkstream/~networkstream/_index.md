@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::~NetworkStream 方法"
 linktitle: "~NetworkStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::~NetworkStream 方法。 在 C++ 中析构当前实例。"
+description: "System::Net::Sockets::NetworkStream::~NetworkStream 方法。析构当前实例（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net.sockets/networkstream/~networkstream/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/networkstream/~networkstream/
 virtual System::Net::Sockets::NetworkStream::~NetworkStream()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

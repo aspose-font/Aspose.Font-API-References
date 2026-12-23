@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation 方法"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation 方法。在 C++ 中返回 annotation 属性。"
+description: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation 方法。 在 C++ 中返回 annotation 属性。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaannotated/get_annotation/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaAnnotated::get_Anno
 
 ### ReturnValue
 
-一个表示 **annotation** 属性的 [XmlSchemaAnnotation](../../xmlschemaannotation/)。
+一个代表 **annotation** 属性的 [XmlSchemaAnnotation](../../xmlschemaannotation/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnnotation](../../xmlschemaannotation/)

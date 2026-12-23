@@ -1,16 +1,16 @@
 ---
 title: "System::Buffer 类"
-linktitle: "缓冲区"
+linktitle: "Buffer"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Buffer 类。包含操作原始字节数组的方法。这是一个没有实例服务的静态类型。您绝不应以任何方式在 C++ 中创建其实例。"
 type: docs
-weight: 1000
+weight: 1200
 url: /zh/cpp/system/buffer/
 ---
 ## Buffer class
 
 
-包含操作原始字节数组的方法。这是一个没有实例服务的静态类型。任何情况下都不应创建其实例。
+包含操作原始字节数组的方法。这是一个没有实例服务的静态类型。任何方式都不应创建其实例。
 
 ```cpp
 class Buffer
@@ -21,22 +21,23 @@ class Buffer
 | 方法 | 描述 |
 | --- | --- |
 | static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | 将指定数量的字节从源缓冲区复制到目标缓冲区。 |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
-| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的类型化数组解释为原始字节数组，并将其中一个的数据复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) | 将两个指定的数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::StackArray\<TDst, ND\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
+| static [BlockCopy](./blockcopy/)(const System::Details::StackArray\<TSrc, NS\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | 将两个指定的已类型化数组解释为原始字节数组，并将数据从其中一个复制到另一个。 |
 | static [ByteLength](./bytelength/)(const SharedPtr\<Array\<T\>\>\&) | 确定指定数组中所有元素占用的字节数。 |
 | static [ByteLength](./bytelength/)(const System::Details::ArrayView\<T\>\&) | 确定指定数组中所有元素占用的字节数。 |
 | static [ByteLength](./bytelength/)(const System::Details::StackArray\<T, N\>\&) | 确定指定数组中所有元素占用的字节数。 |
-| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
-| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
-| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
-| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处设置指定的字节值。 |
-| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处设置指定的字节值。 |
-| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | 将指定的类型化数组解释为原始字节数组，并在指定的字节偏移处设置指定的字节值。 |
+| static [GetByte](./getbyte/)(const SharedPtr\<Array\<T\>\>\&, int) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
+| static [GetByte](./getbyte/)(const System::Details::ArrayView\<T\>\&, int) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
+| static [GetByte](./getbyte/)(const System::Details::StackArray\<T, N\>\&, int) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处检索字节值。 |
+| static [SetByte](./setbyte/)(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处设置字节值。 |
+| static [SetByte](./setbyte/)(const System::Details::ArrayView\<T\>\&, int, uint8_t) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处设置字节值。 |
+| static [SetByte](./setbyte/)(const System::Details::StackArray\<T, N\>\&, int, uint8_t) | 将指定的已类型化数组解释为原始字节数组，并在指定的字节偏移处设置字节值。 |
 ## 备注
 
 
@@ -68,7 +69,7 @@ int main()
   // 打印数组项。
   Print(first, SIZE);
 
-  // 创建一个包含第一个数组部分的数组。
+  // 创建一个包含第一个数组部分内容的数组。
   auto second = MakeObject<Array<uint8_t>>(SIZE / 2);
   Buffer::BlockCopy(first, SIZE / 2, second, 0, SIZE / 2);
 
@@ -89,7 +90,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

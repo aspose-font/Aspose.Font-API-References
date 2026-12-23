@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::StartFigure 方法"
 linktitle: "StartFigure"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::StartFigure 方法。启动一个新的图形（C++）。"
+description: "System::Drawing::Drawing2D::GraphicsPath::StartFigure 方法. 在 C++ 中启动一个新图形。"
 type: docs
 weight: 3600
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/startfigure/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/startfigure/
 void System::Drawing::Drawing2D::GraphicsPath::StartFigure()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

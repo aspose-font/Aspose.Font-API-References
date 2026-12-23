@@ -17,7 +17,7 @@ SharedPtr<X509ChainPolicy> System::Security::Cryptography::X509Certificates::X50
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509ChainPolicy](../../x509chainpolicy/)

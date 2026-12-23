@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMethod::Equals 方法。确定当前对象和指定对象在 C++ 中是否相等。"
+description: "System::Net::Http::HttpMethod::Equals 方法. 确定当前对象和指定对象在 C++ 中是否相等。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net.http/httpmethod/equals/
@@ -25,10 +25,9 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) 
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,16 +43,15 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) overri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) 用于比较当前对象。 |
+| obj | System::SharedPtr\<Object\> | 用于比较当前对象的 [Object](../../../system/object/)。 |
 
 ### ReturnValue
 
 如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

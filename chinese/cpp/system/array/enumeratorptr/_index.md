@@ -4,19 +4,19 @@ linktitle: "EnumeratorPtr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::EnumeratorPtr typedef。它是指向包含类型 T 元素的 IEnumerator 对象的共享指针类型的别名，在 C++ 中使用。"
 type: docs
-weight: 6300
+weight: 6500
 url: /zh/cpp/system/array/enumeratorptr/
 ---
 ## EnumeratorPtr typedef
 
 
-一个指向包含类型为 **T** 的元素的 IEnumerator 对象的共享指针类型的别名。
+一个指向包含类型为 **T** 元素的 IEnumerator 对象的共享指针类型的别名。
 
 ```cpp
 typedef SharedPtr<Collections::Generic::IEnumerator<T> > System::Array< T >::EnumeratorPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

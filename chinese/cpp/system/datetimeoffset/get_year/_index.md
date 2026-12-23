@@ -10,13 +10,13 @@ url: /zh/cpp/system/datetimeoffset/get_year/
 ## DateTimeOffset::get_Year method
 
 
-获取当前对象的年份组件。
+获取当前对象的年份部分。
 
 ```cpp
 int System::DateTimeOffset::get_Year() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

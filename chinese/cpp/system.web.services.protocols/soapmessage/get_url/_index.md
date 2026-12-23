@@ -21,7 +21,7 @@ virtual String System::Web::Services::Protocols::SoapMessage::get_Url()=0
 
 XML [Web](../../../system.web/) 服务 URL。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapMessage](../)

@@ -21,7 +21,7 @@ bool System::Xml::XmlValidatingReader::MoveToFirstAttribute() override
 
 **true** if an attribute exists (the reader moves to the first attribute); otherwise, **false** (the position of the reader does not change).
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

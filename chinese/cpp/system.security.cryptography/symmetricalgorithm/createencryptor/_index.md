@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor 方法"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor 方法。创建使用与算法对象关联的参数的加密器（在 C++ 中）。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor 方法。在 C++ 中使用与算法对象关联的参数创建加密器。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/createencryptor/
@@ -21,7 +21,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 新创建的加密器对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICryptoTransform](../../icryptotransform/)
@@ -47,7 +47,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 新创建的加密器对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICryptoTransform](../../icryptotransform/)

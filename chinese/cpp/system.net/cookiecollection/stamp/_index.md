@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::Stamp 枚举"
 linktitle: "Stamp"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::Stamp 枚举。 在 C++ 中的 RTTI 信息。"
+description: "System::Net::CookieCollection::Stamp 枚举。 C++ 中的 RTTI 信息。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.net/cookiecollection/stamp/
@@ -29,7 +29,7 @@ enum class Stamp
 
 
 枚举时间戳设置操作。
-## 另见
+## 另请参阅
 
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)

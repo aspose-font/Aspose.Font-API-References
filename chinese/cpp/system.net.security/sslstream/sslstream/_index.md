@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::SslStream 构造函数"
 linktitle: "SslStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::SslStream 构造函数。构造一个新的实例（在 C++ 中）。"
+description: "System::Net::Security::SslStream::SslStream 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.security/sslstream/sslstream/
@@ -21,7 +21,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | 用于发送和接收数据的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -41,9 +41,9 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | 用于发送和接收数据的流。 |
-| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例对 'InnerStream' 没有影响。 |
+| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例不会影响 'InnerStream'。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -63,10 +63,10 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | 用于发送和接收数据的流。 |
-| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例对 'InnerStream' 没有影响。 |
+| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例不会影响 'InnerStream'。 |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | 用于验证远程方提供的证书的委托。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -87,11 +87,11 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | 用于发送和接收数据的流。 |
-| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例对 'InnerStream' 没有影响。 |
+| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例不会影响 'InnerStream'。 |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | 用于验证远程方提供的证书的委托。 |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | 用于选择用于身份验证的证书的委托。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -113,12 +113,12 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | 用于发送和接收数据的流。 |
-| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例对 'InnerStream' 没有影响。 |
+| leaveInnerStreamOpen | bool | 如果为 true，关闭当前实例不会影响 'InnerStream'。 |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | 用于验证远程方提供的证书的委托。 |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | 用于选择用于身份验证的证书的委托。 |
 | encryptionPolicy | EncryptionPolicy | 加密策略。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

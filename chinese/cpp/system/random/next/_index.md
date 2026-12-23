@@ -1,8 +1,8 @@
 ---
 title: "System::Random::Next 方法"
-linktitle: "下一个"
+linktitle: "下一"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Random::Next 方法。返回一个非负随机数，小于 C++ 中的 int32 最大值。"
+description: "System::Random::Next 方法。返回一个在 C++ 中小于 int32 最大值的非负随机数。"
 type: docs
 weight: 300
 url: /zh/cpp/system/random/next/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/random/next/
 ## Random::Next() method
 
 
-返回一个小于 int32 最大值的非负随机数。
+返回一个非负随机数，小于 int32 最大值。
 
 ```cpp
 virtual int32_t System::Random::Next()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Random](../)
 * Namespace [System](../../)
@@ -24,7 +24,7 @@ virtual int32_t System::Random::Next()
 ## Random::Next(int32_t) method
 
 
-返回一个小于指定最大值的非负随机数。
+返回一个非负随机数，小于指定的最大值。
 
 ```cpp
 virtual int32_t System::Random::Next(int32_t maxValue)
@@ -35,7 +35,7 @@ virtual int32_t System::Random::Next(int32_t maxValue)
 | --- | --- | --- |
 | maxValue | int32_t | 该方法生成的值将小于此值 |
 
-## 另见
+## 另请参阅
 
 * Class [Random](../)
 * Namespace [System](../../)
@@ -55,7 +55,7 @@ virtual int32_t System::Random::Next(int32_t minValue, int32_t maxValue)
 | minValue | int32_t | 该方法生成的值将大于此值 |
 | maxValue | int32_t | 该方法生成的值将小于此值 |
 
-## 另见
+## 另请参阅
 
 * Class [Random](../)
 * Namespace [System](../../)

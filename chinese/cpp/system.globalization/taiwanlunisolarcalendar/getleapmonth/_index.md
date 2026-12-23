@@ -23,9 +23,9 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 ### ReturnValue
 
-指定年份的闰月，如果该年没有闰月则返回 0。
+指定年份的闰月，如果该年没有闰月则返回零。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -47,9 +47,9 @@ int System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth(int year, int e
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

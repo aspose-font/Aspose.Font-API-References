@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/printpageeventargs/ptr/
 typedef SharedPtr<PrintPageEventArgs> System::Drawing::Printing::PrintPageEventArgs::ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrintPageEventArgs](../)
 * Namespace [System::Drawing::Printing](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Equals method"
+title: "System::Object::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Object::Equals method. 在 C++ 中使用 C# Object.Equals 语义比较对象。"
+description: "System::Object::Equals 方法。使用 C# Object.Equals 语义在 C++ 中比较对象。"
 type: docs
 weight: 300
 url: /zh/cpp/system/object/equals/
@@ -19,13 +19,13 @@ virtual bool System::Object::Equals(ptr obj)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | ptr | [Object](../) 用于与当前对象比较。 |
+| obj | ptr | [Object](../) 用于与当前对象进行比较。 |
 
 ### ReturnValue
 
 如果对象被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../ptr/)
 * Class [Object](../)
@@ -48,9 +48,9 @@ bool System::Object::Equals(double const &objA, double const &objB)
 
 ### ReturnValue
 
-如果 **objA** 和 **objB** 均为 NaN 或相等，则为 True；否则为 false。
+如果 **objA** 和 **objB** 均为 NaN 或相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)
@@ -72,38 +72,9 @@ bool System::Object::Equals(float const &objA, float const &objB)
 
 ### ReturnValue
 
-如果 **objA** 和 **objB** 均为 NaN 或相等，则为 True；否则为 false。
+如果 **objA** 和 **objB** 均为 NaN 或相等则为 true，否则为 false。
 
-## 另见
-
-* Class [Object](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## Object::Equals(T1 const\&, T2 const\&) method
-
-
-以 C# 风格比较引用类型对象。
-
-```cpp
-template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T1 | 要比较的第一个对象的类型。 |
-| T2 | 要比较的第二个对象的类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| objA | T1 const\& | 要比较的第一个对象。 |
-| objB | T2 const\& | 要比较的第二个对象。 |
-
-### ReturnValue
-
-如果对象通过引用或语义方式（通过 [Object.Equals](./) 类似的比较）匹配，则为 True，否则为 false。
-
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)
@@ -120,8 +91,8 @@ template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &
 
 | 参数 | 描述 |
 | --- | --- |
-| T1 | 要比较的第一个对象的类型。 |
-| T2 | 要比较的第二个对象的类型。 |
+| T1 | 第一个待比较对象的类型。 |
+| T2 | 第二个待比较对象的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -130,9 +101,38 @@ template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &
 
 ### ReturnValue
 
-如果对象通过可用的相等运算符被视为相等，则为 True，否则为 false。
+如果对象通过可用的相等运算符被视为相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
+
+* Class [Object](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Object::Equals(T1 const\&, T2 const\&) method
+
+
+以 C# 风格比较引用类型对象。
+
+```cpp
+template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T1 | 第一个待比较对象的类型。 |
+| T2 | 第二个待比较对象的类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| objA | T1 const\& | 要比较的第一个对象。 |
+| objB | T2 const\& | 要比较的第二个对象。 |
+
+### ReturnValue
+
+如果对象通过引用或语义（通过类似 [Object.Equals](./) 的比较）匹配则为 true，否则为 false。
+
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

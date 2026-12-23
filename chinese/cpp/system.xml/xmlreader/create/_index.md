@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::Create 方法。使用指定的流并采用默认设置在 C++ 中创建一个新的 XmlReader 实例。"
+description: "System::Xml::XmlReader::Create 方法。 使用指定的流和默认设置在 C++ 中创建一个新的 XmlReader 实例。"
 type: docs
 weight: 7700
 url: /zh/cpp/system.xml/xmlreader/create/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/create/
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&) method
 
 
-使用指定的流并采用默认设置创建一个新的 [XmlReader](../) 实例。
+使用指定的流和默认设置创建一个新的 [XmlReader](../) 实例。
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input)
@@ -19,13 +19,13 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。[XmlReader](../) 会扫描流的前几个字节以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
+| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。 [XmlReader](../) 会扫描流的前几个字节，以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -45,14 +45,14 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。[XmlReader](../) 会扫描流的前几个字节以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
+| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。 [XmlReader](../) 会扫描流的前几个字节，以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
 | settings | const SharedPtr\<XmlReaderSettings\>\& | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -64,7 +64,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlReaderSettings\>, const SharedPtr\<XmlParserContext\>\&) method
 
 
-使用指定的流、设置和用于解析的上下文信息创建一个新的 [XmlReader](../) 实例。
+使用指定的流、设置和解析上下文信息创建一个新的 [XmlReader](../) 实例。
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input, SharedPtr<XmlReaderSettings> settings, const SharedPtr<XmlParserContext> &inputContext)
@@ -73,15 +73,15 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。[XmlReader](../) 会扫描流的前几个字节以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
+| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。 [XmlReader](../) 会扫描流的前几个字节，以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
 | settings | SharedPtr\<XmlReaderSettings\> | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基 URI 和文档类型定义。该值可以为 **nullptr**。 |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。该上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基础 URI 以及文档类型定义。该值可以为 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -94,7 +94,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 ## XmlReader::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlReaderSettings\>, const String\&) method
 
 
-使用指定的流、基 URI 和设置创建一个新的 [XmlReader](../) 实例。
+使用指定的流、基础 URI 和设置创建一个新的 [XmlReader](../) 实例。
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::Stream> &input, SharedPtr<XmlReaderSettings> settings, const String &baseUri)
@@ -103,15 +103,15 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。[XmlReader](../) 会扫描流的前几个字节以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
+| input | const SharedPtr\<IO::Stream\>\& | 包含 XML 数据的流。 [XmlReader](../) 会扫描流的前几个字节，以查找字节顺序标记或其他编码标识。确定编码后，使用该编码继续读取流，并将处理继续解析为 (Unicode) 字符流。 |
 | settings | SharedPtr\<XmlReaderSettings\> | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
-| baseUri | const String\& | 正在读取的实体或文档的基 URI。该值可以为 **nullptr**。**[Security](../../../system.security/) Note** 基 URI 用于解析 XML 文档的相对 URI。请勿使用来自不受信任来源的基 URI。 |
+| baseUri | const String\& | 读取的实体或文档的基础 URI。此值可以是 **nullptr**。 **[Security](../../../system.security/) Note** 基础 URI 用于解析 XML 文档的相对 URI。不要使用来自不受信任来源的基础 URI。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -139,7 +139,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -160,13 +160,13 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的文本读取器。文本读取器返回 Unicode 字符流，因此 XML 声明中指定的编码不会被 XML 读取器用于解码数据流。 |
-| settings | const SharedPtr\<XmlReaderSettings\>\& | 新 [XmlReader](../) 的设置。该值可以为 **nullptr**。 |
+| settings | const SharedPtr\<XmlReaderSettings\>\& | 新 [XmlReader](../) 的设置。此值可以是 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -189,13 +189,13 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 | --- | --- | --- |
 | 输入 | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的文本读取器。文本读取器返回 Unicode 字符流，因此 XML 声明中指定的编码不会被 XML 读取器用于解码数据流。 |
 | settings | SharedPtr\<XmlReaderSettings\> | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基 URI 和文档类型定义。该值可以为 **nullptr**。 |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。该上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基础 URI 以及文档类型定义。该值可以为 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -208,7 +208,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 ## XmlReader::Create(const SharedPtr\<IO::TextReader\>\&, SharedPtr\<XmlReaderSettings\>, const String\&) method
 
 
-使用指定的文本读取器、设置和基 URI 创建一个新的 [XmlReader](../) 实例。
+使用指定的文本读取器、设置和基础 URI 创建一个新的 [XmlReader](../) 实例。
 
 ```cpp
 static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::TextReader> &input, SharedPtr<XmlReaderSettings> settings, const String &baseUri)
@@ -219,13 +219,13 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<IO::T
 | --- | --- | --- |
 | input | const SharedPtr\<IO::TextReader\>\& | 用于读取 XML 数据的文本读取器。文本读取器返回 Unicode 字符流，因此 XML 声明中指定的编码不会被 [XmlReader](../) 用于解码数据流。 |
 | settings | SharedPtr\<XmlReaderSettings\> | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
-| baseUri | const String\& | 正在读取的实体或文档的基 URI。该值可以为 **nullptr**。**[Security](../../../system.security/) Note** 基 URI 用于解析 XML 文档的相对 URI。请勿使用来自不受信任来源的基 URI。 |
+| baseUri | const String\& | 读取的实体或文档的基础 URI。此值可以是 **nullptr**。 **[Security](../../../system.security/) Note** 基础 URI 用于解析 XML 文档的相对 URI。不要使用来自不受信任来源的基础 URI。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -252,9 +252,9 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const SharedPtr<XmlRe
 
 ### ReturnValue
 
-包装在指定的 [XmlReader](../) 对象周围的对象。
+一个包装在指定的 [XmlReader](../) 对象周围的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -280,7 +280,7 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -300,14 +300,14 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputUri | const String\& | 包含 XML 数据的文件的 URI。[XmlReaderSettings](../../xmlreadersettings/) 对象上的 [XmlResolver](../../xmlresolver/) 用于将路径转换为规范的数据表示。如果 XmlReaderSettings::get_XmlResolver 的值为 **nullptr**，则使用新的 [XmlUrlResolver](../../xmlurlresolver/) 对象。 |
+| inputUri | const String\& | 包含 XML 数据的文件的 URI。[XmlReaderSettings](../../xmlreadersettings/) 对象上的 [XmlResolver](../../xmlresolver/) 对象用于将路径转换为规范的数据表示。如果 XmlReaderSettings::get_XmlResolver 的值是 **nullptr**，则使用新的 [XmlUrlResolver](../../xmlurlresolver/) 对象。 |
 | settings | const SharedPtr\<XmlReaderSettings\>\& | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)
@@ -328,15 +328,15 @@ static SharedPtr<XmlReader> System::Xml::XmlReader::Create(const String &inputUr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputUri | const String\& | 包含 XML 数据的文件的 URI。[XmlReaderSettings](../../xmlreadersettings/) 对象上的 [XmlResolver](../../xmlresolver/) 用于将路径转换为规范的数据表示。如果 XmlReaderSettings::get_XmlResolver 的值为 **nullptr**，则使用新的 [XmlUrlResolver](../../xmlurlresolver/) 对象。 |
+| inputUri | const String\& | 包含 XML 数据的文件的 URI。[XmlReaderSettings](../../xmlreadersettings/) 对象上的 [XmlResolver](../../xmlresolver/) 对象用于将路径转换为规范的数据表示。如果 XmlReaderSettings::get_XmlResolver 的值是 **nullptr**，则使用新的 [XmlUrlResolver](../../xmlurlresolver/) 对象。 |
 | settings | SharedPtr\<XmlReaderSettings\> | 新 [XmlReader](../) 实例的设置。该值可以为 **nullptr**。 |
-| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基 URI 和文档类型定义。该值可以为 **nullptr**。 |
+| inputContext | const SharedPtr\<XmlParserContext\>\& | 解析 XML 片段所需的上下文信息。该上下文信息可以包括要使用的 [XmlNameTable](../../xmlnametable/)、编码、命名空间范围、当前的 **xml:lang** 和 **xml:space** 范围、基础 URI 以及文档类型定义。该值可以为 **nullptr**。 |
 
 ### ReturnValue
 
 用于读取流中 XML 数据的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../)

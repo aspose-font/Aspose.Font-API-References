@@ -21,7 +21,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgor
 
 密钥数组的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SymmetricAlgorithm](../)

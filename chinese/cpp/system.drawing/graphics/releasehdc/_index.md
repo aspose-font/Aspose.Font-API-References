@@ -17,7 +17,7 @@ void System::Drawing::Graphics::ReleaseHdc()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -32,7 +32,7 @@ void System::Drawing::Graphics::ReleaseHdc(IntPtr hdc)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

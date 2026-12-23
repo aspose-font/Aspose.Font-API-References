@@ -2,9 +2,9 @@
 title: "System::String::operator[] 方法"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::operator[] 方法。 在 C++ 中获取指定位置的字符。"
+description: "System::String::operator[] 方法。获取 C++ 中指定位置的字符。"
 type: docs
-weight: 3400
+weight: 3500
 url: /zh/cpp/system/string/operator[]/
 ---
 ## String::operator[] method
@@ -19,13 +19,13 @@ char_t System::String::operator[](int index) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 获取字符的索引。 |
+| index | int | [Index](../../index/) 用于获取字符。 |
 
 ### ReturnValue
 
-指定位置的字符，若超出范围则返回 0xffff。
+指定位置的字符，若超出范围则为 0xffff。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

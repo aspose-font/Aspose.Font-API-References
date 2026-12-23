@@ -1,31 +1,31 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById 方法"
+title: "根据字形 ID 返回字形。C++ 中不支持 [Type1MetricFont](../) 类型。"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetGlyphById 方法。根据字形 ID 返回字形。C++ 中不支持 Type1MetricFont 类型。"
+description: "Aspose::Font::Type1::Type1MetricFont::get_FontStyle 方法"
 type: docs
 weight: 800
 url: /zh/cpp/aspose.font.type1/type1metricfont/getglyphbyid/
 ---
-## Type1MetricFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1MetricFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-根据字形 ID 返回字形。不支持 [Type1MetricFont](../) 类型。
+Aspose::Font::Type1::Type1MetricFont::get_FontStyle 方法。获取字体样式。这是一个在 C++ 中计算并以通用类型表示的值。
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标识符 | System::SharedPtr\<Glyphs::GlyphId\> | 字形标识符。 |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | 字形标识符。 |
 
 ### ReturnValue
 
-Glyph。
+字形。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Glyph](../../../aspose.font.glyphs/glyph/)
@@ -33,25 +33,25 @@ Glyph。
 * Class [Type1MetricFont](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1MetricFont::GetGlyphById(System::String) method
+## Type1MetricFont::GetGlyphById(const System::String\&) method
 
 
-根据字形 ID 返回字形。不支持 [Type1MetricFont](../) 类型。
+Aspose::Font::Type1::Type1MetricFont::get_FontStyle 方法。获取字体样式。这是一个在 C++ 中计算并以通用类型表示的值。
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::String id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::String &id) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标识符 | System::String | 字形标识符。 |
+| id | const System::String\& | 字形标识符。 |
 
 ### ReturnValue
 
-Glyph。
+字形。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Glyph](../../../aspose.font.glyphs/glyph/)

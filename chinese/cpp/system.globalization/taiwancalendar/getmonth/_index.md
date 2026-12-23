@@ -25,7 +25,7 @@ int System::Globalization::TaiwanCalendar::GetMonth(DateTime time) const overrid
 
 传入时间点中的月份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [TaiwanCalendar](../)

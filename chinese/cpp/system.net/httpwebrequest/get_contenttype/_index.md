@@ -1,5 +1,5 @@
 ---
-title: "System::Net::HttpWebRequest::get_ContentType 方法"
+title: "System::Net::HttpWebRequest::get_ContentType method"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::HttpWebRequest::get_ContentType 方法。获取请求的 MIME 类型（C++）。"
@@ -21,7 +21,7 @@ String System::Net::HttpWebRequest::get_ContentType() override
 
 请求的 MIME 类型。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

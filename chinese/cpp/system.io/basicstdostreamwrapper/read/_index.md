@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::Read method"
-linktitle: "Read"
+title: "System::IO::BasicSTDOStreamWrapper::Read 方法"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSTDOStreamWrapper::Read 方法。如果包装模式为二进制，则从流中读取指定数量的字节；否则读取指定数量的字符并将其转换为 uint8_t 类型。将读取结果写入指定的字节数组。此功能在 C++ 中不受支持！"
+description: "System::IO::BasicSTDOStreamWrapper::Read 方法。若包装模式为二进制，则从流中读取指定数量的字节；否则读取指定数量的字符并将其转换为 uint8_t 类型。将读取的结果写入指定的字节数组。此功能在 C++ 中不受支持！"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/basicstdostreamwrapper/read/
@@ -27,7 +27,7 @@ virtual int32_t System::IO::BasicSTDOStreamWrapper<T, typename>::Read(const Arra
 
 读取的字节数或字符数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [BasicSTDOStreamWrapper](../)
@@ -53,7 +53,7 @@ virtual int32_t System::IO::BasicSTDOStreamWrapper<T, typename>::Read(const Syst
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

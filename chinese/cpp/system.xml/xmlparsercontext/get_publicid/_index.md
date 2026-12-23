@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::get_PublicId 方法"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlParserContext::get_PublicId 方法。返回 C++ 中的公共标识符。"
+description: "System::Xml::XmlParserContext::get_PublicId 方法。 在 C++ 中返回公共标识符。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml/xmlparsercontext/get_publicid/
@@ -21,7 +21,7 @@ String System::Xml::XmlParserContext::get_PublicId()
 
 公共标识符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlParserContext](../)

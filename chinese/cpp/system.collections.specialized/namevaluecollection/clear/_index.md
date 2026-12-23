@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/clear/
 void System::Collections::Specialized::NameValueCollection::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)

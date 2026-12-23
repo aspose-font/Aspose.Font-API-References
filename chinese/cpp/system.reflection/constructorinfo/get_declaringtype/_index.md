@@ -17,7 +17,7 @@ TypeInfo System::Reflection::ConstructorInfo::get_DeclaringType()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [ConstructorInfo](../)

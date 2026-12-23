@@ -24,7 +24,7 @@ String System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit()
 
 
 获取范围中使用的单位。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ContentRangeHeaderValue](../)

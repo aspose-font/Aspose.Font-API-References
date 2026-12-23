@@ -1,10 +1,10 @@
 ---
-title: "System::GetHashCode 方法"
+title: "System::GetHashCode method"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::GetHashCode 方法。 对 std::thread::id 的特化；在 C++ 中返回指定线程对象的哈希码。"
+description: "System::GetHashCode method. 对 std::thread::id 的特化；在 C++ 中返回指定线程对象的哈希码。"
 type: docs
-weight: 21300
+weight: 23000
 url: /zh/cpp/system/gethashcode/
 ---
 ## System::GetHashCode(const std::thread::id\&) method
@@ -16,59 +16,33 @@ url: /zh/cpp/system/gethashcode/
 int System::GetHashCode(const std::thread::id &id)
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::GetHashCode(const T\&) method
 
 
-返回指定标量值的哈希码。
+返回指定对象的哈希码，该对象既不是智能指针也不是异常。
 
 ```cpp
-template<typename T> std::enable_if<std::is_scalar<T>::value, int>::type System::GetHashCode(const T &obj)
+template<typename T> std::enable_if<!std::is_scalar<T>::value &&!System::IsSmartPtr<T>::value &&!System::IsExceptionWrapper<T>::value, int>::type System::GetHashCode(const T &obj)
 ```
 
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 函数生成哈希码的值的类型 |
+| T | 函数生成哈希码的对象类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const T\& | 用于生成哈希码的值 |
-
-### ReturnValue
-
-为指定值生成的哈希码
-
-## 另见
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::GetHashCode(const T\&) method
-
-
-返回指定对象的哈希码。
-
-```cpp
-template<typename T> std::enable_if<!std::is_scalar<T>::value &&System::IsSmartPtr<T>::value, int>::type System::GetHashCode(const T &obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T | 函数为其生成哈希码的对象的类型 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | const T\& | 指向用于生成哈希码的对象的 [SmartPtr](../smartptr/) |
+| obj | const T\& | 待生成哈希码的对象的 const 引用 |
 
 ### ReturnValue
 
 为指定对象生成的哈希码
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -84,7 +58,7 @@ template<typename T> std::enable_if<System::IsExceptionWrapper<T>::value, int>::
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 函数为其生成哈希码的对象的类型 |
+| T | 函数生成哈希码的对象类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -94,33 +68,59 @@ template<typename T> std::enable_if<System::IsExceptionWrapper<T>::value, int>::
 
 为指定对象生成的哈希码
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::GetHashCode(const T\&) method
 
 
-返回指定对象（既不是智能指针也不是异常）的哈希码。
+返回指定对象的哈希码。
 
 ```cpp
-template<typename T> std::enable_if<!std::is_scalar<T>::value &&!System::IsSmartPtr<T>::value &&!System::IsExceptionWrapper<T>::value, int>::type System::GetHashCode(const T &obj)
+template<typename T> std::enable_if<!std::is_scalar<T>::value &&System::IsSmartPtr<T>::value, int>::type System::GetHashCode(const T &obj)
 ```
 
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 函数为其生成哈希码的对象的类型 |
+| T | 函数生成哈希码的对象类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const T\& | 用于生成哈希码的对象的 const 引用 |
+| obj | const T\& | 指向用于生成哈希码的对象的 [SmartPtr](../smartptr/) |
 
 ### ReturnValue
 
 为指定对象生成的哈希码
 
-## 另见
+## 另请参阅
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::GetHashCode(const T\&) method
+
+
+返回指定标量值的哈希码。
+
+```cpp
+template<typename T> std::enable_if<std::is_scalar<T>::value, int>::type System::GetHashCode(const T &obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 用于生成哈希码的值的类型 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | const T\& | 用于生成哈希码的值 |
+
+### ReturnValue
+
+为指定值生成的哈希码
+
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

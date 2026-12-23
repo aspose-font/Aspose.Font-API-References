@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter 方法"
 linktitle: "set_RetryAfter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter 方法。设置 C++ 中 ''Retry-After'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter 方法。 在 C++ 中设置 ''Retry-After'' 头的值。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/set_retryafter/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter(System::Sha
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<RetryConditionHeaderValue\> | 必须设置的值。 |
+| value | System::SharedPtr\<RetryConditionHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RetryConditionHeaderValue](../../retryconditionheadervalue/)

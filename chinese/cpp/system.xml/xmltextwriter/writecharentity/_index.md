@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteCharEntity 方法"
 linktitle: "WriteCharEntity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::WriteCharEntity 方法。强制为指定的 Unicode 字符值生成字符实体，在 C++ 中。"
+description: "System::Xml::XmlTextWriter::WriteCharEntity 方法。 在 C++ 中强制为指定的 Unicode 字符值生成字符实体。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.xml/xmltextwriter/writecharentity/
@@ -21,7 +21,7 @@ void System::Xml::XmlTextWriter::WriteCharEntity(char16_t ch) override
 | --- | --- | --- |
 | ch | char16_t | 用于生成字符实体的 Unicode 字符。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

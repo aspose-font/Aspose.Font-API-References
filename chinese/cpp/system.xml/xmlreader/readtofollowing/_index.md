@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadToFollowing 方法"
+title: "System::Xml::XmlReader::ReadToFollowing method"
 linktitle: "ReadToFollowing"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::ReadToFollowing 方法。 在 C++ 中读取，直到找到具有指定本地名称和命名空间 URI 的元素。"
+description: "System::Xml::XmlReader::ReadToFollowing 方法。读取直到在 C++ 中找到具有指定本地名称和命名空间 URI 的元素。"
 type: docs
 weight: 7200
 url: /zh/cpp/system.xml/xmlreader/readtofollowing/
@@ -19,14 +19,14 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 元素的本地名称。 |
-| namespaceURI | String | 元素的命名空间 URI。 |
+| localName | 字符串 | 元素的本地名称。 |
+| namespaceURI | 字符串 | 元素的命名空间 URI。 |
 
 ### ReturnValue
 
 **true** if a matching element is found; otherwise **false** and the [XmlReader](../) is in an end of file state.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)
@@ -44,13 +44,13 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 元素的限定名称。 |
+| name | 字符串 | 元素的限定名称。 |
 
 ### ReturnValue
 
 **true** if a matching element is found; otherwise **false** and the [XmlReader](../) is in an end of file state.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

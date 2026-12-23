@@ -2,9 +2,9 @@
 title: "System::Array::SetTemplateWeakPtr 方法"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::SetTemplateWeakPtr 方法。在 C++ 中，使数组将存储的指针视为弱引用（如果适用）。"
+description: "System::Array::SetTemplateWeakPtr 方法。使数组在 C++ 中将存储的指针视为弱指针（如果适用）。"
 type: docs
-weight: 4000
+weight: 4100
 url: /zh/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method
@@ -21,7 +21,7 @@ void System::Array<T>::SetTemplateWeakPtr(uint32_t argument) override
 | --- | --- | --- |
 | 参数 | uint32_t | 因为只有一个模板参数，所以应为 0。 |
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

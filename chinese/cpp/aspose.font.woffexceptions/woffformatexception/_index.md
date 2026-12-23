@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.woffexceptions/woffformatexception/
 
 
 ```cpp
-using Aspose::Font::WoffExceptions::WoffFormatException =  System::ExceptionWrapper<Details_WoffFormatException>
+using Aspose::Font::WoffExceptions::WoffFormatException = System::ExceptionWrapper<Details_WoffFormatException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::WoffExceptions](../)
 * Library [Aspose.Font for C++](../../)

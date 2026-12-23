@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData 方法"
 linktitle: "VerifyData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData 方法。检查数据签名（在 C++ 中）。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData 方法。检查 C++ 中的数据签名。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/verifydata/
@@ -27,11 +27,10 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyData(const 
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

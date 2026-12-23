@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::IsReadOnly method"
+title: "System::Security::SecureString::IsReadOnly 方法"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecureString::IsReadOnly method. 获取指示此对象在 C++ 中是否标记为只读的标志。"
+description: "System::Security::SecureString::IsReadOnly 方法。获取指示此对象是否标记为只读的标志（在 C++ 中）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.security/securestring/isreadonly/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security/securestring/isreadonly/
 bool System::Security::SecureString::IsReadOnly() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SecureString](../)
 * Namespace [System::Security](../../)

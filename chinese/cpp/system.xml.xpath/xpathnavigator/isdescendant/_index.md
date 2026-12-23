@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::IsDescendant 方法"
 linktitle: "IsDescendant"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::IsDescendant 方法。确定指定的 XPathNavigator 是否是当前 XPathNavigator 的后代（适用于 C++）。"
+description: "System::Xml::XPath::XPathNavigator::IsDescendant 方法。确定指定的 XPathNavigator 是否是当前 XPathNavigator 的后代（C++）。"
 type: docs
 weight: 4500
 url: /zh/cpp/system.xml.xpath/xpathnavigator/isdescendant/
@@ -25,7 +25,7 @@ virtual bool System::Xml::XPath::XPathNavigator::IsDescendant(SharedPtr<XPathNav
 
 **true** if the specified [XPathNavigator](../) is a descendant of the current [XPathNavigator](../); otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)

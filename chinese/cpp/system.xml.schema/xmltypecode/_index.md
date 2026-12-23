@@ -21,40 +21,40 @@ enum class XmlTypeCode
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | 无 | 0 | 没有类型信息。 |
-| Item | 1 | 一个项目，例如节点或原子值。 |
-| Node | 2 | 此值用于内部目的，不建议直接在代码中使用。 |
-| Document | 3 | 此值用于内部目的，不建议直接在代码中使用。 |
-| Element | 4 | 此值用于内部目的，不建议直接在代码中使用。 |
-| Attribute | 5 | 此值用于内部目的，不建议直接在代码中使用。 |
-| 命名空间 | 6 | 此值用于内部目的，不建议直接在代码中使用。 |
-| ProcessingInstruction | 7 | 此值用于内部目的，不建议直接在代码中使用。 |
-| Comment | 8 | 此值用于内部目的，不建议直接在代码中使用。 |
-| Text | 9 | 此值用于内部目的，不建议直接在代码中使用。 |
+| 项 | 1 | 一个项，例如节点或原子值。 |
+| 节点 | 2 | 此值用于内部目的，不应直接在代码中使用。 |
+| 文档 | 3 | 此值用于内部目的，不应直接在代码中使用。 |
+| Element | 4 | 此值用于内部目的，不应直接在代码中使用。 |
+| Attribute | 5 | 此值用于内部目的，不应直接在代码中使用。 |
+| 命名空间 | 6 | 此值用于内部目的，不应直接在代码中使用。 |
+| ProcessingInstruction | 7 | 此值用于内部目的，不应直接在代码中使用。 |
+| 注释 | 8 | 此值用于内部目的，不应直接在代码中使用。 |
+| Text | 9 | 此值用于内部目的，不应直接在代码中使用。 |
 | AnyAtomicType | 10 | 联合的任意原子值。 |
-| UntypedAtomic | 11 | 一个未类型化的原子值。 |
-| String | 12 | 一种 W3C XML [Schema](../)**xs:string** 类型。 |
-| Boolean | 13 | 一种 W3C XML [Schema](../)**xs:boolean** 类型。 |
-| Decimal | 14 | 一种 W3C XML [Schema](../)**xs:decimal** 类型。 |
-| Float | 15 | 一种 W3C XML [Schema](../)**xs:float** 类型。 |
-| Double | 16 | 一种 W3C XML [Schema](../)**xs:double** 类型。 |
-| Duration | 17 | 一种 W3C XML [Schema](../)**xs:Duration** 类型。 |
-| DateTime | 18 | 一种 W3C XML [Schema](../)**xs:dateTime** 类型。 |
-| Time | 19 | 一种 W3C XML [Schema](../)**xs:time** 类型。 |
-| Date | 20 | 一种 W3C XML [Schema](../)**xs:date** 类型。 |
-| GYearMonth | 21 | 一种 W3C XML [Schema](../)**xs:gYearMonth** 类型。 |
-| GYear | 22 | 一种 W3C XML [Schema](../)**xs:gYear** 类型。 |
-| GMonthDay | 23 | 一种 W3C XML [Schema](../)**xs:gMonthDay** 类型。 |
-| GDay | 24 | 一种 W3C XML [Schema](../)**xs:gDay** 类型。 |
-| GMonth | 25 | 一种 W3C XML [Schema](../)**xs:gMonth** 类型。 |
-| HexBinary | 26 | 一种 W3C XML [Schema](../)**xs:hexBinary** 类型。 |
-| Base64Binary | 27 | 一种 W3C XML [Schema](../)**xs:base64Binary** 类型。 |
-| AnyUri | 28 | 一种 W3C XML [Schema](../)**xs:anyURI** 类型。 |
-| QName | 29 | 一种 W3C XML [Schema](../)**xs:QName** 类型。 |
-| Notation | 30 | 一种 W3C XML [Schema](../)**xs:NOTATION** 类型。 |
-| NormalizedString | 31 | 一种 W3C XML [Schema](../)**xs:normalizedString** 类型。 |
-| Token | 32 | 一种 W3C XML [Schema](../)**xs:token** 类型。 |
-| Language | 33 | 一种 W3C XML [Schema](../)**xs:language** 类型。 |
-| NmToken | 34 | 一种 W3C XML [Schema](../)**xs:NMTOKEN** 类型。 |
+| UntypedAtomic | 11 | 未类型化的原子值。 |
+| String | 12 | 一个 W3C XML [Schema](../)**xs:string** 类型。 |
+| Boolean | 13 | 一个 W3C XML [Schema](../)**xs:boolean** 类型。 |
+| Decimal | 14 | 一个 W3C XML [Schema](../)**xs:decimal** 类型。 |
+| Float | 15 | 一个 W3C XML [Schema](../)**xs:float** 类型。 |
+| Double | 16 | 一个 W3C XML [Schema](../)**xs:double** 类型。 |
+| Duration | 17 | 一个 W3C XML [Schema](../)**xs:Duration** 类型。 |
+| DateTime | 18 | 一个 W3C XML [Schema](../)**xs:dateTime** 类型。 |
+| Time | 19 | 一个 W3C XML [Schema](../)**xs:time** 类型。 |
+| Date | 20 | 一个 W3C XML [Schema](../)**xs:date** 类型。 |
+| GYearMonth | 21 | 一个 W3C XML [Schema](../)**xs:gYearMonth** 类型。 |
+| GYear | 22 | 一个 W3C XML [Schema](../)**xs:gYear** 类型。 |
+| GMonthDay | 23 | 一个 W3C XML [Schema](../)**xs:gMonthDay** 类型。 |
+| GDay | 24 | 一个 W3C XML [Schema](../)**xs:gDay** 类型。 |
+| GMonth | 25 | 一个 W3C XML [Schema](../)**xs:gMonth** 类型。 |
+| HexBinary | 26 | 一个 W3C XML [Schema](../)**xs:hexBinary** 类型。 |
+| Base64Binary | 27 | 一个 W3C XML [Schema](../)**xs:base64Binary** 类型。 |
+| AnyUri | 28 | 一个 W3C XML [Schema](../)**xs:anyURI** 类型。 |
+| QName | 29 | 一个 W3C XML [Schema](../)**xs:QName** 类型。 |
+| Notation | 30 | 一个 W3C XML [Schema](../)**xs:NOTATION** 类型。 |
+| NormalizedString | 31 | 一个 W3C XML [Schema](../)**xs:normalizedString** 类型。 |
+| Token | 32 | 一个 W3C XML [Schema](../)**xs:token** 类型。 |
+| Language | 33 | 一个 W3C XML [Schema](../)**xs:language** 类型。 |
+| NmToken | 34 | 一个 W3C XML [Schema](../)**xs:NMTOKEN** 类型。 |
 | Name | 35 | 一个 W3C XML [Schema](../)**xs:Name** 类型。 |
 | NCName | 36 | 一个 W3C XML [Schema](../)**xs:NCName** 类型。 |
 | Id | 37 | 一个 W3C XML [Schema](../)**xs:ID** 类型。 |
@@ -73,10 +73,10 @@ enum class XmlTypeCode
 | UnsignedShort | 50 | 一个 W3C XML [Schema](../)**xs:unsignedShort** 类型。 |
 | UnsignedByte | 51 | 一个 W3C XML [Schema](../)**xs:unsignedByte** 类型。 |
 | PositiveInteger | 52 | 一个 W3C XML [Schema](../)**xs:positiveInteger** 类型。 |
-| YearMonthDuration | 53 | 此值用于内部目的，不建议直接在代码中使用。 |
-| DayTimeDuration | 54 | 此值用于内部目的，不建议直接在代码中使用。 |
+| YearMonthDuration | 53 | 此值用于内部目的，不应直接在代码中使用。 |
+| DayTimeDuration | 54 | 此值用于内部目的，不应直接在代码中使用。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Schema](../)
 * Library [Aspose.Font for C++](../../)

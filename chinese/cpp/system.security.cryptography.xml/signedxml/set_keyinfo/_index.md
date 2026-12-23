@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/set_keyinfo/
 void System::Security::Cryptography::Xml::SignedXml::set_KeyInfo(SharedPtr<KeyInfo> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [KeyInfo](../../keyinfo/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/configuredtaskawaitable/configuredt
 System::Runtime::CompilerServices::ConfiguredTaskAwaitable::ConfiguredTaskAwaitable(const TaskPtr &task, bool continueOnCapturedContext)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Class [ConfiguredTaskAwaitable](../)

@@ -4,7 +4,7 @@ linktitle: "SortedListHelper"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::SortedListHelper 类。此辅助类用于屏蔽来自 IDictionary 接口的虚函数 get_Keys、get_Values，并在 C++ 中将其替换为返回类型不同的函数。"
 type: docs
-weight: 4300
+weight: 4800
 url: /zh/cpp/system.collections.generic/sortedlisthelper/
 ---
 ## SortedListHelper class
@@ -22,7 +22,7 @@ template<typename TKey,typename TValue>class SortedListHelper
 | --- | --- |
 | [get_Keys](./get_keys/)() const |  |
 | [get_Values](./get_values/)() const |  |
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

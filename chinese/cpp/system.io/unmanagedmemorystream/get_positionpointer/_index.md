@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/unmanagedmemorystream/get_positionpointer/
 uint8_t * System::IO::UnmanagedMemoryStream::get_PositionPointer()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

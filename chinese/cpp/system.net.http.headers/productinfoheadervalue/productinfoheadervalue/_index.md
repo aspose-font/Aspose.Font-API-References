@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue 构造函数"
 linktitle: "ProductInfoHeaderValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/productinfoheadervalue/productinfoheadervalue/
@@ -19,9 +19,9 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| comment | String | 注释。 |
+| comment | 字符串 | 注释。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductInfoHeaderValue](../)
@@ -39,10 +39,10 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| productName | String | 产品令牌名称。 |
-| productVersion | String | 产品令牌版本。 |
+| productName | 字符串 | 产品标记的名称。 |
+| productVersion | 字符串 | 产品标记的版本。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProductInfoHeaderValue](../)
@@ -62,7 +62,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Syste
 | --- | --- | --- |
 | product | System::SharedPtr\<ProductHeaderValue\> | 用于初始化新实例的 ProductHeaderValue 类实例。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ProductHeaderValue](../../productheadervalue/)

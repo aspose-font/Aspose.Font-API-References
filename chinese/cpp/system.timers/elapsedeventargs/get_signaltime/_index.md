@@ -2,7 +2,7 @@
 title: "System::Timers::ElapsedEventArgs::get_SignalTime 方法"
 linktitle: "get_SignalTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::ElapsedEventArgs::get_SignalTime 方法。获取 C++ 中的信号时间。"
+description: "System::Timers::ElapsedEventArgs::get_SignalTime 方法。获取信号时间（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.timers/elapsedeventargs/get_signaltime/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.timers/elapsedeventargs/get_signaltime/
 ## ElapsedEventArgs::get_SignalTime method
 
 
-获取单个时间。
+获取信号时间。
 
 ```cpp
 DateTime System::Timers::ElapsedEventArgs::get_SignalTime()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ElapsedEventArgs](../)

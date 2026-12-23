@@ -2,7 +2,7 @@
 title: "System::Xml::NameTable::NameTable 构造函数"
 linktitle: "NameTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::NameTable::NameTable 构造函数。初始化 C++ 中的 NameTable 类的新实例。"
+description: "System::Xml::NameTable::NameTable 构造函数。初始化 C++ 中 NameTable 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/nametable/nametable/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/nametable/nametable/
 System::Xml::NameTable::NameTable()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameTable](../)
 * Namespace [System::Xml](../../)

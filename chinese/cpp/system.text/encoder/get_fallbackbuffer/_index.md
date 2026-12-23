@@ -21,7 +21,7 @@ const EncoderFallbackBufferPtr System::Text::Encoder::get_FallbackBuffer() const
 
 回退缓冲区对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackBufferPtr](../../../system/encoderfallbackbufferptr/)
 * Class [Encoder](../)

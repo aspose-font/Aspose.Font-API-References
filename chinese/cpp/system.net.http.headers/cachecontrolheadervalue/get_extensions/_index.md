@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_extensions/
 ## CacheControlHeaderValue::get_Extensions method
 
 
-返回 cache-extension 标记的集合。
+返回 cache-extension 令牌的集合。
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueHeaderValue>>> System::Net::Http::Headers::CacheControlHeaderValue::get_Extensions()
@@ -21,7 +21,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 缓存扩展标记的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

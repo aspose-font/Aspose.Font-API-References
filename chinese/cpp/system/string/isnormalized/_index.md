@@ -10,7 +10,7 @@ url: /zh/cpp/system/string/isnormalized/
 ## String::IsNormalized method
 
 
-检查 Unicode 字符串是否已使用指定的规范化形式进行规范化。
+检查 Unicode 字符串是否使用指定的标准化形式进行规范化。
 
 ```cpp
 bool System::String::IsNormalized(System::Text::NormalizationForm form) const
@@ -23,9 +23,9 @@ bool System::String::IsNormalized(System::Text::NormalizationForm form) const
 
 ### ReturnValue
 
-如果字符串已经规范化则为 true，否则为 false。
+如果字符串已规范化则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Enum [NormalizationForm](../../../system.text/normalizationform/)
 * Class [String](../)

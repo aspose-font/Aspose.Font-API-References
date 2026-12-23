@@ -21,7 +21,7 @@ virtual System::SharedPtr<IWebProxy> System::Net::WebRequest::get_Proxy()
 
 HTTP 代理。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../iwebproxy/)

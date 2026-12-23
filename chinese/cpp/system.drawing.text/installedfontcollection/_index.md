@@ -21,7 +21,7 @@ class InstalledFontCollection : public System::Drawing::Text::FontCollection
 | 方法 | 描述 |
 | --- | --- |
 | [InstalledFontCollection](./installedfontcollection/)() | 构造一个新的 [InstalledFontCollection](./) 类实例。 |
-## 另见
+## 另请参阅
 
 * Class [FontCollection](../fontcollection/)
 * Namespace [System::Drawing::Text](../)

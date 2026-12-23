@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/get_cspkeycon
 SharedPtr<CspKeyContainerInfo> System::Security::Cryptography::RSACryptoServiceProvider::get_CspKeyContainerInfo() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspKeyContainerInfo](../../cspkeycontainerinfo/)

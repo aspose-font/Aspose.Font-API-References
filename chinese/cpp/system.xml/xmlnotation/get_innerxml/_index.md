@@ -21,7 +21,7 @@ String System::Xml::XmlNotation::get_InnerXml() override
 
 对于 [XmlNotation](../) 节点，返回 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNotation](../)

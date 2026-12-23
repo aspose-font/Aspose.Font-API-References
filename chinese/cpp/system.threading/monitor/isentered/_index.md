@@ -16,10 +16,9 @@ url: /zh/cpp/system.threading/monitor/isentered/
 static bool System::Threading::Monitor::IsEntered(const System::SharedPtr<Object> &obj)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

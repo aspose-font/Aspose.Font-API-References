@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1metricfont/get_fontname/
 ## Type1MetricFont::get_FontName method
 
 
-获取 [Font](../../../aspose.font/font/) 的名称。
+获取 [Font](../../../aspose.font/font/) 名称。
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_FontName() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Type1MetricFont](../)

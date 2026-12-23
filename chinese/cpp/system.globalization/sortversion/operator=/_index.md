@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/sortversion/operator=/
 SortVersion & System::Globalization::SortVersion::operator=(const SortVersion &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

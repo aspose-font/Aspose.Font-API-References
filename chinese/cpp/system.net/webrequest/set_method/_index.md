@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebRequest::set_Method 方法"
+title: "System::Net::WebRequest::set_Method method"
 linktitle: "set_Method"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebRequest::set_Method 方法。设置 C++ 中的 HTTP 方法。"
@@ -19,9 +19,9 @@ virtual void System::Net::WebRequest::set_Method(String value)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的 HTTP 方法。 |
+| value | 字符串 | 要设置的 HTTP 方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)

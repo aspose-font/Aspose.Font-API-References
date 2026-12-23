@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.ttf/ttfencoding/unicodetogid/
 ## TtfEncoding::UnicodeToGid method
 
 
-解码 Unicode 并返回字形 ID。
+将 Unicode 解码并返回字形 ID。
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(uint32_t unicode) override
@@ -25,7 +25,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(
 
 与传入的 Unicode 相关的字形标识符。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

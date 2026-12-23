@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::PopScope 方法"
 linktitle: "PopScope"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamespaceManager::PopScope 方法。在 C++ 中弹出栈上的命名空间作用域。"
+description: "System::Xml::XmlNamespaceManager::PopScope 方法。在 C++ 中将从堆栈弹出一个命名空间作用域。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmlnamespacemanager/popscope/
@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlNamespaceManager::PopScope()
 
 **true** if there are namespace scopes left on the stack; **false** if there are no more namespaces to pop.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNamespaceManager](../)
 * Namespace [System::Xml](../../)

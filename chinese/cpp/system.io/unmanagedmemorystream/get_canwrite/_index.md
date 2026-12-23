@@ -19,9 +19,9 @@ virtual bool System::IO::UnmanagedMemoryStream::get_CanWrite() const override
 
 ### ReturnValue
 
-如果流可写则为 True；否则为 False
+如果流可写则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

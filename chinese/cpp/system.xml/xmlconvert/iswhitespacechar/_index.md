@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlconvert/iswhitespacechar/
 ## XmlConvert::IsWhitespaceChar method
 
 
-检查传入的字符是否为有效的 XML 空白字符。
+检查传入的字符是否是有效的 XML 空白字符。
 
 ```cpp
 static bool System::Xml::XmlConvert::IsWhitespaceChar(char16_t ch)
@@ -25,7 +25,7 @@ static bool System::Xml::XmlConvert::IsWhitespaceChar(char16_t ch)
 
 **true** if the passed in character is a valid XML whitespace character; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlConvert](../)
 * Namespace [System::Xml](../../)

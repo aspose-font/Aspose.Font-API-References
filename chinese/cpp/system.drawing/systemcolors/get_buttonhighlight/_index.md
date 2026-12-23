@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_ButtonHighlight method"
+title: "System::Drawing::SystemColors::get_ButtonHighlight 方法"
 linktitle: "get_ButtonHighlight"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_ButtonHighlight 方法。返回一个表示三维元素高亮颜色的 Color 对象（C++）。"
+description: "System::Drawing::SystemColors::get_ButtonHighlight 方法。返回一个 Color 对象，表示 C++ 中三维元素的高亮颜色。"
 type: docs
 weight: 600
 url: /zh/cpp/system.drawing/systemcolors/get_buttonhighlight/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/systemcolors/get_buttonhighlight/
 ## SystemColors::get_ButtonHighlight method
 
 
-返回一个表示三维元素高亮颜色的 [Color](../../color/) 对象。
+返回一个 [Color](../../color/) 对象，表示三维元素的高亮颜色。
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonHighlight()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

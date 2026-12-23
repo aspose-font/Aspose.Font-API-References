@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::set_OutParameters(System::Ar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::ArrayPtr\<System::SharedPtr\<Object\>\> | 必须设置的值。 |
+| value | System::ArrayPtr\<System::SharedPtr\<Object\>\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

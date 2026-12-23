@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces 构造函数"
 linktitle: "XmlSerializerNamespaces"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces 构造函数。在 C++ 中初始化 Serialization::XmlSerializerNamespaces 类的新实例。"
+description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces 构造函数。初始化 C++ 中 Serialization::XmlSerializerNamespaces 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernamespaces/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernames
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -33,9 +33,9 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | 一个包含 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) 对象的数组。 |
+| namespaces | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | 一个 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) 对象数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -57,10 +57,9 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 | --- | --- | --- |
 | namespaces | const SharedPtr\<XmlSerializerNamespaces\>\& | 一个包含命名空间和前缀对的 [Serialization::XmlSerializerNamespaces](../) 实例。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

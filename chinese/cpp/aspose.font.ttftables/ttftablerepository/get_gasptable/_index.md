@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_gasptable/
 System::SharedPtr<TtfGaspTable> Aspose::Font::TtfTables::TtfTableRepository::get_GaspTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfGaspTable](../../ttfgasptable/)

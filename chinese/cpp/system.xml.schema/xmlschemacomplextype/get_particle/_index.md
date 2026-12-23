@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_particle/
 ## XmlSchemaComplexType::get_Particle method
 
 
-返回组合器类型，可能是 [XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类之一。
+返回组合器类型，可能是 [XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/) 类之一。
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Particle()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Part
 
 组合器类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

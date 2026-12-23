@@ -2,9 +2,9 @@
 title: "System::String::FromUtf16 方法"
 linktitle: "FromUtf16"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::FromUtf16 方法。创建来自 utf16 字符串的 String（在 C++ 中）。"
+description: "System::String::FromUtf16 方法。在 C++ 中从 utf16 字符串创建 String。"
 type: docs
-weight: 6800
+weight: 6900
 url: /zh/cpp/system/string/fromutf16/
 ---
 ## String::FromUtf16 method
@@ -25,9 +25,8 @@ static String System::String::FromUtf16(const std::u16string &u16str)
 
 [String](../) object representing passed string.
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

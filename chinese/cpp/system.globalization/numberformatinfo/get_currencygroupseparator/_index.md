@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator() con
 
 货币组分隔符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

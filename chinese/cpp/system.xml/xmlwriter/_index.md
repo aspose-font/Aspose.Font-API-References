@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter 类"
 linktitle: "XmlWriter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter 类。表示一种写入器，提供快速、非缓存、前向的方式生成包含 XML 数据的流或文件（在 C++ 中）。"
+description: "System::Xml::XmlWriter 类。表示一种写入器，提供一种快速、非缓存、前向唯一的方式来生成包含 XML 数据的流或文件（在 C++ 中）。"
 type: docs
 weight: 4400
 url: /zh/cpp/system.xml/xmlwriter/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlwriter/
 ## XmlWriter class
 
 
-表示一种写入器，提供快速、非缓存、前向仅写的方式来生成包含 XML 数据的流或文件。
+表示一个写入器，提供一种快速、非缓存、仅向前的方式来生成包含 XML 数据的流或文件。
 
 ```cpp
 class XmlWriter : public System::IDisposable
@@ -37,8 +37,8 @@ class XmlWriter : public System::IDisposable
 | virtual [get_WriteState](./get_writestate/)() | 在派生类中重写时，获取写入器的状态。 |
 | virtual [get_XmlLang](./get_xmllang/)() | 当在派生类中被重写时，获取当前 **xml:lang** 范围。 |
 | virtual [get_XmlSpace](./get_xmlspace/)() | 在派生类中重写时，获取表示当前 **xml:space** 范围的 [XmlSpace](../xmlspace/)。 |
-| virtual [LookupPrefix](./lookupprefix/)(String) | 在派生类中重写时，返回在当前命名空间作用域中为该命名空间 URI 定义的最近前缀。 |
-| virtual [WriteAttributes](./writeattributes/)(SharedPtr\<XmlReader\>, bool) | 在派生类中重写时，写出在当前位置的 [XmlReader](../xmlreader/) 中找到的所有属性。 |
+| virtual [LookupPrefix](./lookupprefix/)(String) | 在派生类中重写时，返回在当前命名空间范围内为该命名空间 URI 定义的最近前缀。 |
+| virtual [WriteAttributes](./writeattributes/)(SharedPtr\<XmlReader\>, bool) | 在派生类中重写时，写出在 [XmlReader](../xmlreader/) 当前位置找到的所有属性。 |
 | [WriteAttributeString](./writeattributestring/)(const String\&, const String\&, const String\&) | 在派生类中重写时，写入具有指定本地名称、命名空间 URI 和数值的属性。 |
 | [WriteAttributeString](./writeattributestring/)(const String\&, const String\&) | 在派生类中重写时，写出具有指定本地名称和数值的属性。 |
 | [WriteAttributeString](./writeattributestring/)(const String\&, const String\&, const String\&, const String\&) | 在派生类中重写时，写出具有指定前缀、本地名称、命名空间 URI 和数值的属性。 |
@@ -48,26 +48,26 @@ class XmlWriter : public System::IDisposable
 | virtual [WriteCharEntity](./writecharentity/)(char16_t) | 在派生类中重写时，强制为指定的 Unicode 字符值生成字符实体。 |
 | virtual [WriteChars](./writechars/)(ArrayPtr\<char16_t\>, int32_t, int32_t) | 在派生类中重写时，一次写入一个缓冲区的文本。 |
 | virtual [WriteComment](./writecomment/)(String) | 在派生类中重写时，写出包含指定文本的注释 ****。 |
-| virtual [WriteDocType](./writedoctype/)(const String\&, const String\&, const String\&, const String\&) | 在派生类中重写时，使用指定的名称和可选属性写入 DOCTYPE 声明。 |
-| [WriteElementString](./writeelementstring/)(const String\&, const String\&) | 写入具有指定本地名称和数值的元素。 |
-| [WriteElementString](./writeelementstring/)(const String\&, const String\&, const String\&) | 写入具有指定本地名称、命名空间 URI 和数值的元素。 |
-| [WriteElementString](./writeelementstring/)(const String\&, const String\&, const String\&, const String\&) | 写入具有指定前缀、本地名称、命名空间 URI 和数值的元素。 |
+| virtual [WriteDocType](./writedoctype/)(const String\&, const String\&, const String\&, const String\&) | 在派生类中重写时，使用指定的名称和可选属性写出 DOCTYPE 声明。 |
+| [WriteElementString](./writeelementstring/)(const String\&, const String\&) | 写出具有指定本地名称和数值的元素。 |
+| [WriteElementString](./writeelementstring/)(const String\&, const String\&, const String\&) | 写出具有指定本地名称、命名空间 URI 和数值的元素。 |
+| [WriteElementString](./writeelementstring/)(const String\&, const String\&, const String\&, const String\&) | 写出具有指定前缀、本地名称、命名空间 URI 和数值的元素。 |
 | virtual [WriteEndAttribute](./writeendattribute/)() | 在派生类中重写时，关闭先前的 XmlWriter::WriteStartAttribute(String,String) 调用。 |
 | virtual [WriteEndDocument](./writeenddocument/)() | 在派生类中重写时，关闭所有打开的元素或属性，并将写入器恢复到 Start 状态。 |
-| virtual [WriteEndElement](./writeendelement/)() | 在派生类中重写时，关闭一个元素并弹出相应的命名空间作用域。 |
+| virtual [WriteEndElement](./writeendelement/)() | 在派生类中重写时，关闭一个元素并弹出相应的命名空间范围。 |
 | virtual [WriteEntityRef](./writeentityref/)(const String\&) | 在派生类中重写时，将实体引用写为 **&name**;。 |
-| virtual [WriteFullEndElement](./writefullendelement/)() | 在派生类中重写时，关闭一个元素并弹出相应的命名空间作用域。 |
-| virtual [WriteName](./writename/)(const String\&) | 在派生类中重写时，写出指定的名称，确保它是符合 W3C XML 1.0 推荐（[https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)）的有效名称。 |
-| virtual [WriteNmToken](./writenmtoken/)(const String\&) | 在派生类中重写时，写出指定的名称，确保它是符合 W3C XML 1.0 推荐（[https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)）的有效 NmToken。 |
-| virtual [WriteNode](./writenode/)(SharedPtr\<XmlReader\>, bool) | 在派生类中重写时，复制读取器中的所有内容到写入器，并将读取器移动到下一个兄弟节点的开始位置。 |
+| virtual [WriteFullEndElement](./writefullendelement/)() | 在派生类中重写时，关闭一个元素并弹出相应的命名空间范围。 |
+| virtual [WriteName](./writename/)(const String\&) | 在派生类中重写时，写出指定的名称，确保它符合 W3C XML 1.0 推荐（[https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)）的有效名称。 |
+| virtual [WriteNmToken](./writenmtoken/)(const String\&) | 在派生类中重写时，写出指定的名称，确保它符合 W3C XML 1.0 推荐（[https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)）的有效 NmToken。 |
+| virtual [WriteNode](./writenode/)(SharedPtr\<XmlReader\>, bool) | 在派生类中重写时，复制读取器中的所有内容到写入器，并将读取器移动到下一个兄弟节点的开始。 |
 | virtual [WriteNode](./writenode/)(SharedPtr\<XPath::XPathNavigator\>, bool) | 将 XPathNavigator 对象中的所有内容复制到写入器。XPathNavigator 的位置保持不变。 |
 | virtual [WriteProcessingInstruction](./writeprocessinginstruction/)(String, String) | 在派生类中重写时，写出处理指令，名称和文本之间有一个空格，如下所示： **<?name text?>**。 |
-| virtual [WriteQualifiedName](./writequalifiedname/)(const String\&, const String\&) | 在派生类中重写时，写出带有命名空间限定的名称。此方法查找给定命名空间范围内的前缀。 |
+| virtual [WriteQualifiedName](./writequalifiedname/)(const String\&, const String\&) | 在派生类中重写时，写出带命名空间限定的名称。此方法查找给定命名空间范围内的前缀。 |
 | virtual [WriteRaw](./writeraw/)(ArrayPtr\<char16_t\>, int32_t, int32_t) | 在派生类中重写时，从字符缓冲区手动写入原始标记。 |
 | virtual [WriteRaw](./writeraw/)(const String\&) | 在派生类中重写时，从字符串手动写入原始标记。 |
-| [WriteStartAttribute](./writestartattribute/)(const String\&, const String\&) | 写入具有指定本地名称和命名空间 URI 的属性起始标记。 |
-| virtual [WriteStartAttribute](./writestartattribute/)(const String\&, const String\&, const String\&) | 在派生类中重写时，写入具有指定前缀、本地名称和命名空间 URI 的属性起始标记。 |
-| [WriteStartAttribute](./writestartattribute/)(const String\&) | 写入具有指定本地名称的属性起始标记。 |
+| [WriteStartAttribute](./writestartattribute/)(const String\&, const String\&) | 写入具有指定本地名称和命名空间 URI 的属性起始。 |
+| virtual [WriteStartAttribute](./writestartattribute/)(const String\&, const String\&, const String\&) | 在派生类中重写时，写入具有指定前缀、本地名称和命名空间 URI 的属性起始。 |
+| [WriteStartAttribute](./writestartattribute/)(const String\&) | 写入具有指定本地名称的属性起始。 |
 | virtual [WriteStartDocument](./writestartdocument/)() | 在派生类中重写时，写入版本为 "1.0" 的 XML 声明。 |
 | virtual [WriteStartDocument](./writestartdocument/)(bool) | 在派生类中重写时，写入版本为 "1.0" 且包含 standalone 属性的 XML 声明。 |
 | [WriteStartElement](./writestartelement/)(const String\&, const String\&) | 在派生类中重写时，写入指定的起始标签并将其关联到给定的命名空间。 |
@@ -85,13 +85,13 @@ class XmlWriter : public System::IDisposable
 | virtual [WriteValue](./writevalue/)(Decimal) | 写入一个 [Decimal](../../system/decimal/) 值。 |
 | virtual [WriteValue](./writevalue/)(int32_t) | 写入一个 [Int32](../../system/int32/) 值。 |
 | virtual [WriteValue](./writevalue/)(int64_t) | 写入一个 [Int64](../../system/int64/) 值。 |
-| virtual [WriteWhitespace](./writewhitespace/)(String) | 当在派生类中被重写时，写出给定的空白字符。 |
+| virtual [WriteWhitespace](./writewhitespace/)(String) | 当在派生类中被重写时，写出给定的空白。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 此类实例的共享指针别名。 |
-## 另见
+## 另请参阅
 
 * Class [IDisposable](../../system/idisposable/)
 * Namespace [System::Xml](../)

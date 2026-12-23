@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Interlocked::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Interlocked::Read 方法。返回一个 64 位值，以原子操作加载（在 C++ 中）。"
+description: "System::Threading::Interlocked::Read 方法。 返回一个 64 位值，以原子操作在 C++ 中加载。"
 type: docs
 weight: 700
 url: /zh/cpp/system.threading/interlocked/read/
@@ -25,7 +25,7 @@ static int64_t System::Threading::Interlocked::Read(int64_t &location1)
 
 已加载的值。
 
-## 另见
+## 另请参阅
 
 * Class [Interlocked](../)
 * Namespace [System::Threading](../../)

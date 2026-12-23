@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::GetImpl 方法"
 linktitle: "GetImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPEndPoint::GetImpl 方法。返回在 C++ 中实现的指针。"
+description: "System::Net::IPEndPoint::GetImpl 方法。返回 C++ 中实现的指针。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net/ipendpoint/getimpl/
@@ -19,9 +19,9 @@ ImplPtr System::Net::IPEndPoint::GetImpl() const override
 
 ### ReturnValue
 
-实现的指针。
+指向实现的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [ImplPtr](../../endpoint/implptr/)
 * Class [IPEndPoint](../)

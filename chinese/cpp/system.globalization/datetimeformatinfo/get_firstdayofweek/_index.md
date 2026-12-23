@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek 方法"
 linktitle: "get_FirstDayOfWeek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek 方法。获取 C++ 中一周的第一天。"
+description: "System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek 方法. 获取 C++ 中的一周的第一天。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.globalization/datetimeformatinfo/get_firstdayofweek/
@@ -21,7 +21,7 @@ DayOfWeek System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek() const
 
 星期几。
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../../system/dayofweek/)
 * Class [DateTimeFormatInfo](../)

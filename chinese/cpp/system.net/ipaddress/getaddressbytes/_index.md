@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::GetAddressBytes 方法"
 linktitle: "GetAddressBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPAddress::GetAddressBytes 方法。返回 IP 地址的字节数组（C++）。"
+description: "System::Net::IPAddress::GetAddressBytes 方法。返回 IP 地址的字节数组（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net/ipaddress/getaddressbytes/
@@ -21,7 +21,7 @@ System::ArrayPtr<uint8_t> System::Net::IPAddress::GetAddressBytes()
 
 IP 地址的字节数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [IPAddress](../)

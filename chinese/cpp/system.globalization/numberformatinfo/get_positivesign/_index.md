@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_PositiveSign() const
 
 正号。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

@@ -24,7 +24,7 @@ String System::Net::IPHostEntry::get_HostName() const
 
 
 获取主机名。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IPHostEntry](../)

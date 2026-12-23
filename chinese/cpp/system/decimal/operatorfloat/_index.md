@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/operatorfloat/
 System::Decimal::operator float() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

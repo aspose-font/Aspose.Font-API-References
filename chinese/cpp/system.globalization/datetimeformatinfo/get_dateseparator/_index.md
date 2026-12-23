@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_DateSeparator() const
 
 日期组件分隔符字符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

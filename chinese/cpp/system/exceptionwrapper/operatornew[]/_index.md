@@ -16,7 +16,7 @@ url: /zh/cpp/system/exceptionwrapper/operatornew[]/
 static void * System::ExceptionWrapper<T>::operator new[](std::size_t)=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)

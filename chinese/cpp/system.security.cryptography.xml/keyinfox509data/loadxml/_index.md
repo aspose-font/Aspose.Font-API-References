@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/loadxml/
 void System::Security::Cryptography::Xml::KeyInfoX509Data::LoadXml(SharedPtr<System::Xml::XmlElement> element) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

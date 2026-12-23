@@ -21,10 +21,9 @@ static SharedPtr<Stopwatch> System::Diagnostics::Stopwatch::StartNew()
 
 指向新创建的 [Stopwatch](../) 对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Stopwatch](../)
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

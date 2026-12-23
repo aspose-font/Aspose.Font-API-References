@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.type1/type1font/get_postscriptnames/
 ## Type1Font::get_PostscriptNames method
 
 
-获取 Postscript [Font](../../../aspose.font/font/) 名称。
+获取 PostScript [Font](../../../aspose.font/font/) 名称。
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Type1::Type1Font::get_PostscriptNames() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)

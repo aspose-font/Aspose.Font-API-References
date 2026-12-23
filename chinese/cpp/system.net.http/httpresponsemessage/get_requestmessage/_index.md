@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_RequestMessage 方法"
 linktitle: "get_RequestMessage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpResponseMessage::get_RequestMessage 方法。 在 C++ 中获取 HTTP 请求消息。"
+description: "System::Net::Http::HttpResponseMessage::get_RequestMessage 方法。获取 C++ 中的 HTTP 请求消息。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.http/httpresponsemessage/get_requestmessage/
@@ -21,7 +21,7 @@ System::SharedPtr<HttpRequestMessage> System::Net::Http::HttpResponseMessage::ge
 
 HTTP 请求消息。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpRequestMessage](../../httprequestmessage/)

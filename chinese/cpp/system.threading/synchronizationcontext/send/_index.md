@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::SynchronizationContext::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::SynchronizationContext::Send 方法。在 C++ 中同步运行回调。"
 type: docs
@@ -27,11 +27,10 @@ virtual void System::Threading::SynchronizationContext::Send(SendOrPostCallback 
 
 未实现。
 
-## 另见
+## 另请参阅
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

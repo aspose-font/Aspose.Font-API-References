@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::get_Encoding method"
+title: "System::IO::StreamWriter::get_Encoding 方法"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamWriter::get_Encoding 方法。返回在 C++ 中当前使用的编码。"
+description: "System::IO::StreamWriter::get_Encoding 方法。返回当前使用的编码（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.io/streamwriter/get_encoding/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamwriter/get_encoding/
 EncodingPtr System::IO::StreamWriter::get_Encoding() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [StreamWriter](../)

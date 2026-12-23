@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webrequestmethods/file/file/
 System::Net::WebRequestMethods::File::File()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [File](../)
 * Class [WebRequestMethods](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Comment 方法"
 linktitle: "get_Comment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::get_Comment 方法。获取 C++ 中 ''Comment'' 属性的值。"
+description: "System::Net::Cookie::get_Comment 方法。在 C++ 中获取 ''Comment'' 属性的值。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net/cookie/get_comment/
@@ -21,7 +21,7 @@ String System::Net::Cookie::get_Comment() const
 
 'Comment' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

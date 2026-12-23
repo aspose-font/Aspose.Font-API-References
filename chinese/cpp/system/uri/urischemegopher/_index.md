@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/urischemegopher/
 static const String System::Uri::UriSchemeGopher
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

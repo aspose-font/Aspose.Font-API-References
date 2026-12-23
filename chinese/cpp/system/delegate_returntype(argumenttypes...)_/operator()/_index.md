@@ -10,7 +10,7 @@ url: /zh/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
 ## Delegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-调用当前委托对象所指向的函数、方法或函数对象。
+调用当前委托对象指向的函数、方法或函数对象。
 
 ```cpp
 ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const
@@ -25,7 +25,7 @@ ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTy
 
 被调用实体返回的值
 
-## 另见
+## 另请参阅
 
 * Class [Delegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.textutils/imorsedecoder/
 ## IMorseDecoder class
 
 
-声明破译莫尔斯电码的功能。
+声明解读莫尔斯电码的功能。
 
 ```cpp
 class IMorseDecoder : public virtual System::Object
@@ -20,8 +20,8 @@ class IMorseDecoder : public virtual System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, MorseAlphabets, char16_t, char16_t) | 解码摩尔斯电码。 |
-## 另见
+| virtual [Decode](./decode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | 解码摩尔斯电码。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::TextUtils](../)

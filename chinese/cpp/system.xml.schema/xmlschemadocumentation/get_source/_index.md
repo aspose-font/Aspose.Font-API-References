@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDocumentation::get_Source 方法"
 linktitle: "get_Source"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Source 方法。返回信息的统一资源标识符 (URI) 源（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaDocumentation::get_Source 方法。返回信息的统一资源标识符（URI）来源（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemadocumentation/get_source/
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaDocumentation::get_Source()
 
 ### ReturnValue
 
-URI 引用。默认是 [String::Empty](../../../system/string/empty/)。可选。
+URI 引用。默认值是 [String::Empty](../../../system/string/empty/)。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaDocumentation](../)

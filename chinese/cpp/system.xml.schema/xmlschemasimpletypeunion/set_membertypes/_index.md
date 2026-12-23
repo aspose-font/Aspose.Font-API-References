@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes method"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes 方法"
 linktitle: "set_MemberTypes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes 方法。设置在此模式（或由指定命名空间指示的其他模式）中定义的内置数据类型或 simpleType 元素的合格成员名称数组（C++）。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes 方法。设置此模式（或由指定命名空间指示的另一个模式）中内置数据类型或 simpleType 元素的合格成员名称数组，使用 C++。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/
 ## XmlSchemaSimpleTypeUnion::set_MemberTypes method
 
 
-设置在此模式中定义的内置数据类型或 **simpleType** 元素的合格成员名称数组（或由指定命名空间指示的其他模式）。
+设置此模式（或由指定命名空间指示的其他模式）中定义的内置数据类型或 **simpleType** 元素的合格成员名称数组。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes(const ArrayPtr<SharedPtr<XmlQualifiedName>> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes(const ArrayP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | 要设置的值。 |
+| value | const ArrayPtr\<SharedPtr\<XmlQualifiedName\>\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -21,7 +21,7 @@ String System::Diagnostics::ProcessStartInfo::get_WorkingDirectory() const
 
 [Process](../../process/) working directory path.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

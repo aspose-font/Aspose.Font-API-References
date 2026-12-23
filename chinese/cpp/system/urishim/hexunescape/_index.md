@@ -2,7 +2,7 @@
 title: "System::UriShim::HexUnescape 方法"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::UriShim::HexUnescape 方法。将字符从转义的十六进制形式转换（在 C++ 中）。"
+description: "System::UriShim::HexUnescape 方法。将字符从 C++ 中的转义十六进制形式转换回来。"
 type: docs
 weight: 300
 url: /zh/cpp/system/urishim/hexunescape/
@@ -24,9 +24,9 @@ static char16_t System::UriShim::HexUnescape(const String &pattern, int32_t &ind
 
 ### ReturnValue
 
-解码后的字符。
+已解码的字符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [UriShim](../)

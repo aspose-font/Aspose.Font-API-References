@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/addsubjectname/
 void System::Security::Cryptography::Xml::KeyInfoX509Data::AddSubjectName(String subjectName)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [KeyInfoX509Data](../)

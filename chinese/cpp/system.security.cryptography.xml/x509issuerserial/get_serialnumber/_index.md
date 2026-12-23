@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/x509issuerserial/get_serialnumber/
 String System::Security::Cryptography::Xml::X509IssuerSerial::get_SerialNumber()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509IssuerSerial](../)

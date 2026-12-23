@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont 方法"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method"
 linktitle: "get_PrimaryFont"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont 方法。获取 C++ 中的主字体。"
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont 方法。获取主字体，使用 C++。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/
 virtual System::SharedPtr<Font> Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Font](../../../aspose.font/font/)

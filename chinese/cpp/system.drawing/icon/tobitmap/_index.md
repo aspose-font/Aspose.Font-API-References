@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/icon/tobitmap/
 SharedPtr<Bitmap> System::Drawing::Icon::ToBitmap()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Bitmap](../../bitmap/)

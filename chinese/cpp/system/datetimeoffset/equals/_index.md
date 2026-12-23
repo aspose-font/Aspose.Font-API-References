@@ -23,11 +23,10 @@ bool System::DateTimeOffset::Equals(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-如果当前对象等于 **other**，则为 true；否则为 false。
+如果当前对象等于 **other**，则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,9 +46,9 @@ bool System::DateTimeOffset::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-如果当前对象等于 **obj**，则为 true；否则为 false。
+如果当前对象等于 **obj**，则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -68,16 +67,15 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 第一个 | const DateTimeOffset\& | 要比较的第一个对象。 |
-| 秒 | const DateTimeOffset\& | 要比较的第二个对象。 |
+| 第一个 | const DateTimeOffset\\& | 要比较的第一个对象。 |
+| 秒 | const DateTimeOffset\\& | 要比较的第二个对象。 |
 
 ### ReturnValue
 
 如果 **first** 等于 **second**，则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -21,7 +21,7 @@ virtual MakeConstRef_t<T> System::Collections::Generic::IEnumerator<T>::Current(
 
 当前引用的元素副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [MakeConstRef_t](../../../system/makeconstref_t/)
 * Class [IEnumerator](../)

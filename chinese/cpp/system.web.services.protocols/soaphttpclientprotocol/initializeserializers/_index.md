@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::InitializeSerializers method"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers method"
 linktitle: "InitializeSerializers"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::InitializeSerializers method. 在 C++ 中初始化内部字段。"
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers method. 在 C++ 中初始化内部字段。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/initializeserializers/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/initializeseri
 void System::Web::Services::Protocols::SoapHttpClientProtocol::InitializeSerializers(const System::TypeInfo &serviceType, System::SharedPtr<System::Xml::Serialization::XmlSerializerImplementation> impl, String name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

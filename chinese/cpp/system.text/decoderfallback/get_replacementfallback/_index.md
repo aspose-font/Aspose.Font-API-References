@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_ReplacementFallback 方法"
 linktitle: "get_ReplacementFallback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderFallback::get_ReplacementFallback 方法。获取 C++ 中默认的替换回退实现。"
+description: "System::Text::DecoderFallback::get_ReplacementFallback 方法。获取 C++ 中默认的替代回退实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.text/decoderfallback/get_replacementfallback/
@@ -21,7 +21,7 @@ static const DecoderFallbackPtr System::Text::DecoderFallback::get_ReplacementFa
 
 回退对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackPtr](../../../system/decoderfallbackptr/)
 * Class [DecoderFallback](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::IEnumeratorPtr typedef"
 linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Queue::IEnumeratorPtr typedef。C++ 中的枚举器类型。"
+description: "System::Collections::Generic::Queue::IEnumeratorPtr typedef. C++ 中的枚举器类型。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.collections.generic/queue/ienumeratorptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/queue/ienumeratorptr/
 typedef SharedPtr<IEnumerator<T> > System::Collections::Generic::Queue< T >::IEnumeratorPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

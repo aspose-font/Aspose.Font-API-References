@@ -2,7 +2,7 @@
 title: "System::IFormatProvider::GetFormat 方法"
 linktitle: "GetFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IFormatProvider::GetFormat 方法。返回一个为指定类型提供格式化服务的对象（C++）。"
+description: "System::IFormatProvider::GetFormat 方法。 在 C++ 中返回一个为指定类型提供格式化服务的对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system/iformatprovider/getformat/
@@ -25,10 +25,9 @@ virtual SharedPtr<Object> System::IFormatProvider::GetFormat(const TypeInfo &for
 
 为指定类型提供格式化服务的对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [TypeInfo](../../typeinfo/)
 * Class [IFormatProvider](../)
 * Namespace [System](../../)

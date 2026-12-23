@@ -21,7 +21,7 @@ virtual DecoderFallbackBufferPtr System::Text::DecoderFallback::CreateFallbackBu
 
 [Buffer](../../../system/buffer/) object.
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackBufferPtr](../../../system/decoderfallbackbufferptr/)
 * Class [DecoderFallback](../)

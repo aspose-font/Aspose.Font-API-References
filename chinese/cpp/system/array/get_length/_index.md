@@ -10,18 +10,18 @@ url: /zh/cpp/system/array/get_length/
 ## Array::get_Length method
 
 
-返回表示数组所有维度中元素总数的 32 位整数。
+返回表示数组所有维度中所有元素总数的 32 位整数。
 
 ```cpp
-int32_t System::Array<T>::get_Length() const
+int32_t System::Array<T>::get_Length() const override
 ```
 
 
 ### ReturnValue
 
-所有维度中元素的总数
+所有维度中所有元素的总数
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

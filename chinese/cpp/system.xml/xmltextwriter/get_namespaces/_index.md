@@ -21,7 +21,7 @@ bool System::Xml::XmlTextWriter::get_Namespaces()
 
 **true** to support namespaces; otherwise, **false**. The default is **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::ReplaceChild 方法"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::ReplaceChild 方法。用指定的新子节点替换指定的子节点（C++）。"
+description: "System::Xml::XmlAttribute::ReplaceChild 方法。用在 C++ 中指定的新子节点替换指定的子节点。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.xml/xmlattribute/replacechild/
@@ -19,14 +19,14 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::ReplaceChild(SharedPtr<XmlNode> ne
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | 新的子节点 [XmlNode](../../xmlnode/)。 |
+| newChild | SharedPtr\<XmlNode\> | 新的子 [XmlNode](../../xmlnode/)。 |
 | oldChild | SharedPtr\<XmlNode\> | 要替换的 [XmlNode](../../xmlnode/)。 |
 
 ### ReturnValue
 
 已替换的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

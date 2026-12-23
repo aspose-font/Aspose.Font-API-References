@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::Flush 方法"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::Flush 方法。清除此 stream''的缓冲区并在 C++ 中将所有缓冲数据写入底层文件。"
+description: "System::IO::FileStream::Flush 方法。清除此流的缓冲区并将所有缓冲数据写入底层文件（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.io/filestream/flush/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/filestream/flush/
 void System::IO::FileStream::Flush() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)
@@ -33,9 +33,9 @@ void System::IO::FileStream::Flush(bool flush_to_disk)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| flush_to_disk | bool | 如果为 true，则刷新所有中间缓冲区；否则为 false。 |
+| flush_to_disk | bool | 如果要刷新所有中间缓冲区则为 true，否则为 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

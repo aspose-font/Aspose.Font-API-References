@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndConstIterator 方法"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的 end const 迭代器实现。"
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndConstIterator 方法。获取当前容器在 C++ 中的常量结束迭代器实现。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography.xml/keyinfo/virtualizeendconstiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [KeyInfoClause](../../keyinfoclause/)

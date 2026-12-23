@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
 获取/设置 Notice。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

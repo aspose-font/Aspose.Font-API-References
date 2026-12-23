@@ -2,7 +2,7 @@
 title: "System::Net::WebClient::~WebClient 方法"
 linktitle: "~WebClient"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebClient::~WebClient 方法。 在 C++ 中销毁当前实例。"
+description: "System::Net::WebClient::~WebClient 方法。在 C++ 中析构当前实例。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/webclient/~webclient/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/webclient/~webclient/
 System::Net::WebClient::~WebClient()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WebClient](../)
 * Namespace [System::Net](../../)

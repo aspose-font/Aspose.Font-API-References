@@ -21,7 +21,7 @@ virtual String System::Xml::XmlNode::get_Value()
 
 返回的值取决于节点的 [XmlNode::get_NodeType](../get_nodetype/)：
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

@@ -25,7 +25,7 @@ bool System::Drawing::FontFamily::IsStyleAvailable(FontStyle style)
 
 如果指定的字体样式可用则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../fontstyle/)
 * Class [FontFamily](../)

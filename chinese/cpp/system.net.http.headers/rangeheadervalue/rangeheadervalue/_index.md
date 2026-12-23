@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/rangeheadervalue/rangeheadervalue/
 System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
@@ -33,10 +33,10 @@ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue(Nullable<int64_t>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| from | Nullable\<int64_t\> | 数据发送必须开始的位置。 |
-| to | Nullable\<int64_t\> | 数据发送必须停止的位置。 |
+| 来自 | Nullable\<int64_t\> | 数据发送必须开始的位置。 |
+| 至 | Nullable\<int64_t\> | 数据发送必须停止的位置。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [RangeHeaderValue](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Location 方法"
+title: "System::Web::Services::WebServiceBindingAttribute::set_Location method"
 linktitle: "set_Location"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Location 方法。设置绑定定义的位置（C++）。"
+description: "System::Web::Services::WebServiceBindingAttribute::set_Location method. 设置绑定在 C++ 中定义的位置。"
 type: docs
 weight: 900
 url: /zh/cpp/system.web.services/webservicebindingattribute/set_location/
@@ -19,9 +19,9 @@ void System::Web::Services::WebServiceBindingAttribute::set_Location(String valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)

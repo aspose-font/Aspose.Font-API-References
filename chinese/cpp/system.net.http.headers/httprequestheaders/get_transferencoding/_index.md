@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncoding 方法"
 linktitle: "get_TransferEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncoding 方法。返回 C++ 中 ''Transfer-Encoding'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_TransferEncoding 方法。返回在 C++ 中 ''Transfer-Encoding'' 标头的值。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_transferencoding/
@@ -21,7 +21,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<TransferCodingHead
 
 'Transfer-Encoding' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

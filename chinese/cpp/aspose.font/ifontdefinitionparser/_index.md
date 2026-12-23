@@ -20,8 +20,8 @@ class IFontDefinitionParser : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| virtual [Parse](./parse/)(System::SharedPtr\<Sources::StreamSource\>) | 解析字体文件。 |
-## 另见
+| virtual [Parse](./parse/)(const System::SharedPtr\<Sources::StreamSource\>\&) | 解析字体文件。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

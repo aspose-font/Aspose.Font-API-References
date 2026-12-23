@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat2/get_rangem
 ## AxisValueTableFormat2::get_RangeMinValue method
 
 
-与指定名称 ID 关联的范围的最小值。
+指定名称 ID 关联的范围的最小值。
 
 ```cpp
 float Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AxisValueTableFormat2](../)
 * Class [TtfStatTable](../../)

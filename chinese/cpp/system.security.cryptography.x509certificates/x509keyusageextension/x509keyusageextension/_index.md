@@ -20,7 +20,7 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 
 
 默认构造函数。
-## 另见
+## 另请参阅
 
 * Class [X509KeyUsageExtension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
@@ -38,12 +38,11 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | encoded_key_usage | const SharedPtr\<AsnEncodedData\>\& | 密钥用法的编码数据。 |
-| 关键 | bool | 关键性标志。 |
+| critical | bool | 关键性标志。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509KeyUsageExtension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -60,9 +59,9 @@ System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::X509Key
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | key_usages | X509KeyUsageFlags | 密钥用法。 |
-| 关键 | bool | 关键性标志。 |
+| critical | bool | 关键性标志。 |
 
-## 另见
+## 另请参阅
 
 * Enum [X509KeyUsageFlags](../../x509keyusageflags/)
 * Class [X509KeyUsageExtension](../)

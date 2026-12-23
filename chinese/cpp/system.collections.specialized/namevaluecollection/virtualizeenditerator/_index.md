@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::virtualizeEndIterator 方法"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeEndIterator 方法。获取当前容器在 C++ 中结束迭代器的实现。"
+description: "System::Collections::Specialized::NameValueCollection::virtualizeEndIterator 方法。获取当前容器在 C++ 中的结束迭代器实现。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.collections.specialized/namevaluecollection/virtualizeenditerator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

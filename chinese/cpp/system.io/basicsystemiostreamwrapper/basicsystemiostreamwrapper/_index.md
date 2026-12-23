@@ -19,11 +19,10 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemIOStreamWrapper\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemIOStreamWrapper\&& | [Object](../../../system/object/) 待移动 |
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,9 +35,8 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper(const BasicSystemIOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,9 +53,9 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | 指向流的指针 |
-| mode | SystemIOStreamWrappingMode | 包装模式 |
+| 模式 | SystemIOStreamWrappingMode | 包装模式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../stream/)

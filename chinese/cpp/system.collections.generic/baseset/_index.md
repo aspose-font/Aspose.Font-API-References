@@ -14,7 +14,8 @@ url: /zh/cpp/system.collections.generic/baseset/
 
 ```cpp
 template<typename T,typename SET_T>class BaseSet : public virtual System::Object,
-                                                   public System::Collections::Generic::ICollection<T>
+                                                   public System::Collections::Generic::ICollection<T>,
+                                                   public System::Collections::Generic::IReadOnlyCollection<T>
 ```
 
 ## Nested classes
@@ -34,11 +35,12 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | 将哈希内容复制到现有数组元素中。 |
 | [data](./data/)() | 底层数据结构访问器。 |
 | [data](./data/)() const | 底层数据结构访问器。 |
-| [end](./end/)() const | 获取指向 const 限定集合末尾之后的不存在的元素的迭代器。 |
+| [end](./end/)() const | 获取指向 const 限定集合末尾之后的不存在元素的迭代器。 |
 | [get_Count](./get_count/)() const override | 获取集合中的元素数量。 |
 | [GetEnumerator](./getenumerator/)() override | 创建枚举器。 |
 | [Remove](./remove/)(const T\&) override | 从集合中移除元素。 |
 | [TryAdd](./tryadd/)(const T\&) | 向集合中添加元素。 |
+| [UnionWith](./unionwith/)(const SharedPtr\<IEnumerable\<T\>\>\&) |  |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | 获取当前容器的 begin const 迭代器的实现。 |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | 获取当前容器的 begin 迭代器的实现。 |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | 获取当前容器的 end const 迭代器的实现。 |
@@ -56,9 +58,10 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | [ThisPtr](./thisptr/) | 指针类型。 |
 | [ThisType](./thistype/) | 自身类型。 |
 | [ValueType](./valuetype/) | 值类型。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [ICollection](../icollection/)
+* Class [IReadOnlyCollection](../ireadonlycollection/)
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

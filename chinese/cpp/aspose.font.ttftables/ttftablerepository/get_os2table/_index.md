@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_os2table/
 System::SharedPtr<TtfOs2Table> Aspose::Font::TtfTables::TtfTableRepository::get_Os2Table() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfOs2Table](../../ttfos2table/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

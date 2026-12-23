@@ -21,7 +21,7 @@ System::String System::Data::DataTable::get_TableName()
 
 表名。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DataTable](../)

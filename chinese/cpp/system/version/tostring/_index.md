@@ -2,7 +2,7 @@
 title: "System::Version::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::ToString 方法。返回当前对象在 C++ 中表示的版本号的字符串表示形式。"
+description: "System::Version::ToString 方法。返回 C++ 中当前对象所表示的版本号的字符串表示。"
 type: docs
 weight: 1100
 url: /zh/cpp/system/version/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/tostring/
 String System::Version::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Version](../)
@@ -34,13 +34,13 @@ String System::Version::ToString(int fieldCount) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fieldCount | int | 在返回的字符串表示中要包含的版本号段的数量 |
+| fieldCount | int | 返回的字符串表示中要包含的版本号段数 |
 
 ### ReturnValue
 
-当前对象表示的版本号的字符串表示形式
+当前对象所表示的版本号的字符串表示
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Version](../)

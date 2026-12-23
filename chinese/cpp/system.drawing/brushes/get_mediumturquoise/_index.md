@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MediumTurquoise 方法"
 linktitle: "get_MediumTurquoise"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_MediumTurquoise 方法。返回十六进制值为 #FF48D1CC 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_MediumTurquoise 方法。返回十六进制值为 #FF48D1CC 的纯色填充颜色（C++）。"
 type: docs
 weight: 8900
 url: /zh/cpp/system.drawing/brushes/get_mediumturquoise/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_mediumturquoise/
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumTurquoise()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

@@ -25,7 +25,7 @@ System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<So
 
 新创建的 EndPoint 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../endpoint/)

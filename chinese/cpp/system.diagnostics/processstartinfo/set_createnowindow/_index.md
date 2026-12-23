@@ -19,9 +19,9 @@ void System::Diagnostics::ProcessStartInfo::set_CreateNoWindow(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则不创建窗口；否则为 false。 |
+| value | bool | 如果为 true，则不创建窗口；否则为 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [ProcessStartInfo](../)
 * Namespace [System::Diagnostics](../../)

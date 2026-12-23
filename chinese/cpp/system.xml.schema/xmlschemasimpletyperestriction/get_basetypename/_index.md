@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName 方法"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName 方法。返回限定基类型的名称（C++）。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName 方法。返回合格基类型的名称（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetypename/
@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleTypeRestriction:
 
 ### ReturnValue
 
-简单类型限制基类型的限定名称。
+simple type restriction 基类型的限定名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAll method"
+title: "System::Threading::Tasks::WhenAll 方法"
 linktitle: "WhenAll"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::WhenAll 方法。创建一个在所有提供的任务完成后即完成的任务（C++）。"
+description: "System::Threading::Tasks::WhenAll 方法。创建一个任务，当所有提供的任务完成时即完成（在 C++ 中）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.threading.tasks/whenall/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/whenall/
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<RTaskPtr\<TResult\>\>\&) method
 
 
-创建一个在所有提供的任务完成后即完成的任务。
+创建一个任务，当所有提供的任务完成时即完成。
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const ArrayPtr<RTaskPtr<TResult>> &tasks)
@@ -23,13 +23,13 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const ArrayPtr\\<RTaskPtr\\<TResult\\>\\>\\& | 需要等待完成的任务。 |
+| 任务 | const ArrayPtr\<RTaskPtr\<TResult\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个在所有任务完成时返回所有结果数组的任务。
+一个任务，当所有任务完成时返回所有结果的数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [ArrayPtr](../../system/arrayptr/)
@@ -38,7 +38,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 ## System::Threading::Tasks::WhenAll(const ArrayPtr\<TaskPtr\>\&) method
 
 
-创建一个在所有提供的任务完成后即完成的任务。
+创建一个任务，当所有提供的任务完成时即完成。
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
@@ -47,13 +47,13 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const ArrayPtr\\<TaskPtr\\>\\& | 需要等待完成的任务。 |
+| 任务 | const ArrayPtr\<TaskPtr\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
 一个表示所有提供的任务已完成的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../system/taskptr/)
 * Typedef [ArrayPtr](../../system/arrayptr/)
@@ -62,7 +62,7 @@ TaskPtr System::Threading::Tasks::WhenAll(const ArrayPtr<TaskPtr> &tasks)
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\&) method
 
 
-创建一个在所有提供的任务完成后即完成的任务。
+创建一个任务，当所有提供的任务完成时即完成。
 
 ```cpp
 template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<RTaskPtr<TResult>>> &tasks)
@@ -75,13 +75,13 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | 需要等待完成的任务。 |
+| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<RTaskPtr\<TResult\>\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
-一个在所有任务完成时返回所有结果数组的任务。
+一个任务，当所有任务完成时返回所有结果的数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Typedef [ArrayPtr](../../system/arrayptr/)
@@ -92,7 +92,7 @@ template<typename TResult> RTaskPtr<ArrayPtr<TResult>> System::Threading::Tasks:
 ## System::Threading::Tasks::WhenAll(const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\&) method
 
 
-创建一个在所有提供的任务完成后即完成的任务。
+创建一个任务，当所有提供的任务完成时即完成。
 
 ```cpp
 TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::IEnumerable<TaskPtr>> &tasks)
@@ -101,13 +101,13 @@ TaskPtr System::Threading::Tasks::WhenAll(const SharedPtr<Collections::Generic::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | 需要等待完成的任务。 |
+| 任务 | const SharedPtr\<Collections::Generic::IEnumerable\<TaskPtr\>\>\& | 要等待完成的任务。 |
 
 ### ReturnValue
 
 一个表示所有提供的任务已完成的任务。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../system/taskptr/)
 * Typedef [SharedPtr](../../system/sharedptr/)

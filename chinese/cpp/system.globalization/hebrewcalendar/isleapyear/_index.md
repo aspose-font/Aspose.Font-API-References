@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::IsLeapYear 方法"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HebrewCalendar::IsLeapYear 方法。检查 C++ 中的年份是否为闰年。"
+description: "System::Globalization::HebrewCalendar::IsLeapYear 方法。检查年份是否为闰年（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.globalization/hebrewcalendar/isleapyear/
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -49,7 +49,7 @@ bool System::Globalization::HebrewCalendar::IsLeapYear(int year, int era) const 
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)

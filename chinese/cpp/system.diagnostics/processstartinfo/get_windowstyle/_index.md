@@ -21,7 +21,7 @@ ProcessWindowStyle System::Diagnostics::ProcessStartInfo::get_WindowStyle() cons
 
 [Process](../../process/) window style.
 
-## 另见
+## 另请参阅
 
 * Enum [ProcessWindowStyle](../../processwindowstyle/)
 * Class [ProcessStartInfo](../)

@@ -2,7 +2,7 @@
 title: "System::Uri::HexEscape 方法"
 linktitle: "HexEscape"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::HexEscape 方法。返回指定字符的十六进制等价值（C++）。"
+description: "System::Uri::HexEscape 方法。返回指定字符的十六进制等价（C++）。"
 type: docs
 weight: 3900
 url: /zh/cpp/system/uri/hexescape/
@@ -25,7 +25,7 @@ static String System::Uri::HexEscape(char16_t character)
 
 指定字符的十六进制表示
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

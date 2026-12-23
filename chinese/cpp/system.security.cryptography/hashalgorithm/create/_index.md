@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/hashalgorithm/create/
 ## HashAlgorithm::Create method
 
 
-根据名称创建哈希算法。
+根据名称创建散列算法。
 
 ```cpp
 static SharedPtr<HashAlgorithm> System::Security::Cryptography::HashAlgorithm::Create(const String &hashName)
@@ -21,10 +21,9 @@ static SharedPtr<HashAlgorithm> System::Security::Cryptography::HashAlgorithm::C
 | --- | --- | --- |
 | hashName | const String\& | 以下值之一："MD5"、"SHA1"、"SHA256"、"SHA384"、"SHA512"、"RIPEMD160"，或在它们前加上 "System.Security.Cryptography." 前缀。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HashAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [HashAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

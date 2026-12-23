@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetColorMatrices(const SharedPtr
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ColorMatrix](../../colormatrix/)

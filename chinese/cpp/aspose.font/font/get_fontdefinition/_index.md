@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/font/get_fontdefinition/
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Font::get_FontDefinition() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontDefinition](../../../aspose.font.sources/fontdefinition/)

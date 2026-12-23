@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Relay 字段"
-linktitle: "Relay"
+linktitle: "中继"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Soap12::Attribute::Relay 字段。C++ 中 ''relay'' 属性名的字符串表示。"
+description: "System::Web::Services::Soap12::Attribute::Relay 字段。 在 C++ 中 ''relay'' 属性名的字符串表示。"
 type: docs
 weight: 200
 url: /zh/cpp/system.web.services/soap12/attribute/relay/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services/soap12/attribute/relay/
 static const String System::Web::Services::Soap12::Attribute::Relay
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Attribute](../)
 * Class [Soap12](../../)

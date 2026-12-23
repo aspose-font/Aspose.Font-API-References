@@ -2,7 +2,7 @@
 title: "System::IO::File::SetAttributes 方法"
 linktitle: "SetAttributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::File::SetAttributes 方法。在 C++ 中为指定文件设置指定的属性。"
+description: "System::IO::File::SetAttributes 方法。在 C++ 中对指定文件设置指定的属性。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.io/file/setattributes/
@@ -19,10 +19,10 @@ static void System::IO::File::SetAttributes(const String &path, FileAttributes f
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要设置属性的文件的路径 |
-| fileAttributes | FileAttributes | 表示要设置的属性的 [FileAttributes](../../fileattributes/) 值的按位组合 |
+| path | const String\& | 要设置属性的文件路径 |
+| fileAttributes | FileAttributes | 一个位组合的 [FileAttributes](../../fileattributes/) 值，表示要设置的属性 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FileAttributes](../../fileattributes/)

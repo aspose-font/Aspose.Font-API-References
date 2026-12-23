@@ -23,9 +23,9 @@ virtual bool System::Xml::Serialization::XmlSerializer::CanDeserialize(System::S
 
 ### ReturnValue
 
-如果 xmlReader 可以被反序列化则为 true，否则为 false。
+如果可以反序列化 xmlReader 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)

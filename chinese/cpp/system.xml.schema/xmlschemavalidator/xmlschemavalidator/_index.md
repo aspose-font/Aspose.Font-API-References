@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaValidator::XmlSchemaValidator(const SharedPtr<XmlN
 | namespaceResolver | const SharedPtr\<IXmlNamespaceResolver\>\& | 一个用于解析验证期间遇到的命名空间的 [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) 对象。 |
 | validationFlags | XmlSchemaValidationFlags | 一个指定模式验证选项的 [XmlSchemaValidationFlags](../../xmlschemavalidationflags/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNameTable](../../../system.xml/xmlnametable/)

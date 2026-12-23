@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::get_NewLine 方法"
 linktitle: "get_NewLine"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::TextWriter::get_NewLine 方法。返回 C++ 中的行终止符字符串。"
+description: "System::IO::TextWriter::get_NewLine 方法。返回行终止符字符串（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.io/textwriter/get_newline/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/get_newline/
 String System::IO::TextWriter::get_NewLine()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextWriter](../)
@@ -31,7 +31,7 @@ String System::IO::TextWriter::get_NewLine()
 virtual System::String System::IO::TextWriter::get_NewLine() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextWriter](../)

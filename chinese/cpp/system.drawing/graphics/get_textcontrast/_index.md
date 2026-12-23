@@ -17,7 +17,7 @@ int32_t System::Drawing::Graphics::get_TextContrast() const
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

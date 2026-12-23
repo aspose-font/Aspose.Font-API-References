@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors 方法"
 linktitle: "set_SurroundColors"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors 方法。设置与此 PathGradientBrush 填充的路径中的点对应的颜色（C++）。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors 方法。设置对应于此 PathGradientBrush 填充路径中点的颜色（在 C++ 中）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
 ## PathGradientBrush::set_SurroundColors method
 
 
-设置与此 [PathGradientBrush](../) 填充的路径中的点对应的颜色。
+设置对应于此 [PathGradientBrush](../) 填充路径中点的颜色。
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const ArrayPtr<Color> &value)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const Arr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<Color\>\& | 要设置的颜色数组 |
+| value | const ArrayPtr\<Color\>\& | 要设置的颜色数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Color](../../../system.drawing/color/)

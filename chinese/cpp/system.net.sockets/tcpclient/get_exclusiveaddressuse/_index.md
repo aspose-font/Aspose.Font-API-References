@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_ExclusiveAddressUse 方法"
+title: "System::Net::Sockets::TcpClient::get_ExclusiveAddressUse method"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpClient::get_ExclusiveAddressUse 方法。获取一个值，指示当前实例是否仅允许一个客户端使用端口（在 C++ 中）。"
+description: "System::Net::Sockets::TcpClient::get_ExclusiveAddressUse method. 获取一个值，指示当前实例在 C++ 中是否只允许一个客户端使用端口。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.sockets/tcpclient/get_exclusiveaddressuse/
@@ -19,9 +19,9 @@ bool System::Net::Sockets::TcpClient::get_ExclusiveAddressUse()
 
 ### ReturnValue
 
-指示当前实例是否只允许一个客户端使用端口的值。
+一个值，用于指示当前实例是否只允许一个客户端使用端口。
 
-## 另见
+## 另请参阅
 
 * Class [TcpClient](../)
 * Namespace [System::Net::Sockets](../../)

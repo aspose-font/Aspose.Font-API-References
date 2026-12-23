@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::set_FontName 方法"
 linktitle: "set_FontName"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Font::set_FontName 方法。获取或设置 C++ 中的字体面名称。"
+description: "Aspose::Font::Font::set_FontName 方法。获取或设置 C++ 中的 Font 字体名称。"
 type: docs
 weight: 2200
 url: /zh/cpp/aspose.font/font/set_fontname/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/font/set_fontname/
 void Aspose::Font::Font::set_FontName(System::String value) override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Font](../)

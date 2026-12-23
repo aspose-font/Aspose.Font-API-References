@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::set_PrefixList 方法"
 linktitle: "set_PrefixList"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::set_PrefixList 方法。设置 C++ 中的前缀列表。"
+description: "System::Net::WebRequest::set_PrefixList 方法。设置前缀列表（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net/webrequest/set_prefixlist/
@@ -19,9 +19,9 @@ static void System::Net::WebRequest::set_PrefixList(System::SharedPtr<Collection
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | 要设置的前缀列表。 |
+| value | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | 要设置的前缀列表。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

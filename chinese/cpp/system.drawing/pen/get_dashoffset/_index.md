@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_DashOffset 方法"
 linktitle: "get_DashOffset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pen::get_DashOffset 方法。返回从线段起点到破折号模式起始位置的距离（C++）。"
+description: "System::Drawing::Pen::get_DashOffset 方法。返回线段起点到破折号模式开始的距离（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.drawing/pen/get_dashoffset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/get_dashoffset/
 float System::Drawing::Pen::get_DashOffset() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Pen](../)
 * Namespace [System::Drawing](../../)

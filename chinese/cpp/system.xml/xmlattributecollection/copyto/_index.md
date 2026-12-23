@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlattributecollection/copyto/
 ## XmlAttributeCollection::CopyTo method
 
 
-将此集合中的所有[XmlAttribute](../../xmlattribute/)对象复制到给定的数组中。
+将此集合中的所有 [XmlAttribute](../../xmlattribute/) 对象复制到给定的数组中。
 
 ```cpp
 void System::Xml::XmlAttributeCollection::CopyTo(const ArrayPtr<SharedPtr<XmlAttribute>> &array, int32_t index)
@@ -19,10 +19,10 @@ void System::Xml::XmlAttributeCollection::CopyTo(const ArrayPtr<SharedPtr<XmlAtt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 数组 | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | 该数组是从此集合复制的对象的目标。 |
+| 数组 | const ArrayPtr\\<SharedPtr\\<XmlAttribute\\>\\>\\& | 从此集合复制的对象的目标数组。 |
 | 索引 | int32_t | 复制开始的数组索引。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -21,7 +21,7 @@ void System::Diagnostics::ProcessStartInfo::set_WindowStyle(ProcessWindowStyle v
 | --- | --- | --- |
 | value | ProcessWindowStyle | [Process](../../process/) 窗口样式。 |
 
-## 另见
+## 另请参阅
 
 * Enum [ProcessWindowStyle](../../processwindowstyle/)
 * Class [ProcessStartInfo](../)

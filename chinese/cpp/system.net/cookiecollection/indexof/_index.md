@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::IndexOf 方法"
+title: "System::Net::CookieCollection::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::IndexOf 方法。 在 C++ 中返回指定 cookie 的索引。"
+description: "System::Net::CookieCollection::IndexOf method. 返回指定 cookie 在 C++ 中的索引。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net/cookiecollection/indexof/
@@ -19,13 +19,13 @@ int32_t System::Net::CookieCollection::IndexOf(System::SharedPtr<Cookie> cookie)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| Cookie | System::SharedPtr\<Cookie\> | 要搜索的 cookie。 |
+| cookie | System::SharedPtr\<Cookie\> | 要搜索的 cookie。 |
 
 ### ReturnValue
 
 如果找到指定的 cookie，则返回其索引；否则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

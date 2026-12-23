@@ -1,6 +1,6 @@
 ---
 title: "System::Text::Encoding::GetEncoder 方法"
-linktitle: "获取编码器"
+linktitle: "GetEncoder"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::Encoding::GetEncoder 方法。获取一个在 C++ 中将请求转发到此对象的编码器。"
 type: docs
@@ -21,7 +21,7 @@ virtual EncoderPtr System::Text::Encoding::GetEncoder()
 
 新创建的编码器。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderPtr](../../../system/encoderptr/)
 * Class [Encoding](../)

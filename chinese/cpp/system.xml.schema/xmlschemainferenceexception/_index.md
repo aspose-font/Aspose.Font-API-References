@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemainferenceexception/
 
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInferenceException =  System::ExceptionWrapper<Details_XmlSchemaInferenceException>
+using System::Xml::Schema::XmlSchemaInferenceException = System::ExceptionWrapper<Details_XmlSchemaInferenceException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Schema](../)
 * Library [Aspose.Font for C++](../../)

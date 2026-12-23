@@ -1,10 +1,10 @@
 ---
-title: "System::Comparison::operator() method"
+title: "System::Comparison::operator() 方法"
 linktitle: "operator()"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Comparison::operator() 方法。调用当前对象在 C++ 中指向的可调用对象。"
+description: "System::Comparison::operator() 方法。调用当前对象指向的可调用对象（在 C++ 中）。"
 type: docs
-weight: 200
+weight: 100
 url: /zh/cpp/system/comparison/operator()/
 ---
 ## Comparison::operator() method
@@ -24,9 +24,9 @@ bool System::Comparison<T>::operator()(T a, T b)
 
 ### ReturnValue
 
-如果 **a** 小于 **b** 为 True，否则为 true
+如果 **a** 小于 **b** 则为 true，否则为 true
 
-## 另见
+## 另请参阅
 
 * Class [Comparison](../)
 * Namespace [System](../../)

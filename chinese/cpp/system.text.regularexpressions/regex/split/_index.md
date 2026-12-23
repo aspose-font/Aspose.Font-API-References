@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Split 方法"
-linktitle: "分割"
+title: "System::Text::RegularExpressions::Regex::Split method"
+linktitle: "拆分"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Regex::Split 方法。使用正则表达式匹配在 C++ 中拆分字符串。"
+description: "System::Text::RegularExpressions::Regex::Split 方法。通过正则表达式匹配在 C++ 中拆分字符串。"
 type: docs
 weight: 900
 url: /zh/cpp/system.text.regularexpressions/regex/split/
@@ -19,13 +19,13 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) 用于分割。 |
+| input | const String\& | [String](../../../system/string/) 用于拆分。 |
 
 ### ReturnValue
 
 [Array](../../../system/array/) of substrings between matches.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -44,14 +44,14 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const String\& | [String](../../../system/string/) 用于分割。 |
+| input | const String\& | [String](../../../system/string/) 用于拆分。 |
 | count | int | 子字符串数量限制。 |
 
 ### ReturnValue
 
 [Array](../../../system/array/) of substrings between matches.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -61,7 +61,7 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 ## Regex::Split(const String\&, int, int) method
 
 
-将输入字符串在指定的最大次数内拆分为子字符串数组，拆分位置由在 [Regex](../) 构造函数中指定的正则表达式定义。正则表达式模式的搜索从输入字符串中指定的字符位置开始。
+将输入字符串按在 [Regex](../) 构造函数中指定的正则表达式定义的位置，最多拆分指定次数，生成子字符串数组。正则表达式模式的搜索从输入字符串的指定字符位置开始。
 
 ```cpp
 ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &input, int count, int startat)
@@ -70,15 +70,15 @@ ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const String &in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 输入 | const String\& | 待拆分的字符串。 |
+| 输入 | const String\& | 要拆分的字符串。 |
 | count | int | 拆分可以发生的最大次数。 |
-| startat | int | 搜索将在输入字符串中的字符位置开始。 |
+| startat | int | 在输入字符串中搜索开始的字符位置。 |
 
 ### ReturnValue
 
 字符串数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -100,14 +100,14 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 | 输入 | const String\& | 输入字符串。 |
 | 模式 | const String\& | 正则表达式模式。 |
 | count | int | [Match](../../match/) 数量限制。 |
-| 选项 | RegexOptions | 匹配选项。 |
+| options | RegexOptions | 匹配选项。 |
 | matchTimeout | TimeSpan | 超时。 |
 
 ### ReturnValue
 
 [Array](../../../system/array/) of strings between matchse.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)
@@ -130,14 +130,14 @@ static ArrayPtr<String> System::Text::RegularExpressions::Regex::Split(const Str
 | --- | --- | --- |
 | 输入 | const String\& | 输入字符串。 |
 | 模式 | const String\& | 正则表达式模式。 |
-| 选项 | RegexOptions | 匹配选项。 |
+| options | RegexOptions | 匹配选项。 |
 | matchTimeout | TimeSpan | 超时。 |
 
 ### ReturnValue
 
 [Array](../../../system/array/) of strings between matchse.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetEra 方法。获取指定时间点在 C++ 中的纪元。"
+description: "System::Globalization::ThaiBuddhistCalendar::GetEra 方法。获取指定时间点的时代（C++）。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/getera/
@@ -25,7 +25,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetEra(DateTime time) const ove
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ThaiBuddhistCalendar](../)

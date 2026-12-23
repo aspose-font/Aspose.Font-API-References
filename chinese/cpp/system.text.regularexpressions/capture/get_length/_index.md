@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Capture::get_Length 方法"
 linktitle: "get_Length"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Capture::get_Length 方法。获取在 C++ 中捕获子字符串的长度。"
+description: "System::Text::RegularExpressions::Capture::get_Length 方法。获取 C++ 中捕获子字符串的长度。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text.regularexpressions/capture/get_length/
@@ -21,7 +21,7 @@ int System::Text::RegularExpressions::Capture::get_Length() const
 
 捕获的子字符串长度。
 
-## 另见
+## 另请参阅
 
 * Class [Capture](../)
 * Namespace [System::Text::RegularExpressions](../../)

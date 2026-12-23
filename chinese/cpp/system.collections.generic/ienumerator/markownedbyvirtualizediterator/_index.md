@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerator/markownedbyvirtualizediterat
 void System::Collections::Generic::IEnumerator<T>::MarkOwnedByVirtualizedIterator()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

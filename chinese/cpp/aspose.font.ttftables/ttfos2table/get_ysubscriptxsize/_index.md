@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXSize 方法"
 linktitle: "get_YSubscriptXSize"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXSize 方法。获取 C++ 中的 YSubscriptXSize 值。"
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXSize 方法。获取 YSubscriptXSize 值（C++）。"
 type: docs
 weight: 3100
 url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxsize/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_ysubscriptxsize/
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSubscriptXSize() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfOs2Table](../)
 * Namespace [Aspose::Font::TtfTables](../../)

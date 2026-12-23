@@ -2,7 +2,7 @@
 title: "System::EnumValues::~EnumValues 方法"
 linktitle: "~EnumValues"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EnumValues::~EnumValues 方法。 在 C++ 中的析构函数。"
+description: "System::EnumValues::~EnumValues 方法。C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system/enumvalues/~enumvalues/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/enumvalues/~enumvalues/
 virtual System::EnumValues<E, Guard>::~EnumValues()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EnumValues](../)
 * Namespace [System](../../)

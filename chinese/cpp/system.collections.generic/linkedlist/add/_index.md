@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Add 方法"
-linktitle: "Add"
+title: "System::Collections::Generic::LinkedList::Add method"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::Add 方法。 在 C++ 中将元素添加到列表的末尾。"
+description: "System::Collections::Generic::LinkedList::Add method. 将元素添加到列表的末尾（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/linkedlist/add/
@@ -19,9 +19,9 @@ void System::Collections::Generic::LinkedList<T>::Add(const T &element) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 元素 | const T\& | 要添加到列表中的元素。 |
+| element | const T\& | 要添加到列表中的元素。 |
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

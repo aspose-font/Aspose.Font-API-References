@@ -2,9 +2,9 @@
 title: "System::Drawing::Image::FromStream 方法"
 linktitle: "FromStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::FromStream 方法。在 C++ 中创建一个 Image 对象，来自指定的流。"
+description: "System::Drawing::Image::FromStream 方法。使用指定的流创建 Image 对象（C++）。"
 type: docs
-weight: 2900
+weight: 3100
 url: /zh/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -27,7 +27,7 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 指向已创建的 [Image](../) 对象的共享指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../)

@@ -4,7 +4,7 @@ linktitle: "MakeAsync"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用  类的 MakeAsync 方法。"
 type: docs
-weight: 24400
+weight: 26200
 url: /zh/cpp/system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction\&) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/makeasync/
 TaskPtr System::MakeAsync(const Details::AsyncFunction &fnc)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../taskptr/)
 * Namespace [System](../)
@@ -30,7 +30,7 @@ TaskPtr System::MakeAsync(const Details::AsyncFunction &fnc)
 template<typename T> RTaskPtr<T> System::MakeAsync(const Details::ResultAsyncFunction<T> &fnc)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../rtaskptr/)
 * Namespace [System](../)

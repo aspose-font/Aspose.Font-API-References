@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/getidelement/
 virtual SharedPtr<System::Xml::XmlElement> System::Security::Cryptography::Xml::SignedXml::GetIdElement(SharedPtr<System::Xml::XmlDocument> document, String idValue)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

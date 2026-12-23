@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_glyftable/
 System::SharedPtr<TtfGlyfTable> Aspose::Font::TtfTables::TtfTableRepository::get_GlyfTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfGlyfTable](../../ttfglyftable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::Func 类"
+title: "System::Func class"
 linktitle: "Func"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Func 类。函数委托。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
+description: "System::Func class。函数委托。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
 type: docs
-weight: 2800
+weight: 3000
 url: /zh/cpp/system/func/
 ---
 ## Func class
@@ -25,10 +25,10 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 | 方法 | 描述 |
 | --- | --- |
 | [Func](./func/)() | 创建 null-Func 的默认构造函数。 |
-| [Func](./func/)(T\&&) | 构造函数用于构造 [Func](./) 对象并将值（实际回调或 nullptr）分配给它。 |
+| [Func](./func/)(T\&&) | 构造 [Func](./) 对象的构造函数，并为其分配值（实际回调或 nullptr）。 |
 | [Func](./func/)(const Func\&) | 拷贝构造函数。 |
 | [Func](./func/)(Func\&&) | 移动构造函数。 |
-| [operator=](./operator=/)(const Func\&) | 复制赋值。 |
+| [operator=](./operator=/)(const Func\&) | 拷贝赋值。 |
 | [operator=](./operator=/)(Func\&&) | 移动赋值。 |
 | [~Func](./~func/)() | 析构函数。 |
 ## 备注
@@ -39,7 +39,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 #include "system/func.h"
 #include <iostream>
 
-// 此函数接受一个 System::Func 委托的实例作为参数。
+// 此函数接受 System::Func 委托的实例作为参数。
 void Print(int x, const System::Func<int, int> &func)
 {
   std::cout << func(x) << std::endl;
@@ -47,7 +47,7 @@ void Print(int x, const System::Func<int, int> &func)
 
 int main()
 {
-  // 创建一个 System::Func 委托的实例。
+  // 创建 System::Func 委托的实例。
   auto func = static_cast<System::Func<int, int>>([](int x) -> int
   {
     return x * x;
@@ -68,7 +68,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

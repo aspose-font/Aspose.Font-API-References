@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvmtxtable/get_vmetrics/
 System::ArrayPtr<TtfVmtxTable::LongVerMetric> Aspose::Font::TtfTables::TtfVmtxTable::get_VMetrics()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [LongVerMetric](../longvermetric/)

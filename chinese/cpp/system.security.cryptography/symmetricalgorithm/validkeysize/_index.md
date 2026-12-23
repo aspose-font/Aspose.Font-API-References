@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize 方法"
 linktitle: "ValidKeySize"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize 方法。检查在 C++ 中密钥大小是否有效。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize 方法。检查密钥大小是否有效（在 C++ 中）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/validkeysize/
@@ -23,9 +23,9 @@ bool System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize(int bitLen
 
 ### ReturnValue
 
-如果密钥大小有效则为 True，否则为 false。
+如果密钥大小有效则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

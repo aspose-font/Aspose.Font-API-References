@@ -20,13 +20,13 @@ static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &valu
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) 包含要转换的字节 |
-| startIndex | int | 在数组中开始取字节进行转换的索引 |
+| startIndex | int | [Index](../../index/) 在数组中开始取字节进行转换的索引 |
 
 ### ReturnValue
 
 转换后得到的 char_t 值
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [BitConverter](../)
@@ -44,14 +44,14 @@ static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const System::Details::ArrayView\<uint8_t\>\& | 包含要转换字节的 ArrayView |
-| startIndex | int | 在数组中开始取字节进行转换的索引 |
+| value | const System::Details::ArrayView\<uint8_t\>\& | 包含待转换字节的 ArrayView |
+| startIndex | int | [Index](../../index/) 在数组中开始取字节进行转换的索引 |
 
 ### ReturnValue
 
 转换后得到的 char_t 值
 
-## 另见
+## 另请参阅
 
 * Class [BitConverter](../)
 * Namespace [System](../../)

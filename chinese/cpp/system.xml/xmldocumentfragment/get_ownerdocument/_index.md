@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_OwnerDocument 方法"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentFragment::get_OwnerDocument 方法。返回此节点所属的 XmlDocument（在 C++ 中）。"
+description: "System::Xml::XmlDocumentFragment::get_OwnerDocument 方法。 在 C++ 中返回此节点所属的 XmlDocument。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml/xmldocumentfragment/get_ownerdocument/
@@ -21,7 +21,7 @@ SharedPtr<XmlDocument> System::Xml::XmlDocumentFragment::get_OwnerDocument() ove
 
 此节点所属的 [XmlDocument](../../xmldocument/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlDocument](../../xmldocument/)

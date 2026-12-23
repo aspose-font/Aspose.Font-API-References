@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator 方法"
 linktitle: "set_NumberGroupSeparator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator 方法。设置数字组分隔符（在 C++ 中）。"
+description: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator 方法。设置 C++ 中的组分隔符。"
 type: docs
 weight: 4700
 url: /zh/cpp/system.globalization/numberformatinfo/set_numbergroupseparator/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSeparator(const Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 组分隔符。 |
+| value | const String\& | 组分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

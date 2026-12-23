@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Font::Font 构造函数"
-linktitle: "Font"
+linktitle: "字体"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Font::Font 构造函数。构造一个新的 Font 类实例，该实例表示具有指定字体样式的指定现有字体（在 C++ 中）。"
+description: "System::Drawing::Font::Font 构造函数。构造一个新的 Font 类实例，表示具有指定字体样式的指定现有字体（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/font/font/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/font/font/
 ## Font::Font(const SharedPtr\<Font\>\&, FontStyle) constructor
 
 
-构造一个新的 [Font](../) 类实例，该实例表示具有指定字体样式的指定现有字体。
+构造一个新的 [Font](../) 类实例，表示具有指定字体样式的指定现有字体。
 
 ```cpp
 System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_style)
@@ -19,13 +19,12 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 原型 | const SharedPtr\<Font\>\& | 用于创建新字体的现有字体 |
-| new_style | FontStyle | 要应用于新字体的字体样式 |
+| prototype | const SharedPtr\<Font\>\& | 用于创建新字体的现有字体 |
+| new_style | FontStyle | 用于应用到新字体的字体样式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -42,14 +41,14 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| family | const SharedPtr\<FontFamily\>\& | 新字体的字体系列 |
+| 族 | const SharedPtr\<FontFamily\>\& | 新字体的字体族 |
 | em_size | float | 新字体的 em 大小，单位由 **unit** 参数指定 |
 | 样式 | FontStyle | 新字体的样式 |
-| 单位 | GraphicsUnit | 新字体的测量单位 |
+| unit | GraphicsUnit | 新字体的测量单位 |
 | gdi_charset | uint8_t | 用于新字体的 GDI 字符集 |
 | gdi_vertical_font | bool | 如果新字体来源于 GDI 垂直字体，则为 True |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontFamily](../../fontfamily/)
@@ -70,11 +69,11 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| family | const SharedPtr\<FontFamily\>\& | 新字体的字体系列 |
+| 族 | const SharedPtr\<FontFamily\>\& | 新字体的字体族 |
 | em_size | float | 新字体的 em 大小，单位由 **unit** 参数指定 |
-| 单位 | GraphicsUnit | 新字体的测量单位 |
+| unit | GraphicsUnit | 新字体的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [FontFamily](../../fontfamily/)
@@ -97,11 +96,11 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 | family_name | const String\& | 新字体的字体族名称 |
 | em_size | float | 新字体的 em 大小，单位由 **unit** 参数指定 |
 | 样式 | FontStyle | 新字体的样式 |
-| 单位 | GraphicsUnit | 新字体的测量单位 |
+| unit | GraphicsUnit | 新字体的测量单位 |
 | gdi_charset | uint8_t | 用于新字体的 GDI 字符集 |
 | gdi_vertical_font | bool | 如果新字体来源于 GDI 垂直字体，则为 True |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FontStyle](../../fontstyle/)
@@ -123,9 +122,9 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 | --- | --- | --- |
 | family_name | const String\& | 新字体的字体族名称 |
 | em_size | float | 新字体的 em 大小，单位由 **unit** 参数指定 |
-| 单位 | GraphicsUnit | 新字体的测量单位 |
+| unit | GraphicsUnit | 新字体的测量单位 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [GraphicsUnit](../../graphicsunit/)

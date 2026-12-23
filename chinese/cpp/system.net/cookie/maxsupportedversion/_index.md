@@ -20,7 +20,7 @@ static const int32_t System::Net::Cookie::MaxSupportedVersion
 
 
 最大支持的版本。
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::Bind 方法"
-linktitle: "绑定"
+linktitle: "Bind"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Bind 方法。将套接字绑定到 C++ 中指定的本地端点。"
+description: "System::Net::Sockets::Socket::Bind 方法。在 C++ 中将套接字绑定到指定的本地端点。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.sockets/socket/bind/
@@ -21,7 +21,7 @@ void System::Net::Sockets::Socket::Bind(System::SharedPtr<EndPoint> localEP)
 | --- | --- | --- |
 | localEP | System::SharedPtr\<EndPoint\> | 套接字绑定的本地端点。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)

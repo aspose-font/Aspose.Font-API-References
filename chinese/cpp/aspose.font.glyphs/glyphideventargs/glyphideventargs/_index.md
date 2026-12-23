@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs 构造函数"
+title: "Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs constructor"
 linktitle: "GlyphIdEventArgs"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 Aspose::Font::Glyphs::GlyphIdEventArgs 类的 GlyphIdEventArgs 构造函数。"
@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.glyphs/glyphideventargs/glyphideventargs/
 
 
 ```cpp
-Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(System::SharedPtr<Aspose::Font::Glyphs::GlyphId> glyphId)
+Aspose::Font::Glyphs::GlyphIdEventArgs::GlyphIdEventArgs(const System::SharedPtr<Aspose::Font::Glyphs::GlyphId> &glyphId)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../glyphid/)

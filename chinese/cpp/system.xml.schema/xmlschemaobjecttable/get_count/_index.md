@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::get_Count 方法。返回 XmlSchemaObjectTable 中包含的项数，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaObjectTable::get_Count 方法。返回 C++ 中 XmlSchemaObjectTable 包含的项数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaobjecttable/get_count/
@@ -21,7 +21,7 @@ int32_t System::Xml::Schema::XmlSchemaObjectTable::get_Count()
 
 [XmlSchemaObjectTable](../) 中包含的项数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaObjectTable](../)
 * Namespace [System::Xml::Schema](../../)

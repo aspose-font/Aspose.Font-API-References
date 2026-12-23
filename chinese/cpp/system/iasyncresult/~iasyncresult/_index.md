@@ -16,7 +16,7 @@ url: /zh/cpp/system/iasyncresult/~iasyncresult/
 virtual System::IAsyncResult::~IAsyncResult()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IAsyncResult](../)
 * Namespace [System](../../)

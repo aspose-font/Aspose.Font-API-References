@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/ipendpoint/ipv6any/
 ## IPv6Any field
 
 
-适用于任何 IPv6 地址和任何端口的端点。
+任意 IPv6 地址和任意端口的端点。
 
 ```cpp
 static System::SharedPtr<IPEndPoint> System::Net::IPEndPoint::IPv6Any
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)

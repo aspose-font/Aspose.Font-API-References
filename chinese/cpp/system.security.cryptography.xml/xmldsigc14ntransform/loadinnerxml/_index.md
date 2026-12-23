@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigc14ntransform/loadinnerxml/
 void System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInnerXml(SharedPtr<System::Xml::XmlNodeList> nodeList) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNodeList](../../../system.xml/xmlnodelist/)

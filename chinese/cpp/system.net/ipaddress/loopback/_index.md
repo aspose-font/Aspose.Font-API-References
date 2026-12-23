@@ -16,7 +16,7 @@ IPv4 回环地址。
 static System::SharedPtr<IPAddress> System::Net::IPAddress::Loopback
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

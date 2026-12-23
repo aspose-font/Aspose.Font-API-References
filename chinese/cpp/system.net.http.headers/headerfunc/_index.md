@@ -13,10 +13,10 @@ url: /zh/cpp/system.net.http.headers/headerfunc/
 
 
 ```cpp
-using System::Net::Http::Headers::HeaderFunc =  System::MulticastDelegate<TResult()>
+using System::Net::Http::Headers::HeaderFunc = System::MulticastDelegate<TResult()>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Http::Headers](../)
 * Library [Aspose.Font for C++](../../)

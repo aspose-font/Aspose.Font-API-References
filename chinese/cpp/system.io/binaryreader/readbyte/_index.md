@@ -21,7 +21,7 @@ virtual uint8_t System::IO::BinaryReader::ReadByte()
 
 读取的字节
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

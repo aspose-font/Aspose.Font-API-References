@@ -21,7 +21,7 @@ String System::Xml::XmlParserContext::get_SystemId()
 
 系统标识符。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlParserContext](../)

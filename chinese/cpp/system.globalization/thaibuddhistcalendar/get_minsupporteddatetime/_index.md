@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime 方法"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime 方法。日历在 C++ 中支持的最小时间点。"
+description: "System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime 方法。日历支持的最小时间点（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/get_minsupporteddatetime/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/thaibuddhistcalendar/get_minsupporteddatetime/
 DateTime System::Globalization::ThaiBuddhistCalendar::get_MinSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [ThaiBuddhistCalendar](../)

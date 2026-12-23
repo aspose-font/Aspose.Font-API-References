@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/encoder/colordepth/
 ## ColorDepth field
 
 
-一个表示颜色深度参数类别的 [Encoder](../) 类的实例。
+一个 [Encoder](../) 类的实例，表示颜色深度参数类别。
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::ColorDepth
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Drawing::Imaging](../../)

@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font/meteredcountservice/get_instance/
 static System::SharedPtr<MeteredCountService> Aspose::Font::MeteredCountService::get_Instance()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MeteredCountService](../)
 * Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

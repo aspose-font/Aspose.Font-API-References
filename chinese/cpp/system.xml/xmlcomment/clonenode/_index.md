@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::CloneNode 方法"
+title: "**true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。由于注释节点没有子节点，克隆的节点始终包含文本内容，无论参数设置如何。"
 linktitle: "CloneNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlComment::CloneNode 方法。创建此节点在 C++ 中的副本。"
+description: "System::Xml::XmlComment::get_NodeType 方法"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlcomment/clonenode/
@@ -19,13 +19,13 @@ SharedPtr<XmlNode> System::Xml::XmlComment::CloneNode(bool deep) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| deep | bool | **true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。由于注释节点没有子节点，克隆的节点始终包含文本内容，无论参数设置如何。 |
+| 深层 | bool | System::Xml::XmlComment::get_NodeType 方法。返回当前节点的类型（C++）。 |
 
 ### ReturnValue
 
 克隆的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

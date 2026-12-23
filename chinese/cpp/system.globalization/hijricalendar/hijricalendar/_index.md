@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/hijricalendar/hijricalendar/
 System::Globalization::HijriCalendar::HijriCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)

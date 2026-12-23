@@ -2,7 +2,7 @@
 title: "System::DateTime::Type 方法"
 linktitle: "类型"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::Type 方法。返回一个 TypeInfo 对象，其中包含此类的相关信息（C++）。"
+description: "System::DateTime::Type 方法。返回一个 TypeInfo 对象，该对象在 C++ 中包含有关此类的信息。"
 type: docs
 weight: 7100
 url: /zh/cpp/system/datetime/type/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/datetime/type/
 ## DateTime::Type method
 
 
-返回一个 [TypeInfo](../../typeinfo/) 对象，其中包含此类的相关信息。
+返回一个 [TypeInfo](../../typeinfo/) 对象，该对象包含有关此类的信息。
 
 ```cpp
 static const TypeInfo & System::DateTime::Type()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [DateTime](../)

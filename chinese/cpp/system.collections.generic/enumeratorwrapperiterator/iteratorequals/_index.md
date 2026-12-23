@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals 方法"
 linktitle: "IteratorEquals"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals 方法。检查两个迭代器是否指向同一项（C++）。"
+description: "System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals 方法。检查两个迭代器是否指向 C++ 中的同一项。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/enumeratorwrapperiterator/iteratorequals/
@@ -23,9 +23,9 @@ bool System::Collections::Generic::EnumeratorWrapperIterator<Element>::IteratorE
 
 ### ReturnValue
 
-如果此迭代器和 **other** 迭代器都指向同一项，则为 true，否则为 false。
+如果此迭代器和 **other** 迭代器指向同一项则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EnumeratorWrapperIterator](../)
 * Namespace [System::Collections::Generic](../../)

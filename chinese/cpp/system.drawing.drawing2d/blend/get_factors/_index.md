@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::get_Factors method"
+title: "System::Drawing::Drawing2D::Blend::get_Factors 方法"
 linktitle: "get_Factors"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::Blend::get_Factors 方法。返回在 C++ 中渐变的混合因子数组。"
+description: "System::Drawing::Drawing2D::Blend::get_Factors 方法。返回渐变的混合因子数组（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing.drawing2d/blend/get_factors/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/blend/get_factors/
 ArrayPtr<float> System::Drawing::Drawing2D::Blend::get_Factors() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Blend](../)

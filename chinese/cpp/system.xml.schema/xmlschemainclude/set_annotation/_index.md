@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaInclude::set_Annotation(const SharedPtr<XmlSc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaAnnotation\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaAnnotation\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnnotation](../../xmlschemaannotation/)

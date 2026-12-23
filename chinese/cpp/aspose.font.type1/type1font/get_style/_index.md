@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1font/get_style/
 System::String Aspose::Font::Type1::Type1Font::get_Style() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Type1Font](../)

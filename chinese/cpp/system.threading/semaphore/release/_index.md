@@ -2,7 +2,7 @@
 title: "System::Threading::Semaphore::Release 方法"
 linktitle: "Release"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Semaphore::Release 方法。释放 C++ 中信号量的锁。"
+description: "System::Threading::Semaphore::Release 方法。释放 C++ 中信号量的锁定。"
 type: docs
 weight: 200
 url: /zh/cpp/system.threading/semaphore/release/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading/semaphore/release/
 ## Semaphore::Release() method
 
 
-释放信号量上的锁。
+释放信号量的锁。
 
 ```cpp
 int System::Threading::Semaphore::Release()
@@ -21,7 +21,7 @@ int System::Threading::Semaphore::Release()
 
 在调用 [Release()](./) 之前的锁计数。
 
-## 另见
+## 另请参阅
 
 * Class [Semaphore](../)
 * Namespace [System::Threading](../../)
@@ -29,7 +29,7 @@ int System::Threading::Semaphore::Release()
 ## Semaphore::Release(int) method
 
 
-释放信号量上的多个锁。
+释放信号量的多个锁。
 
 ```cpp
 int System::Threading::Semaphore::Release(int releaseCount)
@@ -44,7 +44,7 @@ int System::Threading::Semaphore::Release(int releaseCount)
 
 在调用 [Release()](./) 之前的锁计数。
 
-## 另见
+## 另请参阅
 
 * Class [Semaphore](../)
 * Namespace [System::Threading](../../)

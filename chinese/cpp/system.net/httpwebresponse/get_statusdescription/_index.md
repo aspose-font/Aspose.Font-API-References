@@ -19,9 +19,9 @@ virtual String System::Net::HttpWebResponse::get_StatusDescription()
 
 ### ReturnValue
 
-状态码的字符串表示形式。
+状态码的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebResponse](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders constructor"
+title: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders 构造函数"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders constructor. 在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/httprequestheaders/httprequestheaders/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/httprequestheaders/
 System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpRequestHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)

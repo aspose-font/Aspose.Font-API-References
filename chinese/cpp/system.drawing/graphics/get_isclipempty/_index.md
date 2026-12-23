@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::get_IsClipEmpty 方法"
+title: "System::Drawing::Graphics::get_IsClipEmpty method"
 linktitle: "get_IsClipEmpty"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Graphics::get_IsClipEmpty 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ bool System::Drawing::Graphics::get_IsClipEmpty() const
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

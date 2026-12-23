@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture 方法"
 linktitle: "get_DefaultThreadCurrentCulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture 方法。获取 C++ 中当前应用程序域的默认区域。"
+description: "System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture 方法。获取 C++ 中当前应用程序域的默认区域设置。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentculture/
@@ -21,7 +21,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurre
 
 区域对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

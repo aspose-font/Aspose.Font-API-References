@@ -21,7 +21,7 @@ System::ArrayPtr<System::SharedPtr<TtfCMapTable::TtfCMapSubtableDescription>> As
 
 包含 [TtfCMapSubtableDescription](../ttfcmapsubtabledescription/) 对象的数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

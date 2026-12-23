@@ -20,9 +20,9 @@ void System::Drawing::Text::PrivateFontCollection::AddFont(const System::ArrayPt
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const System::ArrayPtr\<uint8_t\>\& | 包含字体数据的字节数组 |
-| len | int | 以字节为单位的 **data** 缓冲区大小 |
+| len | int | **data** 缓冲区的大小（字节） |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PrivateFontCollection](../)

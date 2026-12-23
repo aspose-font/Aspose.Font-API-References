@@ -25,7 +25,7 @@ virtual System::SharedPtr<Uri> System::Net::IWebProxy::GetProxy(System::SharedPt
 
 代理 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

@@ -19,14 +19,14 @@ virtual String System::Xml::XPath::XPathNavigator::GetAttribute(String localName
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 **localName** 区分大小写。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 **localName** 区分大小写。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 一个包含指定属性值的 [String](../../../system/string/)，如果未找到匹配的属性，或 [XPathNavigator](../) 未定位在元素节点上，则为 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

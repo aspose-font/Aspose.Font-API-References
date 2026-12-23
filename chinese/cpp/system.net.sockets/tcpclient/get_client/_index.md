@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::get_Client 方法"
 linktitle: "get_Client"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::TcpClient::get_Client 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Sockets::TcpClient::get_Client method. C++ 中的 RTTI 信息。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net.sockets/tcpclient/get_client/
@@ -24,7 +24,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpClient::get_Client()
 
 
 获取套接字。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

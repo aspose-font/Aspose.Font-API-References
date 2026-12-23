@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfox509data/keyinfox509data/
 System::Security::Cryptography::Xml::KeyInfoX509Data::KeyInfoX509Data()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KeyInfoX509Data](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes method"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes method. 返回 C++ 中简单类型的 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 属性集合。"
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes method. 在 C++ 中返回简单类型的 XmlSchemaAttribute 和 XmlSchemaAttributeGroupRef 属性集合。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_attributes/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleContent
 
 简单类型的属性集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

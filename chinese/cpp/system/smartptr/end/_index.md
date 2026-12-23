@@ -2,7 +2,7 @@
 title: "System::SmartPtr::end 方法"
 linktitle: "end"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::end 方法。用于访问底层集合的 end() 方法。仅在 SmartPtr_ 为具有 end() 方法的特化类型时可编译（C++）。"
+description: "System::SmartPtr::end 方法。用于底层集合的 end() 方法的访问器。仅在 SmartPtr_ 为具有 end() 方法的特化类型时编译（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system/smartptr/end/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/smartptr/end/
 ## SmartPtr::end() method
 
 
-用于访问底层集合的 [end()](./) 方法的访问器。仅在 [SmartPtr_](../smartptr_/) 为具有 [end()](./) 方法的特化类型时可编译。
+用于底层集合的 [end()](./) 方法的访问器。仅在 [SmartPtr_](../smartptr_/) 为具有 [end()](./) 方法的特化类型时编译。
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end()
@@ -21,7 +21,7 @@ template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end(
 
 指向集合末尾的迭代器
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -29,7 +29,7 @@ template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end(
 ## SmartPtr::end() const method
 
 
-用于访问底层集合的 [end()](./) 方法的访问器。仅在 [SmartPtr_](../smartptr_/) 为具有 [end()](./) 方法的特化类型时可编译。
+用于底层集合的 [end()](./) 方法的访问器。仅在 [SmartPtr_](../smartptr_/) 为具有 [end()](./) 方法的特化类型时编译。
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().end()) System::SmartPtr<T>::end() const
@@ -40,7 +40,7 @@ template<typename Q> decltype(std::declval<const Q>().end()) System::SmartPtr<T>
 
 指向集合末尾的迭代器
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

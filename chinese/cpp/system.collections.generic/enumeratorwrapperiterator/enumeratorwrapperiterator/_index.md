@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/enumeratorwrapperiterator/enumeratorwrap
 System::Collections::Generic::EnumeratorWrapperIterator<Element>::EnumeratorWrapperIterator(const SharedPtr<IEnumerator<Element>> &enumerator)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

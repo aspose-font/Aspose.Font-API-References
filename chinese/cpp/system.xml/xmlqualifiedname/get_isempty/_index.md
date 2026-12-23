@@ -21,7 +21,7 @@ bool System::Xml::XmlQualifiedName::get_IsEmpty() const
 
 **true** if name and namespace are empty strings; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlQualifiedName](../)
 * Namespace [System::Xml](../../)

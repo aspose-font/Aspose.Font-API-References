@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/progresschangedeventargs/get_progresspercenta
 int System::ComponentModel::ProgressChangedEventArgs::get_ProgressPercentage() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ProgressChangedEventArgs](../)
 * Namespace [System::ComponentModel](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
 ## IXmlSchemaInfo::get_SchemaType method
 
 
-返回此已验证 XML 节点的静态 XML [Schema](../../) Definition Language (XSD) 模式类型。
+返回此已验证 XML 节点的静态 XML [Schema](../../) Definition Language (XSD) 架构类型。
 
 ```cpp
 virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_SchemaType()=0
@@ -19,9 +19,9 @@ virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_Schema
 
 ### ReturnValue
 
-此已验证 XML 节点的 [XmlSchemaType](../../xmlschematype/)。
+一个用于此已验证 XML 节点的 [XmlSchemaType](../../xmlschematype/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaType](../../xmlschematype/)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/ifontsubset/get_usedglyphs/
 virtual System::SharedPtr<Glyphs::GlyphIdList> Aspose::Font::IFontSubset::get_UsedGlyphs()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)

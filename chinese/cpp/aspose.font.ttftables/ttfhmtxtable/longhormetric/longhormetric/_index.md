@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/longhormetric/
 Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::LongHorMetric()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LongHorMetric](../)
 * Class [TtfHmtxTable](../../)

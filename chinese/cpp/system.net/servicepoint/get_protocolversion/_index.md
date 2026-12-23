@@ -21,7 +21,7 @@ virtual Version System::Net::ServicePoint::get_ProtocolVersion()
 
 HTTP 版本。
 
-## 另见
+## 另请参阅
 
 * Class [Version](../../../system/version/)
 * Class [ServicePoint](../)

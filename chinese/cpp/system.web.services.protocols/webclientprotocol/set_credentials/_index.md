@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials 方法"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials method"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials 方法。设置身份验证信息，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials method. 在 C++ 中设置身份验证信息。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/set_credentials/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::WebClientProtocol::set_Credentials(System
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Net::ICredentials\> | 身份验证信息。 |
+| value | System::SharedPtr\<Net::ICredentials\> | 身份验证信息。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../../system.net/icredentials/)

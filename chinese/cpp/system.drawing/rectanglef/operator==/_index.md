@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::operator== 方法"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::RectangleF::operator== 方法。在 C++ 中始终返回 false。"
+description: "System::Drawing::RectangleF::operator== 方法。始终在 C++ 中返回 false。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing/rectanglef/operator==/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/rectanglef/operator==/
 bool System::Drawing::RectangleF::operator==(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)

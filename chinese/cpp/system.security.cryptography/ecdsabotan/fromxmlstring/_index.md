@@ -22,7 +22,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(const String &xml
 | xml_string | const String\& | XML 格式的参数。 |
 | 格式 | ECKeyXmlFormat | XML 字符串的格式。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [ECKeyXmlFormat](../../eckeyxmlformat/)
@@ -41,9 +41,9 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(String xml_string
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| xml_string | String | XML 格式的参数。 |
+| xml_string | 字符串 | XML 格式的参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ECDsaBotan](../)

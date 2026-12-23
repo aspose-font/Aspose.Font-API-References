@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_forcebold/
 bool Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ForceBold()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PrivateDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

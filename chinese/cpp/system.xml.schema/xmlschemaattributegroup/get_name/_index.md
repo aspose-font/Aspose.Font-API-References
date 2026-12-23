@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method. 返回 C++ 中属性组的名称。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name 方法。返回 C++ 中属性组的名称。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_name/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaAttributeGroup::get_Name()
 
 属性组的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAttributeGroup](../)

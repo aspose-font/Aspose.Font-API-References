@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/xmldsigc14nwithcommentst
 static const String System::Security::Cryptography::Xml::SignedXml::XmlDsigC14NWithCommentsTransformUrl
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

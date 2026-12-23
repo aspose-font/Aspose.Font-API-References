@@ -2,9 +2,9 @@
 title: "System::TypeInfo::get_AssemblyQualifiedName 方法"
 linktitle: "get_AssemblyQualifiedName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::get_AssemblyQualifiedName 方法。未实现。返回当前对象所表示类型的完全限定名（包括程序集名称），在 C++ 中。"
+description: "System::TypeInfo::get_AssemblyQualifiedName 方法。未实现。返回当前对象在 C++ 中表示的类型的完全限定名（包括程序集名称）。"
 type: docs
-weight: 1000
+weight: 1100
 url: /zh/cpp/system/typeinfo/get_assemblyqualifiedname/
 ---
 ## TypeInfo::get_AssemblyQualifiedName method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/get_assemblyqualifiedname/
 String System::TypeInfo::get_AssemblyQualifiedName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TypeInfo](../)

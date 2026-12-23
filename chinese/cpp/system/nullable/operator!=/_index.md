@@ -2,7 +2,7 @@
 title: "System::Nullable::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Nullable::operator!= 方法。确定当前对象表示的值是否不等于指定的 Nullable 对象在 C++ 中表示的值。"
+description: "System::Nullable::operator!= 方法。确定当前对象表示的值是否不等于指定的 Nullable 对象表示的值（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system/nullable/operator!=/
@@ -29,16 +29,15 @@ template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &o
 
 如果当前对象表示的值不等于指定的 [Nullable](../) 对象表示的值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::operator!=(const T1\&) const method
 
 
-确定当前对象所表示的值是否不等于指定的值。
+确定当前对象表示的值是否不等于指定的值。
 
 ```cpp
 template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System::Nullable<T>::operator!=(const T1 &other) const
@@ -57,7 +56,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 如果当前对象表示的值不等于指定的值，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)
@@ -65,7 +64,7 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 ## Nullable::operator!=(std::nullptr_t) const method
 
 
-确定当前对象所表示的值是否为非空。
+确定当前对象表示的值是否非 null。
 
 ```cpp
 bool System::Nullable<T>::operator!=(std::nullptr_t) const
@@ -74,9 +73,9 @@ bool System::Nullable<T>::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-如果当前对象表示的值不为 null，则为 true；否则为 false
+如果当前对象表示的值非 null，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../)
 * Namespace [System](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/udpclient/close/
 void System::Net::Sockets::UdpClient::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UdpClient](../)
 * Namespace [System::Net::Sockets](../../)

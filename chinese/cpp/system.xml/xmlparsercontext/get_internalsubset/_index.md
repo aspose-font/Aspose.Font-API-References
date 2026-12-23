@@ -19,9 +19,9 @@ String System::Xml::XmlParserContext::get_InternalSubset()
 
 ### ReturnValue
 
-内部 DTD 子集。例如，此方法返回方括号 **<!DOCTYPE doc [...]>** 之间的所有内容。
+内部 DTD 子集。例如，此方法返回方括号之间的所有内容 **<!DOCTYPE doc [...]>**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlParserContext](../)

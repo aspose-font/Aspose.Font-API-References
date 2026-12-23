@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Sources::FileSystemStreamSource::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Sources::FileSystemStreamSource::Clone 方法。克隆 C++ 中的 FileSystemStreamSource 对象。"
 type: docs
@@ -19,9 +19,9 @@ System::SharedPtr<System::Object> Aspose::Font::Sources::FileSystemStreamSource:
 
 ### ReturnValue
 
-[FileSystemStreamSource](../) 对象的副本。
+复制 [FileSystemStreamSource](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

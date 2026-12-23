@@ -1,10 +1,10 @@
 ---
 title: "System::TypeInfo::reset 方法"
-linktitle: "reset"
+linktitle: "重置"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::reset 方法。将 TypeInfo 设置为 null（空）在 C++ 中。"
+description: "System::TypeInfo::reset 方法。在 C++ 中将 TypeInfo 设置为 null。"
 type: docs
-weight: 4900
+weight: 5200
 url: /zh/cpp/system/typeinfo/reset/
 ---
 ## TypeInfo::reset method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/reset/
 void System::TypeInfo::reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlvalidatingreader/set_validationtype/
 ## XmlValidatingReader::set_ValidationType method
 
 
-设置一个值，指示要执行的验证类型。
+设置一个指示要执行的验证类型的值。
 
 ```cpp
 void System::Xml::XmlValidatingReader::set_ValidationType(System::Xml::ValidationType value)
@@ -19,9 +19,9 @@ void System::Xml::XmlValidatingReader::set_ValidationType(System::Xml::Validatio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Xml::ValidationType | 要设置的值。 |
+| value | System::Xml::ValidationType | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [ValidationType](../../validationtype/)
 * Class [XmlValidatingReader](../)

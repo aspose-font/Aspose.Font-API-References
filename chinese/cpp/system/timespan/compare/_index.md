@@ -2,7 +2,7 @@
 title: "System::TimeSpan::Compare 方法"
 linktitle: "Compare"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::Compare 方法。比较 C++ 中的两个 TimeSpan 对象。"
+description: "System::TimeSpan::Compare 方法。比较两个 TimeSpan 对象（C++）。"
 type: docs
 weight: 3500
 url: /zh/cpp/system/timespan/compare/
@@ -26,9 +26,8 @@ static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
 
 -1 if **t1** is shorter than **t2**; 0 if **t1** is equal to **t2**; 1 if **t1** is longer than **t2**
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

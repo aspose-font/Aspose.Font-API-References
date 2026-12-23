@@ -1,10 +1,10 @@
 ---
-title: "System::Console::SetOut 方法"
+title: "System::Console::SetOut method"
 linktitle: "SetOut"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Console::SetOut 方法。将指定的对象分配给 class'' Out 属性（在 C++ 中）。"
+description: "System::Console::SetOut 方法。将指定的对象分配给 C++ 中类的 Out 属性。"
 type: docs
-weight: 900
+weight: 1000
 url: /zh/cpp/system/console/setout/
 ---
 ## Console::SetOut method
@@ -19,9 +19,9 @@ static void System::Console::SetOut(const SharedPtr<System::IO::TextWriter> &val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::IO::TextWriter\>\& | 要分配给 Out 属性的 TextWrite 对象 |
+| value | const SharedPtr\\<System::IO::TextWriter\\>\\& | 要分配给 Out 属性的 TextWrite 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)

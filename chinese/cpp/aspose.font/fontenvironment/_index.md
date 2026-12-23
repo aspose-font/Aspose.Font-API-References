@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontEnvironment 类"
 linktitle: "FontEnvironment"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::FontEnvironment 类。提供有关 C++ 中当前环境和平台的信息。"
+description: "Aspose::Font::FontEnvironment 类。提供有关当前环境和平台的信息，使用 C++。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font/fontenvironment/
@@ -25,13 +25,13 @@ class FontEnvironment : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| static [get_CffCommonFontsSettings](./get_cffcommonfontssettings/)() | CFF 字体通用设置。 |
+| static [get_CffCommonFontsSettings](./get_cffcommonfontssettings/)() | 适用于 CFF 字体的通用设置。 |
 | static [get_Current](./get_current/)() | 获取当前环境。 |
-| [get_CurrentPlatformId](./get_currentplatformid/)() | 获取当前平台 ID。 |
+| [get_CurrentPlatformId](./get_currentplatformid/)() | 获取当前平台标识。 |
 | [get_FontSpecificEncodings](./get_fontspecificencodings/)() const | 为面向消费者的字体存储特定编码。例如，PDF 文档使用 Adobe Symbol 和 ZapfDingbats 的特定编码。 |
 | [get_Strictness](./get_strictness/)() const | 某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。 |
 | [set_Strictness](./set_strictness/)(FontEnvironment::ParsingStrictness) | 某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

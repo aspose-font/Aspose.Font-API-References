@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Date 方法"
 linktitle: "get_Date"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date 方法。获取 ''Date'' 标头的值（在 C++ 中）。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date 方法。获取 C++ 中 ''Date'' 标头的值。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_date/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/get_date/
 ## HttpRequestHeaders::get_Date method
 
 
-获取 'Date' 标头的值。
+获取 'Date' 头部的值。
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_Date()
@@ -21,7 +21,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::HttpRequestHeaders::get_Dat
 
 'Date' 标头的值。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

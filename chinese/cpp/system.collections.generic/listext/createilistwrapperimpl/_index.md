@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ListExt::CreateIListWrapperImpl 方法"
 linktitle: "CreateIListWrapperImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ListExt::CreateIListWrapperImpl 方法。用于 C++ 中引用类型的 IListWrapper 实现帮助器。"
+description: "System::Collections::Generic::ListExt::CreateIListWrapperImpl 方法。IListWrapper 在 C++ 中为其他类型提供实现帮助。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/listext/createilistwrapperimpl/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.collections.generic/listext/createilistwrapperimpl/
 ## ListExt::CreateIListWrapperImpl() method
 
 
-[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for reference types.
+[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for other types.
 
 ```cpp
-template<typename T1> std::enable_if<System::IsSmartPtr<T1>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
+template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&!System::IsBoxable<T>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections/ilist/)
@@ -32,7 +32,7 @@ template<typename T1> std::enable_if<System::IsSmartPtr<T1>::value, System::Shar
 template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&System::IsBoxable<T1>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections/ilist/)
@@ -42,13 +42,13 @@ template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&System::Is
 ## ListExt::CreateIListWrapperImpl() method
 
 
-[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for other types.
+[IListWrapper](../../../system.collections/ilistwrapper/) implementation helper for reference types.
 
 ```cpp
-template<typename T1> std::enable_if<!System::IsSmartPtr<T1>::value &&!System::IsBoxable<T>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
+template<typename T1> std::enable_if<System::IsSmartPtr<T1>::value, System::SharedPtr<System::Collections::IList>>::type System::Collections::Generic::ListExt<T>::CreateIListWrapperImpl()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections/ilist/)

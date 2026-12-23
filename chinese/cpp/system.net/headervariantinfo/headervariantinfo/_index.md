@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/headervariantinfo/headervariantinfo/
 System::Net::HeaderVariantInfo::HeaderVariantInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HeaderVariantInfo](../)
 * Namespace [System::Net](../../)
@@ -33,10 +33,10 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant var
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | Cookie 的名称。 |
+| name | 字符串 | 该 cookie 的名称。 |
 | variant | CookieVariant | 该 cookie 的规范。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CookieVariant](../../cookievariant/)

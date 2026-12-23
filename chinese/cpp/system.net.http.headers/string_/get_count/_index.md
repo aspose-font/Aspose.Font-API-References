@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count 方法。获取集合中元素的数量（C++）。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_Count 方法。获取 C++ 中集合中元素的数量。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.http.headers/string_/get_count/
@@ -21,7 +21,7 @@ int32_t System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::g
 
 元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)

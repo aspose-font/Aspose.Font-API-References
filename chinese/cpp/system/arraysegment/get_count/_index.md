@@ -13,10 +13,10 @@ url: /zh/cpp/system/arraysegment/get_count/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Count()
+int32_t System::ArraySegment<T>::get_Count() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ArraySegment](../)
 * Namespace [System](../../)

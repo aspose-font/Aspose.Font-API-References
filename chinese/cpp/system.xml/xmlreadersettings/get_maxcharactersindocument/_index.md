@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreadersettings/get_maxcharactersindocument/
 ## XmlReaderSettings::get_MaxCharactersInDocument method
 
 
-返回指示 XML 文档中允许的最大字符数的值。零 (0) 值表示对 XML 文档大小没有限制。非零值指定以字符为单位的最大大小。
+返回一个值，指示 XML 文档中允许的最大字符数。零 (0) 值表示对 XML 文档大小没有限制。非零值指定以字符为单位的最大大小。
 
 ```cpp
 int64_t System::Xml::XmlReaderSettings::get_MaxCharactersInDocument()
@@ -21,7 +21,7 @@ int64_t System::Xml::XmlReaderSettings::get_MaxCharactersInDocument()
 
 XML 文档中允许的最大字符数。默认值为 0。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

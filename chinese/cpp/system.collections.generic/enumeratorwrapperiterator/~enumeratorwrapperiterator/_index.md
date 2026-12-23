@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/enumeratorwrapperiterator/~enumeratorwra
 virtual System::Collections::Generic::EnumeratorWrapperIterator<Element>::~EnumeratorWrapperIterator()=default
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EnumeratorWrapperIterator](../)
 * Namespace [System::Collections::Generic](../../)

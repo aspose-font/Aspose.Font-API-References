@@ -23,11 +23,10 @@ bool System::Security::SecurityElement::Equal(SecurityElement other)
 
 ### ReturnValue
 
-如果标签匹配则为 True，否則为 false。
+如果标签匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

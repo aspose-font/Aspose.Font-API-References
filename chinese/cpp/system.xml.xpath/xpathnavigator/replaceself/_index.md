@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::ReplaceSelf 方法"
 linktitle: "ReplaceSelf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::ReplaceSelf 方法。 用指定的 XmlReader 对象的内容替换当前节点（C++）。"
+description: "System::Xml::XPath::XPathNavigator::ReplaceSelf 方法。用指定的 XmlReader 对象的内容替换当前节点（C++）。"
 type: docs
 weight: 7000
 url: /zh/cpp/system.xml.xpath/xpathnavigator/replaceself/
@@ -19,9 +19,9 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XmlReader
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newNode | SharedPtr\<XmlReader\> | 一个定位在新节点 XML 数据上的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
+| newNode | SharedPtr\<XmlReader\> | 一个定位在新节点的 XML 数据上的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -42,7 +42,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XPathNavi
 | --- | --- | --- |
 | newNode | SharedPtr\<XPathNavigator\> | 一个定位在新节点上的 [XPathNavigator](../) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XPathNavi
 ## XPathNavigator::ReplaceSelf(String) method
 
 
-使用指定字符串的内容替换当前节点。
+用指定字符串的内容替换当前节点。
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(String newNode)
@@ -61,9 +61,9 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(String newNode)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newNode | String | 新节点的 XML 数据字符串。 |
+| newNode | 字符串 | 新节点的 XML 数据字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

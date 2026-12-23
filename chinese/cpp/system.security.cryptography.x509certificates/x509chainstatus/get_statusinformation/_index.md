@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainstatus/get_s
 String System::Security::Cryptography::X509Certificates::X509ChainStatus::get_StatusInformation()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509ChainStatus](../)

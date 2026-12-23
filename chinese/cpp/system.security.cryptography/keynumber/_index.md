@@ -21,9 +21,9 @@ enum class KeyNumber
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Exchange | 1 | 非对称交换密钥。 |
-| 签名 | 2 | 非对称交换密钥。 |
+| Signature | 2 | 非对称交换密钥。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

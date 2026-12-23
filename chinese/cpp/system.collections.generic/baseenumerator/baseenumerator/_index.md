@@ -19,10 +19,10 @@ System::Collections::Generic::BaseEnumerator<Container, Element>::BaseEnumerator
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 所有者 | const Object::ptr\& | 指向拥有容器的指针。 |
+| 所有者 | const Object::ptr\& | 指向拥有者容器的指针。 |
 | cont | Container\& | 实际容器实现的引用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [BaseEnumerator](../)

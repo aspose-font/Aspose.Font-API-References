@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashDictionary::operator[] 方法"
+title: "ValueCollection"
 linktitle: "operator[]"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::HashDictionary::operator[] 方法。 C++ 中的访问器方法存根。"
+description: "System::Collections::Generic::SortedDictionary::ValueCollection typedef。C++ 中的值集合类型。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/hashdictionary/operator[]/
@@ -19,13 +19,13 @@ T2 System::Collections::Generic::HashDictionary<T, T2>::operator[](const T &key)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| key | const T\& | [Dictionary](../../dictionary/) 键；已忽略。 |
+| key | const T\& | System::Collections::Generic::SortedDictionary::GetDefaultKeyComparer 方法 |
 
 ### ReturnValue
 
 虚拟值。
 
-## 另见
+## 另请参阅
 
 * Class [HashDictionary](../)
 * Namespace [System::Collections::Generic](../../)

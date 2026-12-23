@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_MaxCharCount 方法"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderFallback::get_MaxCharCount 方法。获取回退在 C++ 中可以返回的最大字符数。"
+description: "System::Text::DecoderFallback::get_MaxCharCount 方法。获取 C++ 中回退可以返回的最大字符数。"
 type: docs
 weight: 500
 url: /zh/cpp/system.text/decoderfallback/get_maxcharcount/
@@ -21,7 +21,7 @@ virtual int System::Text::DecoderFallback::get_MaxCharCount() const =0
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Class [DecoderFallback](../)
 * Namespace [System::Text](../../)

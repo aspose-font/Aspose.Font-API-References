@@ -20,8 +20,8 @@ class CryptoProvider : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| static [Crypt](./crypt/)(System::SharedPtr\<System::IO::FileStream\>, bool) |  |
-## 另见
+| static [Crypt](./crypt/)(const System::SharedPtr\<System::IO::FileStream\>\&, bool) |  |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

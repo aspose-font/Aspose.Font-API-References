@@ -1,8 +1,8 @@
 ---
 title: "System::Timers::Timer::Stop 方法"
-linktitle: "Stop"
+linktitle: "停止"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::Timer::Stop 方法。停止 C++ 中的计时器。"
+description: "System::Timers::Timer::Stop 方法。停止计时器。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.timers/timer/stop/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.timers/timer/stop/
 void System::Timers::Timer::Stop()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Timer](../)
 * Namespace [System::Timers](../../)

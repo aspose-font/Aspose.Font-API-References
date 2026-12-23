@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/koreancalendar/koreancalendar/
 System::Globalization::KoreanCalendar::KoreanCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KoreanCalendar](../)
 * Namespace [System::Globalization](../../)

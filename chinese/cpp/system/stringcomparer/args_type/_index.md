@@ -20,7 +20,7 @@ typedef const String& System::StringComparer::args_type
 
 
 参数类型。
-## 另见
+## 另请参阅
 
 * Class [StringComparer](../)
 * Namespace [System](../../)

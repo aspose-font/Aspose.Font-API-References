@@ -20,7 +20,7 @@ void System::Object::WeakRefRemoved()
 
 
 实现。
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Object::ReferenceEquals 方法"
 linktitle: "ReferenceEquals"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Object::ReferenceEquals 方法。Object::ReferenceEquals 在 C++ 中针对字符串和 nullptr 情形的特化。"
+description: "System::Object::ReferenceEquals 方法。Object::ReferenceEquals 在 C++ 中针对 string 和 nullptr 情形的特化。"
 type: docs
 weight: 1200
 url: /zh/cpp/system/object/referenceequals/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/object/referenceequals/
 ## Object::ReferenceEquals(String const\&, std::nullptr_t) method
 
 
-针对字符串和 nullptr 情形的 [Object::ReferenceEquals](./) 特化。
+针对 string 和 nullptr 情形的 [Object::ReferenceEquals](./) 特化。
 
 ```cpp
 bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
@@ -23,9 +23,9 @@ bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
 
 ### ReturnValue
 
-如果字符串为 null，则为 true；否则为 false。
+如果字符串为 null 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Object](../)
@@ -43,14 +43,14 @@ bool System::Object::ReferenceEquals(String const &str1, String const &str2)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str1 | String const\& | 要比较的第一个字符串。 |
-| str2 | String const\& | 要比较的第二个字符串。 |
+| str1 | String const\& | 用于比较的第一字符串。 |
+| str2 | String const\& | 用于比较的第二字符串。 |
 
 ### ReturnValue
 
 如果字符串匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Object](../)
@@ -68,14 +68,14 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| objA | ptr const\& | 第一个用于比较的指针。 |
-| objB | ptr const\& | 第二个用于比较的指针。 |
+| objA | ptr const\& | 要比较的第一个指针。 |
+| objB | ptr const\& | 要比较的第二个指针。 |
 
 ### ReturnValue
 
-如果指针匹配则为 true，否则为 false。
+如果指针匹配则为真，否则为假。
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../ptr/)
 * Class [Object](../)
@@ -84,7 +84,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-使用引用比较值类型对象与 nullptr。
+Reference-比较值类型对象与 nullptr。
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -103,7 +103,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 始终返回 false，因为值类型不能为 null。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)
@@ -129,9 +129,9 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-如果对象地址匹配则为 true，否则为 false。
+如果对象地址匹配则为真，否则为假。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../)
 * Namespace [System](../../)

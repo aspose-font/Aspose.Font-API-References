@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::data 方法"
+title: "System::Collections::Generic::List::data method"
 linktitle: "数据"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::data 方法。 C++ 中用于访问底层数据结构的函数。"
+description: "System::Collections::Generic::List::data 方法。C++ 中底层数据结构的访问函数。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.collections.generic/list/data/
@@ -21,7 +21,7 @@ vector_t & System::Collections::Generic::List<T>::data()
 
 对底层向量的引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [vector_t](../vector_t/)
 * Class [List](../)
@@ -41,7 +41,7 @@ const vector_t & System::Collections::Generic::List<T>::data() const
 
 对底层向量的常量引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [vector_t](../vector_t/)
 * Class [List](../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::ObjectModel::KeyedCollection::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::KeyedCollection::Remove 方法。将在 C++ 中从容器中移除键。"
+description: "System::Collections::ObjectModel::KeyedCollection::Remove 方法。在 C++ 中从容器中移除键。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.objectmodel/keyedcollection/remove/
@@ -19,13 +19,13 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | TKey | 要移除的键。 |
+| key | TKey | 要移除的键。 |
 
 ### ReturnValue
 
-如果找到并移除键则为 true，否则为 false。
+如果找到并移除键则返回 true，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [KeyedCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_TextRenderingHint 方法"
 linktitle: "set_TextRenderingHint"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::set_TextRenderingHint 方法。设置一个值，以指定 C++ 中文本渲染的质量。"
+description: "System::Drawing::Graphics::set_TextRenderingHint 方法。设置一个值，指定 C++ 中文本渲染的质量。"
 type: docs
 weight: 8400
 url: /zh/cpp/system.drawing/graphics/set_textrenderinghint/
@@ -21,7 +21,7 @@ void System::Drawing::Graphics::set_TextRenderingHint(Text::TextRenderingHint hi
 | --- | --- | --- |
 | 提示 | Text::TextRenderingHint | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [TextRenderingHint](../../../system.drawing.text/textrenderinghint/)
 * Class [Graphics](../)

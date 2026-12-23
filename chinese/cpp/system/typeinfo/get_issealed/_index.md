@@ -4,19 +4,19 @@ linktitle: "get_IsSealed"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_IsSealed 方法。获取一个值，指示该类型在 C++ 中是否声明为 sealed。"
 type: docs
-weight: 2300
+weight: 2500
 url: /zh/cpp/system/typeinfo/get_issealed/
 ---
 ## TypeInfo::get_IsSealed method
 
 
-获取一个值，指示 Type 是否被声明为 sealed。
+获取一个指示 Type 是否声明为 sealed 的值。
 
 ```cpp
 bool System::TypeInfo::get_IsSealed() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

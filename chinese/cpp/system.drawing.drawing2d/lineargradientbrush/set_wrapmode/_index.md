@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode(WrapMode valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | WrapMode | 要设置的值 |
+| value | WrapMode | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [WrapMode](../../wrapmode/)
 * Class [LinearGradientBrush](../)

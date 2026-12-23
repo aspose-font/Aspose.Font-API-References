@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator 方法"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator 方法。获取当前容器的开始迭代器的实现（C++）。"
+description: "System::Collections::Specialized::NameValueCollection::virtualizeBeginIterator 方法。获取当前容器在 C++ 中的 begin 迭代器的实现。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.collections.specialized/namevaluecollection/virtualizebeginiterator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

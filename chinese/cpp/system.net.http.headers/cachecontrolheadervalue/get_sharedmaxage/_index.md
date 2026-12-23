@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge 方法"
 linktitle: "get_SharedMaxAge"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge 方法。获取在 C++ 中用于共享缓存的以秒为单位的共享最大年龄值，该值会覆盖 ''Cache-Control'' 中的 ''max-age'' 指令或 ''Expires'' 头部。"
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge 方法。获取以秒为单位的共享最大年龄值，该值会覆盖 ''max-age'' 指令在 ''Cache-Control'' 头或 ''Expires'' 头中对共享缓存的设置（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_sharedmaxage/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_sharedmaxage/
 ## CacheControlHeaderValue::get_SharedMaxAge method
 
 
-获取共享最大年龄（秒）值，该值会覆盖共享缓存中 ‘Cache-Control’ 的 ‘max-age’ 指令或 ‘Expires’ 头。
+获取以秒为单位的共享最大年龄值，该值会覆盖共享缓存中的 'Cache-Control' 头的 'max-age' 指令或 'Expires' 头。
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_SharedMaxAge()
@@ -19,9 +19,9 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_Shar
 
 ### ReturnValue
 
-用于共享缓存的以秒为单位的共享最大年龄值，覆盖 'Cache-Control' 中的 'max-age' 指令或 'Expires' 头部。
+以秒为单位的共享最大年龄值，覆盖 'max-age' 指令在 'Cache-Control' 头或 'Expires' 头中对共享缓存的设置。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [TimeSpan](../../../system/timespan/)

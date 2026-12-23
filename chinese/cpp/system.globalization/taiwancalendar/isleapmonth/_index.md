@@ -26,7 +26,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -51,7 +51,7 @@ bool System::Globalization::TaiwanCalendar::IsLeapMonth(int year, int month, int
 
 如果指定月份是闰月则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [TaiwanCalendar](../)
 * Namespace [System::Globalization](../../)

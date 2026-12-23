@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapmessage/collectheaders/
 ## SoapMessage::CollectHeaders method
 
 
-设置 SOAP 标头的内部集合。
+设置 SOAP 头的内部集合。
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::SharedPtr<Object> target, System::ArrayPtr<System::SharedPtr<SoapHeaderMapping>> headers, SoapHeaderDirection direction)
@@ -19,14 +19,13 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | 用于获取 SOAP 标头的对象。 |
-| 标头 | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | 一个标头集合，用于填充内部集合。 |
-| 方向 | SoapHeaderDirection | SOAP 头方向。 |
+| 目标 | System::SharedPtr\<Object\> | 获取 SOAP 标头的对象。 |
+| headers | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | 一个标头集合，用于填充内部集合。 |
+| direction | SoapHeaderDirection | SOAP 标头方向。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

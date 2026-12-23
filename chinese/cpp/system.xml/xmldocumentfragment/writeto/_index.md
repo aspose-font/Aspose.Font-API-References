@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::WriteTo 方法"
 linktitle: "WriteTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentFragment::WriteTo 方法。将节点保存到指定的 XmlWriter（在 C++ 中）。"
+description: "System::Xml::XmlDocumentFragment::WriteTo 方法。 在 C++ 中将节点保存到指定的 XmlWriter。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml/xmldocumentfragment/writeto/
@@ -19,9 +19,9 @@ void System::Xml::XmlDocumentFragment::WriteTo(const SharedPtr<XmlWriter> &w) ov
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | 要保存到的 [XmlWriter](../../xmlwriter/)。 |
+| w | const SharedPtr\<XmlWriter\>\& | 您想要保存到的 [XmlWriter](../../xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../xmlwriter/)

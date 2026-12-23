@@ -27,8 +27,8 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 ## 备注
 
 
-为指定的数据创建签名。
-## 另见
+为指定数据创建签名。
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [AsymmetricSignatureFormatter](../)
@@ -52,7 +52,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::AsymmetricSign
 
 已计算的签名，以字节数组形式。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

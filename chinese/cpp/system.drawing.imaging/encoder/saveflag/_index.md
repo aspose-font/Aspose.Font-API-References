@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::Encoder::SaveFlag 字段"
-linktitle: "SaveFlag"
+linktitle: "保存标志"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::Encoder::SaveFlag 字段。Encoder 类的实例，表示 C++ 中的保存标志参数类别。"
 type: docs
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/encoder/saveflag/
 ## SaveFlag field
 
 
-表示保存标志参数类别的 [Encoder](../) 类的实例。
+一个 [Encoder](../) 类的实例，表示保存标志参数类别。
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::SaveFlag
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Drawing::Imaging](../../)

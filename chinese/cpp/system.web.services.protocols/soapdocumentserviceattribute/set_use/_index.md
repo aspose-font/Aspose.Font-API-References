@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use(Des
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Description::SoapBindingUse | 必须设置的值。 |
+| value | Description::SoapBindingUse | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapBindingUse](../../../system.web.services.description/soapbindinguse/)
 * Class [SoapDocumentServiceAttribute](../)

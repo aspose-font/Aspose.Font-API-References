@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Mutex class"
+title: "System::Threading::Mutex 类"
 linktitle: "Mutex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Mutex 类。Mutex 实现。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Threading::Mutex 类。Mutex 实现。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
-weight: 900
+weight: 1200
 url: /zh/cpp/system.threading/mutex/
 ---
 ## Mutex class
@@ -23,18 +23,18 @@ class Mutex : public System::Threading::WaitHandle
 | [Mutex](./mutex/)() | RTTI 信息。 |
 | [Mutex](./mutex/)(bool) | 构造函数。 |
 | [Mutex](./mutex/)(bool, const String\&) | 构造函数。 |
-| [ReleaseMutex](./releasemutex/)() | 释放互斥体。 |
-| static [Remove](./remove/)(const String\&) | 删除系统中的已命名互斥体。 |
-| virtual [Reset](./reset/)() | 重置互斥体状态。未实现。 |
-| virtual [Set](./set/)() | 将互斥体设置为已发信号状态。未实现。 |
-| [WaitOne](./waitone/)() override | 锁定互斥体。如有必要，执行无限等待。 |
-| [WaitOne](./waitone/)(int) override | 锁定互斥体。如有必要，执行等待。 |
-| [WaitOne](./waitone/)(TimeSpan) override | 锁定互斥体。如有必要，执行等待。 |
+| [ReleaseMutex](./releasemutex/)() | 释放互斥锁。 |
+| static [Remove](./remove/)(const String\&) | 从系统中擦除已命名的互斥锁。 |
+| virtual [Reset](./reset/)() | 重置互斥锁状态。未实现。 |
+| virtual [Set](./set/)() | 将互斥锁设置为已发信号状态。未实现。 |
+| [WaitOne](./waitone/)() override | 锁定互斥锁。如有必要，执行无限等待。 |
+| [WaitOne](./waitone/)(int) override | 锁定互斥锁。如有必要，执行等待。 |
+| [WaitOne](./waitone/)(TimeSpan) override | 锁定互斥锁。如有必要，执行等待。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | 特殊值由函数返回；否则返回数组中已发信号对象的索引，如果超时且没有任何信号。 |
+| static [WaitTimeout](../waithandle/waittimeout/) | 函数返回的特殊值；否则返回数组中已发信对象的索引，如果超时且没有任何信号。 |
 ## 备注
 
 
@@ -92,7 +92,7 @@ Thread 3 ended.
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [WaitHandle](../waithandle/)
 * Namespace [System::Threading](../)

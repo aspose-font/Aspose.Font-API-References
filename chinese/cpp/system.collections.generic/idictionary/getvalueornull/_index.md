@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IDictionary::GetValueOrNull 方法"
 linktitle: "GetValueOrNull"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IDictionary::GetValueOrNull 方法。若找到则返回值；否则返回 null，仅在 C++ 的引用类型中有意义。"
+description: "System::Collections::Generic::IDictionary::GetValueOrNull 方法。返回找到的值；否则返回 null，仅在 C++ 的引用类型中有意义。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections.generic/idictionary/getvalueornull/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/idictionary/getvalueornull/
 virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::GetValueOrNull(const TKey &key) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)

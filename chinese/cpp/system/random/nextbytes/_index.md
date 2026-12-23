@@ -2,7 +2,7 @@
 title: "System::Random::NextBytes 方法"
 linktitle: "NextBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Random::NextBytes 方法。用随机数填充指定字节数组的元素（C++）。"
+description: "System::Random::NextBytes 方法。用随机数填充指定的字节数组的元素（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system/random/nextbytes/
@@ -21,7 +21,7 @@ virtual void System::Random::NextBytes(const ArrayPtr<uint8_t> &buffer)
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | 要填充的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Random](../)

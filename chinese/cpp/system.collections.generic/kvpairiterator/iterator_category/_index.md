@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/kvpairiterator/iterator_category/
 
 
 ```cpp
-using System::Collections::Generic::KVPairIterator< KVPair, Container >::iterator_category =  std::bidirectional_iterator_tag
+using System::Collections::Generic::KVPairIterator< KVPair, Container >::iterator_category = std::bidirectional_iterator_tag
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KVPairIterator](../)
 * Namespace [System::Collections::Generic](../../)

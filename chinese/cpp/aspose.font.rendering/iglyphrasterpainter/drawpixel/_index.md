@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.rendering/iglyphrasterpainter/drawpixel/
 virtual void Aspose::Font::Rendering::IGlyphRasterPainter::DrawPixel(int32_t x, int32_t y, int32_t saturation)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IGlyphRasterPainter](../)
 * Namespace [Aspose::Font::Rendering](../../)

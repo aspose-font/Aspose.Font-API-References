@@ -2,9 +2,9 @@
 title: "System::String::Null 字段"
 linktitle: "Null"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::Null 字段。在 C++ 中表示空字符串。"
+description: "System::String::Null 字段。在 C++ 中的空字符串。"
 type: docs
-weight: 7500
+weight: 7600
 url: /zh/cpp/system/string/null/
 ---
 ## Null field
@@ -16,7 +16,7 @@ url: /zh/cpp/system/string/null/
 static const String System::String::Null
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

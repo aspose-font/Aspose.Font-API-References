@@ -19,9 +19,9 @@ virtual bool System::Collections::Generic::IEnumerator<T>::MoveNext()=0
 
 ### ReturnValue
 
-如果调用后有可用元素则为 true，否则为 false。
+如果调用后有可用元素则返回 true，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

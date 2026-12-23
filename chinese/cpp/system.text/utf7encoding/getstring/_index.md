@@ -25,7 +25,7 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes)
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -52,10 +52,35 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [UTF7Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## UTF7Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+将字节缓冲区解码为字符串。
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) 用于读取字节。 |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## 另请参阅
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -77,7 +102,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)
@@ -103,7 +128,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)
@@ -127,7 +152,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)
@@ -153,7 +178,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)
@@ -178,7 +203,7 @@ virtual String System::Text::Encoding::GetString(uint8_t *bytes, int byte_count)
 
 [String](../../../system/string/) of decoded characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)

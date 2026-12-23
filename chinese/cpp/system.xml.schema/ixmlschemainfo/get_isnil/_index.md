@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/ixmlschemainfo/get_isnil/
 ## IXmlSchemaInfo::get_IsNil method
 
 
-返回一个值，指示此已验证 XML 节点的值是否为 **nil**。
+返回一个值，指示此已验证的 XML 节点的值是否为 **nil**。
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsNil()=0
@@ -21,7 +21,7 @@ virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsNil()=0
 
 **true** if the value for this validated XML node is **nil**; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [IXmlSchemaInfo](../)
 * Namespace [System::Xml::Schema](../../)

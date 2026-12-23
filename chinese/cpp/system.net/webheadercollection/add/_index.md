@@ -1,8 +1,8 @@
 ---
 title: "System::Net::WebHeaderCollection::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebHeaderCollection::Add 方法。将指定的标头及其值对添加到 C++ 中的集合。"
+description: "System::Net::WebHeaderCollection::Add 方法。 在 C++ 中将指定的头部及其值对添加到集合中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/webheadercollection/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/webheadercollection/add/
 ## WebHeaderCollection::Add(HttpRequestHeader, String) method
 
 
-向集合中添加指定的标题及其值对。
+向集合中添加指定的标头及其值。
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String value)
@@ -19,10 +19,10 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpRequestHeader | 标头。 |
-| 值 | String | 标头值。 |
+| header | HttpRequestHeader | 头部。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpRequestHeader](../../httprequestheader/)
 * Class [String](../../../system/string/)
@@ -32,7 +32,7 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 ## WebHeaderCollection::Add(HttpResponseHeader, String) method
 
 
-向集合中添加指定的标题及其值对。
+向集合中添加指定的标头及其值。
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String value)
@@ -41,10 +41,10 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | HttpResponseHeader | 标头。 |
-| 值 | String | 标头值。 |
+| header | HttpResponseHeader | 头部。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpResponseHeader](../../httpresponseheader/)
 * Class [String](../../../system/string/)
@@ -54,7 +54,7 @@ void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String val
 ## WebHeaderCollection::Add(String, String) method
 
 
-向集合中添加指定的标题名称和值对。
+向集合中添加指定的标头名称和值对。
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(String header, String value)
@@ -63,10 +63,10 @@ void System::Net::WebHeaderCollection::Add(String header, String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | String | 标头名称。 |
-| 值 | String | 标头值。 |
+| header | 字符串 | 头部名称。 |
+| value | 字符串 | 头部值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebHeaderCollection](../)

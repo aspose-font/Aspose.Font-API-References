@@ -19,9 +19,9 @@ bool System::Collections::Generic::BaseEnumerator<Container, Element>::MoveNext(
 
 ### ReturnValue
 
-如果枚举器指向有效元素则为 true；如果到达容器末尾则为 false。
+如果枚举器指向有效元素则为 true；如果到达容器末端则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [BaseEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

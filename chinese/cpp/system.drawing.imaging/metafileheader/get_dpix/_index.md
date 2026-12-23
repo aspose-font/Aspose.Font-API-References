@@ -17,7 +17,7 @@ float System::Drawing::Imaging::MetafileHeader::get_DpiX() const
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [MetafileHeader](../)
 * Namespace [System::Drawing::Imaging](../../)

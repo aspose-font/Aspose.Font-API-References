@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/graphics/dispose/
 ## Graphics::Dispose method
 
 
-释放当前对象获取的所有操作系统资源。
+释放当前对象占用的所有操作系统资源。
 
 ```cpp
 void System::Drawing::Graphics::Dispose()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

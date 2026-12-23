@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::ReadAsString 方法"
 linktitle: "ReadAsString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpContent::ReadAsString 方法. 序列化内容并在 C++ 中返回字符串."
+description: "System::Net::Http::HttpContent::ReadAsString 方法。序列化内容并在 C++ 中返回字符串。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.http/httpcontent/readasstring/
@@ -19,9 +19,9 @@ String System::Net::Http::HttpContent::ReadAsString()
 
 ### ReturnValue
 
-表示序列化内容的字符串.
+表示序列化内容的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpContent](../)

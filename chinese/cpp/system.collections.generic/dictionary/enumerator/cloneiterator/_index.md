@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Dictionary::Enumerator::CloneIterator 方法"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::Enumerator::CloneIterator 方法. C++ 中的 RTTI 信息。"
+description: "System::Collections::Generic::Dictionary::Enumerator::CloneIterator 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/dictionary/enumerator/cloneiterator/
@@ -19,12 +19,12 @@ System::Details::VirtualizedIteratorBase<KVPair> * System::Collections::Generic:
 
 ### ReturnValue
 
-当前迭代器的副本.
+当前迭代器的副本。
 ## 备注
 
 
 克隆当前迭代器。
-## 另见
+## 另请参阅
 
 * Typedef [KVPair](../../kvpair/)
 * Class [Enumerator](../)

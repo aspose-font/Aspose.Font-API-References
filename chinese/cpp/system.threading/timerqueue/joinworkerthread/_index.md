@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/timerqueue/joinworkerthread/
 static void System::Threading::TimerQueue::JoinWorkerThread()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimerQueue](../)
 * Namespace [System::Threading](../../)

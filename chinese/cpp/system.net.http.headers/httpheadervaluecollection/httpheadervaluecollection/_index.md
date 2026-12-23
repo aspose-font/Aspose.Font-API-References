@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection 构造函数"
 linktitle: "HttpHeaderValueCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection 构造函数。构造一个新的实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/httpheadervaluecollection/
@@ -19,10 +19,10 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| headerName | String | 标头名称。 |
-| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 头部的集合。 |
+| headerName | 字符串 | 头部名称。 |
+| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 标头的集合。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -42,17 +42,16 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| headerName | String | 标头名称。 |
-| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 头部的集合。 |
+| headerName | 字符串 | 头部名称。 |
+| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 标头的集合。 |
 | 验证器 | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | 用于验证已添加项的委托。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,11 +67,11 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| headerName | String | 标头名称。 |
-| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 头部的集合。 |
+| headerName | 字符串 | 头部名称。 |
+| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 标头的集合。 |
 | specialValue | T | 一个“特殊值”。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -92,18 +91,17 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| headerName | String | 标头名称。 |
-| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 头部的集合。 |
+| headerName | 字符串 | 头部名称。 |
+| 存储 | System::SharedPtr\<HttpHeaders\> | HTTP 标头的集合。 |
 | specialValue | T | 一个“特殊值”。 |
 | 验证器 | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | 用于验证已添加项的委托。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

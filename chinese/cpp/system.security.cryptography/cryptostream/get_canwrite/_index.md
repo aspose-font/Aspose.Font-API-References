@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::get_CanWrite 方法"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CryptoStream::get_CanWrite 方法。检查流在 C++ 中是否可写。"
+description: "System::Security::Cryptography::CryptoStream::get_CanWrite 方法。检查流是否可写（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security.cryptography/cryptostream/get_canwrite/
@@ -19,9 +19,9 @@ bool System::Security::Cryptography::CryptoStream::get_CanWrite() const override
 
 ### ReturnValue
 
-如果流是使用 [CryptoStreamMode::Write](../../cryptostreammode/) 创建的则为 True，否则为 false。
+如果流是使用 [CryptoStreamMode::Write](../../cryptostreammode/) 创建的，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

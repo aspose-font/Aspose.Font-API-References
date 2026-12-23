@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::ListImpl::idx_set 方法"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::CollectionBase::ListImpl::idx_set method. 在 C++ 中，设置指定索引处的元素。"
+description: "System::Collections::CollectionBase::ListImpl::idx_set 方法。设置指定索引处的元素（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections/collectionbase/listimpl/idx_set/
@@ -20,9 +20,9 @@ void System::Collections::CollectionBase<T>::ListImpl::idx_set(int32_t index, T 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 索引 | int32_t | 要获取或设置的元素的零基索引。 |
-| 值 | T | 要设置的元素。 |
+| value | T | 要设置的元素。 |
 
-## 另见
+## 另请参阅
 
 * Class [ListImpl](../)
 * Class [CollectionBase](../../)

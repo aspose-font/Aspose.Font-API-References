@@ -19,13 +19,13 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ns | const String\& | 要返回的模式关联的命名空间 URI。通常是该模式的 **targetNamespace**。 |
+| ns | const String\& | 与您想返回的模式关联的命名空间 URI。通常是该模式的 **targetNamespace**。 |
 
 ### ReturnValue
 
 与该命名空间 URI 关联的 [XmlSchema](../../xmlschema/)；如果没有加载的模式与给定命名空间关联，或该命名空间关联的是 XDR 模式，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

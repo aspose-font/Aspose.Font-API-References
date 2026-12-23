@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/equals/
 bool System::TimeZoneInfo::Equals(SharedPtr<Object> obj) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Object](../../object/)
@@ -41,7 +41,7 @@ bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [TimeZoneInfo](../)

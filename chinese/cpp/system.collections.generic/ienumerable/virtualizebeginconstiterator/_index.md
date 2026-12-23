@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator method"
+title: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator 方法"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator 方法。获取当前容器在 C++ 中的 const begin 迭代器的实现。"
+description: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator 方法。获取当前容器在 C++ 中的 begin const 迭代器的实现。"
 type: docs
-weight: 3200
+weight: 4000
 url: /zh/cpp/system.collections.generic/ienumerable/virtualizebeginconstiterator/
 ---
 ## IEnumerable::virtualizeBeginConstIterator method
@@ -21,7 +21,7 @@ virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::vir
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [virtualized_iterator](../virtualized_iterator/)
 * Class [IEnumerable](../)

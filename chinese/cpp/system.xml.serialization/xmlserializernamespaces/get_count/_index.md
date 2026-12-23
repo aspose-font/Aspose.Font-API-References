@@ -21,7 +21,7 @@ int32_t System::Xml::Serialization::XmlSerializerNamespaces::get_Count()
 
 集合中前缀和命名空间对的数量。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)

@@ -19,12 +19,12 @@ System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::
 
 ### ReturnValue
 
-‘Allow’ 标头的值。
+'Allow' 标头的值。
 ## 备注
 
 
-获取 ‘Allow’ 标头的值。
-## 另见
+获取 'Allow' 标头的值。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

@@ -1,10 +1,10 @@
 ---
-title: "System::UriFormat 枚举"
+title: "System::UriFormat enum"
 linktitle: "UriFormat"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::UriFormat 枚举。指定在 C++ 中 URI 的转义方式。"
 type: docs
-weight: 9000
+weight: 10000
 url: /zh/cpp/system/uriformat/
 ---
 ## UriFormat enum
@@ -20,11 +20,11 @@ enum class UriFormat
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| UriEscaped | 1 | 遵循 RFC-2396 的转义方式。 |
+| UriEscaped | 1 | 根据 RFC-2396 进行转义。 |
 | 未转义 | 2 | 不进行转义。 |
 | SafeUnescaped | 3 | 仅对在 URI 中具有保留含义的字符进行转义。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

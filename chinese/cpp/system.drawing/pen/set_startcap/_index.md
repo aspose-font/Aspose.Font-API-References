@@ -19,9 +19,9 @@ void System::Drawing::Pen::set_StartCap(Drawing2D::LineCap value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Drawing2D::LineCap | 要设置的值 |
+| value | Drawing2D::LineCap | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Enum [LineCap](../../../system.drawing.drawing2d/linecap/)
 * Class [Pen](../)

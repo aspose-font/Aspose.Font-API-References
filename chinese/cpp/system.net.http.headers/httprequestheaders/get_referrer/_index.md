@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer 方法"
 linktitle: "get_Referrer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer method. 获取 C++ 中 ''Referer'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer 方法。获取 C++ 中 ''Referer'' 标头的值。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.net.http.headers/httprequestheaders/get_referrer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/get_referrer/
 ## HttpRequestHeaders::get_Referrer method
 
 
-获取 'Referer' 头的值。
+获取 'Referer' 头部的值。
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::Headers::HttpRequestHeaders::get_Referrer()
@@ -19,9 +19,9 @@ System::SharedPtr<Uri> System::Net::Http::Headers::HttpRequestHeaders::get_Refer
 
 ### ReturnValue
 
-‘Referer’ 头的值。
+'Referer' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

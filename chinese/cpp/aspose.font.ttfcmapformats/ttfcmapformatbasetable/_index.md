@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable 类"
 linktitle: "TtfCMapFormatBaseTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable 类。表示 CMap 子表基类（在 C++ 中）。"
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable 类。表示 CMap 子表基类（使用 C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/
@@ -24,7 +24,7 @@ class TtfCMapFormatBaseTable : public System::Object
 | [get_PlatformSpecificId](./get_platformspecificid/)() const | 获取 PlatformSpecificId。 |
 | virtual [GetAllCodes](./getallcodes/)() | 获取当前 CMap 子表中的所有代码。 |
 | virtual [GetGlyphIndex](./getglyphindex/)(uint32_t) | 获取给定字符代码的字形索引。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::TtfCMapFormats](../)

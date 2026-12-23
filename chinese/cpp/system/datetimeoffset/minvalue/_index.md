@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/minvalue/
 static const DateTimeOffset System::DateTimeOffset::MinValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

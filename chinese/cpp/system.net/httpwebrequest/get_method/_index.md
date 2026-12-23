@@ -21,7 +21,7 @@ String System::Net::HttpWebRequest::get_Method() override
 
 HTTP 方法。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

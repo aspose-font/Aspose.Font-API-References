@@ -2,7 +2,7 @@
 title: "System::Span::to_Span 方法"
 linktitle: "to_Span"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Span::to_Span 方法。 将数组转换为 C++ 中的 Span。"
+description: "System::Span::to_Span 方法。在 C++ 中将数组转换为 Span。"
 type: docs
 weight: 300
 url: /zh/cpp/system/span/to_span/
@@ -25,9 +25,8 @@ static ThisType System::Span<T>::to_Span(const typename BaseType::ArrayPtrT &arr
 
 表示该数组的 Span。
 
-## 另见
+## 另请参阅
 
-* Class [Span](../)
 * Class [Span](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

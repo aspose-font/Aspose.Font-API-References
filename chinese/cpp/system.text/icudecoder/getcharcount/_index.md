@@ -27,7 +27,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 
 解码缓冲区所需的字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUDecoder](../)
@@ -54,7 +54,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 
 解码缓冲区所需的字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUDecoder](../)
@@ -80,7 +80,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(const uint8_t *bytes, int cou
 
 解码缓冲区所需的字符数。
 
-## 另见
+## 另请参阅
 
 * Class [ICUDecoder](../)
 * Namespace [System::Text](../../)

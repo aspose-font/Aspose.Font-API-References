@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/juliancalendar/juliancalendar/
 System::Globalization::JulianCalendar::JulianCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JulianCalendar](../)
 * Namespace [System::Globalization](../../)

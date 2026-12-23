@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_mediumspringgreen/
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumSpringGreen()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

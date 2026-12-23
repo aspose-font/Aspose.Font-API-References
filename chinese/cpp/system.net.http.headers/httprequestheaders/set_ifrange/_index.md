@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange 方法"
 linktitle: "set_IfRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange 方法。设置 C++ 中 ''If-Range'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange 方法。设置 ''If-Range'' 头的值（在 C++ 中）。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.net.http.headers/httprequestheaders/set_ifrange/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/set_ifrange/
 ## HttpRequestHeaders::set_IfRange method
 
 
-设置 'If-Range' 标头的值。
+设置 'If-Range' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_IfRange(System::SharedPtr<RangeConditionHeaderValue> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_IfRange(System::SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\\<RangeConditionHeaderValue\\> | 必须设置的值。 |
+| value | System::SharedPtr\<RangeConditionHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RangeConditionHeaderValue](../../rangeconditionheadervalue/)

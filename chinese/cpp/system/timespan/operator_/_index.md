@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/operator_/
 bool System::TimeSpan::operator<(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -37,22 +37,21 @@ bool System::TimeSpan::operator<(TimeSpan value) const
 
 ### ReturnValue
 
-如果当前对象表示的时间间隔比 **value** 表示的时间间隔短，则为 true；否则为 false。
+如果当前对象表示的时间间隔短于 **value** 表示的时间间隔，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-标题: System::TimeSpan::operator> 方法
+title: System::TimeSpan::operator> 方法
 链接标题: operator>
-次标题: Aspose.Font for C++
-描述: '如何在 C++ 中使用 System::TimeSpan 类的 operator> 方法。'
-类型: 文档
+second_title: Aspose.Font 用于 C++
+description: '如何在 C++ 中使用 System::TimeSpan 类的 operator> 方法'
+type: 文档
 权重: 3100
-网址: /cpp/system/timespan/operator_/
+链接: /cpp/system/timespan/operator_/
 ---
 ## TimeSpan::operator>(std::nullptr_t) const method
 
@@ -63,7 +62,7 @@ bool System::TimeSpan::operator<(TimeSpan value) const
 bool System::TimeSpan::operator>(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -84,11 +83,10 @@ bool System::TimeSpan::operator>(TimeSpan value) const
 
 ### ReturnValue
 
-如果当前对象表示的时间间隔比 **value** 表示的时间间隔长，则为 true；否则为 false。
+如果当前对象表示的时间间隔长于 **value** 表示的时间间隔，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

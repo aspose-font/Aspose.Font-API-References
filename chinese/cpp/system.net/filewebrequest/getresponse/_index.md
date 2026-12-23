@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::GetResponse 方法"
 linktitle: "GetResponse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::GetResponse 方法。返回与当前网络请求关联的 Web 响应（C++）。"
+description: "System::Net::FileWebRequest::GetResponse 方法。返回与当前网络请求关联的 Web 响应，在 C++ 中。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net/filewebrequest/getresponse/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/filewebrequest/getresponse/
 ## FileWebRequest::GetResponse method
 
 
-返回与当前 Web 请求关联的 Web 响应。
+返回与当前网络请求关联的 Web 响应。
 
 ```cpp
 System::SharedPtr<WebResponse> System::Net::FileWebRequest::GetResponse() override
@@ -21,7 +21,7 @@ System::SharedPtr<WebResponse> System::Net::FileWebRequest::GetResponse() overri
 
 与当前网络请求关联的 Web 响应。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebResponse](../../webresponse/)

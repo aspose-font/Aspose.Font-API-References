@@ -1,10 +1,10 @@
 ---
-title: "System::Console::SetIn 方法"
+title: "System::Console::SetIn method"
 linktitle: "SetIn"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Console::SetIn 方法。将 In 属性设置为 C++ 中指定的 TextReader 对象。"
 type: docs
-weight: 800
+weight: 900
 url: /zh/cpp/system/console/setin/
 ---
 ## Console::SetIn method
@@ -19,9 +19,9 @@ static void System::Console::SetIn(const SharedPtr<System::IO::TextReader> &valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::IO::TextReader\>\& | 要分配给 In 属性的 TextReader 对象 |
+| value | const SharedPtr\<System::IO::TextReader\>\& | 要分配给 In 属性的 TextReader 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [TextReader](../../../system.io/textreader/)

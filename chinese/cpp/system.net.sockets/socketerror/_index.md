@@ -20,9 +20,9 @@ enum class SocketError
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Success | 0 | 套接字操作成功完成。 |
-| SocketError | -1 | 发生了未指定的套接字错误。 |
-| Interrupted | 10004 | 阻塞的套接字调用已被取消。 |
+| 成功 | 0 | 套接字操作成功完成。 |
+| SocketError | -1 | 发生未指定的套接字错误。 |
+| 中断 | 10004 | 阻塞套接字调用已取消。 |
 | AccessDenied | 10013 | 对套接字的访问被拒绝。 |
 | Fault | 10014 | 检测到无效的指针地址。 |
 | InvalidArgument | 10022 | 提供了无效的参数。 |
@@ -31,42 +31,42 @@ enum class SocketError
 | InProgress | 10036 | 阻塞操作正在进行中。 |
 | AlreadyInProgress | 10037 | 非阻塞套接字已经有正在运行的操作。 |
 | NotSocket | 10038 | 尝试在非套接字上调用套接字操作。 |
-| DestinationAddressRequired | 10039 | 套接字操作中缺少必需的地址。 |
+| DestinationAddressRequired | 10039 | 在 socket 操作中遗漏了必需的地址。 |
 | MessageSize | 10040 | 数据报太长。 |
-| ProtocolType | 10041 | 此套接字不支持协议类型。 |
+| ProtocolType | 10041 | 此 socket 不支持该协议类型。 |
 | ProtocolOption | 10042 | 使用了未知、无效或不受支持的选项或级别。 |
 | ProtocolNotSupported | 10043 | 协议未实现或未配置。 |
-| SocketNotSupported | 10044 | 地址族不支持指定的套接字。 |
+| SocketNotSupported | 10044 | 地址族不支持指定的 socket。 |
 | OperationNotSupported | 10045 | 协议族不支持地址族。 |
 | ProtocolFamilyNotSupported | 10046 | 协议族未实现或未配置。 |
 | AddressFamilyNotSupported | 10047 | 指定的地址族不受支持。 |
 | AddressAlreadyInUse | 10048 | 一个地址只能使用一次。 |
 | AddressNotAvailable | 10049 | 在此上下文中，所选的 IP 地址无效。 |
 | NetworkDown | 10050 | 网络不可用。 |
-| NetworkUnreachable | 10051 | 没有到远程主机的路由。 |
+| NetworkUnreachable | 10051 | 不存在到远程主机的路由。 |
 | NetworkReset | 10052 | 一个应用程序尝试在已超时的连接上设置 'Keep-Alive'。 |
 | ConnectionAborted | 10053 | 连接已中止。 |
 | ConnectionReset | 10054 | 连接被远程对等方重置。 |
-| NoBufferSpaceAvailable | 10055 | 没有可用于套接字操作的空闲缓冲区空间。 |
+| NoBufferSpaceAvailable | 10055 | 套接字操作没有可用的空闲缓冲区空间。 |
 | IsConnected | 10056 | 套接字已连接。 |
-| NotConnected | 10057 | 一个应用程序尝试发送或接收数据，但套接字未连接。 |
+| NotConnected | 10057 | 应用程序尝试发送或接收数据，但套接字未连接。 |
 | Shutdown | 10058 | 由于套接字已关闭，发送或接收数据的请求被禁止。 |
 | TimedOut | 10060 | 连接尝试超时，或已连接的主机未响应。 |
 | ConnectionRefused | 10061 | 远程主机正在主动拒绝连接。 |
-| HostDown | 10064 | 由于远程主机已宕机，操作失败。 |
+| HostDown | 10064 | 操作失败，因为远程主机已宕机。 |
 | HostUnreachable | 10065 | 不存在到指定主机的网络路由。 |
 | ProcessLimit | 10067 | 使用底层套接字提供程序的进程过多。 |
 | SystemNotReady | 10091 | 网络子系统不可用。 |
-| VersionNotSupported | 10092 | 底层套接字提供程序的版本超出范围。 |
+| VersionNotSupported | 10092 | 底层套接字提供程序的某个版本超出范围。 |
 | NotInitialized | 10093 | 底层套接字提供程序未初始化。 |
-| 正在断开连接 | 10101 | 正在进行优雅关闭。 |
+| Disconnecting | 10101 | 正在进行优雅关闭。 |
 | TypeNotFound | 10109 | 未找到指定的类。 |
 | HostNotFound | 11001 | 指定的主机未知。 |
 | TryAgain | 11002 | 无法解析主机名。 |
 | NoRecovery | 11003 | 错误不可恢复，或请求的数据库无法定位。 |
 | NoData | 11004 | 在名称服务器上未找到请求的名称或 IP 地址。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

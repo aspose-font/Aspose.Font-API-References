@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stopwatch/~stopwatch/
 virtual System::Diagnostics::Stopwatch::~Stopwatch()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)

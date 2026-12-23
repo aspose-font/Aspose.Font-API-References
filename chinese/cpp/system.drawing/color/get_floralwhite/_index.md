@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/color/get_floralwhite/
 static Color System::Drawing::Color::get_FloralWhite()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

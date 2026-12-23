@@ -19,9 +19,9 @@ const TValue & System::Collections::Generic::KeyValuePair<TKey, TValue>::get_Val
 
 ### ReturnValue
 
-值的常量引用。
+对值的常量引用。
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)

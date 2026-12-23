@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern 方法"
 linktitle: "set_ShortTimePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern 方法。设置 C++ 中的短时间模式。"
+description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern 方法。设置 C++ 中的短时间格式。"
 type: docs
 weight: 6000
 url: /zh/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/
@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_ShortTimePattern(const Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 格式字符串。 |
+| value | const String\& | 格式字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

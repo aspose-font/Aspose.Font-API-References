@@ -20,10 +20,10 @@ enum class EditionType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 专业 | 0 |  |
-| 企业 | 1 |  |
+| 专业版 | 0 |  |
+| 企业版 | 1 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font](../)
 * Library [Aspose.Font for C++](../../)

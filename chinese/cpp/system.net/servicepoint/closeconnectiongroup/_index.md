@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::CloseConnectionGroup 方法"
 linktitle: "CloseConnectionGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePoint::CloseConnectionGroup 方法。关闭并移除属于指定连接组的连接（在 C++ 中）。"
+description: "System::Net::ServicePoint::CloseConnectionGroup 方法。关闭并移除属于指定连接组的连接，在 C++ 中实现。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/servicepoint/closeconnectiongroup/
@@ -19,13 +19,13 @@ bool System::Net::ServicePoint::CloseConnectionGroup(String connectionGroupName)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connectionGroupName | String | 连接组的名称。 |
+| connectionGroupName | 字符串 | 连接组的名称。 |
 
 ### ReturnValue
 
-当连接成功关闭时返回 True，否则返回 false。
+当连接成功关闭时返回 true，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ServicePoint](../)

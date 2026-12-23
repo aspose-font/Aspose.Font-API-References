@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::get_Address 方法"
 linktitle: "get_Address"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebProxy::get_Address 方法。获取当前代理服务器的地址，在 C++ 中。"
+description: "System::Net::WebProxy::get_Address 方法。获取 C++ 中当前代理服务器的地址。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/webproxy/get_address/
@@ -21,7 +21,7 @@ System::SharedPtr<Uri> System::Net::WebProxy::get_Address()
 
 当前代理服务器的地址。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

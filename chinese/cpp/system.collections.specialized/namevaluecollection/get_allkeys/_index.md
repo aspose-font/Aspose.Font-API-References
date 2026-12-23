@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/get_allkeys/
 virtual System::ArrayPtr<String> System::Collections::Specialized::NameValueCollection::get_AllKeys()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

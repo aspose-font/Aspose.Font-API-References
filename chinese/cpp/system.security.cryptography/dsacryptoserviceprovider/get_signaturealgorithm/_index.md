@@ -21,7 +21,7 @@ String System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAl
 
 算法名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DSACryptoServiceProvider](../)

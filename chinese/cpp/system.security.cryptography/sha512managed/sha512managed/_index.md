@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/sha512managed/sha512managed/
 System::Security::Cryptography::SHA512Managed::SHA512Managed()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SHA512Managed](../)
 * Namespace [System::Security::Cryptography](../../)

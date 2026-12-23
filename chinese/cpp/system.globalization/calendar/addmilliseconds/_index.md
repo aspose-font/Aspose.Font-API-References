@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddMilliseconds 方法"
 linktitle: "AddMilliseconds"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddMilliseconds 方法。向时间点添加毫秒（在 C++ 中）。"
+description: "System::Globalization::Calendar::AddMilliseconds 方法。向时间点添加毫秒（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/calendar/addmilliseconds/
@@ -26,7 +26,7 @@ virtual DateTime System::Globalization::Calendar::AddMilliseconds(DateTime time,
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

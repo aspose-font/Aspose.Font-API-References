@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httputilities/defaultresponseversion/
 static Version System::Net::Http::HttpUtilities::DefaultResponseVersion
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpUtilities](../)
 * Namespace [System::Net::Http](../../)

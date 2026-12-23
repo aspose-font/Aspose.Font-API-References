@@ -21,7 +21,7 @@ void System::Diagnostics::ProcessStartInfo::set_Arguments(const String &value)
 | --- | --- | --- |
 | value | const String\& | [Process](../../process/) 参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

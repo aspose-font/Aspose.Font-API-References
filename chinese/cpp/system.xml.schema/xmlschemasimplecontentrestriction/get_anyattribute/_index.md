@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaSimpleContentRest
 
 ### ReturnValue
 
-属性值的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)。可选。
+用于属性值的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)。可选。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

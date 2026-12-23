@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes 构造函数"
 linktitle: "Rfc2898DeriveBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes 构造函数。C++ 中的 RTTI 信息。"
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes 构造函数. C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/rfc2898derivebytes/rfc2898derivebytes/
@@ -20,7 +20,7 @@ System::Security::Cryptography::Rfc2898DeriveBytes::Rfc2898DeriveBytes(ArrayPtr<
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Rfc2898DeriveBytes](../)

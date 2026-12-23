@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/ixmlserializable/~ixmlserializable/
 virtual System::Xml::Serialization::IXmlSerializable::~IXmlSerializable()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IXmlSerializable](../)
 * Namespace [System::Xml::Serialization](../../)

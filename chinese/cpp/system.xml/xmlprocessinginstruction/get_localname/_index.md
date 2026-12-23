@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_LocalName 方法"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlProcessingInstruction::get_LocalName 方法。返回节点的本地名称，在 C++ 中。"
+description: "System::Xml::XmlProcessingInstruction::get_LocalName 方法。返回节点的本地名称（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlprocessinginstruction/get_localname/
@@ -21,7 +21,7 @@ String System::Xml::XmlProcessingInstruction::get_LocalName() override
 
 对于处理指令节点，此方法返回处理指令的目标。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlProcessingInstruction](../)

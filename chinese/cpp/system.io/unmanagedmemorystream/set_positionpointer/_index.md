@@ -2,7 +2,7 @@
 title: "System::IO::UnmanagedMemoryStream::set_PositionPointer 方法"
 linktitle: "set_PositionPointer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::UnmanagedMemoryStream::set_PositionPointer 方法。 在 C++ 中未实现。"
+description: "System::IO::UnmanagedMemoryStream::set_PositionPointer 方法。未在 C++ 中实现。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/unmanagedmemorystream/set_positionpointer/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/unmanagedmemorystream/set_positionpointer/
 void System::IO::UnmanagedMemoryStream::set_PositionPointer(uint8_t *value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

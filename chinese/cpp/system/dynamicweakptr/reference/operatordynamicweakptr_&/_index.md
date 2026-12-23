@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & method"
+title: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & 方法"
 linktitle: "operator DynamicWeakPtr_ &"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & method。转换运算符。允许在需要 DynamicWeakPtr_ 的 C++ 上下文中使用 Reference。"
+description: "System::DynamicWeakPtr::Reference::operator DynamicWeakPtr_ & 方法。转换运算符。允许在需要 DynamicWeakPtr_ 的上下文中使用 Reference（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system/dynamicweakptr/reference/operatordynamicweakptr_&/
@@ -19,9 +19,9 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::operator DynamicWeak
 
 ### ReturnValue
 
-对已引用智能指针的原始引用。
+被引用的智能指针的原始引用。
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)

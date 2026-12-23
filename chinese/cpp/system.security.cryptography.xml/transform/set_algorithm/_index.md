@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/set_algorithm/
 void System::Security::Cryptography::Xml::Transform::set_Algorithm(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Transform](../)

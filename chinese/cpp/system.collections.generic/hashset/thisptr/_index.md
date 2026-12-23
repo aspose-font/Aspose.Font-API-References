@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/hashset/thisptr/
 指针类型。
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::HashSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashSet](../)
 * Namespace [System::Collections::Generic](../../)

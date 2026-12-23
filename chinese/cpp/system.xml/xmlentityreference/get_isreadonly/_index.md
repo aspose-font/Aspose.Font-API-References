@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlentityreference/get_isreadonly/
 ## XmlEntityReference::get_IsReadOnly method
 
 
-返回指示节点是否为只读的值。
+返回指示节点是否只读的值。
 
 ```cpp
 bool System::Xml::XmlEntityReference::get_IsReadOnly() override
@@ -21,7 +21,7 @@ bool System::Xml::XmlEntityReference::get_IsReadOnly() override
 
 **true** if the node is read-only; otherwise **false**. Because [XmlEntityReference](../) nodes are read-only, this method always returns **true**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlEntityReference](../)
 * Namespace [System::Xml](../../)

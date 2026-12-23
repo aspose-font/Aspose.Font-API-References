@@ -28,7 +28,7 @@ enum class XPathResultType
 | Any | 5 | 任意 [XPath](../) 节点类型。 |
 | Error | 6 | 表达式未评估为正确的 [XPath](../) 类型。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::XPath](../)
 * Library [Aspose.Font for C++](../../)

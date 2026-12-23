@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress method"
+title: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress 方法"
 linktitle: "get_WorkerReportsProgress"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress method. 获取一个值，指示 System::ComponentModel::BackgroundWorker 是否可以在 C++ 中报告进度更新。"
+description: "System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress 方法。获取一个值，指示 System::ComponentModel::BackgroundWorker 是否可以在 C++ 中报告进度更新。"
 type: docs
 weight: 300
 url: /zh/cpp/system.componentmodel/backgroundworker/get_workerreportsprogress/
@@ -21,7 +21,7 @@ bool System::ComponentModel::BackgroundWorker::get_WorkerReportsProgress() const
 
 如果 [System::ComponentModel::BackgroundWorker](../) 支持进度更新则为 true，否则为 false。默认值为 false。
 
-## 另见
+## 另请参阅
 
 * Class [BackgroundWorker](../)
 * Namespace [System::ComponentModel](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::set_ContentType 方法"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType 方法。设置与此已验证的 XML 节点的内容类型对应的 XmlSchemaContentType 对象（C++）。"
+description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType 方法。设置与此已验证的 XML 节点的内容类型对应的 XmlSchemaContentType 对象，在 C++ 中。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml.schema/xmlschemainfo/set_contenttype/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaInfo::set_ContentType(XmlSchemaContentType va
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaContentType | 要设置的值。 |
+| value | XmlSchemaContentType | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaContentType](../../xmlschemacontenttype/)
 * Class [XmlSchemaInfo](../)

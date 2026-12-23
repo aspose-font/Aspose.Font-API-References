@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_PlatformId 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId 方法"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_PlatformId 方法。C++ 中的平台标识代码。"
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId 方法。C++ 中的平台标识代码。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformid/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformid/
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameRecord](../)
 * Class [TtfNameTable](../../)

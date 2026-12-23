@@ -2,7 +2,7 @@
 title: "System::Text::EncoderExceptionFallbackBuffer::GetNextChar 方法"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncoderExceptionFallbackBuffer::GetNextChar 方法。获取 C++ 中下一个可用字符。"
+description: "System::Text::EncoderExceptionFallbackBuffer::GetNextChar 方法。获取 C++ 中的下一个可用字符。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/encoderexceptionfallbackbuffer/getnextchar/
@@ -19,9 +19,9 @@ virtual char_t System::Text::EncoderExceptionFallbackBuffer::GetNextChar() overr
 
 ### ReturnValue
 
-始终返回占位值，因为实际上没有任何缓冲。
+始终返回占位符值，因为实际上没有任何内容被缓冲。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)

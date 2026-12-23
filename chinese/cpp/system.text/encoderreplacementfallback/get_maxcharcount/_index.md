@@ -19,9 +19,9 @@ virtual int System::Text::EncoderReplacementFallback::get_MaxCharCount() const o
 
 ### ReturnValue
 
-替换字符串长度。
+替换字符串的长度。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallback](../)
 * Namespace [System::Text](../../)

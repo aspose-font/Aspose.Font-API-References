@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization 方法"
 linktitle: "set_Authorization"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization 方法。设置 ''Authorization'' 标头的值（在 C++ 中）。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization 方法。设置 C++ 中 ''Authorization'' 头的值。"
 type: docs
 weight: 3400
 url: /zh/cpp/system.net.http.headers/httprequestheaders/set_authorization/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Authorization(System::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<AuthenticationHeaderValue\> | 必须设置的值。 |
+| value | System::SharedPtr\<AuthenticationHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AuthenticationHeaderValue](../../authenticationheadervalue/)

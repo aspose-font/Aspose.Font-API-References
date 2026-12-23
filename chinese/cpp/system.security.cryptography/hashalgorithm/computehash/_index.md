@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::ComputeHash 方法"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::HashAlgorithm::ComputeHash 方法。对缓冲区进行哈希计算（C++）。"
+description: "System::Security::Cryptography::HashAlgorithm::ComputeHash 方法。对缓冲区进行哈希（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/hashalgorithm/computehash/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/hashalgorithm/computehash/
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&) method
 
 
-对缓冲区进行哈希。
+对缓冲区进行散列。
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer)
@@ -25,7 +25,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 计算得到的哈希值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HashAlgorithm](../)
@@ -34,7 +34,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-对缓冲区切片进行哈希。
+对缓冲区切片进行散列。
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(const ArrayPtr<uint8_t> &buffer, int offset, int count)
@@ -51,7 +51,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 
 计算得到的哈希值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HashAlgorithm](../)
@@ -60,7 +60,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(con
 ## HashAlgorithm::ComputeHash(SharedPtr\<IO::Stream\> const\&) method
 
 
-读取流直至结束并计算读取数据的哈希。
+读取流直至结束并计算读取数据的散列。
 
 ```cpp
 ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(SharedPtr<IO::Stream> const &inputStream)
@@ -75,7 +75,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HashAlgorithm::ComputeHash(Sha
 
 整个流数据的计算哈希值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

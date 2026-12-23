@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_InnerText 方法"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntity::get_InnerText 方法。返回在 C++ 中实体节点及其所有子节点的连接值。"
+description: "System::Xml::XmlEntity::get_InnerText 方法。返回实体节点及其所有子节点的连接值，使用 C++。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlentity/get_innertext/
@@ -21,7 +21,7 @@ String System::Xml::XmlEntity::get_InnerText() override
 
 节点及其所有子节点的连接值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

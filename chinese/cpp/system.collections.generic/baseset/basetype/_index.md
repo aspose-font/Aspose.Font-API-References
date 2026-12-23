@@ -4,7 +4,7 @@ linktitle: "BaseType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::BaseSet::BaseType typedef。C++ 中实现的接口。"
 type: docs
-weight: 1900
+weight: 2000
 url: /zh/cpp/system.collections.generic/baseset/basetype/
 ---
 ## BaseType typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/baseset/basetype/
 实现的接口。
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::BaseType =  ICollection<T>
+using System::Collections::Generic::BaseSet< T, SET_T >::BaseType = ICollection<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

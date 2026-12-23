@@ -21,7 +21,7 @@ EncoderFallbackPtr System::Text::Encoder::get_Fallback() const
 
 回退对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncoderFallbackPtr](../../../system/encoderfallbackptr/)
 * Class [Encoder](../)

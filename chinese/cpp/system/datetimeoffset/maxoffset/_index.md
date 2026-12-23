@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/maxoffset/
 static int64_t System::DateTimeOffset::MaxOffset
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

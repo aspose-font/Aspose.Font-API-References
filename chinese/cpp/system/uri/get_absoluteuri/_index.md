@@ -2,7 +2,7 @@
 title: "System::Uri::get_AbsoluteUri 方法"
 linktitle: "get_AbsoluteUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_AbsoluteUri 方法。返回 C++ 中的绝对 URI。"
+description: "System::Uri::get_AbsoluteUri 方法。返回绝对 URI，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system/uri/get_absoluteuri/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_absoluteuri/
 String System::Uri::get_AbsoluteUri() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

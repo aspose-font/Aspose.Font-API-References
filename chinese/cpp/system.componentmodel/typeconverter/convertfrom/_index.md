@@ -2,7 +2,7 @@
 title: "System::ComponentModel::TypeConverter::ConvertFrom 方法"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::TypeConverter::ConvertFrom 方法。在 C++ 中转换对象。"
+description: "System::ComponentModel::TypeConverter::ConvertFrom 方法。转换对象（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.componentmodel/typeconverter/convertfrom/
@@ -21,13 +21,13 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -50,13 +50,13 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| 值 | const System::String\& | 要转换的值。 |
+| value | const System::String\& | 要转换的值。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -78,13 +78,13 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

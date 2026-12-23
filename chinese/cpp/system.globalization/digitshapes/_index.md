@@ -21,10 +21,10 @@ enum class DigitShapes : int32_t
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Context | 0 | 数字形状取决于前面的文本。 |
-| 无 | 1 | 数字形状未改变。 |
-| NativeNational | 2 | ASCII 数字 0..9 被本国数字替换。 |
+| 无 | 1 | 数字形状未更改。 |
+| NativeNational | 2 | ASCII 数字 0..9 被本地数字替换。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

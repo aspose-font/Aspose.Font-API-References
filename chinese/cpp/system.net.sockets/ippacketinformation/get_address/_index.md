@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::get_Address method"
+title: "System::Net::Sockets::IPPacketInformation::get_Address 方法"
 linktitle: "get_Address"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::IPPacketInformation::get_Address 方法。 在 C++ 中返回接收数据包的地址。"
+description: "System::Net::Sockets::IPPacketInformation::get_Address 方法。返回在 C++ 中接收数据包的地址。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.sockets/ippacketinformation/get_address/
@@ -21,7 +21,7 @@ System::SharedPtr<IPAddress> System::Net::Sockets::IPPacketInformation::get_Addr
 
 接收数据包的地址。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)

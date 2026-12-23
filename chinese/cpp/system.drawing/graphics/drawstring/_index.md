@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawString method"
+title: "System::Drawing::Graphics::DrawString 方法"
 linktitle: "DrawString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::DrawString method. 在 C++ 中使用指定的字体和画刷在指定位置绘制指定的字符串。"
+description: "System::Drawing::Graphics::DrawString 方法。使用指定的字体和画刷在 C++ 中于指定位置绘制指定的字符串。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.drawing/graphics/drawstring/
@@ -26,11 +26,10 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | y | float | 绘制字符串左上角位置的 Y 坐标 |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | 指定字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -54,11 +53,10 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | topLeft | PointF | 指定绘制字符串左上角的位置 |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | 指定字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
@@ -68,7 +66,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 ## Graphics::DrawString(const String\&, const SharedPtr\<Font\>\&, const SharedPtr\<Brush\>\&, RectangleF, const System::SharedPtr\<System::Drawing::StringFormat\>\&) method
 
 
-使用指定的字体和画刷在指定的矩形内绘制指定的字符串。
+使用指定的字体和画刷在指定的矩形中绘制指定的字符串。
 
 ```cpp
 void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Font> &font, const SharedPtr<Brush> &brush, RectangleF layoutRectangle, const System::SharedPtr<System::Drawing::StringFormat> &stringFormat=nullptr)
@@ -83,11 +81,10 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | layoutRectangle | RectangleF | 指定用于绘制字符串的矩形 |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | 指定字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [RectangleF](../../rectanglef/)
 * Class [StringFormat](../../stringformat/)

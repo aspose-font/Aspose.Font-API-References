@@ -21,7 +21,7 @@ int32_t System::Net::ServicePoint::get_ReceiveBufferSize()
 
 接收缓冲区的大小。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePoint](../)
 * Namespace [System::Net](../../)

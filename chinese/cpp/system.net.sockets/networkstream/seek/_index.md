@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::NetworkStream::Seek 方法"
-linktitle: "定位"
+linktitle: "Seek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::Seek 方法。设置当前对象所表示的流的位置（C++）。"
+description: "System::Net::Sockets::NetworkStream::Seek 方法。设置当前对象所表示的流在 C++ 中的位置。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.net.sockets/networkstream/seek/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/networkstream/seek/
 ## NetworkStream::Seek method
 
 
-设置当前对象所表示的流的位置。
+设置当前对象表示的流的位置。
 
 ```cpp
 int64_t System::Net::Sockets::NetworkStream::Seek(int64_t offset, IO::SeekOrigin origin) override
@@ -20,13 +20,13 @@ int64_t System::Net::Sockets::NetworkStream::Seek(int64_t offset, IO::SeekOrigin
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | offset | int64_t | 相对于 **origin** 指定位置的字节偏移量 |
-| origin | IO::SeekOrigin | 指定计算偏移量的起始位置和方向 |
+| origin | IO::SeekOrigin | 指定计算偏移量的起始位置以及方向 |
 
 ### ReturnValue
 
 流的新位置
 
-## 另见
+## 另请参阅
 
 * Enum [SeekOrigin](../../../system.io/seekorigin/)
 * Class [NetworkStream](../)

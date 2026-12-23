@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::InsertAfter 方法"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::InsertAfter 方法。返回一个 XmlWriter 对象，用于在 C++ 中在当前选定节点之后创建一个新的兄弟节点。"
+description: "System::Xml::XPath::XPathNavigator::InsertAfter 方法。 返回一个 XmlWriter 对象，用于在当前选定节点之后创建新的兄弟节点（C++）。"
 type: docs
 weight: 4100
 url: /zh/cpp/system.xml.xpath/xpathnavigator/insertafter/
@@ -21,7 +21,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertAfter()
 
 一个用于在当前选定节点之后创建新兄弟节点的 [XmlWriter](../../../system.xml/xmlwriter/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
@@ -40,9 +40,9 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | 一个定位在新兄弟节点 XML 数据上的 [XmlReader](../../../system.xml/xmlreader/) 对象。 |
+| newSibling | SharedPtr\<XmlReader\> | 一个 [XmlReader](../../../system.xml/xmlreader/) 对象，定位于新同级节点的 XML 数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -61,9 +61,9 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | 一个定位在要添加为新兄弟节点的节点上的 [XPathNavigator](../) 对象。 |
+| newSibling | SharedPtr\<XPathNavigator\> | 一个 [XPathNavigator](../) 对象，定位于要添加为新同级节点的节点。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 ## XPathNavigator::InsertAfter(String) method
 
 
-使用指定的 XML 字符串在当前选定节点之后创建一个新兄弟节点。
+使用指定的 XML 字符串在当前选定节点之后创建新兄弟节点。
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
@@ -82,9 +82,9 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| newSibling | String | 新兄弟节点的 XML 数据字符串。 |
+| newSibling | 字符串 | 新同级节点的 XML 数据字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

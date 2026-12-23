@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_PreAuthenticate 方法"
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_PreAuthenticate 方法。获取一个值，指示在 C++ 中请求是否必须预先认证。"
+description: "System::Net::HttpWebRequest::get_PreAuthenticate 方法。获取一个值，指示该请求是否必须预先认证（在 C++ 中）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.net/httpwebrequest/get_preauthenticate/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/get_preauthenticate/
 ## HttpWebRequest::get_PreAuthenticate method
 
 
-获取一个指示请求是否必须预先认证的值。
+获取指示请求是否必须预先认证的值。
 
 ```cpp
 bool System::Net::HttpWebRequest::get_PreAuthenticate() override
@@ -21,7 +21,7 @@ bool System::Net::HttpWebRequest::get_PreAuthenticate() override
 
 一个指示请求是否必须预先认证的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

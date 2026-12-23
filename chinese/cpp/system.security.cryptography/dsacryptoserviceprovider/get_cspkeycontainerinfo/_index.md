@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo 方法"
 linktitle: "get_CspKeyContainerInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo 方法。获取 CspKeyContainerInfo 对象（C++）。"
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo 方法。获取 C++ 中的 CspKeyContainerInfo 对象。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/get_cspkeycontainerinfo/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/get_cspkeycon
 SharedPtr<CspKeyContainerInfo> System::Security::Cryptography::DSACryptoServiceProvider::get_CspKeyContainerInfo() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspKeyContainerInfo](../../cspkeycontainerinfo/)

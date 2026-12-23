@@ -21,7 +21,7 @@ System::SharedPtr<System::Net::CookieContainer> System::Web::Services::Protocols
 
 用于存储 cookie 的容器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieContainer](../../../system.net/cookiecontainer/)

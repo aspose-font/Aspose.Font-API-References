@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/operator==/
 ## Decimal::operator==(const Decimal\&) const method
 
 
-确定当前对象和指定对象所表示的值是否相等。
+确定当前对象和指定对象表示的值是否相等。
 
 ```cpp
 bool System::Decimal::operator==(const Decimal &d) const
@@ -23,11 +23,10 @@ bool System::Decimal::operator==(const Decimal &d) const
 
 ### ReturnValue
 
-如果当前对象和指定对象所表示的值相等则为 true，否则为 false
+如果当前对象和指定对象所表示的值相等，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,9 +42,9 @@ bool System::Decimal::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-如果当前对象所表示的值为 0 则为 true，否则为 false
+如果当前对象所表示的值为 0，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

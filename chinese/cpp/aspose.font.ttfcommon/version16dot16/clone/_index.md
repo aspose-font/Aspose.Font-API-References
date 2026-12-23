@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::Clone method"
-linktitle: "克隆"
+title: "Aspose::Font::TtfCommon::Version16Dot16::Clone 方法"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCommon::Version16Dot16::Clone 方法。在 C++ 中创建 Version16Dot16 对象的副本。"
+description: "Aspose::Font::TtfCommon::Version16Dot16::Clone 方法。创建 Version16Dot16 对象的副本（适用于 C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttfcommon/version16dot16/clone/
@@ -19,9 +19,9 @@ System::SharedPtr<System::Object> Aspose::Font::TtfCommon::Version16Dot16::Clone
 
 ### ReturnValue
 
-[Version16Dot16](../) 类型的对象
+类型为 [Version16Dot16](../) 的对象
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

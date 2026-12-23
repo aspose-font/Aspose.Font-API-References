@@ -34,7 +34,7 @@ template<typename T>class IOrderedEnumerable : public System::Collections::Gener
 | --- | --- |
 | [Comparator](./comparator/) | RTTI 信息。 |
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../../system.collections.generic/ienumerable/)
 * Namespace [System::Linq](../)

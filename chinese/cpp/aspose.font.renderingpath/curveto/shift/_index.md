@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.renderingpath/curveto/shift/
 ## CurveTo::Shift method
 
 
-执行 x 和 y 坐标的平移。
+按 x 和 y 坐标执行平移。
 
 ```cpp
 void Aspose::Font::RenderingPath::CurveTo::Shift(double dx, double dy) override
@@ -22,7 +22,7 @@ void Aspose::Font::RenderingPath::CurveTo::Shift(double dx, double dy) override
 | dx | double | dx 的值。 |
 | dy | double | dy 的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [CurveTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

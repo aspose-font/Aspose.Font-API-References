@@ -4,19 +4,19 @@ linktitle: "get_IsValueType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_IsValueType 方法。获取一个值，指示该类型在 C++ 中是否为值类型。"
 type: docs
-weight: 2400
+weight: 2600
 url: /zh/cpp/system/typeinfo/get_isvaluetype/
 ---
 ## TypeInfo::get_IsValueType method
 
 
-获取一个值，指示 Type 是否为值类型。
+获取一个指示 Type 是否为值类型的值。
 
 ```cpp
 bool System::TypeInfo::get_IsValueType() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

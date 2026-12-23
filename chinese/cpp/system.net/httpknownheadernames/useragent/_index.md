@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/useragent/
 ## UserAgent field
 
 
-'User-Agent' 标头名称。
+该 'User-Agent' 头部名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::UserAgent
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

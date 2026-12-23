@@ -23,12 +23,11 @@ virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<
 
 ### ReturnValue
 
-已为 **obj** 计算哈希码。
+为 **obj** 计算的哈希码。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

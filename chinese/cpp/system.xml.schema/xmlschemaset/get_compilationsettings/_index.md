@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_C
 
 ### ReturnValue
 
-用于 [XmlSchemaSet](../) 的 [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/)。默认是一个 [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) 实例，其 [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) 值设置为 **true**。
+用于 [XmlSchemaSet](../) 的 [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/)。默认是一个 [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) 实例，其 [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) 值设为 **true**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/)

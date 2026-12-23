@@ -1,8 +1,8 @@
 ---
 title: "System::Text::RegularExpressions::GroupCollection::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollection::Remove 方法。禁止在 C++ 中从集合中移除元素。"
+description: "System::Text::RegularExpressions::GroupCollection::Remove 方法。在 C++ 中禁用从集合中删除元素。"
 type: docs
 weight: 900
 url: /zh/cpp/system.text.regularexpressions/groupcollection/remove/
@@ -19,9 +19,9 @@ bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const GroupPtr\& | 要删除的项目；已忽略。 |
+| item | const GroupPtr\& | 要移除的项；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [GroupPtr](../../groupptr/)
 * Class [GroupCollection](../)

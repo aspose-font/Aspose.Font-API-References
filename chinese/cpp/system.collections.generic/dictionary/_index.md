@@ -29,7 +29,7 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 | 方法 | 描述 |
 | --- | --- |
 | [Dictionary](./dictionary/)() | 创建空字典。 |
-| [Dictionary](./dictionary/)(const map_t\&) | 从映射复制数据。 |
+| [Dictionary](./dictionary/)(const map_t\&) | 从 map 复制数据。 |
 | [Dictionary](./dictionary/)(int) | 对应创建预分配字典的重载；实际上不进行分配。 |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | 拷贝构造函数。 |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | 拷贝构造函数。 |
@@ -62,7 +62,7 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // 创建 Dictionary 类的实例。
+  // 创建 Dictionary 类实例。
   auto dictionary = MakeObject<Dictionary<int, String>>();
 
   // 填充字典。
@@ -86,7 +86,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../basedictionary/)
 * Namespace [System::Collections::Generic](../)

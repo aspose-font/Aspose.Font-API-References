@@ -19,14 +19,14 @@ System::Globalization::DaylightTime::DaylightTime(DateTime start, DateTime end, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| start | DateTime | 夏令时开始的日期和时间（必须为本地时间）。 |
+| 开始 | DateTime | 夏令时开始的日期和时间（必须为本地时间）。 |
 | end | DateTime | 夏令时结束的日期和时间（必须为本地时间）。 |
-| delta | TimeSpan | 标准时间与夏令时之间的差异。 |
+| 差值 | TimeSpan | 标准时间与夏令时之间的差异。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [TimeSpan](../../../system/timespan/)

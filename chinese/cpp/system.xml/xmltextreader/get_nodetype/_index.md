@@ -19,9 +19,9 @@ XmlNodeType System::Xml::XmlTextReader::get_NodeType() override
 
 ### ReturnValue
 
-表示当前节点类型的 [XmlNodeType](../../xmlnodetype/) 值之一。
+当前节点类型的一个 [XmlNodeType](../../xmlnodetype/) 值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlTextReader](../)

@@ -19,9 +19,9 @@ ArrayPtr<uint8_t> System::Text::UTF32Encoding::GetPreamble() override
 
 ### ReturnValue
 
-如果启用了 BOM 发射，则返回包含 BOM 字符的数组；否则返回空数组。
+如果启用了 BOM 发射，则返回包含 BOM 字符的数组，否则返回空数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF32Encoding](../)

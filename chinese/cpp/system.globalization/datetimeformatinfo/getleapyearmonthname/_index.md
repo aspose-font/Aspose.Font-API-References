@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName 方法"
 linktitle: "GetLeapYearMonthName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName 方法。 获取 C++ 中闰年月份的名称。"
+description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName 方法。获取 C++ 中的闰年月份名称。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.globalization/datetimeformatinfo/getleapyearmonthname/
@@ -25,7 +25,7 @@ String System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName(int month
 
 月份名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

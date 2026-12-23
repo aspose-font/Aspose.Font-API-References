@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeRestricti
 
 **simpleType** 元素的基类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

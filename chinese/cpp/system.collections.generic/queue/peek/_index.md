@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::Peek 方法"
 linktitle: "Peek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Queue::Peek 方法。 在 C++ 中从队列的开头获取项，但不将其从队列中移除。"
+description: "System::Collections::Generic::Queue::Peek 方法. 获取队列开头的项，但不从队列中移除该项（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/queue/peek/
@@ -19,9 +19,9 @@ T System::Collections::Generic::Queue<T>::Peek()
 
 ### ReturnValue
 
-队列中的第一项。
+队列的第一项。
 
-## 另见
+## 另请参阅
 
 * Class [Queue](../)
 * Namespace [System::Collections::Generic](../../)

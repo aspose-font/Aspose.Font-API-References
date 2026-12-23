@@ -4,7 +4,7 @@ linktitle: "ListExt"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::ListExt 类。通用 List 类，在 C++ 中实现 IListWrapper 接口。"
 type: docs
-weight: 3400
+weight: 3800
 url: /zh/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
@@ -22,9 +22,9 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | 方法 | 描述 |
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | RTTI 信息。 |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 实现帮助程序，用于引用类型。 |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 实现帮助程序，用于值类型。 |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 实现帮助程序，用于其他类型。 |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 用于引用类型的实现帮助程序。 |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 用于值类型的实现帮助程序。 |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | [IListWrapper](../../system.collections/ilistwrapper/) 用于其他类型的实现帮助程序。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
@@ -34,7 +34,7 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | [ListType](./listtype/) |  |
 | [ThisType](./thistype/) |  |
 | [ValueType](./valuetype/) |  |
-## 另见
+## 另请参阅
 
 * Class [List](../list/)
 * Class [IListWrapper](../../system.collections/ilistwrapper/)

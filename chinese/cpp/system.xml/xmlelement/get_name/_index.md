@@ -21,7 +21,7 @@ String System::Xml::XmlElement::get_Name() override
 
 节点的限定名称。对于 [XmlElement](../) 节点，这就是元素的标签名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlElement](../)

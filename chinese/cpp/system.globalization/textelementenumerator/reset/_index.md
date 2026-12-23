@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/textelementenumerator/reset/
 void System::Globalization::TextElementEnumerator::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)

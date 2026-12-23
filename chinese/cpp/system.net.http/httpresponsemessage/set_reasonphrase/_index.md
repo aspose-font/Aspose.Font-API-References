@@ -19,9 +19,9 @@ void System::Net::Http::HttpResponseMessage::set_ReasonPhrase(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 将要设置的值。 |
+| value | 字符串 | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpResponseMessage](../)

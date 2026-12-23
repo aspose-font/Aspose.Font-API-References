@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::set_Content 方法"
 linktitle: "set_Content"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpResponseMessage::set_Content 方法。 在 C++ 中设置 HTTP 响应的内容。"
+description: "System::Net::Http::HttpResponseMessage::set_Content 方法。设置 C++ 中 HTTP 响应的内容。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net.http/httpresponsemessage/set_content/
@@ -19,9 +19,9 @@ void System::Net::Http::HttpResponseMessage::set_Content(System::SharedPtr<HttpC
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<HttpContent\> | 将要设置的值。 |
+| value | System::SharedPtr\<HttpContent\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContent](../../httpcontent/)

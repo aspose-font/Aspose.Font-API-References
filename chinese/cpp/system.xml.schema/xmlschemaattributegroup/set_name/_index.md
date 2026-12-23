@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name 方法"
 linktitle: "set_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name method. 设置 C++ 中属性组的名称。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name 方法。设置 C++ 中属性组的名称。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/set_name/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaAttributeGroup::set_Name(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAttributeGroup](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/get_id/
 String System::Security::Cryptography::Xml::Reference::get_Id()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Reference](../)

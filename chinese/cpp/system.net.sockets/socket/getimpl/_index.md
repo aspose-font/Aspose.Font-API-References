@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::GetImpl 方法"
 linktitle: "GetImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::GetImpl 方法。返回指向实现的指针（C++）。"
+description: "System::Net::Sockets::Socket::GetImpl 方法。在 C++ 中返回指向实现的指针。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.net.sockets/socket/getimpl/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/socket/getimpl/
 ImplPtr System::Net::Sockets::Socket::GetImpl() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ImplPtr](../implptr/)
 * Class [Socket](../)

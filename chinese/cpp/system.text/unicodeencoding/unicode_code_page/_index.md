@@ -2,7 +2,7 @@
 title: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE 字段"
 linktitle: "UNICODE_CODE_PAGE"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE 字段. C++ 中的小端字节序代码页编号。"
+description: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE 字段。C++ 中的小端字节序代码页编号。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.text/unicodeencoding/unicode_code_page/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/unicodeencoding/unicode_code_page/
 static int System::Text::UnicodeEncoding::UNICODE_CODE_PAGE
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)

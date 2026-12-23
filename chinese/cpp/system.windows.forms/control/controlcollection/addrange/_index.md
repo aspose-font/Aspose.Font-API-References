@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::AddRange 方法"
 linktitle: "AddRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection::AddRange 方法。向集合中添加多个控件（C++）。"
+description: "System::Windows::Forms::Control::ControlCollection::AddRange 方法。 在 C++ 中向集合中添加多个控件。"
 type: docs
 weight: 300
 url: /zh/cpp/system.windows.forms/control/controlcollection/addrange/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/addrange/
 virtual void System::Windows::Forms::Control::ControlCollection::AddRange(System::ArrayPtr<System::SharedPtr<Control>> controls)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../../system/sharedptr/)

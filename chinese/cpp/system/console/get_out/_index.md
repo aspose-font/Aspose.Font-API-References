@@ -1,8 +1,8 @@
 ---
-title: "System::Console::get_Out 方法"
+title: "System::Console::get_Out method"
 linktitle: "get_Out"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Console::get_Out 方法。返回一个指向表示 C++ 中标准输出流的对象的 shared pointer。"
+description: "System::Console::get_Out 方法。返回一个指向在 C++ 中表示标准输出流的对象的共享指针。"
 type: docs
 weight: 400
 url: /zh/cpp/system/console/get_out/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/console/get_out/
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Out()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)

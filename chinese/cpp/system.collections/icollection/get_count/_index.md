@@ -24,7 +24,7 @@ virtual int System::Collections::ICollection::get_Count() const =0
 
 
 获取集合中的元素数量。
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections](../../)

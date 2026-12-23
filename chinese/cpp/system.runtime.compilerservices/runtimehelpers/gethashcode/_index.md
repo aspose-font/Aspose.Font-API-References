@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode 方法。获取任意类型的哈希码。在 C++ 中调用 Object::GetHashCode() 实现。"
+description: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode 方法。获取任意类型的哈希码。在 C++ 中调用 Object::GetHashCode() 来实现。"
 type: docs
 weight: 100
 url: /zh/cpp/system.runtime.compilerservices/runtimehelpers/gethashcode/
@@ -29,7 +29,7 @@ template<typename T> static int System::Runtime::CompilerServices::RuntimeHelper
 
 由目标实现计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../../system/smartptr/)
 * Class [RuntimeHelpers](../)

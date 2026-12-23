@@ -24,7 +24,7 @@ static String System::Net::NetworkInformation::HostInformation::get_HostName()
 
 
 返回本地计算机的主机名。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HostInformation](../)

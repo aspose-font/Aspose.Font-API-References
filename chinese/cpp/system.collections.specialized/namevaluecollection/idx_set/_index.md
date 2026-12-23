@@ -19,10 +19,10 @@ void System::Collections::Specialized::NameValueCollection::idx_set(const String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 条目名称。 |
-| 值 | const String\& | 要在名称处设置的值。 |
+| name | const String\& | 条目名称。 |
+| value | const String\& | 要在名称处设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

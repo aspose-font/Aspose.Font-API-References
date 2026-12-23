@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::set_DateTimeFormat 方法"
 linktitle: "set_DateTimeFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::set_DateTimeFormat 方法。设置 C++ 中的日期格式信息。"
+description: "System::Globalization::CultureInfo::set_DateTimeFormat 方法。 在 C++ 中设置日期格式信息。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.globalization/cultureinfo/set_datetimeformat/
@@ -19,9 +19,9 @@ virtual void System::Globalization::CultureInfo::set_DateTimeFormat(DateTimeForm
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | DateTimeFormatInfoPtr | 日期时间格式信息。 |
+| value | DateTimeFormatInfoPtr | 日期时间格式信息。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DateTimeFormatInfoPtr](../../datetimeformatinfoptr/)
 * Class [CultureInfo](../)

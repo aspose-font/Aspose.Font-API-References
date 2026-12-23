@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Properties 方法"
 linktitle: "get_Properties"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpRequestMessage::get_Properties 方法. 在 C++ 中返回 HTTP 请求属性的集合。"
+description: "System::Net::Http::HttpRequestMessage::get_Properties 方法。返回 C++ 中 HTTP 请求属性的集合。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.http/httprequestmessage/get_properties/
@@ -21,12 +21,11 @@ System::SharedPtr<Collections::Generic::IDictionary<String, System::SharedPtr<Ob
 
 HTTP 请求属性的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)
 * Class [String](../../../system/string/)
-* Class [Object](../../../system/object/)
 * Class [HttpRequestMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

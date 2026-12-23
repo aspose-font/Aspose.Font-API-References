@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::Clear method"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::Clear method. 删除列表中所有元素（C++）。"
+description: "System::Collections::Generic::LinkedList::Clear method. 删除列表中的所有元素（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.collections.generic/linkedlist/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/linkedlist/clear/
 void System::Collections::Generic::LinkedList<T>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

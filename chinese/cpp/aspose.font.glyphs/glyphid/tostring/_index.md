@@ -13,7 +13,7 @@ url: /zh/cpp/aspose.font.glyphs/glyphid/tostring/
 返回字形 ID 的字符串表示形式。
 
 ```cpp
-System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
+System::String Aspose::Font::Glyphs::GlyphId::ToString() const override=0
 ```
 
 
@@ -21,7 +21,7 @@ System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
 
 字形标识符
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [GlyphId](../)

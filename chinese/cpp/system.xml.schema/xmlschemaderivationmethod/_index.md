@@ -20,16 +20,16 @@ enum class XmlSchemaDerivationMethod
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Empty | 0 | 覆盖默认的派生方法以允许任何派生。 |
-| Substitution | 1 | 指的是通过 **Substitution** 的派生。 |
+| 空 | 0 | 覆盖默认的派生方法以允许任何派生。 |
+| 替换 | 1 | 指的是通过 **Substitution** 的派生。 |
 | 扩展 | 2 | 指的是通过 **Extension** 的派生。 |
 | 限制 | 4 | 指的是通过 **Restriction** 的派生。 |
-| 列表 | 8 | 指的是通过 **List** 的派生。 |
+| List | 8 | 指的是通过 **List** 的派生。 |
 | Union | 16 | 指的是通过 **Union** 的派生。 |
 | 全部 | 255 | **#all**。指所有派生方法。 |
 | 无 | 256 | 接受默认的派生方法。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Schema](../)
 * Library [Aspose.Font for C++](../../)

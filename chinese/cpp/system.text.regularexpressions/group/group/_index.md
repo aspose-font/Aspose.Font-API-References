@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Group::Group 构造函数"
 linktitle: "Group"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::Group::Group 构造函数。C++ 中空组的构造函数。"
+description: "System::Text::RegularExpressions::Group::Group 构造函数。在 C++ 中用于构造空组。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/group/group/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/group/group/
 System::Text::RegularExpressions::Group::Group()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Group](../)
 * Namespace [System::Text::RegularExpressions](../../)
@@ -33,11 +33,11 @@ System::Text::RegularExpressions::Group::Group(const UStringPtr &source, int ind
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const UStringPtr\& | 源字符串。 |
+| source | const UStringPtr\& | 源字符串。 |
 | 索引 | int | 匹配起始索引。 |
 | length | int | [Match](../../match/) 长度。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [UStringPtr](../../ustringptr/)
 * Class [Group](../)

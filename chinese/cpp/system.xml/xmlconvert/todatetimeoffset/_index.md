@@ -23,9 +23,9 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s)
 
 ### ReturnValue
 
-提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价形式。
+提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价值。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [String](../../../system/string/)
@@ -45,13 +45,13 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 待转换的字符串。 |
-| formats | const ArrayPtr\<String\>\& | 一个可用于转换 **s** 的格式数组。**formats** 中的每个格式都可以是 W3C 推荐的 XML dateTime 类型的任意子集。欲了解更多信息，请参阅 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分的 XML [Schema](../../../system.xml.schema/) 规范。字符串 **s** 将根据这些格式之一进行验证。 |
+| formats | const ArrayPtr\<String\>\& | 一个可以将 **s** 转换的格式数组。**formats** 中的每个格式都可以是 XML dateTime 类型的 W3C 推荐的子集。欲了解更多信息，请参阅 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分的 XML [Schema](../../../system.xml.schema/) 规范。字符串 **s** 将针对这些格式之一进行验证。 |
 
 ### ReturnValue
 
-提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价形式。
+提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价值。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [String](../../../system/string/)
@@ -72,13 +72,13 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 待转换的字符串。 |
-| format | const String\& | 用于转换 **s** 的格式。format 参数可以是 W3C 推荐的 XML dateTime 类型的任意子集。欲了解更多信息，请参阅 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分的 XML [Schema](../../../system.xml.schema/) 规范。字符串 **s** 将根据此格式进行验证。 |
+| format | const String\& | 用于将 **s** 转换的格式。format 参数可以是 XML dateTime 类型的 W3C 推荐的任意子集。欲了解更多信息，请参阅 [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) 部分的 XML [Schema](../../../system.xml.schema/) 规范。字符串 **s** 将针对该格式进行验证。 |
 
 ### ReturnValue
 
-提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价形式。
+提供的字符串对应的 [DateTimeOffset](../../../system/datetimeoffset/) 等价值。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../../system/datetimeoffset/)
 * Class [String](../../../system/string/)

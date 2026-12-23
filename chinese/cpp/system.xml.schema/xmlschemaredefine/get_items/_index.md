@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaRedefine::get_Items 方法"
 linktitle: "get_Items"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaRedefine::get_Items 方法。返回以下类的集合：XmlSchemaAnnotation、XmlSchemaAttributeGroup、XmlSchemaComplexType、XmlSchemaSimpleType 和 XmlSchemaGroup，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaRedefine::get_Items 方法。返回以下类的集合：XmlSchemaAnnotation、XmlSchemaAttributeGroup、XmlSchemaComplexType、XmlSchemaSimpleType 和 XmlSchemaGroup（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemaredefine/get_items/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaRedefine::get
 
 ### ReturnValue
 
-重新定义元素中包含的元素。
+重新定义元素中包含的子元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

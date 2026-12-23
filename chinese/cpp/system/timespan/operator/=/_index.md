@@ -16,9 +16,8 @@ url: /zh/cpp/system/timespan/operator/=/
 TimeSpan & System::TimeSpan::operator/=(double divisor)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

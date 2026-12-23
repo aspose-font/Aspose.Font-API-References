@@ -21,7 +21,7 @@ void System::Diagnostics::ProcessStartInfo::set_WorkingDirectory(const String &v
 | --- | --- | --- |
 | value | const String\& | [Process](../../process/) 工作目录路径。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::get_Eras 方法"
 linktitle: "get_Eras"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_Eras 方法。获取日历中存在的纪元列表（C++）。"
+description: "System::Globalization::ThaiBuddhistCalendar::get_Eras 方法。获取日历中存在的时代列表（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/thaibuddhistcalendar/get_eras/
@@ -21,7 +21,7 @@ ArrayPtr<int> System::Globalization::ThaiBuddhistCalendar::get_Eras() const over
 
 [Array](../../../system/array/) of numbers defining eras numbers.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ThaiBuddhistCalendar](../)

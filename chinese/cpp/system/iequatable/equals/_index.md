@@ -25,7 +25,7 @@ virtual bool System::IEquatable<T>::Equals(T other)=0
 
 如果对象相等则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [IEquatable](../)
 * Namespace [System](../../)

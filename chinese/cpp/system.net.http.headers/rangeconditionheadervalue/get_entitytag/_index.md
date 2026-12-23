@@ -19,9 +19,9 @@ System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::RangeConditi
 
 ### ReturnValue
 
-‘ETag’ 头部值。
+'ETag' 标头值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EntityTagHeaderValue](../../entitytagheadervalue/)

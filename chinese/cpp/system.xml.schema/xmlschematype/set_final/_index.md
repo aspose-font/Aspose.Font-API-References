@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschematype/set_final/
 ## XmlSchemaType::set_Final method
 
 
-设置类型派生的 final 属性，该属性指示是否允许进一步派生。
+设置类型派生的 final 属性，以指示是否允许进一步的派生。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaType::set_Final(XmlSchemaDerivationMethod val
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaDerivationMethod | 要设置的值。 |
+| value | XmlSchemaDerivationMethod | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)

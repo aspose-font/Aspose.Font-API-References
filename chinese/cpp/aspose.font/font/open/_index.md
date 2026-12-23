@@ -7,112 +7,108 @@ type: docs
 weight: 2400
 url: /zh/cpp/aspose.font/font/open/
 ---
-## Font::Open(Aspose::Font::FontType, System::ArrayPtr\<uint8_t\>) method
+## Font::Open(Aspose::Font::FontType, const System::ArrayPtr\<uint8_t\>\&) method
 
 
-使用字体类型和字体数据字节数组打开字体。
+打开字体，使用字体类型和字体数据字节数组。
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::ArrayPtr<uint8_t> fontData)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::ArrayPtr<uint8_t> &fontData)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) 类型。 |
-| fontData | System::ArrayPtr\<uint8_t\> | 用于加载字体的字节数组。 |
+| fontData | const System::ArrayPtr\<uint8_t\>\& | 用于加载字体的字节数组。 |
 
 ### ReturnValue
 
 [Font](../) loaded.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(Aspose::Font::FontType, System::SharedPtr\<Sources::StreamSource\>) method
+## Font::Open(Aspose::Font::FontType, const System::SharedPtr\<Sources::StreamSource\>\&) method
 
 
-使用字体类型和流源打开字体。
+打开字体，使用字体类型和流源。
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::SharedPtr<Sources::StreamSource> fontStreamSource)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::SharedPtr<Sources::StreamSource> &fontStreamSource)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) 类型。 |
-| fontStreamSource | System::SharedPtr\<Sources::StreamSource\> | 字体的流源。 |
+| fontStreamSource | const System::SharedPtr\<Sources::StreamSource\>\& | 字体的流源。 |
 
 ### ReturnValue
 
 [Font](../) loaded.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Class [StreamSource](../../../aspose.font.sources/streamsource/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(Aspose::Font::FontType, System::String) method
+## Font::Open(Aspose::Font::FontType, const System::String\&) method
 
 
-使用字体类型和字体文件名打开字体。
+打开字体，使用字体类型和字体文件名。
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::String fileName)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::String &fileName)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) 类型。 |
-| fileName | System::String | [Font](../) 文件名。 |
+| fileName | const System::String\& | [Font](../) 文件名。 |
 
 ### ReturnValue
 
 [Font](../) loaded.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Class [String](../../../system/string/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>) method
+## Font::Open(const System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>\&) method
 
 
 使用 FontDefinition 对象打开字体。
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(System::SharedPtr<Aspose::Font::Sources::FontDefinition> fontDefinition)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(const System::SharedPtr<Aspose::Font::Sources::FontDefinition> &fontDefinition)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontDefinition | System::SharedPtr\<Aspose::Font::Sources::FontDefinition\> | [Font](../) 定义对象。 |
+| fontDefinition | const System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>\& | [Font](../) 定义对象。 |
 
 ### ReturnValue
 
 [Font](../) loaded.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschema/xmlschema/
 System::Xml::Schema::XmlSchema::XmlSchema()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchema](../)
 * Namespace [System::Xml::Schema](../../)

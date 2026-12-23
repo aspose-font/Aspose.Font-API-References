@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar class"
+title: "System::Globalization::HebrewCalendar 类"
 linktitle: "HebrewCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HebrewCalendar 类。希伯来日历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Globalization::HebrewCalendar 类。希伯来历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.globalization/hebrewcalendar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/hebrewcalendar/
 ## HebrewCalendar class
 
 
-希伯来日历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针在函数调用时作为参数传递。
+希伯来历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针在函数调用时作为参数传递。
 
 ```cpp
 class HebrewCalendar : public System::Globalization::Calendar
@@ -40,7 +40,7 @@ class HebrewCalendar : public System::Globalization::Calendar
 | virtual [IsLeapMonth](./isleapmonth/)(int, int) const | 检查该月是否为闰月。 |
 | [IsLeapYear](./isleapyear/)(int, int) const override | 检查该年是否为闰年。 |
 | virtual [IsLeapYear](./isleapyear/)(int) const | 检查该年是否为闰年。 |
-| [set_TwoDigitYearMax](./set_twodigityearmax/)(int) override | 设置可以用两位数字表示的最后一年。 |
+| [set_TwoDigitYearMax](./set_twodigityearmax/)(int) override | 设置可用两位数表示的最后一年。 |
 | [ToDateTime](./todatetime/)(int, int, int, int, int, int, int, int) const override | 从组件构造 [DateTime](../../system/datetime/) 对象。 |
 | virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int) const | 从组件构造 [DateTime](../../system/datetime/) 对象。 |
 ## 字段
@@ -48,7 +48,7 @@ class HebrewCalendar : public System::Globalization::Calendar
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [HebrewEra](./hebrewera/) | 当前希伯来纪元。 |
-## 另见
+## 另请参阅
 
 * Class [Calendar](../calendar/)
 * Namespace [System::Globalization](../)

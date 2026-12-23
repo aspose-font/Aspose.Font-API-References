@@ -2,7 +2,7 @@
 title: "System::Version::get_Revision 方法"
 linktitle: "get_Revision"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Version::get_Revision 方法。返回 C++ 中的修订号。"
+description: "System::Version::get_Revision 方法. 返回 C++ 中的修订号。"
 type: docs
 weight: 900
 url: /zh/cpp/system/version/get_revision/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/version/get_revision/
 int System::Version::get_Revision() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Version](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_ParameterStyle 方法"
 linktitle: "set_ParameterStyle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_ParameterStyle 方法。设置一个值，指示在 C++ 中参数是否封装在 ''Body'' 元素下的单个 XML 元素中。"
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_ParameterStyle 方法。设置一个值，指示参数是否封装在 ''Body'' 元素下的单个 XML 元素中（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_parameterstyle/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_para
 ## SoapDocumentServiceAttribute::set_ParameterStyle method
 
 
-设置一个值，指示参数是否封装在位于 'Body' 元素下的单个 XML 元素中。
+设置指示参数是否封装在 'Body' 元素下的单个 XML 元素中的值。
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_ParameterStyle(SoapParameterStyle value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Paramet
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SoapParameterStyle | 必须设置的值。 |
+| value | SoapParameterStyle | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SoapParameterStyle](../../soapparameterstyle/)
 * Class [SoapDocumentServiceAttribute](../)

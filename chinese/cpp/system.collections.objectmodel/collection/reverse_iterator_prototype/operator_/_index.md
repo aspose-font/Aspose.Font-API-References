@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/collection/reverse_iterator_prototyp
 const U System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype<U>::operator*() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [reverse_iterator_prototype](../)
 * Class [Collection](../../)

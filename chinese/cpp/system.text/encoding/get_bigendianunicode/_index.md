@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/encoding/get_bigendianunicode/
 ## Encoding::get_BigEndianUnicode method
 
 
-获取标准的大端 Unicode 编码对象。
+获取标准大端 [Unicode](../../../system.text.unicode/) 编码对象。
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()
@@ -21,7 +21,7 @@ static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()
 
 大端 Unicode 编码。
 
-## 另见
+## 另请参阅
 
 * Typedef [EncodingPtr](../../../system/encodingptr/)
 * Class [Encoding](../)

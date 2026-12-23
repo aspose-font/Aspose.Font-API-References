@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/compareinfo/operator=/
 CompareInfo & System::Globalization::CompareInfo::operator=(const CompareInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [CompareInfo](../)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

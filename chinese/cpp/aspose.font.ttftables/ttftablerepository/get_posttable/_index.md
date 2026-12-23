@@ -16,10 +16,9 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_posttable/
 System::SharedPtr<TtfPostTable> Aspose::Font::TtfTables::TtfTableRepository::get_PostTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfPostTable](../../ttfposttable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

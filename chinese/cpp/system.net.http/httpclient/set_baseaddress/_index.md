@@ -19,9 +19,9 @@ void System::Net::Http::HttpClient::set_BaseAddress(System::SharedPtr<Uri> value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Uri\> | 将要设置的值。 |
+| value | System::SharedPtr\<Uri\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes 方法"
 linktitle: "UrlEncodeUnicodeToBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes 方法。对 C++ 中使用 Unicode 编码 URI 片段。"
+description: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes 方法。 在 C++ 中使用 Unicode 对 URI 片段进行编码。"
 type: docs
 weight: 800
 url: /zh/cpp/system.web/httputility/urlencodeunicodetobytes/
@@ -25,7 +25,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeUnicodeToByt
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

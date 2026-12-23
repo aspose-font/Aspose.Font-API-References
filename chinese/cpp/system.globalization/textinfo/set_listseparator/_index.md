@@ -19,9 +19,9 @@ virtual void System::Globalization::TextInfo::set_ListSeparator(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 列表分隔符。 |
+| value | 字符串 | 列表分隔符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

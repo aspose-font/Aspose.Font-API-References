@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/stringtrimming/
 ## StringTrimming enum
 
 
-指定当字符串不适合布局形状时应如何修剪字符。
+指定当字符串不适合布局形状时应如何裁剪字符。
 
 ```cpp
 enum class StringTrimming
@@ -25,9 +25,9 @@ enum class StringTrimming
 | 单词 | 2 | 修剪到最近的单词。 |
 | EllipsisCharacter | 3 | 修剪到最近的字符并在字符串末尾插入省略号。 |
 | EllipsisWord | 4 | 修剪到最近的单词并在字符串末尾插入省略号。 |
-| EllipsisPath | 5 | 从被修剪的行中移除中心部分并用省略号替代。尽可能保留该行最后由斜杠分隔的段落。 |
+| EllipsisPath | 5 | 从修剪后的行中移除中心并用省略号替代。尽可能保留该行最后一个斜杠分隔段的更多内容。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing](../)
 * Library [Aspose.Font for C++](../../)

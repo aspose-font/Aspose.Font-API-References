@@ -1,5 +1,5 @@
 ---
-title: "System::Net::IPAddress::get_ScopeId method"
+title: "System::Net::IPAddress::get_ScopeId 方法"
 linktitle: "get_ScopeId"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::IPAddress::get_ScopeId 方法。获取 C++ 中 IPv6 地址的作用域标识符。"
@@ -21,7 +21,7 @@ int64_t System::Net::IPAddress::get_ScopeId()
 
 IPv6 地址的作用域标识符。
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

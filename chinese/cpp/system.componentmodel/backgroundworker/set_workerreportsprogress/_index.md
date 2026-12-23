@@ -19,9 +19,9 @@ void System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress(bool va
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 布尔值 true 或 false。 |
+| value | bool | 布尔值 true 或 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [BackgroundWorker](../)
 * Namespace [System::ComponentModel](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::IsHttpUri 方法"
 linktitle: "IsHttpUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpUtilities::IsHttpUri 方法。检查指定的 URI 是否为 HTTP URI（C++）。"
+description: "System::Net::Http::HttpUtilities::IsHttpUri 方法。检查指定的 URI 是否为 HTTP URI（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.http/httputilities/ishttpuri/
@@ -23,9 +23,9 @@ static bool System::Net::Http::HttpUtilities::IsHttpUri(System::SharedPtr<Uri> u
 
 ### ReturnValue
 
-如果指定的 URI 为 HTTP URI，则返回 true；否则返回 false。
+当指定的 URI 为 HTTP URI 时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

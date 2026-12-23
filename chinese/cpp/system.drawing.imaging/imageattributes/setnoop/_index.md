@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetNoOp(ColorAdjustType type=Col
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

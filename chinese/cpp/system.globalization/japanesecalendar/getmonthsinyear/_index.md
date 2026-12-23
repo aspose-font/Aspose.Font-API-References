@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -33,14 +33,14 @@ int System::Globalization::JapaneseCalendar::GetMonthsInYear(int year, int era) 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 年份 | int | 获取月份数的年份。 |
+| 年份 | int | 要获取月份数的年份。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 指定时代中指定年份的月份数。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)

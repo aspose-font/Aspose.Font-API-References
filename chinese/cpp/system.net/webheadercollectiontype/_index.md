@@ -4,7 +4,7 @@ linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::WebHeaderCollectionType 枚举。枚举 C++ 中协议标头集合的类型。"
 type: docs
-weight: 5000
+weight: 5100
 url: /zh/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum
@@ -24,7 +24,7 @@ enum class WebHeaderCollectionType : uint8_t
 | WebRequest | 1 | 一个集合包含 Web 请求的标头。 |
 | WebResponse | 2 | 一个集合包含 Web 响应的标头。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net](../)
 * Library [Aspose.Font for C++](../../)

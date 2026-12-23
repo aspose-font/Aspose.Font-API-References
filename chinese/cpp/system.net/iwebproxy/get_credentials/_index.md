@@ -19,12 +19,12 @@ virtual System::SharedPtr<ICredentials> System::Net::IWebProxy::get_Credentials(
 
 ### ReturnValue
 
-用于代理服务器身份验证的凭据。
+代理服务器身份验证的凭据。
 ## 备注
 
 
-获取用于代理服务器身份验证的凭据。
-## 另见
+获取代理服务器身份验证的凭据。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICredentials](../../icredentials/)

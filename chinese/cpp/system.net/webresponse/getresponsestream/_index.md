@@ -21,7 +21,7 @@ virtual System::SharedPtr<IO::Stream> System::Net::WebResponse::GetResponseStrea
 
 响应流。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

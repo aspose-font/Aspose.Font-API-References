@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearThreshold 方法"
+title: "System::Drawing::Imaging::ImageAttributes::ClearThreshold method"
 linktitle: "ClearThreshold"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Imaging::ImageAttributes::ClearThreshold 方法。未在 C++ 中实现。"
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::ClearThreshold(ColorAdjustType t
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [ColorAdjustType](../../coloradjusttype/)
 * Class [ImageAttributes](../)

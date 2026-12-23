@@ -21,7 +21,7 @@ static StringComparerPtr System::StringComparer::get_Ordinal()
 
 指向序数比较器的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [StringComparerPtr](../../stringcomparerptr/)
 * Class [StringComparer](../)

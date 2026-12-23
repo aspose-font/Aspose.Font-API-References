@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::AddHours 方法"
 linktitle: "AddHours"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::AddHours 方法。向时间点添加小时（C++）。"
+description: "System::Globalization::Calendar::AddHours 方法。向 C++ 中的时间点添加小时。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/calendar/addhours/
@@ -26,7 +26,7 @@ virtual DateTime System::Globalization::Calendar::AddHours(DateTime time, int ho
 
 计算完成后的时间点。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

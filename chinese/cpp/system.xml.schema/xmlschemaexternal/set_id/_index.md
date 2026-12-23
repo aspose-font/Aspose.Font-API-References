@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaExternal::set_Id(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaExternal](../)

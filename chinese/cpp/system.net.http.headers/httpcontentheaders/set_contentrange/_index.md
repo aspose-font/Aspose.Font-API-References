@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/set_contentrange/
 ## HttpContentHeaders::set_ContentRange method
 
 
-设置 'Content-Range' 标头的值。
+设置 'Content-Range' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::SharedPtr<ContentRangeHeaderValue> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::Sh
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<ContentRangeHeaderValue\> | 将要设置的值。 |
+| value | System::SharedPtr\<ContentRangeHeaderValue\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ContentRangeHeaderValue](../../contentrangeheadervalue/)

@@ -2,7 +2,7 @@
 title: "System::Timers::ElapsedEventHandler typedef"
 linktitle: "ElapsedEventHandler"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Timers::ElapsedEventHandler typedef。用于处理 C++ 中计时器事件的委托类型。"
+description: "System::Timers::ElapsedEventHandler typedef。用于在 C++ 中处理计时器事件的委托类型。"
 type: docs
 weight: 300
 url: /zh/cpp/system.timers/elapsedeventhandler/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.timers/elapsedeventhandler/
 用于处理计时器事件的委托类型。
 
 ```cpp
-using System::Timers::ElapsedEventHandler =  EventHandler<SharedPtr<ElapsedEventArgs>>
+using System::Timers::ElapsedEventHandler = EventHandler<SharedPtr<ElapsedEventArgs>>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Timers](../)
 * Library [Aspose.Font for C++](../../)

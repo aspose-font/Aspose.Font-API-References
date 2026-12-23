@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontdefinition/get_fontname/
 virtual System::String Aspose::Font::Sources::FontDefinition::get_FontName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FontDefinition](../)

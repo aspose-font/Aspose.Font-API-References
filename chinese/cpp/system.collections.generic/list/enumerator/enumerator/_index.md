@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::List::Enumerator::Enumerator 构造函数"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::Enumerator::Enumerator 构造函数。创建枚举器，以遍历特定列表，在 C++ 中。"
+description: "System::Collections::Generic::List::Enumerator::Enumerator 构造函数。创建遍历特定列表的枚举器（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/list/enumerator/enumerator/
@@ -21,7 +21,7 @@ System::Collections::Generic::List<T>::Enumerator::Enumerator(const ThisPtr &dat
 | --- | --- | --- |
 | data | const ThisPtr\& | [List](../../) 用于遍历。 |
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [List](../../)

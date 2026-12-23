@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Oid::get_FriendlyName 方法"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Oid::get_FriendlyName 方法。获取对象的用户友好名称（在 C++ 中）。"
+description: "System::Security::Cryptography::Oid::get_FriendlyName 方法. 获取 C++ 中对象的友好名称。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/oid/get_friendlyname/
@@ -21,7 +21,7 @@ String System::Security::Cryptography::Oid::get_FriendlyName() const
 
 用户友好对象名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Oid](../)

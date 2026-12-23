@@ -21,7 +21,7 @@ void System::Globalization::DateTimeFormatInfo::set_Calendar(const SharedPtr<Cal
 | --- | --- | --- |
 | value | const SharedPtr\<Calendar\>\& | [Calendar](../../calendar/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Calendar](../../calendar/)

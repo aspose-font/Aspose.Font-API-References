@@ -2,7 +2,7 @@
 title: "System::Uri::GetLeftPart 方法"
 linktitle: "GetLeftPart"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::GetLeftPart 方法。返回当前对象所表示的 URI 的指定部分（在 C++ 中）。"
+description: "System::Uri::GetLeftPart 方法。返回当前对象所表示的 URI 的指定部分（C++）。"
 type: docs
 weight: 2700
 url: /zh/cpp/system/uri/getleftpart/
@@ -25,7 +25,7 @@ String System::Uri::GetLeftPart(UriPartial part)
 
 当前对象所表示的 URI 的指定部分
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [UriPartial](../../uripartial/)

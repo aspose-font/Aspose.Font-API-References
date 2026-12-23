@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent method"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent 方法"
 linktitle: "set_UserAgent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent 方法。设置 ''User-Agent'' 标头的值，使用 C++。"
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent 方法。设置 C++ 中 ''User-Agent'' 标头的值。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
 ## HttpWebClientProtocol::set_UserAgent method
 
 
-设置 'User-Agent' 头部的值。
+设置 'User-Agent' 标头的值。
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(String value)
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebClientProtocol](../)

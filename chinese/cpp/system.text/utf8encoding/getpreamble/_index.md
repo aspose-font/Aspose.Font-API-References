@@ -19,9 +19,9 @@ ArrayPtr<uint8_t> System::Text::UTF8Encoding::GetPreamble() override
 
 ### ReturnValue
 
-如果启用了 UTF-8 标识符输出，则返回包含 BOM 字符的数组，否则返回空数组。
+如果启用了 UTF-8 标识符输出，则返回包含 BOM 字符的数组；否则返回空数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF8Encoding](../)

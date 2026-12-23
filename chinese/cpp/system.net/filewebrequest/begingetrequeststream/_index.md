@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::BeginGetRequestStream 方法"
 linktitle: "BeginGetRequestStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::BeginGetRequestStream 方法。发起异步操作以获取用于向资源写入数据的流（C++）。"
+description: "System::Net::FileWebRequest::BeginGetRequestStream 方法。启动一个异步操作以获取用于向资源写入数据的流，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net/filewebrequest/begingetrequeststream/
@@ -19,19 +19,18 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetRequestStre
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | AsyncCallback | 操作完成时调用的回调函数。 |
+| callback | AsyncCallback | 操作完成时调用的回调函数。 |
 | state | System::SharedPtr\<Object\> | 用户提供的数据，用于唯一标识每个异步操作。 |
 
 ### ReturnValue
 
-一个表示已启动异步操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
+一个表示已启动的异步操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

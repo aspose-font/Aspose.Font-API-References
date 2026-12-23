@@ -21,10 +21,10 @@ enum class EmfType
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | EmfOnly | n/a | [Windows](../../system.windows/) 增强型元文件。包含 GDI 命令。此类型的元文件称为 EMF 文件。 |
-| EmfPlusOnly | n/a | [Windows](../../system.windows/) 增强型元文件 Plus。包含 GDI+ 命令。此类型的元文件称为 EMF+ 文件。 |
+| EmfPlusOnly | n/a | [Windows](../../system.windows/) 增强型元文件 plus。包含 GDI+ 命令。此类型的元文件称为 EMF+ 文件。 |
 | EmfPlusDual | n/a | 双重 [Windows](../../system.windows/) 增强型元文件。包含等效的 GDI 和 GDI+ 命令。此类型的元文件称为 EMF+ 文件。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

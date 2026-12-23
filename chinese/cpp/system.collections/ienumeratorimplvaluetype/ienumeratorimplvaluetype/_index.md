@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/ienumeratorimplvaluetype/ienumeratorimplvaluetyp
 System::Collections::IEnumeratorImplValueType<T>::IEnumeratorImplValueType(System::SharedPtr<System::Collections::Generic::IEnumerator<T>> enumerator)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddString method"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddString 方法"
 linktitle: "AddString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddString method. 将一段文本字符串添加到 C++ 中当前对象所表示的路径。"
+description: "System::Drawing::Drawing2D::GraphicsPath::AddString 方法。将一段文本字符串添加到 C++ 中当前对象所表示的路径中。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/addstring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/addstring/
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Point, const SharedPtr\<StringFormat\>\&) method
 
 
-向当前对象表示的路径添加一串文本。
+将一串文本添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, Point origin, const SharedPtr<StringFormat> &stringFormat)
@@ -20,13 +20,13 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 文本 | const String\& | 要添加的文本 |
-| family | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
-| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式。 |
+| 族 | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
+| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式 |
 | emSize | float | 字符串中每个字符所占的 em 方框的高度 |
 | origin | Point | 指定文本开始的位置 |
 | stringFormat | const SharedPtr\<StringFormat\>\& | 字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -39,7 +39,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, PointF, const SharedPtr\<StringFormat\>\&) method
 
 
-向当前对象表示的路径添加一串文本。
+将一串文本添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, PointF origin, const SharedPtr<StringFormat> &stringFormat)
@@ -49,13 +49,13 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 文本 | const String\& | 要添加的文本 |
-| family | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
-| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式。 |
+| 族 | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
+| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式 |
 | emSize | float | 字符串中每个字符所占的 em 方框的高度 |
 | origin | PointF | 指定文本开始的位置 |
 | stringFormat | const SharedPtr\<StringFormat\>\& | 字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -68,7 +68,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Rectangle, const SharedPtr\<StringFormat\>\&) method
 
 
-向当前对象表示的路径添加一串文本。
+将一串文本添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, Rectangle layoutRect, const SharedPtr<StringFormat> &stringFormat)
@@ -78,13 +78,13 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 文本 | const String\& | 要添加的文本 |
-| family | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
-| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式。 |
+| 族 | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
+| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式 |
 | emSize | float | 字符串中每个字符所占的 em 方框的高度 |
-| layoutRect | 矩形 | 一个包围文本的矩形 |
+| layoutRect | 矩形 | 包围文本的矩形 |
 | stringFormat | const SharedPtr\<StringFormat\>\& | 字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -97,7 +97,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 ## GraphicsPath::AddString(const String\&, const SharedPtr\<FontFamily\>\&, int, float, RectangleF, const SharedPtr\<StringFormat\>\&) method
 
 
-向当前对象表示的路径添加一串文本。
+将一串文本添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, const SharedPtr<FontFamily> &family, int style, float emSize, RectangleF layoutRect, const SharedPtr<StringFormat> &stringFormat)
@@ -107,13 +107,13 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 文本 | const String\& | 要添加的文本 |
-| family | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
-| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式。 |
+| 族 | const SharedPtr\<FontFamily\>\& | 用于绘制文本的字体系列 |
+| style | int | 一个 [FontStyle](../../../system.drawing/fontstyle/) 枚举值，指定要使用的字体样式 |
 | emSize | float | 字符串中每个字符所占的 em 方框的高度 |
-| layoutRect | RectangleF | 一个包围文本的矩形 |
+| layoutRect | RectangleF | 包围文本的矩形 |
 | stringFormat | const SharedPtr\<StringFormat\>\& | 字符串的格式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

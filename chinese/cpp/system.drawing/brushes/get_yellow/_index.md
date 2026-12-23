@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_yellow/
 ## Brushes::get_Yellow method
 
 
-返回十六进制值为 #FFFFFF00 的实心填充颜色。
+返回十六进制值为 #FFFFFF00 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Yellow()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

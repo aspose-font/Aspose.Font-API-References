@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::DeleteSelf 方法"
 linktitle: "DeleteSelf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::DeleteSelf 方法。删除当前节点及其子节点，适用于 C++。"
+description: "System::Xml::XPath::XPathNavigator::DeleteSelf 方法。删除当前节点及其子节点，在 C++ 中实现。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml.xpath/xpathnavigator/deleteself/
@@ -17,7 +17,7 @@ virtual void System::Xml::XPath::XPathNavigator::DeleteSelf()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)

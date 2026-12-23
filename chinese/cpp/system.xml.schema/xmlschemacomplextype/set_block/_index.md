@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexType::set_Block(XmlSchemaDerivationMet
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaDerivationMethod | 要设置的值。 |
+| value | XmlSchemaDerivationMethod | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaComplexType](../)

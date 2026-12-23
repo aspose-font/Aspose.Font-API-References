@@ -13,10 +13,10 @@ url: /zh/cpp/system/arraysegment/get_array/
 
 
 ```cpp
-System::ArrayPtr<T> System::ArraySegment<T>::get_Array()
+System::ArrayPtr<T> System::ArraySegment<T>::get_Array() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [ArraySegment](../)

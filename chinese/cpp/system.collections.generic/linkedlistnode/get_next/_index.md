@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_Next 方法"
+title: "System::Collections::Generic::LinkedListNode::get_Next method"
 linktitle: "get_Next"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::LinkedListNode::get_Next 方法。获取 C++ 中的下一个节点。"
@@ -19,12 +19,11 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 
 ### ReturnValue
 
-指向下一个节点的指针（如果有）或 null。
+指向下一个节点的指针（如果存在），否则为 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [LinkedListNode](../)
 * Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

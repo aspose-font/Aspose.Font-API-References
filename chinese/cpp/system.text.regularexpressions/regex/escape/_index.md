@@ -1,6 +1,6 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Escape 方法"
-linktitle: "转义"
+title: "System::Text::RegularExpressions::Regex::Escape method"
+linktitle: "Esc键"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::RegularExpressions::Regex::Escape 方法。转义特殊字符，以便在 C++ 中将字符串用作模式的一部分。"
 type: docs
@@ -25,7 +25,7 @@ static String System::Text::RegularExpressions::Regex::Escape(const String &str)
 
 [String](../../../system/string/) with escaped special characters.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Regex](../)

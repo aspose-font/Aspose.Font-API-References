@@ -16,9 +16,8 @@ url: /zh/cpp/system/arraysegment/equals/
 bool System::ArraySegment<T>::Equals(ArraySegment<T> obj)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ArraySegment](../)
 * Class [ArraySegment](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -31,10 +30,9 @@ bool System::ArraySegment<T>::Equals(ArraySegment<T> obj)
 virtual bool System::ArraySegment<T>::Equals(System::SharedPtr<Object> obj) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [ArraySegment](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/urischeme/schemedelimiter/
 static const String System::Net::UriScheme::SchemeDelimiter
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UriScheme](../)
 * Namespace [System::Net](../../)

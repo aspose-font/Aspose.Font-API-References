@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::set_CurrentUICulture 方法"
 linktitle: "set_CurrentUICulture"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo::set_CurrentUICulture 方法。设置 C++ 中当前线程的 UI 区域性。"
+description: "System::Globalization::CultureInfo::set_CurrentUICulture method. 在 C++ 中设置当前线程的 UI 区域性。"
 type: docs
 weight: 4700
 url: /zh/cpp/system.globalization/cultureinfo/set_currentuiculture/
@@ -19,9 +19,9 @@ static void System::Globalization::CultureInfo::set_CurrentUICulture(const Cultu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const CultureInfoPtr\& | 区域对象。 |
+| value | const CultureInfoPtr\& | 区域对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

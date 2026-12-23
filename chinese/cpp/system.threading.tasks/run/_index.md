@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/run/
 ## System::Threading::Tasks::Run(const Action<>\&) method
 
 
-将指定的工作排入线程池执行，并返回该工作的 [Task](../task/) 句柄。
+将指定的工作排入线程池执行，并返回一个指向该工作的 [Task](../task/) 句柄。
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action)
@@ -25,7 +25,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 
 一个表示已排入线程池执行的工作的 [Task](../task/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../system/taskptr/)
 * Typedef [Action](../../system/action/)
@@ -34,7 +34,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 ## System::Threading::Tasks::Run(const Action<>\&, const CancellationToken\&) method
 
 
-将指定的工作排入线程池执行，并返回该工作的 [Task](../task/) 句柄。
+将指定的工作排入线程池执行，并返回一个指向该工作的 [Task](../task/) 句柄。
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action, const CancellationToken &cancellationToken)
@@ -50,7 +50,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 
 一个表示已排入线程池执行的工作的 [Task](../task/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../system/taskptr/)
 * Typedef [Action](../../system/action/)
@@ -69,13 +69,13 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| function | const Func\<TaskPtr\>\& | 要异步执行的工作，该工作返回一个 [Task](../task/)。 |
+| function | const Func\<TaskPtr\>\& | 要异步执行的工作，它返回一个 [Task](../task/)。 |
 
 ### ReturnValue
 
 一个表示函数返回的 [Task](../task/) 代理的 [Task](../task/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../system/taskptr/)
 * Class [Func](../../system/func/)
@@ -84,7 +84,7 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 ## System::Threading::Tasks::Run(const Func\<TResult\>\&) method
 
 
-将指定的工作排入线程池执行，并返回一个用于该工作的 [Task<TResult>](../task/) 句柄。
+将指定的工作排入线程池执行，并返回一个指向该工作的 [Task<TResult>](../task/) 句柄。
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const Func<TResult> &function)
@@ -93,17 +93,17 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const
 
 | 参数 | 描述 |
 | --- | --- |
-| TResult | 任务返回的结果的类型。 |
+| TResult | 任务返回的结果类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 函数 | const Func\\<TResult\\>\\& | 要异步执行的工作。 |
+| function | const Func\<TResult\>\& | 要异步执行的工作。 |
 
 ### ReturnValue
 
 一个表示已排入线程池执行的工作的 [Task<TResult>](../task/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [RTaskPtr](../../system/rtaskptr/)
 * Class [Func](../../system/func/)

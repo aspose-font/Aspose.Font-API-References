@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PenType 枚举"
 linktitle: "PenType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PenType 枚举。指定 C++ 中填充 Pen 对象使用的类型。"
+description: "System::Drawing::Drawing2D::PenType 枚举。指定在 C++ 中填充 Pen 对象使用的类型。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.drawing.drawing2d/pentype/
@@ -26,7 +26,7 @@ enum class PenType
 | PathGradient | 3 | 路径渐变填充。 |
 | LinearGradient | 4 | 线性渐变填充。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

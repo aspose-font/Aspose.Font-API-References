@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Windows::Forms::Control::ControlCollection::Remove 方法。 在 C++ 中从集合中移除控件。"
 type: docs
@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/remove/
 virtual bool System::Windows::Forms::Control::ControlCollection::Remove(const System::SharedPtr<Control> &value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
 * Class [Control](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace 方法"
 linktitle: "MoveToNextNamespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace 方法。 将 XPathNavigator 移动到 C++ 中的下一个命名空间节点。"
+description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace 方法。将 XPathNavigator 移动到下一个命名空间节点（C++）。"
 type: docs
 weight: 6200
 url: /zh/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
@@ -21,7 +21,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 
 **true** if the [XPathNavigator](../) is successful moving to the next namespace node; otherwise, **false**. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 ## XPathNavigator::MoveToNextNamespace(XPathNamespaceScope) method
 
 
-当在派生类中重写时，将 [XPathNavigator](../) 移动到匹配指定的 [XPathNamespaceScope](../../xpathnamespacescope/) 的下一个命名空间节点。
+当在派生类中被重写时，将 [XPathNavigator](../) 移动到匹配指定的 [XPathNamespaceScope](../../xpathnamespacescope/) 的下一个命名空间节点。
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamespaceScope namespaceScope)=0
@@ -38,13 +38,13 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamesp
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | 一个描述命名空间范围的 [XPathNamespaceScope](../../xpathnamespacescope/) 值。 |
+| namespaceScope | XPathNamespaceScope | 描述命名空间范围的 [XPathNamespaceScope](../../xpathnamespacescope/) 值。 |
 
 ### ReturnValue
 
 **true** if the [XPathNavigator](../) is successful moving to the next namespace node; otherwise, **false**. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Enum [XPathNamespaceScope](../../xpathnamespacescope/)
 * Class [XPathNavigator](../)

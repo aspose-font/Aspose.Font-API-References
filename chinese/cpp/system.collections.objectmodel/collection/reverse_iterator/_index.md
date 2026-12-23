@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.objectmodel/collection/reverse_iterator/
 typedef reverse_iterator_prototype<T> System::Collections::ObjectModel::Collection< T >::reverse_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

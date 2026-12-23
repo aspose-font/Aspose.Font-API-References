@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal 方法"
+title: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal method"
 linktitle: "get_KeysInternal"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal 方法。获取包装集合以在 C++ 中访问字典键。"
@@ -21,7 +21,7 @@ virtual SharedPtr<typename ThisType::KeyCollection> System::Collections::Concurr
 
 新创建的集合，用于包装集合的键。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Typedef [KeyCollection](../../../system.collections.generic/dictionary/keycollection/)

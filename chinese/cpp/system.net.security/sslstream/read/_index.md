@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Security::SslStream::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::Read 方法。读取流中指定数量的字节，并将它们写入 C++ 中指定的字节数组。"
+description: "System::Net::Security::SslStream::Read 方法. 读取流中指定数量的字节并将它们写入指定的字节数组（C++）。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.net.security/sslstream/read/
@@ -27,7 +27,7 @@ int32_t System::Net::Security::SslStream::Read(const ArrayPtr<uint8_t> &buffer, 
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SslStream](../)
@@ -53,7 +53,7 @@ int32_t System::Net::Security::SslStream::Read(const System::Details::ArrayView<
 
 读取的字节数
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

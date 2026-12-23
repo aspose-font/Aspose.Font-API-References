@@ -21,7 +21,7 @@ char16_t System::Xml::XmlTextReader::get_QuoteChar() override
 
 用于包围属性节点值的引号字符（\" 或 '）。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

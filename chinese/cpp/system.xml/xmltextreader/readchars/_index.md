@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/readchars/
 ## XmlTextReader::ReadChars method
 
 
-将元素的文本内容读取到字符缓冲区中。此方法旨在通过连续调用来读取大规模嵌入文本流。
+将元素的文本内容读取到字符缓冲区中。此方法旨在通过连续调用来读取大规模的嵌入式文本流。
 
 ```cpp
 int32_t System::Xml::XmlTextReader::ReadChars(const ArrayPtr<char16_t> &buffer, int32_t index, int32_t count)
@@ -19,15 +19,15 @@ int32_t System::Xml::XmlTextReader::ReadChars(const ArrayPtr<char16_t> &buffer, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char16_t\>\& | 用于写入文本内容的缓冲区的字符数组。 |
+| buffer | const ArrayPtr\<char16_t\>\& | 用于写入文本内容的字符数组缓冲区。 |
 | 索引 | int32_t | 方法可以开始写入文本内容的 **buffer** 中的位置。 |
-| count | int32_t | 写入 **buffer** 的字符数。 |
+| count | int32_t | 写入 **buffer** 的字符数量。 |
 
 ### ReturnValue
 
-读取的字符数。如果读取器未定位在元素上或当前上下文中没有更多文本内容可返回，则可能为 0。
+读取的字符数。如果读取器未定位在元素上，或在当前上下文中没有更多文本内容可返回，则该值可能为 0。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlTextReader](../)

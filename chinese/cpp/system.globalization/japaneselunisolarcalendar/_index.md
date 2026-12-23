@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::JapaneseLunisolarCalendar 类"
+title: "System::Globalization::JapaneseLunisolarCalendar class"
 linktitle: "JapaneseLunisolarCalendar"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::JapaneseLunisolarCalendar 类。日本阴阳历。未实现。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
@@ -38,7 +38,7 @@ class JapaneseLunisolarCalendar : public System::Globalization::EastAsianLunisol
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [JapaneseEra](./japaneseera/) | 当前日本纪元。 |
-## 另见
+## 另请参阅
 
 * Class [EastAsianLunisolarCalendar](../eastasianlunisolarcalendar/)
 * Namespace [System::Globalization](../)

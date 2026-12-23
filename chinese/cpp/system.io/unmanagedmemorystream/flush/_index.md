@@ -2,7 +2,7 @@
 title: "System::IO::UnmanagedMemoryStream::Flush 方法"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::UnmanagedMemoryStream::Flush 方法。 在 C++ 中不执行任何操作。"
+description: "System::IO::UnmanagedMemoryStream::Flush 方法。在 C++ 中不执行任何操作。"
 type: docs
 weight: 200
 url: /zh/cpp/system.io/unmanagedmemorystream/flush/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/unmanagedmemorystream/flush/
 virtual void System::IO::UnmanagedMemoryStream::Flush() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UnmanagedMemoryStream](../)
 * Namespace [System::IO](../../)

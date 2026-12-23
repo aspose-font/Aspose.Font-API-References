@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.glyphs/glyphideventhandler/
 
 
 ```cpp
-using Aspose::Font::Glyphs::GlyphIdEventHandler =  System::MulticastDelegate<void(System::SharedPtr<System::Object>, System::SharedPtr<Aspose::Font::Glyphs::GlyphIdEventArgs>)>
+using Aspose::Font::Glyphs::GlyphIdEventHandler = System::MulticastDelegate<void(const System::SharedPtr<System::Object>&, const System::SharedPtr<Aspose::Font::Glyphs::GlyphIdEventArgs>&)>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Glyphs](../)
 * Library [Aspose.Font for C++](../../)

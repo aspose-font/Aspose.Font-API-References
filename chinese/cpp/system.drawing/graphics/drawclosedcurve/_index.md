@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawClosedCurve 方法"
 linktitle: "DrawClosedCurve"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::DrawClosedCurve 方法。使用指定的笔在 C++ 中绘制闭合样条曲线。"
+description: "System::Drawing::Graphics::DrawClosedCurve 方法。 在 C++ 中使用指定的笔绘制封闭样条。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing/graphics/drawclosedcurve/
@@ -24,7 +24,7 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 | 张力 | float | 指定样条曲线张力的值 |
 | 填充模式 | Drawing2D::FillMode | IGNORED |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -51,7 +51,7 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 | 张力 | float | 指定样条曲线张力的值 |
 | 填充模式 | Drawing2D::FillMode | IGNORED |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

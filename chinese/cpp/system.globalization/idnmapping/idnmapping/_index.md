@@ -20,7 +20,7 @@ System::Globalization::IdnMapping::IdnMapping()
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
@@ -34,9 +34,8 @@ System::Globalization::IdnMapping::IdnMapping()
 System::Globalization::IdnMapping::IdnMapping(const IdnMapping &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

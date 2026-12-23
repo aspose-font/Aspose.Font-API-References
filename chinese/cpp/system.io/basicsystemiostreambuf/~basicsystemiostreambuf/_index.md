@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf 方法"
 linktitle: "~BasicSystemIOStreamBuf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf 方法。C++ 中的析构函数。"
+description: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf 方法。 C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.io/basicsystemiostreambuf/~basicsystemiostreambuf/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/basicsystemiostreambuf/~basicsystemiostreambuf/
 virtual System::IO::BasicSystemIOStreamBuf<Elem, Traits>::~BasicSystemIOStreamBuf() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)

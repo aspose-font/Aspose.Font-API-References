@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar 类"
 linktitle: "UmAlQuraCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::UmAlQuraCalendar 类。Um Al Qura 日历。未实现。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
+description: "System::Globalization::UmAlQuraCalendar 类。Um Al Qura 日历。未实现。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.globalization/umalquracalendar/
@@ -34,14 +34,14 @@ class UmAlQuraCalendar : public System::Globalization::Calendar
 | virtual [IsLeapMonth](./isleapmonth/)(int, int) const | 检查该月是否为闰月。 |
 | [IsLeapYear](./isleapyear/)(int, int) const override | 检查该年是否为闰年。 |
 | virtual [IsLeapYear](./isleapyear/)(int) const | 检查该年是否为闰年。 |
-| [set_TwoDigitYearMax](./set_twodigityearmax/)(int) override | 设置可以用两位数字表示的最后一年。 |
+| [set_TwoDigitYearMax](./set_twodigityearmax/)(int) override | 设置可用两位数表示的最后一年。 |
 | [UmAlQuraCalendar](./umalquracalendar/)() | 构造函数。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
 | static constexpr [UmAlQuraEra](./umalquraera/) | 当前 UmAlQura 纪元。 |
-## 另见
+## 另请参阅
 
 * Class [Calendar](../calendar/)
 * Namespace [System::Globalization](../)

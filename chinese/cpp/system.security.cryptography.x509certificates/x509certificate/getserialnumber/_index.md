@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber 方法"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber method"
 linktitle: "GetSerialNumber"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber 方法。 在 C++ 中以字节数组形式获取证书的序列号。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber 方法。 在 C++ 中从证书获取序列号，以字节数组形式。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getserialnumber/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/getse
 ## X509Certificate::GetSerialNumber method
 
 
-以字节数组形式获取证书的序列号。
+获取证书的序列号，字节数组形式。
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber() const
@@ -21,7 +21,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 [Byte](../../../system/byte/) representation of certificate serial number.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.licensing/iventurelicensetarget/getventurelicense/
 virtual System::SharedPtr<VentureLicense> Aspose::Font::Licensing::IVentureLicenseTarget::GetVentureLicense()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IVentureLicenseTarget](../)

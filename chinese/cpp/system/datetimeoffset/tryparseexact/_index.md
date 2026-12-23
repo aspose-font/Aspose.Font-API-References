@@ -22,21 +22,20 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 | input | const String\& | [String](../../string/) 用于转换。 |
 | 格式 | const ArrayPtr\<String\>\& | 格式字符串数组。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 格式提供程序。 |
-| styles | Globalization::DateTimeStyles | 日期和时间格式化样式。 |
-| result | DateTimeOffset\& | [DateTimeOffset](../) 与 **input** 等价。 |
+| 样式 | Globalization::DateTimeStyles | 日期和时间的格式化样式。 |
+| result | DateTimeOffset\& | [DateTimeOffset](../) 等价于 **input** 的对象。 |
 
 ### ReturnValue
 
 如果 **input** 转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -55,20 +54,19 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 | input | const String\& | [String](../../string/) 用于转换。 |
 | 格式 | const String\& | 格式字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 格式提供程序。 |
-| styles | Globalization::DateTimeStyles | 日期和时间格式化样式。 |
-| result | DateTimeOffset\& | [DateTimeOffset](../) 与 **input** 等价。 |
+| 样式 | Globalization::DateTimeStyles | 日期和时间的格式化样式。 |
+| result | DateTimeOffset\& | [DateTimeOffset](../) 等价于 **input** 的对象。 |
 
 ### ReturnValue
 
 如果 **input** 转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

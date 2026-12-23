@@ -4,7 +4,7 @@ linktitle: "X509KeyUsageFlags"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Security::Cryptography::X509Certificates::X509KeyUsageFlags 枚举。定义在 C++ 中证书密钥的使用方式。"
 type: docs
-weight: 2200
+weight: 2500
 url: /zh/cpp/system.security.cryptography.x509certificates/x509keyusageflags/
 ---
 ## X509KeyUsageFlags enum
@@ -31,7 +31,7 @@ enum class X509KeyUsageFlags : int32_t
 | DigitalSignature | 128 | 密钥可用作数字签名。 |
 | DecipherOnly | 32768 | 密钥只能用于解密。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography::X509Certificates](../)
 * Library [Aspose.Font for C++](../../)

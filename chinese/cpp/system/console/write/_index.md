@@ -1,10 +1,10 @@
 ---
-title: "System::Console::Write 方法"
-linktitle: "Write"
+title: "System::Console::Write method"
+linktitle: "写入"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Console::Write 方法。将 bool 值的字符串表示输出到 C++ 中的标准输出流。"
 type: docs
-weight: 1000
+weight: 1100
 url: /zh/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
@@ -19,9 +19,9 @@ static void System::Console::Write(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要输出的值 |
+| value | bool | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -38,9 +38,9 @@ static void System::Console::Write(char_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要输出的值 |
+| value | char_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -48,7 +48,7 @@ static void System::Console::Write(char_t value)
 ## Console::Write(const ArrayPtr\<char_t\>\&) method
 
 
-将指定字符数组的字符串表示形式输出到标准输出流。
+将指定字符数组的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer)
@@ -59,7 +59,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 要输出的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Console](../)
@@ -68,7 +68,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 ## Console::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-将指定字符数组的指定范围的字符串表示形式输出到标准输出流。
+将指定字符数组的指定范围的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -78,10 +78,10 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 字符数组 |
-| 索引 | int32_t | 要输出的范围在数组中的起始索引 |
-| count | int32_t | 要输出的范围中的元素数量 |
+| 索引 | int32_t | 数组中输出范围开始的索引 |
+| count | int32_t | 要输出的范围内的元素数量 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Console](../)
@@ -96,7 +96,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 static void System::Console::Write(const char *)=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -113,9 +113,9 @@ static void System::Console::Write(const char_t *value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const char_t * | 要输出的 C 字符串 |
+| value | const char_t * | 要输出的 C 字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -132,9 +132,9 @@ static void System::Console::Write(const Decimal &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const Decimal\& | 要输出的值 |
+| value | const Decimal\& | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../decimal/)
 * Class [Console](../)
@@ -156,9 +156,9 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| object | const SharedPtr\<T\>\& | 要输出的 [Object](../../object/) |
+| object | const SharedPtr\<T\>\& | [Object](../../object/) 要输出 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Console](../)
@@ -167,7 +167,7 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 ## Console::Write(const String\&, Args\&&...) method
 
 
-将指定参数按指定格式格式化后的字符串表示形式输出到标准输出流。
+将指定参数按指定格式格式化后的字符串表示输出到标准输出流。
 
 ```cpp
 template<class...> static void System::Console::Write(const String &format, Args &&... args)
@@ -181,9 +181,9 @@ template<class...> static void System::Console::Write(const String &format, Args
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | const String\& | 字符串格式 |
-| args | Args\\&&... | 要输出的值 |
+| args | Args\&&... | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Console](../)
@@ -201,9 +201,9 @@ static void System::Console::Write(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要输出的字符串对象 |
+| value | const String\& | 要输出的字符串对象 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Console](../)
@@ -221,9 +221,9 @@ static void System::Console::Write(const TypeInfo &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const TypeInfo\& | 要输出的值 |
+| value | const TypeInfo\& | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [Console](../)
@@ -232,7 +232,7 @@ static void System::Console::Write(const TypeInfo &value)
 ## Console::Write(double) method
 
 
-将双精度浮点值的字符串表示形式输出到标准输出流。
+将双精度浮点值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(double value)
@@ -241,9 +241,9 @@ static void System::Console::Write(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 要输出的值 |
+| value | double | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -251,7 +251,7 @@ static void System::Console::Write(double value)
 ## Console::Write(float) method
 
 
-将单精度浮点值的字符串表示形式输出到标准输出流。
+将单精度浮点值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(float value)
@@ -260,9 +260,9 @@ static void System::Console::Write(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要输出的值 |
+| value | float | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -270,7 +270,7 @@ static void System::Console::Write(float value)
 ## Console::Write(int32_t) method
 
 
-将 32 位整数值的字符串表示形式输出到标准输出流。
+将 32 位整数值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(int32_t value)
@@ -279,9 +279,9 @@ static void System::Console::Write(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要输出的值 |
+| value | int32_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -289,7 +289,7 @@ static void System::Console::Write(int32_t value)
 ## Console::Write(int64_t) method
 
 
-将 64 位整数值的字符串表示形式输出到标准输出流。
+将 64 位整数值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(int64_t value)
@@ -298,9 +298,9 @@ static void System::Console::Write(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要输出的值 |
+| value | int64_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -308,7 +308,7 @@ static void System::Console::Write(int64_t value)
 ## Console::Write(uint32_t) method
 
 
-将无符号 32 位整数值的字符串表示形式输出到标准输出流。
+将无符号 32 位整数值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(uint32_t value)
@@ -317,9 +317,9 @@ static void System::Console::Write(uint32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint32_t | 要输出的值 |
+| value | uint32_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -327,7 +327,7 @@ static void System::Console::Write(uint32_t value)
 ## Console::Write(uint64_t) method
 
 
-将无符号 64 位整数值的字符串表示形式输出到标准输出流。
+将无符号 64 位整数值的字符串表示输出到标准输出流。
 
 ```cpp
 static void System::Console::Write(uint64_t value)
@@ -336,9 +336,9 @@ static void System::Console::Write(uint64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint64_t | 要输出的值 |
+| value | uint64_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)

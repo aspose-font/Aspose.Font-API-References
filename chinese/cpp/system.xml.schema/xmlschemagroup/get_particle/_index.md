@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaGroupBase> System::Xml::Schema::XmlSchemaGroup::get_Particle(
 
 以下类之一：[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaGroupBase](../../xmlschemagroupbase/)

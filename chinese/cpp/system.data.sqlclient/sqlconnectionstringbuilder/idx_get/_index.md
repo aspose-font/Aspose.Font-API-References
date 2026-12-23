@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::idx_get 方法。RTTI 信息（C++）。"
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::idx_get 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 800
 url: /zh/cpp/system.data.sqlclient/sqlconnectionstringbuilder/idx_get/
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | String | 项键。 |
+| key | 字符串 | 项键。 |
 
 ### ReturnValue
 
@@ -27,8 +27,8 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 ## 备注
 
 
-获取键对象。
-## 另见
+获取键控对象。
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [String](../../../system/string/)

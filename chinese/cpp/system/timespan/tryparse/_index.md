@@ -16,12 +16,11 @@ url: /zh/cpp/system/timespan/tryparse/
 static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Globalization::CultureInfo> &culture, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,12 +33,11 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -61,14 +59,13 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -81,17 +78,16 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 static bool System::TimeSpan::TryParse(const String &input, std::nullptr_t, TimeSpan &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, TimeSpan\&) method
 
 
-将字符串转换为等效的 [TimeSpan](../) 对象，并返回转换结果。
+将字符串转换为等效的 [TimeSpan](../) 对象并返回转换结果。
 
 ```cpp
 static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
@@ -105,12 +101,11 @@ static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
 
 ### ReturnValue
 
-如果字符串成功转换则为 True；否则为 false。
+如果字符串转换成功，则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::DateTime::ToBinary 方法"
 linktitle: "ToBinary"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::ToBinary 方法。序列化当前对象（C++）。"
+description: "System::DateTime::ToBinary 方法。对当前对象进行序列化（在 C++ 中）。"
 type: docs
 weight: 4300
 url: /zh/cpp/system/datetime/tobinary/
@@ -21,7 +21,7 @@ int64_t System::DateTime::ToBinary() const
 
 表示当前对象的无符号 64 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../)
 * Namespace [System](../../)

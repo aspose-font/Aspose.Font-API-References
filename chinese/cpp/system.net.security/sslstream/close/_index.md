@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::Close 方法"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::Close 方法。关闭 C++ 中的流。"
+description: "System::Net::Security::SslStream::Close 方法。关闭流（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.security/sslstream/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.security/sslstream/close/
 void System::Net::Security::SslStream::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

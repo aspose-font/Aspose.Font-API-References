@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/reference/get_digestmethod/
 String System::Security::Cryptography::Xml::Reference::get_DigestMethod()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Reference](../)

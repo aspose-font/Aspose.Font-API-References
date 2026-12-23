@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/one/
 static const Decimal System::Decimal::One
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

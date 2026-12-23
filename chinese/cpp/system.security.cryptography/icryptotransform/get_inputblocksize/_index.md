@@ -21,7 +21,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::get_InputBlockSize
 
 输入块中的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [ICryptoTransform](../)
 * Namespace [System::Security::Cryptography](../../)

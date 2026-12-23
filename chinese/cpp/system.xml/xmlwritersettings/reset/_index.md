@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::Reset 方法"
 linktitle: "Reset"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriterSettings::Reset 方法。在 C++ 中将设置类的成员重置为其默认值。"
+description: "System::Xml::XmlWriterSettings::Reset 方法。将设置类的成员重置为其在 C++ 中的默认值。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmlwritersettings/reset/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmlwritersettings/reset/
 void System::Xml::XmlWriterSettings::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)

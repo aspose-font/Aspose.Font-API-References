@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr typedef。 在 C++ 中的指针类型。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Ptr typedef。 C++ 中的指针类型。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/ptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/ptr/
 typedef SharedPtr<X509Certificate> System::Security::Cryptography::X509Certificates::X509Certificate::Ptr
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

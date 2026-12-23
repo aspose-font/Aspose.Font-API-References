@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::RegionData::RegionData 构造函数"
 linktitle: "RegionData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::RegionData::RegionData 构造函数。构造一个 RegionData 类的新实例，并使用指定的数据进行初始化（C++）。"
+description: "System::Drawing::Drawing2D::RegionData::RegionData 构造函数. 在 C++ 中构造 RegionData 类的新实例并使用指定的数据进行初始化。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/regiondata/regiondata/
@@ -21,7 +21,7 @@ System::Drawing::Drawing2D::RegionData::RegionData(const ArrayPtr<uint8_t> &data
 | --- | --- | --- |
 | 数据 | const ArrayPtr\<uint8_t\>\& | 一个包含定义区域数据的字节数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RegionData](../)

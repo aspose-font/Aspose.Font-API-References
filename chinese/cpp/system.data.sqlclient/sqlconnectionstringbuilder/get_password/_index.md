@@ -21,7 +21,7 @@ String System::Data::SqlClient::SqlConnectionStringBuilder::get_Password() const
 
 密码字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SqlConnectionStringBuilder](../)

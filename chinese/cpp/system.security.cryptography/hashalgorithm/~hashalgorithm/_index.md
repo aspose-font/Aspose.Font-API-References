@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm method"
+title: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm 方法"
 linktitle: "~HashAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm method. 在 C++ 中的析构函数。"
+description: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm 方法。C++ 中的析构函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/hashalgorithm/~hashalgorithm/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/hashalgorithm/~hashalgorithm/
 virtual System::Security::Cryptography::HashAlgorithm::~HashAlgorithm()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

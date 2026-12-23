@@ -19,15 +19,14 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) 以进行移动 |
+| right | BasicSystemIStreamWrapper\&& | [Object](../../../system/object/) 待移动 |
 
 ### ReturnValue
 
 *this
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,9 +39,8 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>::operator=(const BasicSystemIStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

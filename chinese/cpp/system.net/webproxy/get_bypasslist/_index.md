@@ -21,7 +21,7 @@ System::ArrayPtr<String> System::Net::WebProxy::get_BypassList()
 
 不使用代理服务器的地址列表。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

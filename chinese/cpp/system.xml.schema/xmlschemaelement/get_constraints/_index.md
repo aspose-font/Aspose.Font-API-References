@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_Constraints 方法"
 linktitle: "get_Constraints"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Constraints 方法。返回元素上约束的集合（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaElement::get_Constraints 方法。返回元素上约束的集合（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemaelement/get_constraints/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaElement::get_
 
 约束的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

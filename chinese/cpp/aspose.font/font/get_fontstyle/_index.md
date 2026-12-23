@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font/font/get_fontstyle/
 ## Font::get_FontStyle method
 
 
-获取 [Font](../) 样式。这是一个在通用类型中计算并表示的值。
+获取 [Font](../) 样式。这是一个计算并以通用类型表示的值。
 
 ```cpp
 Aspose::Font::FontStyle Aspose::Font::Font::get_FontStyle() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)

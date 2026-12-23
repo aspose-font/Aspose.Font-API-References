@@ -1,8 +1,8 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection 类"
-linktitle: "控件集合"
+linktitle: "ControlCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Windows::Forms::Control::ControlCollection 类。控件的集合。在 C++ 中未实现。"
+description: "System::Windows::Forms::Control::ControlCollection 类。控件集合。未在 C++ 中实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.windows.forms/control/controlcollection/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/
 ## ControlCollection class
 
 
-控件的集合。未实现。
+控件集合。未实现。
 
 ```cpp
 class ControlCollection : public System::Collections::Generic::IList<System::SharedPtr<Control>>
@@ -22,12 +22,12 @@ class ControlCollection : public System::Collections::Generic::IList<System::Sha
 | --- | --- |
 | [Add](./add/)(const System::SharedPtr\<Control\>\&) override | 向集合中添加控件。 |
 | virtual [AddRange](./addrange/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>) | 向集合中添加多个控件。 |
-| [Clear](./clear/)() override | 删除集合中的所有控件。 |
-| [Contains](./contains/)(const System::SharedPtr\<Control\>\&) const override | 检查特定控件是否存在于集合中。 |
+| [Clear](./clear/)() override | 从集合中删除所有控件。 |
+| [Contains](./contains/)(const System::SharedPtr\<Control\>\&) const override | 检查集合中是否存在特定控件。 |
 | virtual [ContainsKey](./containskey/)(System::String) const | 检查集合中是否存在具有特定名称的控件。 |
 | [ControlCollection](./controlcollection/)(const System::SharedPtr\<Control\>\&) | 构造函数。 |
 | [CopyTo](./copyto/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>, int) override | 将集合内容复制到现有数组元素中。 |
-| [Find](./find/)(const System::String\&, bool) const | 在集合中查找指定名称的控件。可选地递归检查包含的控件的集合。 |
+| [Find](./find/)(const System::String\&, bool) const | 在集合中查找指定名称的控件。可选地递归检查包含的控件集合。 |
 | [get_Count](./get_count/)() const override | 获取集合中控件的数量。 |
 | [get_Owner](./get_owner/)() const | 获取集合的拥有者控件。 |
 | [GetChildIndex](./getchildindex/)(const System::SharedPtr\<Control\>\&) const | 查找特定控件。 |
@@ -44,7 +44,7 @@ class ControlCollection : public System::Collections::Generic::IList<System::Sha
 | [RemoveAt](./removeat/)(int) override | 从集合中移除控件。 |
 | virtual [RemoveByKey](./removebykey/)(System::String) | 从集合中移除控件。 |
 | virtual [SetChildIndex](./setchildindex/)(const System::SharedPtr\<Control\>\&, int) | 将控件移动到新位置。 |
-## 另见
+## 另请参阅
 
 * Class [IList](../../../system.collections.generic/ilist/)
 * Class [Control](../)

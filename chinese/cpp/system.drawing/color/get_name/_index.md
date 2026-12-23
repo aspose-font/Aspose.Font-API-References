@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/color/get_name/
 ## Color::get_Name method
 
 
-返回当前对象表示的颜色的名称。
+返回当前对象所表示的颜色名称。
 
 ```cpp
 String System::Drawing::Color::get_Name() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Color](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName 方法"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName 方法。返回此类型通过限制派生的复杂类型的名称（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName 方法。返回此类型通过限制派生的复合类型的名称（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypename/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypena
 ## XmlSchemaComplexContentRestriction::get_BaseTypeName method
 
 
-返回此类型通过限制派生的复合类型的名称。
+返回此类型通过限制派生的复杂类型的名称。
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName()
@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentRestrict
 
 ### ReturnValue
 
-此类型通过限制派生的复杂类型的名称。
+此类型通过限制派生的复合类型的名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

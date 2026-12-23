@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames(const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 包含缩写月份名称的数组，以一月开始。 |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 缩写月份名称的数组，以一月开始。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

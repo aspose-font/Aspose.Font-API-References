@@ -16,7 +16,7 @@ url: /zh/cpp/system/iformattable/tostring/
 virtual String System::IFormattable::ToString(String format, SharedPtr<IFormatProvider> formatProvider)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName 方法"
 linktitle: "GetAbbreviatedEraName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName 方法. 在 C++ 中获取缩写的纪元名称。"
+description: "System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName 方法。获取 C++ 中的缩写时代名称。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.globalization/datetimeformatinfo/getabbreviatederaname/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/getabbreviatederaname/
 ## DateTimeFormatInfo::GetAbbreviatedEraName method
 
 
-获取纪元的缩写名称。
+获取缩写纪元名称。
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName(int era) const
@@ -19,13 +19,13 @@ String System::Globalization::DateTimeFormatInfo::GetAbbreviatedEraName(int era)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 纪元 | int | 要获取名称的纪元。 |
+| 纪元 | int | 要获取名称的时代。 |
 
 ### ReturnValue
 
-纪元名称。
+时代名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

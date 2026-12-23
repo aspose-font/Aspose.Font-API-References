@@ -2,7 +2,7 @@
 title: "System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer 构造函数"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer 构造函数。 在 C++ 中的构造函数。"
+description: "System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer 构造函数。C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/decoderexceptionfallbackbuffer/decoderexceptionfallbackbuffer/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/decoderexceptionfallbackbuffer/decoderexceptionfallback
 System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DecoderExceptionFallbackBuffer](../)
 * Namespace [System::Text](../../)

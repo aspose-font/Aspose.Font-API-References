@@ -21,7 +21,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::get_PublicOnly() 
 
 如果存在公钥且不存在私钥，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

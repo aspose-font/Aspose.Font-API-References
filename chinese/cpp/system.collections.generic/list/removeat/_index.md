@@ -19,9 +19,9 @@ void System::Collections::Generic::List<T>::RemoveAt(int index) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要删除项的索引位置。 |
+| index | int | [Index](../../../system/index/) 用于删除项。 |
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

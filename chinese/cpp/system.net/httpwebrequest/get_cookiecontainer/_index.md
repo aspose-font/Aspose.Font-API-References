@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_CookieContainer 方法"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_CookieContainer 方法。获取与当前 Web 请求关联的 Cookie 容器（C++）。"
+description: "System::Net::HttpWebRequest::get_CookieContainer 方法。获取与当前 Web 请求关联的 Cookie 容器（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net/httpwebrequest/get_cookiecontainer/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::Net::CookieContainer> System::Net::HttpWebRequ
 
 与当前 Web 请求关联的 Cookie 容器。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieContainer](../../cookiecontainer/)

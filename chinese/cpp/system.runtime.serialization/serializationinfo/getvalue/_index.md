@@ -19,10 +19,10 @@ System::SharedPtr<System::Object> System::Runtime::Serialization::SerializationI
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const System::String\& | 要检索的值关联的名称。 |
+| name | const System::String\& | 要检索的值关联的名称。 |
 | 类型 | const System::TypeInfo\& | 要检索的值的类型。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

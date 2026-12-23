@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Read 方法"
-linktitle: "Read"
+title: "System::Security::Cryptography::CryptoStream::Read method"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CryptoStream::Read 方法。从流读取数据（C++）。"
+description: "System::Security::Cryptography::CryptoStream::Read method。读取 C++ 中流的数据。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography/cryptostream/read/
@@ -27,7 +27,7 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_
 
 实际读取的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [CryptoStream](../)
@@ -53,7 +53,7 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const System::Details
 
 实际读取的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

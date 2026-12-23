@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ISet::~ISet method"
+title: "System::Collections::Generic::ISet::~ISet 方法"
 linktitle: "~ISet"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::ISet::~ISet 方法。C++ 中的析构函数。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/iset/~iset/
 virtual System::Collections::Generic::ISet<T>::~ISet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ISet](../)
 * Namespace [System::Collections::Generic](../../)

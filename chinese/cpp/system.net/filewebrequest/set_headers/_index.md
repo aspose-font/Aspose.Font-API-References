@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::set_Headers 方法"
 linktitle: "set_Headers"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::set_Headers 方法。设置 HTTP 头集合（C++）。"
+description: "System::Net::FileWebRequest::set_Headers 方法。设置 C++ 中的 HTTP 头集合。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.net/filewebrequest/set_headers/
@@ -19,9 +19,9 @@ void System::Net::FileWebRequest::set_Headers(System::SharedPtr<WebHeaderCollect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<WebHeaderCollection\> | 要设置的 HTTP 标头集合。 |
+| value | System::SharedPtr\<WebHeaderCollection\> | 要设置的 HTTP 标头集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

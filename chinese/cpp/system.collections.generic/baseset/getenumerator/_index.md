@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::GetEnumerator 方法"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::BaseSet::GetEnumerator 方法。在 C++ 中创建枚举器。"
+description: "System::Collections::Generic::BaseSet::GetEnumerator 方法。创建 C++ 中的枚举器。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.generic/baseset/getenumerator/
@@ -21,7 +21,7 @@ IEnumeratorPtr System::Collections::Generic::BaseSet<T, SET_T>::GetEnumerator() 
 
 新创建的枚举器。
 
-## 另见
+## 另请参阅
 
 * Typedef [IEnumeratorPtr](../ienumeratorptr/)
 * Class [BaseSet](../)

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Accept 字段"
 linktitle: "Accept"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::Accept 字段。C++ 中的 ''Accept'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::Accept 字段。该 ''Accept'' 标头名称在 C++ 中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/httpknownheadernames/accept/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/accept/
 ## Accept field
 
 
-'Accept' 头部名称。
+此 'Accept' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Accept
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

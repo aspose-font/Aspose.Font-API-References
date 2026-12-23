@@ -2,7 +2,7 @@
 title: "System::Uri::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::Equals 方法。确定当前对象和指定对象所表示的 URI 是否相等（在 C++ 中）。"
+description: "System::Uri::Equals 方法。确定当前对象和指定对象所表示的 URI 在 C++ 中是否相等。"
 type: docs
 weight: 200
 url: /zh/cpp/system/uri/equals/
@@ -23,12 +23,11 @@ virtual bool System::Uri::Equals(SharedPtr<Object> comparand) override
 
 ### ReturnValue
 
-如果 URI 相等则为 True，否则为 false
+如果 URI 相等则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

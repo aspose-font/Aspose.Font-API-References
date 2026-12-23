@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/rectangle/set_size/
 ## Rectangle::set_Size method
 
 
-设置当前对象所表示矩形的宽度和高度。
+设置当前对象表示的矩形的宽度和高度。
 
 ```cpp
 void System::Drawing::Rectangle::set_Size(Size value)
@@ -19,9 +19,9 @@ void System::Drawing::Rectangle::set_Size(Size value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | Size | 指定要设置的宽度和高度值的 [Size](../../size/) 类的实例 |
+| value | Size | 一个指定要设置的宽度和高度值的 [Size](../../size/) 类实例 |
 
-## 另见
+## 另请参阅
 
 * Class [Size](../../size/)
 * Class [Rectangle](../)

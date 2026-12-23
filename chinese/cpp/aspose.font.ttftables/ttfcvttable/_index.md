@@ -22,7 +22,7 @@ class TtfCvtTable : public Aspose::Font::TtfTables::TtfTableBase
 | --- | --- |
 | [get_ControlValues](./get_controlvalues/)() | 获取指令可引用的值列表。 |
 | static [get_Tag](./get_tag/)() | 获取表标签。 |
-## 另见
+## 另请参阅
 
 * Class [TtfTableBase](../ttftablebase/)
 * Namespace [Aspose::Font::TtfTables](../)

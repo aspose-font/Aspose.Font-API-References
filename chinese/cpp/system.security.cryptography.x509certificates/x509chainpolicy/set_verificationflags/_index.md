@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509chainpolicy/set_v
 void System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_VerificationFlags(X509VerificationFlags value)
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [X509VerificationFlags](../../x509verificationflags/)
 * Class [X509ChainPolicy](../)

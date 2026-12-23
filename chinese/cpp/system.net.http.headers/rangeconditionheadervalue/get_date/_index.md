@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date 方法"
 linktitle: "get_Date"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date 方法。C++ 中的 RTTI 信息。"
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::get_Date 方法。 C++ 中的 RTTI 信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/rangeconditionheadervalue/get_date/
@@ -19,12 +19,12 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::RangeConditionHeaderValue::
 
 ### ReturnValue
 
-日期值。
+该日期值。
 ## 备注
 
 
-返回日期值。
-## 另见
+返回一个日期值。
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

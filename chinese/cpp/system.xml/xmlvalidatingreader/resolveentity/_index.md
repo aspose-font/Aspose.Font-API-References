@@ -17,7 +17,7 @@ void System::Xml::XmlValidatingReader::ResolveEntity() override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

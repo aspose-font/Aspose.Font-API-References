@@ -21,7 +21,7 @@ bool System::Drawing::Bitmap::BeginPixelProcessing(bool update_colors=true)
 | --- | --- | --- |
 | update_colors | bool | 指定是否更新颜色。 |
 
-## 另见
+## 另请参阅
 
 * Class [Bitmap](../)
 * Namespace [System::Drawing](../../)

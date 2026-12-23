@@ -13,19 +13,19 @@ url: /zh/cpp/aspose.font.type1/type1fontmetrics/getglyphwidth/
 返回字形宽度。可能会被特定字体编码的继承者覆盖。
 
 ```cpp
-double Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::Type1::Type1FontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | 字形标识符。 |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | 字形标识符。 |
 
 ### ReturnValue
 
 字形宽度。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

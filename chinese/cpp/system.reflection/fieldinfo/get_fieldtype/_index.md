@@ -21,7 +21,7 @@ TypeInfo System::Reflection::FieldInfo::get_FieldType()
 
 字段的类型。
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [FieldInfo](../)

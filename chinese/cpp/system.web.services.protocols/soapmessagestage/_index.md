@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessageStage 枚举"
+title: "System::Web::Services::Protocols::SoapMessageStage enum"
 linktitle: "SoapMessageStage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapMessageStage 枚举。枚举在 C++ 中 SOAP 消息的处理阶段。"
+description: "System::Web::Services::Protocols::SoapMessageStage 枚举。枚举 C++ 中 SOAP 消息的处理阶段。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.web.services.protocols/soapmessagestage/
@@ -25,7 +25,7 @@ enum class SoapMessageStage
 | BeforeDeserialize | 4 | 在反序列化之前的阶段。 |
 | BeforeSerialize | 1 | 在序列化之前的阶段。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Web::Services::Protocols](../)
 * Library [Aspose.Font for C++](../../)

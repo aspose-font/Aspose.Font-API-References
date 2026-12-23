@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/stream/close/
 virtual void System::IO::Stream::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Stream](../)
 * Namespace [System::IO](../../)

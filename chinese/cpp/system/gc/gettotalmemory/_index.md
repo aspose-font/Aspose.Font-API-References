@@ -25,7 +25,7 @@ static int64_t System::GC::GetTotalMemory(bool force_full_collection)
 
 当前进程当前分配的私有内存字节数。
 
-## 另见
+## 另请参阅
 
 * Class [GC](../)
 * Namespace [System](../../)

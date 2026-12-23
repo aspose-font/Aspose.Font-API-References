@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/conformanceclaim/
 ## ConformanceClaim field
 
 
-属性 'xmlns:wsi' 的值。
+‘xmlns:wsi’ 属性的值。
 
 ```cpp
 static const String System::Web::Services::Soap::ConformanceClaim
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

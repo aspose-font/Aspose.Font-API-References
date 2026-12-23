@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredBillingService::GetMeteredState 方法"
 linktitle: "GetMeteredState"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::MeteredBillingService::GetMeteredState 方法。 在 C++ 中获取计量状态。"
+description: "Aspose::Font::MeteredBillingService::GetMeteredState 方法。获取 C++ 中的计量状态。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font/meteredbillingservice/getmeteredstate/
@@ -21,7 +21,7 @@ static MeteredState Aspose::Font::MeteredBillingService::GetMeteredState()
 
 计量状态
 
-## 另见
+## 另请参阅
 
 * Enum [MeteredState](../../meteredstate/)
 * Class [MeteredBillingService](../)

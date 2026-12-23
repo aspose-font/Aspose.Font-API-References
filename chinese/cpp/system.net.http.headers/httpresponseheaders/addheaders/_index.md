@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/addheaders/
 ## HttpResponseHeaders::AddHeaders method
 
 
-将指定的 HttpHeaders 类实例与当前实例连接。
+将指定的 HttpHeaders-class 实例与当前实例连接。
 
 ```cpp
 virtual void System::Net::Http::Headers::HttpResponseHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders) override
@@ -19,12 +19,11 @@ virtual void System::Net::Http::Headers::HttpResponseHeaders::AddHeaders(System:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sourceHeaders | System::SharedPtr\<HttpHeaders\> | 要从中添加标头的 HttpHeaders-class 实例。 |
+| sourceHeaders | System::SharedPtr\<HttpHeaders\> | 将从中添加标头的 HttpHeaders-class 实例。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../../httpheaders/)
 * Class [HttpResponseHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Dns::GetHostAddresses 方法"
 linktitle: "GetHostAddresses"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Dns::GetHostAddresses 方法。返回指定主机名或 IP 地址的 IP 地址集合（C++）。"
+description: "System::Net::Dns::GetHostAddresses 方法。返回指定主机名或 IP 地址的 IP 地址集合（在 C++ 中）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.net/dns/gethostaddresses/
@@ -19,13 +19,13 @@ static System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::Dns::GetHostA
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| hostNameOrAddress | String | 包含主机名或 IP 地址的字符串。 |
+| hostNameOrAddress | 字符串 | 包含主机名或 IP 地址的字符串。 |
 
 ### ReturnValue
 
 IP 地址的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

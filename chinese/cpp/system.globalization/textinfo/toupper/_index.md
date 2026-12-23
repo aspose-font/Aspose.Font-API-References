@@ -2,7 +2,7 @@
 title: "System::Globalization::TextInfo::ToUpper 方法"
 linktitle: "ToUpper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TextInfo::ToUpper 方法。将字符转换为大写（C++）。"
+description: "System::Globalization::TextInfo::ToUpper 方法。在 C++ 中将字符转换为大写。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.globalization/textinfo/toupper/
@@ -25,7 +25,7 @@ virtual char_t System::Globalization::TextInfo::ToUpper(char_t c) const
 
 已转换的字符。
 
-## 另见
+## 另请参阅
 
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
@@ -48,7 +48,7 @@ virtual String System::Globalization::TextInfo::ToUpper(String str) const
 
 已转换的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TextInfo](../)

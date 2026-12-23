@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method"
 linktitle: "GetMultiLanguageNameById"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById 方法。返回 C++ 中通过 nameId 获取的名称。"
@@ -19,13 +19,13 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | 名称 Id。 |
+| nameId | TtfNameTable::NameId | 名称 ID。 |
 
 ### ReturnValue
 
 名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
@@ -45,14 +45,14 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | 名称 Id。 |
+| nameId | TtfNameTable::NameId | 名称 ID。 |
 | platformId | TtfNameTable::PlatformId | 平台 ID。 |
 
 ### ReturnValue
 
 名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
@@ -64,7 +64,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId, TtfNameTable::PlatformId, uint16_t) method
 
 
-返回一个类型为 [MultiLanguageString](../../../aspose.font/multilanguagestring/) 的名称对象。方法收集所有与传入参数 nameId、platformId 和 platformSpecificId 相匹配的 [NameRecord](../namerecord/) 结构，然后基于这些结构列表构建结果对象。
+返回一个类型为 [MultiLanguageString](../../../aspose.font/multilanguagestring/) 的对象。方法收集所有与传入的 nameId、platformId 和 platformSpecificId 参数相匹配的 [NameRecord](../namerecord/) 结构，然后基于这些结构列表构建结果对象。
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId, uint16_t platformSpecificId)
@@ -73,15 +73,15 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | 名称 Id。 |
+| nameId | TtfNameTable::NameId | 名称 ID。 |
 | platformId | TtfNameTable::PlatformId | 平台 ID。 |
-| platformSpecificId | uint16_t | 平台特定 Id。 |
+| platformSpecificId | uint16_t | 平台特定 ID。 |
 
 ### ReturnValue
 
 名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)

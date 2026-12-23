@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueCollection::TValue typedef"
+title: "System::Collections::Generic::_ValueCollection::TValue 类型别名"
 linktitle: "TValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_ValueCollection::TValue typedef。C++ 中的值类型。"
+description: "System::Collections::Generic::_ValueCollection::TValue 类型别名。C++ 中的值类型。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/_valuecollection/tvalue/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/_valuecollection/tvalue/
 typedef Dict::map_t::mapped_type System::Collections::Generic::_ValueCollection< Dict >::TValue
 ```
 
-## 另见
+## 另请参阅
 
 * Class [_ValueCollection](../)
 * Namespace [System::Collections::Generic](../../)

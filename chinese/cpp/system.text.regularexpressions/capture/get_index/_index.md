@@ -19,9 +19,9 @@ int System::Text::RegularExpressions::Capture::get_Index() const
 
 ### ReturnValue
 
-捕获子字符串起始位置的索引。
+[Index](../../../system/index/) of beginning of captured substring.
 
-## 另见
+## 另请参阅
 
 * Class [Capture](../)
 * Namespace [System::Text::RegularExpressions](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::Clone method"
-linktitle: "克隆"
+title: "Aspose::Font::Sources::StreamSource::Clone 方法"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::StreamSource::Clone method. 在 C++ 中克隆流源对象。"
+description: "Aspose::Font::Sources::StreamSource::Clone 方法。克隆 C++ 中的流源对象。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.sources/streamsource/clone/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::Object> Aspose::Font::Sources::StreamSource::C
 
 流源对象的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

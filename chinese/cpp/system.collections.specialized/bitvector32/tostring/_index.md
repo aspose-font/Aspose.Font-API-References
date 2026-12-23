@@ -10,13 +10,13 @@ url: /zh/cpp/system.collections.specialized/bitvector32/tostring/
 ## BitVector32::ToString() const method
 
 
-将当前对象表示的值转换为字符串。
+将由当前对象表示的值转换为字符串。
 
 ```cpp
 String System::Collections::Specialized::BitVector32::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [BitVector32](../)
@@ -25,7 +25,7 @@ String System::Collections::Specialized::BitVector32::ToString() const
 ## BitVector32::ToString(const BitVector32\&) method
 
 
-将 value 参数表示的值转换为字符串。
+将由 value 参数表示的值转换为字符串。
 
 ```cpp
 static String System::Collections::Specialized::BitVector32::ToString(const BitVector32 &value)
@@ -34,16 +34,15 @@ static String System::Collections::Specialized::BitVector32::ToString(const BitV
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const BitVector32\& | 待转换的对象 |
+| value | const BitVector32\& | 待转换的对象 |
 
 ### ReturnValue
 
 对象的字符串表示
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

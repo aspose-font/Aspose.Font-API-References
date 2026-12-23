@@ -28,7 +28,7 @@ System::SharedPtr<DataRow> System::Data::DataRowCollection::idx_get(const int32_
 
 
 通过索引获取行。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataRow](../../datarow/)

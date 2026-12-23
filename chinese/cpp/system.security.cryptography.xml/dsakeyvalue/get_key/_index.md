@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/dsakeyvalue/get_key/
 SharedPtr<DSA> System::Security::Cryptography::Xml::DSAKeyValue::get_Key()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../../../system.security.cryptography/dsa/)

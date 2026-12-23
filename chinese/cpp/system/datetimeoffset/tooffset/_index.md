@@ -10,7 +10,7 @@ url: /zh/cpp/system/datetimeoffset/tooffset/
 ## DateTimeOffset::ToOffset method
 
 
-使用指定的偏移量替换当前对象的偏移量。
+用指定的偏移量替换当前对象的偏移量。
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
@@ -23,11 +23,10 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 ### ReturnValue
 
-当前 [DateTimeOffset](../) 对象已转换为具有指定偏移量的日期和时间。
+当前的 [DateTimeOffset](../) 对象已转换为具有指定偏移量的日期和时间。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

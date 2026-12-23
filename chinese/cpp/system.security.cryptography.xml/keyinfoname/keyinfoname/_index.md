@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/keyinfoname/keyinfoname/
 System::Security::Cryptography::Xml::KeyInfoName::KeyInfoName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [KeyInfoName](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

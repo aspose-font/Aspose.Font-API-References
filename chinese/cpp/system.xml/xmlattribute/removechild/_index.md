@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::RemoveChild 方法"
 linktitle: "RemoveChild"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::RemoveChild 方法。删除 C++ 中指定的子节点。"
+description: "System::Xml::XmlAttribute::RemoveChild 方法。 在 C++ 中删除指定的子节点。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml/xmlattribute/removechild/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlattribute/removechild/
 ## XmlAttribute::RemoveChild method
 
 
-移除指定的子节点。
+删除指定的子节点。
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttribute::RemoveChild(SharedPtr<XmlNode> oldChild) override
@@ -25,7 +25,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::RemoveChild(SharedPtr<XmlNode> old
 
 已删除的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

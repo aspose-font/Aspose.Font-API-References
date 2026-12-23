@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_ETag(System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<EntityTagHeaderValue\> | 必须设置的值。 |
+| value | System::SharedPtr\<EntityTagHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EntityTagHeaderValue](../../entitytagheadervalue/)

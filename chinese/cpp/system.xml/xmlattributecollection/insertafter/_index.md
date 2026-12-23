@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::InsertAfter 方法"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttributeCollection::InsertAfter 方法。在 C++ 中将指定的属性紧随指定的参考属性之后插入。"
+description: "System::Xml::XmlAttributeCollection::InsertAfter 方法。在 C++ 中，将指定的属性立即插入到指定的参考属性之后。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlattributecollection/insertafter/
@@ -24,9 +24,9 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const S
 
 ### ReturnValue
 
-要插入到集合中的[XmlAttribute](../../xmlattribute/)。
+要插入到集合中的 [XmlAttribute](../../xmlattribute/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

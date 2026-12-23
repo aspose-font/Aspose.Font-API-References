@@ -2,7 +2,7 @@
 title: "System::IO::Stream::get_CanWrite 方法"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Stream::get_CanWrite 方法。确定流是否可写（C++）。"
+description: "System::IO::Stream::get_CanWrite 方法。确定流在 C++ 中是否可写。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/stream/get_canwrite/
@@ -19,9 +19,9 @@ virtual bool System::IO::Stream::get_CanWrite() const =0
 
 ### ReturnValue
 
-如果流可写则为 True；否则为 False
+如果流可写则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Stream](../)
 * Namespace [System::IO](../../)

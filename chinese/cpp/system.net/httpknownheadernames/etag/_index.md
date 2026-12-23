@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/etag/
 ## ETag field
 
 
-该 'ETag' 标头名称。
+'ETag' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ETag
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

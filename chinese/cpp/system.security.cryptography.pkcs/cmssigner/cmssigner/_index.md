@@ -21,7 +21,7 @@ System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner(const SharedPtr<X509C
 | --- | --- | --- |
 | 证书 | const SharedPtr\<X509Certificates::X509Certificate2\>\& | 用于签名的证书。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate2](../../../system.security.cryptography.x509certificates/x509certificate2/)

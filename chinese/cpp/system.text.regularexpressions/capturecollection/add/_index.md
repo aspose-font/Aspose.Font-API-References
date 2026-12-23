@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Add 方法"
-linktitle: "Add"
+title: "System::Text::RegularExpressions::CaptureCollection::Add method"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Add 方法。禁用 C++ 中的集合修改。"
+description: "System::Text::RegularExpressions::CaptureCollection::Add method. 在 C++ 中禁用集合的修改。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/capturecollection/add/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text.regularexpressions/capturecollection/add/
 ## CaptureCollection::Add method
 
 
-禁用集合修订。
+禁用集合的修改。
 
 ```cpp
 void System::Text::RegularExpressions::CaptureCollection::Add(const CapturePtr &item) override
@@ -19,9 +19,9 @@ void System::Text::RegularExpressions::CaptureCollection::Add(const CapturePtr &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const CapturePtr\& | 要添加的项；已忽略。 |
+| item | const CapturePtr\& | 要添加的项；已忽略。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [CapturePtr](../../captureptr/)
 * Class [CaptureCollection](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/binaryreader/readsbyte/
 ## BinaryReader::ReadSByte method
 
 
-从输入流读取单个字节并将其作为有符号 8 位整数值返回。
+从输入流读取单个字节，并将其作为有符号 8 位整数返回。
 
 ```cpp
 virtual int8_t System::IO::BinaryReader::ReadSByte()
@@ -21,7 +21,7 @@ virtual int8_t System::IO::BinaryReader::ReadSByte()
 
 读取的有符号 8 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/threadpoolimpl/threadpoolimpl/
 System::Threading::ThreadPoolImpl::ThreadPoolImpl()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPoolImpl](../)
 * Namespace [System::Threading](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_BaseURI 方法"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::get_BaseURI 方法。返回 C++ 中当前节点的基础 URI。"
+description: "System::Xml::XmlNodeReader::get_BaseURI 方法。返回当前节点的基础 URI（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlnodereader/get_baseuri/
@@ -21,7 +21,7 @@ String System::Xml::XmlNodeReader::get_BaseURI() override
 
 当前节点的基础 URI。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNodeReader](../)

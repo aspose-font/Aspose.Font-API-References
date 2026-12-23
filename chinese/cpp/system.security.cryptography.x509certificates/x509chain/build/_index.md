@@ -17,7 +17,7 @@ bool System::Security::Cryptography::X509Certificates::X509Chain::Build(SharedPt
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509Certificate2](../../x509certificate2/)

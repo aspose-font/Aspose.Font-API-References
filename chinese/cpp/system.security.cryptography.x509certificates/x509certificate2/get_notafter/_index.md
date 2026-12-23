@@ -21,7 +21,7 @@ DateTime System::Security::Cryptography::X509Certificates::X509Certificate2::get
 
 日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [X509Certificate2](../)

@@ -21,7 +21,7 @@ ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_MonthNames() con
 
 [Array](../../../system/array/) of month names, starting with January.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

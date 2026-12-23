@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable::get_Values 方法"
 linktitle: "get_Values"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::get_Values 方法。返回在 C++ 中 XmlSchemaObjectTable 中所有元素的所有值的集合。"
+description: "System::Xml::Schema::XmlSchemaObjectTable::get_Values 方法。返回 XmlSchemaObjectTable 中所有元素的所有值的集合（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemaobjecttable/get_values/
@@ -19,9 +19,9 @@ SharedPtr<Collections::Generic::ICollection<SharedPtr<XmlSchemaObject>>> System:
 
 ### ReturnValue
 
-[XmlSchemaObjectTable](../) 中所有元素的所有值的集合。
+一个包含 [XmlSchemaObjectTable](../) 中所有元素的所有值的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

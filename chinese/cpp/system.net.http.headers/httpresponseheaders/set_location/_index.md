@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::set_Location 方法"
 linktitle: "set_Location"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_Location 方法。设置 C++ 中 ''Location'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_Location 方法。 在 C++ 中设置 ''Location'' 头的值。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/set_location/
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Location(System::Share
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Uri\> | 必须设置的值。 |
+| value | System::SharedPtr\<Uri\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

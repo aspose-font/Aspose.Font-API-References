@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable::get_Names 方法"
 linktitle: "get_Names"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::get_Names 方法。返回 XmlSchemaObjectTable 中所有已命名元素的集合，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaObjectTable::get_Names 方法。返回 C++ 中 XmlSchemaObjectTable 中所有已命名元素的集合。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemaobjecttable/get_names/
@@ -21,7 +21,7 @@ SharedPtr<Collections::Generic::ICollection<SharedPtr<XmlQualifiedName>>> System
 
 [XmlSchemaObjectTable](../) 中所有已命名元素的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

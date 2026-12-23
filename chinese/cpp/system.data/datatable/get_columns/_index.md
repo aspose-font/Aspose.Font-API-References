@@ -21,7 +21,7 @@ System::SharedPtr<DataColumnCollection> System::Data::DataTable::get_Columns()
 
 [Data](../../) column collection.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataColumnCollection](../../datacolumncollection/)

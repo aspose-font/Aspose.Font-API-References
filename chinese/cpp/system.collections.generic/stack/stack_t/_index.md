@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::stack_t 类型定义"
+title: "System::Collections::Generic::Stack::stack_t typedef"
 linktitle: "stack_t"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Stack::stack_t 类型定义。C++ 中的 RTTI 信息。"
+description: "System::Collections::Generic::Stack::stack_t typedef. C++ 中的 RTTI 信息。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.collections.generic/stack/stack_t/
@@ -20,7 +20,7 @@ typedef std::list<T, ASPOSE_COLLECTION_ALLOCATOR_TYPE> System::Collections::Gene
 
 
 底层数据类型。
-## 另见
+## 另请参阅
 
 * Class [Stack](../)
 * Namespace [System::Collections::Generic](../../)

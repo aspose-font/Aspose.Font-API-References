@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_PrefixList 方法"
 linktitle: "get_PrefixList"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::get_PrefixList 方法。 在 C++ 中获取前缀列表。"
+description: "System::Net::WebRequest::get_PrefixList 方法。获取前缀列表（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/webrequest/get_prefixlist/
@@ -21,7 +21,7 @@ static System::SharedPtr<Collections::Generic::List<System::SharedPtr<WebRequest
 
 前缀列表。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

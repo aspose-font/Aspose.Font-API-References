@@ -2,7 +2,7 @@
 title: "System::Net::FileWebResponse::FileWebResponse 构造函数"
 linktitle: "FileWebResponse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebResponse::FileWebResponse 构造函数。构造一个新的实例（C++）。"
+description: "System::Net::FileWebResponse::FileWebResponse 构造函数。构造一个新的实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/filewebresponse/filewebresponse/
@@ -21,7 +21,7 @@ System::Net::FileWebResponse::FileWebResponse(System::SharedPtr<Uri> uri)
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | 文件系统响应的 URI。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

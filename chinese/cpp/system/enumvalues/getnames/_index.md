@@ -2,7 +2,7 @@
 title: "System::EnumValues::GetNames 方法"
 linktitle: "GetNames"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EnumValues::GetNames 方法。 返回一个数组，包含枚举 E 的所有名称（在 C++ 中）。"
+description: "System::EnumValues::GetNames 方法。返回一个数组，包含 C++ 中枚举 E 的所有名称。"
 type: docs
 weight: 300
 url: /zh/cpp/system/enumvalues/getnames/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/enumvalues/getnames/
 virtual ArrayPtr<String> System::EnumValues<E, Guard>::GetNames() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../../string/)

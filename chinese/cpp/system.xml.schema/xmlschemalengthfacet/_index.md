@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemalengthfacet/
 ## XmlSchemaLengthFacet class
 
 
-表示来自 XML [Schema](../) 的 **length** 限定，由万维网 [Web](../../system.web/) 联盟（W3C）指定。此类可用于在数据类型上对 **simpleType** 元素的长度进行限制。
+表示来自 XML [Schema](../) 的 **length** 限定，由万维网 [Web](../../system.web/) 联盟（W3C）指定。此类可用于对数据类型中 **simpleType** 元素的长度进行限制。
 
 ```cpp
 class XmlSchemaLengthFacet : public System::Xml::Schema::XmlSchemaNumericFacet
@@ -32,7 +32,7 @@ class XmlSchemaLengthFacet : public System::Xml::Schema::XmlSchemaNumericFacet
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaNumericFacet](../xmlschemanumericfacet/)
 * Namespace [System::Xml::Schema](../)

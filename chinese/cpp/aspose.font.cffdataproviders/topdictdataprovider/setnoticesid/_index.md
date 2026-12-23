@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnoticesid/
 ## TopDictDataProvider::SetNoticeSid method
 
 
-在 CFF Top DICT 数据中更新 Notice 字段(operator) 的 SID(string identifier) 值.
+更新 CFF Top DICT 数据中 Notice 字段（operator）的 SID（string identifier）值。
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetNoticeSid(int32_t sid)
@@ -21,7 +21,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetNoticeSid(int32_t s
 | --- | --- | --- |
 | sid | int32_t | Notice 字段（运算符）的新 SID 值 |
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

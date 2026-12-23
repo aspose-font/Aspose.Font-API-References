@@ -19,9 +19,9 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::IEnu
 
 ### ReturnValue
 
-当前迭代器的副本.
+当前迭代器的副本。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

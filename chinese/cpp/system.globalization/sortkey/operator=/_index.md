@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/sortkey/operator=/
 SortKey & System::Globalization::SortKey::operator=(const SortKey &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [SortKey](../)
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

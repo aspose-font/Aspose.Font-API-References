@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Markup(const ArrayPtr<SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | 要设置的值。 |
+| value | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

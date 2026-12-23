@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/cookie/discardattributename/
 static const String System::Net::Cookie::DiscardAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

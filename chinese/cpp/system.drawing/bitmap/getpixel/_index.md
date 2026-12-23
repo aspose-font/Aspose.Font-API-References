@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::GetPixel 方法"
+title: "System::Drawing::Bitmap::GetPixel method"
 linktitle: "GetPixel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::GetPixel 方法。返回指定像素的颜色，使用 C++。"
+description: "System::Drawing::Bitmap::GetPixel 方法。 在 C++ 中返回指定像素的颜色。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.drawing/bitmap/getpixel/
@@ -26,7 +26,7 @@ Color System::Drawing::Bitmap::GetPixel(int x, int y)
 
 指定像素的颜色
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [Bitmap](../)

@@ -1,5 +1,5 @@
 ---
-title: "System::String::FastToAscii method"
+title: "System::String::FastToAscii 方法"
 linktitle: "FastToAscii"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::FastToAscii 方法。尝试在 C++ 中将 String 转换为 ASCII 字符串。"
@@ -24,9 +24,9 @@ int System::String::FastToAscii(char buffer[], int buffer_size) const
 
 ### ReturnValue
 
-结果字符串的长度；如果 [String](../) 不是 ASCII 字符串，则为 -1。
+结果字符串的长度，若 [String](../) 不是 ASCII 字符串则为 -1。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

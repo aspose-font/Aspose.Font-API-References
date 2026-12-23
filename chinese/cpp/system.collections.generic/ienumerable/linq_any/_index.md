@@ -21,7 +21,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
 
 如果源序列包含任何元素则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)
@@ -38,13 +38,13 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 谓词 | std::function\<bool(T)> | 用于测试每个元素是否满足条件的函数。 |
+| predicate | std::function\<bool(T)> | 一个用于对每个元素进行条件测试的函数。 |
 
 ### ReturnValue
 
 如果源序列包含任何元素则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [IEnumerable](../)
 * Namespace [System::Collections::Generic](../../)

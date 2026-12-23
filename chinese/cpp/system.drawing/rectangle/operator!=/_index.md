@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Rectangle::operator!= 方法。始终返回 true（C++）。"
+description: "System::Drawing::Rectangle::operator!= 方法。始终返回 true（在 C++ 中）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing/rectangle/operator!=/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/rectangle/operator!=/
 bool System::Drawing::Rectangle::operator!=(std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)

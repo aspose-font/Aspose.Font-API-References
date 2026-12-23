@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathDocument::CreateNavigator 方法"
+title: "System::Xml::XPath::XPathDocument::CreateNavigator method"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathDocument::CreateNavigator 方法。初始化一个只读的 XPathNavigator 对象，以在 C++ 中遍历此 XPathDocument 中的节点。"
+description: "System::Xml::XPath::XPathDocument::CreateNavigator method. 在 C++ 中初始化只读的 XPathNavigator 对象，以在此 XPathDocument 中遍历节点。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.xpath/xpathdocument/createnavigator/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xpath/xpathdocument/createnavigator/
 ## XPathDocument::CreateNavigator method
 
 
-初始化一个只读的 [XPathNavigator](../../xpathnavigator/) 对象，用于遍历此 [XPathDocument](../) 中的节点。
+初始化只读的 [XPathNavigator](../../xpathnavigator/) 对象，以在此 [XPathDocument](../) 中遍历节点。
 
 ```cpp
 SharedPtr<XPathNavigator> System::Xml::XPath::XPathDocument::CreateNavigator() override
@@ -19,9 +19,9 @@ SharedPtr<XPathNavigator> System::Xml::XPath::XPathDocument::CreateNavigator() o
 
 ### ReturnValue
 
-一个只读的 [XPathNavigator](../../xpathnavigator/) 对象。
+只读的 [XPathNavigator](../../xpathnavigator/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../xpathnavigator/)

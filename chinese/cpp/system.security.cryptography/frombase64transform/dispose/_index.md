@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/frombase64transform/dispose/
 void System::Security::Cryptography::FromBase64Transform::Dispose()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FromBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

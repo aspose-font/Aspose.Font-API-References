@@ -2,7 +2,7 @@
 title: "System::Text::EncodingInfo::get_DisplayName 方法"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::EncodingInfo::get_DisplayName 方法。 在 C++ 中获取完整的本地化编码名称。"
+description: "System::Text::EncodingInfo::get_DisplayName 方法。获取 C++ 中的完整本地化编码名称。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/encodinginfo/get_displayname/
@@ -21,7 +21,7 @@ const String & System::Text::EncodingInfo::get_DisplayName() const
 
 完整的本地化编码名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [EncodingInfo](../)

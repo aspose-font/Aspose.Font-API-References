@@ -28,8 +28,8 @@ class SslStream : public System::Net::Security::AuthenticatedStream
 | [Dispose](./dispose/)(bool) override | 释放当前对象使用的所有资源并关闭流。 |
 | [EndRead](./endread/)(System::SharedPtr\<IAsyncResult\>) override | 等待指定的异步读取操作完成。 |
 | [EndWrite](./endwrite/)(System::SharedPtr\<IAsyncResult\>) override | 结束异步写入操作。等待指定的异步写入操作完成。 |
-| [Flush](./flush/)() override | 清除此流的缓冲区并将所有缓冲的数据写入底层存储。 |
-| [get_CanRead](./get_canread/)() const override | 确定流是否可读取。 |
+| [Flush](./flush/)() override | 清除此流的缓冲区并将所有缓冲数据写入底层存储。 |
+| [get_CanRead](./get_canread/)() const override | 确定流是否可读。 |
 | [get_CanSeek](./get_canseek/)() const override | 确定流是否支持定位。 |
 | [get_CanTimeout](./get_cantimeout/)() const override | 获取一个值，用于确定当前流是否可以超时。 |
 | [get_CanWrite](./get_canwrite/)() const override | 确定流是否可写。 |
@@ -37,13 +37,13 @@ class SslStream : public System::Net::Security::AuthenticatedStream
 | virtual [get_CipherAlgorithm](./get_cipheralgorithm/)() | 返回加密算法。 |
 | virtual [get_CipherStrength](./get_cipherstrength/)() | 返回所使用加密算法的强度。 |
 | virtual [get_HashAlgorithm](./get_hashalgorithm/)() | 返回哈希算法。 |
-| virtual [get_HashStrength](./get_hashstrength/)() | 返回所使用哈希算法的强度。 |
+| virtual [get_HashStrength](./get_hashstrength/)() | 返回所使用的哈希算法的强度。 |
 | [get_IsAuthenticated](./get_isauthenticated/)() const override | 返回一个值，指示身份验证是否成功通过。 |
 | [get_IsEncrypted](./get_isencrypted/)() const override | 返回一个值，指示通过此流发送的数据是否已加密。 |
 | [get_IsMutuallyAuthenticated](./get_ismutuallyauthenticated/)() const override | 返回一个值，指示服务器和客户端是否已通过身份验证。 |
 | [get_IsServer](./get_isserver/)() const override | 返回一个值，指示连接的本地端是否为服务器。 |
-| [get_IsSigned](./get_issigned/)() const override | 返回一个值，指示使用此流发送的数据是否已签名。 |
-| virtual [get_KeyExchangeStrength](./get_keyexchangestrength/)() | 返回所使用密钥交换算法的强度。 |
+| [get_IsSigned](./get_issigned/)() const override | 返回一个值，指示通过此流发送的数据是否已签名。 |
+| virtual [get_KeyExchangeStrength](./get_keyexchangestrength/)() | 返回所使用的密钥交换算法的强度。 |
 | [get_Length](./get_length/)() const override | 返回流的字节长度。 |
 | virtual [get_LocalCertificate](./get_localcertificate/)() | 返回用于验证本地端点的证书。 |
 | [get_Position](./get_position/)() const override | 返回流的当前位置。 |
@@ -53,11 +53,11 @@ class SslStream : public System::Net::Security::AuthenticatedStream
 | [get_WriteTimeout](./get_writetimeout/)() const override | 获取一个以毫秒为单位的值，用于确定流在超时前尝试写入的持续时间。 |
 | [Read](./read/)(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) override | 从流中读取指定数量的字节并将其写入指定的字节数组。 |
 | [Read](./read/)(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) override | 从流中读取指定数量的字节并将其写入指定的字节数组。 |
-| [Seek](./seek/)(int64_t, IO::SeekOrigin) override | 设置当前对象所表示的流的位置。 |
+| [Seek](./seek/)(int64_t, IO::SeekOrigin) override | 设置当前对象表示的流的位置。 |
 | [set_Position](./set_position/)(int64_t) override | 设置流的位置。 |
 | [set_ReadTimeout](./set_readtimeout/)(int32_t) override | 设置一个值，用于确定当前流是否可以超时。 |
 | [set_WriteTimeout](./set_writetimeout/)(int32_t) override | 设置一个以毫秒为单位的值，用于确定流在超时前尝试读取的持续时间。 |
-| [SetLength](./setlength/)(int64_t) override | 设置当前对象所表示的流的长度。 |
+| [SetLength](./setlength/)(int64_t) override | 设置当前对象表示的流的长度。 |
 | [SslStream](./sslstream/)(System::SharedPtr\<IO::Stream\>) | 构造一个新实例。 |
 | [SslStream](./sslstream/)(System::SharedPtr\<IO::Stream\>, bool) | 构造一个新实例。 |
 | [SslStream](./sslstream/)(System::SharedPtr\<IO::Stream\>, bool, RemoteCertificateValidationCallback) | 构造一个新实例。 |
@@ -71,14 +71,14 @@ class SslStream : public System::Net::Security::AuthenticatedStream
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Null](../../system.io/stream/null/) | 一个没有底层存储的流。 |
+| static [Null](../../system.io/stream/null/) | 没有底层存储的流。 |
 ## Typedefs
 
 | 类型定义 | 描述 |
 | --- | --- |
 | [AsyncResultType](./asyncresulttype/) | RTTI 信息。 |
 | [StreamImplementationPtr](./streamimplementationptr/) | 实现的指针类型。 |
-## 另见
+## 另请参阅
 
 * Class [AuthenticatedStream](../authenticatedstream/)
 * Namespace [System::Net::Security](../)

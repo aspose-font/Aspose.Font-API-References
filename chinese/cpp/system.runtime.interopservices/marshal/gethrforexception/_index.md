@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::GetHRForException 方法"
 linktitle: "GetHRForException"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::GetHRForException 方法。获取 C++ 中异常的 HResult。"
+description: "System::Runtime::InteropServices::Marshal::GetHRForException 方法。在 C++ 中，从异常获取 HResult。"
 type: docs
-weight: 400
+weight: 500
 url: /zh/cpp/system.runtime.interopservices/marshal/gethrforexception/
 ---
 ## Marshal::GetHRForException method
@@ -19,13 +19,13 @@ static int32_t System::Runtime::InteropServices::Marshal::GetHRForException(cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| exc | const System::Exception\& | 用于获取 HResult 的 [Exception](../../../system/exception/)。 |
+| exc | const System::Exception\& | [Exception](../../../system/exception/) 用于获取 HResult。 |
 
 ### ReturnValue
 
 HResult 值。
 
-## 另见
+## 另请参阅
 
 * Typedef [Exception](../../../system/exception/)
 * Class [Marshal](../)

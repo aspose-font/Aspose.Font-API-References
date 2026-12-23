@@ -16,7 +16,7 @@ url: /zh/cpp/system.windows.forms/control/controlcollection/removeat/
 virtual void System::Windows::Forms::Control::ControlCollection::RemoveAt(int index) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ControlCollection](../)
 * Class [Control](../../)

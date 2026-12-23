@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::set_DecoderFallback 方法"
 linktitle: "set_DecoderFallback"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::set_DecoderFallback 方法。在 C++ 中设置解码器回退。"
+description: "System::Text::Encoding::set_DecoderFallback 方法。设置 C++ 中的解码器回退。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.text/encoding/set_decoderfallback/
@@ -21,7 +21,7 @@ void System::Text::Encoding::set_DecoderFallback(const DecoderFallbackPtr &value
 | --- | --- | --- |
 | value | const DecoderFallbackPtr\& | [Decoder](../../decoder/) 回退对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackPtr](../../../system/decoderfallbackptr/)
 * Class [Encoding](../)

@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/reference/addtransform/
 void System::Security::Cryptography::Xml::Reference::AddTransform(SharedPtr<Transform> transform)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Transform](../../transform/)
 * Class [Reference](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords 方法"
+title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method"
 linktitle: "DeleteRecords"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords 方法。删除 C++ 中指定平台的所有相关记录。"
@@ -22,7 +22,7 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | platformId | TtfNameTable::PlatformId | 平台标识符 |
 | platformSpecificId | uint16_t | 平台特定编码标识符 |
 
-## 另见
+## 另请参阅
 
 * Enum [PlatformId](../platformid/)
 * Class [TtfNameTable](../)
@@ -42,9 +42,9 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | --- | --- | --- |
 | platformId | TtfNameTable::PlatformId | 平台标识符 |
 | platformSpecificId | uint16_t | 平台特定编码标识符 |
-| nameId | TtfNameTable::NameId | 名称标识符、逻辑字符串类别，由 [NameId](../nameid/) 枚举指定。 |
+| nameId | TtfNameTable::NameId | 名称标识符、逻辑字符串类别，由 [NameId](../nameid/) 枚举指定 |
 
-## 另见
+## 另请参阅
 
 * Enum [PlatformId](../platformid/)
 * Enum [NameId](../nameid/)
@@ -65,10 +65,10 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | --- | --- | --- |
 | platformId | TtfNameTable::PlatformId | 平台标识符 |
 | platformSpecificId | uint16_t | 平台特定编码标识符 |
-| nameId | TtfNameTable::NameId | 名称标识符、逻辑字符串类别，由 [NameId](../nameid/) 枚举指定。 |
+| nameId | TtfNameTable::NameId | 名称标识符、逻辑字符串类别，由 [NameId](../nameid/) 枚举指定 |
 | languageId | uint16_t | 语言标识符 |
 
-## 另见
+## 另请参阅
 
 * Enum [PlatformId](../platformid/)
 * Enum [NameId](../nameid/)

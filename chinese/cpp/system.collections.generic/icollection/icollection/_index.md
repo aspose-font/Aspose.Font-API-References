@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::ICollection 构造函数"
+title: "System::Collections::Generic::ICollection::ICollection constructor"
 linktitle: "ICollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ICollection::ICollection 构造函数。默认构造函数（C++）。"
+description: "System::Collections::Generic::ICollection::ICollection constructor. C++ 中的默认构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/icollection/icollection/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/icollection/icollection/
 System::Collections::Generic::ICollection<T>::ICollection()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
@@ -30,9 +30,8 @@ System::Collections::Generic::ICollection<T>::ICollection()
 System::Collections::Generic::ICollection<T>::ICollection(const ICollection &)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,9 +44,8 @@ System::Collections::Generic::ICollection<T>::ICollection(const ICollection &)
 System::Collections::Generic::ICollection<T>::ICollection(ICollection &&) noexcept
 ```
 
-## 另见
+## 另请参阅
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

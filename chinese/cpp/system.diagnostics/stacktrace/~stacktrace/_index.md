@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/stacktrace/~stacktrace/
 virtual System::Diagnostics::StackTrace::~StackTrace()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)

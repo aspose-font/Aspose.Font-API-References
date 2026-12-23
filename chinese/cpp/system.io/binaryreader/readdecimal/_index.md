@@ -17,7 +17,7 @@ virtual Decimal System::IO::BinaryReader::ReadDecimal()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [BinaryReader](../)

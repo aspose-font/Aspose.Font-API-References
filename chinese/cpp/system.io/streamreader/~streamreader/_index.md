@@ -2,7 +2,7 @@
 title: "System::IO::StreamReader::~StreamReader 方法"
 linktitle: "~StreamReader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StreamReader::~StreamReader 方法。C++ 中的析构函数。"
+description: "System::IO::StreamReader::~StreamReader 方法。 在 C++ 中的析构函数。"
 type: docs
 weight: 200
 url: /zh/cpp/system.io/streamreader/~streamreader/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/streamreader/~streamreader/
 System::IO::StreamReader::~StreamReader()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StreamReader](../)
 * Namespace [System::IO](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetExecutingAssembly 方法"
+title: "System::Reflection::Assembly::GetExecutingAssembly method"
 linktitle: "GetExecutingAssembly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::GetExecutingAssembly 方法。获取 C++ 中的执行程序集。"
+description: "System::Reflection::Assembly::GetExecutingAssembly method. 获取 C++ 中的执行程序集。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.reflection/assembly/getexecutingassembly/
@@ -21,10 +21,9 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAss
 
 指向执行程序集的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

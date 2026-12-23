@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::InsertBefore 方法"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::InsertBefore 方法。在 C++ 中将指定节点立即插入到指定参考节点之前。"
+description: "System::Xml::XmlAttribute::InsertBefore 方法。 在 C++ 中将指定节点立即插入到指定参考节点之前。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.xml/xmlattribute/insertbefore/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlattribute/insertbefore/
 ## XmlAttribute::InsertBefore method
 
 
-在指定的参考节点之前立即插入指定的节点。
+在指定的参考节点之前立即插入指定节点。
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertBefore(SharedPtr<XmlNode> newChild, SharedPtr<XmlNode> refChild) override
@@ -26,7 +26,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertBefore(SharedPtr<XmlNode> ne
 
 已插入的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

@@ -20,16 +20,16 @@ class XmlSchemaObject : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| [get_LineNumber](./get_linenumber/)() | 返回 **schema** 元素所在文件的行号。 |
-| [get_LinePosition](./get_lineposition/)() | 返回 **schema** 元素所在文件的列位置。 |
+| [get_LineNumber](./get_linenumber/)() | 返回 **schema** 元素所引用文件中的行号。 |
+| [get_LinePosition](./get_lineposition/)() | 返回 **schema** 元素所引用文件中的列位置。 |
 | [get_Namespaces](./get_namespaces/)() | 返回用于此模式对象的 XmlSerializerNamespaces。 |
-| [get_Parent](./get_parent/)() | 返回此 [XmlSchemaObject](./) 的父级。 |
-| [get_SourceUri](./get_sourceuri/)() | 返回加载模式的文件的源位置。 |
+| [get_Parent](./get_parent/)() | 返回此 [XmlSchemaObject](./) 的父对象。 |
+| [get_SourceUri](./get_sourceuri/)() | 返回加载该模式的文件的源位置。 |
 | [set_LineNumber](./set_linenumber/)(int32_t) | 设置 **schema** 元素所引用的文件中的行号。 |
 | [set_LinePosition](./set_lineposition/)(int32_t) | 设置 **schema** 元素所引用的文件中的列位置。 |
 | [set_Namespaces](./set_namespaces/)(const SharedPtr\<System::Xml::Serialization::XmlSerializerNamespaces\>\&) | 设置用于此模式对象的 XmlSerializerNamespaces。 |
-| [set_Parent](./set_parent/)(const SharedPtr\<XmlSchemaObject\>\&) | 设置此 [XmlSchemaObject](./) 的父级。 |
-| [set_SourceUri](./set_sourceuri/)(const String\&) | 设置加载模式的文件的源位置。 |
+| [set_Parent](./set_parent/)(const SharedPtr\<XmlSchemaObject\>\&) | 设置此 [XmlSchemaObject](./) 的父对象。 |
+| [set_SourceUri](./set_sourceuri/)(const String\&) | 设置加载该模式的文件的源位置。 |
 | [XmlSchemaObject](./xmlschemaobject/)() | 初始化 [XmlSchemaObject](./) 类的新实例。 |
 ## Typedefs
 
@@ -42,7 +42,7 @@ class XmlSchemaObject : public System::Object
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml::Schema](../)

@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::get_Name() override
 
 ### ReturnValue
 
-当前节点的限定名称。例如，**Name** 为 **bk:book**，对应元素 **<bk:book>**。
+当前节点的限定名称。例如，元素 **<bk:book>** 的 **Name** 为 **bk:book**。
 ## 备注
 
 
@@ -28,13 +28,13 @@ String System::Xml::XmlValidatingReader::get_Name() override
 |-|-|
 | 节点类型 | 名称 |
 | Attribute | 属性的名称。 |
-| DocumentType | 文档类型名称。 |
+| 文档类型 | 文档类型名称。 |
 | Element | 标签名称。 |
 | EntityReference | 引用的实体名称。 |
 | ProcessingInstruction | 处理指令的目标。 |
 | XmlDeclaration | 字面字符串 xml。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlValidatingReader](../)

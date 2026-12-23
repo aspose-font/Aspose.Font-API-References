@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference 类"
 linktitle: "XmlSchemaInference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInference 类。推断来自 XML 文档的 XML 架构定义语言 (XSD) 架构。XmlSchemaInference 类在 C++ 中不可继承。"
+description: "System::Xml::Schema::XmlSchemaInference 类。从 XML 文档推断 XML 架构定义语言 (XSD) 架构。XmlSchemaInference 类在 C++ 中不可继承。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.xml.schema/xmlschemainference/
@@ -20,7 +20,7 @@ class XmlSchemaInference : public System::Object
 
 | 枚举 | 描述 |
 | --- | --- |
-| [InferenceOption](./inferenceoption/) | 影响由 [XmlSchemaInference](./) 类对 XML 文档中元素和属性推断的出现次数和类型信息。 |
+| [InferenceOption](./inferenceoption/) | 影响由 [XmlSchemaInference](./) 类在 XML 文档中对元素和属性推断的出现次数和类型信息。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -43,7 +43,7 @@ class XmlSchemaInference : public System::Object
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml::Schema](../)

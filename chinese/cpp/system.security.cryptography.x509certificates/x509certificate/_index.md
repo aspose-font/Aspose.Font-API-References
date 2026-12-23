@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate class"
 linktitle: "X509Certificate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate 类。X.509 v.3 证书。不支持加密证书。仅支持 X509KeyStorageFlags::DefaultKeySet 标志。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate class. X.509 v.3 证书。不支持加密证书。仅支持 X509KeyStorageFlags::DefaultKeySet 标志。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 300
+weight: 600
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/
 ---
 ## X509Certificate class
 
 
-X.509 v.3 证书。不支持加密证书。仅支持 [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) 标志。此类的对象应使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+X.509 v.3 证书。不支持加密证书。仅支持 [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) 标志。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class X509Certificate : public virtual System::Object,
@@ -29,8 +29,8 @@ class X509Certificate : public virtual System::Object,
 | virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | 使用指定的格式将当前对象导出为字节数组。未实现。 |
 | virtual [Export](./export/)(X509ContentType, const String\&) const | 使用指定的格式将当前对象导出为字节数组。未实现。 |
 | [get_Handle](./get_handle/)() const | 获取 Microsoft Cryptographic API 证书上下文的句柄。 |
-| [get_Issuer](./get_issuer/)() const | 获取颁发 X.509v3 证书的证书颁发机构的名称。 |
-| [get_Subject](./get_subject/)() const | 从证书获取主题可分辨名称。 |
+| [get_Issuer](./get_issuer/)() const | 获取签发 X.509v3 证书的证书颁发机构的名称。 |
+| [get_Subject](./get_subject/)() const | 从证书获取主题的可分辨名称。 |
 | virtual [GetCertHash](./getcerthash/)() const | 以字节数组形式获取当前对象的哈希值。 |
 | virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | 以字节数组形式获取当前对象的哈希值。 |
 | virtual [GetCertHashString](./getcerthashstring/)() const | 获取当前对象的 [SHA1](../../system.security.cryptography/sha1/) 哈希，以十六进制字符串形式。 |
@@ -38,18 +38,18 @@ class X509Certificate : public virtual System::Object,
 | virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | 获取当前证书的生效日期。 |
 | virtual [GetExpirationDateString](./getexpirationdatestring/)() const | 获取当前证书的到期日期。 |
 | virtual [GetFormat](./getformat/)() const | 获取证书格式的名称。 |
-| [GetHashCode](./gethashcode/)() const override | 获取证书的哈希码。 |
+| [GetHashCode](./gethashcode/)() const override | 获取证书哈希码。 |
 | virtual [GetIssuerName](./getissuername/)() const | 获取颁发当前证书的认证机构的名称。 |
-| virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | 以字符串形式获取当前证书的关键信息。 |
-| virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | 以字节数组形式获取当前证书的关键信息。 |
-| virtual [GetKeyAlgorithmParametersString](./getkeyalgorithmparametersstring/)() const | 以十六进制字符串形式获取当前证书的关键信息。 |
-| virtual [GetName](./getname/)() const | 获取颁发当前证书的主体名称。 |
-| virtual [GetPublicKey](./getpublickey/)() const | 以字节数组形式获取证书的公钥。 |
-| virtual [GetPublicKeyString](./getpublickeystring/)() const | 以十六进制字符串形式获取证书的公钥。 |
-| virtual [GetRawCertData](./getrawcertdata/)() const | 以字节数组形式获取证书的原始数据。 |
-| virtual [GetRawCertDataString](./getrawcertdatastring/)() const | 以十六进制字符串形式获取证书的原始数据。 |
-| virtual [GetSerialNumber](./getserialnumber/)() const | 以字节数组形式获取证书的序列号。 |
-| virtual [GetSerialNumberString](./getserialnumberstring/)() const | 以十六进制字符串形式获取证书的序列号。 |
+| virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | 获取当前证书的密钥信息，字符串形式。 |
+| virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | 获取当前证书的密钥信息，字节数组形式。 |
+| virtual [GetKeyAlgorithmParametersString](./getkeyalgorithmparametersstring/)() const | 获取当前证书的密钥信息，十六进制字符串形式。 |
+| virtual [GetName](./getname/)() const | 获取当前证书颁发给的主体的名称。 |
+| virtual [GetPublicKey](./getpublickey/)() const | 获取证书的公钥，字节数组形式。 |
+| virtual [GetPublicKeyString](./getpublickeystring/)() const | 获取证书的公钥，十六进制字符串形式。 |
+| virtual [GetRawCertData](./getrawcertdata/)() const | 获取证书的原始数据，字节数组形式。 |
+| virtual [GetRawCertDataString](./getrawcertdatastring/)() const | 获取证书的原始数据，十六进制字符串形式。 |
+| virtual [GetSerialNumber](./getserialnumber/)() const | 获取证书的序列号，字节数组形式。 |
+| virtual [GetSerialNumberString](./getserialnumberstring/)() const | 获取证书的序列号，十六进制字符串形式。 |
 | virtual [Import](./import/)(const String\&, const SecureStringPtr\&, X509KeyStorageFlags) | 从指定的证书文件导入信息。未实现。 |
 | virtual [Import](./import/)(const String\&, const String\&, X509KeyStorageFlags) | 从指定的证书文件导入信息。未实现。 |
 | virtual [Import](./import/)(const ByteArrayPtr\&, const SecureStringPtr\&, X509KeyStorageFlags) | 从指定的证书数据导入信息。未实现。 |
@@ -79,7 +79,7 @@ class X509Certificate : public virtual System::Object,
 | 类型定义 | 描述 |
 | --- | --- |
 | [Ptr](./ptr/) | 指针类型。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [IDisposable](../../system/idisposable/)

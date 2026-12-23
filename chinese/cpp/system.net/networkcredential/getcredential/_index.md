@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::GetCredential 方法"
 linktitle: "GetCredential"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkCredential::GetCredential 方法。返回在 C++ 中针对指定主机名、端口和身份验证类型的凭据。"
+description: "System::Net::NetworkCredential::GetCredential 方法。返回 C++ 中指定主机名、端口和身份验证类型的凭据。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/networkcredential/getcredential/
@@ -19,14 +19,13 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | String | 主机名。 |
-| port | int32_t | 端口号。 |
-| authenticationType | String | 身份验证类型。 |
+| 主机 | 字符串 | 主机名。 |
+| 端口 | int32_t | 端口号。 |
+| authenticationType | 字符串 | 身份验证类型。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)
 * Namespace [System::Net](../../)
@@ -43,13 +42,12 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | 该 URI。 |
-| authenticationType | String | 身份验证类型。 |
+| uri | System::SharedPtr\<Uri\> | URI。 |
+| authenticationType | 字符串 | 身份验证类型。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

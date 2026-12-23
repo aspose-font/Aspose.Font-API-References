@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_Method 方法"
 linktitle: "get_Method"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::get_Method 方法。获取 C++ 中的 HTTP 方法。"
+description: "System::Net::WebRequest::get_Method 方法。获取 HTTP 方法（C++）。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.net/webrequest/get_method/
@@ -21,7 +21,7 @@ virtual String System::Net::WebRequest::get_Method()=0
 
 HTTP 方法。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)

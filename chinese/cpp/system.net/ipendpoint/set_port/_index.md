@@ -19,9 +19,9 @@ void System::Net::IPEndPoint::set_Port(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 必须设置的端口号。 |
+| value | int32_t | 必须设置的端口号。 |
 
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)

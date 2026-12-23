@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IList::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IList::ThisType typedef。C++ 中的此类型。"
+description: "System::Collections::Generic::IList::ThisType typedef. 此类型在 C++ 中。"
 type: docs
-weight: 800
+weight: 900
 url: /zh/cpp/system.collections.generic/ilist/thistype/
 ---
 ## ThisType typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ilist/thistype/
 typedef IList<T> System::Collections::Generic::IList< T >::ThisType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IList](../)
 * Namespace [System::Collections::Generic](../../)

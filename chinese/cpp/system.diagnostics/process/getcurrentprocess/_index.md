@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::GetCurrentProcess 方法"
 linktitle: "GetCurrentProcess"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Process::GetCurrentProcess 方法。获取当前进程的信息。仅在 C++ 的 Windows 上可用。"
+description: "System::Diagnostics::Process::GetCurrentProcess 方法。获取当前进程的信息。仅在 Windows（C++）中可用。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.diagnostics/process/getcurrentprocess/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.diagnostics/process/getcurrentprocess/
 ## Process::GetCurrentProcess method
 
 
-获取当前进程的信息。仅限 [Windows](../../../system.windows/)。
+获取当前进程的信息。[Windows](../../../system.windows/) 仅限。
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::GetCurrentProcess()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Process](../)

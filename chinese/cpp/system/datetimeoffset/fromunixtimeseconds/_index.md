@@ -25,9 +25,8 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeSeconds(int64_t second
 
 零偏移的日期和时间。
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::GetUtcOffsetFromUtc 方法"
 linktitle: "GetUtcOffsetFromUtc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::GetUtcOffsetFromUtc 方法。内部辅助函数，返回指定时区中 UTC 日期时间的 UTC 偏移量。仅供内部使用，使用 C++。"
+description: "System::TimeZoneInfo::GetUtcOffsetFromUtc 方法。内部帮助函数，返回指定时区中 UTC 日期时间的 UTC 偏移量。仅供 C++ 内部使用。"
 type: docs
 weight: 1200
 url: /zh/cpp/system/timezoneinfo/getutcoffsetfromutc/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/getutcoffsetfromutc/
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../../datetime/)
@@ -33,7 +33,7 @@ static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const T
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone, bool &is_daylight_savings, bool &is_ambiguous_local_dst)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../../datetime/)

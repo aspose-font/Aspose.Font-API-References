@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode 方法"
 linktitle: "ZeroFreeGlobalAllocUnicode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode 方法。释放在 C++ 中使用 SecureStringToGlobalAllocUnicode 方法分配的非托管字符串指针。"
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode 方法。释放使用 SecureStringToGlobalAllocUnicode 方法在 C++ 中分配的非托管字符串指针。"
 type: docs
-weight: 2200
+weight: 2500
 url: /zh/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocunicode/
 ---
 ## Marshal::ZeroFreeGlobalAllocUnicode method
@@ -21,7 +21,7 @@ static void System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicod
 | --- | --- | --- |
 | s | IntPtr | 指向非托管字符串的指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

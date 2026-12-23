@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/x509issuerserial/set_issuername/
 void System::Security::Cryptography::Xml::X509IssuerSerial::set_IssuerName(String value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509IssuerSerial](../)

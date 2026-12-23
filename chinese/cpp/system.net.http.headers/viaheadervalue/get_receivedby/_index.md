@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy 方法"
 linktitle: "get_ReceivedBy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy 方法。返回 C++ 中请求或响应接收的主机和端口。"
+description: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy 方法。返回在 C++ 中请求或响应收到的主机和端口。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.http.headers/viaheadervalue/get_receivedby/
@@ -19,9 +19,9 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy()
 
 ### ReturnValue
 
-请求或响应接收的主机和端口。
+请求或响应收到的主机和端口。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ViaHeaderValue](../)

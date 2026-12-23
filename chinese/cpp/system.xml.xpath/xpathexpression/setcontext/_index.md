@@ -19,9 +19,9 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | 实现 [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) 接口以用于命名空间解析的对象。 |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | 一个实现了用于命名空间解析的 [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) 接口的对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
@@ -31,7 +31,7 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNames
 ## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
 
 
-在派生类中重写时，指定用于命名空间解析的 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) 对象。
+当在派生类中重写时，指定用于命名空间解析的 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) 对象。
 
 ```cpp
 virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0
@@ -40,9 +40,9 @@ virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamesp
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| nsManager | SharedPtr\<XmlNamespaceManager\> | 用于命名空间解析的 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) 对象。 |
+| nsManager | SharedPtr\<XmlNamespaceManager\> | 一个用于命名空间解析的 [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)

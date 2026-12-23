@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::JapaneseCalendar::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::JapaneseCalendar::Clone 方法。C++ 中的 RTTI 信息。"
 type: docs
@@ -20,10 +20,9 @@ SharedPtr<Object> System::Globalization::JapaneseCalendar::Clone() override
 
 
 创建当前对象的副本并返回指向它的共享指针。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

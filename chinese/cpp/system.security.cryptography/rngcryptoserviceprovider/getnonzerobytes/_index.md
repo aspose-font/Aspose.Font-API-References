@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method"
+title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes 方法"
 linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method. 在 C++ 中用随机非零字节填充现有数组元素。"
+description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes 方法。在 C++ 中，用随机非零字节填充现有数组元素。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobytes/
@@ -21,7 +21,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(A
 | --- | --- | --- |
 | 字节 | ArrayPtr\<uint8_t\> | 要填充的字节数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RNGCryptoServiceProvider](../)
@@ -41,7 +41,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(S
 | --- | --- | --- |
 | 字节 | System::Details::ArrayView\<uint8_t\> | 要填充的字节数组视图。 |
 
-## 另见
+## 另请参阅
 
 * Class [RNGCryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

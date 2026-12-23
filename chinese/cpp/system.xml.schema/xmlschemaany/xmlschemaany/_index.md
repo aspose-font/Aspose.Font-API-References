@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaany/xmlschemaany/
 System::Xml::Schema::XmlSchemaAny::XmlSchemaAny()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAny](../)
 * Namespace [System::Xml::Schema](../../)

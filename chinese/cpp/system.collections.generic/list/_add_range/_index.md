@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::_add_range 方法"
 linktitle: "_add_range"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::_add_range 方法。C++ 特有（在 C++ 中）。"
+description: "System::Collections::Generic::List::_add_range 方法。C++ 中的特定实现。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/list/_add_range/
@@ -13,15 +13,15 @@ url: /zh/cpp/system.collections.generic/list/_add_range/
 特定于 C++。
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 列表 | std::initializer_list\<T\> | 要插入到容器中的范围。 |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) 用于插入到容器中。 |
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

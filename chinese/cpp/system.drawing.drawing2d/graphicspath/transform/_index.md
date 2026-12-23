@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::Transform 方法"
 linktitle: "Transform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Transform 方法。通过将指定的变换矩阵应用于当前对象所表示的路径来转换该路径，使用 C++。"
+description: "System::Drawing::Drawing2D::GraphicsPath::Transform 方法。通过在 C++ 中应用指定的变换矩阵，将当前对象所表示的路径进行变换。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/transform/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/transform/
 ## GraphicsPath::Transform(const MatrixPtr\&) method
 
 
-通过对其应用指定的变换矩阵来转换由当前对象表示的路径。
+通过对其应用指定的变换矩阵来转换当前对象所表示的路径。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const MatrixPtr\& | 指定变换的变换矩阵 |
+| matrix | const MatrixPtr\& | 指定变换的变换矩阵 |
 
-## 另见
+## 另请参阅
 
 * Typedef [MatrixPtr](../../matrixptr/)
 * Class [GraphicsPath](../)
@@ -36,7 +36,7 @@ void System::Drawing::Drawing2D::GraphicsPath::Transform(const MatrixPtr &matrix
 void System::Drawing::Drawing2D::GraphicsPath::Transform(const SkMatrix &matrix)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Rectangle::GetHashCode 方法。返回当前对象在 C++ 中的哈希码。"
+description: "System::Drawing::Rectangle::GetHashCode 方法。返回当前对象的哈希码，在 C++ 中。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing/rectangle/gethashcode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/rectangle/gethashcode/
 int System::Drawing::Rectangle::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)

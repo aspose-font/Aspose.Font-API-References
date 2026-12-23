@@ -16,9 +16,8 @@ url: /zh/cpp/system.drawing/bitmap/member_function_make_object/
 System::Drawing::Bitmap::MEMBER_FUNCTION_MAKE_OBJECT(Bitmap, CODEPORTING_ARGS(const SharedPtr<Image> &original, int width, int height), CODEPORTING_ARGS(original, width, height))
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Bitmap](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
 * Class [Bitmap](../)

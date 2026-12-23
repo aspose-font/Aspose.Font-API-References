@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable 方法"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable 方法。获取 C++ 中的名称表。"
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_NameTable 方法。获取 C++ 中的 name 表。"
 type: docs
 weight: 1300
 url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_nametable/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_nametable/
 System::SharedPtr<TtfNameTable> Aspose::Font::TtfTables::TtfTableRepository::get_NameTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfNameTable](../../ttfnametable/)

@@ -2,7 +2,7 @@
 title: "System::Uri::IsHexDigit 方法"
 linktitle: "IsHexDigit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::IsHexDigit 方法。确定指定字符是否在 C++ 中表示有效的十六进制数字。"
+description: "System::Uri::IsHexDigit 方法。确定指定字符在 C++ 中是否表示有效的十六进制数字。"
 type: docs
 weight: 4100
 url: /zh/cpp/system/uri/ishexdigit/
@@ -23,9 +23,9 @@ static bool System::Uri::IsHexDigit(char16_t character)
 
 ### ReturnValue
 
-如果指定字符是十六进制数字，则为 true，否则为 false
+如果指定字符是十六进制数字则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

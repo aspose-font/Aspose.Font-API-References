@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_DarkGreen 方法"
 linktitle: "get_DarkGreen"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pens::get_DarkGreen 方法。返回一个宽度为 1、其十六进制 ARGB 颜色值为 #FF006400 的 Pen 对象（C++）。"
+description: "System::Drawing::Pens::get_DarkGreen 方法。返回一个 Pen 对象，宽度为 1，其 ARGB 颜色的十六进制表示值为 #FF006400，在 C++ 中。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.drawing/pens/get_darkgreen/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/pens/get_darkgreen/
 ## Pens::get_DarkGreen method
 
 
-返回一个宽度为 1、其十六进制 ARGB 颜色值为 #FF006400 的 [Pen](../../pen/) 对象。
+返回一个 [Pen](../../pen/) 对象，宽度为 1，其 ARGB 颜色的十六进制表示值为 #FF006400。
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkGreen()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

@@ -4,7 +4,7 @@ linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::operator= 方法。C++ 中的赋值运算符。"
 type: docs
-weight: 3100
+weight: 3200
 url: /zh/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -25,9 +25,8 @@ String & System::String::operator=(const String &str)
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,9 +48,8 @@ String & System::String::operator=(String &&str) noexcept
 
 自身引用。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

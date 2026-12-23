@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle 构造函数"
 linktitle: "XmlSchemaParticle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle 构造函数。初始化在 C++ 中的 XmlSchemaParticle 类的新实例。"
+description: "System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle 构造函数。初始化 C++ 中 XmlSchemaParticle 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaparticle/xmlschemaparticle/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaparticle/xmlschemaparticle/
 System::Xml::Schema::XmlSchemaParticle::XmlSchemaParticle()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaParticle](../)
 * Namespace [System::Xml::Schema](../../)

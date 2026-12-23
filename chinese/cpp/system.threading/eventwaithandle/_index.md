@@ -2,9 +2,9 @@
 title: "System::Threading::EventWaitHandle 类"
 linktitle: "EventWaitHandle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::EventWaitHandle 类。可以发送给等待线程的事件。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Threading::EventWaitHandle 类。可发送给等待线程的事件。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并在 C++ 中使用该指针将其作为参数传递给函数。"
 type: docs
-weight: 500
+weight: 700
 url: /zh/cpp/system.threading/eventwaithandle/
 ---
 ## EventWaitHandle class
@@ -28,8 +28,8 @@ class EventWaitHandle : public System::Threading::WaitHandle
 
 | 字段 | 描述 |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | 特殊值由函数返回；否则返回数组中已发信号对象的索引，如果超时且没有任何信号。 |
-## 另见
+| static [WaitTimeout](../waithandle/waittimeout/) | 函数返回的特殊值；否则返回数组中已发信对象的索引，如果超时且没有任何信号。 |
+## 另请参阅
 
 * Class [WaitHandle](../waithandle/)
 * Namespace [System::Threading](../)

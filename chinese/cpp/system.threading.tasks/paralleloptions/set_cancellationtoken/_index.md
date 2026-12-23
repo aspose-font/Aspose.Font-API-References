@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::set_CancellationToken 方法"
 linktitle: "set_CancellationToken"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ParallelOptions::set_CancellationToken 方法。设置此 ParallelOptions 实例在 C++ 中关联的 CancellationToken。"
+description: "System::Threading::Tasks::ParallelOptions::set_CancellationToken 方法。设置与此 ParallelOptions 实例关联的 CancellationToken（在 C++ 中）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.threading.tasks/paralleloptions/set_cancellationtoken/
@@ -21,7 +21,7 @@ void System::Threading::Tasks::ParallelOptions::set_CancellationToken(const Canc
 | --- | --- | --- |
 | value | const CancellationToken\& | 用于取消的 [CancellationToken](../../../system.threading/cancellationtoken/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [ParallelOptions](../)

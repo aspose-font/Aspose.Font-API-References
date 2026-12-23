@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CompositingMode enum"
+title: "System::Drawing::Drawing2D::CompositingMode 枚举"
 linktitle: "CompositingMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::CompositingMode enum。指定在 C++ 中源颜色和背景颜色的组合方式。"
+description: "System::Drawing::Drawing2D::CompositingMode 枚举。指定在 C++ 中如何将源颜色和背景颜色合并。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing.drawing2d/compositingmode/
@@ -23,7 +23,7 @@ enum class CompositingMode
 | SourceOver | 0 | 正在渲染的颜色会覆盖背景颜色。 |
 | SourceCopy | 1 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

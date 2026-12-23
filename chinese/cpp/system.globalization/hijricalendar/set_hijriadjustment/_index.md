@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::set_HijriAdjustment 方法"
 linktitle: "set_HijriAdjustment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HijriCalendar::set_HijriAdjustment 方法。设置 hijri 调整（C++）。"
+description: "System::Globalization::HijriCalendar::set_HijriAdjustment 方法。设置 C++ 中的 hijri 调整。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.globalization/hijricalendar/set_hijriadjustment/
@@ -19,9 +19,9 @@ void System::Globalization::HijriCalendar::set_HijriAdjustment(int value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 整数范围从 -2 到 2。 |
+| value | int | 整数范围为 -2 到 2。 |
 
-## 另见
+## 另请参阅
 
 * Class [HijriCalendar](../)
 * Namespace [System::Globalization](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::IsPrefix 方法"
 linktitle: "IsPrefix"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CompareInfo::IsPrefix 方法。检查指定的字符串在 C++ 中是否以指定的前缀开头。"
+description: "System::Globalization::CompareInfo::IsPrefix 方法。检查指定的字符串是否以指定的前缀开头（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/compareinfo/isprefix/
@@ -19,14 +19,14 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 前缀 | const String\& | 前缀字符串。 |
+| source | const String\& | 源字符串。 |
+| prefix | const String\& | 前缀字符串。 |
 
 ### ReturnValue
 
-如果字符串以指定前缀开头则为 true；否则为 false。
+True if string starts with prefix; otherwise false.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -35,7 +35,7 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 ## CompareInfo::IsPrefix(const String\&, const String\&, CompareOptions) const method
 
 
-检查指定字符串是否以指定前缀开头，使用指定的比较选项。
+检查使用指定比较选项时，指定字符串是否以指定前缀开头。
 
 ```cpp
 virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, const String &prefix, CompareOptions options) const
@@ -44,15 +44,15 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 源 | const String\& | 源字符串。 |
-| 前缀 | const String\& | 前缀字符串。 |
-| 选项 | CompareOptions | 比较选项。 |
+| source | const String\& | 源字符串。 |
+| prefix | const String\& | 前缀字符串。 |
+| options | CompareOptions | 比较选项。 |
 
 ### ReturnValue
 
-如果字符串以指定前缀开头则为 true；否则为 false。
+True if string starts with prefix; otherwise false.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)

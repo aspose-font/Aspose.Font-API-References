@@ -21,7 +21,7 @@ Description::SoapBindingUse System::Web::Services::Protocols::SoapDocumentServic
 
 参数格式。
 
-## 另见
+## 另请参阅
 
 * Enum [SoapBindingUse](../../../system.web.services.description/soapbindinguse/)
 * Class [SoapDocumentServiceAttribute](../)

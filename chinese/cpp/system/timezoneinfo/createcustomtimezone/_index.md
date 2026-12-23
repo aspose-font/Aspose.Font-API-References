@@ -19,7 +19,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标识符 | const String\& | 时区标识符。 |
+| id | const String\& | 时区标识符。 |
 | base_utc_offset | TimeSpan | 当前时区标准时间与 UTC 时间之间的时间间隔。 |
 | display_name | const String\& | 显示名称。 |
 | standard_display_name | const String\& | 标准时间名称。 |
@@ -28,7 +28,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 新时区。
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [String](../../string/)
@@ -48,7 +48,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标识符 | const String\& | 时区标识符。 |
+| id | const String\& | 时区标识符。 |
 | base_utc_offset | TimeSpan | 当前时区标准时间与 UTC 时间之间的时间间隔。 |
 | display_name | const String\& | 显示名称。 |
 | standard_display_name | const String\& | 标准时间名称。 |
@@ -59,7 +59,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 新时区。
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [String](../../string/)
@@ -81,19 +81,19 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标识符 | const String\& | 时区标识符。 |
+| id | const String\& | 时区标识符。 |
 | base_utc_offset | TimeSpan | 当前时区标准时间与 UTC 时间之间的时间间隔。 |
 | display_name | const String\& | 显示名称。 |
 | standard_display_name | const String\& | 标准时间名称。 |
 | daylight_display_name | const String\& | 夏令时名称。 |
 | adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) 调整规则的数组。 |
-| disable_daylight_saving_time | bool | True 以丢弃 adjustment_rules 中存在的任何夏令时信息。 |
+| disable_daylight_saving_time | bool | 如果为 True，则丢弃 adjustment_rules 中的任何夏令时信息。 |
 
 ### ReturnValue
 
 新时区。
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [String](../../string/)

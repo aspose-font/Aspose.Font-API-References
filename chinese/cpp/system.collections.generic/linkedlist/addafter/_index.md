@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::AddAfter 方法"
 linktitle: "AddAfter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::AddAfter 方法。在 C++ 中将 newNode 添加到列表节点之后。"
+description: "System::Collections::Generic::LinkedList::AddAfter 方法。将在列表中节点之后添加 newNode（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/linkedlist/addafter/
@@ -19,10 +19,10 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | const SharedPtr\<LinkedListNode\<T\>\>\& | 要在其后插入的节点 |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | 要插入的节点之后的节点 |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | 要添加的新节点 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)
@@ -41,14 +41,14 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAft
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 节点 | const SharedPtr\<LinkedListNode\<T\>\>\& | 要在其后插入的节点 |
-| 元素 | const T\& | 要添加的元素 |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | 要插入的节点之后的节点 |
+| element | const T\& | 要添加的元素 |
 
 ### ReturnValue
 
 新节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../../linkedlistnode/)

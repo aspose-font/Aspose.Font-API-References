@@ -19,15 +19,14 @@ bool System::Text::UTF8Encoding::operator==(const UTF8Encoding &other) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | const UTF8Encoding\& | [Encoding](../../encoding/) 用于比较。 |
+| other | const UTF8Encoding\& | 用于比较的 [Encoding](../../encoding/)。 |
 
 ### ReturnValue
 
 如果参数匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [UTF8Encoding](../)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

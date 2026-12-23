@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetMonth 方法"
 linktitle: "GetMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::GetMonth 方法。在 C++ 中获取指定时间点的月份。"
+description: "System::Globalization::GregorianCalendar::GetMonth 方法。获取指定时间点的月份（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.globalization/gregoriancalendar/getmonth/
@@ -25,7 +25,7 @@ int System::Globalization::GregorianCalendar::GetMonth(DateTime time) const over
 
 传入时间点中的月份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [GregorianCalendar](../)

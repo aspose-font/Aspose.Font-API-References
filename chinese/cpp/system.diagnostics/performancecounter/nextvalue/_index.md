@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/performancecounter/nextvalue/
 float System::Diagnostics::PerformanceCounter::NextValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PerformanceCounter](../)
 * Namespace [System::Diagnostics](../../)

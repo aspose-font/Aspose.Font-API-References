@@ -17,7 +17,7 @@ bool System::Drawing::Graphics::IsVisible(float x, float y)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -32,7 +32,7 @@ bool System::Drawing::Graphics::IsVisible(float x, float y, float width, float h
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -47,7 +47,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -62,7 +62,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y, int32_t width, i
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -83,9 +83,9 @@ bool System::Drawing::Graphics::IsVisible(Point point)
 
 ### ReturnValue
 
-如果 **point** 位于当前 [Graphics](../) 对象的可见剪裁区域内则为 true，否则为 false
+如果 **point** 位于当前 [Graphics](../) 对象的可见裁剪区域内，则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../point/)
 * Class [Graphics](../)
@@ -101,7 +101,7 @@ bool System::Drawing::Graphics::IsVisible(PointF point)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../pointf/)
 * Class [Graphics](../)
@@ -117,7 +117,7 @@ bool System::Drawing::Graphics::IsVisible(Rectangle rect)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../rectangle/)
 * Class [Graphics](../)
@@ -133,7 +133,7 @@ bool System::Drawing::Graphics::IsVisible(RectangleF rect)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Class [Graphics](../)

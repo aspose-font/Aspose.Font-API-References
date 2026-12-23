@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::Create 方法。使用指定的流在 C++ 中创建一个新的 XmlWriter 实例。"
+description: "System::Xml::XmlWriter::Create 方法。 使用指定的流在 C++ 中创建一个新的 XmlWriter 实例。"
 type: docs
 weight: 3700
 url: /zh/cpp/system.xml/xmlwriter/create/
@@ -19,13 +19,13 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::Stream\>\& | 您想写入的流。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并追加到指定的流。 |
+| output | const SharedPtr\<IO::Stream\>\& | 您想要写入的流。[XmlWriter](../) 写入 XML 1.0 文本语法并将其追加到指定的流。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -36,7 +36,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 ## XmlWriter::Create(const SharedPtr\<IO::Stream\>\&, SharedPtr\<XmlWriterSettings\>) method
 
 
-使用流和 [XmlWriterSettings](../../xmlwritersettings/) 对象创建一个新的 [XmlWriter](../) 实例。
+使用该流和 [XmlWriterSettings](../../xmlwritersettings/) 对象创建一个新的 [XmlWriter](../) 实例。
 
 ```cpp
 static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::Stream> &output, SharedPtr<XmlWriterSettings> settings)
@@ -45,14 +45,14 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::Stream\>\& | 您想写入的流。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并追加到指定的流。 |
-| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/) 。如果 [XmlWriter](../) 与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
+| output | const SharedPtr\<IO::Stream\>\& | 您想要写入的流。[XmlWriter](../) 写入 XML 1.0 文本语法并将其追加到指定的流。 |
+| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新的 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/)。如果 [XmlWriter](../) 正在与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -73,13 +73,13 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::TextWriter\>\& | 您想写入的 TextWriter。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并追加到指定的 TextWriter。 |
+| output | const SharedPtr\<IO::TextWriter\>\& | 您想要写入的 TextWriter。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并将其追加到指定的 TextWriter。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -99,14 +99,14 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<IO::T
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| output | const SharedPtr\<IO::TextWriter\>\& | 您想写入的 TextWriter。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并追加到指定的 TextWriter。 |
-| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/) 。如果 [XmlWriter](../) 与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
+| output | const SharedPtr\<IO::TextWriter\>\& | 您想要写入的 TextWriter。 [XmlWriter](../) 使用 XML 1.0 文本语法写入并将其追加到指定的 TextWriter。 |
+| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新的 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/)。如果 [XmlWriter](../) 正在与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -133,7 +133,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -154,13 +154,13 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<Text:
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | output | const SharedPtr\<Text::StringBuilder\>\& | 要写入的 [Text::StringBuilder](../../../system.text/stringbuilder/)。由 [XmlWriter](../) 写入的内容会追加到 [Text::StringBuilder](../../../system.text/stringbuilder/)。 |
-| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/) 。如果 [XmlWriter](../) 与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
+| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新的 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/)。如果 [XmlWriter](../) 正在与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -187,7 +187,7 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 
 一个包装在指定的 [XmlWriter](../) 对象周围的 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -207,13 +207,13 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const SharedPtr<XmlWr
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | output | const SharedPtr\<XmlWriter\>\& | 您想用作底层写入器的 [XmlWriter](../) 对象。 |
-| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/) 。如果 [XmlWriter](../) 与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
+| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新的 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/)。如果 [XmlWriter](../) 正在与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
 
 ### ReturnValue
 
 一个包装在指定的 [XmlWriter](../) 对象周围的 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -233,13 +233,13 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| outputFileName | const String\& | 您想写入的文件。 [XmlWriter](../) 在指定路径创建文件并以 XML 1.0 文本语法写入。 **outputFileName** 必须是文件系统路径。 |
+| outputFileName | const String\& | 您想要写入的文件。 [XmlWriter](../) 在指定路径创建文件并以 XML 1.0 文本语法写入。 **outputFileName** 必须是文件系统路径。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)
@@ -259,14 +259,14 @@ static SharedPtr<XmlWriter> System::Xml::XmlWriter::Create(const String &outputF
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| outputFileName | const String\& | 您想写入的文件。 [XmlWriter](../) 在指定路径创建文件并以 XML 1.0 文本语法写入。 **outputFileName** 必须是文件系统路径。 |
-| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/) 。如果 [XmlWriter](../) 与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
+| outputFileName | const String\& | 您想要写入的文件。 [XmlWriter](../) 在指定路径创建文件并以 XML 1.0 文本语法写入。 **outputFileName** 必须是文件系统路径。 |
+| settings | SharedPtr\<XmlWriterSettings\> | 用于配置新的 [XmlWriter](../) 实例的 [XmlWriterSettings](../../xmlwritersettings/) 对象。如果它是 **nullptr**，则使用具有默认设置的 [XmlWriterSettings](../../xmlwritersettings/)。如果 [XmlWriter](../) 正在与 XslCompiledTransform:Transform(String,SharedPtr<XmlWriter>) 方法一起使用，您应该使用 XslCompiledTransform::get_OutputSettings 值来获取具有正确设置的 [XmlWriterSettings](../../xmlwritersettings/) 对象。这确保创建的 [XmlWriter](../) 对象具有正确的输出设置。 |
 
 ### ReturnValue
 
 一个 [XmlWriter](../) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../)

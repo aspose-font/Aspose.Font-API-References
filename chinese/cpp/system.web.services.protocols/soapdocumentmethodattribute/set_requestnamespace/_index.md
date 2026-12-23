@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace 方法"
 linktitle: "set_RequestNamespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace 方法。设置与 SOAP 请求关联的命名空间（C++）。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace 方法. 设置与 SOAP 请求关联的命名空间（在 C++ 中）。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_requestnamespace/
@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestN
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 必须设置的值。 |
+| value | 字符串 | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapDocumentMethodAttribute](../)

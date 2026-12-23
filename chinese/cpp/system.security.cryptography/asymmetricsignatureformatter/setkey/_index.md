@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/asymmetricsignatureformatter/setkey/
 ## AsymmetricSignatureFormatter::SetKey method
 
 
-设置在计算签名时使用的非对称算法。
+设置在计算签名时要使用的非对称算法。
 
 ```cpp
 virtual void System::Security::Cryptography::AsymmetricSignatureFormatter::SetKey(System::SharedPtr<AsymmetricAlgorithm> key)=0
@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::AsymmetricSignatureFormatter::SetKe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | System::SharedPtr\<AsymmetricAlgorithm\> | 要使用的算法。 |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | 要使用的算法。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../asymmetricalgorithm/)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading.tasks/paralleloptions/get_cancellationtoken/
 ## ParallelOptions::get_CancellationToken method
 
 
-获取与此 [ParallelOptions](../) 实例关联的 [CancellationToken](../../../system.threading/cancellationtoken/)。
+获取此 [ParallelOptions](../) 实例关联的 [CancellationToken](../../../system.threading/cancellationtoken/)。
 
 ```cpp
 const CancellationToken & System::Threading::Tasks::ParallelOptions::get_CancellationToken()
@@ -21,7 +21,7 @@ const CancellationToken & System::Threading::Tasks::ParallelOptions::get_Cancell
 
 可用于取消并行操作的 [CancellationToken](../../../system.threading/cancellationtoken/)。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [ParallelOptions](../)

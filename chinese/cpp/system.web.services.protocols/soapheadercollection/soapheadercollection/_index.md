@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect 方法"
+title: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection constructor"
 linktitle: "SoapHeaderCollection"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_AllowAutoRedirect 方法。设置一个值，指示客户端是否在 C++ 中遵循服务器重定向。"
+description: "System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection constructor. 在 C++ 中初始化 SoapHeaderCollection 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web.services.protocols/soapheadercollection/soapheadercollection/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services.protocols/soapheadercollection/soapheadercollec
 ## SoapHeaderCollection::SoapHeaderCollection constructor
 
 
-System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent 方法
+初始化 [SoapHeaderCollection](../) 类的新实例。
 
 ```cpp
 System::Web::Services::Protocols::SoapHeaderCollection::SoapHeaderCollection()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SoapHeaderCollection](../)
 * Namespace [System::Web::Services::Protocols](../../)

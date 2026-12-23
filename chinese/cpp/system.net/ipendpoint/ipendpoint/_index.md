@@ -19,10 +19,10 @@ System::Net::IPEndPoint::IPEndPoint(int64_t address, int32_t port)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | int64_t | 主机 IP 地址。 |
-| port | int32_t | 端口号。 |
+| address | int64_t | 主机 IP 地址。 |
+| 端口 | int32_t | 端口号。 |
 
-## 另见
+## 另请参阅
 
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)
@@ -39,10 +39,10 @@ System::Net::IPEndPoint::IPEndPoint(System::SharedPtr<IPAddress> address, int32_
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | System::SharedPtr\<IPAddress\> | 主机 IP 地址。 |
-| port | int32_t | 端口号。 |
+| address | System::SharedPtr\<IPAddress\> | 主机 IP 地址。 |
+| 端口 | int32_t | 端口号。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../ipaddress/)

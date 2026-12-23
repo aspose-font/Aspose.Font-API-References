@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp 方法"
 linktitle: "get_PersistKeyInCsp"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp 方法。检查密钥是否在 C++ 中的 CSP 对象中持久化。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInCsp 方法。检查密钥是否在 CSP 对象中持久化（在 C++ 中）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/get_persistkeyincsp/
@@ -21,7 +21,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::get_PersistKeyInC
 
 如果密钥已持久化则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

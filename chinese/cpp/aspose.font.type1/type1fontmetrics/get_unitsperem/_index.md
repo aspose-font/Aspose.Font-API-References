@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1fontmetrics/get_unitsperem/
 uint32_t Aspose::Font::Type1::Type1FontMetrics::get_UnitsPerEM() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Type1FontMetrics](../)
 * Namespace [Aspose::Font::Type1](../../)

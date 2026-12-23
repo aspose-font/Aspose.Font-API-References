@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstackelements/
 ## TtfMaxpTable::get_MaxStackElements method
 
 
-获取 uint16 maxStackElements 的最大堆栈深度。
+获取最大堆栈深度，即 uint16 maxStackElements。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfMaxpTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

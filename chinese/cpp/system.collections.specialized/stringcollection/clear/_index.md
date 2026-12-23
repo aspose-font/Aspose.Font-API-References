@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/clear/
 void System::Collections::Specialized::StringCollection::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

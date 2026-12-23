@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseSet::Enumerator::Enumerator 构造函数"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::BaseSet::Enumerator::Enumerator 构造函数。创建在 C++ 中遍历集合对象的枚举器。"
 type: docs
@@ -21,7 +21,7 @@ System::Collections::Generic::BaseSet<T, SET_T>::Enumerator::Enumerator(const Th
 | --- | --- | --- |
 | 集合 | const ThisPtr\& | 用于遍历的集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ThisPtr](../../thisptr/)
 * Class [Enumerator](../)

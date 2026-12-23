@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_displayname/
 String System::TimeZoneInfo::get_DisplayName() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TimeZoneInfo](../)

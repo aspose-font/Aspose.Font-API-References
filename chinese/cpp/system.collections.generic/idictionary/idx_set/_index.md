@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IDictionary::idx_set 方法"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IDictionary::idx_set 方法。 在 C++ 中的设置函数。"
+description: "System::Collections::Generic::IDictionary::idx_set 方法。C++ 中的设置函数。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.collections.generic/idictionary/idx_set/
@@ -19,10 +19,10 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::idx_set(co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 要查找的键。 |
-| 值 | TValue | 要设置到指定键的值。 |
+| key | const TKey\& | 要查找的键。 |
+| value | TValue | 要设置到指定键的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)

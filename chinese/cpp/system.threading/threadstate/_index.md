@@ -2,9 +2,9 @@
 title: "System::Threading::ThreadState enum"
 linktitle: "ThreadState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::ThreadState enum。C++ 中线程的状态。"
+description: "System::Threading::ThreadState enum. 在 C++ 中线程的状态。"
 type: docs
-weight: 2000
+weight: 2300
 url: /zh/cpp/system.threading/threadstate/
 ---
 ## ThreadState enum
@@ -31,7 +31,7 @@ enum class ThreadState
 | AbortRequested | 128 | [Thread](../thread/) 已请求中止。 |
 | Aborted | 256 | [Thread](../thread/) 已中止。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Threading](../)
 * Library [Aspose.Font for C++](../../)

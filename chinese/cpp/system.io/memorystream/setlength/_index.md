@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/memorystream/setlength/
 ## MemoryStream::SetLength method
 
 
-设置当前对象所表示的流的长度。
+设置当前对象表示的流的长度。
 
 ```cpp
 void System::IO::MemoryStream::SetLength(int64_t value) override
@@ -19,9 +19,9 @@ void System::IO::MemoryStream::SetLength(int64_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要设置的字节长度 |
+| value | int64_t | 要设置的字节长度 |
 
-## 另见
+## 另请参阅
 
 * Class [MemoryStream](../)
 * Namespace [System::IO](../../)

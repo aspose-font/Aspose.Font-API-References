@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KeyIterator::ShiftIteratorBy 方法"
 linktitle: "ShiftIteratorBy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::KeyIterator::ShiftIteratorBy 方法。将迭代器在 C++ 中按指定的步数移动。"
+description: "System::Collections::Generic::KeyIterator::ShiftIteratorBy 方法。将在 C++ 中将迭代器移动指定的步数。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.generic/keyiterator/shiftiteratorby/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.generic/keyiterator/shiftiteratorby/
 ## KeyIterator::ShiftIteratorBy method
 
 
-将迭代器按指定的步数移动。
+将迭代器移动指定的步数。
 
 ```cpp
 void System::Collections::Generic::KeyIterator<Dict>::ShiftIteratorBy(std::ptrdiff_t offset) override
@@ -21,7 +21,7 @@ void System::Collections::Generic::KeyIterator<Dict>::ShiftIteratorBy(std::ptrdi
 | --- | --- | --- |
 | offset | std::ptrdiff_t | 要移动迭代器的步数。 |
 
-## 另见
+## 另请参阅
 
 * Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)

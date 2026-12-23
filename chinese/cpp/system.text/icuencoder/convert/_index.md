@@ -1,6 +1,6 @@
 ---
 title: "System::Text::ICUEncoder::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::ICUEncoder::Convert 方法。将字符转换为 C++ 中的字节。"
 type: docs
@@ -26,11 +26,11 @@ virtual void System::Text::ICUEncoder::Convert(ArrayPtr<char_t> chars, int charI
 | byteIndex | int | 目标数组偏移量。 |
 | byteCount | int | 目标数组大小。 |
 | flush | bool | 如果为 true，则在计算后清除内部编码器状态。 |
-| charsUsed | int\& | 用于存储读取字符计数的变量的引用。 |
-| bytesUsed | int\& | 用于存储写入字节计数的变量的引用。 |
-| completed | bool\& | 如果输入缓冲区已耗尽则设为 true，否则设为 false 的变量引用。 |
+| charsUsed | int\& | 引用变量，用于存储读取的字符数。 |
+| bytesUsed | int\& | 引用变量，用于存储写入的字节数。 |
+| completed | bool\& | 引用变量，如果输入缓冲区已耗尽则设为 true，否则设为 false。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoder](../)
@@ -53,11 +53,11 @@ virtual void System::Text::ICUEncoder::Convert(const char_t *chars, int charCoun
 | 字节 | uint8_t * | 目标字节缓冲区。 |
 | byteCount | int | 目标数组大小。 |
 | flush | bool | 如果为 true，则在计算后清除内部编码器状态。 |
-| charsUsed | int\& | 用于存储读取字符计数的变量的引用。 |
-| bytesUsed | int\& | 用于存储写入字节计数的变量的引用。 |
-| completed | bool\& | 如果输入缓冲区已耗尽则设为 true，否则设为 false 的变量引用。 |
+| charsUsed | int\& | 引用变量，用于存储读取的字符数。 |
+| bytesUsed | int\& | 引用变量，用于存储写入的字节数。 |
+| completed | bool\& | 引用变量，如果输入缓冲区已耗尽则设为 true，否则设为 false。 |
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoder](../)
 * Namespace [System::Text](../../)

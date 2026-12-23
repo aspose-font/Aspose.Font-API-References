@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString 方法"
 linktitle: "AddString"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString 方法。向 C++ 中的 CFF 字符串 INDEX 结构添加字符串。"
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString 方法。在 C++ 中向 CFF 字符串 INDEX 结构添加字符串。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
@@ -13,15 +13,15 @@ url: /zh/cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
 向 CFF String INDEX 结构中添加字符串。
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(System::String value)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(const System::String &value)=0
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::String | 字符串值 |
+| value | const System::String\& | 字符串值 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringIndexDataProvider](../)

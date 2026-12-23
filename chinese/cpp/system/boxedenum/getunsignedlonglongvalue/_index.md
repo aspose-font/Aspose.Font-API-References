@@ -21,7 +21,7 @@ uint64_t System::BoxedEnum<E, UT>::GetUnsignedLongLongValue() const override
 
 当前对象表示的枚举常量值等价的 64 位整数值
 
-## 另见
+## 另请参阅
 
 * Class [BoxedEnum](../)
 * Namespace [System](../../)

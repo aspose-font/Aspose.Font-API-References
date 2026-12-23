@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlReader::get_HasAttributes()
 
 **true** if the current node has attributes; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

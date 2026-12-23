@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlTextReader::Read 方法"
-linktitle: "Read"
+linktitle: "读取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::Read 方法。读取来自流的下一个节点（C++）。"
+description: "System::Xml::XmlTextReader::Read 方法。读取流中的下一个节点。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.xml/xmltextreader/read/
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::Read() override
 
 **true** if the next node was read successfully; **false** if there are no more nodes to read.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

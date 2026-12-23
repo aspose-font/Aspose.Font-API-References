@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::_ValueCollection::Enumerator 类"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::_ValueCollection::Enumerator 类。用于在 C++ 中遍历值的枚举器。"
 type: docs
@@ -22,7 +22,7 @@ class Enumerator : public System::Collections::Generic::BaseEnumerator<Dict::map
 | --- | --- |
 | [Enumerator](./enumerator/)(const typename Dict::Ptr\&) | 为指定的字典创建值枚举器。 |
 | [get_Current](./get_current/)() const override | 获取当前值。 |
-## 另见
+## 另请参阅
 
 * Class [BaseEnumerator](../../baseenumerator/)
 * Class [_ValueCollection](../)

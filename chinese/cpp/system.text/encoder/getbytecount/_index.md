@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/encoder/getbytecount/
 ## Encoder::GetByteCount(ArrayPtr\<char_t\>, int, int, bool) method
 
 
-获取编码缓冲区所需的字节数。
+获取对缓冲区进行编码所需的字节数。
 
 ```cpp
 virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int index, int count, bool flush)
@@ -28,7 +28,7 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 
 对缓冲区进行编码所需的字节数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Encoder](../)
@@ -37,7 +37,7 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 ## Encoder::GetByteCount(const char_t *, int, bool) method
 
 
-获取编码缓冲区所需的字节数。
+获取对缓冲区进行编码所需的字节数。
 
 ```cpp
 virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, bool flush)
@@ -54,7 +54,7 @@ virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, 
 
 对缓冲区进行编码所需的字节数。
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Text](../../)

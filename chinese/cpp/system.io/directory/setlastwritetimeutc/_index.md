@@ -2,7 +2,7 @@
 title: "System::IO::Directory::SetLastWriteTimeUtc 方法"
 linktitle: "SetLastWriteTimeUtc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::Directory::SetLastWriteTimeUtc 方法。将指定实体的最后写入时间设置为 C++ 中的 UTC 时间。"
+description: "System::IO::Directory::SetLastWriteTimeUtc 方法。将指定实体的最后写入时间设置为 UTC 时间，使用 C++。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.io/directory/setlastwritetimeutc/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/directory/setlastwritetimeutc/
 ## Directory::SetLastWriteTimeUtc method
 
 
-将指定实体的最后写入时间设置为 UTC 时间。
+将指定实体的最近写入时间设置为 UTC 时间。
 
 ```cpp
 static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateTime date)
@@ -19,10 +19,10 @@ static void System::IO::Directory::SetLastWriteTimeUtc(const String &path, DateT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要设置其最后写入时间的实体 |
-| date | DateTime | 一个表示要设置为 UTC 时间的 [DateTime](../../../system/datetime/) 对象 |
+| path | const String\& | 要设置最后写入时间的实体 |
+| date | DateTime | 一个表示要设置为 UTC 时间的时间的 [DateTime](../../../system/datetime/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)

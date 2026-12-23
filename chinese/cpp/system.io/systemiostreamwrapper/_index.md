@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/systemiostreamwrapper/
 针对 char 字符类型的 [BasicSystemIOStreamWrapper](../basicsystemiostreamwrapper/) 特化。
 
 ```cpp
-using System::IO::SystemIOStreamWrapper =  BasicSystemIOStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIOStreamWrapper = BasicSystemIOStreamWrapper<char, std::char_traits<char>>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::IO](../)
 * Library [Aspose.Font for C++](../../)

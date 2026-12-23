@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Icon::Icon 构造函数"
-linktitle: "Icon"
+linktitle: "图标"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Icon::Icon 构造函数。构造一个新的 Icon 类实例，该实例表示来自指定文件的图标（在 C++ 中）。"
+description: "System::Drawing::Icon::Icon 构造函数。构造一个新的 Icon 类实例，该实例表示来自指定文件的图标（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/icon/icon/
@@ -21,7 +21,7 @@ System::Drawing::Icon::Icon(const String &filename)
 | --- | --- | --- |
 | filename | const String\& | 要加载图标的文件名 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Icon](../)

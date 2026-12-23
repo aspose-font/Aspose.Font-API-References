@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::GetElementById 方法"
 linktitle: "GetElementById"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::GetElementById 方法。返回 C++ 中具有指定 ID 的 XmlElement。"
+description: "System::Xml::XmlDocument::GetElementById 方法。返回具有指定 ID 的 XmlElement（C++）。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.xml/xmldocument/getelementbyid/
@@ -19,13 +19,13 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String el
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| elementId | String | 要匹配的属性 ID。 |
+| elementId | 字符串 | 要匹配的属性 ID。 |
 
 ### ReturnValue
 
 具有匹配 ID 的 [XmlElement](../../xmlelement/)，如果未找到匹配的元素则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../xmlelement/)

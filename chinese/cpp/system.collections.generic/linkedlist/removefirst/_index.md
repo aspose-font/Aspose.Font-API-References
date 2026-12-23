@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::RemoveFirst 方法"
 linktitle: "RemoveFirst"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::RemoveFirst 方法。移除 C++ 中列表的第一个节点。"
+description: "System::Collections::Generic::LinkedList::RemoveFirst 方法。删除列表中的第一个节点（在 C++ 中）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.collections.generic/linkedlist/removefirst/
@@ -17,7 +17,7 @@ void System::Collections::Generic::LinkedList<T>::RemoveFirst()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [LinkedList](../)
 * Namespace [System::Collections::Generic](../../)

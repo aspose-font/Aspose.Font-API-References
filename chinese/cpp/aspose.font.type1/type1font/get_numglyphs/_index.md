@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.type1/type1font/get_numglyphs/
 int32_t Aspose::Font::Type1::Type1Font::get_NumGlyphs() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)

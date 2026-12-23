@@ -20,15 +20,15 @@ enum class ColorAdjustType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 默认 | 0 | 定义所有没有自身颜色调整信息的对象使用的颜色调整信息。 |
+| Default | 0 | 定义所有没有自身颜色调整信息的对象使用的颜色调整信息。 |
 | Bitmap | 1 | 为 [Bitmap](../../system.drawing/bitmap/) 对象定义颜色调整信息。 |
 | Brush | 2 | 为 [Brush](../../system.drawing/brush/) 对象定义颜色调整信息。 |
 | Pen | 3 | 为 [Pen](../../system.drawing/pen/) 对象定义颜色调整信息。 |
 | Text | 4 | 为文本定义颜色调整信息。 |
-| 计数 | 5 | 指定已指定的类型数量。 |
-| 任意 | 6 | 指定已指定的类型数量。 |
+| 计数 | 5 | 指定所指定类型的数量。 |
+| 任意 | 6 | 指定所指定类型的数量。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

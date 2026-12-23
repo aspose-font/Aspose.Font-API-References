@@ -17,7 +17,7 @@ void System::Drawing::Printing::PrintDocument::set_DocumentName(const String &na
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PrintDocument](../)

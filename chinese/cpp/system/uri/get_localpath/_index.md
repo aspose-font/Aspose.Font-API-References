@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_localpath/
 String System::Uri::get_LocalPath() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

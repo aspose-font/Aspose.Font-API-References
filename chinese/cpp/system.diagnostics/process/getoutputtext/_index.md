@@ -21,7 +21,7 @@ String System::Diagnostics::Process::GetOutputText() const
 
 [Process](../) output text.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Process](../)

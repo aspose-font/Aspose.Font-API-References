@@ -19,9 +19,9 @@ static int32_t System::Net::ServicePointManager::get_DnsRefreshTimeout()
 
 ### ReturnValue
 
-以毫秒为单位的超时时间，在此期间 DNS 解析被视为有效。
+一个以毫秒为单位的超时时间，在此期间 DNS 解析被视为有效。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstale/
 ## CacheControlHeaderValue::get_MaxStale method
 
 
-获取一个值，用于确定客户端是否接受已过期的响应。
+获取决定客户端是否接受已过期响应的值。
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale()
@@ -21,7 +21,7 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale()
 
 决定客户端是否接受已过期响应的值。
 
-## 另见
+## 另请参阅
 
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

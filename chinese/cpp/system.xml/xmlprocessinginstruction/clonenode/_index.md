@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::CloneNode 方法"
 linktitle: "CloneNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlProcessingInstruction::CloneNode 方法。在 C++ 中创建此节点的副本。"
+description: "System::Xml::XmlProcessingInstruction::CloneNode 方法。创建此节点的副本（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml/xmlprocessinginstruction/clonenode/
@@ -19,13 +19,13 @@ SharedPtr<XmlNode> System::Xml::XmlProcessingInstruction::CloneNode(bool deep) o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| deep | bool | **true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。 |
+| 深层 | bool | **true** 表示递归克隆指定节点下的子树；**false** 表示仅克隆节点本身。 |
 
 ### ReturnValue
 
-副本节点。
+复制的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

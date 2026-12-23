@@ -2,9 +2,9 @@
 title: "System::Console::WriteLine 方法"
 linktitle: "WriteLine"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Console::WriteLine 方法。将当前行终止符输出到标准输出流（在 C++ 中）。"
+description: "System::Console::WriteLine 方法。将当前行终止符输出到 C++ 中的标准输出流。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/console/writeline/
 static void System::Console::WriteLine()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-将布尔值的字符串表示形式后跟当前行终止符输出到标准输出流。
+将 bool 值的字符串表示后跟当前行终止符输出到标准输出流。
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -33,9 +33,9 @@ static void System::Console::WriteLine(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 要输出的值 |
+| value | bool | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -43,7 +43,7 @@ static void System::Console::WriteLine(bool value)
 ## Console::WriteLine(char_t) method
 
 
-将指定的字符值后跟当前行终止符输出到标准输出流。
+将指定的字符值输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(char_t value)
@@ -52,9 +52,9 @@ static void System::Console::WriteLine(char_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | char_t | 要输出的值 |
+| value | char_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -62,7 +62,7 @@ static void System::Console::WriteLine(char_t value)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-将指定字符数组的字符串表示形式后跟当前行终止符输出到标准输出流。
+将指定字符数组的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -73,7 +73,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 要输出的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Console](../)
@@ -82,7 +82,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-将指定字符数组的指定范围的字符串表示输出到标准输出流，并在其后附加当前的行终止符。
+将指定字符数组的指定范围的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index, int count)
@@ -92,10 +92,10 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | 字符数组 |
-| 索引 | int | 要输出的范围在数组中的起始索引 |
-| count | int | 要输出的范围中的元素数量 |
+| 索引 | int | 数组中输出范围开始的索引 |
+| count | int | 要输出的范围内的元素数量 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Console](../)
@@ -110,7 +110,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 static void System::Console::WriteLine(const char *)=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-将指定的 c-string 输出到标准输出流，并在其后附加当前的行终止符。
+将指定的 C 字符串输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,9 +127,9 @@ static void System::Console::WriteLine(const char_t *value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const char_t * | 要输出的 C 字符串 |
+| value | const char_t * | 要输出的 C 字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -137,7 +137,7 @@ static void System::Console::WriteLine(const char_t *value)
 ## Console::WriteLine(const Decimal\&) method
 
 
-输出 [Decimal](../../decimal/) 值的字符串表示，随后是当前行终止符，写入标准输出流。
+将 [Decimal](../../decimal/) 值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const Decimal &value)
@@ -146,9 +146,9 @@ static void System::Console::WriteLine(const Decimal &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const Decimal\& | 要输出的值 |
+| value | const Decimal\& | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../decimal/)
 * Class [Console](../)
@@ -157,7 +157,7 @@ static void System::Console::WriteLine(const Decimal &value)
 ## Console::WriteLine(const Exception\&) method
 
 
-输出指定的 [Exception](../../exception/) 对象的字符串表示，随后是当前行终止符，写入标准输出流。
+将指定的 [Exception](../../exception/) 对象的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const Exception &e)
@@ -168,7 +168,7 @@ static void System::Console::WriteLine(const Exception &e)
 | --- | --- | --- |
 | e | const Exception\& | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Exception](../../exception/)
 * Class [Console](../)
@@ -177,7 +177,7 @@ static void System::Console::WriteLine(const Exception &e)
 ## Console::WriteLine(const SharedPtr\<T\>\&) method
 
 
-将指定对象的字符串表示形式后跟当前行终止符输出到标准输出流。
+将指定对象的字符串表示后跟当前行终止符输出到标准输出流。
 
 ```cpp
 template<class T> static void System::Console::WriteLine(const SharedPtr<T> &object)
@@ -190,9 +190,9 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| object | const SharedPtr\<T\>\& | 要输出的 [Object](../../object/) |
+| object | const SharedPtr\<T\>\& | [Object](../../object/) 要输出 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Console](../)
@@ -201,7 +201,7 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 ## Console::WriteLine(const String\&, Args\&&...) method
 
 
-将指定参数按照指定格式格式化后的字符串表示输出到标准输出流，并在其后附加当前的行终止符。
+将指定参数按指定格式格式化后的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 template<class...> static void System::Console::WriteLine(const String &format, Args &&... args)
@@ -215,9 +215,9 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | const String\& | 字符串格式 |
-| args | Args\\&&... | 要输出的值 |
+| args | Args\&&... | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Console](../)
@@ -226,7 +226,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 ## Console::WriteLine(const String\&) method
 
 
-将指定的字符串对象后跟当前行终止符输出到标准输出流。
+将指定的字符串对象输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const String &value)
@@ -235,9 +235,9 @@ static void System::Console::WriteLine(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要输出的字符串对象 |
+| value | const String\& | 要输出的字符串对象 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Console](../)
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-输出 [TypeInfo](../../typeinfo/) 值的字符串表示，随后是当前行终止符，写入标准输出流。
+将 [TypeInfo](../../typeinfo/) 值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -255,9 +255,9 @@ static void System::Console::WriteLine(const TypeInfo &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const TypeInfo\& | 要输出的值 |
+| value | const TypeInfo\& | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [Console](../)
@@ -266,7 +266,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 ## Console::WriteLine(double) method
 
 
-将双精度浮点值的字符串表示形式后跟当前行终止符输出到标准输出流。
+将双精度浮点值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(double value)
@@ -275,9 +275,9 @@ static void System::Console::WriteLine(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | double | 要输出的值 |
+| value | double | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -285,7 +285,7 @@ static void System::Console::WriteLine(double value)
 ## Console::WriteLine(float) method
 
 
-将单精度浮点值的字符串表示形式后跟当前行终止符输出到标准输出流。
+将单精度浮点值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(float value)
@@ -294,9 +294,9 @@ static void System::Console::WriteLine(float value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | float | 要输出的值 |
+| value | float | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -304,7 +304,7 @@ static void System::Console::WriteLine(float value)
 ## Console::WriteLine(int32_t) method
 
 
-将 32 位整数值的字符串表示形式后跟当前行终止符输出到标准输出流。
+将 32 位整数值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(int32_t value)
@@ -313,9 +313,9 @@ static void System::Console::WriteLine(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要输出的值 |
+| value | int32_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-将 64 位整数值的字符串表示形式后跟当前行终止符输出到标准输出流。
+将 64 位整数值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -332,9 +332,9 @@ static void System::Console::WriteLine(int64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要输出的值 |
+| value | int64_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -342,7 +342,7 @@ static void System::Console::WriteLine(int64_t value)
 ## Console::WriteLine(uint32_t) method
 
 
-将无符号 32 位整数值的字符串表示输出到标准输出流，并在其后附加当前的行终止符。
+将无符号 32 位整数值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(uint32_t value)
@@ -351,9 +351,9 @@ static void System::Console::WriteLine(uint32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint32_t | 要输出的值 |
+| value | uint32_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)
@@ -361,7 +361,7 @@ static void System::Console::WriteLine(uint32_t value)
 ## Console::WriteLine(uint64_t) method
 
 
-将无符号 64 位整数值的字符串表示输出到标准输出流，并在其后附加当前的行终止符。
+将无符号 64 位整数值的字符串表示输出到标准输出流，并在其后附加当前行终止符。
 
 ```cpp
 static void System::Console::WriteLine(uint64_t value)
@@ -370,9 +370,9 @@ static void System::Console::WriteLine(uint64_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint64_t | 要输出的值 |
+| value | uint64_t | 要输出的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)

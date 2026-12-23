@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM 方法"
 linktitle: "set_UnitsPerEM"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM 方法。获取 C++ 中的 UnitsPerEM 值。"
+description: "Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM 方法。获取 UnitsPerEM 值（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/aspose.font.ttf/ttffontmetrics/set_unitsperem/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffontmetrics/set_unitsperem/
 void Aspose::Font::Ttf::TtfFontMetrics::set_UnitsPerEM(uint32_t value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfFontMetrics](../)
 * Namespace [Aspose::Font::Ttf](../../)

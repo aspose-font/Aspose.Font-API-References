@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType method"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType method. 返回 C++ 中保存后编译值的复杂类型的内容模型。"
+description: "System::Xml::Schema::XmlSchemaComplexType::get_ContentType method。返回 C++ 中保存后编译值的复杂类型的内容模型。"
 type: docs
 weight: 900
 url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_contenttype/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplextype/get_contenttype/
 ## XmlSchemaComplexType::get_ContentType method
 
 
-返回持有后编译值的复合类型的内容模型。
+返回复杂类型的内容模型，该模型保存后编译值。
 
 ```cpp
 XmlSchemaContentType System::Xml::Schema::XmlSchemaComplexType::get_ContentType()
@@ -21,7 +21,7 @@ XmlSchemaContentType System::Xml::Schema::XmlSchemaComplexType::get_ContentType(
 
 复杂类型内容模型的后编译值。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaContentType](../../xmlschemacontenttype/)
 * Class [XmlSchemaComplexType](../)

@@ -21,7 +21,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_Width() const
 
 宽度。
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../)
 * Class [Screen](../../)

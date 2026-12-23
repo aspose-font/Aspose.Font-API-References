@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer 构造函数"
 linktitle: "DecoderReplacementFallbackBuffer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer 构造函数。C++ 中的构造函数。"
+description: "System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer 构造函数。在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/decoderreplacementfallbackbuffer/
@@ -19,9 +19,9 @@ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回退 | const DecoderReplacementFallbackPtr\& | 回退以获取信息来源。 |
+| 回退 | const DecoderReplacementFallbackPtr\& | 用于获取信息的回退。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderReplacementFallbackPtr](../../../system/decoderreplacementfallbackptr/)
 * Class [DecoderReplacementFallbackBuffer](../)

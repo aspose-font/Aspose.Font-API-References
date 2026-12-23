@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::data 方法"
+title: "System::Collections::Generic::Stack::data method"
 linktitle: "数据"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Stack::data 方法。C++ 中的内部数据结构访问器。"
+description: "System::Collections::Generic::Stack::data method. C++ 中内部数据结构的访问器。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/stack/data/
@@ -19,9 +19,9 @@ stack_t & System::Collections::Generic::Stack<T>::data()
 
 ### ReturnValue
 
-指向内部数据结构的引用。
+对内部数据结构的引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [stack_t](../stack_t/)
 * Class [Stack](../)
@@ -39,9 +39,9 @@ const stack_t & System::Collections::Generic::Stack<T>::data() const
 
 ### ReturnValue
 
-指向内部数据结构的常量引用。
+对内部数据结构的 const 引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [stack_t](../stack_t/)
 * Class [Stack](../)

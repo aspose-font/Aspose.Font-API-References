@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/setspecialvalue/
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetSpecialValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)

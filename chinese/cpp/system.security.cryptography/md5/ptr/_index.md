@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::MD5::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::MD5::ptr typedef. C++ 中的 RTTI 信息。"
+description: "System::Security::Cryptography::MD5::ptr typedef。C++ 中的 RTTI 信息。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/md5/ptr/
@@ -20,7 +20,7 @@ typedef SharedPtr<MD5> System::Security::Cryptography::MD5::ptr
 
 
 指针类型。
-## 另见
+## 另请参阅
 
 * Class [MD5](../)
 * Namespace [System::Security::Cryptography](../../)

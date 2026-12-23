@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/end/
 void System::Web::HttpResponse::End()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpResponse](../)
 * Namespace [System::Web](../../)

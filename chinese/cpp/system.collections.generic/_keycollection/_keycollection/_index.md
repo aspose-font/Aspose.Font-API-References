@@ -21,7 +21,7 @@ System::Collections::Generic::_KeyCollection<Dict>::_KeyCollection(const typenam
 | --- | --- | --- |
 | dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) 用于引用。 |
 
-## 另见
+## 另请参阅
 
 * Class [_KeyCollection](../)
 * Namespace [System::Collections::Generic](../../)

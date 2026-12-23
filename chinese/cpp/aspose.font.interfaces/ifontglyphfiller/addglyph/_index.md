@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.interfaces/ifontglyphfiller/addglyph/
 
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(System::SharedPtr<Glyphs::Glyph> glyph)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Interfaces::IFontGlyphFiller::AddGlyph(const System::SharedPtr<Glyphs::Glyph> &glyph)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

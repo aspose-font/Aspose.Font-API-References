@@ -21,7 +21,7 @@ System::Xml::DtdProcessing System::Xml::XmlReaderSettings::get_DtdProcessing()
 
 枚举值之一，决定 DTD 的处理方式。默认值为 [DtdProcessing::Prohibit](../../dtdprocessing/)。
 
-## 另见
+## 另请参阅
 
 * Enum [DtdProcessing](../../dtdprocessing/)
 * Class [XmlReaderSettings](../)

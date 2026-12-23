@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName 方法"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName method. 返回 C++ 中属性组的限定名称。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_QualifiedName 方法。返回 C++ 中属性组的限定名称。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/get_qualifiedname/
@@ -21,7 +21,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttributeGroup::get_Qu
 
 属性组的限定名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

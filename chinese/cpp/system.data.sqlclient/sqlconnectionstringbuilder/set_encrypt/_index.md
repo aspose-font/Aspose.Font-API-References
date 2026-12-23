@@ -19,9 +19,9 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_Encrypt(bool value
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 如果为 true，则打开 SSL；否则关闭它。 |
+| value | bool | 如果为 true，则打开 SSL；否则关闭它。 |
 
-## 另见
+## 另请参阅
 
 * Class [SqlConnectionStringBuilder](../)
 * Namespace [System::Data::SqlClient](../../)

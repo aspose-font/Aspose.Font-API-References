@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::get_Count 方法"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::get_Count 方法。获取当前列表中元素的数量（C++）。"
+description: "System::Collections::Generic::List::get_Count 方法。获取 C++ 中当前列表的元素数量。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.collections.generic/list/get_count/
@@ -21,7 +21,7 @@ int System::Collections::Generic::List<T>::get_Count() const override
 
 实际元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

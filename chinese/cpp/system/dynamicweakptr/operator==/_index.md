@@ -21,7 +21,7 @@ bool System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator==(std::nullptr_t)
 
 如果智能指针为 null 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)

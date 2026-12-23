@@ -21,7 +21,7 @@ String System::Globalization::DateTimeFormatInfo::get_AMDesignator() const
 
 上午标识符字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

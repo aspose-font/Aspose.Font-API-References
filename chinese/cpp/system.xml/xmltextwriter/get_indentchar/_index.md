@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextwriter/get_indentchar/
 ## XmlTextWriter::get_IndentChar method
 
 
-返回在 [XmlTextWriter::set_Formatting](../set_formatting/) 被设置为 [Formatting::Indented](../../formatting/) 时用于缩进的字符。
+返回在 [XmlTextWriter::set_Formatting](../set_formatting/) 设置为 [Formatting::Indented](../../formatting/) 时用于缩进的字符。
 
 ```cpp
 char16_t System::Xml::XmlTextWriter::get_IndentChar()
@@ -21,7 +21,7 @@ char16_t System::Xml::XmlTextWriter::get_IndentChar()
 
 用于缩进的字符。默认是空格。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

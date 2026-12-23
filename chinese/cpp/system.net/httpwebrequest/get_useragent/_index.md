@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_UserAgent 方法"
 linktitle: "get_UserAgent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_UserAgent 方法。获取 C++ 中 ''User-Agent'' 头的值。"
+description: "System::Net::HttpWebRequest::get_UserAgent 方法。获取 C++ 中 ''User-Agent'' 头部的值。"
 type: docs
 weight: 3300
 url: /zh/cpp/system.net/httpwebrequest/get_useragent/
@@ -19,9 +19,9 @@ virtual System::String System::Net::HttpWebRequest::get_UserAgent()
 
 ### ReturnValue
 
-‘User-Agent’ 头的值。
+一个 'User-Agent' 头部的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

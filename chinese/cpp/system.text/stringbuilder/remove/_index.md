@@ -1,10 +1,10 @@
 ---
 title: "System::Text::StringBuilder::Remove 方法"
-linktitle: "移除"
+linktitle: "删除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::Remove 方法。移除 C++ 中构建器的片段。"
+description: "System::Text::StringBuilder::Remove 方法。删除构建器中的片段（C++）。"
 type: docs
-weight: 1400
+weight: 1500
 url: /zh/cpp/system.text/stringbuilder/remove/
 ---
 ## StringBuilder::Remove method
@@ -26,9 +26,8 @@ StringBuilder * System::Text::StringBuilder::Remove(int startIndex, int length)
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

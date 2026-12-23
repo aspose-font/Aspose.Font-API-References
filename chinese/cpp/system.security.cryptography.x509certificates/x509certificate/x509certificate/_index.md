@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate/x509c
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
@@ -35,7 +35,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 表示已编码证书的字节序列。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [X509Certificate](../)
@@ -57,7 +57,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | private_key | const ByteArrayPtr\& | 表示私钥的字节序列。 |
 | key_storage_flags | X509KeyStorageFlags | 指示如何存储密钥的标志。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Enum [X509KeyStorageFlags](../../x509keystorageflags/)
@@ -79,7 +79,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | raw_data | const ByteArrayPtr\& | 表示已编码证书的字节序列。 |
 | password | const SecureStringPtr\& | 用于访问证书数据的密码。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -102,7 +102,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | password | const SecureStringPtr\& | 用于访问证书数据的密码。 |
 | key_storage_flags | X509KeyStorageFlags | 指示如何存储密钥的标志。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -125,7 +125,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | raw_data | const ByteArrayPtr\& | 表示已编码证书的字节序列。 |
 | password | const String\& | 用于访问证书数据的密码。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)
@@ -148,7 +148,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | password | const String\& | 用于访问证书数据的密码。 |
 | key_storage_flags | X509KeyStorageFlags | 指示如何存储密钥的标志。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [String](../../../system/string/)
@@ -170,10 +170,9 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | --- | --- | --- |
 | cert | const SharedPtr\<X509Certificate\>\& | 用于初始化此对象的证书。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -189,9 +188,9 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 用于加载证书的文件。 |
+| filename | const String\& | 要加载证书的文件。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
@@ -209,10 +208,10 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 用于加载证书的文件。 |
+| filename | const String\& | 要加载证书的文件。 |
 | password | const SecureStringPtr\& | 用于访问证书数据的密码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -231,11 +230,11 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 用于加载证书的文件。 |
+| filename | const String\& | 要加载证书的文件。 |
 | password | const SecureStringPtr\& | 用于访问证书数据的密码。 |
 | key_storage_flags | X509KeyStorageFlags | 指示如何存储密钥的标志。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SecureStringPtr](../../../system.security/securestringptr/)
@@ -255,10 +254,10 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 用于加载证书的文件。 |
+| filename | const String\& | 要加载证书的文件。 |
 | password | const String\& | 用于访问证书数据的密码。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
@@ -276,11 +275,11 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 用于加载证书的文件。 |
+| filename | const String\& | 要加载证书的文件。 |
 | password | const String\& | 用于访问证书数据的密码。 |
 | key_storage_flags | X509KeyStorageFlags | 指示如何存储密钥的标志。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [X509KeyStorageFlags](../../x509keystorageflags/)
@@ -296,9 +295,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate(const X509Certificate &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

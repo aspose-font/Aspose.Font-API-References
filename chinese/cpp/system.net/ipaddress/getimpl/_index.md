@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::GetImpl method"
+title: "System::Net::IPAddress::GetImpl 方法"
 linktitle: "GetImpl"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPAddress::GetImpl 方法。返回 C++ 中实现的指针。"
+description: "System::Net::IPAddress::GetImpl 方法。返回指向 C++ 中实现的指针。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.net/ipaddress/getimpl/
@@ -19,9 +19,9 @@ ImplPtr System::Net::IPAddress::GetImpl() const
 
 ### ReturnValue
 
-实现的指针。
+指向实现的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [ImplPtr](../implptr/)
 * Class [IPAddress](../)

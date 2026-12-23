@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet 构造函数"
+title: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor"
 linktitle: "XmlSchemaEnumerationFacet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet 构造函数。初始化一个新的 XmlSchemaEnumerationFacet 类的实例（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor. 在 C++ 中初始化 XmlSchemaEnumerationFacet 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaenumerationfacet/xmlschemaenumerationfacet/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml.schema/xmlschemaenumerationfacet/xmlschemaenumerationfac
 ## XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor
 
 
-初始化一个新的 [XmlSchemaEnumerationFacet](../) 类的实例。
+初始化 [XmlSchemaEnumerationFacet](../) 类的新实例。
 
 ```cpp
 System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaEnumerationFacet](../)
 * Namespace [System::Xml::Schema](../../)

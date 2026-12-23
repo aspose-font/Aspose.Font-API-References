@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature 方法"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature 方法。验证在 C++ 中数据哈希的签名。"
+description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature 方法。验证数据哈希的签名（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/verifysignature/
@@ -19,14 +19,14 @@ virtual bool System::Security::Cryptography::RSAPKCS1SignatureDeformatter::Verif
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | 已为数据计算哈希。 |
-| rgbSignature | System::ArrayPtr\<uint8_t\> | 已收到数据的签名。 |
+| rgbHash | System::ArrayPtr\<uint8_t\> | 为数据计算的哈希。 |
+| rgbSignature | System::ArrayPtr\<uint8_t\> | 为数据接收的签名。 |
 
 ### ReturnValue
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RSAPKCS1SignatureDeformatter](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar class"
+title: "System::Globalization::HijriCalendar 类"
 linktitle: "HijriCalendar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HijriCalendar 类。伊斯兰历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Globalization::HijriCalendar 类。伊斯兰历。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/hijricalendar/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/hijricalendar/
 ## HijriCalendar class
 
 
-伊斯兰历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+伊斯兰历。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class HijriCalendar : public System::Globalization::Calendar
@@ -41,8 +41,8 @@ class HijriCalendar : public System::Globalization::Calendar
 
 | 字段 | 描述 |
 | --- | --- |
-| static constexpr [HijriEra](./hijriera/) | 当前伊斯兰历纪元。 |
-## 另见
+| static constexpr [HijriEra](./hijriera/) | 当前伊斯兰纪元。 |
+## 另请参阅
 
 * Class [Calendar](../calendar/)
 * Namespace [System::Globalization](../)

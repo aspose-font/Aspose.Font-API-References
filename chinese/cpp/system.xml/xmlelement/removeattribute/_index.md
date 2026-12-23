@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlelement/removeattribute/
 ## XmlElement::RemoveAttribute(String, String) method
 
 
-移除具有指定本地名称和命名空间 URI 的属性。（如果被移除的属性有默认值，则会立即替换）。
+删除具有指定本地名称和命名空间 URI 的属性。（如果被删除的属性具有默认值，则会立即被替换）。
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String namespaceURI)
@@ -19,10 +19,10 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String n
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 要移除的属性的本地名称。 |
-| namespaceURI | String | 要移除的属性的命名空间 URI。 |
+| localName | 字符串 | 要移除的属性的本地名称。 |
+| namespaceURI | 字符串 | 要移除的属性的命名空间 URI。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlElement](../)
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String n
 ## XmlElement::RemoveAttribute(String) method
 
 
-按名称移除属性。
+按名称删除属性。
 
 ```cpp
 virtual void System::Xml::XmlElement::RemoveAttribute(String name)
@@ -40,9 +40,9 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 要移除的属性的名称。这是一个限定名称。它会与匹配节点的 **get_Name** 值进行匹配。 |
+| name | 字符串 | 要移除的属性的名称。这是一个限定名称。它会与匹配节点的 **get_Name** 值进行匹配。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlElement](../)

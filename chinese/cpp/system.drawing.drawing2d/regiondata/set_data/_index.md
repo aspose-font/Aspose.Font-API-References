@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::RegionData::set_Data 方法"
 linktitle: "set_Data"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::RegionData::set_Data 方法。为当前对象设置区域数据（C++）。"
+description: "System::Drawing::Drawing2D::RegionData::set_Data 方法. 为当前对象设置区域数据（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.drawing.drawing2d/regiondata/set_data/
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::RegionData::set_Data(const ArrayPtr<uint8_t> &v
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ArrayPtr\<uint8_t\>\& | 要设置的数据 |
+| value | const ArrayPtr\<uint8_t\>\& | 要设置的数据 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RegionData](../)

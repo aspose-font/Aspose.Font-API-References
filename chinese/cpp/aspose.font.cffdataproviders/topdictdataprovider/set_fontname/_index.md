@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
 获取/设置 FontName。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

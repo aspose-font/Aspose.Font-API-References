@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/frombase64transform/transformblock/
 int32_t System::Security::Cryptography::FromBase64Transform::TransformBlock(System::ArrayPtr<uint8_t> inputBuffer, int32_t inputOffset, int32_t inputCount, System::ArrayPtr<uint8_t> outputBuffer, int32_t outputOffset)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [FromBase64Transform](../)

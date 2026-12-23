@@ -19,13 +19,13 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupNamespace(const String 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 前缀 | const String\& | 您想要查找其命名空间 URI 的前缀。 |
+| prefix | const String\& | 您想要查找其命名空间 URI 的前缀。 |
 
 ### ReturnValue
 
 映射到该前缀的命名空间 URI；如果前缀未映射到命名空间 URI，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../)

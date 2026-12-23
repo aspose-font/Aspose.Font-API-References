@@ -21,7 +21,7 @@ SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::X509Certificates:
 
 [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/) object representing the public key.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../../../system.security.cryptography/asymmetricalgorithm/)

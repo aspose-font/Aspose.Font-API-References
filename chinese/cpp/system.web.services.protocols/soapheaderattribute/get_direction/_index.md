@@ -19,12 +19,12 @@ SoapHeaderDirection System::Web::Services::Protocols::SoapHeaderAttribute::get_D
 
 ### ReturnValue
 
-SOAP 头方向。
+SOAP 标头方向。
 ## 备注
 
 
-获取 SOAP 头方向。
-## 另见
+获取 SOAP 标头方向。
+## 另请参阅
 
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapHeaderAttribute](../)

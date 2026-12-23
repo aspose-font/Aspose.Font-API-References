@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/timespan/
 System::TimeSpan::TimeSpan()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -24,22 +24,21 @@ System::TimeSpan::TimeSpan()
 ## TimeSpan::TimeSpan(const TimeSpan\&) constructor
 
 
-构造一个 [TimeSpan](../) 对象，其表示的时间间隔等于指定的 [TimeSpan](../) 对象所表示的时间间隔。
+构造一个表示时间间隔等于指定的 [TimeSpan](../) 对象所表示的时间间隔的 [TimeSpan](../) 对象。
 
 ```cpp
 System::TimeSpan::TimeSpan(const TimeSpan &)=default
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TimeSpan(int, int, int, int, int) constructor
 
 
-构造一个 [TimeSpan](../) 类的实例，表示的时间间隔等于指定的小时、分钟、秒和毫秒之和。
+构造一个 [TimeSpan](../) 类的实例，表示等于指定的小时、分钟、秒和毫秒之和的时间间隔。
 
 ```cpp
 System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int milliseconds=0)
@@ -48,13 +47,13 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 天数 | int | 构造的实例所表示的时间间隔中天组件的天数 |
-| 小时 | int | 构造的实例所表示的时间间隔中小时组件的小时数 |
-| 分钟 | int | 构造的实例所表示的时间间隔中分钟组件的分钟数 |
-| 秒 | int | 构造的实例所表示的时间间隔中秒组件的秒数 |
-| 毫秒 | int | 构造的实例所表示的时间间隔中毫秒组件的毫秒数 |
+| 天 | int | 实例被构造时要表示的时间间隔中天组件的天数。 |
+| 小时 | int | 实例被构造时要表示的时间间隔中小时组件的小时数。 |
+| 分钟 | int | 实例被构造时要表示的时间间隔中分钟组件的分钟数。 |
+| 秒 | int | 实例被构造时要表示的时间间隔中秒组件的秒数。 |
+| 毫秒 | int | 实例被构造时要表示的时间间隔中毫秒组件的毫秒数。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -62,7 +61,7 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 ## TimeSpan::TimeSpan(int, int, int) constructor
 
 
-构造一个 [TimeSpan](../) 类的实例，表示的时间间隔等于指定的小时、分钟和秒之和。
+构造一个 [TimeSpan](../) 类的实例，表示等于指定的小时、分钟和秒之和的时间间隔。
 
 ```cpp
 System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
@@ -71,11 +70,11 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 小时 | int | 构造的实例所表示的时间间隔中小时组件的小时数 |
-| 分钟 | int | 构造的实例所表示的时间间隔中分钟组件的分钟数 |
-| 秒 | int | 构造的实例所表示的时间间隔中秒组件的秒数 |
+| 小时 | int | 实例被构造时要表示的时间间隔中小时组件的小时数。 |
+| 分钟 | int | 实例被构造时要表示的时间间隔中分钟组件的分钟数。 |
+| 秒 | int | 实例被构造时要表示的时间间隔中秒组件的秒数。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -83,7 +82,7 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 ## TimeSpan::TimeSpan(int64_t) constructor
 
 
-构造一个表示指定时间间隔的 [TimeSpan](../) 类实例。
+构造一个 [TimeSpan](../) 类的实例，表示指定的时间间隔。
 
 ```cpp
 System::TimeSpan::TimeSpan(int64_t ticks)
@@ -92,9 +91,9 @@ System::TimeSpan::TimeSpan(int64_t ticks)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ticks | int64_t | 要由正在构造的实例表示的时间间隔，以 100 纳秒间隔的数量表示。 |
+| ticks | int64_t | 实例被构造时要表示的时间间隔，以 100 纳秒间隔的数量表示。 |
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

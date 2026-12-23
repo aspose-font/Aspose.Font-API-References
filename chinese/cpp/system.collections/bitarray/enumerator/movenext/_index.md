@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::Enumerator::MoveNext 方法"
 linktitle: "MoveNext"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::Enumerator::MoveNext 方法。将在 C++ 中移动到下一个位。"
+description: "System::Collections::BitArray::Enumerator::MoveNext 方法。将指针移动到下一个位（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections/bitarray/enumerator/movenext/
@@ -21,7 +21,7 @@ bool System::Collections::BitArray::Enumerator::MoveNext() override
 
 如果到达容器末尾则为 false，否则为 true。
 
-## 另见
+## 另请参阅
 
 * Class [Enumerator](../)
 * Class [BitArray](../../)

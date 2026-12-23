@@ -4,7 +4,7 @@ linktitle: "BuildArray"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::BuildArray 方法。在 C++ 中构建数组。"
 type: docs
-weight: 15200
+weight: 16500
 url: /zh/cpp/system/buildarray/
 ---
 ## System::BuildArray method
@@ -23,15 +23,15 @@ template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::Bu
 
 ### ReturnValue
 
-为数组构造配置的 ObjectBuilder
+用于数组构建的 ObjectBuilder 配置
 ## 备注
 
 
 
-创建一个 [ArrayPtr<T>](../arrayptr/) 并返回其构建器
+创建一个 [ArrayPtr<T>](../arrayptr/)，并返回其构建器
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

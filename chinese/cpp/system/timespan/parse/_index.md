@@ -2,7 +2,7 @@
 title: "System::TimeSpan::Parse 方法"
 linktitle: "解析"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeSpan::Parse 方法。将字符串转换为等效的 TimeSpan 对象（C++）。"
+description: "System::TimeSpan::Parse 方法。将字符串转换为等效的 TimeSpan 对象（在 C++ 中）。"
 type: docs
 weight: 4200
 url: /zh/cpp/system/timespan/parse/
@@ -25,9 +25,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 与字符串对应的时间间隔。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -41,9 +40,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -59,9 +57,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -87,9 +84,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 与字符串对应的时间间隔。
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -105,9 +101,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

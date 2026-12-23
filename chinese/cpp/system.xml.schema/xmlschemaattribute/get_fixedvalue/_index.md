@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_FixedValue 方法"
 linktitle: "get_FixedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_FixedValue 方法。返回属性的固定值，使用 C++。"
+description: "System::Xml::Schema::XmlSchemaAttribute::get_FixedValue 方法。返回属性的固定值在 C++ 中。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_fixedvalue/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaAttribute::get_FixedValue()
 
 属性的固定值。默认值为 null。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAttribute](../)

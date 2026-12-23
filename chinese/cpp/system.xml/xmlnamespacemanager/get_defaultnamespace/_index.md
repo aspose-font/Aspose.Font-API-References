@@ -19,9 +19,9 @@ virtual String System::Xml::XmlNamespaceManager::get_DefaultNamespace()
 
 ### ReturnValue
 
-默认命名空间的命名空间 URI；如果没有默认命名空间，则返回空字符串。
+默认命名空间的命名空间 URI，如果没有默认命名空间，则为空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNamespaceManager](../)

@@ -19,9 +19,9 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetHost | String | 共享当前实例的服务器名称。 |
+| targetHost | 字符串 | 共享当前实例的服务器名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SslStream](../)
@@ -39,12 +39,12 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetHost | String | 共享当前实例的服务器名称。 |
+| targetHost | 字符串 | 共享当前实例的服务器名称。 |
 | clientCertificates | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | 客户端证书。 |
 | enabledSslProtocols | System::Security::Authentication::SslProtocols | 用于身份验证的 SSL 协议。 |
 | checkCertificateRevocation | bool | 指示在身份验证期间是否必须检查证书吊销列表的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

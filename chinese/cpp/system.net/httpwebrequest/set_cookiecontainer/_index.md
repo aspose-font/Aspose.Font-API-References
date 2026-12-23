@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::set_CookieContainer 方法"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::set_CookieContainer 方法。设置与当前 Web 请求关联的 cookie 容器（在 C++ 中）。"
+description: "System::Net::HttpWebRequest::set_CookieContainer 方法。设置与当前 Web 请求关联的 cookie 容器（C++）。"
 type: docs
 weight: 4500
 url: /zh/cpp/system.net/httpwebrequest/set_cookiecontainer/
@@ -19,9 +19,9 @@ virtual void System::Net::HttpWebRequest::set_CookieContainer(System::SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<System::Net::CookieContainer\> | 必须设置的值。 |
+| value | System::SharedPtr\<System::Net::CookieContainer\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieContainer](../../cookiecontainer/)

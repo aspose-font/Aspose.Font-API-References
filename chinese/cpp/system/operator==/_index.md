@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用类的 operator== 方法。"
 type: docs
-weight: 32500
+weight: 34500
 url: /zh/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/operator==/
 template<typename T> bool System::operator==(ArraySegment<T> a, ArraySegment<T> b)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ArraySegment](../arraysegment/)
 * Namespace [System](../)
@@ -44,7 +44,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 如果字符串匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -68,7 +68,7 @@ bool System::operator==(const SharedPtr<Object> &left, const String &right)
 
 如果对象的字符串表示等于该字符串则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [Object](../object/)
@@ -87,14 +87,14 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uri1 | const SharedPtr\<Uri\>\& | 第一个用于比较的 [Uri](../uri/) 对象 |
-| uri2 | const SharedPtr\<Uri\>\& | 第二个用于比较的 [Uri](../uri/) 对象 |
+| uri1 | const SharedPtr\<Uri\>\& | 要比较的第一个 [Uri](../uri/) 对象 |
+| uri2 | const SharedPtr\<Uri\>\& | 要比较的第二个 [Uri](../uri/) 对象 |
 
 ### ReturnValue
 
-如果 URI 相等则为 True，否则为 false
+如果 URI 相等则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [Uri](../uri/)
@@ -103,7 +103,7 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 ## System::operator==(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-比较两个智能指针是否相等。
+对两个智能指针进行相等比较。
 
 ```cpp
 template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -112,19 +112,19 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 
 | 参数 | 描述 |
 | --- | --- |
-| X | 第一个指针的被指对象类型。 |
-| Y | 第二个指针的被指对象类型。 |
+| X | 第一个指针的指向类型。 |
+| Y | 第二个指针的指向类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | const SmartPtr\<X\>\& | 第一个用于比较的指针。 |
-| y | const SmartPtr\<Y\>\& | 第二个用于比较的指针。 |
+| x | const SmartPtr\<X\>\& | 要比较的第一个指针。 |
+| y | const SmartPtr\<Y\>\& | 要比较的第二个指针。 |
 
 ### ReturnValue
 
 如果指针匹配则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -132,7 +132,7 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 ## System::operator==(const SmartPtr\<X\>\&, const Y *) method
 
 
-智能指针与普通 (C) 指针的相等性比较。
+将智能指针与简单（C）指针进行相等性比较。
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const SmartPtr<X> &x, const Y *y)
@@ -153,7 +153,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 如果指针匹配则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -162,7 +162,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 ## System::operator==(const T1\&, const Nullable\<T2\>\&) method
 
 
-通过对这些值应用 [operator==()](./)，确定指定值是否等于由指定的 [Nullable](../nullable/) 对象表示的值。
+确定通过对这些值应用 [operator==()](./) 来判断指定值是否等于指定的 [Nullable](../nullable/) 对象所表示的值。
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator==(const T1 &some, const Nullable<T2> &other)
@@ -181,9 +181,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果比较项相等则为 True，否则为 false
+如果比较对象相等则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -191,7 +191,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 ## System::operator==(const X *, const SmartPtr\<Y\>\&) method
 
 
-智能指针与普通 (C) 指针的相等性比较。
+将智能指针与简单（C）指针进行相等性比较。
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const X *x, const SmartPtr<Y> &y)
@@ -212,7 +212,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 如果指针匹配则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -227,7 +227,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 bool System::operator==(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -248,9 +248,9 @@ template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &
 
 ### ReturnValue
 
-如果指定的对象表示 null 值，则为 true；否则为 false。
+如果指定对象表示 null 值则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -267,13 +267,13 @@ bool System::operator==(std::nullptr_t, const String &str)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| str | std::nullptr_t | 待检查的 [String](../string/) |
+| str | std::nullptr_t | [String](../string/) 要检查的。 |
 
 ### ReturnValue
 
-如果字符串为 null，则为 true；否则为 false。
+如果字符串为 null 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -287,7 +287,7 @@ bool System::operator==(std::nullptr_t, const String &str)
 bool System::operator==(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -308,13 +308,13 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | std::nullptr_t | 待检查的指针。 |
+| x | std::nullptr_t | 要检查的指针。 |
 
 ### ReturnValue
 
-如果指针为 null，则为 true；否则为 false。
+如果指针为 null 则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -322,7 +322,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 ## System::operator==(std::nullptr_t, T const\&) method
 
 
-检查值类型对象（翻译的 C# 结构体等）是否为 null。
+检查值类型对象（已转换的 C# 结构体等）是否为 null。
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(std::nullptr_t, T const &x)
@@ -335,13 +335,13 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | std::nullptr_t | [Object](../object/) 用于检查。 |
+| x | std::nullptr_t | 用于检查的 [Object](../object/)。 |
 
 ### ReturnValue
 
-如果对象为 null，则为 true；否则为 false。
+如果对象为 null 则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -354,7 +354,7 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 bool System::operator==(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
@@ -375,14 +375,14 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| left | T\& | 用于比较的 [String](../string/) 指针。 |
+| left | T\& | [String](../string/) 用于比较的指针。 |
 | right | const String\& | [String](../string/) 用于比较。 |
 
 ### ReturnValue
 
 如果字符串匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -390,7 +390,7 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 ## System::operator==(T const\&, std::nullptr_t) method
 
 
-检查值类型对象（翻译的 C# 结构体等）是否为 null。
+检查值类型对象（已转换的 C# 结构体等）是否为 null。
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(T const &x, std::nullptr_t)
@@ -403,13 +403,13 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | T const\& | [Object](../object/) 用于检查。 |
+| x | T const\& | 用于检查的 [Object](../object/)。 |
 
 ### ReturnValue
 
-如果对象为 null，则为 true；否则为 false。
+如果对象为 null 则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

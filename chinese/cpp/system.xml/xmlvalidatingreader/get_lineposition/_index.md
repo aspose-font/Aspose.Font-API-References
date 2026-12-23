@@ -21,7 +21,7 @@ int32_t System::Xml::XmlValidatingReader::get_LinePosition() override
 
 当前行位置。起始值为 1。
 
-## 另见
+## 另请参阅
 
 * Class [XmlValidatingReader](../)
 * Namespace [System::Xml](../../)

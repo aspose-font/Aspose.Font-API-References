@@ -21,7 +21,7 @@ static String System::IO::Path::GetTempFileNameSafe()
 
 已创建文件的完整路径
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Path](../)

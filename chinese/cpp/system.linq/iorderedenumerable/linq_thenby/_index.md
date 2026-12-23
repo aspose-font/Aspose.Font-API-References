@@ -1,5 +1,5 @@
 ---
-title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy 方法"
+title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy method"
 linktitle: "LINQ_ThenBy"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Linq::IOrderedEnumerable 类的 LINQ_ThenBy 方法。"
@@ -16,10 +16,9 @@ url: /zh/cpp/system.linq/iorderedenumerable/linq_thenby/
 template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrderedEnumerable<T>::LINQ_ThenBy(const Func<Source, Key> &keySelector)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)
@@ -40,16 +39,15 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| keySelector | const Func\<T, Key\>\& | 用于从每个元素中提取键的函数。 |
+| keySelector | const Func\<T, Key\>\& | 一个用于从每个元素中提取键的函数。 |
 
 ### ReturnValue
 
 [System::Linq::IOrderedEnumerable](../) whose elements are sorted according to a key.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

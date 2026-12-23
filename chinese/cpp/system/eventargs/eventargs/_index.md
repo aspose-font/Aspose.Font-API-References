@@ -16,7 +16,7 @@ url: /zh/cpp/system/eventargs/eventargs/
 System::EventArgs::EventArgs()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EventArgs](../)
 * Namespace [System](../../)

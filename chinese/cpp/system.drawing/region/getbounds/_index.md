@@ -19,13 +19,12 @@ RectangleF System::Drawing::Region::GetBounds(const SharedPtr<Graphics> &graphic
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| graphics | const SharedPtr\<Graphics\>\& | 此 [Region](../) 所绘制的 [Graphics](../../graphics/)。 |
+| graphics | const SharedPtr\<Graphics\>\& | 在其上绘制此 [Region](../) 的 [Graphics](../../graphics/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

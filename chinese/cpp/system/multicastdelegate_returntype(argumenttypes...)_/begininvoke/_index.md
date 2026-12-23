@@ -17,7 +17,7 @@ template<typename CallbackArgumentType> SharedPtr<IAsyncResult> System::Multicas
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IAsyncResult](../../iasyncresult/)

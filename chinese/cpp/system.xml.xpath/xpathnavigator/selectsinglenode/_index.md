@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::SelectSingleNode 方法"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::SelectSingleNode 方法。使用指定的 XPathExpression 对象在 C++ 中选择 XPathNavigator 中的单个节点。"
+description: "System::Xml::XPath::XPathNavigator::SelectSingleNode 方法。使用指定的 XPathExpression 对象在 XPathNavigator 中选择单个节点（C++）。"
 type: docs
 weight: 7500
 url: /zh/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -25,7 +25,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 一个 [XPathNavigator](../) 对象，包含指定的 [XPath](../../) 查询的第一个匹配节点；如果没有查询结果，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)
@@ -49,9 +49,9 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 ### ReturnValue
 
-一个 [XPathNavigator](../) 对象，包含指定的 [XPath](../../) 查询的第一个匹配节点；如果没有查询结果，则为 **nullptr**。
+一个 [XPathNavigator](../) 对象，包含指定的 [XPath](../../) 查询的第一个匹配节点；否则，如果没有查询结果，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)
@@ -78,7 +78,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 
 一个 [XPathNavigator](../) 对象，包含指定的 [XPath](../../) 查询的第一个匹配节点；如果没有查询结果，则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../)

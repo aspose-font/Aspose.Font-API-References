@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::Item method"
-linktitle: "Item"
+title: "System::Xml::XmlNamedNodeMap::Item 方法"
+linktitle: "项"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNamedNodeMap::Item method。检索 C++ 中 XmlNamedNodeMap 中指定索引处的节点。"
+description: "System::Xml::XmlNamedNodeMap::Item 方法。检索在 C++ 中 XmlNamedNodeMap 中指定索引处的节点。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml/xmlnamednodemap/item/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlnamednodemap/item/
 ## XmlNamedNodeMap::Item method
 
 
-检索 [XmlNamedNodeMap](../) 中指定索引处的节点。
+检索在 [XmlNamedNodeMap](../) 中指定索引处的节点。
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::Item(int32_t index)
@@ -25,7 +25,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::Item(int32_t index)
 
 指定索引处的 [XmlNode](../../xmlnode/)。如果 **index** 小于 0 或大于等于 [XmlNamedNodeMap::get_Count](../get_count/) 的值，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

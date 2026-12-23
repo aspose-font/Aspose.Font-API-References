@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_ElementFormDefault 方法"
+title: "System::Xml::Schema::XmlSchema::get_ElementFormDefault method"
 linktitle: "get_ElementFormDefault"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::get_ElementFormDefault 方法。返回在 C++ 中声明于模式目标命名空间的元素的形式。"
+description: "System::Xml::Schema::XmlSchema::get_ElementFormDefault method. 返回在模式目标命名空间中声明的元素的形式（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschema/get_elementformdefault/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschema/get_elementformdefault/
 ## XmlSchema::get_ElementFormDefault method
 
 
-返回在模式的目标命名空间中声明的元素的形式。
+返回在模式目标命名空间中声明的元素的形式。
 
 ```cpp
 XmlSchemaForm System::Xml::Schema::XmlSchema::get_ElementFormDefault()
@@ -19,9 +19,9 @@ XmlSchemaForm System::Xml::Schema::XmlSchema::get_ElementFormDefault()
 
 ### ReturnValue
 
-指示是否需要使用命名空间前缀来限定目标命名空间中元素的 [XmlSchemaForm](../../xmlschemaform/) 值。默认值为 [XmlSchemaForm::None](../../xmlschemaform/)。
+指示目标命名空间中的元素是否必须使用命名空间前缀进行限定的 [XmlSchemaForm](../../xmlschemaform/) 值。默认值为 [XmlSchemaForm::None](../../xmlschemaform/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaForm](../../xmlschemaform/)
 * Class [XmlSchema](../)

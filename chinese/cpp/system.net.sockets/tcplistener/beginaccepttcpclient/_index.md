@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Sockets::TcpListener::BeginAcceptTcpClient method"
+title: "System::Net::Sockets::TcpListener::BeginAcceptTcpClient 方法"
 linktitle: "BeginAcceptTcpClient"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Sockets::TcpListener::BeginAcceptTcpClient 方法。在 C++ 中启动异步接受操作。"
@@ -19,19 +19,18 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::TcpListener::BeginAcceptTc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | AsyncCallback | 当操作完成时将被调用的回调。 |
+| callback | AsyncCallback | 操作完成时将被调用的回调函数。 |
 | state | System::SharedPtr\<Object\> | 用户提供的数据，用于唯一标识每个异步连接操作。 |
 
 ### ReturnValue
 
-表示已启动的异步接受操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
+一个表示已启动的异步接受操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

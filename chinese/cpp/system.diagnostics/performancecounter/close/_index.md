@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/performancecounter/close/
 void System::Diagnostics::PerformanceCounter::Close()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PerformanceCounter](../)
 * Namespace [System::Diagnostics](../../)

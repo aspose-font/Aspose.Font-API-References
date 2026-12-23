@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredCountService::GetAndResetCount 方法"
 linktitle: "GetAndResetCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::MeteredCountService::GetAndResetCount 方法。获取并重置客户消费文件大小（在 C++ 中）。"
+description: "Aspose::Font::MeteredCountService::GetAndResetCount 方法。获取并重置 C++ 中客户消耗文件大小。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font/meteredcountservice/getandresetcount/
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font/meteredcountservice/getandresetcount/
 ## MeteredCountService::GetAndResetCount method
 
 
-获取并重置客户消耗的文件大小。
+获取并重置客户的消耗文件大小。
 
 ```cpp
 System::Decimal Aspose::Font::MeteredCountService::GetAndResetCount()
@@ -19,9 +19,9 @@ System::Decimal Aspose::Font::MeteredCountService::GetAndResetCount()
 
 ### ReturnValue
 
-客户消费数据的数量
+客户消耗数据的数量
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [MeteredCountService](../)

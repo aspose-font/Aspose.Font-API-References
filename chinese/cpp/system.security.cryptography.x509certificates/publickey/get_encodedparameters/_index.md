@@ -21,7 +21,7 @@ SharedPtr<AsnEncodedData> System::Security::Cryptography::X509Certificates::Publ
 
 ASN.1 编码的公钥参数。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)

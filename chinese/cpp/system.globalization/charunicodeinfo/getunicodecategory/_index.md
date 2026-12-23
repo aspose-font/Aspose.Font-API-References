@@ -25,7 +25,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 Unicode 类别。
 
-## 另见
+## 另请参阅
 
 * Enum [UnicodeCategory](../../unicodecategory/)
 * Class [CharUnicodeInfo](../)
@@ -50,7 +50,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 Unicode 类别。
 
-## 另见
+## 另请参阅
 
 * Enum [UnicodeCategory](../../unicodecategory/)
 * Class [String](../../../system/string/)

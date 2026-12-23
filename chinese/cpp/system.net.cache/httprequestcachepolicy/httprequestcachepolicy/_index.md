@@ -2,7 +2,7 @@
 title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy 构造函数"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy 构造函数。 在 C++ 中构造一个新实例。"
+description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy 构造函数。构造一个新的 C++ 实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpRequestCachePolicy](../)
 * Namespace [System::Net::Cache](../../)
@@ -35,7 +35,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cach
 | --- | --- | --- |
 | cacheSyncDate | DateTime | 缓存中存储的资源必须重新验证的时间。 |
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [HttpRequestCachePolicy](../)
@@ -56,7 +56,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | cacheAgeControl | HttpCacheAgeControl | 控制资源的缓存行为。 |
 | ageOrFreshOrStale | TimeSpan | 一段时间。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpCacheAgeControl](../../httpcacheagecontrol/)
 * Class [TimeSpan](../../../system/timespan/)
@@ -76,10 +76,10 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | 控制资源的缓存行为。 |
-| maxAge | TimeSpan | 资源允许的最大存活时间。 |
+| maxAge | TimeSpan | 资源允许的最大年龄。 |
 | freshOrStale | TimeSpan | 一段时间。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpCacheAgeControl](../../httpcacheagecontrol/)
 * Class [TimeSpan](../../../system/timespan/)
@@ -99,11 +99,11 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | cacheAgeControl | HttpCacheAgeControl | 控制资源的缓存行为。 |
-| maxAge | TimeSpan | 资源允许的最大存活时间。 |
+| maxAge | TimeSpan | 资源允许的最大年龄。 |
 | freshOrStale | TimeSpan | 一段时间。 |
 | cacheSyncDate | DateTime | 缓存中存储的资源必须重新验证的时间。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpCacheAgeControl](../../httpcacheagecontrol/)
 * Class [TimeSpan](../../../system/timespan/)
@@ -123,9 +123,9 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCa
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 级别 | HttpRequestCacheLevel | 资源的缓存行为。 |
+| level | HttpRequestCacheLevel | 资源的缓存行为。 |
 
-## 另见
+## 另请参阅
 
 * Enum [HttpRequestCacheLevel](../../httprequestcachelevel/)
 * Class [HttpRequestCachePolicy](../)

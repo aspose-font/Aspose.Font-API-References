@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/latin1encoding/latin1encoding/
 System::Text::Latin1Encoding::Latin1Encoding()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Latin1Encoding](../)
 * Namespace [System::Text](../../)

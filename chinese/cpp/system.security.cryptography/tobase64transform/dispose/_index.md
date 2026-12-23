@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ToBase64Transform::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ToBase64Transform::Dispose 方法。释放在 C++ 中当前对象获取的操作系统资源。"
+description: "System::Security::Cryptography::ToBase64Transform::Dispose 方法. 在 C++ 中释放当前对象获取的操作系统资源。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/tobase64transform/dispose/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/tobase64transform/dispose/
 void System::Security::Cryptography::ToBase64Transform::Dispose()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ToBase64Transform](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly 类"
 linktitle: "程序集"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly 类。描述程序集的反射类。由于 C# 与 C++ 的规则差异很大，支持有限。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建该类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Reflection::Assembly 类。描述程序集的反射类。由于 C# 与 C++ 的规则差异很大，支持有限。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.reflection/assembly/
@@ -32,7 +32,7 @@ class Assembly : public System::Object
 | virtual [GetManifestResourceStream](./getmanifestresourcestream/)(String) const | 获取连接到清单资源的流。 |
 | virtual [GetName](./getname/)() const | 获取程序集名称。 |
 | virtual [GetTypes](./gettypes/)() const | 获取程序集声明的类型。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Reflection](../)

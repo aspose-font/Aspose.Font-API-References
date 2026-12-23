@@ -20,9 +20,9 @@ void System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature(const Sha
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 签名者 | const SharedPtr\<CmsSigner\>\& | 要使用的签名者。 |
-| 静默 | bool | 如果与 **signer** 关联的证书无效，是否抑制向用户请求有效证书。 |
+| 静默 | bool | 如果与 **signer** 关联的证书无效，是否抑制向用户询问有效证书。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CmsSigner](../../cmssigner/)

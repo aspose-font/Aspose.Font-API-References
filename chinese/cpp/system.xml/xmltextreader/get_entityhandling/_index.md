@@ -19,9 +19,9 @@ System::Xml::EntityHandling System::Xml::XmlTextReader::get_EntityHandling()
 
 ### ReturnValue
 
-[EntityHandling](../../entityhandling/) 值之一。如果未指定 [EntityHandling](../../entityhandling/)，则默认使用 [EntityHandling::ExpandCharEntities](../../entityhandling/)。
+EntityHandling 的其中一个值。如果未指定 [EntityHandling](../../entityhandling/)，则默认使用 [EntityHandling::ExpandCharEntities](../../entityhandling/)。
 
-## 另见
+## 另请参阅
 
 * Enum [EntityHandling](../../entityhandling/)
 * Class [XmlTextReader](../)

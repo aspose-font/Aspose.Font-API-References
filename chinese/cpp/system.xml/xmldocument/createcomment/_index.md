@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::CreateComment 方法"
 linktitle: "CreateComment"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocument::CreateComment 方法。创建一个包含指定数据的 XmlComment，在 C++ 中。"
+description: "System::Xml::XmlDocument::CreateComment 方法。创建一个包含指定数据的 XmlComment（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmldocument/createcomment/
@@ -19,13 +19,13 @@ virtual SharedPtr<XmlComment> System::Xml::XmlDocument::CreateComment(const Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| data | const String\& | 新 [XmlComment](../../xmlcomment/) 的内容。 |
+| data | const String\& | 新建的 [XmlComment](../../xmlcomment/) 的内容。 |
 
 ### ReturnValue
 
 新的 [XmlComment](../../xmlcomment/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlComment](../../xmlcomment/)

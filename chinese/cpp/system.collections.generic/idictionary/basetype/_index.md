@@ -20,7 +20,7 @@ typedef ICollection<KeyValuePair<TKey, TValue> > System::Collections::Generic::I
 
 
 基础接口类型。
-## 另见
+## 另请参阅
 
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)

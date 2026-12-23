@@ -1,5 +1,5 @@
 ---
-title: "System::Array::get_Count 方法"
+title: "System::Array::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Array::get_Count 方法。返回 C++ 中数组的大小。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/get_count/
 virtual int System::Array<T>::get_Count() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

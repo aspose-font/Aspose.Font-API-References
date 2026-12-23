@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords method"
 linktitle: "ClearAxisRecords"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords 方法。删除表中所有轴记录（C++）。"
+description: "Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords method. 在 C++ 中从表中移除所有轴记录。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttftables/ttfstattable/clearaxisrecords/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/clearaxisrecords/
 void Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfStatTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

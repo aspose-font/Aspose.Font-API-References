@@ -2,7 +2,7 @@
 title: "System::LockContext::unlock 方法"
 linktitle: "unlock"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::LockContext::unlock 方法。解锁对象（C++）。"
+description: "System::LockContext::unlock 方法。将在 C++ 中解锁对象。"
 type: docs
 weight: 300
 url: /zh/cpp/system/lockcontext/unlock/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/lockcontext/unlock/
 void System::LockContext::unlock()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [LockContext](../)
 * Namespace [System](../../)

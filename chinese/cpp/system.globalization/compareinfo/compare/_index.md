@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::CompareInfo::Compare method"
+title: "System::Globalization::CompareInfo::Compare 方法"
 linktitle: "Compare"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::CompareInfo::Compare 方法。比较字符串。仅在 C++ 中支持 Ordinal 和 OrdinalIgnoreCase 模式。"
@@ -19,15 +19,15 @@ virtual int System::Globalization::CompareInfo::Compare(const String &a, const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| a | const String\& | 左侧字符串。 |
-| b | const String\& | 右侧字符串。 |
+| a | const String\& | LHS 字符串。 |
+| b | const String\& | RHS 字符串。 |
 | options | CompareOptions | [String](../../../system/string/) 比较类型。 |
 
 ### ReturnValue
 
-如果左侧字符串在右侧字符串之前则为负值，匹配时为零，否则为正值。
+如果 LHS 字符串在 RHS 前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -46,14 +46,14 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| string1 | const String\& | 左侧字符串。 |
-| string2 | const String\& | 右侧字符串。 |
+| string1 | const String\& | LHS 字符串。 |
+| string2 | const String\& | RHS 字符串。 |
 
 ### ReturnValue
 
-如果左侧字符串在右侧字符串之前则为负值，匹配时为零，否则为正值。
+如果 LHS 字符串在 RHS 前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -74,13 +74,13 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | string1 | const String\& | 第一个字符串。 |
 | offset1 | int | **string1** 中字符的起始索引。 |
 | string2 | const String\& | 第二个字符串。 |
-| offset2 | int | 在 **string2** 中字符的起始索引。 |
+| offset2 | int | **string2** 中字符的起始索引。 |
 
 ### ReturnValue
 
-如果第一个字符串段在第二个字符串段之前则为负值，匹配时为零，否则为正值。
+如果第一个字符串段在第二个字符串段之前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -101,14 +101,14 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | string1 | const String\& | 第一个字符串。 |
 | offset1 | int | **string1** 中字符的起始索引。 |
 | string2 | const String\& | 第二个字符串。 |
-| offset2 | int | 在 **string2** 中字符的起始索引。 |
+| offset2 | int | **string2** 中字符的起始索引。 |
 | options | CompareOptions | [String](../../../system/string/) 比较选项。 |
 
 ### ReturnValue
 
-如果第一个字符串段在第二个字符串段之前则为负值，匹配时为零，否则为正值。
+如果第一个字符串段在第二个字符串段之前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)
@@ -131,14 +131,14 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | offset1 | int | **string1** 中字符的起始索引。 |
 | length1 | int | 要比较的 **string1** 中的字符数。 |
 | string2 | const String\& | 第二个字符串。 |
-| offset2 | int | 在 **string2** 中字符的起始索引。 |
+| offset2 | int | **string2** 中字符的起始索引。 |
 | length2 | int | 要比较的 **string2** 中的字符数。 |
 
 ### ReturnValue
 
-如果第一个字符串段在第二个字符串段之前则为负值，匹配时为零，否则为正值。
+如果第一个字符串段在第二个字符串段之前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CompareInfo](../)
@@ -160,15 +160,15 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | offset1 | int | **string1** 中字符的起始索引。 |
 | length1 | int | 要比较的 **string1** 中的字符数。 |
 | string2 | const String\& | 第二个字符串。 |
-| offset2 | int | 在 **string2** 中字符的起始索引。 |
+| offset2 | int | **string2** 中字符的起始索引。 |
 | length2 | int | 要比较的 **string2** 中的字符数。 |
 | options | CompareOptions | [String](../../../system/string/) 比较选项。 |
 
 ### ReturnValue
 
-如果第一个字符串段在第二个字符串段之前则为负值，匹配时为零，否则为正值。
+如果第一个字符串段在第二个字符串段之前，则返回负值；如果它们匹配，则返回零；否则返回正值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [CompareOptions](../../compareoptions/)

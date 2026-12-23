@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Prefix 方法"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::get_Prefix 方法。返回此节点在 C++ 中的命名空间前缀。"
+description: "System::Xml::XmlAttribute::get_Prefix 方法。 在 C++ 中返回此节点的命名空间前缀。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml/xmlattribute/get_prefix/
@@ -21,7 +21,7 @@ String System::Xml::XmlAttribute::get_Prefix() override
 
 此节点的命名空间前缀。如果没有前缀，此方法返回 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlAttribute](../)

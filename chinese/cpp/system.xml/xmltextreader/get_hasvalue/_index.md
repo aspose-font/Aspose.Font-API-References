@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_HasValue 方法"
+title: "System::Xml::XmlTextReader::get_HasValue method"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_HasValue 方法。返回一个值，指示当前节点是否可以拥有除 String::Empty 之外的 XmlTextReader::get_Value（C++）。"
+description: "System::Xml::XmlTextReader::get_HasValue 方法。返回一个值，指示当前节点是否可以拥有除 String::Empty 之外的 XmlTextReader::get_Value（在 C++ 中）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml/xmltextreader/get_hasvalue/
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::get_HasValue() override
 
 **true** if the node on which the reader is currently positioned can have a **Value**; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

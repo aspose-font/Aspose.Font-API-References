@@ -1,5 +1,5 @@
 ---
-title: "System::String::get_Length method"
+title: "System::String::get_Length 方法"
 linktitle: "get_Length"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::get_Length 方法。获取 C++ 中字符串的长度。"
@@ -21,7 +21,7 @@ int System::String::get_Length() const
 
 包含的字符串长度。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

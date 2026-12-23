@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke 方法"
 linktitle: "EndInvoke"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke 方法。未在 C++ 中实现。"
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::EndInvoke 方法。 在 C++ 中未实现。"
 type: docs
 weight: 800
 url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/endinvoke/
@@ -17,7 +17,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::EndInvoke(co
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IAsyncResult](../../iasyncresult/)

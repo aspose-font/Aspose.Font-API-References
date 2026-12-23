@@ -22,20 +22,19 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginRead(S
 | buffer | System::ArrayPtr\<uint8_t\> | 用于写入读取字节的字节数组。 |
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | size | int32_t | 要读取的字节数。 |
-| 回调 | AsyncCallback | 操作完成时调用的回调函数。 |
+| callback | AsyncCallback | 操作完成时调用的回调函数。 |
 | state | System::SharedPtr\<Object\> | 用户提供的数据，用于唯一标识每个异步读取操作。 |
 
 ### ReturnValue
 
 表示已启动的异步读取操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

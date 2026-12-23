@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::GetFontStream method"
+title: "Aspose::Font::Sources::StreamSource::GetFontStream 方法"
 linktitle: "GetFontStream"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Sources::StreamSource::GetFontStream method. 在 C++ 中返回 Font 流。"
+description: "Aspose::Font::Sources::StreamSource::GetFontStream 方法。返回 C++ 中的 Font 流。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.sources/streamsource/getfontstream/
@@ -21,7 +21,7 @@ virtual System::SharedPtr<System::IO::Stream> Aspose::Font::Sources::StreamSourc
 
 [Font](../../../aspose.font/font/) stream.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)

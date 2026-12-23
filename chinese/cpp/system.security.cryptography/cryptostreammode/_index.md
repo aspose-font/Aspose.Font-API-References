@@ -20,10 +20,10 @@ enum class CryptoStreamMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Read | 0 | 流仅用于读取。 |
-| Write | 1 | 流仅用于写入。 |
+| 读取 | 0 | 流仅用于读取。 |
+| 写入 | 1 | 流仅用于写入。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

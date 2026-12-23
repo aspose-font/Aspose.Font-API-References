@@ -4,7 +4,7 @@ linktitle: "DefaultConstructor"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::DefaultConstructor typedef。用于在 C++ 中构造类型的函数指针。"
 type: docs
-weight: 5600
+weight: 6000
 url: /zh/cpp/system/typeinfo/defaultconstructor/
 ---
 ## DefaultConstructor typedef
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/defaultconstructor/
 typedef std::function<ObjectPtr()> System::TypeInfo::DefaultConstructor
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

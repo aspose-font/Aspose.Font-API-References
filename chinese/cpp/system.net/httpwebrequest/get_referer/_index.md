@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_Referer 方法"
 linktitle: "get_Referer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_Referer 方法。获取 C++ 中 ''Referer'' 头的值。"
+description: "System::Net::HttpWebRequest::get_Referer 方法。获取在 C++ 中 ''Referer'' 头的值。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.net/httpwebrequest/get_referer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/get_referer/
 ## HttpWebRequest::get_Referer method
 
 
-获取 'Referer' 头的值。
+获取 'Referer' 头部的值。
 
 ```cpp
 virtual System::String System::Net::HttpWebRequest::get_Referer()
@@ -19,9 +19,9 @@ virtual System::String System::Net::HttpWebRequest::get_Referer()
 
 ### ReturnValue
 
-‘Referer’ 头的值。
+'Referer' 头的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

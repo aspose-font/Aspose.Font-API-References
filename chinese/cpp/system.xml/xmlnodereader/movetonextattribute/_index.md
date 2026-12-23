@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::MoveToNextAttribute 方法"
 linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::MoveToNextAttribute 方法。将在 C++ 中移动到下一个属性。"
+description: "System::Xml::XmlNodeReader::MoveToNextAttribute 方法。在 C++ 中移动到下一个属性。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.xml/xmlnodereader/movetonextattribute/
@@ -21,7 +21,7 @@ bool System::Xml::XmlNodeReader::MoveToNextAttribute() override
 
 **true** if there is a next attribute; **false** if there are no more attributes.
 
-## 另见
+## 另请参阅
 
 * Class [XmlNodeReader](../)
 * Namespace [System::Xml](../../)

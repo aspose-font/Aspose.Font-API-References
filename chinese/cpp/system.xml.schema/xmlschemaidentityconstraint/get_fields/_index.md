@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields 方法"
 linktitle: "get_Fields"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields 方法。 返回作为 XML 路径语言 (XPath) 表达式选择器子项的字段集合，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Fields 方法。返回在 C++ 中作为 XML 路径语言 (XPath) 表达式选择器子项的字段集合。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaidentityconstraint/get_fields/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaIdentityConst
 
 字段集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

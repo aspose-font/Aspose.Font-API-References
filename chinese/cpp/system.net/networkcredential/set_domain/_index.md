@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::set_Domain 方法"
 linktitle: "set_Domain"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkCredential::set_Domain 方法。设置在 C++ 中验证凭据的域。"
+description: "System::Net::NetworkCredential::set_Domain 方法。设置 C++ 中验证凭据的域。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/networkcredential/set_domain/
@@ -19,9 +19,9 @@ void System::Net::NetworkCredential::set_Domain(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的域。 |
+| value | 字符串 | 要设置的域。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

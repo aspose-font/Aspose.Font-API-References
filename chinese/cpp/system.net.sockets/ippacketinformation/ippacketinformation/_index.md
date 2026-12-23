@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation 构造函数"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation 构造函数。 在 C++ 中构造一个新实例。"
+description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation 构造函数。构造一个新的实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
 System::Net::Sockets::IPPacketInformation::IPPacketInformation()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)
@@ -33,10 +33,10 @@ System::Net::Sockets::IPPacketInformation::IPPacketInformation(System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 地址 | System::SharedPtr\<IPAddress\> | 接收数据包的地址。 |
+| address | System::SharedPtr\<IPAddress\> | 接收数据包的地址。 |
 | networkInterface | int32_t | 网络接口信息。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../../../system.net/ipaddress/)

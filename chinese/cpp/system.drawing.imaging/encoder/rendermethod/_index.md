@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/encoder/rendermethod/
 static const EncoderPtr System::Drawing::Imaging::Encoder::RenderMethod
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Encoder](../)
 * Namespace [System::Drawing::Imaging](../../)

@@ -22,7 +22,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | 数据 | const ByteArrayPtr\& | 输入数据数组。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsa](../)
@@ -41,11 +41,11 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 输入数据数组。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 用作输入数据的字节数。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsa](../)
@@ -66,7 +66,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const Strea
 | 流 | const StreamPtr\& | 二进制流。 |
 | hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 ECDSA 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)

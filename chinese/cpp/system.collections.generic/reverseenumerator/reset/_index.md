@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/reverseenumerator/reset/
 void System::Collections::Generic::ReverseEnumerator<Container, Element>::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReverseEnumerator](../)
 * Namespace [System::Collections::Generic](../../)

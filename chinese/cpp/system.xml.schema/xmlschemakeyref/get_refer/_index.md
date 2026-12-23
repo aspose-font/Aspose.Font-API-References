@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaKeyref::get_Refer 方法"
 linktitle: "get_Refer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaKeyref::get_Refer 方法. 在 C++ 中返回此约束在另一个简单或复杂类型中引用的键的名称。"
+description: "System::Xml::Schema::XmlSchemaKeyref::get_Refer 方法。返回此约束在另一个简单或复杂类型中引用的键的名称（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemakeyref/get_refer/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemakeyref/get_refer/
 ## XmlSchemaKeyref::get_Refer method
 
 
-返回此约束在另一个简单或复杂类型中引用的键的名称。
+返回此约束在其他简单或复杂类型中引用的键的名称。
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaKeyref::get_Refer()
@@ -21,7 +21,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaKeyref::get_Refer()
 
 此约束引用的键的 QName。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

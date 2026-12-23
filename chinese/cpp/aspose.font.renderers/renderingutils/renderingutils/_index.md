@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderers/renderingutils/renderingutils/
 Aspose::Font::Renderers::RenderingUtils::RenderingUtils()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RenderingUtils](../)
 * Namespace [Aspose::Font::Renderers](../../)

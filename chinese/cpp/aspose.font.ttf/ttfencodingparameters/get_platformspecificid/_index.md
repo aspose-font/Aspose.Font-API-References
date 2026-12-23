@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformSpecificId 方法"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformSpecificId 方法。 在 C++ 中获取 PlatformSpecificId 值。"
+description: "Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformSpecificId 方法。获取 C++ 中的 PlatformSpecificId 值。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttf/ttfencodingparameters/get_platformspecificid/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttfencodingparameters/get_platformspecificid/
 uint16_t Aspose::Font::Ttf::TtfEncodingParameters::get_PlatformSpecificId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfEncodingParameters](../)
 * Namespace [Aspose::Font::Ttf](../../)

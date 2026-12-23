@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr 类型别名"
+title: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef。此别名是该类实例的共享指针的别名（C++）。"
+description: "System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr typedef。此别名是指向该类在 C++ 中的共享指针。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemaminexclusivefacet/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMinExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMinExclusiveFacet::Ptr = SharedPtr<XmlSchemaMinExclusiveFacet>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaMinExclusiveFacet](../)
 * Namespace [System::Xml::Schema](../../)

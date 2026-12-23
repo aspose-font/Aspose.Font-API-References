@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/istringindexadapter/idx_get/
 virtual System::String Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_get(int32_t index)=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IStringIndexAdapter](../)

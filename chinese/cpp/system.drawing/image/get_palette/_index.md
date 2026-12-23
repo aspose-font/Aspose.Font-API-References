@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_Palette 方法"
 linktitle: "get_Palette"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::get_Palette 方法。 在 C++ 中返回当前对象所表示图像使用的颜色调色板。"
+description: "System::Drawing::Image::get_Palette 方法。返回 C++ 中当前对象所表示图像使用的颜色调色板。"
 type: docs
 weight: 700
 url: /zh/cpp/system.drawing/image/get_palette/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/get_palette/
 virtual Imaging::ColorPalettePtr System::Drawing::Image::get_Palette() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ColorPalettePtr](../../../system.drawing.imaging/colorpaletteptr/)
 * Class [Image](../)

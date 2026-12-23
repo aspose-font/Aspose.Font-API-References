@@ -1,8 +1,8 @@
 ---
 title: "System::Text::Encoding::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::Convert 方法。在 C++ 中将字节在两种编码之间进行转换。"
+description: "System::Text::Encoding::Convert 方法。在 C++ 中将字节在两种编码之间转换。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.text/encoding/convert/
@@ -27,7 +27,7 @@ static ArrayPtr<uint8_t> System::Text::Encoding::Convert(const EncodingPtr &src_
 
 已转换的字节。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [EncodingPtr](../../../system/encodingptr/)
@@ -56,7 +56,7 @@ static ArrayPtr<uint8_t> System::Text::Encoding::Convert(const EncodingPtr &src_
 
 已转换的字节。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [EncodingPtr](../../../system/encodingptr/)

@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::Attribute 方法"
 linktitle: "Attribute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::Attribute 方法。在 C++ 中获取属性值。"
+description: "System::Security::SecurityElement::Attribute 方法. 在 C++ 中获取属性值。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security/securityelement/attribute/
@@ -21,7 +21,7 @@ String System::Security::SecurityElement::Attribute(const String &name)
 
 [Attribute](../../../system/attribute/) value or null if not found.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

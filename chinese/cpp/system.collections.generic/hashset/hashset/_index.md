@@ -20,7 +20,7 @@ System::Collections::Generic::HashSet<T>::HashSet()
 
 
 创建空集合。
-## 另见
+## 另请参阅
 
 * Class [HashSet](../)
 * Namespace [System::Collections::Generic](../../)
@@ -28,13 +28,13 @@ System::Collections::Generic::HashSet<T>::HashSet()
 ## HashSet::HashSet(const SharedPtr\<IEnumerable\<T\>\>\&) constructor
 
 
-基于可枚举值创建 hashset。
+基于可枚举值创建 HashSet。
 
 ```cpp
 System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEnumerable<T>> &items)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../../ienumerable/)
@@ -55,7 +55,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 | --- | --- | --- |
 | comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) 对象，用于与 hashset 关联。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEqualityComparer](../../iequalitycomparer/)
@@ -71,7 +71,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 System::Collections::Generic::HashSet<T>::HashSet(int capacity)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HashSet](../)
 * Namespace [System::Collections::Generic](../../)

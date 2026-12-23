@@ -19,9 +19,9 @@ void System::Xml::XmlWriterSettings::set_Encoding(const SharedPtr<System::Text::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Text::Encoding\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Text::Encoding\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

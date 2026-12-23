@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemasimpletype/xmlschemasimpletype/
 System::Xml::Schema::XmlSchemaSimpleType::XmlSchemaSimpleType()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaSimpleType](../)
 * Namespace [System::Xml::Schema](../../)

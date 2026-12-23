@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::ExportParameters 方法"
 linktitle: "ExportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::ExportParameters 方法。在 C++ 中导出命名或显式参数。"
+description: "System::Security::Cryptography::ECDsaBotan::ExportParameters 方法。以 C++ 导出命名或显式参数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/ecdsabotan/exportparameters/
@@ -25,7 +25,7 @@ ECParameters System::Security::Cryptography::ECDsaBotan::ExportParameters(bool i
 
 导出的参数结构。
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)

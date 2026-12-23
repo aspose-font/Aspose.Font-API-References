@@ -22,7 +22,7 @@ void System::Security::SecurityElement::AddAttribute(const String &name, const S
 | name | const String\& | [Attribute](../../../system/attribute/) 名称。 |
 | value | const String\& | [Attribute](../../../system/attribute/) 值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)

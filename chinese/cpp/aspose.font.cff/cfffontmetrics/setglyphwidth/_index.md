@@ -13,16 +13,16 @@ url: /zh/cpp/aspose.font.cff/cfffontmetrics/setglyphwidth/
 设置字形宽度。
 
 ```cpp
-void Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Cff::CffFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | 字形标识符。 |
-| 值 | double | 新宽度 |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | 字形标识符。 |
+| value | double | 新宽度 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GlyphId](../../../aspose.font.glyphs/glyphid/)

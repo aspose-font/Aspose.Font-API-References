@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex 方法"
 linktitle: "GetGlyphIndex"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex 方法。获取给定字符代码的字形索引（在 C++ 中）。"
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphIndex 方法。获取给定字符代码在 C++ 中的字形索引。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/getglyphindex/
@@ -25,7 +25,7 @@ virtual uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::GetGlyphI
 
 字形索引
 
-## 另见
+## 另请参阅
 
 * Class [TtfCMapFormatBaseTable](../)
 * Namespace [Aspose::Font::TtfCMapFormats](../../)

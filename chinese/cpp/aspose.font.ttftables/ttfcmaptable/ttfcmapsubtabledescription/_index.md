@@ -22,8 +22,8 @@ class TtfCMapSubtableDescription : public System::Object
 | --- | --- |
 | [get_Format](./get_format/)() const | 获取子表格式。 |
 | [get_PlatformId](./get_platformid/)() const | 获取平台 ID。 |
-| [get_PlatformSpecificId](./get_platformspecificid/)() const | 获取平台特定编码 ID。 |
-## 另见
+| [get_PlatformSpecificId](./get_platformspecificid/)() const | 获取平台特定的编码 ID。 |
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [TtfCMapTable](../)

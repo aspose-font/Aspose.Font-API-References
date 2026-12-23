@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/set_contenttype/
 ## HttpContentHeaders::set_ContentType method
 
 
-设置 'Content-Type' 标头的值。
+设置 'Content-Type' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentType(System::SharedPtr<MediaTypeHeaderValue> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentType(System::Sha
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<MediaTypeHeaderValue\> | 将要设置的值。 |
+| value | System::SharedPtr\<MediaTypeHeaderValue\> | 将要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MediaTypeHeaderValue](../../mediatypeheadervalue/)

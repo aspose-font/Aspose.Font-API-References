@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::get_Data 方法"
 linktitle: "get_Data"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlCharacterData::get_Data 方法。 在 C++ 中返回节点的数据。"
+description: "System::Xml::XmlCharacterData::get_Data 方法。在 C++ 中，返回节点的数据。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlcharacterdata/get_data/
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlCharacterData::get_Data()
 
 节点的数据。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

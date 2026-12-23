@@ -21,7 +21,7 @@ System::SharedPtr<WsiProfiles> System::Web::Services::WebServiceBindingAttribute
 
 WSI 规范。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebServiceBindingAttribute](../)

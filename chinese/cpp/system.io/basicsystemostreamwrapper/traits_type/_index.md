@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicsystemostreamwrapper/traits_type/
 
 
 ```cpp
-using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::traits_type =  Traits
+using System::IO::BasicSystemOStreamWrapper< Elem, Traits >::traits_type = Traits
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)

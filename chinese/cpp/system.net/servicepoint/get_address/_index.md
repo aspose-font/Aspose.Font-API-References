@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/servicepoint/get_address/
 ## ServicePoint::get_Address method
 
 
-返回当前实例所连接的服务器 URI。
+返回当前实例连接的服务器 URI。
 
 ```cpp
 System::SharedPtr<Uri> System::Net::ServicePoint::get_Address()
@@ -21,7 +21,7 @@ System::SharedPtr<Uri> System::Net::ServicePoint::get_Address()
 
 当前实例连接的服务器 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

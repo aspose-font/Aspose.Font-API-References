@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpcontentheaders/get_contentmd5/
 ## HttpContentHeaders::get_ContentMD5 method
 
 
-获取 'Content-MD5' 标头的值。
+获取 'Content-MD5' 头的值。
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentMD5()
@@ -19,9 +19,9 @@ System::ArrayPtr<uint8_t> System::Net::Http::Headers::HttpContentHeaders::get_Co
 
 ### ReturnValue
 
-'Content-MD5' 标头的值。
+'Content-MD5' 标头的一个值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HttpContentHeaders](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::BitArrayPtr::IsNull 方法"
 linktitle: "IsNull"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArrayPtr::IsNull 方法。检查 C++ 中特定值是否为 null。"
+description: "System::Collections::BitArrayPtr::IsNull 方法。检查在 C++ 中特定值是否为 null。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections/bitarrayptr/isnull/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/bitarrayptr/isnull/
 bool System::Collections::BitArrayPtr::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BitArrayPtr](../)
 * Namespace [System::Collections](../../)

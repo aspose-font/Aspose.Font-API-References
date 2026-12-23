@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax 方法"
 linktitle: "get_AdvanceHeightMax"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax 方法。获取 AdvanceHeightMax。C++ 中以 FUnits 为单位的字体中找到的最大 advance height 测量值。"
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax 方法。获取 AdvanceHeightMax。C++ 中字体中找到的最大 advance height 测量值，单位为 FUnits。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_advanceheightmax/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfvheatable/get_advanceheightmax/
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_AdvanceHeightMax()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfVheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode method"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode 方法"
 linktitle: "set_Mode"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode method. 在 C++ 中设置密码模式（CBC，ECB）。"
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode 方法。设置 C++ 中的密码模式（CBC，ECB）。"
 type: docs
 weight: 900
 url: /zh/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_mode/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_mode/
 void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode(System::Security::Cryptography::CipherMode value)
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [CipherMode](../../../system.security.cryptography/ciphermode/)
 * Class [RijndaelCryptoProvider](../)

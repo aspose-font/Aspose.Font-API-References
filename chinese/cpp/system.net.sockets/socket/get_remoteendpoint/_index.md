@@ -21,7 +21,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_RemoteEndPoint()
 
 远程端点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [EndPoint](../../../system.net/endpoint/)

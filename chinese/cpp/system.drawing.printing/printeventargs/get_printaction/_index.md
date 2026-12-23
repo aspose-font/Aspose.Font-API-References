@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.printing/printeventargs/get_printaction/
 ## PrintEventArgs::get_PrintAction method
 
 
-返回一个值，指定当前对象表示的打印操作。
+返回一个值，指定当前对象所表示的打印操作。
 
 ```cpp
 PrintAction System::Drawing::Printing::PrintEventArgs::get_PrintAction()
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [PrintAction](../../printaction/)
 * Class [PrintEventArgs](../)

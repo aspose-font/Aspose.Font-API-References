@@ -17,7 +17,7 @@ SharedPtr<Graphics> System::Drawing::Printing::PrintPageEventArgs::get_Graphics(
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Graphics](../../../system.drawing/graphics/)

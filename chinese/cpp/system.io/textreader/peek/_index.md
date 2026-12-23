@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/textreader/peek/
 ## TextReader::Peek method
 
 
-从流中读取单个字符且不更改流的读取指针。
+从流中读取单个字符而不更改流的读取光标。
 
 ```cpp
 virtual int System::IO::TextReader::Peek()
@@ -19,9 +19,9 @@ virtual int System::IO::TextReader::Peek()
 
 ### ReturnValue
 
-读取使用 UTF-16 编码的字符；如果读取的字符在 UTF-16 编码中由两个代码点表示，则仅返回高位代理项；如果未读取到字符，则返回 -1。
+读取使用 UTF-16 编码的字符；如果读取的字符在 UTF-16 中由两个代码点表示，则仅返回高位代理项；如果未读取到字符，则返回 -1。
 
-## 另见
+## 另请参阅
 
 * Class [TextReader](../)
 * Namespace [System::IO](../../)

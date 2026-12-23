@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_fpgmtable/
 System::SharedPtr<TtfFpgmTable> Aspose::Font::TtfTables::TtfTableRepository::get_FpgmTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfFpgmTable](../../ttffpgmtable/)

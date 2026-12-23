@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlreader/isnametoken/
 ## XmlReader::IsNameToken method
 
 
-返回一个值，指示字符串参数是否是有效的 XML 名称标记。
+返回一个值，指示字符串参数是否为有效的 XML 名称标记。
 
 ```cpp
 static bool System::Xml::XmlReader::IsNameToken(const String &str)
@@ -25,7 +25,7 @@ static bool System::Xml::XmlReader::IsNameToken(const String &str)
 
 **true** if it is a valid name token; otherwise **false**.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlReader](../)

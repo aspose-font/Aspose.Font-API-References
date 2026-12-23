@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/socket/set_blocking/
 ## Socket::set_Blocking method
 
 
-设置一个指示套接字是否处于阻塞模式的值。
+设置一个值，以指示套接字是否处于阻塞模式。
 
 ```cpp
 void System::Net::Sockets::Socket::set_Blocking(bool value)
@@ -19,9 +19,9 @@ void System::Net::Sockets::Socket::set_Blocking(bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | bool | 必须设置的值。 |
+| value | bool | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)

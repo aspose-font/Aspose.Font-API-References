@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.glyphs/compositeglyphcomponent/get_glyph/
 System::SharedPtr<Aspose::Font::Glyphs::Glyph> Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Glyph](../../glyph/)

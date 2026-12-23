@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::DecrementIterator method"
+title: "System::Collections::Generic::DictionaryIterator::DecrementIterator 方法"
 linktitle: "DecrementIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DictionaryIterator::DecrementIterator 方法。将迭代器向后移动一步（在 C++ 中）。"
+description: "System::Collections::Generic::DictionaryIterator::DecrementIterator 方法。将在 C++ 中将迭代器向后移动一步。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/dictionaryiterator/decrementiterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionaryiterator/decrementiterator/
 void System::Collections::Generic::DictionaryIterator<Dict>::DecrementIterator() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)

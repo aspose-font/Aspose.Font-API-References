@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/sortkeyptr/
 typedef SharedPtr<SortKey> System::Globalization::SortKeyPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

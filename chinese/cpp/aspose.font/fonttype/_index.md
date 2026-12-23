@@ -20,12 +20,12 @@ enum class FontType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| TTF | 0 | TTF（TrueType）[Font](../font/) 类型及相关内容。 |
+| TTF | 0 | TTF（TrueType）[Font](../font/) 类型及相关信息。 |
 | Type1 | 1 | [Type1](../../aspose.font.type1/)[Font](../font/) 类型。 |
-| CFF | 2 | CFF（Compact font format）[Font](../font/) 类型。 |
-| OTF | 3 | OpenType [Font](../font/)。OpenType [Font](../font/) 格式是 TrueType [Font](../font/) 格式的扩展，添加了对 PostScript [Font](../font/) 数据的支持。 |
+| CFF | 2 | CFF（紧凑字体格式）[Font](../font/) 类型。 |
+| OTF | 3 | OpenType [Font](../font/)。OpenType [Font](../font/) 格式是 TrueType [Font](../font/) 格式的扩展，增加了对 PostScript [Font](../font/) 数据的支持。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font](../)
 * Library [Aspose.Font for C++](../../)

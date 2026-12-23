@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MediumSeaGreen 方法"
 linktitle: "get_MediumSeaGreen"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_MediumSeaGreen 方法。返回十六进制值为 #FF3CB371 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_MediumSeaGreen 方法。返回十六进制值为 #FF3CB371 的实心填充颜色（在 C++ 中）。"
 type: docs
 weight: 8600
 url: /zh/cpp/system.drawing/brushes/get_mediumseagreen/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_mediumseagreen/
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumSeaGreen()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

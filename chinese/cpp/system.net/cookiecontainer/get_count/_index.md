@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::get_Count 方法"
+title: "System::Net::CookieContainer::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieContainer::get_Count 方法。返回集合项的数量（C++）。"
+description: "System::Net::CookieContainer::get_Count method. 返回集合项的数量（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net/cookiecontainer/get_count/
@@ -21,7 +21,7 @@ int32_t System::Net::CookieContainer::get_Count()
 
 集合项的数量。
 
-## 另见
+## 另请参阅
 
 * Class [CookieContainer](../)
 * Namespace [System::Net](../../)

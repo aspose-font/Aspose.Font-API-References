@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::get_SignatureAlgorithm 方法"
+title: "System::Security::Cryptography::RSA::get_SignatureAlgorithm method"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSA::get_SignatureAlgorithm 方法。获取与 CSP 对象关联的签名算法，在 C++ 中。"
+description: "System::Security::Cryptography::RSA::get_SignatureAlgorithm method. 获取与 C++ 中 CSP 对象关联的签名算法。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/rsa/get_signaturealgorithm/
@@ -21,7 +21,7 @@ String System::Security::Cryptography::RSA::get_SignatureAlgorithm() override
 
 签名算法名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RSA](../)

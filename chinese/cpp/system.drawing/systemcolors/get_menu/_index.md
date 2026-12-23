@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_menu/
 static Color System::Drawing::SystemColors::get_Menu()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

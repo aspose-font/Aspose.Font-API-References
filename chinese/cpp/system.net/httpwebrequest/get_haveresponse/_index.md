@@ -19,9 +19,9 @@ virtual bool System::Net::HttpWebRequest::get_HaveResponse()
 
 ### ReturnValue
 
-指示是否已收到响应的值。
+一个值，指示是否已收到响应。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)

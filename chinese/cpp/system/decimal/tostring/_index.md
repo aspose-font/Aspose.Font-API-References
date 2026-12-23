@@ -2,7 +2,7 @@
 title: "System::Decimal::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::ToString 方法。返回对象所表示的值在 C++ 中的字符串表示形式。"
+description: "System::Decimal::ToString 方法。返回 C++ 中对象表示的值的字符串表示形式。"
 type: docs
 weight: 3000
 url: /zh/cpp/system/decimal/tostring/
@@ -10,13 +10,13 @@ url: /zh/cpp/system/decimal/tostring/
 ## Decimal::ToString() const method
 
 
-返回由对象表示的值的字符串表示形式。
+返回对象表示的值的字符串表示。
 
 ```cpp
 String System::Decimal::ToString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Decimal](../)
@@ -31,10 +31,9 @@ String System::Decimal::ToString() const
 String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 String System::Decimal::ToString(const SharedPtr<Globalization::CultureInfo> &culture) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -64,7 +63,7 @@ String System::Decimal::ToString(const SharedPtr<Globalization::CultureInfo> &cu
 String System::Decimal::ToString(const SharedPtr<Globalization::NumberFormatInfo> &nfi) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +89,7 @@ String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) con
 
 当前对象的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -107,7 +106,7 @@ String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) con
 String System::Decimal::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -124,7 +123,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<Globaliza
 String System::Decimal::ToString(const String &format, const SharedPtr<Globalization::NumberFormatInfo> &nfi) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -135,7 +134,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<Globaliza
 ## Decimal::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-使用指定的字符串格式和由指定的 [IFormatProvider](../../iformatprovider/) 对象提供的特定文化格式信息，将当前对象转换为其字符串表示形式。
+使用指定的字符串格式以及指定的 [IFormatProvider](../../iformatprovider/) 对象提供的特定文化格式信息，将当前对象转换为其字符串表示形式。
 
 ```cpp
 String System::Decimal::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -151,7 +150,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<IFormatPr
 
 当前对象的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -168,7 +167,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<IFormatPr
 String System::Decimal::ToString(const String &format, std::nullptr_t=nullptr) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Decimal](../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase 方法"
 linktitle: "get_ReasonPhrase"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase 方法。 在 C++ 中获取服务器随状态码一起发送的 Reason-Phrase。"
+description: "System::Net::Http::HttpResponseMessage::get_ReasonPhrase 方法。获取服务器在 C++ 中随状态码一起发送的 Reason-Phrase。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net.http/httpresponsemessage/get_reasonphrase/
@@ -21,7 +21,7 @@ String System::Net::Http::HttpResponseMessage::get_ReasonPhrase() const
 
 服务器随状态码一起发送的 Reason-Phrase。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpResponseMessage](../)

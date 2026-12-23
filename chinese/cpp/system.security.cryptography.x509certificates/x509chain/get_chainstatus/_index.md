@@ -17,7 +17,7 @@ ArrayPtr<X509ChainStatus> System::Security::Cryptography::X509Certificates::X509
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [X509ChainStatus](../../x509chainstatus/)

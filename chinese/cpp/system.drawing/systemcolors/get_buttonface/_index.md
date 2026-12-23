@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ButtonFace 方法"
 linktitle: "get_ButtonFace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_ButtonFace 方法。返回一个 Color 对象，表示三维元素的面部颜色（C++）。"
+description: "System::Drawing::SystemColors::get_ButtonFace 方法。返回一个 Color 对象，表示三维元素的表面颜色（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing/systemcolors/get_buttonface/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/systemcolors/get_buttonface/
 ## SystemColors::get_ButtonFace method
 
 
-返回一个 [Color](../../color/) 对象，表示三维元素的面部颜色。
+返回一个 [Color](../../color/) 对象，表示三维元素的表面颜色。
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonFace()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

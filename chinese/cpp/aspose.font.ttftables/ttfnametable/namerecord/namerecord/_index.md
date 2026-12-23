@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfnametable/namerecord/namerecord/
 Aspose::Font::TtfTables::TtfNameTable::NameRecord::NameRecord()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameRecord](../)
 * Class [TtfNameTable](../../)

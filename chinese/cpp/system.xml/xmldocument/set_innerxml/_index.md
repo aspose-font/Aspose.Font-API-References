@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmldocument/set_innerxml/
 ## XmlDocument::set_InnerXml method
 
 
-设置表示当前节点子项的标记。
+设置表示当前节点子节点的标记。
 
 ```cpp
 void System::Xml::XmlDocument::set_InnerXml(String value) override
@@ -19,9 +19,9 @@ void System::Xml::XmlDocument::set_InnerXml(String value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的值。 |
+| value | 字符串 | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocument](../)

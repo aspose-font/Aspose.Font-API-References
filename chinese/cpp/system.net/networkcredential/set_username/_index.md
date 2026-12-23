@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::set_UserName 方法"
 linktitle: "set_UserName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::NetworkCredential::set_UserName 方法。 在 C++ 中设置用户名。"
+description: "System::Net::NetworkCredential::set_UserName 方法。设置 C++ 中的用户名。"
 type: docs
 weight: 800
 url: /zh/cpp/system.net/networkcredential/set_username/
@@ -19,9 +19,9 @@ void System::Net::NetworkCredential::set_UserName(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的用户名。 |
+| value | 字符串 | 要设置的用户名。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

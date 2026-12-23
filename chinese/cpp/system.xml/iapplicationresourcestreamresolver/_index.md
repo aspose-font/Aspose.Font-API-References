@@ -20,8 +20,8 @@ class IApplicationResourceStreamResolver : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| virtual [GetApplicationResourceStream](./getapplicationresourcestream/)(SharedPtr\<Uri\>) | 返回来自指定 URI 的应用程序资源流。 |
-## 另见
+| virtual [GetApplicationResourceStream](./getapplicationresourcestream/)(SharedPtr\<Uri\>) | 从指定的 URI 返回应用程序资源流。 |
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml](../)

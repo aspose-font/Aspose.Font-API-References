@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfoPtr typedef"
 linktitle: "RegionInfoPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::RegionInfoPtr typedef. C++ 中的 RegionInfo 指针类型。"
+description: "System::Globalization::RegionInfoPtr typedef。C++ 中的 RegionInfo 指针类型。"
 type: docs
 weight: 5900
 url: /zh/cpp/system.globalization/regioninfoptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/regioninfoptr/
 typedef SharedPtr<RegionInfo> System::Globalization::RegionInfoPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

@@ -4,7 +4,7 @@ linktitle: "获取指针"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::get_pointer 方法。获取 C++ 中智能指针引用的对象。"
 type: docs
-weight: 21200
+weight: 22900
 url: /zh/cpp/system/get_pointer/
 ---
 ## System::get_pointer method
@@ -19,7 +19,7 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 被指向的类型。 |
+| T | 指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -27,9 +27,9 @@ template<class T> T * System::get_pointer(System::SmartPtr<T> const &x)
 
 ### ReturnValue
 
-传入的智能指针引用的对象的原始指针。
+传入的指向智能指针引用对象的原始指针。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)

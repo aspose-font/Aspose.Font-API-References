@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetKey 方法"
+title: "System::Net::WebHeaderCollection::GetKey method"
 linktitle: "GetKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebHeaderCollection::GetKey 方法。 在 C++ 中返回指定索引处的键。"
+description: "System::Net::WebHeaderCollection::GetKey method. 在 C++ 中返回指定索引处的键。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net/webheadercollection/getkey/
@@ -25,7 +25,7 @@ String System::Net::WebHeaderCollection::GetKey(int index)
 
 指定索引处的键。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebHeaderCollection](../)

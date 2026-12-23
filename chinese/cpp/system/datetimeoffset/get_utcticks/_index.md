@@ -10,13 +10,13 @@ url: /zh/cpp/system/datetimeoffset/get_utcticks/
 ## DateTimeOffset::get_UtcTicks method
 
 
-获取当前对象在 UTC 时间中的刻度数。
+获取当前对象在 UTC 时间下的刻度数。
 
 ```cpp
 int64_t System::DateTimeOffset::get_UtcTicks() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

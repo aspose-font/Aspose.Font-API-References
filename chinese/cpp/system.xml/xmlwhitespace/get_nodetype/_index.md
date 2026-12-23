@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWhitespace::get_NodeType 方法"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWhitespace::get_NodeType 方法。返回在 C++ 中节点的类型。"
+description: "System::Xml::XmlWhitespace::get_NodeType 方法。返回 C++ 中节点的类型。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlwhitespace/get_nodetype/
@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlWhitespace::get_NodeType() override
 
 对于 [XmlWhitespace](../) 节点，值为 [XmlNodeType::Whitespace](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlWhitespace](../)

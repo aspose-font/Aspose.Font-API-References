@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::IfRange 字段"
 linktitle: "IfRange"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpKnownHeaderNames::IfRange 字段。C++ 中的 ''If-Range'' 标头名称。"
+description: "System::Net::HttpKnownHeaderNames::IfRange 字段. C++ 中的 ''If-Range'' 标头名称。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.net/httpknownheadernames/ifrange/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/ifrange/
 ## IfRange field
 
 
-该 'If-Range' 头部名称。
+'If-Range' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfRange
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

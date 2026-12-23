@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::MD5::Create method"
+title: "System::Security::Cryptography::MD5::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::MD5::Create method. 在 C++ 中创建 MD5 算法。"
+description: "System::Security::Cryptography::MD5::Create 方法。在 C++ 中创建 MD5 算法。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/md5/create/
@@ -21,10 +21,9 @@ static SharedPtr<MD5> System::Security::Cryptography::MD5::Create()
 
 新创建的算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MD5](../)
 * Class [MD5](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<MD5> System::Security::Cryptography::MD5::Create(const String &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| algName | const String\& | Should be \"System.Security.Cryptography.MD5\". |
+| algName | const String\& | 应该是 "System.Security.Cryptography.MD5"。 |
 
 ### ReturnValue
 
 新创建的算法对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MD5](../)
 * Class [String](../../../system/string/)
 * Class [MD5](../)
 * Namespace [System::Security::Cryptography](../../)

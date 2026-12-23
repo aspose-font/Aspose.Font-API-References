@@ -16,7 +16,7 @@ url: /zh/cpp/system/smartptr/~smartptr/
 System::SmartPtr<T>::~SmartPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

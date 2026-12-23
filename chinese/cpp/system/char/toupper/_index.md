@@ -2,7 +2,7 @@
 title: "System::Char::ToUpper 方法"
 linktitle: "ToUpper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Char::ToUpper 方法。将指定字符转换为 C++ 中的大写字符。"
+description: "System::Char::ToUpper 方法。将指定字符转换为大写（C++）。"
 type: docs
 weight: 2400
 url: /zh/cpp/system/char/toupper/
@@ -23,9 +23,9 @@ static char_t System::Char::ToUpper(char_t c)
 
 ### ReturnValue
 
-如果指定字符是小写字母，则返回大写的指定字符，否则 - 原始指定字符
+如果指定字符是小写字母，则返回其大写形式；否则返回原始指定字符
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)
@@ -47,9 +47,9 @@ static char_t System::Char::ToUpper(char_t c, const SharedPtr<Globalization::Cul
 
 ### ReturnValue
 
-如果指定字符是小写字母，则返回大写的指定字符，否则 - 原始指定字符
+如果指定字符是小写字母，则返回其大写形式；否则返回原始指定字符
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)

@@ -21,7 +21,7 @@ virtual SharedPtr<XmlNode> System::Xml::IHasXmlNode::GetNode()=0
 
 当前位置信息对应的 [XmlNode](../../xmlnode/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

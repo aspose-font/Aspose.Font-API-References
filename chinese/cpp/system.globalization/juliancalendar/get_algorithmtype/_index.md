@@ -19,9 +19,9 @@ CalendarAlgorithmType System::Globalization::JulianCalendar::get_AlgorithmType()
 
 ### ReturnValue
 
-指示日历构建方式的值。
+表示日历构建方式的值。
 
-## 另见
+## 另请参阅
 
 * Enum [CalendarAlgorithmType](../../calendaralgorithmtype/)
 * Class [JulianCalendar](../)

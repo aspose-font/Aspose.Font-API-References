@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.glyphs/glyphstringid/set_value/
 设置字符串值。
 
 ```cpp
-void Aspose::Font::Glyphs::GlyphStringId::set_Value(System::String value)
+void Aspose::Font::Glyphs::GlyphStringId::set_Value(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [GlyphStringId](../)

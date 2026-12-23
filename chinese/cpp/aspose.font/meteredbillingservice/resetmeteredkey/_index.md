@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredbillingservice/resetmeteredkey/
 static void Aspose::Font::MeteredBillingService::ResetMeteredKey()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MeteredBillingService](../)
 * Namespace [Aspose::Font](../../)

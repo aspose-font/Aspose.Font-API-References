@@ -19,13 +19,13 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标志 | X500DistinguishedNameFlags | 要使用的标志的按位结合。 |
+| 标志 | X500DistinguishedNameFlags | 要使用的标志的按位连接。 |
 
 ### ReturnValue
 
 已解码的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [X500DistinguishedNameFlags](../../x500distinguishednameflags/)

@@ -17,7 +17,7 @@ static void System::Console::Beep()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Console](../)
 * Namespace [System](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/get_signaturemethod/
 String System::Security::Cryptography::Xml::SignedXml::get_SignatureMethod()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SignedXml](../)

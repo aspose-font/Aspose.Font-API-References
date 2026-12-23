@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::get_CommandText 方法"
 linktitle: "get_CommandText"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbCommand::get_CommandText 方法。C++ 中的 RTTI 信息。"
+description: "System::Data::Common::DbCommand::get_CommandText 方法。RTTI 信息（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.data.common/dbcommand/get_commandtext/
@@ -24,7 +24,7 @@ virtual String System::Data::Common::DbCommand::get_CommandText() const =0
 
 
 获取数据库命令文本。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DbCommand](../)

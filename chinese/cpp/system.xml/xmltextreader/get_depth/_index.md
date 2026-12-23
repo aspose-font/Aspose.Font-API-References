@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_Depth 方法"
+title: "System::Xml::XmlTextReader::get_Depth method"
 linktitle: "get_Depth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::get_Depth 方法。返回 XML 文档中当前节点的深度（C++）。"
+description: "System::Xml::XmlTextReader::get_Depth 方法。返回 XML 文档中当前节点的深度（在 C++ 中）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml/xmltextreader/get_depth/
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlTextReader::get_Depth() override
 
 XML 文档中当前节点的深度。
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

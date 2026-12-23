@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpcontext/get_current/
 static System::SharedPtr<HttpContext> System::Web::HttpContext::get_Current()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContext](../)

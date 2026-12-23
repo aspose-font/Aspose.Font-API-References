@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Key(System:
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::ArrayPtr\<uint8_t\> | 要设置的密钥。 |
+| value | System::ArrayPtr\<uint8_t\> | 要设置的密钥。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SymmetricAlgorithm](../)

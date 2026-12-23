@@ -25,13 +25,13 @@ class Http
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Connect](./connect/) | HTTP 的 'CONNECT' 方法的字符串表示形式。 |
-| static [Get](./get/) | HTTP 的 'GET' 方法的字符串表示形式。 |
-| static [Head](./head/) | HTTP 的 'HEAD' 方法的字符串表示形式。 |
-| static [MkCol](./mkcol/) | HTTP 的 'MKCOL' 方法的字符串表示形式。 |
-| static [Post](./post/) | HTTP 的 'POST' 方法的字符串表示形式。 |
-| static [Put](./put/) | HTTP 的 'PUT' 方法的字符串表示形式。 |
-## 另见
+| static [Connect](./connect/) | HTTP 中 'CONNECT' 方法的字符串表示。 |
+| static [Get](./get/) | HTTP 中 'GET' 方法的字符串表示。 |
+| static [Head](./head/) | HTTP 中 'HEAD' 方法的字符串表示。 |
+| static [MkCol](./mkcol/) | HTTP 中 'MKCOL' 方法的字符串表示。 |
+| static [Post](./post/) | HTTP 中 'POST' 方法的字符串表示。 |
+| static [Put](./put/) | HTTP 中 'PUT' 方法的字符串表示。 |
+## 另请参阅
 
 * Class [WebRequestMethods](../)
 * Namespace [System::Net](../../)

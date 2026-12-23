@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/get_writer/
 virtual System::SharedPtr<XmlSerializationWriter> System::Xml::Serialization::XmlSerializerImplementation::get_Writer()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSerializationWriter](../../xmlserializationwriter/)

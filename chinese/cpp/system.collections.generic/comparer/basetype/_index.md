@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/comparer/basetype/
 已实现的接口。
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::BaseType =  IComparer<T>
+using System::Collections::Generic::Comparer< T >::BaseType = IComparer<T>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Comparer](../)
 * Namespace [System::Collections::Generic](../../)

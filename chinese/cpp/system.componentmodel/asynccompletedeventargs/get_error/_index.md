@@ -2,7 +2,7 @@
 title: "System::ComponentModel::AsyncCompletedEventArgs::get_Error 方法"
 linktitle: "get_Error"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::get_Error 方法. 获取一个值，指示在 C++ 中的异步操作期间发生了哪个错误。"
+description: "System::ComponentModel::AsyncCompletedEventArgs::get_Error 方法。获取一个值，指示在 C++ 中的异步操作期间发生了哪个错误。"
 type: docs
 weight: 300
 url: /zh/cpp/system.componentmodel/asynccompletedeventargs/get_error/
@@ -19,9 +19,9 @@ const System::Exception & System::ComponentModel::AsyncCompletedEventArgs::get_E
 
 ### ReturnValue
 
-如果在异步操作期间发生错误，则为 [System.Exception](../../../system/exception/) 实例；否则为 null。
+一个 [System.Exception](../../../system/exception/) 实例，如果在异步操作期间发生错误，则返回该实例；否则返回 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [Exception](../../../system/exception/)
 * Class [AsyncCompletedEventArgs](../)

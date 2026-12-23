@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/stringcollectionptr/stringcollection
 System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringCollectionPtr](../)
 * Namespace [System::Collections::Specialized](../../)
@@ -35,7 +35,7 @@ System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr(const
 | --- | --- | --- |
 | obj | const SharedPtr\<StringCollection\>\& | 要指向的集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringCollection](../../stringcollection/)

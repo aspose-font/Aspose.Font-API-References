@@ -2,9 +2,9 @@
 title: "System::String::IsNullOrWhiteSpace 方法"
 linktitle: "IsNullOrWhiteSpace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::IsNullOrWhiteSpace 方法。指示指定的字符串在 C++ 中是否为 null、为空，或仅包含空白字符。"
+description: "System::String::IsNullOrWhiteSpace method. 指示指定的字符串是否为 null、空，或仅由空白字符组成（在 C++ 中）。"
 type: docs
-weight: 7200
+weight: 7300
 url: /zh/cpp/system/string/isnullorwhitespace/
 ---
 ## String::IsNullOrWhiteSpace method
@@ -23,11 +23,10 @@ static bool System::String::IsNullOrWhiteSpace(const String &str)
 
 ### ReturnValue
 
-如果字符串为 null、为空或仅由空白字符组成，则返回 true；否则返回 false。
+如果字符串为 null、空或完全由空白字符组成则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

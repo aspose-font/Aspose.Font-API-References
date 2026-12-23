@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Transform 方法"
+title: "System::Xml::Xsl::XslTransform::Transform method"
 linktitle: "Transform"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Xsl::XslTransform::Transform 方法。使用指定的 args 转换 IXPathNavigable 中的 XML 数据，并在 C++ 中将结果输出到 XmlReader。"
@@ -19,14 +19,14 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 
 ### ReturnValue
 
-包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
+一个包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -38,7 +38,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-使用指定的 **args** 转换 IXPathNavigable 中的 XML 数据，并将结果输出到流。
+使用指定的 **args** 转换 IXPathNavigable 中的 XML 数据，并将结果输出到 Stream。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output)
@@ -47,11 +47,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::Stream\>\& | 您希望输出到的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-使用指定的 **args** 转换 IXPathNavigable 中的 XML 数据，并将结果输出到流。
+使用指定的 **args** 转换 IXPathNavigable 中的 XML 数据，并将结果输出到 Stream。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -72,12 +72,12 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::Stream\>\& | 您希望输出到的流。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在 [XslTransform::Transform](./) 方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在 [XslTransform::Transform](./) 方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -99,11 +99,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 您希望输出到的 TextWriter。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -124,12 +124,12 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 您希望输出到的 TextWriter。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -151,15 +151,15 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
 ### ReturnValue
 
-包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
+一个包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -181,11 +181,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| output | const SharedPtr\<XmlWriter\>\& | 您希望输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| output | const SharedPtr\<XmlWriter\>\& | 您想要输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -206,12 +206,12 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），或包含待转换数据的 XPathDocument。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| output | const SharedPtr\<XmlWriter\>\& | 您希望输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | 实现 IXPathNavigable 接口的对象。它可以是 [XmlNode](../../../system.xml/xmlnode/)（通常是 [XmlDocument](../../../system.xml/xmldocument/)），也可以是包含待转换数据的 XPathDocument。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| output | const SharedPtr\<XmlWriter\>\& | 您想要输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IXPathNavigable](../../../system.xml.xpath/ixpathnavigable/)
@@ -234,13 +234,13 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 
 ### ReturnValue
 
-包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
+一个包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -252,7 +252,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-使用指定的 **args** 转换 XPathNavigator 中的 XML 数据，并将结果输出到流。
+使用指定的 **args** 转换 XPathNavigator 中的 XML 数据，并将结果输出到 Stream。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::XPathNavigator> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output)
@@ -262,10 +262,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::Stream\>\& | 您希望输出到的流。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -277,7 +277,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::XPathNavigator\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-使用指定的 **args** 转换 XPathNavigator 中的 XML 数据，并将结果输出到流。
+使用指定的 **args** 转换 XPathNavigator 中的 XML 数据，并将结果输出到 Stream。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::XPathNavigator> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -287,11 +287,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::Stream\>\& | 您希望输出到的流。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -314,10 +314,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 您希望输出到的 TextWriter。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -339,11 +339,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 您希望输出到的 TextWriter。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -366,14 +366,14 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
 ### ReturnValue
 
-包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
+一个包含转换结果的 [XmlReader](../../../system.xml/xmlreader/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
@@ -396,10 +396,10 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| output | const SharedPtr\<XmlWriter\>\& | 您希望输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| output | const SharedPtr\<XmlWriter\>\& | 您想要输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -421,11 +421,11 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 输入 | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | 包含待转换数据的 XPathNavigator。 |
-| args | const SharedPtr\<XsltArgumentList\>\& | 包含用于转换输入的具名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
-| output | const SharedPtr\<XmlWriter\>\& | 您希望输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
+| args | const SharedPtr\<XsltArgumentList\>\& | 一个包含用于转换输入的命名空间限定参数的 [XsltArgumentList](../../xsltargumentlist/)。 |
+| output | const SharedPtr\<XmlWriter\>\& | 您想要输出到的 [XmlWriter](../../../system.xml/xmlwriter/)。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在此方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)
@@ -447,10 +447,10 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputfile | const String\& | 待转换源文档的 URL。 |
+| inputfile | const String\& | 要转换的源文档的 URL。 |
 | outputfile | const String\& | 输出文件的 URL。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XslTransform](../)
@@ -468,11 +468,11 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputfile | const String\& | 待转换源文档的 URL。 |
+| inputfile | const String\& | 要转换的源文档的 URL。 |
 | outputfile | const String\& | 输出文件的 URL。 |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果它是 **nullptr**，则不会解析 **document()** 函数。该 [XmlResolver](../../../system.xml/xmlresolver/) 在 [XslTransform::Transform](./) 方法完成后不会被缓存。 |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | 用于解析 XSLT **document()** 函数的 [XmlResolver](../../../system.xml/xmlresolver/)。如果该值为 **nullptr**，则 **document()** 函数不会被解析。该 [XmlResolver](../../../system.xml/xmlresolver/) 在 [XslTransform::Transform](./) 方法完成后不会被缓存。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/get_inclus
 String System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::get_InclusiveNamespacesPrefixList()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDsigExcC14NTransform](../)

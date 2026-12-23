@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::WaitForExit 方法"
 linktitle: "WaitForExit"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Process::WaitForExit 方法。等待进程退出，直到结束才返回（在 C++ 中）。"
+description: "System::Diagnostics::Process::WaitForExit 方法。等待进程退出，直到结束后才返回。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.diagnostics/process/waitforexit/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.diagnostics/process/waitforexit/
 void System::Diagnostics::Process::WaitForExit()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)
@@ -39,7 +39,7 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 如果进程已完成则为 true，超时则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Process](../)
 * Namespace [System::Diagnostics](../../)

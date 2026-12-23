@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/japaneselunisolarcalendar/get_minsupporteddate
 DateTime System::Globalization::JapaneseLunisolarCalendar::get_MinSupportedDateTime() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [JapaneseLunisolarCalendar](../)

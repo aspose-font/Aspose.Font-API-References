@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference 构造函数"
+title: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference constructor"
 linktitle: "XmlSchemaInference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference 构造函数。初始化 C++ 中 XmlSchemaInference 类的新实例。"
+description: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference 构造函数。在 C++ 中初始化 XmlSchemaInference 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemainference/xmlschemainference/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemainference/xmlschemainference/
 System::Xml::Schema::XmlSchemaInference::XmlSchemaInference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaInference](../)
 * Namespace [System::Xml::Schema](../../)

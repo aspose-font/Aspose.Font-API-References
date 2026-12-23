@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri 方法"
+title: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri method"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri 方法。返回在 C++ 中被验证的 XML 节点的源 URI。"
+description: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri method. 返回在 C++ 中被验证的 XML 节点的源 URI。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemavalidator/get_sourceuri/
@@ -19,9 +19,9 @@ SharedPtr<Uri> System::Xml::Schema::XmlSchemaValidator::get_SourceUri()
 
 ### ReturnValue
 
-一个表示被验证的 XML 节点的源 URI 的 [Uri](../../../system/uri/) 对象；默认是 **nullptr**。
+一个表示用于验证的 XML 节点的源 URI 的 [Uri](../../../system/uri/) 对象；默认是 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

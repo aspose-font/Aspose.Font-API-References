@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::EndContainer 方法"
 linktitle: "EndContainer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::EndContainer 方法。关闭当前容器并在 C++ 中从已保存容器的状态恢复此对象的状态。"
+description: "System::Drawing::Graphics::EndContainer 方法。关闭当前容器并从已保存容器的状态恢复此对象的状态（C++）。"
 type: docs
 weight: 2900
 url: /zh/cpp/system.drawing/graphics/endcontainer/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::EndContainer(const SharedPtr<Drawing2D::Graphics
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 容器 | const SharedPtr\<Drawing2D::GraphicsContainer\>\& | 用于恢复状态的容器 |
+| container | const SharedPtr\<Drawing2D::GraphicsContainer\>\& | 用于恢复状态的容器 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsContainer](../../../system.drawing.drawing2d/graphicscontainer/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::GetHashCode method"
+title: "System::Net::Sockets::IPPacketInformation::GetHashCode 方法"
 linktitle: "获取哈希码"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::IPPacketInformation::GetHashCode 方法。 相当于 C# Object.GetHashCode() 方法。 在 C++ 中启用自定义对象的哈希。"
+description: "System::Net::Sockets::IPPacketInformation::GetHashCode 方法。相当于 C# Object.GetHashCode() 方法。启用在 C++ 中对自定义对象的哈希。"
 type: docs
 weight: 500
 url: /zh/cpp/system.net.sockets/ippacketinformation/gethashcode/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.sockets/ippacketinformation/gethashcode/
 ## IPPacketInformation::GetHashCode method
 
 
-C# [Object.GetHashCode()](../../../system/object/gethashcode/) 方法的类似实现。支持对自定义对象进行哈希处理。
+相当于 C# 的 [Object.GetHashCode()](../../../system/object/gethashcode/) 方法。支持对自定义对象进行哈希。
 
 ```cpp
 int32_t System::Net::Sockets::IPPacketInformation::GetHashCode() const override
@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::IPPacketInformation::GetHashCode() const override
 
 由相应类计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)

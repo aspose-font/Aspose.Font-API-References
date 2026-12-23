@@ -2,7 +2,7 @@
 title: "System::IConvertible::ToByte 方法"
 linktitle: "ToByte"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IConvertible::ToByte 方法。使用 C++ 中指定的区域特定格式信息，将此实例的值转换为等效的 8 位 uint32_teger。"
+description: "System::IConvertible::ToByte 方法。将此实例的值转换为等效的 8 位 uint32_teger，使用 C++ 中指定的特定于区域性的格式信息。"
 type: docs
 weight: 300
 url: /zh/cpp/system/iconvertible/tobyte/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/iconvertible/tobyte/
 ## IConvertible::ToByte method
 
 
-使用指定的特定文化格式信息，将此实例的值转换为等效的 8 位 uint32_teger。
+使用指定的区域特定格式信息，将此实例的值转换为等效的 8 位 uint32_teger。
 
 ```cpp
 virtual uint8_t System::IConvertible::ToByte(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,13 +19,13 @@ virtual uint8_t System::IConvertible::ToByte(System::SharedPtr<System::IFormatPr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | 提供区域特定格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
+| provider | System::SharedPtr\<System::IFormatProvider\> | 提供特定文化格式化信息的 [System::IFormatProvider](../../iformatprovider/) 接口实现。 |
 
 ### ReturnValue
 
-一个等同于此实例值的 8 位无符号整数。
+等效于此实例值的 8 位无符号整数值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

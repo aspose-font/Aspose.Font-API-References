@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSource::GetFontDefinitions 方法"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::IFontSource::GetFontDefinitions 方法。返回 C++ 中 Font 源的字体定义数组。"
+description: "Aspose::Font::IFontSource::GetFontDefinitions 方法。返回 Font 源的字体定义数组（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font/ifontsource/getfontdefinitions/
@@ -21,7 +21,7 @@ virtual System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Fon
 
 字体定义数组
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

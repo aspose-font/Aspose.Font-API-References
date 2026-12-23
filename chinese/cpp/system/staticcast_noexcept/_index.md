@@ -2,15 +2,15 @@
 title: "System::StaticCast_noexcept 方法"
 linktitle: "StaticCast_noexcept"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StaticCast_noexcept 方法。对 C++ 中的 Exception 对象执行 static cast。"
+description: "System::StaticCast_noexcept 方法。在 C++ 中对 Exception 对象执行静态转换。"
 type: docs
-weight: 39500
+weight: 41500
 url: /zh/cpp/system/staticcast_noexcept/
 ---
 ## System::StaticCast_noexcept(const TFrom\&) method
 
 
-对 [Exception](../exception/) 对象执行 static cast。
+对 [Exception](../exception/) 对象执行静态转换。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast_noexcept(const TFrom &obj)
@@ -31,16 +31,16 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-对 [SmartPtr](../smartptr/) 对象执行 static cast。
+对 [SmartPtr](../smartptr/) 对象执行静态转换。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast_noexcept(SmartPtr<TFrom> const &obj)
@@ -49,8 +49,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -61,9 +61,9 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -71,7 +71,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::StaticCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-对对象执行 static cast，以转换为 [Exception](../exception/) 对象。
+对 Objects 执行静态转换为 [Exception](../exception/) 对象。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -92,9 +92,9 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -112,8 +112,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -124,9 +124,9 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast_n
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../weakptr/)
 * Namespace [System](../)

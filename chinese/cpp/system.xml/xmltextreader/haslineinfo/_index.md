@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/haslineinfo/
 ## XmlTextReader::HasLineInfo method
 
 
-返回一个值，指示该类是否能够返回行信息。
+返回一个值，指示该类是否可以返回行信息。
 
 ```cpp
 bool System::Xml::XmlTextReader::HasLineInfo() override
@@ -21,7 +21,7 @@ bool System::Xml::XmlTextReader::HasLineInfo() override
 
 **true** if the class can return line information; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

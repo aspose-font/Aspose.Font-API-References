@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly 方法"
 linktitle: "get_PublicOnly"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly 方法。检查在 C++ 中的 CSP 对象是否仅包含公钥。"
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly 方法。检查 C++ 中的 CSP 对象是否仅包含公钥。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.security.cryptography/rsacryptoserviceprovider/get_publiconly/
@@ -21,7 +21,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly() 
 
 如果存在公钥且不存在私钥，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

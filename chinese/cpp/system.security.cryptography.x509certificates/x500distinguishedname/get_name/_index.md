@@ -21,7 +21,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 内部存储的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [X500DistinguishedName](../)

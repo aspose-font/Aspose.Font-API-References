@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_ShortDatePattern(const Strin
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 格式字符串。 |
+| value | const String\& | 格式字符串。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTimeFormatInfo](../)

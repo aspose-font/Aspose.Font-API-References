@@ -2,7 +2,7 @@
 title: "Aspose::Font::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::operator!= 方法。不等运算符在 C++ 中的实现。"
+description: "Aspose::Font::operator!= 方法。C++ 中的不等运算符实现。"
 type: docs
 weight: 3700
 url: /zh/cpp/aspose.font/operator!=/
@@ -26,7 +26,7 @@ bool Aspose::Font::operator!=(const System::SharedPtr<MultiLanguageString> &obj1
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../system/sharedptr/)
 * Class [MultiLanguageString](../multilanguagestring/)
@@ -52,7 +52,7 @@ bool Aspose::Font::operator!=(const System::String &obj1, const System::SharedPt
 
 比较结果
 
-## 另见
+## 另请参阅
 
 * Class [String](../../system/string/)
 * Typedef [SharedPtr](../../system/sharedptr/)

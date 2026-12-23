@@ -19,10 +19,10 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int | 要设置的位索引。 |
-| 值 | bool | 新的位值。 |
+| index | int | 要设置的位的 [Index](../../../system/index/)。 |
+| value | bool | 新的位值。 |
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

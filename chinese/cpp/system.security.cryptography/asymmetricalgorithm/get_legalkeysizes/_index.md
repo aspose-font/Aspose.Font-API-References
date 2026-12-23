@@ -21,7 +21,7 @@ virtual ArrayPtr<SharedPtr<KeySizes>> System::Security::Cryptography::Asymmetric
 
 [Array](../../../system/array/) of allowed key sizes.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

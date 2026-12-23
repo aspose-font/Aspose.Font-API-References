@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount 方法"
 linktitle: "get_AxisValueCount"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount 方法。返回轴值表的数量（C++）。"
+description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount 方法。返回 C++ 中轴值表的数量。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluecount/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluecount/
 uint16_t Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfStatTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

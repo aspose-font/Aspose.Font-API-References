@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/ftpwebresponse/close/
 void System::Net::FtpWebResponse::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FtpWebResponse](../)
 * Namespace [System::Net](../../)

@@ -19,9 +19,9 @@ System::SharedPtr<HttpMethod> System::Net::Http::HttpRequestMessage::get_Method(
 
 ### ReturnValue
 
-该 HTTP 请求方法。
+HTTP 请求方法。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../../httpmethod/)

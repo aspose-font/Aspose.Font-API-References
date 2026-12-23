@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/get_namespaceuri/
 ## XmlTextReader::get_NamespaceURI method
 
 
-返回读取器所在节点的命名空间 URI（如 W3C 命名空间规范所定义）。
+返回读取器所在节点的命名空间 URI（如 W3C 命名空间规范中所定义）。
 
 ```cpp
 String System::Xml::XmlTextReader::get_NamespaceURI() override
@@ -19,9 +19,9 @@ String System::Xml::XmlTextReader::get_NamespaceURI() override
 
 ### ReturnValue
 
-当前节点的命名空间 URI；如果没有，则为空字符串。
+当前节点的命名空间 URI；否则为空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

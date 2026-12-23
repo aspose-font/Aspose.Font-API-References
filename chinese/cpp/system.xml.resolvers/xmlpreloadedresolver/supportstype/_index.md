@@ -2,7 +2,7 @@
 title: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType 方法"
 linktitle: "SupportsType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType 方法。确定解析器是否支持除 Stream 之外的其他类型（在 C++ 中）。"
+description: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType 方法。确定解析器是否支持除 Stream 之外的其他类型（C++）。"
 type: docs
 weight: 800
 url: /zh/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
@@ -26,7 +26,7 @@ bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> a
 
 **true** if the Type is supported; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

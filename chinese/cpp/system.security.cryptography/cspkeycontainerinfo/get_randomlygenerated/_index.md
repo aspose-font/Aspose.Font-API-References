@@ -10,13 +10,13 @@ url: /zh/cpp/system.security.cryptography/cspkeycontainerinfo/get_randomlygenera
 ## CspKeyContainerInfo::get_RandomlyGenerated method
 
 
-获取指示密钥是否随机生成的标志。
+获取一个标志，指示密钥是否是随机生成的。
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_RandomlyGenerated() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CspKeyContainerInfo](../)
 * Namespace [System::Security::Cryptography](../../)

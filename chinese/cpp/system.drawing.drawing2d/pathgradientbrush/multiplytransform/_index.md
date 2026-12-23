@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform 方法"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform 方法. 将当前对象的变换矩阵乘以指定的矩阵（C++）。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform 方法。 在 C++ 中将当前对象的变换矩阵乘以指定的矩阵。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/multiplytransform/
@@ -19,10 +19,10 @@ void System::Drawing::Drawing2D::PathGradientBrush::MultiplyTransform(const Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | const SharedPtr\<Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
-| 顺序 | MatrixOrder | 指定操作的顺序 |
+| matrix | const SharedPtr\<Matrix\>\& | 用于乘以当前对象的变换矩阵的矩阵 |
+| order | MatrixOrder | 指定操作的顺序 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../matrix/)

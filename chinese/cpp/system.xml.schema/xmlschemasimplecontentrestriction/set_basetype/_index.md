@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_BaseType(const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaSimpleType\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

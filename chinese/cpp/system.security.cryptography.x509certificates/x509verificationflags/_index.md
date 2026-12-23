@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509VerificationFlags 枚举"
 linktitle: "X509VerificationFlags"
 second_title: "Aspose.Font 适用于 C++"
-description: "如何使用 System::Security::Cryptography::X509Certificates::X509VerificationFlags 枚举 in C++."
+description: "如何在 C++ 中使用 System::Security::Cryptography::X509Certificates::X509VerificationFlags 枚举。"
 type: docs
-weight: 2500
+weight: 2800
 url: /zh/cpp/system.security.cryptography.x509certificates/x509verificationflags/
 ---
 ## X509VerificationFlags enum
@@ -35,7 +35,7 @@ enum class X509VerificationFlags
 | IgnoreRootRevocationUnknown | 2048 |  |
 | AllFlags | 4095 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography::X509Certificates](../)
 * Library [Aspose.Font for C++](../../)

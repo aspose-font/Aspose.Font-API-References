@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpResponseMessage::ToString 方法。 在 C++ 中的 System::Object::ToString。"
+description: "System::Net::Http::HttpResponseMessage::ToString 方法。C++ 中的 System::Object::ToString。"
 type: docs
 weight: 1600
 url: /zh/cpp/system.net.http/httpresponsemessage/tostring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http/httpresponsemessage/tostring/
 String System::Net::Http::HttpResponseMessage::ToString() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpResponseMessage](../)

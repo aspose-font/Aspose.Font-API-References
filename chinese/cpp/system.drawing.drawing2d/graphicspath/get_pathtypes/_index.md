@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes 方法"
 linktitle: "get_PathTypes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes 方法。返回一个数组，其中包含指示构成当前对象所表示路径的点类型的值（在 C++ 中）。"
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes 方法。返回一个数组，其中包含指示构成当前对象所表示路径的点类型的值（C++）。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/get_pathtypes/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/get_pathtypes/
 ## GraphicsPath::get_PathTypes method
 
 
-返回一个数组，其中包含指示由当前对象表示的路径所组成的点的类型的值。
+返回一个数组，包含指示构成当前对象所表示路径的点类型的值。
 
 ```cpp
 ArrayPtr<uint8_t> System::Drawing::Drawing2D::GraphicsPath::get_PathTypes() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [GraphicsPath](../)

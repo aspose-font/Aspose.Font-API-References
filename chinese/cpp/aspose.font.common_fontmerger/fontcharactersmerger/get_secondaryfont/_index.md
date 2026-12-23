@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont 方法"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method"
 linktitle: "get_SecondaryFont"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont 方法。获取 C++ 中的次要字体。"
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont 方法。获取次要字体，使用 C++。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfont/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfon
 virtual System::SharedPtr<Font> Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Font](../../../aspose.font/font/)

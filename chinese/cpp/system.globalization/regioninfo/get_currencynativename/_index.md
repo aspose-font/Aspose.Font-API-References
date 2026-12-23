@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_CurrencyNativeName 方法"
 linktitle: "get_CurrencyNativeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::RegionInfo::get_CurrencyNativeName 方法。获取 C++ 中的货币本地名称。"
+description: "System::Globalization::RegionInfo::get_CurrencyNativeName 方法。获取货币本地名称（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.globalization/regioninfo/get_currencynativename/
@@ -21,7 +21,7 @@ virtual String System::Globalization::RegionInfo::get_CurrencyNativeName() const
 
 货币名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [RegionInfo](../)

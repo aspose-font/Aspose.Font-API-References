@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/stdwistreamwrapper/
 针对 wchar_t 字符类型的 [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) 特化。
 
 ```cpp
-using System::IO::STDWIStreamWrapper =  BasicSTDIStreamWrapper<std::wistream>
+using System::IO::STDWIStreamWrapper = BasicSTDIStreamWrapper<std::wistream>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::IO](../)
 * Library [Aspose.Font for C++](../../)

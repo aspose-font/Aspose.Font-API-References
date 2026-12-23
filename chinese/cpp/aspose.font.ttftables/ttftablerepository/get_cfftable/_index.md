@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttftablerepository/get_cfftable/
 System::SharedPtr<TtfCffTable> Aspose::Font::TtfTables::TtfTableRepository::get_CffTable() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TtfCffTable](../../ttfcfftable/)

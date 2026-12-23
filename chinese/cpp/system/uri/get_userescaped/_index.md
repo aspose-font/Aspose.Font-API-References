@@ -2,7 +2,7 @@
 title: "System::Uri::get_UserEscaped 方法"
 linktitle: "get_UserEscaped"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::get_UserEscaped 方法。确定传递给当前对象构造函数的 URI 字符串在 C++ 中是否已完全转义。"
+description: "System::Uri::get_UserEscaped 方法。确定传递给当前对象构造函数的 URI 字符串是否已完全转义，在 C++ 中。"
 type: docs
 weight: 2300
 url: /zh/cpp/system/uri/get_userescaped/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_userescaped/
 bool System::Uri::get_UserEscaped() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Uri](../)
 * Namespace [System](../../)

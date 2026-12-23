@@ -10,14 +10,14 @@ url: /zh/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
 ## XsltMessageEncounteredEventHandler typedef
 
 
-表示将处理 **XsltArgumentList::XsltMessageEncountered** 事件的方法。
+表示将处理 [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/) 事件的方法。
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
+using System::Xml::Xsl::XsltMessageEncounteredEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Xsl](../)
 * Library [Aspose.Font for C++](../../)

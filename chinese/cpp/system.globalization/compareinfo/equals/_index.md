@@ -16,10 +16,9 @@ url: /zh/cpp/system.globalization/compareinfo/equals/
 bool System::Globalization::CompareInfo::Equals(SharedPtr<Object> other) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

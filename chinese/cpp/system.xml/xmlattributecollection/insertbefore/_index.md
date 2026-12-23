@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::InsertBefore 方法"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttributeCollection::InsertBefore 方法。在 C++ 中，将指定的属性立即插入到指定的参考属性之前。"
+description: "System::Xml::XmlAttributeCollection::InsertBefore 方法。 在 C++ 中，将指定的属性立即插入到指定的参考属性之前。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlattributecollection/insertbefore/
@@ -20,13 +20,13 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertBefore(const 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | newNode | const SharedPtr\<XmlAttribute\>\& | 要插入的属性。 |
-| refNode | const SharedPtr\<XmlAttribute\>\& | 参考属性。**newNode** 放置在 **refNode** 之前。 |
+| refNode | const SharedPtr\<XmlAttribute\>\& | 参考属性。 **newNode** 放置在 **refNode** 之前。 |
 
 ### ReturnValue
 
-要插入到集合中的[XmlAttribute](../../xmlattribute/)。
+要插入到集合中的 [XmlAttribute](../../xmlattribute/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

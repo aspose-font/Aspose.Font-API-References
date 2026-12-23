@@ -19,9 +19,9 @@ void System::Net::IPHostEntry::set_HostName(String value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | String | 要设置的主机名。 |
+| value | 字符串 | 要设置的主机名。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IPHostEntry](../)

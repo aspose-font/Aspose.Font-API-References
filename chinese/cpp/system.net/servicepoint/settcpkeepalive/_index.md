@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::SetTcpKeepAlive 方法"
 linktitle: "SetTcpKeepAlive"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePoint::SetTcpKeepAlive 方法。设置指示 ''Keep-Alive'' 选项是否已启用的值，在 C++ 中。"
+description: "System::Net::ServicePoint::SetTcpKeepAlive 方法。设置指示在 C++ 中是否启用 ''Keep-Alive'' 选项的值。"
 type: docs
 weight: 2400
 url: /zh/cpp/system.net/servicepoint/settcpkeepalive/
@@ -19,11 +19,11 @@ void System::Net::ServicePoint::SetTcpKeepAlive(bool enabled, int32_t keepAliveT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 已启用 | bool | 指示 'Keep-Alive' 选项是否已启用的值。 |
-| keepAliveTime | int32_t | 在首次发送 'Keep-Alive' 包之前的超时时间（毫秒）。 |
+| 已启用 | bool | 指示是否启用 'Keep-Alive' 选项的值。 |
+| keepAliveTime | int32_t | 首次发送 'Keep-Alive' 包之前的超时时间（毫秒）。 |
 | keepAliveInterval | int32_t | 发送 'Keep-Alive' 包之间的超时时间（毫秒）。 |
 
-## 另见
+## 另请参阅
 
 * Class [ServicePoint](../)
 * Namespace [System::Net](../../)

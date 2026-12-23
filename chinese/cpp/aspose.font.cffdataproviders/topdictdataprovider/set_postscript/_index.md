@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
 获取/设置 PostScript。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(const System::String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/thread/thread/
 System::Threading::Thread::Thread()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
@@ -35,7 +35,7 @@ System::Threading::Thread::Thread(ParameterizedThreadStart thread_function)
 | --- | --- | --- |
 | thread_function | ParameterizedThreadStart | 线程将要执行的函数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ParameterizedThreadStart](../../parameterizedthreadstart/)
 * Class [Thread](../)
@@ -55,9 +55,8 @@ System::Threading::Thread::Thread(Thread &t)
 | --- | --- | --- |
 | t | Thread\& | 从 [Thread](../) 复制数据。 |
 
-## 另见
+## 另请参阅
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,7 @@ System::Threading::Thread::Thread(ThreadStart thread_function)
 | --- | --- | --- |
 | thread_function | ThreadStart | 线程将要执行的函数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ThreadStart](../../threadstart/)
 * Class [Thread](../)

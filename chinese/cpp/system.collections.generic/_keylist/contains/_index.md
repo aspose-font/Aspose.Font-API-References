@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyList::Contains 方法"
 linktitle: "Contains"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_KeyList::Contains 方法。检查集合中是否存在指定键（C++）。"
+description: "System::Collections::Generic::_KeyList::Contains 方法。检查指定的键是否存在于 C++ 中的集合中。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections.generic/_keylist/contains/
@@ -19,13 +19,13 @@ bool System::Collections::Generic::_KeyList<Dict>::Contains(const TKey &item) co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const TKey\& | 要查找的键。 |
+| item | const TKey\& | 要查找的键。 |
 
 ### ReturnValue
 
 如果键存在则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [TKey](../tkey/)
 * Class [_KeyList](../)

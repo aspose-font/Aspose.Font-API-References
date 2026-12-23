@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/filestream/filestream/
 System::IO::FileStream::FileStream(const FileStream &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [FileStream](../)
 * Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,10 +33,10 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要打开的文件路径。 |
-| mode | FileMode | 指定打开文件的模式。 |
+| path | const String\& | 要打开的文件路径。 |
+| 模式 | FileMode | 指定打开文件的模式。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FileMode](../../filemode/)
@@ -56,11 +55,11 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要打开的文件路径。 |
-| mode | FileMode | 指定打开文件的模式。 |
+| path | const String\& | 要打开的文件路径。 |
+| 模式 | FileMode | 指定打开文件的模式。 |
 | 访问 | FileAccess | 请求的访问类型。 |
 | share | FileShare | 其他 [FileStream](../) 对象对已打开文件的访问类型。 |
-| buffer_size | int32_t | 读取和写入操作期间缓冲的字节数。 |
+| buffer_size | int32_t | 读写操作期间缓冲的字节数。 |
 | useAsync | bool | 指定是使用异步 I/O 还是同步 I/O。 |
 ## 备注
 
@@ -68,7 +67,7 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 底层操作系统可能不支持异步 I/O。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FileMode](../../filemode/)
@@ -89,14 +88,14 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要打开的文件路径。 |
-| mode | FileMode | 指定打开文件的模式。 |
+| path | const String\& | 要打开的文件路径。 |
+| 模式 | FileMode | 指定打开文件的模式。 |
 | 访问 | FileAccess | 请求的访问类型。 |
 | share | FileShare | 其他 [FileStream](../) 对象对已打开文件的访问类型。 |
-| buffer_size | int32_t | 读取和写入操作期间缓冲的字节数。 |
-| 选项 | FileOptions | 其他选项。 |
+| buffer_size | int32_t | 读写操作期间缓冲的字节数。 |
+| options | FileOptions | 其他选项。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FileMode](../../filemode/)

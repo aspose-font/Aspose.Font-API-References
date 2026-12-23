@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_anyattribute
 ## XmlSchemaComplexContentExtension::set_AnyAttribute method
 
 
-设置复杂内容模型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件。
+设置复合内容模型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaAnyAttribute\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

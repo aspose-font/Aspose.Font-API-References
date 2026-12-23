@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary::KVPair 类型定义"
+title: "System::Collections::Generic::Dictionary::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::Dictionary::KVPair typedef. C++ 中的键值对类型。"
+description: "System::Collections::Generic::Dictionary::KVPair typedef。C++ 中的键值对类型。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.generic/dictionary/kvpair/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/dictionary/kvpair/
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::Dictionary< TKey, TValue >::KVPair
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

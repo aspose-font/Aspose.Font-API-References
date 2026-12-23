@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyName::set_Name 方法"
 linktitle: "set_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::AssemblyName::set_Name 方法。设置程序集名称（在 C++ 中）。"
+description: "System::Reflection::AssemblyName::set_Name 方法。用于在 C++ 中设置程序集名称。"
 type: docs
 weight: 400
 url: /zh/cpp/system.reflection/assemblyname/set_name/
@@ -21,7 +21,7 @@ void System::Reflection::AssemblyName::set_Name(const String &name)
 | --- | --- | --- |
 | name | const String\& | [Assembly](../../assembly/) 名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AssemblyName](../)

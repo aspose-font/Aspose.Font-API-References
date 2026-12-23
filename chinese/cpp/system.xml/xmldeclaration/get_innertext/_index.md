@@ -19,9 +19,9 @@ String System::Xml::XmlDeclaration::get_InnerText() override
 
 ### ReturnValue
 
-连接的 [XmlDeclaration](../) 的值（即位于 **<?xml** 和 **?>** 之间的所有内容）。
+[XmlDeclaration](../) 的连接值（即位于 **<?xml** 和 **?>** 之间的所有内容）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDeclaration](../)

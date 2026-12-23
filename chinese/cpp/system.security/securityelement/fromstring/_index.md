@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::FromString 方法"
 linktitle: "FromString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::FromString 方法。从 C++ 中的 XML 代码创建元素。"
+description: "System::Security::SecurityElement::FromString 方法。在 C++ 中从 XML 代码创建元素。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.security/securityelement/fromstring/
@@ -25,9 +25,8 @@ static SecurityElement System::Security::SecurityElement::FromString(const Strin
 
 新创建的元素。
 
-## 另见
+## 另请参阅
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

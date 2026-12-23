@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes 方法"
+title: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes method"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes 方法。返回在 C++ 中不属于模式目标命名空间的限定属性。"
+description: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes method. 返回不属于模式目标命名空间的限定属性（C++）。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.xml.schema/xmlschema/get_unhandledattributes/
@@ -21,7 +21,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchema::get_UnhandledA
 
 一个不属于模式目标命名空间的限定 [XmlAttribute](../../../system.xml/xmlattribute/) 对象数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

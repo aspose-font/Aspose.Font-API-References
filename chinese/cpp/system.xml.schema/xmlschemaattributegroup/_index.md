@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroup 类"
 linktitle: "XmlSchemaAttributeGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup 类。表示符合 World Wide Web Consortium (W3C) 规范的 XML Schema 中的 attributeGroup 元素。AttributesGroups 提供了一种机制，可将一组属性声明分组，以便在 C++ 中将其作为整体合并到复杂类型定义中。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroup 类。表示 XML 模式中由 World Wide Web Consortium (W3C) 指定的 attributeGroup 元素。AttributesGroups 提供了一种机制，将一组属性声明分组，以便在 C++ 中将其作为整体合并到复杂类型定义中。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattributegroup/
 ## XmlSchemaAttributeGroup class
 
 
-表示来自 XML [Schema](../) 且符合 World Wide [Web](../../system.web/) Consortium (W3C) 规范的 **attributeGroup** 元素。AttributesGroups 提供了一种机制，可将一组属性声明分组，以便在复杂类型定义中作为整体使用。
+表示来自 XML [Schema](../) 且由 World Wide [Web](../../system.web/) Consortium (W3C) 指定的 **attributeGroup** 元素。AttributesGroups 提供了一种机制，将一组属性声明分组，以便在复杂类型定义中将其作为整体合并。
 
 ```cpp
 class XmlSchemaAttributeGroup : public System::Xml::Schema::XmlSchemaAnnotated
@@ -39,7 +39,7 @@ class XmlSchemaAttributeGroup : public System::Xml::Schema::XmlSchemaAnnotated
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnnotated](../xmlschemaannotated/)
 * Namespace [System::Xml::Schema](../)

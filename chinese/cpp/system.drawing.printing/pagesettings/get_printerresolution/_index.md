@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PageSettings::get_PrinterResolution 方法"
 linktitle: "get_PrinterResolution"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Printing::PageSettings::get_PrinterResolution 方法。未实现（C++）。"
+description: "System::Drawing::Printing::PageSettings::get_PrinterResolution 方法。未在 C++ 中实现。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing.printing/pagesettings/get_printerresolution/
@@ -17,7 +17,7 @@ SharedPtr<PrinterResolution> System::Drawing::Printing::PageSettings::get_Printe
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PrinterResolution](../../printerresolution/)

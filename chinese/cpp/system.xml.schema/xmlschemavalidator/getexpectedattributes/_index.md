@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemavalidator/getexpectedattributes/
 ## XmlSchemaValidator::GetExpectedAttributes method
 
 
-返回当前元素上下文中预期的属性。
+返回当前元素上下文的预期属性。
 
 ```cpp
 ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator::GetExpectedAttributes()
@@ -19,9 +19,9 @@ ArrayPtr<SharedPtr<XmlSchemaAttribute>> System::Xml::Schema::XmlSchemaValidator:
 
 ### ReturnValue
 
-一个包含 [XmlSchemaAttribute](../../xmlschemaattribute/) 对象的数组；如果没有预期属性，则返回空数组。
+一个由 [XmlSchemaAttribute](../../xmlschemaattribute/) 对象组成的数组；如果没有预期属性，则为空数组。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

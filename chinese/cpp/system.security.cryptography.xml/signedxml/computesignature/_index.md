@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/computesignature/
 void System::Security::Cryptography::Xml::SignedXml::ComputeSignature()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SignedXml](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

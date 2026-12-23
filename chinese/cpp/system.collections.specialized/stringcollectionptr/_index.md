@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.specialized/stringcollectionptr/
 ## StringCollectionPtr class
 
 
-字符串集合指针，带访问运算符。
+Stirng 集合指针，带访问运算符。
 
 ```cpp
 class StringCollectionPtr : public System::SmartPtr<T0>
@@ -23,7 +23,7 @@ class StringCollectionPtr : public System::SmartPtr<T0>
 | [operator[]](./operator[]/)(int) const | 访问器函数。 |
 | [StringCollectionPtr](./stringcollectionptr/)() | 构造空指针。 |
 | [StringCollectionPtr](./stringcollectionptr/)(const SharedPtr\<StringCollection\>\&) | 构造指向特定集合的指针。 |
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../system/smartptr/)
 * Namespace [System::Collections::Specialized](../)

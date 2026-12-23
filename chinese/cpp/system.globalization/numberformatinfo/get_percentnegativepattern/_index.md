@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern 方法"
 linktitle: "get_PercentNegativePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern 方法。获取 C++ 中百分比的负号模式。"
+description: "System::Globalization::NumberFormatInfo::get_PercentNegativePattern 方法。获取 C++ 中百分比的负数模式。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.globalization/numberformatinfo/get_percentnegativepattern/
@@ -19,9 +19,9 @@ int System::Globalization::NumberFormatInfo::get_PercentNegativePattern() const
 
 ### ReturnValue
 
-数组中模式的索引 {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}，其中 "n" 表示数字，"%" 表示百分号，"-" 表示负号。
+[Index](../../../system/index/) of the pattern in array {"-n %", "-n%", "-%n", "%-n", "%n-", "n-%", "n%-", "-% n", "n %-", "% n-", "% -n", "n- %"}, where "n" is number, "%" is percent sign and "-" is minus sign.
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

@@ -17,7 +17,7 @@ virtual int System::Threading::Thread::GetHashCode() const override
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

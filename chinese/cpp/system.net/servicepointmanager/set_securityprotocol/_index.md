@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_SecurityProtocol 方法"
 linktitle: "set_SecurityProtocol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::set_SecurityProtocol 方法。设置由当前实例管理的 ServicePoint-class 实例使用的安全协议类型（C++）。"
+description: "System::Net::ServicePointManager::set_SecurityProtocol 方法。设置 C++ 中当前实例管理的 ServicePoint-class 实例使用的安全协议类型。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.net/servicepointmanager/set_securityprotocol/
@@ -19,9 +19,9 @@ static void System::Net::ServicePointManager::set_SecurityProtocol(SecurityProto
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | SecurityProtocolType | 要设置的值。 |
+| value | SecurityProtocolType | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [SecurityProtocolType](../../securityprotocoltype/)
 * Class [ServicePointManager](../)

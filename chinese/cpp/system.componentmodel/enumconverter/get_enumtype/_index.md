@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::get_EnumType 方法"
 linktitle: "get_EnumType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::EnumConverter::get_EnumType 方法. 获取 EnumConverter 正在使用的枚举类型；在 C++ 中未实现。"
+description: "System::ComponentModel::EnumConverter::get_EnumType 方法。获取 EnumConverter 正在使用的枚举类型；在 C++ 中未实现。"
 type: docs
 weight: 600
 url: /zh/cpp/system.componentmodel/enumconverter/get_enumtype/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.componentmodel/enumconverter/get_enumtype/
 ## EnumConverter::get_EnumType method
 
 
-获取枚举类型 [EnumConverter](../) 正在使用；未实现。
+获取 [EnumConverter](../) 正在使用的枚举类型；未实现。
 
 ```cpp
 const System::TypeInfo & System::ComponentModel::EnumConverter::get_EnumType()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [EnumConverter](../)

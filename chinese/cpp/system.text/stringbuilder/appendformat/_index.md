@@ -2,7 +2,7 @@
 title: "System::Text::StringBuilder::AppendFormat 方法"
 linktitle: "AppendFormat"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::AppendFormat 方法。将格式化的字符串追加到 C++ 中的构建器。"
+description: "System::Text::StringBuilder::AppendFormat 方法。在 C++ 中将格式化的字符串追加到 builder。"
 type: docs
 weight: 400
 url: /zh/cpp/system.text/stringbuilder/appendformat/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/stringbuilder/appendformat/
 ## StringBuilder::AppendFormat(const SharedPtr\<IFormatProvider\>\&, const String\&, const TArgs\&...) method
 
 
-向构建器追加格式化字符串。
+向 builder 追加格式化字符串。
 
 ```cpp
 template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(const SharedPtr<IFormatProvider> &fp, const String &format, const TArgs &... args)
@@ -31,9 +31,8 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFormatProvider](../../../system/iformatprovider/)
 * Class [String](../../../system/string/)
@@ -43,7 +42,7 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 ## StringBuilder::AppendFormat(const String\&, const TArgs\&...) method
 
 
-向构建器追加格式化字符串。
+向 builder 追加格式化字符串。
 
 ```cpp
 template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(const String &format, const TArgs &... args)
@@ -63,9 +62,8 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 此指针。
 
-## 另见
+## 另请参阅
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

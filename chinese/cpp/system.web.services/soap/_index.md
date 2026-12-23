@@ -25,23 +25,23 @@ class Soap
 
 | 方法 | 描述 |
 | --- | --- |
-| [Soap](./soap/)() | 默认构造函数已删除。 |
+| [Soap](./soap/)() | 默认构造函数已被删除。 |
 ## 字段
 
 | 字段 | 描述 |
 | --- | --- |
-| static [Action](./action/) | ‘SOAPAction’ 属性名称的字符串表示。 |
-| static [ArrayType](./arraytype/) | ‘[Array](../../system/array/)’ 后缀的字符串表示。 |
-| static [BasicProfile1_1](./basicprofile1_1/) | 符合性声明 URI。 |
+| static [Action](./action/) | ‘SOAPAction’ 属性名称的字符串表示形式。 |
+| static [ArrayType](./arraytype/) | ‘[Array](../../system/array/)’ 后缀的字符串表示形式。 |
+| static [BasicProfile1_1](./basicprofile1_1/) | 符合性声明的 URI。 |
 | static [ClaimPrefix](./claimprefix/) | WS-I 前缀。 |
-| static [ConformanceClaim](./conformanceclaim/) | 属性 'xmlns:wsi' 的值。 |
-| static [DimeContentType](./dimecontenttype/) | 'application/dime' MIME 类型的字符串表示。 |
-| static [Encoding](./encoding/) | 属性 'xmlns:soapenc' 的值。 |
-| static [Namespace](./namespace/) | 属性 'xmlns:soap' 的值。 |
+| static [ConformanceClaim](./conformanceclaim/) | ‘xmlns:wsi’ 属性的值。 |
+| static [DimeContentType](./dimecontenttype/) | ‘application/dime’ MIME 类型的字符串表示形式。 |
+| static [Encoding](./encoding/) | ‘xmlns:soapenc’ 属性的值。 |
+| static [Namespace](./namespace/) | ‘xmlns:soap’ 属性的值。 |
 | static [Prefix](./prefix/) | SOAP 前缀。 |
-| static [SoapContentType](./soapcontenttype/) | SOAP 内容类型的字符串表示。 |
-| static [XmlNamespace](./xmlnamespace/) | 属性 'namespace' 的值。 |
-## 另见
+| static [SoapContentType](./soapcontenttype/) | SOAP 内容类型的字符串表示形式。 |
+| static [XmlNamespace](./xmlnamespace/) | ‘namespace’ 属性的值。 |
+## 另请参阅
 
 * Namespace [System::Web::Services](../)
 * Library [Aspose.Font for C++](../../)

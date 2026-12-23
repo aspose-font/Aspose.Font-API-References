@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::get_Current 方法"
 linktitle: "get_Current"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IEnumerator::get_Current 方法。获取 C++ 中的当前元素。"
+description: "System::Collections::IEnumerator::get_Current 方法。获取当前元素（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections/ienumerator/get_current/
@@ -21,7 +21,7 @@ virtual const SharedPtr<System::Object> & System::Collections::IEnumerator::get_
 
 当前引用的元素副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

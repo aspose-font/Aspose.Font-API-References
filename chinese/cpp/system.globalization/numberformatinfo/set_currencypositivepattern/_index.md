@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern 方法"
 linktitle: "set_CurrencyPositivePattern"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern 方法。设置 C++ 中的货币正数模式。"
+description: "System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern 方法。设置货币正向模式（C++）。"
 type: docs
 weight: 3800
 url: /zh/cpp/system.globalization/numberformatinfo/set_currencypositivepattern/
@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern(int va
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int | 数组中模式的索引 {"$n", "n$", "$ n", "n $"}，其中 "n" 为数字，"$" 为货币符号。 |
+| value | int | [Index](../../../system/index/) 模式在数组 {"$n", "n$", "$ n", "n $"} 中的索引，其中 "n" 是数字，"$" 是货币符号。 |
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

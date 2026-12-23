@@ -16,7 +16,7 @@ WSS 的字符串表示。
 static const String System::Net::UriScheme::Wss
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UriScheme](../)
 * Namespace [System::Net](../../)

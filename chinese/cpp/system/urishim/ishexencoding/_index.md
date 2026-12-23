@@ -2,7 +2,7 @@
 title: "System::UriShim::IsHexEncoding 方法"
 linktitle: "IsHexEncoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::UriShim::IsHexEncoding 方法。检查给定模式是否为转义的十六进制形式（在 C++ 中）。"
+description: "System::UriShim::IsHexEncoding 方法。检查给定模式是否为 C++ 中的转义十六进制形式。"
 type: docs
 weight: 400
 url: /zh/cpp/system/urishim/ishexencoding/
@@ -24,9 +24,9 @@ static bool System::UriShim::IsHexEncoding(const String &pattern, int32_t index)
 
 ### ReturnValue
 
-如果在给定位置存在转义的十六进制模式则为 true，否则为 false。
+如果在给定位置存在转义十六进制模式则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [UriShim](../)

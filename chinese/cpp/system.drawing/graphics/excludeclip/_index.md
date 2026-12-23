@@ -17,10 +17,9 @@ void System::Drawing::Graphics::ExcludeClip(const SharedPtr<Region> &region)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -34,7 +33,7 @@ void System::Drawing::Graphics::ExcludeClip(Rectangle rect)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle](../../rectangle/)
 * Class [Graphics](../)

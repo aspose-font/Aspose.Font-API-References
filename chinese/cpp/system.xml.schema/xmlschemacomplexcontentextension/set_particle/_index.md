@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_particle/
 ## XmlSchemaComplexContentExtension::set_Particle method
 
 
-设置以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/)、或 [XmlSchemaSequence](../../xmlschemasequence/) 类。
+设置以下类之一：[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/)。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle(const SharedPtr<XmlSchemaParticle> &value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaParticle\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaParticle\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaParticle](../../xmlschemaparticle/)

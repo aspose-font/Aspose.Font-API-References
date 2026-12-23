@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetEncodings 方法"
 linktitle: "GetEncodings"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::GetEncodings 方法。在 C++ 中获取已知编码的列表。"
+description: "System::Text::Encoding::GetEncodings 方法。获取 C++ 中已知编码的列表。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.text/encoding/getencodings/
@@ -21,7 +21,7 @@ static ArrayPtr<EncodingInfoPtr> System::Text::Encoding::GetEncodings()
 
 [Array](../../../system/array/) of encoding infos.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [EncodingInfoPtr](../../../system/encodinginfoptr/)

@@ -19,9 +19,9 @@ void System::Net::Security::SslStream::EndWrite(System::SharedPtr<IAsyncResult> 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | 一个 [IAsyncResult](../../../system/iasyncresult/) 对象，表示一次异步写入操作 |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | 表示异步写入操作的 [IAsyncResult](../../../system/iasyncresult/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::Dispose 方法"
 linktitle: "Dispose"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::Dispose 方法。释放在 C++ 中当前 XmlReader 类实例使用的所有资源。"
+description: "System::Xml::XmlReader::Dispose 方法。释放当前 XmlReader 类实例在 C++ 中使用的所有资源。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml/xmlreader/dispose/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.xml/xmlreader/dispose/
 ## XmlReader::Dispose method
 
 
-释放当前 [XmlReader](../) 类实例使用的所有资源。
+释放当前实例使用的所有资源，由 [XmlReader](../) 类提供。
 
 ```cpp
 void System::Xml::XmlReader::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

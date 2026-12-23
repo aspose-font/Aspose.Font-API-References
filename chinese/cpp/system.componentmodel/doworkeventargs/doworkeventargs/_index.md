@@ -24,7 +24,7 @@ System::ComponentModel::DoWorkEventArgs::DoWorkEventArgs(const SharedPtr<System:
 
 
 构造 arguments 实例。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

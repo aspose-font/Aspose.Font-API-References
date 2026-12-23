@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttflocatable/get_tag/
 static System::String Aspose::Font::TtfTables::TtfLocaTable::get_Tag()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TtfLocaTable](../)

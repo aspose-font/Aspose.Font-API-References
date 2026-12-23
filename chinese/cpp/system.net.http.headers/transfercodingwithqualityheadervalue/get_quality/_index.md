@@ -24,7 +24,7 @@ Nullable<double> System::Net::Http::Headers::TransferCodingWithQualityHeaderValu
 
 
 获取 'Accept-Encoding' 头的质量值。
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [TransferCodingWithQualityHeaderValue](../)

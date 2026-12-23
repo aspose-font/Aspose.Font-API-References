@@ -19,15 +19,14 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | const UTF7Encoding\& | [Encoding](../../encoding/) 用于比较参数。 |
+| other | const UTF7Encoding\& | 用于比较参数的 [Encoding](../../encoding/)。 |
 
 ### ReturnValue
 
 如果参数匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

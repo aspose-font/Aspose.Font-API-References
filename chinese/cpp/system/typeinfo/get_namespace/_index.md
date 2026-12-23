@@ -4,7 +4,7 @@ linktitle: "get_Namespace"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::TypeInfo::get_Namespace 方法。获取该类型在 C++ 中的命名空间。"
 type: docs
-weight: 2700
+weight: 2900
 url: /zh/cpp/system/typeinfo/get_namespace/
 ---
 ## TypeInfo::get_Namespace method
@@ -16,7 +16,7 @@ url: /zh/cpp/system/typeinfo/get_namespace/
 String System::TypeInfo::get_Namespace() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [TypeInfo](../)

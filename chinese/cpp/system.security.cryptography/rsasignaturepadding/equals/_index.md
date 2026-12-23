@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography/rsasignaturepadding/equals/
 bool System::Security::Cryptography::RSASignaturePadding::Equals(SharedPtr<Object> other) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -32,10 +31,9 @@ bool System::Security::Cryptography::RSASignaturePadding::Equals(SharedPtr<Objec
 bool System::Security::Cryptography::RSASignaturePadding::Equals(SharedPtr<RSASignaturePadding> other) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSASignaturePadding](../)
 * Class [RSASignaturePadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

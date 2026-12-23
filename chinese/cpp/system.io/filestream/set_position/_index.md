@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::set_Position 方法"
+title: "System::IO::FileStream::set_Position method"
 linktitle: "set_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileStream::set_Position 方法。刷新流，然后在 C++ 中设置 stream''s 位置。"
+description: "System::IO::FileStream::set_Position 方法。刷新流后在 C++ 中设置流的当前位置。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.io/filestream/set_position/
@@ -19,9 +19,9 @@ void System::IO::FileStream::set_Position(int64_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 用于设置流当前位置的字节偏移量。 |
+| value | int64_t | 用于设置流当前位置的字节偏移量。 |
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

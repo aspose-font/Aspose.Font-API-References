@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/webrequest/get_headers/
 ## WebRequest::get_Headers method
 
 
-获取 HTTP 标头的集合。
+获取 HTTP 头部的集合。
 
 ```cpp
 virtual System::SharedPtr<WebHeaderCollection> System::Net::WebRequest::get_Headers()=0
@@ -19,9 +19,9 @@ virtual System::SharedPtr<WebHeaderCollection> System::Net::WebRequest::get_Head
 
 ### ReturnValue
 
-HTTP 头部的集合。
+HTTP 标头的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebHeaderCollection](../../webheadercollection/)

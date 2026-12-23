@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_InnerXml 方法"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::get_InnerXml 方法。返回仅表示此节点子节点的标记（C++）。"
+description: "System::Xml::XmlNode::get_InnerXml 方法。返回仅表示此节点子节点的标记，适用于 C++。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.xml/xmlnode/get_innerxml/
@@ -21,7 +21,7 @@ virtual String System::Xml::XmlNode::get_InnerXml()
 
 此节点子节点的标记，不包括默认属性。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

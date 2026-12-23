@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method"
-linktitle: "克隆"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone 方法"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::Clone 方法。 在 C++ 中创建当前对象的副本。"
 type: docs
@@ -21,10 +21,9 @@ SharedPtr<Object> System::Drawing::Drawing2D::LinearGradientBrush::Clone() overr
 
 指向当前对象副本的共享指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

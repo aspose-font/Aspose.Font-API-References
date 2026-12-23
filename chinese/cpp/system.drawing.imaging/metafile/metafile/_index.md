@@ -17,7 +17,7 @@ System::Drawing::Imaging::Metafile::Metafile(const SharedPtr<System::IO::Stream>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -34,7 +34,7 @@ System::Drawing::Imaging::Metafile::Metafile(const SharedPtr<System::IO::Stream>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -51,7 +51,7 @@ System::Drawing::Imaging::Metafile::Metafile(const SharedPtr<System::IO::Stream>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -69,7 +69,7 @@ System::Drawing::Imaging::Metafile::Metafile(const SharedPtr<System::IO::Stream>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -89,7 +89,7 @@ System::Drawing::Imaging::Metafile::Metafile(const SharedPtr<System::IO::Stream>
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
@@ -109,7 +109,7 @@ System::Drawing::Imaging::Metafile::Metafile(const System::String &filename)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Metafile](../)
@@ -125,7 +125,7 @@ System::Drawing::Imaging::Metafile::Metafile(IntPtr, EmfType)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Enum [EmfType](../../emftype/)
 * Class [Metafile](../)

@@ -19,9 +19,9 @@ void System::WeakReference<>::set_Target(const SmartPtr<Object> &data)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| data | const SmartPtr\<Object\>\& | [Object](../../object/) 要设置的对象。 |
+| data | const SmartPtr\<Object\>\& | 用于设置的 [Object](../../object/)。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)

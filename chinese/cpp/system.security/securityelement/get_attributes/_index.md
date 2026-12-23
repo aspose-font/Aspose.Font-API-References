@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::get_Attributes 方法"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::SecurityElement::get_Attributes 方法。获取 C++ 中标签的属性。"
+description: "System::Security::SecurityElement::get_Attributes 方法。获取 C++ 中的标签属性。"
 type: docs
 weight: 700
 url: /zh/cpp/system.security/securityelement/get_attributes/
@@ -19,9 +19,9 @@ System::Collections::Generic::Dictionary<String, String> System::Security::Secur
 
 ### ReturnValue
 
-属性键和值的集合。
+属性键和值集合。
 
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../../../system.collections.generic/dictionary/)
 * Class [String](../../../system/string/)

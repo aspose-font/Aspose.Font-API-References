@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_ReadState 方法"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlReader::get_ReadState 方法。 当在派生类中重写时，获取读取器的状态（C++）。"
+description: "System::Xml::XmlReader::get_ReadState 方法。当在派生类中被重写时，获取读取器的状态（C++）。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.xml/xmlreader/get_readstate/
@@ -21,7 +21,7 @@ virtual System::Xml::ReadState System::Xml::XmlReader::get_ReadState()=0
 
 指定读取器状态的枚举值之一。
 
-## 另见
+## 另请参阅
 
 * Enum [ReadState](../../readstate/)
 * Class [XmlReader](../)

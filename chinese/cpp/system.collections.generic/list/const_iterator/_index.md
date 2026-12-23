@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::const_iterator typedef。C++ 中的 const 迭代器类型。"
+description: "System::Collections::Generic::List::const_iterator typedef. C++ 中的 const 迭代器类型。"
 type: docs
 weight: 5300
 url: /zh/cpp/system.collections.generic/list/const_iterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/const_iterator/
 typedef vector_t::const_iterator System::Collections::Generic::List< T >::const_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

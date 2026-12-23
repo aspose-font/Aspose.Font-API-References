@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_Path 方法"
 linktitle: "get_Path"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::Glyph::get_Path 方法。获取字形路径（在 C++ 中）。"
+description: "Aspose::Font::Glyphs::Glyph::get_Path 方法。获取字形路径，在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.glyphs/glyph/get_path/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.glyphs/glyph/get_path/
 virtual System::SharedPtr<RenderingPath::SegmentPath> Aspose::Font::Glyphs::Glyph::get_Path()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SegmentPath](../../../aspose.font.renderingpath/segmentpath/)

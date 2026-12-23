@@ -2,7 +2,7 @@
 title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder 方法"
 linktitle: "GetMorseEncoder"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder 方法。获取 C++ 中的 IMorseEncoder 实例。"
+description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder 方法。获取 IMorseEncoder 实例（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/
@@ -21,7 +21,7 @@ System::SharedPtr<TextUtils::IMorseEncoder> Aspose::Font::Factories::TextUtilsFa
 
 [IMorseEncoder](../)instance
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IMorseEncoder](../../../aspose.font.textutils/imorseencoder/)

@@ -19,13 +19,13 @@ bool System::Collections::Specialized::StringCollection::Contains(const System::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::String\& | [String](../../../system/string/) 要查找的字符串。 |
+| value | const System::String\& | [String](../../../system/string/) 用于查找。 |
 
 ### ReturnValue
 
 如果找到字符串则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringCollection](../)

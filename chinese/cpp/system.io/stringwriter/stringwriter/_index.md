@@ -10,13 +10,13 @@ url: /zh/cpp/system.io/stringwriter/stringwriter/
 ## StringWriter::StringWriter() constructor
 
 
-使用来自当前区域性的 [IFormatProvider](../../../system/iformatprovider/)，构造一个新的 [StringWriter](../) 实例。
+使用来自当前区域性的 [IFormatProvider](../../../system/iformatprovider/) 构造一个新的 [StringWriter](../) 实例。
 
 ```cpp
 System::IO::StringWriter::StringWriter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringWriter](../)
 * Namespace [System::IO](../../)
@@ -24,7 +24,7 @@ System::IO::StringWriter::StringWriter()
 ## StringWriter::StringWriter(const IFormatProviderPtr\&) constructor
 
 
-使用指定的 [IFormatProvider](../../../system/iformatprovider/)，构造一个新的 [StringWriter](../) 实例。
+使用指定的 [IFormatProvider](../../../system/iformatprovider/) 构造一个新的 [StringWriter](../) 实例。
 
 ```cpp
 System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
@@ -35,7 +35,7 @@ System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
 | --- | --- | --- |
 | formatProvider | const IFormatProviderPtr\& | 用于被构造对象的 [IFormatProvider](../../../system/iformatprovider/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [IFormatProviderPtr](../../../system/iformatproviderptr/)
 * Class [StringWriter](../)
@@ -44,7 +44,7 @@ System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
 ## StringWriter::StringWriter(const System::SharedPtr\<Text::StringBuilder\>\&) constructor
 
 
-使用来自当前区域性的指定 StringBuilder 和 [IFormatProvider](../../../system/iformatprovider/)，构造一个新的 [StringWriter](../) 实例。
+使用指定的 StringBuilder 和来自当前区域性的 [IFormatProvider](../../../system/iformatprovider/) 构造一个新的 [StringWriter](../) 实例。
 
 ```cpp
 System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuilder> &sb)
@@ -55,7 +55,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 | --- | --- | --- |
 | sb | const System::SharedPtr\<Text::StringBuilder\>\& | 用于正在构造的 [StringWriter](../) 的 StringBuilder 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../../../system.text/stringbuilder/)
@@ -65,7 +65,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 ## StringWriter::StringWriter(const System::SharedPtr\<Text::StringBuilder\>\&, const IFormatProviderPtr\&) constructor
 
 
-使用指定的 StringBuilder 和 [IFormatProvider](../../../system/iformatprovider/)，构造一个新的 [StringWriter](../) 实例。
+使用指定的 StringBuilder 和 [IFormatProvider](../../../system/iformatprovider/) 构造一个新的 [StringWriter](../) 实例。
 
 ```cpp
 System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuilder> &sb, const IFormatProviderPtr &formatProvider)
@@ -77,7 +77,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 | sb | const System::SharedPtr\<Text::StringBuilder\>\& | 用于正在构造的 [StringWriter](../) 的 StringBuilder 对象 |
 | formatProvider | const IFormatProviderPtr\& | 用于被构造对象的 [IFormatProvider](../../../system/iformatprovider/) 对象 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../../../system.text/stringbuilder/)

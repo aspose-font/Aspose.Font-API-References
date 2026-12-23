@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAEncryptionPadding::get_Mode 方法"
 linktitle: "get_Mode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::get_Mode 方法。获取在 C++ 中的填充模式。"
+description: "System::Security::Cryptography::RSAEncryptionPadding::get_Mode 方法。获取 C++ 中的填充模式。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/rsaencryptionpadding/get_mode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/rsaencryptionpadding/get_mode/
 RSAEncryptionPaddingMode System::Security::Cryptography::RSAEncryptionPadding::get_Mode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [RSAEncryptionPaddingMode](../../rsaencryptionpaddingmode/)
 * Class [RSAEncryptionPadding](../)

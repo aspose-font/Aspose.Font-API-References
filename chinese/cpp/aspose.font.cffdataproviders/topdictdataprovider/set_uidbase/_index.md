@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_uidbase/
 ## TopDictDataProvider::set_UidBase method
 
 
-获取/设置 UIDBase.
+获取/设置 UIDBase。
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_UidBase(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TopDictDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

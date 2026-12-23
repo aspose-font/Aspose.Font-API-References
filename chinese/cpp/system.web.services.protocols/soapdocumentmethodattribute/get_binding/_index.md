@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding 方法"
 linktitle: "get_Binding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding 方法。获取在 C++ 中 XML Web 服务方法实现操作所对应的绑定。"
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Binding 方法。获取在 C++ 中 XML Web 服务方法实现操作的绑定。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_binding/
@@ -19,9 +19,9 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Bindin
 
 ### ReturnValue
 
-XML Web 服务方法实现操作所对应的绑定。
+XML Web 服务方法实现操作的绑定。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapDocumentMethodAttribute](../)

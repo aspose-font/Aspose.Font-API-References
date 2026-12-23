@@ -2,7 +2,7 @@
 title: "System::DateTime::ToLongTimeString 方法"
 linktitle: "ToLongTimeString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTime::ToLongTimeString 方法。返回一个字符串，其中包含当前对象在 C++ 中的长时间字符串表示形式。"
+description: "System::DateTime::ToLongTimeString 方法。返回一个字符串，其中包含当前对象在 C++ 中的长时间字符串表示。"
 type: docs
 weight: 4800
 url: /zh/cpp/system/datetime/tolongtimestring/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetime/tolongtimestring/
 String System::DateTime::ToLongTimeString() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [DateTime](../)

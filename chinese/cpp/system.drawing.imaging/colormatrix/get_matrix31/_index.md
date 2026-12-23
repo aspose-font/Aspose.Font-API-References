@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 方法"
 linktitle: "get_Matrix31"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 方法。返回在 C++ 中第 3 行第 1 列的值。"
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix31 方法。返回 C++ 中第 3 行第 1 列的值。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing.imaging/colormatrix/get_matrix31/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/colormatrix/get_matrix31/
 float System::Drawing::Imaging::ColorMatrix::get_Matrix31() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)

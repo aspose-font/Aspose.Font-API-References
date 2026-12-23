@@ -2,7 +2,7 @@
 title: "System::Array::Enumerator::get_Current 方法"
 linktitle: "get_Current"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::Enumerator::get_Current 方法。返回当前元素在 C++ 中的副本。"
+description: "System::Array::Enumerator::get_Current 方法。返回当前元素的副本（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system/array/enumerator/get_current/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/enumerator/get_current/
 virtual MakeConstRef_t<T> System::Array<T>::Enumerator::get_Current() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [MakeConstRef_t](../../../makeconstref_t/)
 * Class [Enumerator](../)

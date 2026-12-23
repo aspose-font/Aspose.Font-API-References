@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlatomicvalue/get_valueasdouble/
 ## XmlAtomicValue::get_ValueAsDouble method
 
 
-返回已验证的 XML 元素或属性的值，类型为 [Double](../../../system/double/)。
+返回验证的 XML 元素或属性的值，类型为 [Double](../../../system/double/)。
 
 ```cpp
 double System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble() override
@@ -19,9 +19,9 @@ double System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble() override
 
 ### ReturnValue
 
-已验证的 XML 元素或属性的值，类型为 [Double](../../../system/double/)。
+验证的 XML 元素或属性的值，类型为 [Double](../../../system/double/)。
 
-## 另见
+## 另请参阅
 
 * Class [XmlAtomicValue](../)
 * Namespace [System::Xml::Schema](../../)

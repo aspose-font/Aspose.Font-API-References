@@ -21,7 +21,7 @@ String System::Xml::XmlEntityReference::get_Value() override
 
 节点的值。对于 [XmlEntityReference](../) 节点，此方法返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntityReference](../)

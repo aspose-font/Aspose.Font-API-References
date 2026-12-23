@@ -17,7 +17,7 @@ void System::Drawing::Drawing2D::GraphicsPath::SetMarkers()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

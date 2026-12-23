@@ -19,9 +19,9 @@ Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_To()
 
 ### ReturnValue
 
-数据发送必须停止的位置。
+一个必须停止发送数据的位置。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [ContentRangeHeaderValue](../)

@@ -20,7 +20,7 @@ System::Threading::CancellationToken::CancellationToken()
 
 
 创建一个永不被取消的令牌（等同于 None）。
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../)
 * Namespace [System::Threading](../../)

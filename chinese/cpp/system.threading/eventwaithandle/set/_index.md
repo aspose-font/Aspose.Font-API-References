@@ -2,7 +2,7 @@
 title: "System::Threading::EventWaitHandle::Set 方法"
 linktitle: "Set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::EventWaitHandle::Set 方法。将事件设置为信号状态（C++）。"
+description: "System::Threading::EventWaitHandle::Set 方法。将事件设置为信号状态（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.threading/eventwaithandle/set/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/eventwaithandle/set/
 virtual bool System::Threading::EventWaitHandle::Set()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EventWaitHandle](../)
 * Namespace [System::Threading](../../)

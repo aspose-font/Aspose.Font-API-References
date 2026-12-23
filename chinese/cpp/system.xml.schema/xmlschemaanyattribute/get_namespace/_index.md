@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaanyattribute/get_namespace/
 ## XmlSchemaAnyAttribute::get_Namespace method
 
 
-返回可使用的属性所在的命名空间。
+返回包含可使用属性的命名空间。
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace()
@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace()
 
 ### ReturnValue
 
-可供使用的属性的命名空间。默认是 **##any**。可选。
+可供使用的属性的命名空间。默认值为 **##any**。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAnyAttribute](../)

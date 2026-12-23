@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType 方法"
 linktitle: "set_ItemType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType 方法。设置在 C++ 中基于基值指定的类型派生的 simpleType 元素。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType 方法。设置在 C++ 中基于 base 值指定的类型派生的 simpleType 元素。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtype/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType(const SharedPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaSimpleType\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

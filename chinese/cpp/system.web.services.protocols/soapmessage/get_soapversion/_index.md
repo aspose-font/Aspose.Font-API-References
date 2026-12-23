@@ -21,7 +21,7 @@ virtual SoapProtocolVersion System::Web::Services::Protocols::SoapMessage::get_S
 
 使用的 SOAP 版本。
 
-## 另见
+## 另请参阅
 
 * Enum [SoapProtocolVersion](../../soapprotocolversion/)
 * Class [SoapMessage](../)

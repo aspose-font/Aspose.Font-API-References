@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/set_ifunmodifiedsince/
 ## HttpRequestHeaders::set_IfUnmodifiedSince method
 
 
-设置 'If-Unmodified-Since' 标头的值。
+设置 'If-Unmodified-Since' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince(Nullable<DateTimeOffset> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince(Nulla
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<DateTimeOffset\> | 必须设置的值。 |
+| value | Nullable\<DateTimeOffset\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

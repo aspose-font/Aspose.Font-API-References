@@ -2,7 +2,7 @@
 title: "System::EnumValues::GetUnderlyingType 方法"
 linktitle: "GetUnderlyingType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::EnumValues::GetUnderlyingType 方法。返回 C++ 中指定枚举的基础类型。"
+description: "System::EnumValues::GetUnderlyingType 方法。返回指定枚举在 C++ 中的基础类型。"
 type: docs
 weight: 400
 url: /zh/cpp/system/enumvalues/getunderlyingtype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/enumvalues/getunderlyingtype/
 virtual const System::TypeInfo & System::EnumValues<E, Guard>::GetUnderlyingType() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../typeinfo/)
 * Class [EnumValues](../)

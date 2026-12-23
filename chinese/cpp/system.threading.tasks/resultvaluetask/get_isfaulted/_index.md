@@ -19,14 +19,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsFaulted() const
 
 ### ReturnValue
 
-bool 如果任务出现故障则为 true；否则为 false。
+bool 如果任务出现错误则为 True；否则为 false。
 ## 备注
 
 
 
 如果任务包含直接结果值，则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)

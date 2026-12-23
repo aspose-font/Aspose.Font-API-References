@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::BeginWrite 方法"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Security::SslStream::BeginWrite 方法。启动在 C++ 中的异步写入操作。"
+description: "System::Net::Security::SslStream::BeginWrite 方法. 在 C++ 中启动异步写入操作。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.security/sslstream/beginwrite/
@@ -27,15 +27,14 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginWrite(Sys
 
 ### ReturnValue
 
-一个 [IAsyncResult](../../../system/iasyncresult/) 对象，表示已启动的异步写入操作。
+表示已发起的异步写入操作的 [IAsyncResult](../../../system/iasyncresult/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

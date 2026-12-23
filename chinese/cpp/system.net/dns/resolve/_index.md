@@ -2,7 +2,7 @@
 title: "System::Net::Dns::Resolve 方法"
 linktitle: "Resolve"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Dns::Resolve 方法。使用在 C++ 中指定的主机名创建一个新的 IPHostEntry-class 实例。"
+description: "System::Net::Dns::Resolve 方法。使用在 C++ 中指定的主机名创建一个新的 IPHostEntry 类实例。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.net/dns/resolve/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/dns/resolve/
 ## Dns::Resolve method
 
 
-使用指定的主机名创建一个新的 IPHostEntry-class 实例。
+使用指定的主机名创建新的 IPHostEntry-class 实例。
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
@@ -23,9 +23,9 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
 
 ### ReturnValue
 
-一个新创建的 IPHostEntry-class 实例。
+新创建的 IPHostEntry 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPHostEntry](../../iphostentry/)

@@ -24,9 +24,9 @@ T 任务产生的结果值
 
 
 
-此方法在必要时会阻塞，直至任务完成
+如有必要，此方法会阻塞直到任务完成
 
-## 另见
+## 另请参阅
 
 * Class [ResultTask](../)
 * Namespace [System::Threading::Tasks](../../)

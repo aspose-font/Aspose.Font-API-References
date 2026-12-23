@@ -2,7 +2,7 @@
 title: "System::IO::StringReader::ReadLine method"
 linktitle: "ReadLine"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StringReader::ReadLine 方法。读取流中的字符，直到当前行结束（在 C++ 中）。"
+description: "System::IO::StringReader::ReadLine 方法。在 C++ 中读取流中的字符，直到当前行结束。"
 type: docs
 weight: 600
 url: /zh/cpp/system.io/stringreader/readline/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/stringreader/readline/
 ## StringReader::ReadLine method
 
 
-从流中读取字符，直到当前行结束。
+从流中读取字符，直至当前行结束。
 
 ```cpp
 virtual String System::IO::StringReader::ReadLine() override
@@ -21,7 +21,7 @@ virtual String System::IO::StringReader::ReadLine() override
 
 包含读取字符的字符串
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringReader](../)

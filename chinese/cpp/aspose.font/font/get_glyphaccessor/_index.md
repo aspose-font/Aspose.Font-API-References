@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_GlyphAccessor 方法"
 linktitle: "get_GlyphAccessor"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Font::get_GlyphAccessor 方法。字体字形访问器。检索 C++ 中的字形及其标识符。"
+description: "Aspose::Font::Font::get_GlyphAccessor 方法。字体字形访问器。检索 C++ 中的字形和字形标识符。"
 type: docs
 weight: 1000
 url: /zh/cpp/aspose.font/font/get_glyphaccessor/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/font/get_glyphaccessor/
 System::SharedPtr<Glyphs::IGlyphAccessor> Aspose::Font::Font::get_GlyphAccessor() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IGlyphAccessor](../../../aspose.font.glyphs/iglyphaccessor/)

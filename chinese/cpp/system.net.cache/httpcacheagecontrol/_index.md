@@ -21,13 +21,13 @@ enum class HttpCacheAgeControl
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | 无 | 0 | 仅供内部使用。 |
-| MinFresh | 1 | 如果在过期前剩余的时间大于或等于此值指定的时间，则可以从缓存中获取内容。 |
+| MinFresh | 1 | 如果在过期之前剩余的时间大于等于此值指定的时间，则可以从缓存中获取内容。 |
 | MaxAge | 2 | 内容可以从缓存中获取，直至其年龄超过此值指定的年龄。 |
-| MaxStale | 4 | 内容在过期后仍可从缓存中获取，直至此值指定的时间结束。 |
+| MaxStale | 4 | 内容可以在缓存过期后获取，直至此值指定的时间结束。 |
 | MaxAgeAndMinFresh | 3 | MaxAge 和 MinFresh。 |
 | MaxAgeAndMaxStale | 6 | MaxAge 和 MaxStale。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Cache](../)
 * Library [Aspose.Font for C++](../../)

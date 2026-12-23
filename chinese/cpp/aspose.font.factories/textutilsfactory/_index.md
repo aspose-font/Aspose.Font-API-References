@@ -20,13 +20,13 @@ class TextUtilsFactory : public System::Object
 
 | 方法 | 描述 |
 | --- | --- |
-| [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Font\>, System::SharedPtr\<Font\>, FontType) | 获取 [FontCharactersMerger](../) 类的实例。 |
+| [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Font\>\&, const System::SharedPtr\<Font\>\&, FontType) | 获取 [FontCharactersMerger](../) 类的实例。 |
 | [GetFontMorseDecoder](./getfontmorsedecoder/)() | 获取 [IFontMorseDecoder](../) 实例。 |
 | [GetFontMorseEncoder](./getfontmorseencoder/)() | 获取 [IFontMorseEncoder](../) 实例。 |
 | [GetMorseDecoder](./getmorsedecoder/)() | 获取 [IMorseDecoder](../) 实例。 |
 | [GetMorseEncoder](./getmorseencoder/)() | 获取 [IMorseEncoder](../) 实例。 |
 | [TextUtilsFactory](./textutilsfactory/)() |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font::Factories](../)

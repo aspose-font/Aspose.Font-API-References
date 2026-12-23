@@ -21,7 +21,7 @@ static System::Decimal Aspose::Font::Metered::GetConsumptionCredit()
 
 消耗数量
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [Metered](../)

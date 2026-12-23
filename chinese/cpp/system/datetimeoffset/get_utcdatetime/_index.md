@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_utcdatetime/
 DateTime System::DateTimeOffset::get_UtcDateTime() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [DateTimeOffset](../)

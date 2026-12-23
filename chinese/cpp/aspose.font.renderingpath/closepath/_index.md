@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::ClosePath 类"
+title: "Aspose::Font::RenderingPath::ClosePath class"
 linktitle: "ClosePath"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::ClosePath 类。表示 C++ 中的 ClosePath 操作。"
+description: "Aspose::Font::RenderingPath::ClosePath class. 表示 C++ 中的 ClosePath 操作。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.renderingpath/closepath/
@@ -26,9 +26,9 @@ class ClosePath : public Aspose::Font::RenderingPath::IPathSegment
 | [Copy](./copy/)() override | 创建段对象的副本。 |
 | [get_X](./get_x/)() const | 获取坐标 x。 |
 | [get_Y](./get_y/)() const | 获取坐标 y。 |
-| [Shift](./shift/)(double, double) override | 执行 x 和 y 坐标的平移。 |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | 使用变换矩阵转换坐标。 |
-## 另见
+| [Shift](./shift/)(double, double) override | 按 x 和 y 坐标执行平移。 |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | 使用变换矩阵转换坐标。 |
+## 另请参阅
 
 * Class [IPathSegment](../ipathsegment/)
 * Namespace [Aspose::Font::RenderingPath](../)

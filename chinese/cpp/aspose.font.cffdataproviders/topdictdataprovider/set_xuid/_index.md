@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
 ## TopDictDataProvider::set_Xuid method
 
 
-获取/设置 XUID.
+获取/设置 XUID。
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(System::ArrayPtr<double> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(const System::ArrayPtr<double> &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TopDictDataProvider](../)

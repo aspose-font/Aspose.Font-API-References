@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::IndexOf 方法"
 linktitle: "IndexOf"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::Collection::IndexOf 方法。查找 C++ 中集合中的元素。"
+description: "System::Collections::ObjectModel::Collection::IndexOf 方法。用于在 C++ 中查找集合中的元素。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.collections.objectmodel/collection/indexof/
@@ -19,13 +19,13 @@ int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) cons
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的项。 |
+| item | const T\& | 要查找的项。 |
 
 ### ReturnValue
 
-指定项首次出现的索引，如果未找到则为 -1。
+[Index](../../../system/index/) of first occurrence of specified item or -1 if not found.
 
-## 另见
+## 另请参阅
 
 * Class [Collection](../)
 * Namespace [System::Collections::ObjectModel](../../)

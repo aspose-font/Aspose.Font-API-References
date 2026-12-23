@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_proxyauthenticate/
 ## HttpResponseHeaders::get_ProxyAuthenticate method
 
 
-返回 'Proxy-Authenticate' 标头的值。
+返回 'Proxy-Authenticate' 头的值。
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<AuthenticationHeaderValue>>> System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate()
@@ -19,9 +19,9 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<AuthenticationHead
 
 ### ReturnValue
 
-‘Proxy-Authenticate’ 头的值。
+'Proxy-Authenticate' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

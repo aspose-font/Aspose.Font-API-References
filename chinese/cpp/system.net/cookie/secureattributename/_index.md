@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/cookie/secureattributename/
 ## SecureAttributeName field
 
 
-'Secure' 属性的名称。
+‘Secure’属性的名称。
 
 ```cpp
 static const String System::Net::Cookie::SecureAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

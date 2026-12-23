@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/istreamfontparser/get_font/
 virtual System::SharedPtr<Aspose::Font::Font> Aspose::Font::IStreamFontParser::get_Font()=0
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Font](../../font/)

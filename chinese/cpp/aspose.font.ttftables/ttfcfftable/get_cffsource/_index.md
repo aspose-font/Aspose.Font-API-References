@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource 方法"
 linktitle: "get_CffSource"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource 方法。C++ 中紧凑字体格式表示的轮廓原始字节。"
+description: "Aspose::Font::TtfTables::TtfCffTable::get_CffSource 方法。获取 C++ 中紧凑字体格式表示的轮廓原始字节。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttfcfftable/get_cffsource/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfcfftable/get_cffsource/
 System::SharedPtr<Sources::StreamSource> Aspose::Font::TtfTables::TtfCffTable::get_CffSource()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StreamSource](../../../aspose.font.sources/streamsource/)

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::Get 方法"
 linktitle: "获取"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::NameValueCollection::Get 方法。获取 C++ 中与指定键关联的值。"
+description: "System::Collections::Specialized::NameValueCollection::Get 方法。获取与指定键关联的值（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.specialized/namevaluecollection/get/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/get/
 virtual String System::Collections::Specialized::NameValueCollection::Get(const String &name)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NameValueCollection](../)

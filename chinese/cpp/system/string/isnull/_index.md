@@ -2,7 +2,7 @@
 title: "System::String::IsNull 方法"
 linktitle: "IsNull"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::String::IsNull 方法。检查字符串是否被视为 null。只有在通过 String() 构造函数创建、移动、复制或从 null 字符串赋值，或在 C++ 中调用了 reset() 方法时，字符串才为 null。"
+description: "System::String::IsNull 方法。检查字符串是否被视为 null。仅当字符串通过 String() 构造函数构造、被移动、复制或从 null 字符串赋值，或在 C++ 中调用了 reset() 方法时，才视为 null。"
 type: docs
 weight: 2200
 url: /zh/cpp/system/string/isnull/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/string/isnull/
 ## String::IsNull method
 
 
-检查字符串是否被视为 null。只有在通过 [String()](../string/) 构造函数创建、移动、复制或从 null 字符串赋值，或调用了 [reset()](../reset/) 方法时，[String](../) 才为 null。
+检查字符串是否被视为 null。只有当 [String](../) 通过 [String()](../string/) 构造函数构造、被移动、复制或从 null 字符串赋值，或调用了 [reset()](../reset/) 方法时，才是 null。
 
 ```cpp
 bool System::String::IsNull() const
@@ -21,7 +21,7 @@ bool System::String::IsNull() const
 
 如果字符串被视为 null 则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

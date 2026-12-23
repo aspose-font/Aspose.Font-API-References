@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan 类"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan 类。Botan 形式的 ECDsa 算法。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Security::Cryptography::ECDsaBotan 类。以 Botan 形式实现的 ECDsa 算法。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.security.cryptography/ecdsabotan/
@@ -53,7 +53,7 @@ class ECDsaBotan : public System::Security::Cryptography::ECDsa
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, int32_t, int32_t, const ByteArrayPtr\&, const HashAlgorithmName\&) | 验证指定数据的签名是否有效。 |
 | [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | 验证指定二进制流的签名是否有效。 |
 | [VerifyHash](./verifyhash/)(ByteArrayPtr, ByteArrayPtr) override | 检查数据签名。 |
-## 另见
+## 另请参阅
 
 * Class [ECDsa](../ecdsa/)
 * Namespace [System::Security::Cryptography](../)

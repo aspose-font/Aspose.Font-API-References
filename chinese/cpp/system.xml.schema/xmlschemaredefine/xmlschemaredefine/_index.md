@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine 构造函数"
 linktitle: "XmlSchemaRedefine"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine 构造函数。初始化 XmlSchemaRedefine 类的新实例，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine 构造函数。初始化 XmlSchemaRedefine 类的新实例（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.schema/xmlschemaredefine/xmlschemaredefine/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaredefine/xmlschemaredefine/
 System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaRedefine](../)
 * Namespace [System::Xml::Schema](../../)

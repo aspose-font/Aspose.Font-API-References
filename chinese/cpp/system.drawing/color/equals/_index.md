@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::Equals 方法"
 linktitle: "等于"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Color::Equals 方法。确定当前 Color 对象和指定的 Color 对象是否表示相同的颜色（C++）。"
+description: "System::Drawing::Color::Equals 方法。确定当前对象和指定的 Color 对象在 C++ 中是否表示相同的颜色。"
 type: docs
 weight: 200
 url: /zh/cpp/system.drawing/color/equals/
@@ -23,11 +23,10 @@ bool System::Drawing::Color::Equals(const Color &color) const
 
 ### ReturnValue
 
-如果当前对象和指定对象都表示相同的颜色，则为 true；否则为 false。
+如果当前对象和指定对象都表示相同的颜色，则为 True；否则为 false
 
-## 另见
+## 另请参阅
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

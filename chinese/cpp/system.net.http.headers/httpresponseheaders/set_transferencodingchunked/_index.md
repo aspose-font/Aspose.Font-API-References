@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked 方法"
 linktitle: "set_TransferEncodingChunked"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked 方法。设置一个值，以指示 C++ 中 ''Transfer-Encoding'' 标头的值是否包含 ''Chunked''。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked 方法。设置一个值，以指示 C++ 中 ''Transfer-Encoding'' 头的值是否包含 ''Chunked''。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/set_transferencodingchunked/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/set_transferencodingchu
 ## HttpResponseHeaders::set_TransferEncodingChunked method
 
 
-设置一个值，指示 'Transfer-Encoding' 标头的值是否包含 'Chunked'。
+设置一个值，以指示 'Transfer-Encoding' 头的值是否包含 'Chunked'。
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunked(Nullable<bool> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunke
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Nullable\<bool\> | 必须设置的值。 |
+| value | Nullable\<bool\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpResponseHeaders](../)

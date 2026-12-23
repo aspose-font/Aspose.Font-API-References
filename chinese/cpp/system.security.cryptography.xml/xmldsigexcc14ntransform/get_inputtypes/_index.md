@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/get_inputt
 ArrayPtr<TypeInfo> System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::get_InputTypes() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [TypeInfo](../../../system/typeinfo/)

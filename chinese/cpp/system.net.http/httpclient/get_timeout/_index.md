@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::get_Timeout 方法"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpClient::get_Timeout 方法。获取在 C++ 中请求超时前等待的时间间隔。"
+description: "System::Net::Http::HttpClient::get_Timeout 方法。获取请求超时前等待的时间间隔（timespan），在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.net.http/httpclient/get_timeout/
@@ -21,7 +21,7 @@ TimeSpan System::Net::Http::HttpClient::get_Timeout()
 
 请求超时前等待的时间间隔。
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../../../system/timespan/)
 * Class [HttpClient](../)

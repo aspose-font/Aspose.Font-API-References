@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/fontstyle/
 ## FontStyle enum
 
 
-表示一种字体样式。
+表示字体样式。
 
 ```cpp
 enum class FontStyle
@@ -20,13 +20,13 @@ enum class FontStyle
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Regular | 0 | 常规。 |
-| Bold | 1 | 粗体。 |
+| Regular | 0 | Normal. |
+| Bold | 1 | Bold. |
 | Italic | 2 | 斜体。 |
-| Underline | 4 | 下划线。 |
-| Strikeout | 8 | 删除线。 |
+| 下划线 | 4 | 下划线。 |
+| 删除线 | 8 | 删除线。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing](../)
 * Library [Aspose.Font for C++](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/asnencodeddata/set_rawdata/
 ## AsnEncodedData::set_RawData method
 
 
-设置原始编码数据。
+设置原始已编码数据。
 
 ```cpp
 void System::Security::Cryptography::AsnEncodedData::set_RawData(const ByteArrayPtr &value)
@@ -19,9 +19,9 @@ void System::Security::Cryptography::AsnEncodedData::set_RawData(const ByteArray
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const ByteArrayPtr\& | 以字节格式的编码数据数组。 |
+| value | const ByteArrayPtr\& | 以字节格式编码的数据数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [AsnEncodedData](../)

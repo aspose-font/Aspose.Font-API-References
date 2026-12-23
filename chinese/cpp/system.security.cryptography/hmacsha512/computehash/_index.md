@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA512::ComputeHash method"
+title: "System::Security::Cryptography::HMACSHA512::ComputeHash 方法"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::HMACSHA512::ComputeHash method. 在 C++ 中计算 HMAC。"
+description: "System::Security::Cryptography::HMACSHA512::ComputeHash 方法。计算 C++ 中的 HMAC。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/hmacsha512/computehash/
@@ -25,7 +25,7 @@ ArrayPtr<uint8_t> System::Security::Cryptography::HMACSHA512::ComputeHash(const 
 
 已计算的 [HMAC](../../hmac/) 值。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [HMACSHA512](../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializationReader::Initialize 方法"
 linktitle: "初始化"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Serialization::XmlSerializationReader::Initialize 方法。初始化 XmlSerializationReader 类（C++）。"
+description: "System::Xml::Serialization::XmlSerializationReader::Initialize 方法。初始化 C++ 中的 XmlSerializationReader 类。"
 type: docs
 weight: 100
 url: /zh/cpp/system.xml.serialization/xmlserializationreader/initialize/
@@ -22,7 +22,7 @@ void System::Xml::Serialization::XmlSerializationReader::Initialize(System::Shar
 | 读取器 | System::SharedPtr\<XmlReader\> | 要使用的读取器。 |
 | eventSource | System::SharedPtr\<XmlSerializer\> | 要使用的 [Event](../../../system/event/) 源。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlReader](../../../system.xml/xmlreader/)

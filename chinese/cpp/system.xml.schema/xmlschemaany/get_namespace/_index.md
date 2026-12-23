@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaAny::get_Namespace()
 
 可供使用的元素的命名空间。默认是 **##any**。可选。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaAny](../)

@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_LinePositionOffset(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要设置的值。 |
+| value | int32_t | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [XmlReaderSettings](../)
 * Namespace [System::Xml](../../)

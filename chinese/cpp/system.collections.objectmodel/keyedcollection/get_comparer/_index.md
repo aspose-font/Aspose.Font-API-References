@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::get_Comparer 方法"
 linktitle: "get_Comparer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer 方法。获取 C++ 中的比较器。"
+description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer 方法。在 C++ 中获取比较器。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.objectmodel/keyedcollection/get_comparer/
@@ -21,7 +21,7 @@ System::SharedPtr<System::Collections::Generic::IEqualityComparer<TKey>> System:
 
 正在使用的比较器指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEqualityComparer](../../../system.collections.generic/iequalitycomparer/)

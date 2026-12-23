@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_CompoundArray 方法"
 linktitle: "set_CompoundArray"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pen::set_CompoundArray 方法。设置一个值数组，以指定复合笔（在 C++ 中）。"
+description: "System::Drawing::Pen::set_CompoundArray 方法。设置一个值数组，以指定 C++ 中的复合笔。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.drawing/pen/set_compoundarray/
@@ -19,9 +19,9 @@ void System::Drawing::Pen::set_CompoundArray(const System::ArrayPtr<float> &valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const System::ArrayPtr\<float\>\& | 要设置的值 |
+| value | const System::ArrayPtr\<float\>\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Pen](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/enumerableext/
 template<typename T>class EnumerableExt
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Font for C++](../../)

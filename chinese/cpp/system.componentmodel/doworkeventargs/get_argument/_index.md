@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/doworkeventargs/get_argument/
 SharedPtr<System::Object> System::ComponentModel::DoWorkEventArgs::get_Argument()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

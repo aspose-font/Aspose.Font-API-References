@@ -2,7 +2,7 @@
 title: "System::SmartPtr::get_Mode 方法"
 linktitle: "get_Mode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::get_Mode 方法。获取指针在 C++ 中的模式。"
+description: "System::SmartPtr::get_Mode 方法。获取指针模式（在 C++ 中）。"
 type: docs
 weight: 1100
 url: /zh/cpp/system/smartptr/get_mode/
@@ -21,7 +21,7 @@ SmartPtrMode System::SmartPtr<T>::get_Mode() const
 
 指针对象的模式。
 
-## 另见
+## 另请参阅
 
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)

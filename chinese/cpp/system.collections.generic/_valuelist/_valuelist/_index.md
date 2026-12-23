@@ -21,7 +21,7 @@ System::Collections::Generic::_ValueList<Dict>::_ValueList(const typename Dict::
 | --- | --- | --- |
 | dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) 用于引用。 |
 
-## 另见
+## 另请参阅
 
 * Class [_ValueList](../)
 * Namespace [System::Collections::Generic](../../)

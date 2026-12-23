@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_CurrentEraValue 方法"
 linktitle: "get_CurrentEraValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::get_CurrentEraValue 方法。获取当前纪元的值（C++）。"
+description: "System::Globalization::Calendar::get_CurrentEraValue 方法。获取 C++ 中当前时代的值。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/calendar/get_currenteravalue/
@@ -19,9 +19,9 @@ int System::Globalization::Calendar::get_CurrentEraValue() const
 
 ### ReturnValue
 
-当前纪元值。
+当前时代的值。
 
-## 另见
+## 另请参阅
 
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)

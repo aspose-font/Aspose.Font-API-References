@@ -21,7 +21,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_NamespaceURI()=0
 
 一个包含当前节点命名空间 URI 的 [String](../../../system/string/)，如果当前节点没有命名空间 URI，则为 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)

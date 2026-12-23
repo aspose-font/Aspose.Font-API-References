@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId 方法"
 linktitle: "get_ValueNameId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId 方法。获取 ''name'' 表中条目的名称 ID，这些条目为此属性值提供显示字符串（C++）。"
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId 方法。获取 ''name'' 表中条目的名称 ID，为此属性值在 C++ 中提供显示字符串。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuenameid/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuename
 ## AxisValueTableBase::get_ValueNameId method
 
 
-获取 'name' 表中条目的名称 ID，以提供此属性值的显示字符串。
+获取 'name' 表中为此属性值提供显示字符串的条目的名称 ID。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [AxisValueTableBase](../)
 * Class [TtfStatTable](../../)

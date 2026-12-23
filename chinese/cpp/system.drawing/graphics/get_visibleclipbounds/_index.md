@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_VisibleClipBounds 方法"
 linktitle: "get_VisibleClipBounds"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Graphics::get_VisibleClipBounds 方法。返回一个 RectangleF 对象，该对象表示当前 Graphics 对象在 C++ 中可见裁剪区域的边界矩形。"
+description: "System::Drawing::Graphics::get_VisibleClipBounds 方法。返回表示当前 Graphics 对象在 C++ 中可见裁剪区域的边界矩形的 RectangleF 对象。"
 type: docs
 weight: 5800
 url: /zh/cpp/system.drawing/graphics/get_visibleclipbounds/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/graphics/get_visibleclipbounds/
 ## Graphics::get_VisibleClipBounds method
 
 
-返回一个 [RectangleF](../../rectanglef/) 对象，该对象表示当前 [Graphics](../) 对象的可见裁剪区域的边界矩形。
+返回表示当前 [Graphics](../) 对象可见裁剪区域的边界矩形的 [RectangleF](../../rectanglef/) 对象。
 
 ```cpp
 RectangleF System::Drawing::Graphics::get_VisibleClipBounds() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [RectangleF](../../rectanglef/)
 * Class [Graphics](../)

@@ -23,9 +23,9 @@ virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[]
 
 ### ReturnValue
 
-对已存在（或已创建）的由 **key** 键索引的值的引用。
+对已存在（或新创建）的、由 **key** 键入的值的引用。
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../)
 * Namespace [System::Collections::Generic](../../)

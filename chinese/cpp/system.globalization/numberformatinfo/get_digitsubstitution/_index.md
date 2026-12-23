@@ -19,9 +19,9 @@ DigitShapes System::Globalization::NumberFormatInfo::get_DigitSubstitution() con
 
 ### ReturnValue
 
-指定数字形状显示方式的值。
+指定如何显示数字形状的值。
 
-## 另见
+## 另请参阅
 
 * Enum [DigitShapes](../../digitshapes/)
 * Class [NumberFormatInfo](../)

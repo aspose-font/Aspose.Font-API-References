@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font.exceptions/fontcreationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontCreationException =  System::ExceptionWrapper<Details_FontCreationException>
+using Aspose::Font::Exceptions::FontCreationException = System::ExceptionWrapper<Details_FontCreationException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font::Exceptions](../)
 * Library [Aspose.Font for C++](../../)

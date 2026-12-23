@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::TransformBlock(Arr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) 用于读取数据。 |
+| inputBuffer | ArrayPtr\<uint8_t\> | 用于读取数据的 [Buffer](../../../system/buffer/)。 |
 | inputOffset | int | 输入缓冲区偏移量。 |
 | inputCount | int | 要处理的字节数。 |
 | outputBuffer | ArrayPtr\<uint8_t\> | 用于复制数据的输出缓冲区；若为 nullptr 则不进行复制。 |
@@ -32,7 +32,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::TransformBlock(Arr
 
 
 处理数据块并将数据复制到输出数组。
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICryptoTransform](../)

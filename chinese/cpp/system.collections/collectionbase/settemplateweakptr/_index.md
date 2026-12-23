@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::SetTemplateWeakPtr method"
+title: "System::Collections::CollectionBase::SetTemplateWeakPtr 方法"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::CollectionBase::SetTemplateWeakPtr method. 将第 n 个模板参数设置为弱指针（而非共享指针）。允许在 C++ 中将容器中的指针切换为弱模式。"
+description: "System::Collections::CollectionBase::SetTemplateWeakPtr 方法。 将 n''th 模板参数设置为弱指针（而非共享指针）。 允许在 C++ 中将容器中的指针切换为弱模式。"
 type: docs
 weight: 700
 url: /zh/cpp/system.collections/collectionbase/settemplateweakptr/
@@ -19,9 +19,9 @@ void System::Collections::CollectionBase<T>::SetTemplateWeakPtr(uint32_t argumen
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | uint32_t | 要视为弱指针的模板参数的索引。 |
+| argument | uint32_t | [Index](../../../system/index/) 将模板参数视为弱指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [CollectionBase](../)
 * Namespace [System::Collections](../../)

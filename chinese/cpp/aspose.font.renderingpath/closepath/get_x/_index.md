@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::ClosePath::get_X 方法"
 linktitle: "get_X"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::ClosePath::get_X 方法。获取 C++ 中的坐标 x。"
+description: "Aspose::Font::RenderingPath::ClosePath::get_X 方法。获取 C++ 中的 x 坐标。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.renderingpath/closepath/get_x/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/closepath/get_x/
 double Aspose::Font::RenderingPath::ClosePath::get_X() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ClosePath](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::CreateSignature 方法"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::CreateSignature 方法。 C++ 中的 RTTI 信息。"
+description: "System::Security::Cryptography::DSA::CreateSignature 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography/dsa/createsignature/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::DSA::CreateSignature(ByteAr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rgb_hash | ByteArrayPtr | 要签名的 [Data](../../../system.data/)。 |
+| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) 待签名。 |
 
 ### ReturnValue
 
@@ -27,8 +27,8 @@ virtual ByteArrayPtr System::Security::Cryptography::DSA::CreateSignature(ByteAr
 ## 备注
 
 
-为指定的数据创建 [DSA](../) 签名。
-## 另见
+为指定数据创建 [DSA](../) 签名。
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)

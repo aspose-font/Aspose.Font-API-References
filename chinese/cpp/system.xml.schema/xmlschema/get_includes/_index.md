@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschema/get_includes/
 ## XmlSchema::get_Includes method
 
 
-返回已包含和已导入的模式集合。
+返回包含的和导入的模式集合。
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Includes()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Include
 
 包含和导入的模式的 [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

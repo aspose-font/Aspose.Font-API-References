@@ -10,7 +10,7 @@ url: /zh/cpp/system.data.sqlclient/sqlconnectionstringbuilder/idx_set/
 ## SqlConnectionStringBuilder::idx_set method
 
 
-设置键控对象。
+设置键对象。
 
 ```cpp
 virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set(String key, Object::ptr value) override
@@ -19,10 +19,10 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_set
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | String | 项键。 |
-| 值 | Object::ptr | 要与指定键关联的项。 |
+| key | 字符串 | 项键。 |
+| value | Object::ptr | 要与指定键关联的项。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [String](../../../system/string/)

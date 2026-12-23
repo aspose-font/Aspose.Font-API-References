@@ -10,7 +10,7 @@ url: /zh/cpp/system/boxedvaluebase/tostring/
 ## BoxedValueBase::ToString() const method
 
 
-相当于 C# [Object.ToString()](../../object/tostring/) 方法。支持将自定义对象转换为字符串。
+相当于 C# [Object.ToString()](../../object/tostring/) 方法。允许将自定义对象转换为字符串。
 
 ```cpp
 virtual String System::Object::ToString() const
@@ -21,7 +21,7 @@ virtual String System::Object::ToString() const
 
 [String](../../string/) representation as provided by final class.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)
@@ -36,7 +36,7 @@ virtual String System::Object::ToString() const
 System::String System::BoxedValueBase::ToString(const System::String &format) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [BoxedValueBase](../)

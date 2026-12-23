@@ -2,7 +2,7 @@
 title: "System::Threading::AutoResetEvent 类"
 linktitle: "AutoResetEvent"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::AutoResetEvent 类。事件用于通知等待的线程自动重置。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Threading::AutoResetEvent 类。用于通知等待线程的事件，会自动重置。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.threading/autoresetevent/
@@ -25,7 +25,7 @@ class AutoResetEvent : public System::Threading::EventWaitHandle
 
 | 字段 | 描述 |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | 特殊值由函数返回；否则返回数组中已发信号对象的索引，如果超时且没有任何信号。 |
+| static [WaitTimeout](../waithandle/waittimeout/) | 函数返回的特殊值；否则返回数组中已发信对象的索引，如果超时且没有任何信号。 |
 ## 备注
 
 
@@ -96,7 +96,7 @@ Thread 2: 5
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [EventWaitHandle](../eventwaithandle/)
 * Namespace [System::Threading](../)

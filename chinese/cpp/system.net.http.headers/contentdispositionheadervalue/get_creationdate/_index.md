@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate 方法"
 linktitle: "get_CreationDate"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate 方法。获取文件的创建日期（在 C++ 中）。"
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_CreationDate 方法。 获取文件创建日期（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http.headers/contentdispositionheadervalue/get_creationdate/
@@ -19,9 +19,9 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderVal
 
 ### ReturnValue
 
-文件的创建日期。
+文件创建日期。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [DateTimeOffset](../../../system/datetimeoffset/)

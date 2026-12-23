@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsnEncodedData::set_Oid 方法"
 linktitle: "set_Oid"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::AsnEncodedData::set_Oid 方法。设置 C++ 中编码数据的对象标识符。"
+description: "System::Security::Cryptography::AsnEncodedData::set_Oid 方法。设置 C++ 中已编码数据的对象标识符。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/asnencodeddata/set_oid/
@@ -19,9 +19,9 @@ void System::Security::Cryptography::AsnEncodedData::set_Oid(const SharedPtr<Oid
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 标识符对象。 |
+| value | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) 标识对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../../oid/)

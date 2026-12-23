@@ -23,9 +23,9 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const M
 
 ### ReturnValue
 
-如果两个对象表示相同的委托集合则为 true，否则为 false
+如果两个对象表示相同的委托集合则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)
@@ -42,9 +42,9 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const s
 
 ### ReturnValue
 
-如果委托集合非空则为 true，否则为 false
+如果委托集合不为空则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

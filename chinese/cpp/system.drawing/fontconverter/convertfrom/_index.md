@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontConverter::ConvertFrom method"
+title: "System::Drawing::FontConverter::ConvertFrom 方法"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::FontConverter::ConvertFrom method. 在 C++ 中转换对象。"
+description: "System::Drawing::FontConverter::ConvertFrom 方法。 在 C++ 中转换对象。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/fontconverter/convertfrom/
@@ -21,13 +21,13 @@ System::SharedPtr<System::Object> System::Drawing::FontConverter::ConvertFrom(co
 | --- | --- | --- |
 | context | const System::SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| 值 | const System::SharedPtr\<System::Object\>\& | 要转换的对象。 |
+| value | const System::SharedPtr\<System::Object\>\& | 要转换的对象。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -50,13 +50,13 @@ virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter:
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -78,13 +78,13 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) 转换上下文信息。 |
 | 文化 | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | 在转换对象时使用的区域性。 |
-| 值 | const System::String\& | 要转换的值。 |
+| value | const System::String\& | 要转换的值。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -105,13 +105,13 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 要转换的。 |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) 待转换。 |
 
 ### ReturnValue
 
 已转换的对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

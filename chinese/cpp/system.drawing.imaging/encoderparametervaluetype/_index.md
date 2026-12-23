@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameterValueType enum"
+title: "System::Drawing::Imaging::EncoderParameterValueType 枚举"
 linktitle: "EncoderParameterValueType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::EncoderParameterValueType 枚举。指定 EncoderParameter 类在 C++ 中表示的值的类型。"
+description: "System::Drawing::Imaging::EncoderParameterValueType 枚举。指定在 C++ 中由 EncoderParameter 类表示的值的类型。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.drawing.imaging/encoderparametervaluetype/
@@ -21,15 +21,15 @@ enum class EncoderParameterValueType
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | ValueTypeByte | 1 | 8 位无符号整数。 |
-| ValueTypeAscii | 2 | 包含一个 7 位 ASCII 的 8 位无符号整数。 |
+| ValueTypeAscii | 2 | 包含单个 7 位 ASCII 的 8 位无符号整数。 |
 | ValueTypeShort | 3 | 16 位无符号整数。 |
 | ValueTypeLong | 4 | 32 位无符号整数。 |
-| ValueTypeRational | 5 | 由两个 long 指定的分数——分子和分母。 |
+| ValueTypeRational | 5 | 由两个 long 值（分子和分母）指定的分数。 |
 | ValueTypeLongRange | 6 | 整数范围。 |
 | ValueTypeUndefined | 7 |  |
-| ValueTypeRationalRange | 8 | 分数范围。 |
+| ValueTypeRationalRange | 8 | 一个分数范围。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Imaging](../)
 * Library [Aspose.Font for C++](../../)

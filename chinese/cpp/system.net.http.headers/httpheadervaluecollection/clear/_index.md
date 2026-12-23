@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/clear/
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemachoice/get_items/
 ## XmlSchemaChoice::get_Items method
 
 
-返回在组合器（**choice**）中包含的元素集合：[XmlSchemaElement](../../xmlschemaelement/)、[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../)、[XmlSchemaSequence](../../xmlschemasequence/)、或 [XmlSchemaAny](../../xmlschemaany/)。
+返回在组合器（**choice**）中包含的元素集合： [XmlSchemaElement](../../xmlschemaelement/)、[XmlSchemaGroupRef](../../xmlschemagroupref/)、[XmlSchemaChoice](../)、[XmlSchemaSequence](../../xmlschemasequence/)、或 [XmlSchemaAny](../../xmlschemaany/)。
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaChoice::get_Items() override
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaChoice::get_I
 
 包含在 [XmlSchemaChoice](../) 中的元素集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

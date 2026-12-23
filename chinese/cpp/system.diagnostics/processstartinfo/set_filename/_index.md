@@ -21,7 +21,7 @@ void System::Diagnostics::ProcessStartInfo::set_FileName(const String &value)
 | --- | --- | --- |
 | value | const String\& | [Process](../../process/) 文件名或路径。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ProcessStartInfo](../)

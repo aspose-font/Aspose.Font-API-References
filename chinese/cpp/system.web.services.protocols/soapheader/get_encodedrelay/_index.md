@@ -21,7 +21,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedRelay()
 
 'relay' 属性值的字符串表示。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SoapHeader](../)

@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/cookie/portattributename/
 ## PortAttributeName field
 
 
-'Port' 属性的名称。
+‘Port’属性的名称。
 
 ```cpp
 static const String System::Net::Cookie::PortAttributeName
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

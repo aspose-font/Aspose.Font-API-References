@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::GetLeapMonth 方法"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HebrewCalendar::GetLeapMonth 方法。C++ 中的 RTTI 信息。"
+description: "System::Globalization::HebrewCalendar::GetLeapMonth 方法。RTTI 信息（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.globalization/hebrewcalendar/getleapmonth/
@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -38,9 +38,9 @@ int System::Globalization::HebrewCalendar::GetLeapMonth(int year, int era) const
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)

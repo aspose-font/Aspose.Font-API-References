@@ -25,11 +25,11 @@ enum class TaskStatus
 | 等待运行 | 2 |  |
 | 运行中 | 3 |  |
 | 等待子任务完成 | 4 |  |
-| 已完成运行 | 5 |  |
+| 已成功完成 | 5 |  |
 | 已取消 | 6 |  |
 | 已出错 | 7 |  |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Threading::Tasks](../)
 * Library [Aspose.Font for C++](../../)

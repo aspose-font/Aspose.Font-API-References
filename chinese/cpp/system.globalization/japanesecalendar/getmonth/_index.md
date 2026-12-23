@@ -25,7 +25,7 @@ int System::Globalization::JapaneseCalendar::GetMonth(DateTime time) const overr
 
 传入时间点中的月份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [JapaneseCalendar](../)

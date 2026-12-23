@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetEra 方法"
 linktitle: "GetEra"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TaiwanCalendar::GetEra 方法。获取指定时间点的时代（C++）。"
+description: "System::Globalization::TaiwanCalendar::GetEra 方法。获取指定时间点的纪元（C++）。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.globalization/taiwancalendar/getera/
@@ -25,7 +25,7 @@ int System::Globalization::TaiwanCalendar::GetEra(DateTime time) const override
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [TaiwanCalendar](../)

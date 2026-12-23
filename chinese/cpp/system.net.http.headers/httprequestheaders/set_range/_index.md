@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_Range 方法"
 linktitle: "set_Range"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range 方法。在 C++ 中设置 ''Range'' 标头的值。"
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range 方法。 在 C++ 中设置 ''Range'' 头的值。"
 type: docs
 weight: 4600
 url: /zh/cpp/system.net.http.headers/httprequestheaders/set_range/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-设置 'Range' 标头的值。
+设置 '[Range](../../../system/range/)' 头的值。
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<RangeHeaderValue\> | 必须设置的值。 |
+| value | System::SharedPtr\<RangeHeaderValue\> | 必须设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RangeHeaderValue](../../rangeheadervalue/)

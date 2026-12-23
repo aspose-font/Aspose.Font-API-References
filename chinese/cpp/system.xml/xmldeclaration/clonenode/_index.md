@@ -25,7 +25,7 @@ SharedPtr<XmlNode> System::Xml::XmlDeclaration::CloneNode(bool deep) override
 
 克隆的节点。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlNode](../../xmlnode/)

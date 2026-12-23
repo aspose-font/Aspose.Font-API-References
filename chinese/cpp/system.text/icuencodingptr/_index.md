@@ -2,9 +2,9 @@
 title: "System::Text::ICUEncodingPtr typedef"
 linktitle: "ICUEncodingPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncodingPtr typedef。C++ 中的 ICU 编码指针。"
+description: "System::Text::ICUEncodingPtr typedef. C++ 中的 ICU 编码指针。"
 type: docs
-weight: 3200
+weight: 3500
 url: /zh/cpp/system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef
@@ -16,7 +16,7 @@ ICU 编码指针。
 typedef System::SharedPtr< ICUEncoding > System::Text::ICUEncodingPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Text](../)
 * Library [Aspose.Font for C++](../../)

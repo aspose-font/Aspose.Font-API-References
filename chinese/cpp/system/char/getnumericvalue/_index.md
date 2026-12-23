@@ -1,5 +1,5 @@
 ---
-title: "System::Char::GetNumericValue method"
+title: "System::Char::GetNumericValue 方法"
 linktitle: "GetNumericValue"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Char::GetNumericValue 方法。将指定的 UTF-16 字符转换为 C++ 中的双精度浮点数值。"
@@ -19,13 +19,13 @@ static double System::Char::GetNumericValue(char_t c)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| c | char_t | 待转换的 UTF-16 字符 |
+| c | char_t | 要转换的 UTF-16 字符 |
 
 ### ReturnValue
 
 指定字符的数值表示。
 
-## 另见
+## 另请参阅
 
 * Class [Char](../)
 * Namespace [System](../../)

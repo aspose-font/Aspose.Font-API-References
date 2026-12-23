@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::VerifyHash 方法"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyHash 方法。C++ 中检查数据签名。"
+description: "System::Security::Cryptography::ECDsaBotan::VerifyHash 方法。检查数据签名，在 C++ 中。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.security.cryptography/ecdsabotan/verifyhash/
@@ -26,7 +26,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 
 如果签名有效则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [ECDsaBotan](../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::get_Head 方法"
 linktitle: "get_Head"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMethod::get_Head 方法。返回 C++ 中的 ''HEAD'' HTTP 方法。"
+description: "System::Net::Http::HttpMethod::get_Head 方法. 返回 ''HEAD'' HTTP 方法（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http/httpmethod/get_head/
@@ -19,12 +19,11 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Head()
 
 ### ReturnValue
 
-'HEAD' HTTP 方法。
+‘HEAD’ HTTP 方法。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

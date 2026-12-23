@@ -21,7 +21,7 @@ System::SharedPtr<HttpContent> System::Net::Http::HttpResponseMessage::get_Conte
 
 HTTP 响应的内容。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContent](../../httpcontent/)

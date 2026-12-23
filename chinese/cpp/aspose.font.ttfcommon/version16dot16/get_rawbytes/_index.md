@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes method"
+title: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes 方法"
 linktitle: "get_RawBytes"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes 方法。获取 Version16Dot16 版本号的所有原始位，作为大小为 4 字节的字节数组（C++）。"
+description: "Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes 方法。获取 Version16Dot16 版本号的所有原始位，作为大小为 4 字节的字节数组（适用于 C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/aspose.font.ttfcommon/version16dot16/get_rawbytes/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttfcommon/version16dot16/get_rawbytes/
 System::ArrayPtr<uint8_t> Aspose::Font::TtfCommon::Version16Dot16::get_RawBytes()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Version16Dot16](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/umalquracalendar/umalquracalendar/
 System::Globalization::UmAlQuraCalendar::UmAlQuraCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [UmAlQuraCalendar](../)
 * Namespace [System::Globalization](../../)

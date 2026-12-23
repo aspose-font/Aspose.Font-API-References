@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstorage/
 ## TtfMaxpTable::get_MaxStorage method
 
 
-获取 uint16 maxStorage 的存储区位置数量。
+获取存储区位置的数量，即 uint16 maxStorage。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStorage() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfMaxpTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

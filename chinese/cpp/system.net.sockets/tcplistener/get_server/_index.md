@@ -24,7 +24,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::get_Server()
 
 
 返回底层网络套接字。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

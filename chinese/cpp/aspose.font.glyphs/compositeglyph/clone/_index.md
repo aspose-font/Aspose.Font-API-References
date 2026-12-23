@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph::Clone 方法"
-linktitle: "克隆"
+title: "Aspose::Font::Glyphs::CompositeGlyph::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Glyphs::CompositeGlyph::Clone 方法。返回 C++ 中字形的副本。"
+description: "Aspose::Font::Glyphs::CompositeGlyph::Clone method. 返回 C++ 中字形的副本。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.glyphs/compositeglyph/clone/
@@ -21,7 +21,7 @@ System::SharedPtr<System::Object> Aspose::Font::Glyphs::CompositeGlyph::Clone() 
 
 复制自 [Glyph](../../glyph/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

@@ -2,7 +2,7 @@
 title: "System::SmartPtr::begin 方法"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::SmartPtr::begin 方法。用于底层集合的 begin() 方法的访问器。仅当 SmartPtr_ 是具有 begin() 方法的特化类型时在 C++ 中编译通过。"
+description: "System::SmartPtr::begin 方法。用于底层集合的 begin() 方法的访问器。仅当 SmartPtr_ 是具有 begin() 方法的特化类型时才会在 C++ 中编译。"
 type: docs
 weight: 300
 url: /zh/cpp/system/smartptr/begin/
@@ -21,7 +21,7 @@ template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::be
 
 指向集合起始位置的迭代器
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -40,7 +40,7 @@ template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<
 
 指向集合起始位置的迭代器
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../)
 * Namespace [System](../../)

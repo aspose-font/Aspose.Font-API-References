@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::IEnumerator 类"
 linktitle: "IEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::IEnumerator 类。可用于遍历某些元素的枚举器接口。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Collections::Generic::IEnumerator 类。可用于遍历某些元素的枚举器接口。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 2300
+weight: 2400
 url: /zh/cpp/system.collections.generic/ienumerator/
 ---
 ## IEnumerator class
 
 
-可用于遍历某些元素的枚举器接口。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+可用于遍历某些元素的枚举器接口。此类的对象只能通过 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 template<typename T>class IEnumerator : public virtual System::IDisposable,
@@ -26,13 +26,13 @@ template<typename T>class IEnumerator : public virtual System::IDisposable,
 
 | 方法 | 描述 |
 | --- | --- |
-| [AsVirtualizedIterator](./asvirtualizediterator/)() | 准备迭代器以供 VirtualizedIterator 类使用。 |
+| [AsVirtualizedIterator](./asvirtualizediterator/)() | 准备供 VirtualizedIterator 类使用的迭代器。 |
 | [CloneIterator](./cloneiterator/)() const override | 克隆当前迭代器。 |
 | virtual [Current](./current/)() const | 获取当前元素。 |
 | virtual [get_Current](./get_current/)() const | 获取当前元素。 |
 | [IEnumerator](./ienumerator/)() |  |
 | [IncrementIterator](./incrementiterator/)() override | 将迭代器向前移动一步。 |
-| [InitializeIterator](./initializeiterator/)() override | 执行第一次 [MoveNext()](./movenext/) 调用，并准备枚举器对象供 VirtualizedIterator 使用。 |
+| [InitializeIterator](./initializeiterator/)() override | 执行第一次 [MoveNext()](./movenext/) 调用，并准备供 VirtualizedIterator 使用的枚举器对象。 |
 | [MarkOwnedByVirtualizedIterator](./markownedbyvirtualizediterator/)() | 标记由虚拟化迭代器拥有的枚举器。 |
 | virtual [MoveNext](./movenext/)() | 将枚举器移动到下一个元素。如果之前未引用任何元素，则将引用设置为第一个可用元素。如果已到达容器末尾，则不执行任何操作。 |
 | virtual [Reset](./reset/)() | 将枚举器重置到第一个元素之前的位置。 |
@@ -55,7 +55,7 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // 创建 List 类实例。
+  // 创建 List 类的实例。
   auto collection = MakeObject<List<int>>();
 
   // 填充列表。
@@ -83,7 +83,7 @@ This code example produces the following output:
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [IDisposable](../../system/idisposable/)
 * Namespace [System::Collections::Generic](../)

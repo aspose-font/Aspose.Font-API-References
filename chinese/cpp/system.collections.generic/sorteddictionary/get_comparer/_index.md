@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::get_Comparer 方法"
 linktitle: "get_Comparer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionary::get_Comparer 方法。获取用于在 C++ 中对 SortedDictionary<TKey,TValue> 元素进行排序的 IComparer<TKey>。"
+description: "System::Collections::Generic::SortedDictionary::get_Comparer 方法。获取用于对 SortedDictionary<TKey,TValue> 元素进行排序的 IComparer<TKey>（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.collections.generic/sorteddictionary/get_comparer/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionary/get_comparer/
 SharedPtr<System::Collections::Generic::IComparer<TKey>> System::Collections::Generic::SortedDictionary<TKey, TValue>::get_Comparer() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)

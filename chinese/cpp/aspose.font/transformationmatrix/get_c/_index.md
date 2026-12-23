@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/transformationmatrix/get_c/
 double Aspose::Font::TransformationMatrix::get_C() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)

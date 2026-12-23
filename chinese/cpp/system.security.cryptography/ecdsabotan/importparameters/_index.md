@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::ImportParameters 方法"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::ImportParameters 方法。C++ 中从数据结构导入所有参数。"
+description: "System::Security::Cryptography::ECDsaBotan::ImportParameters 方法。从数据结构导入所有参数，在 C++ 中。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/ecdsabotan/importparameters/
@@ -19,9 +19,9 @@ void System::Security::Cryptography::ECDsaBotan::ImportParameters(const ECParame
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | const ECParameters\& | 用于导入参数的结构。 |
+| 参数 | const ECParameters\& | 用于导入参数的结构体。 |
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)

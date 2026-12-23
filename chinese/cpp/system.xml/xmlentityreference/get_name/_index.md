@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntityReference::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlEntityReference::get_Name 方法。 在 C++ 中返回节点的名称。"
+description: "System::Xml::XmlEntityReference::get_Name 方法。在 C++ 中返回节点的名称。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlentityreference/get_name/
@@ -21,7 +21,7 @@ String System::Xml::XmlEntityReference::get_Name() override
 
 引用的实体名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntityReference](../)

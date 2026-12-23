@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffontmetrics/set_typodescender/
 void Aspose::Font::Ttf::TtfFontMetrics::set_TypoDescender(double value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfFontMetrics](../)
 * Namespace [Aspose::Font::Ttf](../../)

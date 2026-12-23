@@ -16,7 +16,7 @@ url: /zh/cpp/system/func/~func/
 System::Func<Args>::~Func()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Func](../)
 * Namespace [System](../../)

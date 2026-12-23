@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/cookie/get_domainimplicit/
 ## Cookie::get_DomainImplicit method
 
 
-获取一个值，指示域是否为隐式。
+获取指示域是否隐式的值。
 
 ```cpp
 bool System::Net::Cookie::get_DomainImplicit()
@@ -21,7 +21,7 @@ bool System::Net::Cookie::get_DomainImplicit()
 
 一个指示域是否隐式的值。
 
-## 另见
+## 另请参阅
 
 * Class [Cookie](../)
 * Namespace [System::Net](../../)

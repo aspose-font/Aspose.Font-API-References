@@ -4,7 +4,7 @@ linktitle: "RunSynchronously"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Threading::Tasks::Task::RunSynchronously 方法。在 C++ 中在当前线程上同步运行任务。"
 type: docs
-weight: 2000
+weight: 2100
 url: /zh/cpp/system.threading.tasks/task/runsynchronously/
 ---
 ## Task::RunSynchronously() method
@@ -17,7 +17,7 @@ void System::Threading::Tasks::Task::RunSynchronously()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::RunSynchronously()
 ## Task::RunSynchronously(const SharedPtr\<TaskScheduler\>\&) method
 
 
-使用指定的调度器同步运行任务。
+使用指定的调度程序同步运行任务。
 
 ```cpp
 void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskScheduler> &scheduler)
@@ -36,7 +36,7 @@ void System::Threading::Tasks::Task::RunSynchronously(const SharedPtr<TaskSchedu
 | --- | --- | --- |
 | scheduler | const SharedPtr\<TaskScheduler\>\& | 用于执行的调度程序 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../../taskscheduler/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile 方法"
 linktitle: "SetOutputChannelColorProfile"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile 方法。C++ 中未实现。"
+description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile 方法。未在 C++ 中实现。"
 type: docs
 weight: 2100
 url: /zh/cpp/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/
@@ -17,7 +17,7 @@ void System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile(con
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [ColorAdjustType](../../coloradjusttype/)

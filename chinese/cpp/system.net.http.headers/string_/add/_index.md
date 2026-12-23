@@ -1,6 +1,6 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add 方法"
-linktitle: "Add"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add method"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add 方法。向集合中添加元素（C++）。"
 type: docs
@@ -19,9 +19,9 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Add(
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const String\& | 用于添加。 |
+| item | const String\& | 添加。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [String >](../)

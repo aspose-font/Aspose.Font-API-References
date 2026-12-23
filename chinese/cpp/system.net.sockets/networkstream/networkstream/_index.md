@@ -19,9 +19,9 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的套接字。 |
+| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的 socket。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)
@@ -40,10 +40,10 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的套接字。 |
+| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的 socket。 |
 | ownsSocket | bool | 一个值，用于指示当该值为 true 时，当前实例是否获取对指定套接字的所有权。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)
@@ -62,11 +62,11 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的套接字。 |
-| 访问 | System::IO::FileAccess | 指定在指定套接字上分配给实例的访问类型。 |
+| 套接字 | System::SharedPtr\<System::Net::Sockets::Socket\> | 用于发送和接收数据的 socket。 |
+| 访问 | System::IO::FileAccess | 指定分配给实例的对指定套接字的访问类型。 |
 | ownsSocket | bool | 一个值，用于指示当该值为 true 时，当前实例是否获取对指定套接字的所有权。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../../socket/)

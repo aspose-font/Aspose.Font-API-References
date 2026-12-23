@@ -19,9 +19,9 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::IsNull() const
 
 ### ReturnValue
 
-如果委托集合为空则为 true，否则为 false
+如果委托集合为空则为 True，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

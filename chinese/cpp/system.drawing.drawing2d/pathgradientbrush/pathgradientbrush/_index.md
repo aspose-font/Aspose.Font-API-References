@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush 构造函数"
 linktitle: "PathGradientBrush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush 构造函数。构造 PathGradientBrush 类的新实例（C++）。"
+description: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush 构造函数。构造一个新的 PathGradientBrush 类实例（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ## PathGradientBrush::PathGradientBrush(const ArrayPtr\<Point\>\&, WrapMode) constructor
 
 
-构造 [PathGradientBrush](../) 类的新实例。
+构造一个新的 [PathGradientBrush](../) 类实例。
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<Point> &points, WrapMode wrapMode=WrapMode::Clamp)
@@ -19,10 +19,10 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | const ArrayPtr\<Point\>\& | 包含路径顶点的数组 |
+| points | const ArrayPtr\<Point\>\& | 一个包含路径顶点的数组 |
 | wrapMode | WrapMode | 指定由正在创建的对象表示的画笔绘制的填充应如何平铺 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Point](../../../system.drawing/point/)
@@ -42,13 +42,13 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| points | const ArrayPtr\<PointF\>\& | 包含路径顶点的数组 |
+| points | const ArrayPtr\<PointF\>\& | 一个包含路径顶点的数组 |
 | wrapMode | WrapMode | 指定由正在创建的对象表示的画笔绘制的填充应如何平铺 |
 ## 备注
 
 
-构造 [PathGradientBrush](../) 类的新实例。
-## 另见
+构造一个新的 [PathGradientBrush](../) 类实例。
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PointF](../../../system.drawing/pointf/)
@@ -59,7 +59,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 ## PathGradientBrush::PathGradientBrush(const SharedPtr\<GraphicsPath\>\&) constructor
 
 
-构造 [PathGradientBrush](../) 类的新实例。
+构造一个新的 [PathGradientBrush](../) 类实例。
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr<GraphicsPath> &path)
@@ -68,9 +68,9 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | const SharedPtr\<GraphicsPath\>\& | 一个 [GraphicsPath](../../graphicspath/) 对象，指定由正在创建的对象填充的路径 |
+| path | const SharedPtr\<GraphicsPath\>\& | 一个 [GraphicsPath](../../graphicspath/) 对象，指定由正在创建的对象填充的路径。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GraphicsPath](../../graphicspath/)

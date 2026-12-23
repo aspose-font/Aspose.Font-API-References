@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName 方法"
 linktitle: "set_ItemTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName 方法。设置此模式（或由指定命名空间指示的其他模式）中定义的内置数据类型或 simpleType 元素的名称，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName 方法。设置在此模式（或由指定命名空间指示的其他模式）中定义的内置数据类型或 simpleType 元素的名称，适用于 C++。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtypename/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName(const Shared
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

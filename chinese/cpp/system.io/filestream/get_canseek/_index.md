@@ -19,9 +19,9 @@ bool System::IO::FileStream::get_CanSeek() const override
 
 ### ReturnValue
 
-如果流支持定位则为 true；否则为 false。
+如果流支持定位，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

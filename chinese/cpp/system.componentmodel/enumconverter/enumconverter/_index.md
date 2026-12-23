@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::EnumConverter 构造函数"
 linktitle: "EnumConverter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::EnumConverter::EnumConverter 构造函数. C++ 中的 RTTI 信息。"
+description: "System::ComponentModel::EnumConverter::EnumConverter 构造函数。C++ 中的 RTTI 信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.componentmodel/enumconverter/enumconverter/
@@ -20,7 +20,7 @@ System::ComponentModel::EnumConverter::EnumConverter(const System::TypeInfo &typ
 
 
 初始化 [EnumConverter](../) 对象；未实现。
-## 另见
+## 另请参阅
 
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [EnumConverter](../)

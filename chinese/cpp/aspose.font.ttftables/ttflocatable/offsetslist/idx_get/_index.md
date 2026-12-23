@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get 方法。获取 C++ 中通过索引的偏移。"
+description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get 方法。根据索引获取偏移（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttftables/ttflocatable/offsetslist/idx_get/
@@ -21,7 +21,7 @@ uint32_t Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::idx_get(int32_t ind
 | --- | --- | --- |
 | 索引 | int32_t | 偏移索引。 |
 
-## 另见
+## 另请参阅
 
 * Class [OffsetsList](../)
 * Class [TtfLocaTable](../../)

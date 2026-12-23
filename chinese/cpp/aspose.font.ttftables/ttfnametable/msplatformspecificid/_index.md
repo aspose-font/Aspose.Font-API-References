@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId 枚举"
+title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId enum"
 linktitle: "MSPlatformSpecificId"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId 枚举。表示 Microsoft 平台的 PlatformSpecificId 枚举（在 C++ 中）。"
+description: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId enum. 表示 C++ 中 Microsoft 平台的 PlatformSpecificId 枚举。"
 type: docs
 weight: 1500
 url: /zh/cpp/aspose.font.ttftables/ttfnametable/msplatformspecificid/
@@ -20,9 +20,9 @@ enum class MSPlatformSpecificId
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 符号 | 0 | 符号 MS PlatformSpecificId。 |
-| Unicode_BMP_UCS2 | 1 | Unicode BMP（UCS2）MS PlatformSpecificId。 |
-| ShiftJIS | 2 | ShiftJIS MS PlatformSpecificId。 |
+| Symbol | 0 | Symbol MS PlatformSpecificId. |
+| Unicode_BMP_UCS2 | 1 | Unicode BMP (UCS2) MS PlatformSpecificId. |
+| ShiftJIS | 2 | ShiftJIS MS PlatformSpecificId. |
 | PRC | 3 | PRC MS PlatformSpecificId. |
 | Big5 | 4 | Big5 MS PlatformSpecificId. |
 | Wansung | 5 | Wansung MS PlatformSpecificId. |
@@ -32,7 +32,7 @@ enum class MSPlatformSpecificId
 | Reserved3 | 9 | Reserved3 MS PlatformSpecificId. |
 | Unicode_UCS4 | 10 | Unicode UCS4 MS PlatformSpecificId. |
 
-## 另见
+## 另请参阅
 
 * Class [TtfNameTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

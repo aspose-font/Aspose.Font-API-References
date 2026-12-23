@@ -2,7 +2,7 @@
 title: "System::Globalization::HebrewCalendar::ToDateTime 方法"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::HebrewCalendar::ToDateTime 方法。从组件在 C++ 中构建 DateTime 对象。"
+description: "System::Globalization::HebrewCalendar::ToDateTime 方法。根据组件构造 DateTime 对象（在 C++ 中）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.globalization/hebrewcalendar/todatetime/
@@ -21,17 +21,17 @@ virtual DateTime System::Globalization::Calendar::ToDateTime(int year, int month
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
-| 小时 | int | 小时. |
-| 分钟 | int | 分钟. |
-| 秒 | int | 秒. |
-| 毫秒 | int | 毫秒. |
+| 天 | int | 天。 |
+| 小时 | int | 小时。 |
+| 分钟 | int | 分钟。 |
+| 秒 | int | 秒。 |
+| 毫秒 | int | 毫秒。 |
 
 ### ReturnValue
 
 [DateTime](../../../system/datetime/) object that has specified components.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [HebrewCalendar](../)
@@ -51,18 +51,18 @@ DateTime System::Globalization::HebrewCalendar::ToDateTime(int year, int month, 
 | --- | --- | --- |
 | 年份 | int | 年份。 |
 | 月份 | int | 月份。 |
-| 天 | int | 天. |
-| 小时 | int | 小时. |
-| 分钟 | int | 分钟. |
-| 秒 | int | 秒. |
-| 毫秒 | int | 毫秒. |
+| 天 | int | 天。 |
+| 小时 | int | 小时。 |
+| 分钟 | int | 分钟。 |
+| 秒 | int | 秒。 |
+| 毫秒 | int | 毫秒。 |
 | 纪元 | int | 纪元。 |
 
 ### ReturnValue
 
 [DateTime](../../../system/datetime/) object that has specified components.
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [HebrewCalendar](../)

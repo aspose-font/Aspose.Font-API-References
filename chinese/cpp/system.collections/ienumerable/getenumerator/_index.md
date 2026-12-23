@@ -20,7 +20,7 @@ virtual SharedPtr<System::Collections::IEnumerator> System::Collections::IEnumer
 
 
 返回一个遍历集合的枚举器。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../ienumerator/)

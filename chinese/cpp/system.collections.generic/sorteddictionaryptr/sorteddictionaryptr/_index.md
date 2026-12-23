@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr 构造函数"
 linktitle: "SortedDictionaryPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr 构造函数。构造 C++ 中的空指针。"
+description: "System::Collections::Generic::SortedDictionaryPtr::SortedDictionaryPtr 构造函数。 在 C++ 中构造空指针。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/sorteddictionaryptr/sorteddictionaryptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sorteddictionaryptr/sorteddictionaryptr/
 System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedDictionaryPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -33,9 +33,9 @@ System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | 指向的 [Dictionary](../../dictionary/)。 |
+| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | [Dictionary](../../dictionary/) 用于指向。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SortedDictionary](../../sorteddictionary/)

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::ToServerString 方法"
 linktitle: "ToServerString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::ToServerString 方法。将当前实例序列化为 C++ 中的字符串表示。"
+description: "System::Net::Cookie::ToServerString 方法。将当前实例序列化为 C++ 中的字符串表示形式。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.net/cookie/toserverstring/
@@ -19,9 +19,9 @@ String System::Net::Cookie::ToServerString()
 
 ### ReturnValue
 
-当前实例的字符串表示。
+当前实例的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

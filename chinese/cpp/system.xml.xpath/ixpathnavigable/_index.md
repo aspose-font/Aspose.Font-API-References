@@ -21,7 +21,7 @@ class IXPathNavigable : public virtual System::Object
 | 方法 | 描述 |
 | --- | --- |
 | virtual [CreateNavigator](./createnavigator/)() | 返回一个新的 [XPathNavigator](../xpathnavigator/) 对象。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Xml::XPath](../)

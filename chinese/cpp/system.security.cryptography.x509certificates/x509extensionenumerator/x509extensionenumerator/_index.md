@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator 构造函数"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator 构造函数。在 C++ 中创建枚举器。"
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator 构造函数。C++ 中创建枚举器。"
 type: docs
 weight: 100
 url: /zh/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/x509extensionenumerator/
@@ -19,9 +19,9 @@ System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509E
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 集合 | const SharedPtr\<X509ExtensionCollection\>\& | 要遍历的集合。 |
+| 集合 | const SharedPtr\<X509ExtensionCollection\>\& | 用于遍历的集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X509ExtensionCollection](../../x509extensioncollection/)

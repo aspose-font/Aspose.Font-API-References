@@ -19,9 +19,9 @@ static void System::Globalization::CultureInfo::set_CurrentCulture(const Culture
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const CultureInfoPtr\& | 要设置的区域。 |
+| value | const CultureInfoPtr\& | 要设置的区域信息。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [CultureInfoPtr](../../cultureinfoptr/)
 * Class [CultureInfo](../)

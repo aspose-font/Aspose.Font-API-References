@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/size/gethashcode/
 ## Size::GetHashCode method
 
 
-返回当前对象的哈希码。
+返回当前对象的哈希代码。
 
 ```cpp
 int32_t System::Drawing::Size::GetHashCode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

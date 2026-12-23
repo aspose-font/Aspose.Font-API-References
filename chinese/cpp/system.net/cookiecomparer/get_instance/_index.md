@@ -23,11 +23,10 @@ static System::SharedPtr<CookieComparer> System::Net::CookieComparer::get_Instan
 ## 备注
 
 
-一种 'singleton' 实现。始终返回此类的同一实例。
-## 另见
+单例实现。始终返回此类的同一实例。
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieComparer](../)
 * Class [CookieComparer](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

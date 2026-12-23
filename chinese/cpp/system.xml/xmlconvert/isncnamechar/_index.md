@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::IsNCNameChar 方法"
 linktitle: "IsNCNameChar"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlConvert::IsNCNameChar 方法。检查传入的字符是否为 C++ 中有效的非冒号字符类型。"
+description: "System::Xml::XmlConvert::IsNCNameChar 方法。检查传入的字符是否是 C++ 中有效的非冒号字符类型。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml/xmlconvert/isncnamechar/
@@ -25,7 +25,7 @@ static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
 
 **true** if the character is a valid non-colon character type; otherwise, **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XmlConvert](../)
 * Namespace [System::Xml](../../)

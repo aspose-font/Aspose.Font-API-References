@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http/httpresponsemessage/ensuresuccessstatuscode/
 ## HttpResponseMessage::EnsureSuccessStatusCode method
 
 
-检查状态码。当状态码不属于 2xx 时，将抛出 [HttpRequestException](../../httprequestexception/)。
+检查状态码。 [HttpRequestException](../../httprequestexception/) 当状态码不属于 2xx 时将被抛出。
 
 ```cpp
 System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode()
@@ -21,10 +21,9 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpResponseMessage::E
 
 当前实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpResponseMessage](../)
 * Class [HttpResponseMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

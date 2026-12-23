@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo 构造函数"
 linktitle: "DateTimeFormatInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo 构造函数。默认构造函数，在 C++ 中构造不变的格式信息。"
+description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo 构造函数. 默认构造函数，在 C++ 中构造不变的格式信息。"
 type: docs
 weight: 100
 url: /zh/cpp/system.globalization/datetimeformatinfo/datetimeformatinfo/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/datetimeformatinfo/
 System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)

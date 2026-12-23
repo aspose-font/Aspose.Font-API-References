@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/texturebrush/~texturebrush/
 virtual System::Drawing::TextureBrush::~TextureBrush()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TextureBrush](../)
 * Namespace [System::Drawing](../../)

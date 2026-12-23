@@ -7,22 +7,22 @@ type: docs
 weight: 100
 url: /zh/cpp/aspose.font.sources/fontdefinition/fontdefinition/
 ---
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 创建多文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -31,22 +31,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/)。 |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -54,22 +54,22 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) 流源。 |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) 流源。 |
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -77,23 +77,23 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) 文件扩展名。 |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) 流源。 |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) 文件扩展名。 |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) 流源。 |
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../../aspose.font/fonttype/)
 * Class [String](../../../system/string/)
@@ -102,24 +102,24 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(Aspose::Font::FontType fon
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 创建多文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | [Font](../../../aspose.font/font/) 名称。 |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Postscript [Font](../../../aspose.font/font/) 名称。 |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | [Font](../../../aspose.font/font/) 名称。 |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Postscript [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
@@ -129,24 +129,24 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::SharedPtr\<MultiLanguageString\>, System::SharedPtr\<MultiLanguageString\>, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::SharedPtr\<MultiLanguageString\>\&, const System::SharedPtr\<MultiLanguageString\>\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 创建多文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLanguageString> fontNames, System::SharedPtr<MultiLanguageString> postscriptNames, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::SharedPtr<MultiLanguageString> &fontNames, const System::SharedPtr<MultiLanguageString> &postscriptNames, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontNames | System::SharedPtr\<MultiLanguageString\> | [Font](../../../aspose.font/font/) 名称。 |
-| postscriptNames | System::SharedPtr\<MultiLanguageString\> | Postscript [Font](../../../aspose.font/font/) 名称。 |
+| fontNames | const System::SharedPtr\<MultiLanguageString\>\& | [Font](../../../aspose.font/font/) 名称。 |
+| postscriptNames | const System::SharedPtr\<MultiLanguageString\>\& | Postscript [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/)。 |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
@@ -155,23 +155,23 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::SharedPtr<MultiLan
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) 名称。 |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/)。 |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FontType](../../../aspose.font/fonttype/)
@@ -180,24 +180,24 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, Aspose::Font::FontType, System::String, System::SharedPtr\<StreamSource\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, Aspose::Font::FontType, const System::String\&, const System::SharedPtr\<StreamSource\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, Aspose::Font::FontType fontType, System::String fileExtension, System::SharedPtr<StreamSource> streamSource)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, Aspose::Font::FontType fontType, const System::String &fileExtension, const System::SharedPtr<StreamSource> &streamSource)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) 名称。 |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) 文件扩展名。 |
-| streamSource | System::SharedPtr\<StreamSource\> | [Font](../../../aspose.font/font/) 流源。 |
+| fileExtension | const System::String\& | [Font](../../../aspose.font/font/) 文件扩展名。 |
+| streamSource | const System::SharedPtr\<StreamSource\>\& | [Font](../../../aspose.font/font/) 流源。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FontType](../../../aspose.font/fonttype/)
@@ -206,24 +206,24 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, A
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\&) constructor
 
 
 创建多文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::ArrayPtr<System::SharedPtr<FontFileDefinition>> fileDefinitions)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::ArrayPtr<System::SharedPtr<FontFileDefinition>> &fileDefinitions)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) 名称。 |
-| postscriptName | System::String | Postscript [Font](../../../aspose.font/font/) 名称。 |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) 名称。 |
+| postscriptName | const System::String\& | Postscript [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinitions | System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\> | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
+| fileDefinitions | const System::ArrayPtr\<System::SharedPtr\<FontFileDefinition\>\>\& | 包含 [FontFileDefinition](../../fontfiledefinition/) 对象的数组。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FontType](../../../aspose.font/fonttype/)
@@ -233,24 +233,24 @@ Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, S
 * Class [FontDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontDefinition::FontDefinition(System::String, System::String, Aspose::Font::FontType, System::SharedPtr\<FontFileDefinition\>) constructor
+## FontDefinition::FontDefinition(const System::String\&, const System::String\&, Aspose::Font::FontType, const System::SharedPtr\<FontFileDefinition\>\&) constructor
 
 
 创建单文件 [Font](../../../aspose.font/font/) 定义。
 
 ```cpp
-Aspose::Font::Sources::FontDefinition::FontDefinition(System::String fontName, System::String postscriptName, Aspose::Font::FontType fontType, System::SharedPtr<FontFileDefinition> fileDefinition)
+Aspose::Font::Sources::FontDefinition::FontDefinition(const System::String &fontName, const System::String &postscriptName, Aspose::Font::FontType fontType, const System::SharedPtr<FontFileDefinition> &fileDefinition)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) 名称。 |
-| postscriptName | System::String | Postscript [Font](../../../aspose.font/font/) 名称。 |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) 名称。 |
+| postscriptName | const System::String\& | Postscript [Font](../../../aspose.font/font/) 名称。 |
 | fontType | Aspose::Font::FontType | [Font](../../../aspose.font/font/) 类型。 |
-| fileDefinition | System::SharedPtr\<FontFileDefinition\> | [FontFileDefinition](../../fontfiledefinition/)。 |
+| fileDefinition | const System::SharedPtr\<FontFileDefinition\>\& | [FontFileDefinition](../../fontfiledefinition/). |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [FontType](../../../aspose.font/fonttype/)

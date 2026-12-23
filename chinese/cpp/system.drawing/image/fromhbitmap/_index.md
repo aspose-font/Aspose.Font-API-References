@@ -2,15 +2,15 @@
 title: "System::Drawing::Image::FromHbitmap 方法"
 linktitle: "FromHbitmap"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::FromHbitmap 方法。使用 C++ 从指定的 GDI 位图构建一个 Bitmap 对象。"
+description: "System::Drawing::Image::FromHbitmap 方法。构造一个 Bitmap 对象，使用指定的 GDI 位图，使用 C++。"
 type: docs
-weight: 2800
+weight: 3000
 url: /zh/cpp/system.drawing/image/fromhbitmap/
 ---
 ## Image::FromHbitmap method
 
 
-从指定的 GDI 位图构建一个 [Bitmap](../../bitmap/) 对象。
+构造一个来自指定 GDI 位图的 [Bitmap](../../bitmap/) 对象。
 
 ```cpp
 static SharedPtr<Bitmap> System::Drawing::Image::FromHbitmap(IntPtr hbitmap)
@@ -25,10 +25,9 @@ static SharedPtr<Bitmap> System::Drawing::Image::FromHbitmap(IntPtr hbitmap)
 
 指向已创建的 [Bitmap](../../bitmap/) 对象的共享指针
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../../bitmap/)
 * Class [Image](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

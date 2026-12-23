@@ -17,7 +17,7 @@ void System::Drawing::Graphics::CopyFromScreen(int32_t sourceX, int32_t sourceY,
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Size](../../size/)
 * Enum [CopyPixelOperation](../../copypixeloperation/)
@@ -34,7 +34,7 @@ void System::Drawing::Graphics::CopyFromScreen(Point upperLeftSource, Point uppe
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../point/)
 * Class [Size](../../size/)

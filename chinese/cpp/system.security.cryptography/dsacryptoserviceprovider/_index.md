@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider 类"
 linktitle: "DSACryptoServiceProvider"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider 类。DSA 算法的 CSP 形式。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Security::Cryptography::DSACryptoServiceProvider 类。CSP 形式的 DSA 算法。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/
@@ -36,11 +36,11 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | 检查密钥是否持久化在 CSP 对象中。 |
 | [get_PublicOnly](./get_publiconly/)() const | 检查 CSP 对象中是否仅存在公钥。 |
 | [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | 获取要使用的签名算法。 |
-| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | 检查密钥是否持久化在机器存储区而非用户存储区。 |
+| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | 检查密钥是否持久化在机器存储而非用户存储中。 |
 | [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | 导入包含密钥信息的 blob。未实现。 |
 | [ImportParameters](./importparameters/)(DSAParameters) override | 从数据结构导入所有参数。 |
 | [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | 定义密钥是否持久化在 CSP 对象中。 |
-| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | 定义密钥是否持久化在机器存储区而非用户存储区。 |
+| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | 定义密钥是否持久化在机器存储而非用户存储中。 |
 | [SignData](./signdata/)(const ByteArrayPtr\&) | 计算指定输入值的签名。 |
 | [SignData](./signdata/)(const SharedPtr\<IO::Stream\>\&) | 计算指定输入值的签名。 |
 | [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t) | 计算指定输入值的签名。 |
@@ -54,7 +54,7 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | 验证指定二进制流的签名是否有效。 |
 | [VerifyHash](./verifyhash/)(const ByteArrayPtr\&, const String\&, const ByteArrayPtr\&) | 检查数据签名。 |
 | [VerifySignature](./verifysignature/)(ByteArrayPtr, ByteArrayPtr) override | 验证指定数据的 [DSA](../dsa/) 签名。 |
-## 另见
+## 另请参阅
 
 * Class [DSA](../dsa/)
 * Class [ICspAsymmetricAlgorithm](../icspasymmetricalgorithm/)

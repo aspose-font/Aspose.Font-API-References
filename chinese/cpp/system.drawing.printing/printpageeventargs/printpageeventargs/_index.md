@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/printpageeventargs/printpageeventargs/
 System::Drawing::Printing::PrintPageEventArgs::PrintPageEventArgs(const SharedPtr<Graphics> &, const SharedPtr<Rectangle> &, const SharedPtr<Rectangle> &, const SharedPtr<PageSettings> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Graphics](../../../system.drawing/graphics/)

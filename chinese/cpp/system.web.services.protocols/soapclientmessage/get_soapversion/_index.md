@@ -21,7 +21,7 @@ SoapProtocolVersion System::Web::Services::Protocols::SoapClientMessage::get_Soa
 
 使用的 SOAP 版本。
 
-## 另见
+## 另请参阅
 
 * Enum [SoapProtocolVersion](../../soapprotocolversion/)
 * Class [SoapClientMessage](../)

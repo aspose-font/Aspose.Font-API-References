@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::QueuePtr 类"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::QueuePtr 类。队列指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值传递或通过 const 引用传递给 C++ 函数。"
+description: "System::Collections::Generic::QueuePtr 类。队列指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值或 const 引用的方式传递给 C++ 函数。"
 type: docs
-weight: 3700
+weight: 4200
 url: /zh/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class
@@ -23,7 +23,7 @@ template<typename T>class QueuePtr : public System::SmartPtr<T0>
 | [QueuePtr](./queueptr/)() | 构造空指针。 |
 | [QueuePtr](./queueptr/)(const SharedPtr\<Queue\<T\>\>\&) | 构造指向特定队列的指针。 |
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../system/smartptr/)
 * Namespace [System::Collections::Generic](../)

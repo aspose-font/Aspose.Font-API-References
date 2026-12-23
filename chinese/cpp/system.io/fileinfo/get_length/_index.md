@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_Length method"
+title: "System::IO::FileInfo::get_Length 方法"
 linktitle: "get_Length"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::FileInfo::get_Length 方法。返回文件的大小（字节），单位为字节（C++）。"
+description: "System::IO::FileInfo::get_Length 方法。返回文件的字节大小（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.io/fileinfo/get_length/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/fileinfo/get_length/
 int64_t System::IO::FileInfo::get_Length()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileInfo](../)
 * Namespace [System::IO](../../)

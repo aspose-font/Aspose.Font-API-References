@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::operator= 方法"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::operator= 方法。复制赋值智能指针于 C++。"
+description: "System::DynamicWeakPtr::operator= 方法。在 C++ 中复制赋值智能指针。"
 type: docs
 weight: 200
 url: /zh/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-拷贝赋值智能指针。
+复制赋值智能指针。
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -19,27 +19,26 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | 参数 | 描述 |
 | --- | --- |
-| Q | 源指向对象的类型。 |
+| Q | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | 指向复制赋值来源的指针。 |
+| x | const SmartPtr\<Q\>\& | 指针用于复制赋值的值来源。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-拷贝赋值智能指针。
+复制赋值智能指针。
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,13 +47,13 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | const SmartPtr_\& | 指向复制赋值来源的指针。 |
+| x | const SmartPtr_\& | 指针用于复制赋值的值来源。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
 * Typedef [SmartPtr_](../smartptr_/)
@@ -73,13 +72,13 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| x | SmartPtr_\&& | 指向移动赋值来源的指针。 |
+| x | SmartPtr_\&& | 指针用于移动赋值的值来源。 |
 
 ### ReturnValue
 
 自身引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
 * Typedef [SmartPtr_](../smartptr_/)
@@ -100,7 +99,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std
 
 自身引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
 * Class [DynamicWeakPtr](../)
@@ -124,7 +123,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typ
 
 自身引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
 * Typedef [Pointee_](../../smartptr/pointee_/)

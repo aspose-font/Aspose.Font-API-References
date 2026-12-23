@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo 方法"
 linktitle: "GetNameInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo 方法。获取证书中主题或颁发者的名称（在 C++ 中）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo 方法。获取证书的主题或颁发者名称（C++）。"
 type: docs
-weight: 2100
+weight: 1700
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method
@@ -26,7 +26,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::GetNa
 
 格式化的颁发者或主题名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Enum [X509NameType](../../x509nametype/)

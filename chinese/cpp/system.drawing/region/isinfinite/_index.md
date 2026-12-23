@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::IsInfinite 方法"
 linktitle: "IsInfinite"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Region::IsInfinite 方法。确定当前对象所表示的区域在指定的绘图表面上是否具有无限内部（C++）。"
+description: "System::Drawing::Region::IsInfinite 方法。确定当前对象所表示的区域在指定绘图表面上是否具有无限内部（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.drawing/region/isinfinite/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/region/isinfinite/
 ## Region::IsInfinite method
 
 
-确定当前对象表示的区域在指定绘图表面上是否具有无限内部。
+确定在指定的绘图表面上，当前对象所表示的区域是否内部为无限。
 
 ```cpp
 bool System::Drawing::Region::IsInfinite(const SharedPtr<Graphics> &g) const
@@ -21,10 +21,9 @@ bool System::Drawing::Region::IsInfinite(const SharedPtr<Graphics> &g) const
 | --- | --- | --- |
 | g | const SharedPtr\<Graphics\>\& | 绘图表面 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

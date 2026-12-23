@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader 类"
 linktitle: "XmlTextReader"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader 类。表示一种读取器，可在 C++ 中提供快速、非缓存、前向唯一的 XML 数据访问。"
+description: "System::Xml::XmlTextReader 类。表示一种读取器，提供对 C++ 中 XML 数据的快速、非缓存、仅向前访问。"
 type: docs
 weight: 3900
 url: /zh/cpp/system.xml/xmltextreader/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmltextreader/
 ## XmlTextReader class
 
 
-表示一个读取器，提供对 XML 数据的快速、非缓存、仅向前访问。
+表示一个读取器，提供快速、非缓存、仅向前访问 XML 数据的功能。
 
 ```cpp
 class XmlTextReader : public System::Xml::XmlReader,
@@ -23,11 +23,11 @@ class XmlTextReader : public System::Xml::XmlReader,
 | 方法 | 描述 |
 | --- | --- |
 | [Close](./close/)() override | 将 [XmlReader::get_ReadState](../xmlreader/get_readstate/) 更改为 **Closed**。 |
-| [get_AttributeCount](./get_attributecount/)() override | 返回当前节点的属性数量。 |
+| [get_AttributeCount](./get_attributecount/)() override | 返回当前节点上的属性数量。 |
 | [get_BaseURI](./get_baseuri/)() override | 返回当前节点的基础 URI。 |
 | [get_CanReadBinaryContent](./get_canreadbinarycontent/)() override | 返回一个值，指示 [XmlTextReader](./) 是否实现二进制内容读取方法。 |
 | [get_CanReadValueChunk](./get_canreadvaluechunk/)() override | 返回一个值，指示 [XmlTextReader](./) 是否实现 [XmlReader::ReadValueChunk](../xmlreader/readvaluechunk/) 方法。 |
-| [get_CanResolveEntity](./get_canresolveentity/)() override | 返回一个值，指示此读取器是否能够解析和解析实体。 |
+| [get_CanResolveEntity](./get_canresolveentity/)() override | 返回一个值，指示此读取器是否能够解析并解析实体。 |
 | [get_Depth](./get_depth/)() override | 返回 XML 文档中当前节点的深度。 |
 | [get_DtdProcessing](./get_dtdprocessing/)() | 返回 [DtdProcessing](../dtdprocessing/) 枚举。 |
 | [get_Encoding](./get_encoding/)() | 返回文档的编码。 |
@@ -41,25 +41,25 @@ class XmlTextReader : public System::Xml::XmlReader,
 | [get_LocalName](./get_localname/)() override | 返回当前节点的本地名称。 |
 | [get_Name](./get_name/)() override | 返回当前节点的限定名称。 |
 | [get_Namespaces](./get_namespaces/)() | 返回一个值，指示是否启用命名空间支持。 |
-| [get_NamespaceURI](./get_namespaceuri/)() override | 返回读取器所在节点的命名空间 URI（如 W3C 命名空间规范所定义）。 |
+| [get_NamespaceURI](./get_namespaceuri/)() override | 返回读取器所在节点的命名空间 URI（如 W3C 命名空间规范中所定义）。 |
 | [get_NameTable](./get_nametable/)() override | 返回与此实现关联的 [XmlNameTable](../xmlnametable/)。 |
 | [get_NodeType](./get_nodetype/)() override | 返回当前节点的类型。 |
-| [get_Normalization](./get_normalization/)() | 返回一个值，指示是否规范化空白和属性值。 |
+| [get_Normalization](./get_normalization/)() | 返回一个值，指示是否规范化空白字符和属性值。 |
 | [get_Prefix](./get_prefix/)() override | 返回与当前节点关联的命名空间前缀。 |
 | [get_ProhibitDtd](./get_prohibitdtd/)() | 返回一个值，指示是否允许 DTD 处理。 |
 | [get_QuoteChar](./get_quotechar/)() override | 返回用于包围属性节点值的引号字符。 |
 | [get_ReadState](./get_readstate/)() override | 返回读取器的状态。 |
 | [get_Value](./get_value/)() override | 返回当前节点的文本值。 |
-| [get_WhitespaceHandling](./get_whitespacehandling/)() | 返回一个值，指定空白的处理方式。 |
-| [get_XmlLang](./get_xmllang/)() override | 返回当前的 **xml:lang** 范围。 |
+| [get_WhitespaceHandling](./get_whitespacehandling/)() | 返回一个值，指定空白字符的处理方式。 |
+| [get_XmlLang](./get_xmllang/)() override | 返回当前 **xml:lang** 范围。 |
 | [get_XmlSpace](./get_xmlspace/)() override | 返回当前 **xml:space** 范围。 |
 | [GetAttribute](./getattribute/)(String) override | 返回具有指定名称的属性的值。 |
 | [GetAttribute](./getattribute/)(String, String) override | 返回具有指定本地名称和命名空间 URI 的属性的值。 |
 | [GetAttribute](./getattribute/)(int32_t) override | 返回具有指定索引的属性的值。 |
-| [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) override | 返回一个包含当前作用域内所有命名空间的集合。 |
-| [GetRemainder](./getremainder/)() | 返回缓冲的 XML 的剩余部分。 |
-| [HasLineInfo](./haslineinfo/)() override | 返回一个值，指示该类是否能够返回行信息。 |
-| [LookupNamespace](./lookupnamespace/)(const String\&) override | 解析当前元素作用域中的命名空间前缀。 |
+| [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) override | 返回一个集合，包含当前作用域内的所有命名空间。 |
+| [GetRemainder](./getremainder/)() | 返回缓冲的 XML 剩余部分。 |
+| [HasLineInfo](./haslineinfo/)() override | 返回一个值，指示该类是否可以返回行信息。 |
+| [LookupNamespace](./lookupnamespace/)(const String\&) override | 解析当前元素范围内的命名空间前缀。 |
 | [MoveToAttribute](./movetoattribute/)(String) override | 移动到具有指定名称的属性。 |
 | [MoveToAttribute](./movetoattribute/)(String, String) override | 移动到具有指定本地名称和命名空间 URI 的属性。 |
 | [MoveToAttribute](./movetoattribute/)(int32_t) override | 移动到具有指定索引的属性。 |
@@ -70,7 +70,7 @@ class XmlTextReader : public System::Xml::XmlReader,
 | [ReadAttributeValue](./readattributevalue/)() override | 将属性值解析为一个或多个 **[Text](../../system.text/)**、**EntityReference** 或 **EndEntity** 节点。 |
 | [ReadBase64](./readbase64/)(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) | 解码 Base64 并返回解码后的二进制字节。 |
 | [ReadBinHex](./readbinhex/)(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) | 解码 **BinHex** 并返回解码后的二进制字节。 |
-| [ReadChars](./readchars/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | 将元素的文本内容读取到字符缓冲区中。此方法旨在通过连续调用来读取大规模嵌入文本流。 |
+| [ReadChars](./readchars/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | 将元素的文本内容读取到字符缓冲区中。此方法旨在通过连续调用来读取大规模的嵌入式文本流。 |
 | [ReadContentAsBase64](./readcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | 读取内容并返回 **Base64** 解码后的二进制字节。 |
 | [ReadContentAsBinHex](./readcontentasbinhex/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | 读取内容并返回 **BinHex** 解码后的二进制字节。 |
 | [ReadElementContentAsBase64](./readelementcontentasbase64/)(ArrayPtr\<uint8_t\>, int32_t, int32_t) override | 读取元素并解码 Base64 内容。 |
@@ -80,10 +80,10 @@ class XmlTextReader : public System::Xml::XmlReader,
 | [ResolveEntity](./resolveentity/)() override | 解析 **EntityReference** 节点的实体引用。 |
 | [set_DtdProcessing](./set_dtdprocessing/)(System::Xml::DtdProcessing) | 设置 [DtdProcessing](../dtdprocessing/) 枚举。 |
 | [set_EntityHandling](./set_entityhandling/)(System::Xml::EntityHandling) | 设置一个值，指定读取器如何处理实体。 |
-| [set_Namespaces](./set_namespaces/)(bool) | 设置一个值，指示是否启用命名空间支持。 |
-| [set_Normalization](./set_normalization/)(bool) | 设置一个值，指示是否规范化空白和属性值。 |
+| [set_Namespaces](./set_namespaces/)(bool) | 设置一个值，指示是否进行命名空间支持。 |
+| [set_Normalization](./set_normalization/)(bool) | 设置一个值，指示是否规范化空白字符和属性值。 |
 | [set_ProhibitDtd](./set_prohibitdtd/)(bool) | 设置一个值，指示是否允许 DTD 处理。 |
-| [set_WhitespaceHandling](./set_whitespacehandling/)(System::Xml::WhitespaceHandling) | 设置一个值，指定空白的处理方式。 |
+| [set_WhitespaceHandling](./set_whitespacehandling/)(System::Xml::WhitespaceHandling) | 设置一个值，指定空白字符的处理方式。 |
 | [set_XmlResolver](./set_xmlresolver/)(const SharedPtr\<System::Xml::XmlResolver\>\&) | 设置用于解析 DTD 引用的 [XmlResolver](../xmlresolver/)。 |
 | [Skip](./skip/)() override | 跳过当前节点的子节点。 |
 | [XmlTextReader](./xmltextreader/)(const SharedPtr\<IO::Stream\>\&) | 使用指定的流初始化 [XmlTextReader](./) 类的新实例。 |
@@ -111,7 +111,7 @@ class XmlTextReader : public System::Xml::XmlReader,
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../xmlreader/)
 * Class [IXmlLineInfo](../ixmllineinfo/)

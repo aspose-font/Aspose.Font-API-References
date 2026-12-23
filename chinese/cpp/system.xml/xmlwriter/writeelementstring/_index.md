@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteElementString 方法"
 linktitle: "WriteElementString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteElementString 方法。在 C++ 中写入具有指定本地名称、命名空间 URI 和数值的元素。"
+description: "System::Xml::XmlWriter::WriteElementString 方法。 在 C++ 中写入具有指定本地名称、命名空间 URI 和值的元素。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.xml/xmlwriter/writeelementstring/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlwriter/writeelementstring/
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&) method
 
 
-写入具有指定本地名称、命名空间 URI 和数值的元素。
+写出具有指定本地名称、命名空间 URI 和数值的元素。
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &localName, const String &ns, const String &value)
@@ -21,9 +21,9 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | --- | --- | --- |
 | localName | const String\& | 元素的本地名称。 |
 | ns | const String\& | 要与元素关联的命名空间 URI。 |
-| 值 | const String\& | 元素的数值。 |
+| value | const String\& | 元素的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlWriter](../)
@@ -32,7 +32,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 ## XmlWriter::WriteElementString(const String\&, const String\&) method
 
 
-写入具有指定本地名称和数值的元素。
+写出具有指定本地名称和数值的元素。
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &localName, const String &value)
@@ -42,9 +42,9 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | localName | const String\& | 元素的本地名称。 |
-| 值 | const String\& | 元素的数值。 |
+| value | const String\& | 元素的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlWriter](../)
@@ -53,7 +53,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 ## XmlWriter::WriteElementString(const String\&, const String\&, const String\&, const String\&) method
 
 
-写入具有指定前缀、本地名称、命名空间 URI 和数值的元素。
+写出具有指定前缀、本地名称、命名空间 URI 和数值的元素。
 
 ```cpp
 void System::Xml::XmlWriter::WriteElementString(const String &prefix, const String &localName, const String &ns, const String &value)
@@ -62,12 +62,12 @@ void System::Xml::XmlWriter::WriteElementString(const String &prefix, const Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 前缀 | const String\& | 元素的前缀。 |
+| prefix | const String\& | 元素的前缀。 |
 | localName | const String\& | 元素的本地名称。 |
 | ns | const String\& | 元素的命名空间 URI。 |
-| 值 | const String\& | 元素的数值。 |
+| value | const String\& | 元素的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlWriter](../)

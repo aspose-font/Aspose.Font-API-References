@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set method"
+title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set 方法"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set 方法。在 C++ 中获取/设置指定索引处的字符串。"
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set 方法。获取/设置 C++ 中指定索引处的字符串。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_set/
@@ -19,10 +19,10 @@ virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set(in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | int32_t | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而不是 SID |
-| 值 | System::String | String |
+| 索引 | int32_t | 字符串的索引，索引指的是 CFF INDEX 结构中的序号，而非 SID |
+| value | System::String | 字符串 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringIndexDataProvider](../)

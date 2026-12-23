@@ -13,10 +13,10 @@ url: /zh/cpp/system.net.sockets/socketexception/
 
 
 ```cpp
-using System::Net::Sockets::SocketException =  System::ExceptionWrapper<Details_SocketException>
+using System::Net::Sockets::SocketException = System::ExceptionWrapper<Details_SocketException>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Net::Sockets](../)
 * Library [Aspose.Font for C++](../../)

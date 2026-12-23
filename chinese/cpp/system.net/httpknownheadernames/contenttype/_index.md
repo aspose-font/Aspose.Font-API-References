@@ -10,13 +10,13 @@ url: /zh/cpp/system.net/httpknownheadernames/contenttype/
 ## ContentType field
 
 
-该 'Content-Type' 标头名称。
+'Content-Type' 标头名称。
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentType
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HttpKnownHeaderNames](../)
 * Namespace [System::Net](../../)

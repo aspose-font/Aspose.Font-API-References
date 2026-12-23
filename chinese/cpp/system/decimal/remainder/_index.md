@@ -10,7 +10,7 @@ url: /zh/cpp/system/decimal/remainder/
 ## Decimal::Remainder method
 
 
-计算将两个 [Decimal](../) 值相除后的余数。
+计算在将两个 [Decimal](../) 值相除后的余数。
 
 ```cpp
 static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
@@ -26,9 +26,8 @@ static Decimal System::Decimal::Remainder(const Decimal &d1, const Decimal &d2)
 
 将 **d1** 除以 **d2** 后的余数。
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

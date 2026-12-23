@@ -23,9 +23,9 @@ bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Objec
 
 ### ReturnValue
 
-bool 为 true 表示对象是一个 [ValueTask](../) 并且等于此实例；否则为 false。
+bool 如果对象是 [ValueTask](../) 并且等于此实例则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -44,15 +44,14 @@ bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | ValueTask | 与此实例比较的另一个 [ValueTask](../)。 |
+| other | ValueTask | 用于与此实例比较的另一个 [ValueTask](../)。 |
 
 ### ReturnValue
 
-bool 为 true 表示实例相等；否则为 false。
+bool 如果实例相等则为 True；否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::operator== 方法"
+title: "System::WeakPtr::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::WeakPtr::operator== 方法。检查弱指针在 C++ 中是否为 null。"
+description: "System::WeakPtr::operator== method. 在 C++ 中，检查弱指针是否为空。"
 type: docs
 weight: 500
 url: /zh/cpp/system/weakptr/operator==/
@@ -19,9 +19,9 @@ bool System::WeakPtr<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-如果弱指针为 null 则为 true，否则为 false。
+如果弱指针为空则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../)
 * Namespace [System](../../)

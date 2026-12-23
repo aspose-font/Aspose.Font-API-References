@@ -1,6 +1,6 @@
 ---
 title: "System::Text::EncoderReplacementFallbackBuffer::Fallback 方法"
-linktitle: "Fallback"
+linktitle: "回退"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Text::EncoderReplacementFallbackBuffer::Fallback 方法。处理 C++ 中的编码失败。"
 type: docs
@@ -24,9 +24,9 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 ### ReturnValue
 
-如果提供了替换字符串且非空，则为 true；否则为 false。
+如果提供了替换字符串且不为空，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)
@@ -49,9 +49,9 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 ### ReturnValue
 
-如果提供了替换字符串且非空，则为 true；否则为 false。
+如果提供了替换字符串且不为空，则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [EncoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

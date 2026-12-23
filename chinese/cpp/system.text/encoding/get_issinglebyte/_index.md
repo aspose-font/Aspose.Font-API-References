@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_IsSingleByte 方法"
 linktitle: "get_IsSingleByte"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::Encoding::get_IsSingleByte 方法。检查在 C++ 中的编码是否为单字节。"
+description: "System::Text::Encoding::get_IsSingleByte 方法。检查编码在 C++ 中是否为单字节。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.text/encoding/get_issinglebyte/
@@ -21,7 +21,7 @@ virtual bool System::Text::Encoding::get_IsSingleByte()
 
 如果单个字符编码为单字节则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Encoding](../)
 * Namespace [System::Text](../../)

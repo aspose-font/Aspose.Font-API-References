@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xpath/xpathnavigator/get_typedvalue/
 ## XPathNavigator::get_TypedValue method
 
 
-将当前节点作为最合适类型的装箱对象返回。
+返回当前节点作为最合适类型的装箱对象。
 
 ```cpp
 SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_TypedValue() override
@@ -21,10 +21,9 @@ SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_TypedValue() override
 
 当前节点作为最合适类型的装箱对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

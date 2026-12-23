@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/unicodeencoding/getpreamble/
 ## UnicodeEncoding::GetPreamble method
 
 
-返回表示编码的字节序列（例如 BOM）。
+返回表示该编码的字节序列（例如 BOM）。
 
 ```cpp
 ArrayPtr<uint8_t> System::Text::UnicodeEncoding::GetPreamble() override
@@ -21,7 +21,7 @@ ArrayPtr<uint8_t> System::Text::UnicodeEncoding::GetPreamble() override
 
 字节序列前导。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UnicodeEncoding](../)

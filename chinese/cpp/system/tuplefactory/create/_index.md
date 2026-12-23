@@ -2,7 +2,7 @@
 title: "System::TupleFactory::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TupleFactory::Create method。创建一个新的 C++ 元组对象。"
+description: "System::TupleFactory::Create 方法。创建一个新的元组对象（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system/tuplefactory/create/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/tuplefactory/create/
 template<typename ...> static SharedPtr<Tuple<Args...>> System::TupleFactory::Create(Args... args)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Tuple](../../tuple/)
@@ -32,7 +32,7 @@ template<typename ...> static SharedPtr<Tuple<Args...>> System::TupleFactory::Cr
 template<typename T1,typename T2,typename T3,typename T4,typename T5,typename T6,typename T7,typename TRest> static SharedPtr<Tuple<T1, T2, T3, T4, T5, T6, T7, SharedPtr<Tuple<TRest>>>> System::TupleFactory::Create(T1 item1, T2 item2, T3 item3, T4 item4, T5 item5, T6 item6, T7 item7, TRest rest)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Tuple](../../tuple/)

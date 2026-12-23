@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::Ptr 类型别名"
+title: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInclude::Ptr 类型别名。此别名是 C++ 中指向该类实例的共享指针。"
+description: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef。此别名是该类实例的共享指针，在 C++ 中。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemainclude/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml.schema/xmlschemainclude/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInclude::Ptr =  SharedPtr<XmlSchemaInclude>
+using System::Xml::Schema::XmlSchemaInclude::Ptr = SharedPtr<XmlSchemaInclude>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaInclude](../)
 * Namespace [System::Xml::Schema](../../)

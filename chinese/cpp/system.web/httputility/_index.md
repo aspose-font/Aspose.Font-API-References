@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility 类"
 linktitle: "HttpUtility"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpUtility 类。服务类，用于在 C++ 中对 URL 部分进行十六进制转义片段的编码和解码。"
+description: "System::Web::HttpUtility 类。该服务类在 C++ 中对 URL 部分进行十六进制转义片段的编码和解码。"
 type: docs
 weight: 300
 url: /zh/cpp/system.web/httputility/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web/httputility/
 ## HttpUtility class
 
 
-对 URL 部分进行十六进制转义片段的编码和解码的服务类。
+服务类，用于对 URL 部分进行编码和解码，使用十六进制转义片段。
 
 ```cpp
 class HttpUtility : public System::Object
@@ -43,7 +43,7 @@ class HttpUtility : public System::Object
 | static [UrlEncodeToBytes](./urlencodetobytes/)(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) | 编码 URI 片段。 |
 | static [UrlEncodeUnicode](./urlencodeunicode/)(const String\&) | 使用 Unicode 编码 URI 片段。 |
 | static [UrlEncodeUnicodeToBytes](./urlencodeunicodetobytes/)(const String\&) | 使用 Unicode 编码 URI 片段。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Web](../)

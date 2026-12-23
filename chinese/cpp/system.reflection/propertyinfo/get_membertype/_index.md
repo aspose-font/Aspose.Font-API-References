@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::get_MemberType 方法"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::PropertyInfo::get_MemberType 方法。获取一个 MemberTypes 值，指示此成员在 C++ 中是属性。"
+description: "System::Reflection::PropertyInfo::get_MemberType 方法。 在 C++ 中获取一个 MemberTypes 值，指示此成员是属性。"
 type: docs
 weight: 200
 url: /zh/cpp/system.reflection/propertyinfo/get_membertype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.reflection/propertyinfo/get_membertype/
 virtual MemberTypes System::Reflection::PropertyInfo::get_MemberType() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [MemberTypes](../../membertypes/)
 * Class [PropertyInfo](../)

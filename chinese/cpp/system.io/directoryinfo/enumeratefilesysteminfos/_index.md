@@ -2,7 +2,7 @@
 title: "System::IO::DirectoryInfo::EnumerateFileSystemInfos 方法"
 linktitle: "EnumerateFileSystemInfos"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos 方法。返回一个可枚举集合，包含当前对象所表示的目录中的所有文件和目录（C++）。"
+description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos 方法。返回一个可枚举集合，包含当前对象所代表目录中的所有文件和目录（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
@@ -10,16 +10,15 @@ url: /zh/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
 ## DirectoryInfo::EnumerateFileSystemInfos() method
 
 
-返回一个可枚举集合，包含当前对象表示的目录中所有的文件和子目录。
+返回一个可枚举的集合，包含当前对象表示的目录中所有文件和子目录。
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -40,12 +39,11 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 
 ### ReturnValue
 
-可枚举的共享指针集合，指向表示名称匹配 **searchPattern** 的已找到文件和目录的 [FileSystemInfo](../../filesysteminfo/) 对象。
+一个可枚举的集合，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到的文件和目录。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -64,16 +62,15 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | searchPattern | const String\& | 要搜索的文件和目录的名称模式 |
-| searchOption | SearchOption | 指定搜索是仅在当前对象表示的目录中进行，还是在以该目录为根的整个目录树中进行 |
+| searchOption | SearchOption | 指定搜索是仅在当前对象所表示的目录中进行，还是在以该目录为根的整个目录树中进行。 |
 
 ### ReturnValue
 
-可枚举的共享指针集合，指向表示名称匹配 **searchPattern** 的已找到文件和目录的 [FileSystemInfo](../../filesysteminfo/) 对象。
+一个可枚举的集合，包含指向 [FileSystemInfo](../../filesysteminfo/) 对象的共享指针，这些对象表示名称匹配 **searchPattern** 的已找到的文件和目录。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

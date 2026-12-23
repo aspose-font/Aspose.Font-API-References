@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath 构造函数"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath 构造函数。构造一个表示指定路径的 GraphicsPath 对象的新实例（C++）。"
+description: "System::Drawing::Drawing2D::GraphicsPath::GraphicsPath 构造函数。构造一个新的 GraphicsPath 对象实例，该对象表示 C++ 中指定的路径。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/graphicspath/
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-构造一个新的 [GraphicsPath](../) 对象实例，用于表示指定的路径。
+构造一个新的 [GraphicsPath](../) 对象实例，该对象表示指定的路径。
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -19,11 +19,11 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | const ArrayPtr\<Point\>\& | 一个数组，包含指定路径的点，该路径将由正在创建的对象表示。 |
-| 类型 | const ArrayPtr\<uint8_t\>\& | 一个数组，包含指定 **pts** 数组中相应点类型的值。 |
-| fillMode | FillMode | 指定正在创建的对象所表示的闭合路径的内部应如何填充。 |
+| pts | const ArrayPtr\<Point\>\& | 一个数组，包含指定要由正在创建的对象表示的路径的点 |
+| 类型 | const ArrayPtr\<uint8_t\>\& | 一个数组，包含 **pts** 数组中对应点类型的值 |
+| fillMode | FillMode | 指定创建的对象所表示的闭合路径内部应如何填充 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Point](../../../system.drawing/point/)
@@ -34,7 +34,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<Point> &pt
 ## GraphicsPath::GraphicsPath(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) constructor
 
 
-构造一个新的 [GraphicsPath](../) 对象实例，用于表示指定的路径。
+构造一个新的 [GraphicsPath](../) 对象实例，该对象表示指定的路径。
 
 ```cpp
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &pts, const ArrayPtr<uint8_t> &types, FillMode fillMode=FillMode::Alternate)
@@ -43,11 +43,11 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &p
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pts | const ArrayPtr\<PointF\>\& | 一个数组，包含指定路径的点，该路径将由正在创建的对象表示。 |
-| 类型 | const ArrayPtr\<uint8_t\>\& | 一个数组，包含指定 **pts** 数组中相应点类型的值。 |
-| fillMode | FillMode | 指定正在创建的对象所表示的闭合路径的内部应如何填充。 |
+| pts | const ArrayPtr\<PointF\>\& | 一个数组，包含指定要由正在创建的对象表示的路径的点 |
+| 类型 | const ArrayPtr\<uint8_t\>\& | 一个数组，包含 **pts** 数组中对应点类型的值 |
+| fillMode | FillMode | 指定创建的对象所表示的闭合路径内部应如何填充 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PointF](../../../system.drawing/pointf/)
@@ -64,7 +64,7 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const ArrayPtr<PointF> &p
 System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(const SkPath &path)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)
@@ -81,9 +81,9 @@ System::Drawing::Drawing2D::GraphicsPath::GraphicsPath(FillMode fillMode=FillMod
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fillMode | FillMode | 指定正在创建的对象所表示的闭合路径的内部应如何填充。 |
+| fillMode | FillMode | 指定创建的对象所表示的闭合路径内部应如何填充 |
 
-## 另见
+## 另请参阅
 
 * Enum [FillMode](../../fillmode/)
 * Class [GraphicsPath](../)

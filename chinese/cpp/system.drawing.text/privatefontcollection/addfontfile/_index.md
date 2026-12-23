@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.text/privatefontcollection/addfontfile/
 ## PrivateFontCollection::AddFontFile method
 
 
-从指定文件中添加字体到集合中。
+从指定文件将字体添加到集合中。
 
 ```cpp
 void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &filename)
@@ -19,9 +19,9 @@ void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &fil
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filename | const String\& | 包含要添加的字体的文件路径 |
+| filename | const String\& | 包含要添加的字体的文件的路径 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PrivateFontCollection](../)

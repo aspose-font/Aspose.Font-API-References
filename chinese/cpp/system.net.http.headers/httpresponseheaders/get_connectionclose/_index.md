@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_connectionclose/
 ## HttpResponseHeaders::get_ConnectionClose method
 
 
-获取一个值，指示 'Connection' 标头的值是否包含 'Close'。
+获取一个值，用于指示 'Connection' 头部的值是否包含 'Close'。
 
 ```cpp
 Nullable<bool> System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose()
@@ -21,7 +21,7 @@ Nullable<bool> System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionCl
 
 当 'Connection' 头的值包含 'Close' 时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [HttpResponseHeaders](../)

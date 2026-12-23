@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::WriteSubtree 方法"
 linktitle: "WriteSubtree"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::WriteSubtree 方法。将当前节点及其子节点流式写入 C++ 中指定的 XmlWriter 对象。"
+description: "System::Xml::XPath::XPathNavigator::WriteSubtree 方法。将当前节点及其子节点流式写入在 C++ 中指定的 XmlWriter 对象。"
 type: docs
 weight: 8200
 url: /zh/cpp/system.xml.xpath/xpathnavigator/writesubtree/
@@ -19,9 +19,9 @@ virtual void System::Xml::XPath::XPathNavigator::WriteSubtree(SharedPtr<XmlWrite
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| writer | SharedPtr\<XmlWriter\> | 要流式写入的 [XmlWriter](../../../system.xml/xmlwriter/) 对象。 |
+| writer | SharedPtr\<XmlWriter\> | 用于流式写入的 [XmlWriter](../../../system.xml/xmlwriter/) 对象。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)

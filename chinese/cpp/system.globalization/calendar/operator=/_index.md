@@ -16,9 +16,8 @@ url: /zh/cpp/system.globalization/calendar/operator=/
 Calendar & System::Globalization::Calendar::operator=(const Calendar &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [Calendar](../)
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

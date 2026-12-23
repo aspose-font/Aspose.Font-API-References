@@ -19,13 +19,13 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | const int32_t | 获取字段名称的索引。 |
+| index | const int32_t | 使用 [Index](../../../system/index/) 获取字段的名称。 |
 
 ### ReturnValue
 
 指定索引处的字段名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [IDataRecord](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/propertyitem/set_id/
 ## PropertyItem::set_Id method
 
 
-设置当前对象表示的属性的 ID。
+设置当前对象所表示属性的 ID。
 
 ```cpp
 void System::Drawing::Imaging::PropertyItem::set_Id(int32_t value)
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::PropertyItem::set_Id(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 要设置的值 |
+| value | int32_t | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [PropertyItem](../)
 * Namespace [System::Drawing::Imaging](../../)

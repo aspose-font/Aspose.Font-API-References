@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/taskawaiter/taskawaiter/
 System::Runtime::CompilerServices::TaskAwaiter::TaskAwaiter(const TaskPtr &task)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TaskPtr](../../../system/taskptr/)
 * Class [TaskAwaiter](../)

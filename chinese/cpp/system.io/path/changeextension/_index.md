@@ -19,14 +19,14 @@ static String System::IO::Path::ChangeExtension(const String &path, const String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 文件路径 |
-| 扩展名 | const String\& | 要替换 **path** 中扩展名的扩展名 |
+| path | const String\& | 文件路径 |
+| 扩展名 | const String\& | 用于替换 **path** 中的扩展名的扩展名 |
 
 ### ReturnValue
 
 **path** with extension replaced with **extension**
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Path](../)

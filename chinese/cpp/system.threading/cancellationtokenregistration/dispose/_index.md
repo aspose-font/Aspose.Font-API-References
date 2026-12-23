@@ -22,7 +22,7 @@ void System::Threading::CancellationTokenRegistration::Dispose()
 
 安全地多次调用此方法——后续调用不会产生任何影响。
 
-## 另见
+## 另请参阅
 
 * Class [CancellationTokenRegistration](../)
 * Namespace [System::Threading](../../)

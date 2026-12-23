@@ -19,10 +19,10 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 笔 | const SharedPtr\<Pen\>\& | 绘制矩形时使用的笔 |
+| 笔 | const SharedPtr\<Pen\>\& | 绘制矩形时使用的笔。 |
 | rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) 用于绘制的矩形数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)
@@ -43,10 +43,10 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 笔 | const SharedPtr\<Pen\>\& | 绘制矩形时使用的笔 |
+| 笔 | const SharedPtr\<Pen\>\& | 绘制矩形时使用的笔。 |
 | rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) 用于绘制的矩形数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

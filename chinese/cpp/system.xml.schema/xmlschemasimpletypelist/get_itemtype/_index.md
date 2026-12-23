@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType 方法"
 linktitle: "get_ItemType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType 方法。返回由基值指定的类型派生的 simpleType 元素，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType 方法。返回由基值指定的类型派生出的 simpleType 元素，适用于 C++。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemasimpletypelist/get_itemtype/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeList::get
 
 simple type 元素的项类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

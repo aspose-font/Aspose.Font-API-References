@@ -23,12 +23,11 @@ SharedPtr<Object> System::Globalization::DateTimeFormatInfo::GetFormat(const Typ
 
 ### ReturnValue
 
-如果不可用，则为 Formatter 或 null。
+如果不可用，则返回格式化程序或 null。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph 类"
+title: "Aspose::Font::Glyphs::CompositeGlyph class"
 linktitle: "CompositeGlyph"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Glyphs::CompositeGlyph 类。表示 C++ 中的字体复合字形。"
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.glyphs/compositeglyph/
 ## CompositeGlyph class
 
 
-表示字体复合字形。
+表示一个字体复合字形。
 
 ```cpp
 class CompositeGlyph : public Aspose::Font::Glyphs::Glyph
@@ -22,7 +22,7 @@ class CompositeGlyph : public Aspose::Font::Glyphs::Glyph
 | --- | --- |
 | [Clone](./clone/)() override | 返回字形的副本。 |
 | [get_Components](./get_components/)() const | 获取组件列表。 |
-## 另见
+## 另请参阅
 
 * Class [Glyph](../glyph/)
 * Namespace [Aspose::Font::Glyphs](../)

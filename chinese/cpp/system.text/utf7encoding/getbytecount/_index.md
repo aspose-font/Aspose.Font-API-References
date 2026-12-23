@@ -25,7 +25,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -51,7 +51,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -76,7 +76,7 @@ int System::Text::UTF7Encoding::GetByteCount(const char_t *chars, int count) ove
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
@@ -93,13 +93,13 @@ virtual int System::Text::Encoding::GetByteCount(const String &s)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| s | const String\& | [String](../../../system/string/) 用于编码。 |
+| s | const String\& | 用于编码的 [String](../../../system/string/)。 |
 
 ### ReturnValue
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [UTF7Encoding](../)
@@ -125,7 +125,7 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
@@ -150,7 +150,7 @@ virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char
 
 所需缓冲区大小。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

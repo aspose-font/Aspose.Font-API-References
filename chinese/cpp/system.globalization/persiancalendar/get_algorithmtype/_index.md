@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::get_AlgorithmType 方法"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::PersianCalendar::get_AlgorithmType 方法。在 C++ 中获取算法类型。"
+description: "System::Globalization::PersianCalendar::get_AlgorithmType 方法。获取算法类型（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/persiancalendar/get_algorithmtype/
@@ -19,9 +19,9 @@ CalendarAlgorithmType System::Globalization::PersianCalendar::get_AlgorithmType(
 
 ### ReturnValue
 
-指示日历构建方式的值。
+表示日历构建方式的值。
 
-## 另见
+## 另请参阅
 
 * Enum [CalendarAlgorithmType](../../calendaralgorithmtype/)
 * Class [PersianCalendar](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.text/icuencoder/reset/
 virtual void System::Text::ICUEncoder::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ICUEncoder](../)
 * Namespace [System::Text](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHttpClientProtocol 类"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol class"
 linktitle: "SoapHttpClientProtocol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol 类。当使用 SOAP 时，客户端代理服务必须继承此类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol 类。当使用 SOAP 时，客户端代理服务必须继承此类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 900
 url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.web.services.protocols/soaphttpclientprotocol/
 ## SoapHttpClientProtocol class
 
 
-当使用 SOAP 时，客户端代理服务必须继承此类。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+客户端代理服务在使用 SOAP 时必须继承此类。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class SoapHttpClientProtocol : public System::Web::Services::Protocols::HttpWebClientProtocol
@@ -25,7 +25,12 @@ class SoapHttpClientProtocol : public System::Web::Services::Protocols::HttpWebC
 | [InitializeSerializers](./initializeserializers/)(const System::TypeInfo\&, System::SharedPtr\<System::Xml::Serialization::XmlSerializerImplementation\>, String) | 初始化内部字段。 |
 | [set_SoapVersion](./set_soapversion/)(SoapProtocolVersion) | 设置 SOAP 版本。 |
 | [SoapHttpClientProtocol](./soaphttpclientprotocol/)() | 构造一个新实例。 |
-## 另见
+## 字段
+
+| 字段 | 描述 |
+| --- | --- |
+| [uri](../webclientprotocol/uri/) | XML [Web](../../system.web/) 服务的 URI。 |
+## 另请参阅
 
 * Class [HttpWebClientProtocol](../httpwebclientprotocol/)
 * Namespace [System::Web::Services::Protocols](../)

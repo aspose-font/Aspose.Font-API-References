@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::SortedList::Enumerator 类"
-linktitle: "枚举器"
+linktitle: "Enumerator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::Enumerator 类。 用于遍历列表的枚举器类。 此类的对象只能使用 System::MakeObject() 函数分配。 切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。 始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Collections::Generic::SortedList::Enumerator 类。用于遍历列表的枚举器类。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
 weight: 2600
 url: /zh/cpp/system.collections.generic/sortedlist/enumerator/
@@ -26,7 +26,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<map_t, 
 | 类型定义 | 描述 |
 | --- | --- |
 | [EnumeratorType](./enumeratortype/) | [Enumerator](./) 类型别名。 |
-## 另见
+## 另请参阅
 
 * Class [SimpleEnumerator](../../simpleenumerator/)
 * Class [SortedList](../)

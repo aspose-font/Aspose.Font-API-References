@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo 类"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::ProcessStartInfo 类。描述进程启动参数。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Diagnostics::ProcessStartInfo 类。描述进程启动参数。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
 type: docs
 weight: 400
 url: /zh/cpp/system.diagnostics/processstartinfo/
@@ -30,9 +30,9 @@ class ProcessStartInfo : public System::Object
 | [get_UseShellExecute](./get_useshellexecute/)() const | 获取 UseShellExecute 属性。 |
 | [get_WindowStyle](./get_windowstyle/)() const | 获取窗口样式。 |
 | [get_WorkingDirectory](./get_workingdirectory/)() const | 获取进程的工作目录。 |
-| [ProcessStartInfo](./processstartinfo/)() | 创建空的启动信息对象。 |
-| [ProcessStartInfo](./processstartinfo/)(const String\&) | 创建启动信息对象。 |
-| [ProcessStartInfo](./processstartinfo/)(const String\&, const String\&) | 创建启动信息对象。 |
+| [ProcessStartInfo](./processstartinfo/)() | 创建空的 start info 对象。 |
+| [ProcessStartInfo](./processstartinfo/)(const String\&) | 创建 start info 对象。 |
+| [ProcessStartInfo](./processstartinfo/)(const String\&, const String\&) | 创建 start info 对象。 |
 | [set_Arguments](./set_arguments/)(const String\&) | 设置进程参数。 |
 | [set_CreateNoWindow](./set_createnowindow/)(bool) | 设置 NoWindow 属性。 |
 | [set_FileName](./set_filename/)(const String\&) | 设置进程文件名。 |
@@ -42,7 +42,7 @@ class ProcessStartInfo : public System::Object
 | [set_UseShellExecute](./set_useshellexecute/)(bool) | 设置 UseShellExecute 属性。 |
 | [set_WindowStyle](./set_windowstyle/)(ProcessWindowStyle) | 设置窗口样式。 |
 | [set_WorkingDirectory](./set_workingdirectory/)(const String\&) | 设置进程的工作目录。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Diagnostics](../)

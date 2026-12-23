@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_QualifiedName 方法"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName 方法。返回从此类型的 **Name** 属性构建的类型的限定名称。这是 C++ 中的后模式编译值。"
+description: "System::Xml::Schema::XmlSchemaType::get_QualifiedName 方法。返回从此类型的 **Name** 属性构建的类型的限定名称。这是在 C++ 中的后模式编译值。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.xml.schema/xmlschematype/get_qualifiedname/
@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaType::get_QualifiedNam
 
 ### ReturnValue
 
-从此类型的 **Name** 属性构建的类型的 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)。
+该 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) 用于从此类型的 **Name** 属性构建的类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

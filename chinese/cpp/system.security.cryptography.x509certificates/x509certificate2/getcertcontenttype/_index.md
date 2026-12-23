@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType 方法"
 linktitle: "GetCertContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType 方法。获取指定字节数组中包含的证书类型（C++）。"
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType 方法。获取在 C++ 中指定的字节数组中包含的证书类型。"
 type: docs
-weight: 3100
+weight: 2500
 url: /zh/cpp/system.security.cryptography.x509certificates/x509certificate2/getcertcontenttype/
 ---
 ## X509Certificate2::GetCertContentType(const ByteArrayPtr\&) method
@@ -25,7 +25,7 @@ static X509ContentType System::Security::Cryptography::X509Certificates::X509Cer
 
 X.509 证书的类型。
 
-## 另见
+## 另请参阅
 
 * Enum [X509ContentType](../../x509contenttype/)
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
@@ -50,7 +50,7 @@ static X509ContentType System::Security::Cryptography::X509Certificates::X509Cer
 
 X.509 证书的类型。
 
-## 另见
+## 另请参阅
 
 * Enum [X509ContentType](../../x509contenttype/)
 * Class [String](../../../system/string/)

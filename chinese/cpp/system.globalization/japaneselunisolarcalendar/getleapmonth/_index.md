@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth 方法"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth 方法。RTTI 信息（在 C++ 中）。"
+description: "System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth 方法。RTTI 信息在 C++ 中。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/japaneselunisolarcalendar/getleapmonth/
@@ -16,7 +16,7 @@ RTTI 信息。
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -38,9 +38,9 @@ int System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth(int year, int
 
 ### ReturnValue
 
-指定纪元中指定年份的闰月，如果该年没有闰月则返回 0。
+指定纪元中指定年份的闰月，如果该年没有闰月则为零。
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

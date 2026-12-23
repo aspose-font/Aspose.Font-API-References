@@ -1,6 +1,6 @@
 ---
-title: "System::Resources::ResourceManager::ResourceManager 构造函数"
-linktitle: "ResourceManager"
+title: "System::Resources::ResourceManager::ResourceManager constructor"
+linktitle: "资源管理器"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Resources::ResourceManager::ResourceManager 构造函数。C++ 中的 RTTI 信息。"
 type: docs
@@ -20,12 +20,12 @@ System::Resources::ResourceManager::ResourceManager(const String &baseName, cons
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | baseName | const String\& | 资源文件的根名称。 |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | 拥有资源的程序集。 |
+| 程序集 | const SharedPtr\<Reflection::Assembly\>\& | 拥有资源的程序集。 |
 ## 备注
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

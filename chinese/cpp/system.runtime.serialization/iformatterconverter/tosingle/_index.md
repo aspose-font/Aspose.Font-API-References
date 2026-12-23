@@ -10,7 +10,7 @@ url: /zh/cpp/system.runtime.serialization/iformatterconverter/tosingle/
 ## IFormatterConverter::ToSingle method
 
 
-将一个值转换为 float。
+将值转换为 float。
 
 ```cpp
 virtual float System::Runtime::Serialization::IFormatterConverter::ToSingle(System::SharedPtr<Object> value)=0
@@ -19,16 +19,15 @@ virtual float System::Runtime::Serialization::IFormatterConverter::ToSingle(Syst
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Object\> | 待转换的对象。 |
+| value | System::SharedPtr\<Object\> | 要转换的对象。 |
 
 ### ReturnValue
 
-已转换的值。
+转换后的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

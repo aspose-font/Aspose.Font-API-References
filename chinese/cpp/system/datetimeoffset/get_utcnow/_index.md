@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_UtcNow 方法"
 linktitle: "get_UtcNow"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::get_UtcNow 方法。获取在 C++ 中日期和时间设置为当前 UTC 时间且偏移为 TimeSpan::Zero 的 DateTimeOffset。"
+description: "System::DateTimeOffset::get_UtcNow 方法。获取 DateTimeOffset，其日期和时间设置为当前 UTC 时间，偏移量为 TimeSpan::Zero，使用 C++。"
 type: docs
 weight: 5400
 url: /zh/cpp/system/datetimeoffset/get_utcnow/
@@ -10,15 +10,14 @@ url: /zh/cpp/system/datetimeoffset/get_utcnow/
 ## DateTimeOffset::get_UtcNow method
 
 
-获取日期和时间设置为当前 UTC 时间且偏移为 [TimeSpan::Zero](../../timespan/zero/) 的 [DateTimeOffset](../)。
+获取 [DateTimeOffset](../)，其日期和时间设置为当前 UTC 时间，偏移量为 [TimeSpan::Zero](../../timespan/zero/)。
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::get_UtcNow()
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::SelectDescendants 方法"
 linktitle: "SelectDescendants"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::SelectDescendants 方法。选择当前节点的所有后代节点，这些节点的本地名称和命名空间 URI 在 C++ 中指定。"
+description: "System::Xml::XPath::XPathNavigator::SelectDescendants 方法。选择当前节点的所有后代节点，这些节点具有在 C++ 中指定的本地名称和命名空间 URI。"
 type: docs
 weight: 7400
 url: /zh/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xpath/xpathnavigator/selectdescendants/
 ## XPathNavigator::SelectDescendants(String, String, bool) method
 
 
-选择当前节点的所有具有指定本地名称和命名空间 URI 的后代节点。
+选择当前节点中所有具有指定本地名称和命名空间 URI 的后代节点。
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectDescendants(String name, String namespaceURI, bool matchSelf)
@@ -19,15 +19,15 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 后代节点的本地名称。 |
-| namespaceURI | String | 后代节点的命名空间 URI。 |
-| matchSelf | bool | **true** 表示在选择中包含上下文节点；否则为 **false**。 |
+| name | 字符串 | 后代节点的本地名称。 |
+| namespaceURI | 字符串 | 后代节点的命名空间 URI。 |
+| matchSelf | bool | **true** 表示在选择中包括上下文节点；否则为 **false**。 |
 
 ### ReturnValue
 
 一个包含所选节点的 [XPathNodeIterator](../../xpathnodeiterator/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
@@ -48,13 +48,13 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | type | XPathNodeType | 后代节点的 [XPathNodeType](../../xpathnodetype/)。 |
-| matchSelf | bool | **true** 表示在选择中包含上下文节点；否则为 **false**。 |
+| matchSelf | bool | **true** 表示在选择中包括上下文节点；否则为 **false**。 |
 
 ### ReturnValue
 
 一个包含所选节点的 [XPathNodeIterator](../../xpathnodeiterator/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)

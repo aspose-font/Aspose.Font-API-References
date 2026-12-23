@@ -2,15 +2,15 @@
 title: "System::Text::StringBuilder::set_Length 方法"
 linktitle: "set_Length"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::StringBuilder::set_Length 方法。截断或扩展 C++ 中的字符串构建器至指定长度。"
+description: "System::Text::StringBuilder::set_Length 方法。将字符串构建器截断或扩展到指定长度（C++）。"
 type: docs
-weight: 1700
+weight: 1800
 url: /zh/cpp/system.text/stringbuilder/set_length/
 ---
 ## StringBuilder::set_Length method
 
 
-截断或扩展字符串构建器至指定长度。
+截断或扩展字符串构建器到指定长度。
 
 ```cpp
 void System::Text::StringBuilder::set_Length(int len)
@@ -21,7 +21,7 @@ void System::Text::StringBuilder::set_Length(int len)
 | --- | --- | --- |
 | len | int | 要设置的长度。 |
 
-## 另见
+## 另请参阅
 
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

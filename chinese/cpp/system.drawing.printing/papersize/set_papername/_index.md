@@ -17,7 +17,7 @@ void System::Drawing::Printing::PaperSize::set_PaperName(System::String value)
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PaperSize](../)

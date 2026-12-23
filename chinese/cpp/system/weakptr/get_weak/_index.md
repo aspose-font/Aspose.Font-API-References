@@ -10,7 +10,7 @@ url: /zh/cpp/system/weakptr/get_weak/
 ## WeakPtr::get_weak method
 
 
-获取被引用的对象。断言指针处于弱模式。
+获取引用的对象。断言指针处于弱模式。
 
 ```cpp
 Object * System::WeakPtr<T>::get_weak() const
@@ -19,9 +19,9 @@ Object * System::WeakPtr<T>::get_weak() const
 
 ### ReturnValue
 
-指向被引用对象的原始指针（如果已分配且未过期）或 nullptr。
+指向被引用对象的原始指针（如果已分配且未过期），否则为 nullptr。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../object/)
 * Class [WeakPtr](../)

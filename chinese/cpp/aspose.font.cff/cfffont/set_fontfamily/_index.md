@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.cff/cfffont/set_fontfamily/
 ## CffFont::set_FontFamily method
 
 
-获取 [Font](../../../aspose.font/font/) 族。[Font](../../../aspose.font/font/) 族的设置器尚未实现。
+获取 [Font](../../../aspose.font/font/) 族。 [Font](../../../aspose.font/font/) 族的设置器尚未实现。
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontFamily(System::String value) override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [CffFont](../)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaelement/set_block/
 ## XmlSchemaElement::set_Block method
 
 
-设置 **Block** 派生。
+设置一个 **Block** 派生。
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_Block(XmlSchemaDerivationMethod value)
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaElement::set_Block(XmlSchemaDerivationMethod 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaDerivationMethod | 要设置的值。 |
+| value | XmlSchemaDerivationMethod | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaElement](../)

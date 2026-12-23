@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/curveto/compareto/
 int32_t Aspose::Font::RenderingPath::CurveTo::CompareTo(System::SharedPtr<IPathSegment> segment) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPathSegment](../../ipathsegment/)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method. 返回此类型派生自的内置数据类型或简单类型的名称（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method. 返回此类型在 C++ 中派生自的内置数据类型或简单类型的名称。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypename/
@@ -21,7 +21,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleContentRestricti
 
 基类型的名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

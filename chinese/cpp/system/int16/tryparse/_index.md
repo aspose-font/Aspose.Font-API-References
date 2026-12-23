@@ -16,7 +16,7 @@ url: /zh/cpp/system/int16/tryparse/
 static bool System::Int16::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::CultureInfo> &culture, int16_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -34,7 +34,7 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 static bool System::Int16::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::NumberFormatInfo> &nfi, int16_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -55,16 +55,16 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
-| styles | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，指定数字字符串表示的允许样式。 |
+| value | const String\& | 待转换的字符串。 |
+| 样式 | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，用于指定数字字符串表示的允许样式。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 | result | int16_t\& | 指向存放转换结果的 16 位有符号整数变量的引用。 |
 
 ### ReturnValue
 
-如果转换成功则为 True，否则为 False。
+如果转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -82,7 +82,7 @@ static bool System::Int16::TryParse(const String &value, Globalization::NumberSt
 static bool System::Int16::TryParse(const String &value, Globalization::NumberStyles styles, std::nullptr_t, int16_t &result)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -101,14 +101,14 @@ static bool System::Int16::TryParse(const String &value, int16_t &result)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 | result | int16_t\& | 指向存放转换结果的 16 位有符号整数变量的引用。 |
 
 ### ReturnValue
 
-如果转换成功则为 True，否则为 False。
+如果转换成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int16](../)

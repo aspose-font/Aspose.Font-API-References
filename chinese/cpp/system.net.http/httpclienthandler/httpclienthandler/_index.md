@@ -20,7 +20,7 @@ System::Net::Http::HttpClientHandler::HttpClientHandler()
 
 
 构造一个新实例。
-## 另见
+## 另请参阅
 
 * Class [HttpClientHandler](../)
 * Namespace [System::Net::Http](../../)

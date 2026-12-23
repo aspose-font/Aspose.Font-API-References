@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::Send 方法"
-linktitle: "发送"
+linktitle: "Send"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::Socket::Send 方法。将指定的数据发送到套接字（C++）。"
+description: "System::Net::Sockets::Socket::Send 方法。在 C++ 中将指定数据发送到套接字。"
 type: docs
 weight: 4600
 url: /zh/cpp/system.net.sockets/socket/send/
@@ -25,7 +25,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Socket](../)
@@ -52,7 +52,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -75,13 +75,13 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | size | int32_t | 从 'offset' 参数开始的指定数组中的字节数。 |
 | socketFlags | SocketFlags | 发送行为。 |
-| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配到的输出参数。 |
+| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配的输出参数。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -109,7 +109,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -135,7 +135,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, Soc
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
@@ -160,7 +160,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
@@ -186,7 +186,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -208,13 +208,13 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | size | int32_t | 从 'offset' 参数开始的指定数组中的字节数。 |
 | socketFlags | SocketFlags | 发送行为。 |
-| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配到的输出参数。 |
+| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配的输出参数。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Enum [SocketError](../../socketerror/)
@@ -241,7 +241,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -266,7 +266,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -290,7 +290,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
@@ -316,7 +316,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -338,13 +338,13 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 | offset | int32_t | 指定数组中的字节偏移量。 |
 | size | int32_t | 从 'offset' 参数开始的指定数组中的字节数。 |
 | socketFlags | SocketFlags | 发送行为。 |
-| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配到的输出参数。 |
+| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配的输出参数。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Enum [SocketError](../../socketerror/)
@@ -371,7 +371,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -396,7 +396,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Enum [SocketFlags](../../socketflags/)
 * Class [Socket](../)
@@ -414,13 +414,13 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 必须发送数据的字节数组集合。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 需要发送数据的字节数组集合。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)
@@ -440,14 +440,14 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 必须发送数据的字节数组集合。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 需要发送数据的字节数组集合。 |
 | socketFlags | SocketFlags | 发送行为。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)
@@ -468,15 +468,15 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缓冲区 | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 必须发送数据的字节数组集合。 |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | 需要发送数据的字节数组集合。 |
 | socketFlags | SocketFlags | 发送行为。 |
-| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配到的输出参数。 |
+| errorCode | SocketError\& | 当发送操作失败时，错误代码将被分配的输出参数。 |
 
 ### ReturnValue
 
 已发送字节的数量。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../../system.collections.generic/ilist/)

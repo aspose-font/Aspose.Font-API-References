@@ -10,13 +10,13 @@ url: /zh/cpp/system.web.services/soap/xmlnamespace/
 ## XmlNamespace field
 
 
-属性 'namespace' 的值。
+‘namespace’ 属性的值。
 
 ```cpp
 static const String System::Web::Services::Soap::XmlNamespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

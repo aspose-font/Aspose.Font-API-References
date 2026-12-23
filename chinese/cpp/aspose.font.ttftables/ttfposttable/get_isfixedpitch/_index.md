@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfposttable/get_isfixedpitch/
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_IsFixedPitch()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfPostTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

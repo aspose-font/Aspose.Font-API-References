@@ -25,7 +25,7 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 第一个文本元素。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)
@@ -50,7 +50,7 @@ static String System::Globalization::StringInfo::GetNextTextElement(const String
 
 [Text](../../../system.text/) element at the specified index.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringInfo](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/valuetaskawaiter/get_iscompleted/
 bool System::Runtime::CompilerServices::ValueTaskAwaiter::get_IsCompleted() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ValueTaskAwaiter](../)
 * Namespace [System::Runtime::CompilerServices](../../)

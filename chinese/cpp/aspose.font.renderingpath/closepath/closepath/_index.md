@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::ClosePath::ClosePath 构造函数"
 linktitle: "ClosePath"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::ClosePath::ClosePath 构造函数。初始化 C++ 中的新 ClosePath 对象。"
+description: "Aspose::Font::RenderingPath::ClosePath::ClosePath 构造函数。初始化新的 ClosePath 对象（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.renderingpath/closepath/closepath/
@@ -22,7 +22,7 @@ Aspose::Font::RenderingPath::ClosePath::ClosePath(double x, double y)
 | x | double | 坐标 x。 |
 | y | double | 坐标 y。 |
 
-## 另见
+## 另请参阅
 
 * Class [ClosePath](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

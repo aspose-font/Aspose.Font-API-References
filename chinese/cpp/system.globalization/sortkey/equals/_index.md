@@ -25,10 +25,9 @@ bool System::Globalization::SortKey::Equals(SharedPtr<Object> value) override
 
 如果对象相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SortKey](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_LocalName 方法"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::get_LocalName 方法。返回节点的本地名称（在派生类中重写时）（C++）。"
+description: "System::Xml::XmlNode::get_LocalName 方法。返回节点的本地名称（在 C++ 中的派生类中被重写时）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.xml/xmlnode/get_localname/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_LocalName()=0
 
 ### ReturnValue
 
-删除前缀后的节点名称。例如，**LocalName** 对于元素 **<bk:book>** 为 **book**。
+去除前缀后的节点名称。例如，元素 **<bk:book>** 的 **LocalName** 为 **book**。
 ## 备注
 
 
@@ -29,21 +29,21 @@ virtual String System::Xml::XmlNode::get_LocalName()=0
 | 类型 | 名称 |
 | Attribute | 属性的本地名称。 |
 | CDATA | #cdata-section |
-| Comment | #comment |
-| Document | #document |
-| DocumentFragment | #document-fragment |
-| DocumentType | 文档类型名称。 |
+| 注释 | #comment |
+| 文档 | #document |
+| 文档片段 | #document-fragment |
+| 文档类型 | 文档类型名称。 |
 | Element | 元素的本地名称。 |
 | Entity | 实体的名称。 |
 | EntityReference | 引用的实体名称。 |
-| Notation | 符号名称。 |
+| 标记 | 符号名称。 |
 | ProcessingInstruction | 处理指令的目标。 |
 | Text | #text |
-| Whitespace | #whitespace |
-| SignificantWhitespace | #significant-whitespace |
+| 空白 | #whitespace |
+| 重要空白 | #significant-whitespace |
 | XmlDeclaration | #xml-declaration |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

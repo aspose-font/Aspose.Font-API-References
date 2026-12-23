@@ -28,7 +28,7 @@ System::SharedPtr<System::Object> System::Data::DataRow::idx_get(const int32_t c
 
 
 获取指定列索引处的对象。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

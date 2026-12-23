@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits 方法"
 linktitle: "get_CurrencyDecimalDigits"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits 方法。获取货币小数位数（C++）。"
+description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits 方法。获取 C++ 中的货币小数位数。"
 type: docs
 weight: 300
 url: /zh/cpp/system.globalization/numberformatinfo/get_currencydecimaldigits/
@@ -21,7 +21,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits() const
 
 货币小数位数。
 
-## 另见
+## 另请参阅
 
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

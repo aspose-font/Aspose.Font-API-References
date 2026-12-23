@@ -2,7 +2,7 @@
 title: "System::Web::HttpResponse::set_ContentType 方法"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::HttpResponse::set_ContentType 方法。未在 C++ 中实现。"
+description: "System::Web::HttpResponse::set_ContentType 方法. 在 C++ 中未实现。"
 type: docs
 weight: 900
 url: /zh/cpp/system.web/httpresponse/set_contenttype/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web/httpresponse/set_contenttype/
 void System::Web::HttpResponse::set_ContentType(const String &value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpResponse](../)

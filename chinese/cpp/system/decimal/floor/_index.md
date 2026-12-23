@@ -1,6 +1,6 @@
 ---
 title: "System::Decimal::Floor 方法"
-linktitle: "向下取整"
+linktitle: "Floor"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Decimal::Floor 方法。返回小于或等于指定值的最大整数值（在 C++ 中）。"
 type: docs
@@ -25,9 +25,8 @@ static Decimal System::Decimal::Floor(const Decimal &d)
 
 小于或等于 **d** 的最大整数值
 
-## 另见
+## 另请参阅
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

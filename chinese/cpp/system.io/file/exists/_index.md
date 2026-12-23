@@ -2,7 +2,7 @@
 title: "System::IO::File::Exists 方法"
 linktitle: "Exists"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::File::Exists 方法。确定指定的路径在 C++ 中是否引用了已有文件。"
+description: "System::IO::File::Exists 方法。确定指定路径在 C++ 中是否引用了已存在的文件。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.io/file/exists/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/file/exists/
 ## File::Exists method
 
 
-确定指定路径是否引用了已存在的文件。
+确定指定的路径是否引用了现有文件。
 
 ```cpp
 static bool System::IO::File::Exists(const String &path)
@@ -19,13 +19,13 @@ static bool System::IO::File::Exists(const String &path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 路径 | const String\& | 要测试的路径 |
+| path | const String\& | 要测试的路径 |
 
 ### ReturnValue
 
-如果 **path** 引用的是已有文件，则为 true；否则为 false
+如果 **path** 引用的是已存在的文件则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [File](../)

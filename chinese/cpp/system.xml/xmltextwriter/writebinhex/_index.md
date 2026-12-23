@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteBinHex 方法"
 linktitle: "WriteBinHex"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::WriteBinHex 方法。将指定的二进制字节编码为 binhex 并写出生成的文本（C++）。"
+description: "System::Xml::XmlTextWriter::WriteBinHex 方法。将指定的二进制字节编码为 binhex 并在 C++ 中写出生成的文本。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.xml/xmltextwriter/writebinhex/
@@ -19,11 +19,11 @@ void System::Xml::XmlTextWriter::WriteBinHex(ArrayPtr<uint8_t> buffer, int32_t i
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) 数组用于编码。 |
+| buffer | ArrayPtr\<uint8_t\> | 要编码的 [Byte](../../../system/byte/) 数组。 |
 | 索引 | int32_t | 缓冲区中指示要写入的字节起始位置的索引。 |
 | count | int32_t | 要写入的字节数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XmlTextWriter](../)

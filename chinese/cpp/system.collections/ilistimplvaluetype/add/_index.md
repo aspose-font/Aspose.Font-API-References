@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IListImplValueType::Add 方法"
-linktitle: "Add"
+linktitle: "加"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::IListImplValueType::Add 方法。将元素添加到列表末尾，在 C++ 中。"
+description: "System::Collections::IListImplValueType::Add 方法。 在 C++ 中将元素添加到列表末尾。"
 type: docs
 weight: 200
 url: /zh/cpp/system.collections/ilistimplvaluetype/add/
@@ -19,9 +19,9 @@ int System::Collections::IListImplValueType<T>::Add(SharedPtr<System::Object> it
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | SharedPtr\<System::Object\> | 要添加的项。 |
+| item | SharedPtr\<System::Object\> | 要添加的项。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

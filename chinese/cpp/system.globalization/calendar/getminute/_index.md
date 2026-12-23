@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetMinute 方法"
 linktitle: "GetMinute"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetMinute 方法。获取指定时间点的分钟（在 C++ 中）。"
+description: "System::Globalization::Calendar::GetMinute 方法。获取 C++ 中指定时间点的分钟。"
 type: docs
 weight: 2800
 url: /zh/cpp/system.globalization/calendar/getminute/
@@ -25,7 +25,7 @@ virtual int System::Globalization::Calendar::GetMinute(DateTime time) const
 
 传入时间点的分钟。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

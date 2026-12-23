@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.imaging/colorpalette/
 ## ColorPalette class
 
 
-表示组成调色板的 32 位 ARGB 颜色集合。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+表示组成颜色调色板的一组 32 位 ARGB 颜色。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class ColorPalette : public System::Object
@@ -22,7 +22,7 @@ class ColorPalette : public System::Object
 | --- | --- |
 | [get_Entries](./get_entries/)() const | 返回由当前对象表示的 [Color](../../system.drawing/color/) 对象数组。 |
 | [get_Flags](./get_flags/)() const | 返回一个值，指定应如何解释颜色数组中的颜色值。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Drawing::Imaging](../)

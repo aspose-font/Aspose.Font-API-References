@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_AppWorkspace 方法"
 linktitle: "get_AppWorkspace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::SystemColors::get_AppWorkspace 方法。返回一个 Color 对象，表示 C++ 中应用程序工作区的颜色。"
+description: "System::Drawing::SystemColors::get_AppWorkspace 方法。返回一个 Color 对象，表示应用程序工作区的颜色（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.drawing/systemcolors/get_appworkspace/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_appworkspace/
 static Color System::Drawing::SystemColors::get_AppWorkspace()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

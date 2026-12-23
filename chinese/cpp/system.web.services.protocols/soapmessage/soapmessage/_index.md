@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::SoapMessage 构造函数"
 linktitle: "SoapMessage"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapMessage::SoapMessage 构造函数。在 C++ 中构造一个新实例。"
+description: "System::Web::Services::Protocols::SoapMessage::SoapMessage 构造函数。 在 C++ 中构造一个新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.web.services.protocols/soapmessage/soapmessage/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services.protocols/soapmessage/soapmessage/
 System::Web::Services::Protocols::SoapMessage::SoapMessage()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

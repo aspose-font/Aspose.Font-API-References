@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted 方法"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted 方法。安排在 C++ 中 yield 操作完成时的 continuation 动作。"
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted 方法。C++ 中在 yield 操作完成时调度后续操作。"
 type: docs
 weight: 300
 url: /zh/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompleted/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompl
 ## YieldAwaiter::OnCompleted method
 
 
-安排在 yield 操作完成时的 continuation 动作。
+安排在 yield 操作完成时的后续操作。
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted(const Action<> &continuation)
@@ -19,9 +19,9 @@ void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnComplete
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 后续操作 | const Action<>\& | 当 yield 完成时要调用的动作。 |
+| 后续 | const Action<>\& | 当 yield 完成时要调用的操作。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [Action](../../../../system/action/)
 * Class [YieldAwaiter](../)

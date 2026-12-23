@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement method"
+title: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement 方法"
 linktitle: "set_SchemaElement"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement 方法。设置对应于此已验证 XML 节点的已编译 XmlSchemaElement 对象（C++）。"
+description: "System::Xml::Schema::XmlSchemaInfo::set_SchemaElement 方法。设置对应于此已验证 XML 节点的已编译 XmlSchemaElement 对象（在 C++ 中）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.xml.schema/xmlschemainfo/set_schemaelement/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaInfo::set_SchemaElement(const SharedPtr<XmlSc
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlSchemaElement\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlSchemaElement\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaElement](../../xmlschemaelement/)

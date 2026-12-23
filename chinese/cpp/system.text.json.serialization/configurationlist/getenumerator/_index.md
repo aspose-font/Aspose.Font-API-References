@@ -1,0 +1,30 @@
+---
+title: "System::Text::Json::Serialization::ConfigurationList::GetEnumerator 方法"
+linktitle: "GetEnumerator"
+second_title: "Aspose.Font 适用于 C++"
+description: "System::Text::Json::Serialization::ConfigurationList::GetEnumerator 方法。获取 C++ 中的枚举器。"
+type: docs
+weight: 1200
+url: /zh/cpp/system.text.json.serialization/configurationlist/getenumerator/
+---
+## ConfigurationList::GetEnumerator method
+
+
+获取枚举器。
+
+```cpp
+System::SharedPtr<Collections::Generic::IEnumerator<TItem>> System::Text::Json::Serialization::ConfigurationList<TItem>::GetEnumerator() override
+```
+
+
+### ReturnValue
+
+指向新创建的枚举器对象的指针，可用于遍历接口对象。
+
+## 另请参阅
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [IEnumerator](../../../system.collections.generic/ienumerator/)
+* Class [ConfigurationList](../)
+* Namespace [System::Text::Json::Serialization](../../)
+* Library [Aspose.Font for C++](../../../)

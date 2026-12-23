@@ -21,7 +21,7 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<RangeItemH
 
 范围的集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)

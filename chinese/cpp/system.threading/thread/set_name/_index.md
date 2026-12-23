@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::set_Name 方法"
 linktitle: "set_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Thread::set_Name 方法。设置 C++ 中的线程名称。"
+description: "System::Threading::Thread::set_Name 方法。设置线程名称（在 C++ 中）。"
 type: docs
 weight: 1900
 url: /zh/cpp/system.threading/thread/set_name/
@@ -21,7 +21,7 @@ void System::Threading::Thread::set_Name(const System::String &name)
 | --- | --- | --- |
 | name | const System::String\& | [Thread](../) 名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Thread](../)

@@ -19,13 +19,13 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | Callback | 要添加到集合的委托 |
+| callback | Callback | 要添加到集合的委托 |
 
 ### ReturnValue
 
 对自身的引用
 
-## 另见
+## 另请参阅
 
 * Typedef [Callback](../callback/)
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)

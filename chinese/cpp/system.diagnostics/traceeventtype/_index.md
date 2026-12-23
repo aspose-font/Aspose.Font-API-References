@@ -2,9 +2,9 @@
 title: "System::Diagnostics::TraceEventType 枚举"
 linktitle: "TraceEventType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::TraceEventType 枚举。标识在 C++ 中导致跟踪的事件类型。"
+description: "System::Diagnostics::TraceEventType 枚举。标识导致 C++ 中跟踪的事件类型。"
 type: docs
-weight: 1000
+weight: 1100
 url: /zh/cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum
@@ -20,18 +20,18 @@ enum class TraceEventType
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 严重 | 1 | 致命错误或应用程序崩溃。 |
-| 错误 | 2 | 可恢复错误。 |
+| 关键 | 1 | 致命错误或应用程序崩溃。 |
+| Error | 2 | 可恢复错误。 |
 | Warning | 4 | 非关键问题。 |
 | 信息 | 8 | 信息性消息。 |
-| Verbose | 16 | 调试跟踪。 |
+| 详细 | 16 | 调试跟踪。 |
 | Start | 256 | 逻辑操作的开始。 |
-| Stop | 512 | 逻辑操作的停止。 |
+| 停止 | 512 | 逻辑操作的停止。 |
 | 挂起 | 1024 | 逻辑操作的挂起。 |
 | 恢复 | 2048 | 逻辑操作的恢复。 |
-| 传输 | 4096 | 更改关联标识。 |
+| 转移 | 4096 | 相关标识的更改。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Diagnostics](../)
 * Library [Aspose.Font for C++](../../)

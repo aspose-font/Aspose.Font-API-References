@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_mediumaquamarine/
 ## Brushes::get_MediumAquamarine method
 
 
-返回十六进制值为 #FF66CDAA 的实心填充颜色。
+返回十六进制值为 #FF66CDAA 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumAquamarine()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

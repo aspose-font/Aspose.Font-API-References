@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/graphics/fillregion/
 ## Graphics::FillRegion method
 
 
-使用指定的画笔填充指定区域的内部。
+使用指定的画刷填充指定区域的内部。
 
 ```cpp
 void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const SharedPtr<Region> &region)
@@ -20,13 +20,12 @@ void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | brush | const SharedPtr\<Brush\>\& | 一个指定填充参数的 [Brush](../../brush/) 对象 |
-| 区域 | const SharedPtr\<Region\>\& | 要填充的区域 |
+| region | const SharedPtr\<Region\>\& | 要填充的区域 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidity 枚举"
 linktitle: "XmlSchemaValidity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaValidity 枚举。表示由 C++ 中的 XmlSchemaValidator 类验证的 XML 项目的有效性。"
+description: "System::Xml::Schema::XmlSchemaValidity 枚举。表示在 C++ 中由 XmlSchemaValidator 类验证的 XML 项目的有效性。"
 type: docs
 weight: 8000
 url: /zh/cpp/system.xml.schema/xmlschemavalidity/
@@ -22,9 +22,9 @@ enum class XmlSchemaValidity
 | --- | --- | --- |
 | NotKnown | 0 | XML 项目的有效性未知。 |
 | Valid | 1 | XML 项目有效。 |
-| Invalid | 2 | XML 项目无效。 |
+| 无效 | 2 | XML 项目无效。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml::Schema](../)
 * Library [Aspose.Font for C++](../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Runtime::Serialization::FormatterConverter::Convert 方法"
-linktitle: "Convert"
+linktitle: "转换"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Runtime::Serialization::FormatterConverter::Convert 方法。C++ 中的 RTTI 信息。"
 type: docs
@@ -19,20 +19,19 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Object\> | 待转换的对象。 |
+| value | System::SharedPtr\<Object\> | 要转换的对象。 |
 | type | const TypeInfo\& | 要将值转换为的 [System::TypeInfo](../../../system/typeinfo/)。 |
 
 ### ReturnValue
 
-已转换的值。
+转换后的值。
 ## 备注
 
 
 将值转换为给定的 [System::TypeInfo](../../../system/typeinfo/)。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -49,17 +48,16 @@ System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Co
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::SharedPtr\<Object\> | 待转换的对象。 |
+| value | System::SharedPtr\<Object\> | 要转换的对象。 |
 | typeCode | TypeCode | 要将值转换为的 [System::TypeCode](../../../system/typecode/)。 |
 
 ### ReturnValue
 
-已转换的值。
+转换后的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

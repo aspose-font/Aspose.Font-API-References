@@ -4,7 +4,7 @@ linktitle: "get_Id"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Threading::Tasks::Task 类的 get_Id 方法。"
 type: docs
-weight: 1300
+weight: 1400
 url: /zh/cpp/system.threading.tasks/task/get_id/
 ---
 ## Task::get_Id method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading.tasks/task/get_id/
 int32_t System::Threading::Tasks::Task::get_Id() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)

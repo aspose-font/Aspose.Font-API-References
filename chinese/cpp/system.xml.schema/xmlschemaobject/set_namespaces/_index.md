@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaObject::set_Namespaces(const SharedPtr<System
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Xml::Serialization::XmlSerializerNamespaces\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Xml::Serialization::XmlSerializerNamespaces\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSerializerNamespaces](../../../system.xml.serialization/xmlserializernamespaces/)

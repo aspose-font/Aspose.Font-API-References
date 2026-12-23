@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattribute/get_attributeschematype/
 ## XmlSchemaAttribute::get_AttributeSchemaType method
 
 
-返回一个 [XmlSchemaSimpleType](../../xmlschemasimpletype/) 对象，表示属性的类型，该类型基于属性的 [XmlSchemaAttribute::get_SchemaType](../get_schematype/) 或 [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) 值。
+返回一个 [XmlSchemaSimpleType](../../xmlschemasimpletype/) 对象，表示属性的类型，该类型基于 [XmlSchemaAttribute::get_SchemaType](../get_schematype/) 或 [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) 的属性值。
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType()
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaAttribute::get_Attr
 
 一个 [XmlSchemaSimpleType](../../xmlschemasimpletype/) 对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSimpleType](../../xmlschemasimpletype/)

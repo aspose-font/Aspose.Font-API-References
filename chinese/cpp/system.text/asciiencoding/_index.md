@@ -27,9 +27,9 @@ class ASCIIEncoding : public System::Text::ICUEncoding
 
 | 字段 | 描述 |
 | --- | --- |
-| static constexpr [ASCII_CODE_PAGE](./ascii_code_page/) | RTTI。 |
+| static constexpr [ASCII_CODE_PAGE](./ascii_code_page/) | RTTI. |
 | static constexpr [DEFAULT_CODE_PAGE](../encoding/default_code_page/) | 默认代码页值。 |
-## 另见
+## 另请参阅
 
 * Class [ICUEncoding](../icuencoding/)
 * Namespace [System::Text](../)

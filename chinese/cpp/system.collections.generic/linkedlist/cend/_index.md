@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::cend method"
+title: "System::Collections::Generic::LinkedList::cend 方法"
 linktitle: "cend"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::LinkedList::cend method. 获取一个指向集合结束之后的不存在的 const 限定元素的迭代器（C++）。"
+description: "System::Collections::Generic::LinkedList::cend 方法。获取指向集合末尾后不存在的 const 限定元素的迭代器（在 C++ 中）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.collections.generic/linkedlist/cend/
@@ -19,9 +19,9 @@ const_iterator System::Collections::Generic::LinkedList<T>::cend() const noexcep
 
 ### ReturnValue
 
-一个迭代器，指向链表中位于结束元素之后的理论上 const 限定的元素。
+指向链表中结束元素之后的理论 const 限定元素的迭代器。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [LinkedList](../)

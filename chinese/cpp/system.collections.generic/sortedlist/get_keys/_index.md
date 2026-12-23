@@ -19,9 +19,9 @@ SharedPtr<IList<TKey>> System::Collections::Generic::SortedListHelper<TKey, TVal
 
 ### ReturnValue
 
-指向提供通过 [ICollection](../../icollection/) 接口访问已存储键的接口的指针。
+指向通过 [ICollection](../../icollection/) 接口提供对存储键访问的接口。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IList](../../ilist/)

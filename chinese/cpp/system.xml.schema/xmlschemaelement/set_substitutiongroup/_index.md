@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup 方法"
 linktitle: "set_SubstitutionGroup"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup 方法。设置此元素所替代的元素的名称（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup 方法。设置被此元素替代的元素的名称（C++）。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup(const SharedPt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
+| value | const SharedPtr\<XmlQualifiedName\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

@@ -25,7 +25,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -51,7 +51,7 @@ int System::Text::UTF7Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index,
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [UTF7Encoding](../)
@@ -76,7 +76,7 @@ int System::Text::UTF7Encoding::GetCharCount(const uint8_t *bytes, int count) ov
 
 字符数。
 
-## 另见
+## 另请参阅
 
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)

@@ -19,9 +19,9 @@ void System::Web::Services::Protocols::SoapMessage::SetHeaders(System::SharedPtr
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 标头 | System::SharedPtr\<SoapHeaderCollection\> | 要设置的 SOAP 头集合。 |
+| headers | System::SharedPtr\<SoapHeaderCollection\> | 要设置的 SOAP 头集合。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SoapHeaderCollection](../../soapheadercollection/)

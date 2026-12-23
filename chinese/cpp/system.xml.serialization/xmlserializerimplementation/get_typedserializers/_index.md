@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializerimplementation/get_typedseria
 virtual System::SharedPtr<Collections::Generic::Dictionary<String, System::SharedPtr<XmlSerializer>>> System::Xml::Serialization::XmlSerializerImplementation::get_TypedSerializers()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Dictionary](../../../system.collections.generic/dictionary/)

@@ -16,10 +16,9 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform
 SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::GetOutput() override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -32,10 +31,9 @@ SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigEnvelopedSignature
 SharedPtr<Object> System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::GetOutput(const TypeInfo &type) override
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XmlDsigEnvelopedSignatureTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

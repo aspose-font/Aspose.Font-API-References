@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/signedxml/get_keyinfo/
 SharedPtr<KeyInfo> System::Security::Cryptography::Xml::SignedXml::get_KeyInfo()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [KeyInfo](../../keyinfo/)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::Flush 方法"
 linktitle: "Flush"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextWriter::Flush 方法。将缓冲区中的内容刷新到底层流，并在 C++ 中同时刷新底层流。"
+description: "System::Xml::XmlTextWriter::Flush 方法。将缓冲区中的内容刷新到底层流，并在 C++ 中也刷新底层流。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmltextwriter/flush/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml/xmltextwriter/flush/
 void System::Xml::XmlTextWriter::Flush() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextWriter](../)
 * Namespace [System::Xml](../../)

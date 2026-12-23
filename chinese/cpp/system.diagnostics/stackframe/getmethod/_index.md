@@ -21,7 +21,7 @@ System::SharedPtr<System::Reflection::MethodBase> System::Diagnostics::StackFram
 
 [Object](../../../system/object/) with captured method info.
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MethodBase](../../../system.reflection/methodbase/)

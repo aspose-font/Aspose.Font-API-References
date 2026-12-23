@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/backgroundworker/~backgroundworker/
 System::ComponentModel::BackgroundWorker::~BackgroundWorker()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BackgroundWorker](../)
 * Namespace [System::ComponentModel](../../)

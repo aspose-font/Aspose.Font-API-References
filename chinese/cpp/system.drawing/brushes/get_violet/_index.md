@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Violet method"
+title: "System::Drawing::Brushes::get_Violet 方法"
 linktitle: "get_Violet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_Violet method. 返回十六进制值为 #FFEE82EE 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_Violet 方法。返回十六进制值为 #FFEE82EE 的实心填充颜色（C++）。"
 type: docs
 weight: 13600
 url: /zh/cpp/system.drawing/brushes/get_violet/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_violet/
 ## Brushes::get_Violet method
 
 
-返回十六进制值为 #FFEE82EE 的实心填充颜色。
+返回十六进制值为 #FFEE82EE 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Violet()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

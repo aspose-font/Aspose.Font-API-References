@@ -25,7 +25,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
 
 字符串的 [DateTime](../../../system/datetime/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)
@@ -51,7 +51,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Array
 
 字符串的 [DateTime](../../../system/datetime/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)
@@ -78,7 +78,7 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 
 字符串的 [DateTime](../../../system/datetime/) 等价类型。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)
@@ -98,13 +98,13 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTime
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 要转换的 [String](../../../system/string/) 值。 |
-| dateTimeOption | XmlDateTimeSerializationMode | 枚举值之一，用于指定日期是否应转换为本地时间，或在它是 UTC 日期时保持为协调世界时 (UTC)。 |
+| dateTimeOption | XmlDateTimeSerializationMode | 枚举值之一，用于指定日期是应转换为本地时间还是在为 UTC 日期时保持为协调世界时 (UTC)。 |
 
 ### ReturnValue
 
 一个 [DateTime](../../../system/datetime/) 等价于 [String](../../../system/string/) 的值。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [String](../../../system/string/)

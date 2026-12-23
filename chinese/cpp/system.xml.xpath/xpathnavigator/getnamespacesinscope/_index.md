@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope 方法"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope 方法。 返回当前节点在 C++ 中的作用域内命名空间。"
+description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope 方法。返回当前节点在 C++ 中的作用域内命名空间。"
 type: docs
 weight: 4000
 url: /zh/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
@@ -25,7 +25,7 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath:
 
 一个以前缀为键的命名空间名称的 IDictionary 集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)

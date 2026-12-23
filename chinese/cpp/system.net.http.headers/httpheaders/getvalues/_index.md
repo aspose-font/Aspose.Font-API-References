@@ -19,13 +19,13 @@ System::SharedPtr<Collections::Generic::IEnumerable<String>> System::Net::Http::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 标头名称。 |
+| name | 字符串 | 头部名称。 |
 
 ### ReturnValue
 
 对应的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)

@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/ilist/contains/
 ## IList::Contains method
 
 
-检查该项目是否在列表中。
+检查列表中是否存在该项。
 
 ```cpp
 virtual bool System::Collections::IList::Contains(SharedPtr<System::Object> item) const =0
@@ -19,13 +19,13 @@ virtual bool System::Collections::IList::Contains(SharedPtr<System::Object> item
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | SharedPtr\<System::Object\> | 要查找的项。 |
+| item | SharedPtr\<System::Object\> | 要查找的项。 |
 
 ### ReturnValue
 
-若找到项则为 true，否则为 false。
+如果找到该项则返回 True，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

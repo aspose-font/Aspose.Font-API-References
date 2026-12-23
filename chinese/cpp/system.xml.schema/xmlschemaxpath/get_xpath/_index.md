@@ -19,9 +19,9 @@ String System::Xml::Schema::XmlSchemaXPath::get_XPath()
 
 ### ReturnValue
 
-该字符串属性值用于 [XPath](../../../system.xml.xpath/) 表达式。
+该 [XPath](../../../system.xml.xpath/) 表达式的字符串属性值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaXPath](../)

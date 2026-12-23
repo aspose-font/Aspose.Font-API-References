@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaexternal/xmlschemaexternal/
 System::Xml::Schema::XmlSchemaExternal::XmlSchemaExternal()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaExternal](../)
 * Namespace [System::Xml::Schema](../../)

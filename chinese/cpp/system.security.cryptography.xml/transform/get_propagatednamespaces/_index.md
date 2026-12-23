@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/get_propagatednamespaces
 SharedPtr<Collections::Generic::IDictionary<String, String>> System::Security::Cryptography::Xml::Transform::get_PropagatedNamespaces()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)

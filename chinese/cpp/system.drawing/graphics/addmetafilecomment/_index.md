@@ -17,7 +17,7 @@ void System::Drawing::Graphics::AddMetafileComment(const System::ArrayPtr<uint8_
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Graphics](../)

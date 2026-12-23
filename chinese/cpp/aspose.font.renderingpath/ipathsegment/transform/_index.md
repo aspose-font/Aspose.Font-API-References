@@ -13,15 +13,15 @@ url: /zh/cpp/aspose.font.renderingpath/ipathsegment/transform/
 使用变换矩阵转换坐标。
 
 ```cpp
-virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(System::SharedPtr<TransformationMatrix> matrix)=0
+virtual void Aspose::Font::RenderingPath::IPathSegment::Transform(const System::SharedPtr<TransformationMatrix> &matrix)=0
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 矩阵 | System::SharedPtr\<TransformationMatrix\> | 变换矩阵。 |
+| matrix | const System::SharedPtr\<TransformationMatrix\>\& | 变换矩阵。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../../../aspose.font/transformationmatrix/)

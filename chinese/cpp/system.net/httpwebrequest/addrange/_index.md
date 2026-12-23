@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-向当前请求添加 'Range' 标头。
+向当前请求添加 '[Range](../../../system/range/)' 头。
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -19,9 +19,9 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| range | int32_t | 请求范围的起始或结束。 |
+| 范围 | int32_t | 请求范围的起始或结束。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebRequest](../)
 * Namespace [System::Net](../../)
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-向当前请求添加 'Range' 标头。
+向当前请求添加 '[Range](../../../system/range/)' 头。
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -39,10 +39,10 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | rangeSpecifier | System::String | 指定范围的单位。 |
-| from | int32_t | 请求范围的起始。 |
-| to | int32_t | 请求范围的结束。 |
+| 来自 | int32_t | 请求范围的起始位置。 |
+| 至 | int32_t | 请求范围的结束位置。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpWebRequest](../)

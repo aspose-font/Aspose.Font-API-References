@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Value 方法"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlAttribute::get_Value 方法。返回 C++ 中节点的值。"
+description: "System::Xml::XmlAttribute::get_Value 方法。 在 C++ 中返回节点的值。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml/xmlattribute/get_value/
@@ -19,9 +19,9 @@ String System::Xml::XmlAttribute::get_Value() override
 
 ### ReturnValue
 
-返回的值取决于节点的 [XmlNode::get_NodeType](../../xmlnode/get_nodetype/)。对于 [XmlAttribute](../) 节点，返回属性的值。
+返回的值取决于节点的 [XmlNode::get_NodeType](../../xmlnode/get_nodetype/)。 对于 [XmlAttribute](../) 节点，返回属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlAttribute](../)

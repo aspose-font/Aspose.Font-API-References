@@ -22,7 +22,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
 | shearX | float | 水平剪切因子 |
 | shearY | float | 垂直剪切因子 |
 
-## 另见
+## 另请参阅
 
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
@@ -41,9 +41,9 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, Matri
 | --- | --- | --- |
 | shearX | float | 水平剪切因子 |
 | shearY | float | 垂直剪切因子 |
-| 顺序 | MatrixOrder | 剪切向量应用于矩阵的顺序 |
+| order | MatrixOrder | 剪切向量应用于矩阵的顺序 |
 
-## 另见
+## 另请参阅
 
 * Enum [MatrixOrder](../../matrixorder/)
 * Class [Matrix](../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::SortedList 构造函数"
 linktitle: "SortedList"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::SortedList 构造函数。在 C++ 中构建空列表。"
+description: "System::Collections::Generic::SortedList::SortedList 构造函数。构造一个空列表（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/sortedlist/sortedlist/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedlist/sortedlist/
 System::Collections::Generic::SortedList<TKey, TValue>::SortedList()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)
@@ -33,9 +33,9 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const map_t &
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 映射 | const map_t\& | 要复制数据的 Map。 |
+| map | const map_t\& | 用于复制数据的 Map。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [map_t](../map_t/)
 * Class [SortedList](../)
@@ -55,7 +55,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const SharedP
 | --- | --- | --- |
 | comparer | const SharedPtr\<IComparer\<TKey\>\>\& | [Comparer](../../comparer/) 使用。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IComparer](../../icomparer/)
@@ -74,9 +74,9 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const SharedP
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../../dictionary/) 用于复制数据来源。 |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../../dictionary/) 用于复制数据。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../idictionary/)
@@ -95,9 +95,9 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(int capacity)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| capacity | int | 要保留的元素数量。 |
+| 容量 | int | 要预留的元素数量。 |
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

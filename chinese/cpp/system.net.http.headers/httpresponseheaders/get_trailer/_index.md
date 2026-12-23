@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer 方法"
 linktitle: "get_Trailer"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer 方法。返回 C++ 中 ''Trailer'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer 方法。 在 C++ 中返回 ''Trailer'' 头的值。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_trailer/
@@ -21,7 +21,7 @@ System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers:
 
 ‘Trailer’ 标头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

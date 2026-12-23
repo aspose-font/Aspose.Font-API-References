@@ -1,10 +1,10 @@
 ---
 title: "System::String::Format 方法"
-linktitle: "格式"
+linktitle: "Format"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::String::Format 方法。以 C# 风格在 C++ 中格式化字符串。"
 type: docs
-weight: 6600
+weight: 6700
 url: /zh/cpp/system/string/format/
 ---
 ## String::Format(const SharedPtr\<IFormatProvider\>\&, const String\&, const Args\&...) method
@@ -19,17 +19,16 @@ template<class...> String System::String::Format(const SharedPtr<IFormatProvider
 
 | 参数 | 描述 |
 | --- | --- |
-| 参数 | 用于格式化字符串的参数。 |
+| 参数 | 格式字符串的参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | fp | const SharedPtr\<IFormatProvider\>\& | 用于将参数转换为字符串的格式提供程序。 |
 | 格式 | const String\& | 格式字符串。 |
-| args | const Args\&... | 用于格式化字符串的参数。 |
+| args | const Args\&... | 格式字符串的参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Class [String](../)
@@ -47,16 +46,15 @@ template<class...> String System::String::Format(const String &format, const Arg
 
 | 参数 | 描述 |
 | --- | --- |
-| 参数 | 用于格式化字符串的参数。 |
+| 参数 | 格式字符串的参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | const String\& | 格式字符串。 |
-| args | const Args\&... | 用于格式化字符串的参数。 |
+| args | const Args\&... | 格式字符串的参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,16 +70,15 @@ template<class T> String System::String::Format(const String &format, const Syst
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 用于格式化字符串的参数。 |
+| T | 格式字符串的参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | const String\& | 格式字符串。 |
-| args | const System::ArrayPtr\<T\>\& | 用于格式化字符串的参数。 |
+| args | const System::ArrayPtr\<T\>\& | 格式字符串的参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -98,16 +95,15 @@ template<std::size_t,class...> String System::String::Format(std::nullptr_t, con
 
 | 参数 | 描述 |
 | --- | --- |
-| 参数 | 用于格式化字符串的参数。 |
+| 参数 | 格式字符串的参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | std::nullptr_t | 格式字符串。 |
-| args | const char16_t(&) | 用于格式化字符串的参数。 |
+| args | const char16_t(&) | 格式字符串的参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -123,16 +119,15 @@ template<class...> String System::String::Format(std::nullptr_t, const String &f
 
 | 参数 | 描述 |
 | --- | --- |
-| 参数 | 用于格式化字符串的参数。 |
+| 参数 | 格式字符串的参数。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 格式 | std::nullptr_t | 格式字符串。 |
-| args | const String\& | 用于格式化字符串的参数。 |
+| args | const String\& | 格式字符串的参数。 |
 
-## 另见
+## 另请参阅
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

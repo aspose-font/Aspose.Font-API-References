@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::CompareInfo::CompareInfo constructor"
+title: "System::Globalization::CompareInfo::CompareInfo 构造函数"
 linktitle: "CompareInfo"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::CompareInfo::CompareInfo 构造函数。C++ 中的 RTTI 信息。"
@@ -16,9 +16,8 @@ RTTI 信息。
 System::Globalization::CompareInfo::CompareInfo(const CompareInfo &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [CompareInfo](../)
 * Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

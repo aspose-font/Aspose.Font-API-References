@@ -30,10 +30,10 @@ class CspKeyContainerInfo : public virtual System::Object
 | [get_Protected](./get_protected/)() const | 获取指示密钥是否受到复制保护的标志。 |
 | [get_ProviderName](./get_providername/)() const | 获取提供程序名称。 |
 | [get_ProviderType](./get_providertype/)() const | 获取提供程序类型。 |
-| [get_RandomlyGenerated](./get_randomlygenerated/)() const | 获取指示密钥是否随机生成的标志。 |
-| [get_Removable](./get_removable/)() const | 获取指示密钥是否可以从容器中移除的标志。 |
+| [get_RandomlyGenerated](./get_randomlygenerated/)() const | 获取一个标志，指示密钥是否是随机生成的。 |
+| [get_Removable](./get_removable/)() const | 获取一个标志，指示密钥是否可以从容器中移除。 |
 | [get_UniqueKeyContainerName](./get_uniquekeycontainername/)() const | 获取唯一的容器名称。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Security::Cryptography](../)

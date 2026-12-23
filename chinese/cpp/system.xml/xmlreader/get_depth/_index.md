@@ -21,7 +21,7 @@ virtual int32_t System::Xml::XmlReader::get_Depth()=0
 
 XML 文档中当前节点的深度。
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

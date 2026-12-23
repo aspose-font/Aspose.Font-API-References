@@ -21,7 +21,7 @@ bool System::Web::Services::Protocols::HttpWebClientProtocol::get_AllowAutoRedir
 
 一个指示客户端是否遵循服务器重定向的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

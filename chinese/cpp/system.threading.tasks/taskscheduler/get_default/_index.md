@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::TaskScheduler::get_Default 方法"
 linktitle: "get_Default"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::TaskScheduler::get_Default 方法。获取框架在 C++ 中提供的默认 TaskScheduler 实例。"
+description: "System::Threading::Tasks::TaskScheduler::get_Default 方法。 获取框架在 C++ 中提供的默认 TaskScheduler 实例。"
 type: docs
 weight: 300
 url: /zh/cpp/system.threading.tasks/taskscheduler/get_default/
@@ -21,10 +21,9 @@ static const SharedPtr<TaskScheduler> & System::Threading::Tasks::TaskScheduler:
 
 默认的 [TaskScheduler](../) 实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/matrix/reset/
 void System::Drawing::Drawing2D::Matrix::Reset()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)

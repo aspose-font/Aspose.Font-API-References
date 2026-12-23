@@ -24,7 +24,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Paren
 
 
 获取父表信息。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DataTable](../../datatable/)

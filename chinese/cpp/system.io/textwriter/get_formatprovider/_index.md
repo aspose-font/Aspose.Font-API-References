@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/textwriter/get_formatprovider/
 IFormatProviderPtr System::IO::TextWriter::get_FormatProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [IFormatProviderPtr](../../../system/iformatproviderptr/)
 * Class [TextWriter](../)
@@ -31,7 +31,7 @@ IFormatProviderPtr System::IO::TextWriter::get_FormatProvider()
 virtual SharedPtr<IFormatProvider> System::IO::TextWriter::get_FormatProvider() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFormatProvider](../../../system/iformatprovider/)

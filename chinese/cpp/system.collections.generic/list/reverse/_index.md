@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::Reverse 方法"
 linktitle: "Reverse"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::List::Reverse 方法。反转整个列表中元素的顺序（在 C++ 中）。"
+description: "System::Collections::Generic::List::Reverse 方法。反转整个列表中元素的顺序（C++）。"
 type: docs
 weight: 4200
 url: /zh/cpp/system.collections.generic/list/reverse/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/reverse/
 void System::Collections::Generic::List<T>::Reverse()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)
@@ -36,7 +36,7 @@ void System::Collections::Generic::List<T>::Reverse(int index, int count)
 | 索引 | int | 切片起始索引。 |
 | count | int | 切片大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

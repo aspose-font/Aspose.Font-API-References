@@ -4,7 +4,7 @@ linktitle: "System::Net::Sockets"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Net::Sockets 命名空间。"
 type: docs
-weight: 5200
+weight: 5600
 url: /zh/cpp/system.net.sockets/
 ---
 
@@ -16,11 +16,11 @@ url: /zh/cpp/system.net.sockets/
 | --- | --- |
 | [IPPacketInformation](./ippacketinformation/) | 表示数据包的信息。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
 | [LingerOption](./lingeroption/) | 指定在调用 Close() 或 Close() 方法后套接字是否保持连接。它还指定在数据发送持续时套接字保持连接的时间段。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [NetworkStream](./networkstream/) | 提供网络访问所需的数据底层流。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
+| [NetworkStream](./networkstream/) | 提供用于网络访问的数据的底层流。此类的对象应仅使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
 | [Socket](./socket/) | 该 [Socket](./socket/) 类实现了 Berkeley sockets 接口。 |
-| [TcpClient](./tcpclient/) | 表示 TCP 网络服务的客户端。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [TcpListener](./tcplistener/) | 表示 TCP 网络服务的监听器。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
-| [UdpClient](./udpclient/) | 提供用户数据报协议 (UDP) 网络服务。此类的对象只能使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
+| [TcpClient](./tcpclient/) | 表示 TCP 网络服务的客户端。此类的对象应仅使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
+| [TcpListener](./tcplistener/) | 表示 TCP 网络服务的监听器。此类的对象应仅使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
+| [UdpClient](./udpclient/) | 提供用户数据报协议 (UDP) 网络服务。此类的对象应仅使用 [System::MakeObject()](../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。 |
 ## Enums
 
 | 枚举 | 描述 |

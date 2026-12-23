@@ -4,7 +4,7 @@ linktitle: "IEnumeratorPtr"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::BaseSet::IEnumeratorPtr typedef。C++ 中的枚举器指针。"
 type: docs
-weight: 2200
+weight: 2300
 url: /zh/cpp/system.collections.generic/baseset/ienumeratorptr/
 ---
 ## IEnumeratorPtr typedef
@@ -13,10 +13,10 @@ url: /zh/cpp/system.collections.generic/baseset/ienumeratorptr/
 [Enumerator](../enumerator/) pointer.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr =  SharedPtr<IEnumerator<T>>
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr = SharedPtr<IEnumerator<T>>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

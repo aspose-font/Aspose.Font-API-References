@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNameTable::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNameTable::Ptr typedef。在 C++ 中，这是该类实例的共享指针别名。"
+description: "System::Xml::XmlNameTable::Ptr typedef。 在 C++ 中，这是指向该类实例的共享指针的别名。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlnametable/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlnametable/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlNameTable::Ptr =  SharedPtr<XmlNameTable>
+using System::Xml::XmlNameTable::Ptr = SharedPtr<XmlNameTable>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlNameTable](../)
 * Namespace [System::Xml](../../)

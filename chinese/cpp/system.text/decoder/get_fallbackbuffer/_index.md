@@ -21,7 +21,7 @@ DecoderFallbackBufferPtr System::Text::Decoder::get_FallbackBuffer() const
 
 回退缓冲区对象。
 
-## 另见
+## 另请参阅
 
 * Typedef [DecoderFallbackBufferPtr](../../../system/decoderfallbackbufferptr/)
 * Class [Decoder](../)

@@ -26,7 +26,7 @@ static int System::Globalization::SortKey::Compare(const SortKeyPtr &sortkey1, c
 
 -1 if **sortkey1** is less then **sortkey2**, 1 - if **sortkey1** is greater then **sortkey2**, 0 - if **sortkey1** is equal to **sortkey2**.
 
-## 另见
+## 另请参阅
 
 * Typedef [SortKeyPtr](../../sortkeyptr/)
 * Class [SortKey](../)

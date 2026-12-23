@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags 方法"
 linktitle: "get_Flags"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags 方法。获取 uint16 flags，在 C++ 中。"
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_Flags 方法。获取 uint16 flags（在 C++ 中）。"
 type: docs
 weight: 400
 url: /zh/cpp/aspose.font.ttftables/ttfheadtable/get_flags/
@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttftables/ttfheadtable/get_flags/
 ## TtfHeadTable::get_Flags method
 
 
-获取 uint16 flags。
+获取 uint16 类型的 flags。
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_Flags() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfHeadTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

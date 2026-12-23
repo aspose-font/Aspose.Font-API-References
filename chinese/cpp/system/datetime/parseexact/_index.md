@@ -16,9 +16,8 @@ url: /zh/cpp/system/datetime/parseexact/
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::DateTimeStyles styles)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -36,9 +35,8 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::DateTimeStyles styles)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -60,17 +58,16 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | s | const String\& | 要转换的日期时间值的字符串表示。 |
-| 格式 | const ArrayPtr\<String\>\& | 字符串格式数组。 |
-| provider | const SharedPtr\<IFormatProvider\>\& | 提供特定于区域的格式信息的 [IFormatProvider](../../iformatprovider/) 对象。 |
-| styles | Globalization::DateTimeStyles | 一个枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 转换到 [DateTime](../) 对象的信息。 |
+| 格式 | const ArrayPtr\<String\>\& | 字符串格式的数组。 |
+| provider | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的 [IFormatProvider](../../iformatprovider/) 对象。 |
+| styles | Globalization::DateTimeStyles | 枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于 **s** 转换为 [DateTime](../) 对象的信息。 |
 
 ### ReturnValue
 
 一个新的 [DateTime](../) 类实例，表示与指定字符串所表示的日期时间值等价的日期时间值。
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -88,9 +85,8 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, std::nullptr_t, Globalization::DateTimeStyles styles)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
@@ -106,9 +102,8 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<Globalization::CultureInfo> &culture, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -125,9 +120,8 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<Globalization::DateTimeFormatInfo> &dtfi, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 ## DateTime::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-使用指定的格式和特定于区域的格式信息，将指定的日期时间值的字符串表示转换为等效的 [DateTime](../) 对象。字符串表示的格式必须完全匹配指定的格式。如果转换失败，将抛出异常。
+将指定的日期时间值字符串表示转换为等价的 [DateTime](../) 对象，使用指定的格式和特定文化的格式信息。字符串表示的格式必须完全匹配指定的格式。若转换失败则抛出异常。
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -149,16 +143,15 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 | --- | --- | --- |
 | s | const String\& | 要转换的日期时间值的字符串表示。 |
 | 格式 | const String\& | 字符串格式。 |
-| provider | const SharedPtr\<IFormatProvider\>\& | 提供特定于区域的格式信息的 [IFormatProvider](../../iformatprovider/) 对象。 |
-| styles | Globalization::DateTimeStyles | 一个枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于从 **s** 转换到 [DateTime](../) 对象的信息。 |
+| provider | const SharedPtr\<IFormatProvider\>\& | 提供特定文化格式信息的 [IFormatProvider](../../iformatprovider/) 对象。 |
+| styles | Globalization::DateTimeStyles | 枚举值的按位组合，提供关于 **s** 的附加信息、关于 **s** 中可能出现的样式元素的信息，或关于 **s** 转换为 [DateTime](../) 对象的信息。 |
 
 ### ReturnValue
 
 一个新的 [DateTime](../) 类实例，表示与指定字符串所表示的日期时间值等价的日期时间值。
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -175,9 +168,8 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, std::nullptr_t, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
 ```
 
-## 另见
+## 另请参阅
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

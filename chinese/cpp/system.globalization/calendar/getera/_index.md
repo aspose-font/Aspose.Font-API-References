@@ -25,7 +25,7 @@ virtual int System::Globalization::Calendar::GetEra(DateTime time) const
 
 传入时间点的纪元。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [Calendar](../)

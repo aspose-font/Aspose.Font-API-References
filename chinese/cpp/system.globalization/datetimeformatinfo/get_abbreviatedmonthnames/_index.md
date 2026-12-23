@@ -21,7 +21,7 @@ ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonth
 
 [Array](../../../system/array/) of abbreviated month names, starting with January.
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

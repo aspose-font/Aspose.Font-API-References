@@ -2,7 +2,7 @@
 title: "System::Security::Permissions::SecurityPermissionFlag 枚举"
 linktitle: "SecurityPermissionFlag"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Permissions::SecurityPermissionFlag 枚举。C++ 中安全权限的标志。"
+description: "System::Security::Permissions::SecurityPermissionFlag 枚举。C++ 中的安全权限标志。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.permissions/securitypermissionflag/
@@ -20,11 +20,11 @@ enum class SecurityPermissionFlag
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| NoFlags | 0 | 无访问权限。 |
+| NoFlags | 0 | 无访问。 |
 | Assertion | 1 | 断言已授予权限。 |
 | UnmanagedCode | 2 | 调用非托管代码。 |
 | SkipVerification | 4 | 跳过代码验证。 |
-| 执行 | 8 | 执行代码。 |
+| Execution | 8 | 执行代码。 |
 | ControlThread | 16 | 对线程执行操作。 |
 | ControlEvidence | 32 | 控制或更改 CLR 证据。 |
 | ControlPolicy | 64 | 查看并更改策略。 |
@@ -37,7 +37,7 @@ enum class SecurityPermissionFlag
 | BindingRedirects | 8192 | 执行显式绑定重定向。 |
 | AllFlags | 16383 | 无限制。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Permissions](../)
 * Library [Aspose.Font for C++](../../)

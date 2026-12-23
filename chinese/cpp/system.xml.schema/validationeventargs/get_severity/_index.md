@@ -19,9 +19,9 @@ XmlSeverityType System::Xml::Schema::ValidationEventArgs::get_Severity()
 
 ### ReturnValue
 
-一个表示验证事件严重程度的 [XmlSeverityType](../../xmlseveritytype/) 值。
+一个 [XmlSeverityType](../../xmlseveritytype/) 值，表示验证事件的严重程度。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSeverityType](../../xmlseveritytype/)
 * Class [ValidationEventArgs](../)

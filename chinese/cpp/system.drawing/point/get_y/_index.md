@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::get_Y 方法"
 linktitle: "get_Y"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Point::get_Y 方法。返回当前对象所表示的 Y 坐标值（C++）。"
+description: "System::Drawing::Point::get_Y 方法。返回当前对象表示的 Y 坐标值，使用 C++。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing/point/get_y/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/point/get_y/
 int System::Drawing::Point::get_Y() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

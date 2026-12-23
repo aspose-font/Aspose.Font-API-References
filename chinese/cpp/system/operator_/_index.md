@@ -2,15 +2,15 @@
 title: "System::operator* 方法"
 linktitle: "operator*"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::operator* 方法。返回一个新的 Decimal 类实例，表示指定值与指定 Decimal 对象所代表的值相乘的结果（在 C++ 中）。"
+description: "System::operator* 方法。返回一个新的 Decimal 类实例，该实例表示指定值与指定 Decimal 对象所表示的值相乘的结果。"
 type: docs
-weight: 27500
+weight: 29500
 url: /zh/cpp/system/operator_/
 ---
 ## System::operator* method
 
 
-返回一个新的 [Decimal](../decimal/) 类实例，表示指定值与指定的 [Decimal](../decimal/) 对象所代表的值相乘的结果。
+返回一个新的 [Decimal](../decimal/) 类实例，该实例表示指定值与指定 [Decimal](../decimal/) 对象所表示的值相乘的结果。
 
 ```cpp
 template<typename T,typename _> Decimal System::operator*(const T &x, const Decimal &d)
@@ -24,9 +24,9 @@ template<typename T,typename _> Decimal System::operator*(const T &x, const Deci
 
 ### ReturnValue
 
-一个新的 [Decimal](../decimal/) 类实例，表示 **x** 与 **d** 所代表的值相乘的结果。
+一个新的 [Decimal](../decimal/) 类实例，表示 **x** 与 **d** 所表示的值相乘的结果。
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)
@@ -34,16 +34,16 @@ template<typename T,typename _> Decimal System::operator*(const T &x, const Deci
 ---
 title: System::operator< 方法
 linktitle: operator<
-次标题: Aspose.Font for C++
-description: 'System::operator< 方法。确定指定的值是否小于由指定的 Nullable 对象表示的值，方法是对这些值应用 operator<() 于 C++。'
-类型: 文档
-weight: 28700
+second_title: Aspose.Font 用于 C++
+description: 'System::operator< 方法。确定指定的值是否小于由指定 Nullable 对象表示的值，方法是对这些值应用 operator<()，在 C++ 中。'
+type: 文档
+weight: 30700
 url: /cpp/system/operator_/
 ---
 ## System::operator<(const T1\&, const Nullable\<T2\>\&) method
 
 
-确定指定的值是否小于由指定的 [Nullable](../nullable/) 对象表示的值，方法是对这些值应用 [operator<()](./)。
+确定指定的值是否小于通过对这些值应用 [operator<()](./) 所得到的、由指定 [Nullable](../nullable/) 对象表示的值。
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator<(const T1 &some, const Nullable<T2> &other)
@@ -62,9 +62,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果第一个比较项小于第二个比较项，则为 true；否则为 false
+如果第一个比较对象小于第二个比较对象，则为真，否则为假
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -78,7 +78,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 bool System::operator<(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -92,7 +92,7 @@ bool System::operator<(std::nullptr_t, const DateTimeOffset &)
 template<typename T> bool System::operator<(std::nullptr_t, const Nullable<T> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -106,7 +106,7 @@ template<typename T> bool System::operator<(std::nullptr_t, const Nullable<T> &)
 bool System::operator<(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -120,24 +120,24 @@ bool System::operator<(std::nullptr_t, DateTime)
 bool System::operator<(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: System::operator> 方法
+标题: System::operator> 方法
 链接标题: operator>
-次标题: Aspose.Font for C++
-description: 'System::operator> 方法。确定指定的值是否大于由指定的 Nullable 对象表示的值，方法是对这些值应用 operator>() 于 C++。'
-类型: 文档
-weight: 34200
+second_title: Aspose.Font 用于 C++
+description: 'System::operator> 方法。通过在 C++ 中对这些值应用 operator>()，确定指定的值是否大于由指定的 Nullable 对象表示的值。'
+type: 文档
+权重: 36200
 url: /cpp/system/operator_/
 ---
 ## System::operator>(const T1\&, const Nullable\<T2\>\&) method
 
 
-确定指定的值是否大于由指定的 [Nullable](../nullable/) 对象表示的值，方法是对这些值应用 [operator>()](./)。
+通过对这些值应用 [operator>()](./)，确定指定的值是否大于由指定的 [Nullable](../nullable/) 对象表示的值。
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator>(const T1 &some, const Nullable<T2> &other)
@@ -156,9 +156,9 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-如果第一个比较项大于第二个比较项，则为 true；否则为 false
+如果第一个比较对象大于第二个比较对象，则为真，否则为假
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -172,7 +172,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 bool System::operator>(std::nullptr_t, const DateTimeOffset &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../datetimeoffset/)
 * Namespace [System](../)
@@ -186,7 +186,7 @@ bool System::operator>(std::nullptr_t, const DateTimeOffset &)
 template<typename T> bool System::operator>(std::nullptr_t, const Nullable<T> &)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -200,7 +200,7 @@ template<typename T> bool System::operator>(std::nullptr_t, const Nullable<T> &)
 bool System::operator>(std::nullptr_t, DateTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../datetime/)
 * Namespace [System](../)
@@ -214,7 +214,7 @@ bool System::operator>(std::nullptr_t, DateTime)
 bool System::operator>(std::nullptr_t, TimeSpan)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../timespan/)
 * Namespace [System](../)

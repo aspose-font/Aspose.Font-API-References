@@ -10,7 +10,7 @@ url: /zh/cpp/system.io/filestream/get_canread/
 ## FileStream::get_CanRead method
 
 
-确定流是否可读取。
+确定流是否可读。
 
 ```cpp
 bool System::IO::FileStream::get_CanRead() const override
@@ -21,7 +21,7 @@ bool System::IO::FileStream::get_CanRead() const override
 
 如果流可读则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [FileStream](../)
 * Namespace [System::IO](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/systemcolors/get_controldarkdark/
 static Color System::Drawing::SystemColors::get_ControlDarkDark()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [SystemColors](../)

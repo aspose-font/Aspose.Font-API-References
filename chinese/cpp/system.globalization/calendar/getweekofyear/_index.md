@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetWeekOfYear 方法"
 linktitle: "GetWeekOfYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::Calendar::GetWeekOfYear 方法。获取指定时间点在 C++ 中的年度周数。"
+description: "System::Globalization::Calendar::GetWeekOfYear 方法。获取 C++ 中指定时间点的年份周数。"
 type: docs
 weight: 3200
 url: /zh/cpp/system.globalization/calendar/getweekofyear/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/calendar/getweekofyear/
 ## Calendar::GetWeekOfYear method
 
 
-获取指定时间点的年度周数。
+获取指定时间点的年份周数。
 
 ```cpp
 virtual int System::Globalization::Calendar::GetWeekOfYear(DateTime time, CalendarWeekRule rule, DayOfWeek first_day_of_week) const
@@ -25,9 +25,9 @@ virtual int System::Globalization::Calendar::GetWeekOfYear(DateTime time, Calend
 
 ### ReturnValue
 
-传入时间点的年度周号。
+已传递时间点的年份周数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Enum [CalendarWeekRule](../../calendarweekrule/)

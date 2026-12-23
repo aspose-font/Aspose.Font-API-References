@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.security/sslstream/get_issigned/
 ## SslStream::get_IsSigned method
 
 
-返回一个值，指示使用此流发送的数据是否已签名。
+返回一个值，指示通过此流发送的数据是否已签名。
 
 ```cpp
 bool System::Net::Security::SslStream::get_IsSigned() const override
@@ -19,9 +19,9 @@ bool System::Net::Security::SslStream::get_IsSigned() const override
 
 ### ReturnValue
 
-指示通过此流发送的数据是否已签名的值。
+一个指示使用此流发送的数据是否已签名的值。
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

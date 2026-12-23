@@ -4,7 +4,7 @@ linktitle: "ConfiguredResultValueTaskAwaitable"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable 类。"
 type: docs
-weight: 200
+weight: 300
 url: /zh/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 ---
 ## ConfiguredResultValueTaskAwaitable class
@@ -22,7 +22,7 @@ template<typename T>class ConfiguredResultValueTaskAwaitable
 | --- | --- |
 | [ConfiguredResultValueTaskAwaitable](./configuredresultvaluetaskawaitable/)(const Threading::Tasks::ResultValueTask\<T\>\&, bool) |  |
 | [GetAwaiter](./getawaiter/)() const |  |
-## 另见
+## 另请参阅
 
 * Namespace [System::Runtime::CompilerServices](../)
 * Library [Aspose.Font for C++](../../)

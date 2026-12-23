@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Xsl::XslTransform::set_XmlResolver 方法"
+title: "System::Xml::Xsl::XslTransform::set_XmlResolver method"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Xsl::XslTransform::set_XmlResolver 方法。设置在 C++ 中调用 XslTransform::Transform 方法时用于解析外部资源的 XmlResolver。"
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.xsl/xsltransform/set_xmlresolver/
 ## XslTransform::set_XmlResolver method
 
 
-设置在调用 [XslTransform::Transform](../transform/) 方法时用于解析外部资源的[XmlResolver](../../../system.xml/xmlresolver/)。
+设置在调用 [XslTransform::Transform](../transform/) 方法时用于解析外部资源的 [XmlResolver](../../../system.xml/xmlresolver/)。
 
 ```cpp
 void System::Xml::Xsl::XslTransform::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)
@@ -19,9 +19,9 @@ void System::Xml::Xsl::XslTransform::set_XmlResolver(const SharedPtr<System::Xml
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlResolver](../../../system.xml/xmlresolver/)

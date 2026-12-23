@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current 方法"
 linktitle: "get_Current"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current 方法。返回集合中当前的 XmlSchema，在 C++ 中。"
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::get_Current 方法。返回集合中当前的 XmlSchema，在 C++ 中使用。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemacollectionenumerator/get_current/
@@ -21,7 +21,7 @@ const SharedPtr<XmlSchema> & System::Xml::Schema::XmlSchemaCollectionEnumerator:
 
 集合中当前的 [XmlSchema](../../xmlschema/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

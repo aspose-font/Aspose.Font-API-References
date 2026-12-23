@@ -20,7 +20,7 @@ class Attribute
 
 | 方法 | 描述 |
 | --- | --- |
-| [Attribute](./attribute/)() | 默认构造函数已删除。 |
+| [Attribute](./attribute/)() | 默认构造函数已被删除。 |
 ## 字段
 
 | 字段 | 描述 |
@@ -30,7 +30,7 @@ class Attribute
 | static [EncodingStyle](./encodingstyle/) | ‘encodingStyle’ 属性名称的字符串表示。 |
 | static [Lang](./lang/) | ‘lang’ 属性名称的字符串表示。 |
 | static [MustUnderstand](./mustunderstand/) | ‘mustUnderstand’ 属性名称的字符串表示。 |
-## 另见
+## 另请参阅
 
 * Class [Soap](../)
 * Namespace [System::Web::Services](../../)

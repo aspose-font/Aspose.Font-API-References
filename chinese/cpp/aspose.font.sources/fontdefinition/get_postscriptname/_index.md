@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_PostscriptName 方法"
+title: "Aspose::Font::Sources::FontDefinition::get_PostscriptName method"
 linktitle: "get_PostscriptName"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::Sources::FontDefinition::get_PostscriptName 方法。获取 C++ 中的 Postscript 字体名称。"
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.sources/fontdefinition/get_postscriptname/
 virtual System::String Aspose::Font::Sources::FontDefinition::get_PostscriptName()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FontDefinition](../)

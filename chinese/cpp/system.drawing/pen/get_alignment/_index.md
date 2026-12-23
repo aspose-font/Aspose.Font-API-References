@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/get_alignment/
 Drawing2D::PenAlignment System::Drawing::Pen::get_Alignment() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [PenAlignment](../../../system.drawing.drawing2d/penalignment/)
 * Class [Pen](../)

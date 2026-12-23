@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttfhelpers/helpersfactory/helpersfactory/
 Aspose::Font::TtfHelpers::HelpersFactory::HelpersFactory()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [HelpersFactory](../)
 * Namespace [Aspose::Font::TtfHelpers](../../)

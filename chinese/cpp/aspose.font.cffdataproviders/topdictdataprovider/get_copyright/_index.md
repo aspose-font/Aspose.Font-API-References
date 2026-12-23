@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright 方法"
 linktitle: "get_Copyright"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright 方法。获取/设置 Copyright 在 C++ 中。"
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright 方法。获取/设置 C++ 中的 Copyright。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_copyright/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_copyright/
 System::String Aspose::Font::CffDataProviders::TopDictDataProvider::get_Copyright()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [TopDictDataProvider](../)

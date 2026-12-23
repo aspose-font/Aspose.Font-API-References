@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge 方法"
 linktitle: "get_MaxAge"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge 方法。获取以秒为单位的最大年龄值，该值决定客户端在何时接受响应的时间段（C++）。"
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxAge 方法。获取以秒为单位的最大年龄值，用于确定客户端在此时间段内接受响应的时间（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxage/
@@ -19,9 +19,9 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxA
 
 ### ReturnValue
 
-以秒为单位的最大年龄值，决定客户端在何时接受响应的时间段。
+以秒为单位的最大年龄值，用于确定客户端在此时间段内接受响应的时间。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../../system/nullable/)
 * Class [TimeSpan](../../../system/timespan/)

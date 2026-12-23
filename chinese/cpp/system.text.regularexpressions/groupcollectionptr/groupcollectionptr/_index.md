@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr 构造函数。C++ 中的空指针构造函数。"
+description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor. C++ 中的空指针构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionpt
 System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [GroupCollectionPtr](../)
 * Namespace [System::Text::RegularExpressions](../../)
@@ -33,9 +33,9 @@ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SharedPtr\<GroupCollection\>\& | [Object](../../../system/object/) 用于引用。 |
+| obj | const SharedPtr\<GroupCollection\>\& | 用于引用的 [Object](../../../system/object/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [GroupCollection](../../groupcollection/)

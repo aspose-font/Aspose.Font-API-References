@@ -21,10 +21,9 @@ System::Collections::Generic::List<SecurityElement> System::Security::SecurityEl
 
 子元素列表。
 
-## 另见
+## 另请参阅
 
 * Class [List](../../../system.collections.generic/list/)
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

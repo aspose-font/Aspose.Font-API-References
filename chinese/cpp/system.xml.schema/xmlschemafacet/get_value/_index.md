@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaFacet::get_Value 方法"
 linktitle: "get_Value"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaFacet::get_Value 方法。返回 C++ 中该 facet 的 value 属性。"
+description: "System::Xml::Schema::XmlSchemaFacet::get_Value 方法。返回该 facet 的 value 属性（在 C++ 中）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml.schema/xmlschemafacet/get_value/
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaFacet::get_Value()
 
 value 属性。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaFacet](../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_Mode 方法"
 linktitle: "get_Mode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_Mode 方法。获取 C++ 中加密操作的模式。"
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_Mode 方法. 获取 C++ 中加密操作的模式。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.security.cryptography/symmetricalgorithm/get_mode/
@@ -21,7 +21,7 @@ virtual CipherMode System::Security::Cryptography::SymmetricAlgorithm::get_Mode(
 
 密码模式。
 
-## 另见
+## 另请参阅
 
 * Enum [CipherMode](../../ciphermode/)
 * Class [SymmetricAlgorithm](../)

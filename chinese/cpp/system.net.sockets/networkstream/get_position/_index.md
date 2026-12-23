@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::get_Position 方法"
 linktitle: "get_Position"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Sockets::NetworkStream::get_Position 方法。 在 C++ 中返回流的当前位置。"
+description: "System::Net::Sockets::NetworkStream::get_Position 方法。返回流的当前位置（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net.sockets/networkstream/get_position/
@@ -21,7 +21,7 @@ int64_t System::Net::Sockets::NetworkStream::get_Position() const override
 
 流的当前位置。
 
-## 另见
+## 另请参阅
 
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)

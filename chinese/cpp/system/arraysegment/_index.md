@@ -4,7 +4,7 @@ linktitle: "ArraySegment"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::ArraySegment 类。表示一维数组的一个段。此类型应在栈上分配，并通过值或引用传递给函数。切勿在 C++ 中使用 System::SmartPtr 类来管理此类型的对象。"
 type: docs
-weight: 300
+weight: 500
 url: /zh/cpp/system/arraysegment/
 ---
 ## ArraySegment class
@@ -29,10 +29,13 @@ template<typename T>class ArraySegment : public System::Object
 | [ArraySegment](./arraysegment/)() |  |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override |  |
 | [Equals](./equals/)(ArraySegment\<T\>) |  |
-| [get_Array](./get_array/)() |  |
-| [get_Count](./get_count/)() |  |
-| [get_Offset](./get_offset/)() |  |
-| [GetHashCode](./gethashcode/)() const override | 相当于 C# 的 [Object.GetHashCode()](../object/gethashcode/) 方法。支持对自定义对象进行哈希。 |
+| [get_Array](./get_array/)() const |  |
+| [get_Count](./get_count/)() const |  |
+| [get_Offset](./get_offset/)() const |  |
+| [GetHashCode](./gethashcode/)() const override | 相当于 C# [Object.GetHashCode()](../object/gethashcode/) 方法。启用自定义对象的哈希。 |
+| [operator[]](./operator[]/)(int32_t) const |  |
+| [Slice](./slice/)(int32_t, int32_t) |  |
+| [ToArray](./toarray/)() const |  |
 ## 备注
 
 
@@ -63,13 +66,13 @@ int main()
   // 创建包含整个数组的数组段。
   auto fullArray = MakeObject<ArraySegment<String>>(array);
 
-  // 打印数组段的项目。
+  // 打印数组段的项。
   Print(fullArray);
 
   // 创建数组段。
   auto segment = MakeObject<ArraySegment<String>>(array, 1, 2);
 
-  // 打印数组段的项目。
+  // 打印数组段的项。
   Print(segment);
 
   return 0;
@@ -81,7 +84,7 @@ Second Third
 */
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Namespace [System](../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::get_Method 方法"
 linktitle: "get_Method"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpMethod::get_Method 方法。返回 C++ 中 HTTP 方法的字符串表示。"
+description: "System::Net::Http::HttpMethod::get_Method 方法. 返回 HTTP 方法的字符串表示形式（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.http/httpmethod/get_method/
@@ -19,9 +19,9 @@ String System::Net::Http::HttpMethod::get_Method()
 
 ### ReturnValue
 
-HTTP 方法的字符串表示。
+HTTP 方法的字符串表示形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpMethod](../)

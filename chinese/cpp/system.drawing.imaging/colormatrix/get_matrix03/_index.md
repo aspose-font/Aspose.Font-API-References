@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing.imaging/colormatrix/get_matrix03/
 ## ColorMatrix::get_Matrix03 method
 
 
-返回第 0 行第 3 列的值。
+返回第0行第3列的值。
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix03() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ColorMatrix](../)
 * Namespace [System::Drawing::Imaging](../../)

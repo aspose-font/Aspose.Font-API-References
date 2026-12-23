@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing 方法"
 linktitle: "get_UnsafeAuthenticatedConnectionSharing"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing 方法。获取一个值，以指示当客户端使用 NTLM 身份验证时是否启用连接共享，使用 C++。"
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing 方法。获取一个值，以指示当客户端在 C++ 中使用 NTLM 身份验证时是否启用连接共享。"
 type: docs
 weight: 700
 url: /zh/cpp/system.web.services.protocols/httpwebclientprotocol/get_unsafeauthenticatedconnectionsharing/
@@ -19,9 +19,9 @@ bool System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenti
 
 ### ReturnValue
 
-一个指示当客户端使用 NTLM 身份验证时是否启用连接共享的值。
+指示在客户端使用 NTLM 身份验证时是否启用连接共享的值。
 
-## 另见
+## 另请参阅
 
 * Class [HttpWebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

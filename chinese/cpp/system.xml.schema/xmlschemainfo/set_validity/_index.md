@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_Validity method"
+title: "System::Xml::Schema::XmlSchemaInfo::set_Validity 方法"
 linktitle: "set_Validity"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_Validity 方法。设置此已验证 XML 节点的 XmlSchemaValidity 值（C++）。"
+description: "System::Xml::Schema::XmlSchemaInfo::set_Validity 方法。设置此已验证 XML 节点在 C++ 中的 XmlSchemaValidity 值。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml.schema/xmlschemainfo/set_validity/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaInfo::set_Validity(XmlSchemaValidity value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | XmlSchemaValidity | 要设置的值。 |
+| value | XmlSchemaValidity | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSchemaValidity](../../xmlschemavalidity/)
 * Class [XmlSchemaInfo](../)

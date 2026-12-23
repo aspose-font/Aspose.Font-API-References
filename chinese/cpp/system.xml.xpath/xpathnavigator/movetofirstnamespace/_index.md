@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace 方法"
 linktitle: "MoveToFirstNamespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace 方法。 在 C++ 中，将 XPathNavigator 移动到当前节点的第一个命名空间节点。"
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace 方法。将 XPathNavigator 移动到当前节点的第一个命名空间节点（C++）。"
 type: docs
 weight: 5600
 url: /zh/cpp/system.xml.xpath/xpathnavigator/movetofirstnamespace/
@@ -21,7 +21,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace()
 
 **true** if the [XPathNavigator](../) is successful moving to the first namespace node; otherwise, **false**. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -38,13 +38,13 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace(XPathNames
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | 一个描述命名空间范围的 [XPathNamespaceScope](../../xpathnamespacescope/) 值。 |
+| namespaceScope | XPathNamespaceScope | 描述命名空间范围的 [XPathNamespaceScope](../../xpathnamespacescope/) 值。 |
 
 ### ReturnValue
 
 **true** if the [XPathNavigator](../) is successful moving to the first namespace node; otherwise, **false**. If **false**, the position of the [XPathNavigator](../) is unchanged.
 
-## 另见
+## 另请参阅
 
 * Enum [XPathNamespaceScope](../../xpathnamespacescope/)
 * Class [XPathNavigator](../)

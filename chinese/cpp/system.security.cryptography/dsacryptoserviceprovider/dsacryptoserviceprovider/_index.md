@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/dsacryptoserv
 System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvider()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -35,7 +35,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 | --- | --- | --- |
 | 参数 | const DSAParameters\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -54,7 +54,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 | --- | --- | --- |
 | 参数 | const SharedPtr\<CspParameters\>\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspParameters](../../cspparameters/)
@@ -75,7 +75,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 | --- | --- | --- |
 | key_size | int32_t | 以位为单位的密钥大小。 |
 
-## 另见
+## 另请参阅
 
 * Class [DSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -95,7 +95,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 | key_size | int32_t | 以位为单位的密钥大小。 |
 | 参数 | const SharedPtr\<CspParameters\>\& | 算法参数。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspParameters](../../cspparameters/)

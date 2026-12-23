@@ -16,7 +16,7 @@ url: /zh/cpp/system/uri/get_absolutepath/
 String System::Uri::get_AbsolutePath() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

@@ -17,7 +17,7 @@ void System::Drawing::Graphics::DrawIcon(const SharedPtr<Icon> &icon, int32_t x,
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Icon](../../icon/)
@@ -34,7 +34,7 @@ void System::Drawing::Graphics::DrawIcon(const SharedPtr<Icon> &icon, Rectangle 
 ```
 
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Icon](../../icon/)

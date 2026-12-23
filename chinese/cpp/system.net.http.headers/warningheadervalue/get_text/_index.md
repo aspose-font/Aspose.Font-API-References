@@ -21,7 +21,7 @@ String System::Net::Http::Headers::WarningHeaderValue::get_Text()
 
 警告文本。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)

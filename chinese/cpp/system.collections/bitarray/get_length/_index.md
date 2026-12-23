@@ -21,7 +21,7 @@ int System::Collections::BitArray::get_Length() const
 
 容器中实际的元素数量。
 
-## 另见
+## 另请参阅
 
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaobjectenumerator/reset/
 void System::Xml::Schema::XmlSchemaObjectEnumerator::Reset() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaObjectEnumerator](../)
 * Namespace [System::Xml::Schema](../../)

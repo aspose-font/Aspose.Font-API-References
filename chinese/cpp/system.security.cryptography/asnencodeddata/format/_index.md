@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::AsnEncodedData::Format 方法"
-linktitle: "格式"
+linktitle: "Format"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::AsnEncodedData::Format 方法。以人类可读的形式在 C++ 中格式化数据。"
+description: "System::Security::Cryptography::AsnEncodedData::Format 方法。在 C++ 中以人类可读的形式格式化数据。"
 type: docs
 weight: 300
 url: /zh/cpp/system.security.cryptography/asnencodeddata/format/
@@ -25,7 +25,7 @@ virtual String System::Security::Cryptography::AsnEncodedData::Format(bool multi
 
 已格式化的数据。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AsnEncodedData](../)

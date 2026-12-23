@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo 类"
+title: "System::Globalization::CultureInfo class"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::CultureInfo 类。收集特定于文化的值和算法。仅在非只读对象上启用设置操作。此类的对象应仅使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
+description: "System::Globalization::CultureInfo 类。收集特定文化的值和算法。仅在非只读对象上启用设置器操作。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 500
 url: /zh/cpp/system.globalization/cultureinfo/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/cultureinfo/
 ## CultureInfo class
 
 
-收集特定于文化的值和算法。仅在非只读对象上启用设置操作。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+文化特定值和算法的集合。仅在非只读对象上启用设置操作。此类的对象应仅使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class CultureInfo : public virtual System::Object,
@@ -49,7 +49,7 @@ class CultureInfo : public virtual System::Object,
 | virtual [get_KeyboardLayoutId](./get_keyboardlayoutid/)() const | 获取活动输入区域标识符。 |
 | virtual [get_LCID](./get_lcid/)() const | 获取文化标识符。 |
 | virtual [get_Name](./get_name/)() const | 获取文化名称。 |
-| virtual [get_NativeName](./get_nativename/)() const | 获取区域性本地名称。 |
+| virtual [get_NativeName](./get_nativename/)() const | 获取文化本地名称。 |
 | virtual [get_NumberFormat](./get_numberformat/)() const | 获取数字格式信息。 |
 | virtual [get_OptionalCalendars](./get_optionalcalendars/)() const | 可与该区域性一起使用的日历列表。 |
 | virtual [get_Parent](./get_parent/)() const | 获取父区域性。 |
@@ -69,7 +69,7 @@ class CultureInfo : public virtual System::Object,
 | [IsInherited](./isinherited/)() const | 获取是否继承的标志。仅供内部使用。 |
 | [operator=](./operator=/)(const CultureInfo\&) |  |
 | [operator==](./operator==/)(const CultureInfo\&) const | 比较区域性参数。 |
-| static [ReadOnly](./readonly/)(const CultureInfoPtr\&) | 获取只读的文化版本。 |
+| static [ReadOnly](./readonly/)(const CultureInfoPtr\&) | 获取文化的只读版本。 |
 | static [set_CurrentCulture](./set_currentculture/)(const CultureInfoPtr\&) | 为当前线程设置区域性。 |
 | static [set_CurrentUICulture](./set_currentuiculture/)(const CultureInfoPtr\&) | 设置当前线程的 UI 区域性。 |
 | virtual [set_DateTimeFormat](./set_datetimeformat/)(DateTimeFormatInfoPtr) | 设置日期格式信息。 |
@@ -77,7 +77,7 @@ class CultureInfo : public virtual System::Object,
 | static [set_DefaultThreadCurrentUICulture](./set_defaultthreadcurrentuiculture/)(const CultureInfoPtr\&) | 在当前应用程序域中设置默认 UI 区域性。 |
 | virtual [set_NumberFormat](./set_numberformat/)(NumberFormatInfoPtr) | 获取数字格式信息。 |
 | [ToString](./tostring/)() const override | 将区域性转换为字符串。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Class [IFormatProvider](../../system/iformatprovider/)

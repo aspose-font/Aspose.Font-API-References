@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::get_ProcessName 方法"
 linktitle: "get_ProcessName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::Process::get_ProcessName 方法。获取进程名称（C++）。"
+description: "System::Diagnostics::Process::get_ProcessName 方法。获取 C++ 中的进程名称。"
 type: docs
 weight: 500
 url: /zh/cpp/system.diagnostics/process/get_processname/
@@ -21,7 +21,7 @@ String System::Diagnostics::Process::get_ProcessName() const
 
 [Process](../) name.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Process](../)

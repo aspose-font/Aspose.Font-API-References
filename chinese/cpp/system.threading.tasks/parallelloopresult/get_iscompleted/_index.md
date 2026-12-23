@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted 方法"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted 方法。获取循环在 C++ 中是否已完成。"
+description: "System::Threading::Tasks::ParallelLoopResult::get_IsCompleted 方法。获取循环在 C++ 中是否已完成执行。"
 type: docs
 weight: 200
 url: /zh/cpp/system.threading.tasks/parallelloopresult/get_iscompleted/
@@ -21,7 +21,7 @@ bool System::Threading::Tasks::ParallelLoopResult::get_IsCompleted()
 
 如果循环完成了所有迭代则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ParallelLoopResult](../)
 * Namespace [System::Threading::Tasks](../../)

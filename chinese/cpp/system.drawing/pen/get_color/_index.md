@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pen/get_color/
 Color System::Drawing::Pen::get_Color() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Color](../../color/)
 * Class [Pen](../)

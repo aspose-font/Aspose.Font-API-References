@@ -10,7 +10,7 @@ url: /zh/cpp/system.threading/threadpool/queueuserworkitem/
 ## ThreadPool::QueueUserWorkItem(WaitCallback) method
 
 
-将工作项放入队列，该工作项带有无参数的回调。
+将工作项放入队列，工作项包含无参数的回调。
 
 ```cpp
 static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callback)
@@ -19,13 +19,13 @@ static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callba
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | WaitCallback | 用作作业的回调函数。 |
+| callback | WaitCallback | 用作作业的回调函数。 |
 
 ### ReturnValue
 
 始终返回 true。
 
-## 另见
+## 另请参阅
 
 * Typedef [WaitCallback](../../waitcallback/)
 * Class [ThreadPool](../)
@@ -34,7 +34,7 @@ static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callba
 ## ThreadPool::QueueUserWorkItem(WaitCallback, const System::SharedPtr\<System::Object\>\&) method
 
 
-将工作项放入队列，该工作项带有无参数的回调。
+将工作项放入队列，工作项包含无参数的回调。
 
 ```cpp
 static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callback, const System::SharedPtr<System::Object> &state)
@@ -43,14 +43,14 @@ static bool System::Threading::ThreadPool::QueueUserWorkItem(WaitCallback callba
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 回调 | WaitCallback | 用作作业的回调函数。 |
+| callback | WaitCallback | 用作作业的回调函数。 |
 | state | const System::SharedPtr\<System::Object\>\& | 作业函数参数。 |
 
 ### ReturnValue
 
 始终返回 true。
 
-## 另见
+## 另请参阅
 
 * Typedef [WaitCallback](../../waitcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

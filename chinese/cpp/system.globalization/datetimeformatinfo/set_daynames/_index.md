@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_DayNames(const ArrayPtr<Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 包含星期名称的数组，以星期日开始。 |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 的星期名称数组，以星期日开始。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

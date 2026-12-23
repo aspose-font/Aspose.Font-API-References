@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::SetResolution method"
+title: "System::Drawing::Bitmap::SetResolution 方法"
 linktitle: "SetResolution"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::SetResolution 方法。设置图像的分辨率（C++）。"
+description: "System::Drawing::Bitmap::SetResolution 方法。设置图像在 C++ 中的分辨率。"
 type: docs
 weight: 2200
 url: /zh/cpp/system.drawing/bitmap/setresolution/
@@ -22,7 +22,7 @@ void System::Drawing::Bitmap::SetResolution(float xDpi, float yDpi)
 | xDpi | float | 新的水平分辨率（每英寸像素数）。 |
 | yDpi | float | 新的垂直分辨率（每英寸像素数）。 |
 
-## 另见
+## 另请参阅
 
 * Class [Bitmap](../)
 * Namespace [System::Drawing](../../)

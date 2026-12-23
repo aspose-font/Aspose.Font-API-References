@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binaryreader/dispose/
 virtual void System::IO::BinaryReader::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

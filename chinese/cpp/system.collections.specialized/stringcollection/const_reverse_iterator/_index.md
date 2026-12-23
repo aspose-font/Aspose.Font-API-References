@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::const_reverse_iterator typedef"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::const_reverse_iterator typedef。C++ 中的常量反向迭代器类型。"
+description: "System::Collections::Specialized::StringCollection::const_reverse_iterator typedef. C++ 中的 const 反向迭代器类型。"
 type: docs
 weight: 3000
 url: /zh/cpp/system.collections.specialized/stringcollection/const_reverse_iterator/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/stringcollection/const_reverse_itera
 typedef std::vector<System::String>::const_reverse_iterator System::Collections::Specialized::StringCollection::const_reverse_iterator
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringCollection](../)
 * Namespace [System::Collections::Specialized](../../)

@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font.ttf/ttfencoding/encode/
 ## TtfEncoding::Encode method
 
 
-对字形进行编码。对于 TTF 字体，字符码是 Unicode。
+对字形进行编码。对于 TTF 字体，字符码为 Unicode。
 
 ```cpp
 void Aspose::Font::Ttf::TtfEncoding::Encode(uint32_t gid, uint32_t charCode) override
@@ -22,7 +22,7 @@ void Aspose::Font::Ttf::TtfEncoding::Encode(uint32_t gid, uint32_t charCode) ove
 | gid | uint32_t | 字形标识符。 |
 | charCode | uint32_t | 字符代码。 |
 
-## 另见
+## 另请参阅
 
 * Class [TtfEncoding](../)
 * Namespace [Aspose::Font::Ttf](../../)

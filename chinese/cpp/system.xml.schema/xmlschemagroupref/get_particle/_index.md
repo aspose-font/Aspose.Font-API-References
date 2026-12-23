@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle 方法"
 linktitle: "get_Particle"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle 方法。返回 XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一，用于保存 C++ 中 Particle 值的编译后解释。"
+description: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle 方法。 在 C++ 中返回 XmlSchemaChoice、XmlSchemaAll 或 XmlSchemaSequence 类之一，用于保存 Particle 值的编译后解释。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemagroupref/get_particle/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaGroupBase> System::Xml::Schema::XmlSchemaGroupRef::get_Partic
 
 **Particle** 值的编译后解释，它是 [XmlSchemaChoice](../../xmlschemachoice/)、[XmlSchemaAll](../../xmlschemaall/) 或 [XmlSchemaSequence](../../xmlschemasequence/) 类之一。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaGroupBase](../../xmlschemagroupbase/)

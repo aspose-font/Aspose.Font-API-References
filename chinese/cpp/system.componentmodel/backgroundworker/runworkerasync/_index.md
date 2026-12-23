@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync method"
+title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync 方法"
 linktitle: "RunWorkerAsync"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync method. 在 C++ 中启动后台操作的执行。"
+description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync 方法。启动在 C++ 中的后台操作执行。"
 type: docs
 weight: 500
 url: /zh/cpp/system.componentmodel/backgroundworker/runworkerasync/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.componentmodel/backgroundworker/runworkerasync/
 void System::ComponentModel::BackgroundWorker::RunWorkerAsync()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BackgroundWorker](../)
 * Namespace [System::ComponentModel](../../)
@@ -33,9 +33,9 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | const System::SharedPtr\<System::Object\>\& | 用于后台操作的参数，该操作将在 **System::ComponentModel::BackgroundWorker::DoWork** 事件处理程序中执行。 |
+| argument | const System::SharedPtr\<System::Object\>\& | 用于后台操作的参数，在 [System::ComponentModel::BackgroundWorker::DoWork](../dowork/) 事件处理程序中执行。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

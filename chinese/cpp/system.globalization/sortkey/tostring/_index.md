@@ -2,7 +2,7 @@
 title: "System::Globalization::SortKey::ToString 方法"
 linktitle: "ToString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::SortKey::ToString 方法。将当前对象转换为其在 C++ 中的字符串表示。"
+description: "System::Globalization::SortKey::ToString 方法。将当前对象转换为其字符串表示形式（C++）。"
 type: docs
 weight: 700
 url: /zh/cpp/system.globalization/sortkey/tostring/
@@ -21,7 +21,7 @@ String System::Globalization::SortKey::ToString() const override
 
 一个表示当前 [SortKey](../) 对象的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [SortKey](../)

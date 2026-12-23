@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_hour/
 int System::DateTimeOffset::get_Hour() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteProcessingInstruction 方法"
 linktitle: "WriteProcessingInstruction"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriter::WriteProcessingInstruction 方法。 当在派生类中被重写时，会输出带有名称和文本之间空格的处理指令，如下所示： <?name text?>（C++）。"
+description: "System::Xml::XmlWriter::WriteProcessingInstruction 方法。 当在派生类中重写时，在 C++ 中写出处理指令，名称与文本之间有一个空格，如下所示：<?name text?>。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.xml/xmlwriter/writeprocessinginstruction/
@@ -19,14 +19,14 @@ virtual void System::Xml::XmlWriter::WriteProcessingInstruction(String name, Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 处理指令的名称。 |
-| 文本 | String | 要包含在处理指令中的文本。 |
+| name | 字符串 | 处理指令的名称。 |
+| 文本 | 字符串 | 要包含在处理指令中的文本。 |
 ## 备注
 
 
 
-此方法用于在已调用 [XmlWriter::WriteStartDocument](../writestartdocument/) 之后创建 XML 声明。
-## 另见
+此方法用于在已调用 [XmlWriter::WriteStartDocument](../writestartdocument/) 后创建 XML 声明。
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlWriter](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::ResetState 方法"
+title: "System::Xml::XmlTextReader::ResetState method"
 linktitle: "ResetState"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlTextReader::ResetState 方法。将读取器的状态重置为 ReadState::Initial（C++）。"
+description: "System::Xml::XmlTextReader::ResetState method. 将读取器的状态重置为 ReadState::Initial（C++）。"
 type: docs
 weight: 5200
 url: /zh/cpp/system.xml/xmltextreader/resetstate/
@@ -17,7 +17,7 @@ void System::Xml::XmlTextReader::ResetState()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [XmlTextReader](../)
 * Namespace [System::Xml](../../)

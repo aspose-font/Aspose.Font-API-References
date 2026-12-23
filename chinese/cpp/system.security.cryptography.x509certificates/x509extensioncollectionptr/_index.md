@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr 类"
 linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr 类。指向 X509 扩展集合的指针。此类型是用于管理其他对象的删除的指针。它应在栈上分配，并在 C++ 中通过值或 const 引用传递给函数。"
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr 类。指向 X509 扩展集合的指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值或 const 引用的方式传递给 C++ 函数。"
 type: docs
-weight: 1400
+weight: 1700
 url: /zh/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/
 ---
 ## X509ExtensionCollectionPtr class
 
 
-指向 X509 扩展集合的指针。此类型是用于管理其他对象删除的指针。应在栈上分配，并以值或 const 引用的方式传递给函数。
+指向 X509 扩展集合的指针。此类型是用于管理其他对象删除的指针。它应在栈上分配，并以值或 const 引用的方式传递给函数。
 
 ```cpp
 class X509ExtensionCollectionPtr : public System::SmartPtr<T0>
@@ -24,7 +24,7 @@ class X509ExtensionCollectionPtr : public System::SmartPtr<T0>
 | [operator[]](./operator[]/)(int32_t) const | 访问器。 |
 | [X509ExtensionCollectionPtr](./x509extensioncollectionptr/)() | 空指针构造函数。 |
 | [X509ExtensionCollectionPtr](./x509extensioncollectionptr/)(const SharedPtr\<X509ExtensionCollection\>\&) | 构造函数。 |
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../system/smartptr/)
 * Namespace [System::Security::Cryptography::X509Certificates](../)

@@ -21,7 +21,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureFormatter::SetHa
 | --- | --- | --- |
 | strName | System::String | 哈希算法名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [AsymmetricSignatureFormatter](../)

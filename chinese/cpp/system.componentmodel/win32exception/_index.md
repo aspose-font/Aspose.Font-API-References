@@ -13,10 +13,10 @@ url: /zh/cpp/system.componentmodel/win32exception/
 
 
 ```cpp
-using System::ComponentModel::Win32Exception =  System::ExceptionWrapper<Details_Win32Exception>
+using System::ComponentModel::Win32Exception = System::ExceptionWrapper<Details_Win32Exception>
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::ComponentModel](../)
 * Library [Aspose.Font for C++](../../)

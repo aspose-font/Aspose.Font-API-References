@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector 方法"
 linktitle: "get_Selector"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector 方法。 在 C++ 中返回 XPath 表达式选择器元素。"
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector 方法。返回 C++ 中的 XPath 表达式选择器元素。"
 type: docs
 weight: 500
 url: /zh/cpp/system.xml.schema/xmlschemaidentityconstraint/get_selector/
@@ -19,9 +19,9 @@ SharedPtr<XmlSchemaXPath> System::Xml::Schema::XmlSchemaIdentityConstraint::get_
 
 ### ReturnValue
 
-该 [XPath](../../../system.xml.xpath/) 表达式 **selector** 元素。
+[XPath](../../../system.xml.xpath/) 表达式 **selector** 元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaXPath](../../xmlschemaxpath/)

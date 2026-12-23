@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap 方法"
 linktitle: "get_STypoLineGap"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap 方法。获取 C++ 中的 STypoLineGap 值。"
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap 方法。获取 STypoLineGap 值（C++）。"
 type: docs
 weight: 1000
 url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_stypolinegap/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfos2table/get_stypolinegap/
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfOs2Table](../)
 * Namespace [Aspose::Font::TtfTables](../../)

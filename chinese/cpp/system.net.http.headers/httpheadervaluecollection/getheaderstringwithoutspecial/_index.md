@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial 方法"
 linktitle: "GetHeaderStringWithoutSpecial"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial 方法。返回当前集合的字符串表示，不包含 \\\"special value\\\"（C++）。"
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial 方法。返回 C++ 中当前集合的字符串表示（不包含 \"特殊值\"）。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/getheaderstringwithoutspecial/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpheadervaluecollection/getheaderstringwi
 ## HttpHeaderValueCollection::GetHeaderStringWithoutSpecial method
 
 
-返回当前集合的字符串表示，不包含 "特殊值"。
+返回当前集合的字符串表示，不包含“特殊值”。
 
 ```cpp
 String System::Net::Http::Headers::HttpHeaderValueCollection<T>::GetHeaderStringWithoutSpecial()
@@ -19,9 +19,9 @@ String System::Net::Http::Headers::HttpHeaderValueCollection<T>::GetHeaderString
 
 ### ReturnValue
 
-当前集合的字符串表示，不包含 \"special value\"。
+当前集合的字符串表示（不包含 "特殊值"）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpHeaderValueCollection](../)

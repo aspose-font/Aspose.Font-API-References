@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ThaiBuddhistCalendar](../)
 * Namespace [System::Globalization](../../)
@@ -49,7 +49,7 @@ bool System::Globalization::ThaiBuddhistCalendar::IsLeapYear(int year, int era) 
 
 如果指定年份是闰年则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ThaiBuddhistCalendar](../)
 * Namespace [System::Globalization](../../)

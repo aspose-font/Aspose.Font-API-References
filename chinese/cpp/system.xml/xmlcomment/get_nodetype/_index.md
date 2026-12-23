@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::get_NodeType 方法"
+title: "对于注释节点，值为 [XmlNodeType::Comment](../../xmlnodetype/)。"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlComment::get_NodeType 方法。返回当前节点在 C++ 中的类型。"
+description: "System::Xml::XmlComment::get_Name 方法"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmlcomment/get_nodetype/
@@ -19,9 +19,9 @@ XmlNodeType System::Xml::XmlComment::get_NodeType() override
 
 ### ReturnValue
 
-对于注释节点，值为 [XmlNodeType::Comment](../../xmlnodetype/)。
+System::Xml::XmlComment::get_Name 方法。返回节点的限定名称（C++）。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlComment](../)

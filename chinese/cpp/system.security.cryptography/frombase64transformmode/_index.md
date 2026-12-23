@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/frombase64transformmode/
 ## FromBase64TransformMode enum
 
 
-指定在 base 64 转换中是否应忽略空白字符。
+指定在 Base64 转换中是否应忽略空白字符。
 
 ```cpp
 enum class FromBase64TransformMode
@@ -23,7 +23,7 @@ enum class FromBase64TransformMode
 | IgnoreWhiteSpaces | 0 | 应忽略空白字符。 |
 | DoNotIgnoreWhiteSpaces | 1 | 不应忽略空白字符。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)

@@ -21,7 +21,7 @@ void System::Web::Services::Protocols::SoapMessage::SetException(SoapException e
 | --- | --- | --- |
 | ex | SoapException | 必须设置的异常。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SoapException](../../soapexception/)
 * Class [SoapMessage](../)

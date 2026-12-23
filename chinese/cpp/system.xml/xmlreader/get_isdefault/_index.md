@@ -21,7 +21,7 @@ virtual bool System::Xml::XmlReader::get_IsDefault()
 
 **true** if the current node is an attribute whose value was generated from the default value defined in the DTD or schema; **false** if the attribute value was explicitly set.
 
-## 另见
+## 另请参阅
 
 * Class [XmlReader](../)
 * Namespace [System::Xml](../../)

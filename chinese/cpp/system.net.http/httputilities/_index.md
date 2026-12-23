@@ -27,7 +27,7 @@ class HttpUtilities : public System::Object
 | --- | --- |
 | static [DefaultRequestVersion](./defaultrequestversion/) | RTTI 信息。 |
 | static [DefaultResponseVersion](./defaultresponseversion/) | 接收响应的默认 HTTP 版本。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [System::Net::Http](../)

@@ -22,7 +22,7 @@ class OffsetsList : public System::Object
 | --- | --- |
 | [get_Count](./get_count/)() | 获取字形偏移计数。 |
 | [idx_get](./idx_get/)(int32_t) | 通过索引获取偏移。 |
-## 另见
+## 另请参阅
 
 * Class [Object](../../../system/object/)
 * Class [TtfLocaTable](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/imageformat/get_emf/
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Emf()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [ImageFormatPtr](../../imageformatptr/)
 * Class [ImageFormat](../)

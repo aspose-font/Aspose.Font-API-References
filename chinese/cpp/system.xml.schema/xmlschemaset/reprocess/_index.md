@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Reprocess 方法"
-linktitle: "重新处理"
+linktitle: "Reprocess"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaSet::Reprocess 方法。 在 C++ 中重新处理已存在于 XmlSchemaSet 中的 XML Schema 定义语言 (XSD) 架构。"
 type: docs
@@ -23,9 +23,9 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlS
 
 ### ReturnValue
 
-如果模式是有效的，则返回一个 [XmlSchema](../../xmlschema/) 对象。如果模式无效且指定了 [ValidationEventHandler](../../validationeventhandler/)，则返回 **nullptr** 并引发相应的验证事件。否则，将抛出 [XmlSchemaException](../../xmlschemaexception/)。
+如果模式是有效的，则返回一个 [XmlSchema](../../xmlschema/) 对象。如果模式无效且指定了 [ValidationEventHandler](../../validationeventhandler/)，则返回 **nullptr** 并触发相应的验证事件。否则，将抛出 [XmlSchemaException](../../xmlschemaexception/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchema](../../xmlschema/)

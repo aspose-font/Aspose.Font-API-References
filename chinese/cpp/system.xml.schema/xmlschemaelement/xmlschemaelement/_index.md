@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement constructor"
+title: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement 构造函数"
 linktitle: "XmlSchemaElement"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Xml::Schema::XmlSchemaElement::XmlSchemaElement 构造函数。初始化 XmlSchemaElement 类的新实例，在 C++ 中。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaelement/xmlschemaelement/
 System::Xml::Schema::XmlSchemaElement::XmlSchemaElement()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaElement](../)
 * Namespace [System::Xml::Schema](../../)

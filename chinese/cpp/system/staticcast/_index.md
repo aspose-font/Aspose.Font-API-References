@@ -2,11 +2,41 @@
 title: "System::StaticCast 方法"
 linktitle: "StaticCast"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StaticCast 方法。对 C++ 中的非指针对象执行静态转换。"
+description: "System::StaticCast 方法。对 C++ 中的 Exception 对象执行静态转换。"
 type: docs
-weight: 38600
+weight: 40600
 url: /zh/cpp/system/staticcast/
 ---
+## System::StaticCast(const TFrom\&) method
+
+
+对 [Exception](../exception/) 对象执行静态转换。
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| TTo | 目标 [Exception](../exception/) 类型。 |
+| TFrom | 源 [Exception](../exception/) 类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | const TFrom\& | 源指针。 |
+
+### ReturnValue
+
+如果允许转换，则返回转换结果。
+
+## Deprecated
+保留用于向后兼容。请改用 ExplicitCast。
+
+## 另请参阅
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom\&) method
 
 
@@ -33,39 +63,9 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_same<TFrom, System
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::StaticCast(const TFrom\&) method
-
-
-对 [Exception](../exception/) 对象执行 static cast。
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| TTo | 目标 [Exception](../exception/) 类型。 |
-| TFrom | 源 [Exception](../exception/) 类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | const TFrom\& | 源指针。 |
-
-### ReturnValue
-
-如果允许转换，则返回转换结果。
-
-## Deprecated
-保留用于向后兼容。请改用 ExplicitCast。
-
-## 另见
-
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom *) method
@@ -77,14 +77,18 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(const TFrom *value)
 ```
 
-## 另见
+
+## Deprecated
+
+
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::StaticCast(SmartPtr\<TFrom\> const\&) method
 
 
-对 [SmartPtr](../smartptr/) 对象执行 static cast。
+对 [SmartPtr](../smartptr/) 对象执行静态转换。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::StaticCast(SmartPtr<TFrom> const &obj)
@@ -93,8 +97,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -107,7 +111,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -115,7 +119,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::StaticCast(SmartPtr\<TFrom\>) method
 
 
-对对象执行 static cast，以转换为 [Exception](../exception/) 对象。
+对 Objects 执行静态转换为 [Exception](../exception/) 对象。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast(SmartPtr<TFrom> obj) noexcept
@@ -138,7 +142,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
@@ -156,7 +160,7 @@ template<typename TTo> CastResult<TTo>::type System::StaticCast(std::nullptr_t)
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
+| TTo | 目标指向的类型。 |
 
 ### ReturnValue
 
@@ -165,7 +169,7 @@ nullptr。
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -178,7 +182,11 @@ nullptr。
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(TFrom value)
 ```
 
-## 另见
+
+## Deprecated
+
+
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -191,7 +199,11 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 template<typename TTo> std::enable_if<std::is_same<TTo, System::String>::value, TTo>::type System::StaticCast(TTo value)
 ```
 
-## 另见
+
+## Deprecated
+
+
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -208,8 +220,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(W
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -222,7 +234,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(W
 ## Deprecated
 保留用于向后兼容。请改用 ExplicitCast。
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../weakptr/)
 * Namespace [System](../)

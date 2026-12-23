@@ -20,7 +20,7 @@ typedef ICollection<TKey> System::Collections::Generic::Dictionary< TKey, TValue
 
 
 要提取的键集合。
-## 另见
+## 另请参阅
 
 * Class [Dictionary](../)
 * Namespace [System::Collections::Generic](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma 方法"
 linktitle: "get_Pragma"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma 方法。返回 C++ 中 ''Pragma'' 标头的值。"
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Pragma 方法。返回 C++ 中 ''Pragma'' 头的值。"
 type: docs
 weight: 1100
 url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_pragma/
@@ -19,9 +19,9 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<NameValueHeaderVal
 
 ### ReturnValue
 
-'Pragma' 标头的值。
+'Pragma' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaderValueCollection](../../httpheadervaluecollection/)

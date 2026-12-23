@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm 方法"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm 方法。C++ 中获取哈希算法。"
+description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm 方法。获取哈希算法，在 C++ 中。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/ecdsabotan/get_hashalgorithm/
@@ -21,7 +21,7 @@ HashAlgorithmName System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm(
 
 哈希算法名称。
 
-## 另见
+## 另请参阅
 
 * Class [ECDsaBotan](../)
 * Namespace [System::Security::Cryptography](../../)

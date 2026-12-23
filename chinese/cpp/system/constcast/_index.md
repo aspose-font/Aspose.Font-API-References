@@ -1,16 +1,16 @@
 ---
 title: "System::ConstCast 方法"
-linktitle: "常量转换"
+linktitle: "ConstCast"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ConstCast 方法。C++ 中已弃用的转换已结束。"
+description: "System::ConstCast 方法。C++ 中已弃用的强制转换已结束。"
 type: docs
-weight: 16200
+weight: 17600
 url: /zh/cpp/system/constcast/
 ---
 ## System::ConstCast method
 
 
-已弃用的转换已结束。
+已弃用的强制转换已结束。
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(const SmartPtr<TFrom> &obj)
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 
 对 [SmartPtr](../smartptr/) 对象执行 const 转换。
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)

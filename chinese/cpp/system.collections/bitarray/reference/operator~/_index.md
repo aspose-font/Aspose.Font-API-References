@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::Reference::operator~ 方法"
 linktitle: "operator~"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::Reference::operator~ 方法。对 C++ 中的引用值取反。"
+description: "System::Collections::BitArray::Reference::operator~ 方法。反转 C++ 中引用的值。"
 type: docs
 weight: 800
 url: /zh/cpp/system.collections/bitarray/reference/operator~/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/bitarray/reference/operator~/
 ## Reference::operator~ method
 
 
-反转引用的值。
+取反引用的值。
 
 ```cpp
 bool System::Collections::BitArray::Reference::operator~() const
@@ -21,7 +21,7 @@ bool System::Collections::BitArray::Reference::operator~() const
 
 如果位为零则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Class [BitArray](../../)

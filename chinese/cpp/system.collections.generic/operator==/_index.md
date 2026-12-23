@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::operator== 方法"
 linktitle: "operator=="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::operator== 方法。使用 ''equals'' 语义比较两个键值对。对键和值均使用 operator == 或 EqualsTo 方法，以 C++ 中定义的为准。"
+description: "System::Collections::Generic::operator== 方法。使用 ''equals'' 语义比较两个键值对。对键和值均使用 operator == 或 EqualsTo 方法（以 C++ 中定义的为准）。"
 type: docs
-weight: 5600
+weight: 6100
 url: /zh/cpp/system.collections.generic/operator==/
 ---
 ## System::Collections::Generic::operator== method
 
 
-使用 'equals' 语义比较两个键值对。对键和值均使用 operator == 或 EqualsTo 方法，以定义的为准。
+使用 'equals' 语义比较两个键值对。对键和值使用 operator == 或 EqualsTo 方法，以 C++ 中的定义为准。
 
 ```cpp
 template<typename TKey,typename TValue> bool System::Collections::Generic::operator==(const KeyValuePair<TKey, TValue> &left, const KeyValuePair<TKey, TValue> &right)
@@ -25,13 +25,13 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 左 | const KeyValuePair\<TKey, TValue\>\& | 左侧操作数。 |
-| 右 | const KeyValuePair\<TKey, TValue\>\& | 右侧操作数。 |
+| 右侧 | const KeyValuePair\<TKey, TValue\>\& | 右侧操作数。 |
 
 ### ReturnValue
 
-如果键和值都匹配则为 true，否则为 false。
+如果键和值都匹配则返回 true，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [KeyValuePair](../keyvaluepair/)
 * Namespace [System::Collections::Generic](../)

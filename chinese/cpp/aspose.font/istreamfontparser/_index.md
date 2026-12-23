@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IStreamFontParser 类"
+title: "Aspose::Font::IStreamFontParser class"
 linktitle: "IStreamFontParser"
 second_title: "Aspose.Font 适用于 C++"
 description: "Aspose::Font::IStreamFontParser 类。旨在基于流字节解析字体，这些字节由 C++ 中的 Stream 对象提供。"
@@ -10,7 +10,7 @@ url: /zh/cpp/aspose.font/istreamfontparser/
 ## IStreamFontParser class
 
 
-设计用于基于由 Stream 对象提供的流字节解析字体。
+设计用于基于 Stream 对象提供的字节流解析字体。
 
 ```cpp
 class IStreamFontParser : public System::Object
@@ -23,7 +23,7 @@ class IStreamFontParser : public System::Object
 | virtual [get_Font](./get_font/)() |  |
 | virtual [get_MeteredLength](./get_meteredlength/)() |  |
 | virtual [Parse](./parse/)() |  |
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

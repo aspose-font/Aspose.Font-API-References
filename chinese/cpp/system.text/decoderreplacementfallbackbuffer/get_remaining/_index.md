@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining 方法"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining 方法。获取 C++ 中缓冲区中剩余字符的数量。"
+description: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining 方法。在 C++ 中获取缓冲区中剩余字符的数量。"
 type: docs
 weight: 300
 url: /zh/cpp/system.text/decoderreplacementfallbackbuffer/get_remaining/
@@ -19,9 +19,9 @@ virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-要读取的字符数，如果尚未调用回退方法则为 0。
+要读取的字符数，如果尚未调用 Fallback 方法则为 0。
 
-## 另见
+## 另请参阅
 
 * Class [DecoderReplacementFallbackBuffer](../)
 * Namespace [System::Text](../../)

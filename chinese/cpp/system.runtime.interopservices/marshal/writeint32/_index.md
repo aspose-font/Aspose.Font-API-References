@@ -4,7 +4,7 @@ linktitle: "WriteInt32"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Runtime::InteropServices::Marshal::WriteInt32 方法。将 int 写入 C++ 中的内存。"
 type: docs
-weight: 1900
+weight: 2100
 url: /zh/cpp/system.runtime.interopservices/marshal/writeint32/
 ---
 ## Marshal::WriteInt32 method
@@ -19,11 +19,11 @@ static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, in
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| ptr | IntPtr | 内存缓冲区。 |
-| offset | int | 内存缓冲区的偏移。 |
-| 值 | int32_t | 写入。 |
+| ptr | IntPtr | [Memory](../../../system/memory/) 缓冲区。 |
+| offset | int | 内存缓冲区的偏移量。 |
+| value | int32_t | 用于写入。 |
 
-## 另见
+## 另请参阅
 
 * Class [Marshal](../)
 * Namespace [System::Runtime::InteropServices](../../)

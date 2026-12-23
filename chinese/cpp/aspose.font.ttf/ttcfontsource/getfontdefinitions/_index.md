@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions 方法"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions 方法。 在 C++ 中返回 TTC Font 源的 Font 定义数组。"
+description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions 方法。返回 C++ 中 TTC 字体源的 Font 定义数组。"
 type: docs
 weight: 200
 url: /zh/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
@@ -21,7 +21,7 @@ System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::
 
 来自 TTC [Font](../../../aspose.font/font/) 源的所有字体定义。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

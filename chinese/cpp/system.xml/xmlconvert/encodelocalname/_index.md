@@ -19,13 +19,13 @@ static String System::Xml::XmlConvert::EncodeLocalName(const String &name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 要编码的名称。 |
+| name | const String\& | 待编码的名称。 |
 
 ### ReturnValue
 
 已编码的名称。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

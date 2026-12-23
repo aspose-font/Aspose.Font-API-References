@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::FontFamily 构造函数"
 linktitle: "FontFamily"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::FontFamily::FontFamily 构造函数。构造一个新的 FontFamily 类实例，该实例表示具有指定名称的字体系列（C++）。"
+description: "System::Drawing::FontFamily::FontFamily 构造函数。构造一个新的 FontFamily 类实例，该实例表示具有指定名称的字体族（在 C++ 中）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/fontfamily/fontfamily/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/fontfamily/fontfamily/
 ## FontFamily::FontFamily(const String\&) constructor
 
 
-构造一个新的 [FontFamily](../) 类实例，该实例表示具有指定名称的字体系列。
+构造一个新的 [FontFamily](../) 类实例，该实例表示具有指定名称的字体族。
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(const String &name)
@@ -19,9 +19,9 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 字体系列名称 |
+| name | const String\& | 字体族名称 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [FontFamily](../)
@@ -39,10 +39,10 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | const String\& | 字体系列名称 |
+| name | const String\& | 字体族名称 |
 | font_collection | const SharedPtr\<Text::FontCollection\>\& | 包含此实例的 FontCollection。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -53,7 +53,7 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 ## FontFamily::FontFamily(Text::GenericFontFamilies) constructor
 
 
-从指定的通用字体系列构造一个新的 [FontFamily](../) 实例。
+从指定的通用字体族构造一个新的 [FontFamily](../) 实例。
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family)
@@ -64,7 +64,7 @@ System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family
 | --- | --- | --- |
 | generic_family | Text::GenericFontFamilies | 用于构造 [FontFamily](../) 的 GenericFontFamilies 值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [GenericFontFamilies](../../../system.drawing.text/genericfontfamilies/)
 * Class [FontFamily](../)

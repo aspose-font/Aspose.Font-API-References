@@ -25,7 +25,7 @@ int System::Text::ASCIIEncoding::GetMaxCharCount(int byteCount) override
 
 足以容纳任意 **byteCount** 字符序列的字符数量。
 
-## 另见
+## 另请参阅
 
 * Class [ASCIIEncoding](../)
 * Namespace [System::Text](../../)

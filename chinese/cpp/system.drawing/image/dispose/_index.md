@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/dispose/
 void System::Drawing::Image::Dispose() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Image](../)
 * Namespace [System::Drawing](../../)

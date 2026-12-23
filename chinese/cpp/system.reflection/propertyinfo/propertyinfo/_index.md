@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::PropertyInfo 构造函数"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::PropertyInfo::PropertyInfo 构造函数。构造函数。C++ 中仅具有 const getter 的属性。"
+description: "System::Reflection::PropertyInfo::PropertyInfo 构造函数。构造函数。仅具有 const getter 的 C++ 属性。"
 type: docs
 weight: 100
 url: /zh/cpp/system.reflection/propertyinfo/propertyinfo/
@@ -24,10 +24,10 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -51,10 +51,10 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -77,11 +77,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(bool) | 设置器方法。 |
 | get_prop_method | bool(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)
@@ -90,7 +90,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(bool), bool(ClassType::*)()) constructor
 
 
-构造布尔属性信息。
+构建布尔属性信息。
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(bool), bool(ClassType::*get_prop_method)())
@@ -103,11 +103,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(bool) | 设置器方法。 |
 | get_prop_method | bool(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)
@@ -129,11 +129,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(int64_t) | 设置器方法。 |
 | get_prop_method | int64_t(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)
@@ -155,11 +155,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(int64_t) | 设置器方法。 |
 | get_prop_method | int64_t(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)
@@ -168,7 +168,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) constructor
 
 
-从具有 const getter 的类构造 [Decimal](../../../system/decimal/) 属性信息。
+从具有 const getter 的类构建 [Decimal](../../../system/decimal/) 属性信息。
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)() const)
@@ -181,11 +181,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::Decimal) | 设置器方法。 |
 | get_prop_method | System::Decimal(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Decimal](../../../system/decimal/)
@@ -195,7 +195,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)()) constructor
 
 
-构造 [Decimal](../../../system/decimal/) 属性信息。
+构建 [Decimal](../../../system/decimal/) 属性信息。
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)())
@@ -208,11 +208,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::Decimal) | 设置器方法。 |
 | get_prop_method | System::Decimal(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Decimal](../../../system/decimal/)
@@ -236,11 +236,11 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | 设置器方法。 |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Nullable](../../../system/nullable/)
@@ -250,7 +250,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)()) constructor
 
 
-构造函数。具有 setter 和 getter 的 [Nullable](../../../system/nullable/) 属性。
+构造函数。 [Nullable](../../../system/nullable/) 属性，带有 setter 和 getter。
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)())
@@ -264,11 +264,11 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | 设置器方法。 |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Nullable](../../../system/nullable/)
@@ -292,11 +292,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | 设置器方法。 |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -306,7 +306,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-构造函数。仅具有 getter 的 [Object](../../../system/object/) 属性。
+构造函数。 [Object](../../../system/object/) 属性，仅带 getter。
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -320,11 +320,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | 设置器方法。 |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -347,11 +347,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::String) | 设置器方法。 |
 | get_prop_method | System::String(ClassType::*)() const | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)
@@ -373,11 +373,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 名称 | String | 属性名称。 |
+| name | 字符串 | 属性名称。 |
 | set_prop_method | void(ClassType::*)(System::String) | 设置器方法。 |
 | get_prop_method | System::String(ClassType::*)() | 获取器方法。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyInfo](../)

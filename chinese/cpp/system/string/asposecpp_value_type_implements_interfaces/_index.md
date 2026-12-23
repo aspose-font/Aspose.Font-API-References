@@ -16,7 +16,7 @@ url: /zh/cpp/system/string/asposecpp_value_type_implements_interfaces/
 System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../)
 * Namespace [System](../../)

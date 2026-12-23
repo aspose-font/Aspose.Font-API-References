@@ -21,7 +21,7 @@ bool System::Xml::Xsl::XsltSettings::get_EnableScript()
 
 **true** to support script blocks in XSLT style sheets; otherwise, **false**. The default is **false**.
 
-## 另见
+## 另请参阅
 
 * Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)

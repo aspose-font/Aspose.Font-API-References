@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::ListImpl::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::CollectionBase::ListImpl::idx_get method. 在 C++ 中，返回指定索引处的元素。"
+description: "System::Collections::CollectionBase::ListImpl::idx_get 方法。返回指定索引处的元素（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections/collectionbase/listimpl/idx_get/
@@ -25,7 +25,7 @@ T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
 
 指定索引处的元素。
 
-## 另见
+## 另请参阅
 
 * Class [ListImpl](../)
 * Class [CollectionBase](../../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializernamespaces/get_namespacelist/
 SharedPtr<Collections::Generic::List<SharedPtr<XmlQualifiedName>>> System::Xml::Serialization::XmlSerializerNamespaces::get_NamespaceList()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)

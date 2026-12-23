@@ -16,7 +16,7 @@ CFF INDEX 结构中的对象数量。
 int32_t Aspose::Font::CffDataProviders::NameIndexDataProvider::get_Count() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameIndexDataProvider](../)
 * Namespace [Aspose::Font::CffDataProviders](../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::And 方法"
-linktitle: "与"
+linktitle: "And"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::BitArray::And 方法。计算 C++ 中两个 BitSet 之间的位 ''and''。"
+description: "System::Collections::BitArray::And 方法。C++ 中计算两个 BitSet 之间的位wise ''and''。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections/bitarray/and/
@@ -19,13 +19,13 @@ BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const BitArrayPtr\& | 右侧操作数。 |
+| value | const BitArrayPtr\& | 右侧操作数。 |
 
 ### ReturnValue
 
-位 'and' 结果。
+位wise 'and' 结果。
 
-## 另见
+## 另请参阅
 
 * Class [BitArrayPtr](../../bitarrayptr/)
 * Class [BitArray](../)

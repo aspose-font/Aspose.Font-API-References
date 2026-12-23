@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_DayOfWeek 方法"
 linktitle: "get_DayOfWeek"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DateTimeOffset::get_DayOfWeek 方法。获取当前对象在 C++ 中的星期几。"
+description: "System::DateTimeOffset::get_DayOfWeek 方法。获取 C++ 中当前对象的星期几。"
 type: docs
 weight: 1700
 url: /zh/cpp/system/datetimeoffset/get_dayofweek/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_dayofweek/
 DayOfWeek System::DateTimeOffset::get_DayOfWeek() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [DayOfWeek](../../dayofweek/)
 * Class [DateTimeOffset](../)

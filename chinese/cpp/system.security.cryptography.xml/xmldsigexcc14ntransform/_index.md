@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform 类"
 linktitle: "XmlDsigExcC14NTransform"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform 类。表示用于数字签名且不带注释的独占 C14N XML 规范化转换。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 中的函数。"
+description: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform 类。表示用于不带注释的数字签名的独占 C14N XML 规范化转换。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigexcc14ntransform/
 ## XmlDsigExcC14NTransform class
 
 
-表示用于数字签名且不带注释的独占 C14N XML 规范化转换。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+表示用于不带注释的数字签名的独占 C14N XML 规范化转换。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 class XmlDsigExcC14NTransform : public System::Security::Cryptography::Xml::Transform
@@ -32,7 +32,7 @@ class XmlDsigExcC14NTransform : public System::Security::Cryptography::Xml::Tran
 | [XmlDsigExcC14NTransform](./xmldsigexcc14ntransform/)() |  |
 | [XmlDsigExcC14NTransform](./xmldsigexcc14ntransform/)(bool) |  |
 | [XmlDsigExcC14NTransform](./xmldsigexcc14ntransform/)(bool, String) |  |
-## 另见
+## 另请参阅
 
 * Class [Transform](../transform/)
 * Namespace [System::Security::Cryptography::Xml](../)

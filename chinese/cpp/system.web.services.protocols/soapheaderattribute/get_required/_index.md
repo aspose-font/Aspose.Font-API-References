@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required 方法"
 linktitle: "get_Required"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required 方法。获取一个值，以指示在 C++ 中接收方 XML Web 服务或 XML Web 服务客户端是否必须理解并处理该 SOAP 头。"
+description: "System::Web::Services::Protocols::SoapHeaderAttribute::get_Required 方法。获取一个值，以指示在 C++ 中接收方 XML Web 服务或 XML Web 服务客户端是否必须理解并处理该 SOAP 标头。"
 type: docs
 weight: 400
 url: /zh/cpp/system.web.services.protocols/soapheaderattribute/get_required/
@@ -24,7 +24,7 @@ bool System::Web::Services::Protocols::SoapHeaderAttribute::get_Required()
 ## Deprecated
 
 
-## 另见
+## 另请参阅
 
 * Class [SoapHeaderAttribute](../)
 * Namespace [System::Web::Services::Protocols](../../)

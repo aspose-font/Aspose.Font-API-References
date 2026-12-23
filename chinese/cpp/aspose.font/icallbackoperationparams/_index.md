@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font/icallbackoperationparams/
 ## ICallbackOperationParams class
 
 
-设计用于在使用 [ICallbackStartEndOperations](../icallbackstartendoperations/) 接口的场景中保存不同的参数。
+旨在在使用 [ICallbackStartEndOperations](../icallbackstartendoperations/) 接口的场景下保存不同的参数。
 
 ```cpp
 class ICallbackOperationParams : public System::Object
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../system/object/)
 * Namespace [Aspose::Font](../)

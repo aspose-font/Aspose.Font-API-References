@@ -1,10 +1,10 @@
 ---
-title: "System::Xml::XPath 命名空间"
+title: "System::Xml::XPath namespace"
 linktitle: "System::Xml::XPath"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Xml::XPath 命名空间。"
 type: docs
-weight: 8200
+weight: 9400
 url: /zh/cpp/system.xml.xpath/
 ---
 

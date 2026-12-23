@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate method"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate 方法"
 linktitle: "~MulticastDelegate"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate 方法。C++ 中的析构函数。"
@@ -16,7 +16,7 @@ url: /zh/cpp/system/multicastdelegate_returntype(argumenttypes...)_/~multicastde
 System::MulticastDelegate<ReturnType(ArgumentTypes...)>::~MulticastDelegate()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
 * Namespace [System](../../)

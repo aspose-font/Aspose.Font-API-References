@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/filewebresponse/close/
 void System::Net::FileWebResponse::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [FileWebResponse](../)
 * Namespace [System::Net](../../)

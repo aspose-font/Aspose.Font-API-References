@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.serialization/xmlserializernamespaces/toarray/
 ## XmlSerializerNamespaces::ToArray method
 
 
-返回 [Serialization::XmlSerializerNamespaces](../) 对象中前缀和命名空间对的数组。
+返回在 [Serialization::XmlSerializerNamespaces](../) 对象中的前缀和命名空间对数组。
 
 ```cpp
 ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerNamespaces::ToArray()
@@ -19,9 +19,9 @@ ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerN
 
 ### ReturnValue
 
-一个包含在 XML 文档中用作限定名称的 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) 对象的数组。
+一个 [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) 对象数组，这些对象用作 XML 文档中的限定名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

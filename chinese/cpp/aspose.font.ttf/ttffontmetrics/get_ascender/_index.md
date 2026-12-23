@@ -10,13 +10,13 @@ url: /zh/cpp/aspose.font.ttf/ttffontmetrics/get_ascender/
 ## TtfFontMetrics::get_Ascender method
 
 
-获取 ascender 值。
+获取上升线值。
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_Ascender() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfFontMetrics](../)
 * Namespace [Aspose::Font::Ttf](../../)

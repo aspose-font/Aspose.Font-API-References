@@ -22,7 +22,7 @@ class TtfFpgmTable : public Aspose::Font::TtfTables::TtfTableBase
 | --- | --- |
 | [get_Program](./get_program/)() | 获取 fpgm 程序。 |
 | static [get_Tag](./get_tag/)() | 获取表标签。 |
-## 另见
+## 另请参阅
 
 * Class [TtfTableBase](../ttftablebase/)
 * Namespace [Aspose::Font::TtfTables](../)

@@ -16,7 +16,7 @@ url: /zh/cpp/system.linq/iorderedenumerable/iorderedenumerable/
 System::Linq::IOrderedEnumerable<T>::IOrderedEnumerable(const System::SharedPtr<System::Collections::Generic::IEnumerable<T>> &root, const Comparator &comp)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)

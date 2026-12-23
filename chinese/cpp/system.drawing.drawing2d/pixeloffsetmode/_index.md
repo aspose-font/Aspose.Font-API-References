@@ -20,14 +20,14 @@ enum class PixelOffsetMode
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Invalid | n/a | 无效值。 |
-| 默认 | n/a | 默认模式。 |
+| 无效 | n/a | 无效值。 |
+| Default | n/a | 默认模式。 |
 | HighSpeed | n/a | 低质量（高性能）模式。 |
-| HighQuality | n/a | 高质量（较低性能）模式。 |
+| HighQuality | n/a | 高质量（低性能）模式。 |
 | 无 | n/a | 无像素偏移。 |
-| 半 | n/a | 像素在水平和垂直方向上均偏移 -0.5 单位，以实现高性能抗锯齿。 |
+| Half | n/a | 像素在水平和垂直方向上均偏移 -0.5 单位，以实现高性能抗锯齿。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Drawing::Drawing2D](../)
 * Library [Aspose.Font for C++](../../)

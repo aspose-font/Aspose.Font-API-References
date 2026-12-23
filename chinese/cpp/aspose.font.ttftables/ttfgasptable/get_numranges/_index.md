@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges 方法"
 linktitle: "get_NumRanges"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges 方法。获取 C++ 中的 GaspRange 记录。"
+description: "Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges 方法。获取 GaspRange 记录，在 C++ 中。"
 type: docs
 weight: 300
 url: /zh/cpp/aspose.font.ttftables/ttfgasptable/get_numranges/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfgasptable/get_numranges/
 uint16_t Aspose::Font::TtfTables::TtfGaspTable::get_NumRanges()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfGaspTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::GetName 方法"
 linktitle: "GetName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::Assembly::GetName 方法。获取在 C++ 中的程序集名称。"
+description: "System::Reflection::Assembly::GetName 方法。获取 C++ 中程序集的名称。"
 type: docs
 weight: 700
 url: /zh/cpp/system.reflection/assembly/getname/
@@ -21,7 +21,7 @@ virtual SharedPtr<AssemblyName> System::Reflection::Assembly::GetName() const
 
 指向 [AssemblyName](../../assemblyname/) 对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AssemblyName](../../assemblyname/)

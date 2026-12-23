@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::idx_get 方法"
 linktitle: "idx_get"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::ObjectModel::KeyedCollection::idx_get 方法。获取 C++ 中特定索引处的项。"
+description: "System::Collections::ObjectModel::KeyedCollection::idx_get 方法。获取 C++ 中特定索引处的项目。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.objectmodel/keyedcollection/idx_get/
@@ -19,13 +19,13 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | TKey | 要查找的键。 |
+| key | TKey | 要查找的键。 |
 
 ### ReturnValue
 
 键值的副本。
 
-## 另见
+## 另请参阅
 
 * Class [KeyedCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

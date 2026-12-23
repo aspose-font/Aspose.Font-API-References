@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::CancelEventArgs::get_Cancel method"
+title: "System::ComponentModel::CancelEventArgs::get_Cancel 方法"
 linktitle: "get_Cancel"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ComponentModel::CancelEventArgs::get_Cancel method. 获取一个值，指示该事件是否应在 C++ 中被取消。"
+description: "System::ComponentModel::CancelEventArgs::get_Cancel 方法。获取指示事件是否应被取消的值（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.componentmodel/canceleventargs/get_cancel/
@@ -21,7 +21,7 @@ bool System::ComponentModel::CancelEventArgs::get_Cancel()
 
 如果应取消事件则为 True，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [CancelEventArgs](../)
 * Namespace [System::ComponentModel](../../)

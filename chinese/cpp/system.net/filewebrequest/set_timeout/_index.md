@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::set_Timeout 方法"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::FileWebRequest::set_Timeout 方法。RTTI 信息（C++）。"
+description: "System::Net::FileWebRequest::set_Timeout 方法。C++ 中的 RTTI 信息。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.net/filewebrequest/set_timeout/
@@ -23,9 +23,9 @@ void System::Net::FileWebRequest::set_Timeout(int timeout) override
 ## 备注
 
 
-设置请求超时的毫秒时间量。
+设置请求在超时前的毫秒时间量。
 
-## 另见
+## 另请参阅
 
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)

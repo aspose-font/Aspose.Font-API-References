@@ -17,7 +17,7 @@ static void System::IO::File::SetCreationTimeUtc(const String &path, DateTime cr
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [DateTime](../../../system/datetime/)

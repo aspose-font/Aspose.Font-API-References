@@ -20,10 +20,10 @@ enum class MeteredState
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Evaluation | 0 | 计量状态为评估版。 |
-| 付费 | 1 | 计量状态为付费客户。 |
+| 评估 | 0 | 计量状态为评估。 |
+| 已付费 | 1 | 计量状态为付费客户。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font](../)
 * Library [Aspose.Font for C++](../../)

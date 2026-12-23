@@ -2,7 +2,7 @@
 title: "System::Uri::EscapeUriString 方法"
 linktitle: "EscapeUriString"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Uri::EscapeUriString 方法。将 URI 字符串转换为其转义表示（在 C++ 中）。"
+description: "System::Uri::EscapeUriString 方法。将 URI 字符串转换为其转义表示形式（C++）。"
 type: docs
 weight: 3700
 url: /zh/cpp/system/uri/escapeuristring/
@@ -23,9 +23,9 @@ static String System::Uri::EscapeUriString(const String &stringToEscape)
 
 ### ReturnValue
 
-一个包含 **stringToEscape** 的转义表示的 [String](../../string/)
+一个 [String](../../string/)，其中包含 **stringToEscape** 的转义表示
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

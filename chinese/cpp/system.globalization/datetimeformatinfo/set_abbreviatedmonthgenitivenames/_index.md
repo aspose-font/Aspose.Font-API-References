@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames 方法"
 linktitle: "set_AbbreviatedMonthGenitiveNames"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames 方法。设置 C++ 中属格形式的缩写月份名称。"
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames 方法。设置 C++ 中所有格形式的缩写月份名称。"
 type: docs
 weight: 4300
 url: /zh/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitivenames/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitiv
 ## DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames method
 
 
-设置属格形式的缩写月份名称。
+设置所有格形式的缩写月份名称。
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames(const ArrayPtr<String> &value)
@@ -19,9 +19,9 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveName
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 包含缩写月份名称的数组，以一月开始。 |
+| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) 缩写月份名称的数组，以一月开始。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [String](../../../system/string/)

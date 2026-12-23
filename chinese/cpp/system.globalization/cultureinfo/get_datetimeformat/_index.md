@@ -21,7 +21,7 @@ virtual DateTimeFormatInfoPtr System::Globalization::CultureInfo::get_DateTimeFo
 
 与区域性关联的日期格式信息结构。
 
-## 另见
+## 另请参阅
 
 * Typedef [DateTimeFormatInfoPtr](../../datetimeformatinfoptr/)
 * Class [CultureInfo](../)

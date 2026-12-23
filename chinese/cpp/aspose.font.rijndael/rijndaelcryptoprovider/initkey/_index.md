@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey 方法"
 linktitle: "InitKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method. 在 C++ 中初始化密钥扩展。"
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey 方法。初始化 C++ 中的密钥扩展。"
 type: docs
 weight: 700
 url: /zh/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
@@ -13,15 +13,15 @@ url: /zh/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
 初始化密钥扩展。
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(System::ArrayPtr<uint8_t> key)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(const System::ArrayPtr<uint8_t> &key)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | System::ArrayPtr\<uint8_t\> | 密钥值。 |
+| key | const System::ArrayPtr\<uint8_t\>\& | 密钥值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RijndaelCryptoProvider](../)

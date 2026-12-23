@@ -16,7 +16,7 @@ url: /zh/cpp/system/guid/guid/
 System::Guid::Guid()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)
@@ -35,7 +35,7 @@ System::Guid::Guid(const ArrayPtr<uint8_t> &b)
 | --- | --- | --- |
 | b | const ArrayPtr\<uint8_t\>\& | 包含 GUID 各字节的字节数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Guid](../)
@@ -55,9 +55,8 @@ System::Guid::Guid(const Guid &guid)
 | --- | --- | --- |
 | guid | const Guid\& | 要从中复制 GUID 值的 [Guid](../) 对象 |
 
-## 另见
+## 另请参阅
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,7 @@ System::Guid::Guid(const String &g)
 | --- | --- | --- |
 | g | const String\& | 要由正在构造的对象表示的 GUID 的字符串表示形式 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Guid](../)
@@ -95,7 +94,7 @@ System::Guid::Guid(const System::Details::ArrayView<uint8_t> &b)
 | --- | --- | --- |
 | b | const System::Details::ArrayView\<uint8_t\>\& | 包含 GUID 各字节的字节数组 |
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)
@@ -117,7 +116,7 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, const ArrayPtr<uint8_t> &d)
 | c | int16_t | GUID 的 48-63 位 |
 | d | const ArrayPtr\<uint8_t\>\& | 包含 GUID 64-127 位的字节数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [Guid](../)
@@ -140,7 +139,7 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, const System::Details::Array
 | c | int16_t | GUID 的 48-63 位 |
 | d | const System::Details::ArrayView\<uint8_t\>\& | 包含 GUID 64-127 位的字节数组视图 |
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)
@@ -166,10 +165,10 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, uint8_t d, uint8_t e, uint8_
 | g | uint8_t | GUID 的 88-95 位 |
 | h | uint8_t | GUID 的 96-103 位 |
 | i | uint8_t | GUID 的 104-111 位 |
-| j | uint8_t | GUID 的第 112-119 位 |
-| k | uint8_t | GUID 的第 120-127 位 |
+| j | uint8_t | GUID 的 112-119 位 |
+| k | uint8_t | GUID 的 120-127 位 |
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)
@@ -195,10 +194,10 @@ System::Guid::Guid(uint32_t a, uint16_t b, uint16_t c, uint8_t d, uint8_t e, uin
 | g | uint8_t | GUID 的 88-95 位 |
 | h | uint8_t | GUID 的 96-103 位 |
 | i | uint8_t | GUID 的 104-111 位 |
-| j | uint8_t | GUID 的第 112-119 位 |
-| k | uint8_t | GUID 的第 120-127 位 |
+| j | uint8_t | GUID 的 112-119 位 |
+| k | uint8_t | GUID 的 120-127 位 |
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../)
 * Namespace [System](../../)

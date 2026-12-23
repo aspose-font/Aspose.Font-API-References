@@ -21,10 +21,10 @@ enum class XmlSpace
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | 无 | 0 | 没有 **xml:space** 范围。 |
-| 默认 | 1 | **xml:space** 范围等于 **default**。 |
+| Default | 1 | **xml:space** 范围等于 **default**。 |
 | Preserve | 2 | **xml:space** 范围等于 **preserve**。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Xml](../)
 * Library [Aspose.Font for C++](../../)

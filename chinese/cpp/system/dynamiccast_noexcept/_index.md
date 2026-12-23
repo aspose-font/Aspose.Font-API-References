@@ -1,16 +1,16 @@
 ---
-title: "System::DynamicCast_noexcept 方法"
-linktitle: "动态转换_无异常"
+title: "System::DynamicCast_noexcept method"
+linktitle: "动态转换_noexcept"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicCast_noexcept 方法。旧的已废弃的转换。将在未来的 C++ 版本中移除。"
+description: "System::DynamicCast_noexcept method。旧的已废弃的强制转换。将在 C++ 的未来版本中移除。"
 type: docs
-weight: 17700
+weight: 19200
 url: /zh/cpp/system/dynamiccast_noexcept/
 ---
 ## System::DynamicCast_noexcept(const TFrom\&) method
 
 
-旧的过时强制转换。将在未来版本中移除。
+旧的已废弃的强制转换。将在未来的版本中移除。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast_noexcept(const TFrom &obj) noexcept
@@ -32,10 +32,10 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 ## 备注
 
 
-对 [Exception](../exception/) 对象执行动态强制转换。## 已弃用
-为向后兼容保留。请改用 AsCast。
+对 [Exception](../exception/) 对象执行动态强制转换。## Deprecated
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -51,8 +51,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | 参数 | 描述 |
 | --- | --- |
-| TTo | 目标指向对象的类型。 |
-| TFrom | 源指向对象的类型。 |
+| TTo | 目标指向的类型。 |
+| TFrom | 源指向的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -63,9 +63,9 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
@@ -73,7 +73,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 ## System::DynamicCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-将对象动态强制转换为 [Exception](../exception/) 对象。
+对对象执行动态强制转换为 [Exception](../exception/) 对象。
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast_noexcept(SmartPtr<TFrom> obj) noexcept
@@ -94,9 +94,9 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 如果允许转换则返回转换结果，否则返回 nullptr。
 
 ## Deprecated
-为向后兼容保留。请改用 AsCast。
+保留用于向后兼容。请改用 AsCast。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)

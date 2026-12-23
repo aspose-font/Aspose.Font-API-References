@@ -19,17 +19,16 @@ static String System::Web::HttpUtility::HtmlEncode(const SharedPtr<Object> &valu
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const SharedPtr\<Object\>\& | 要编码的 Html 片段。 |
+| value | const SharedPtr\<Object\>\& | 要编码的 Html 片段。 |
 
 ### ReturnValue
 
 已编码的 Html 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpUtility](../)
 * Namespace [System::Web](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,7 +50,7 @@ static String System::Web::HttpUtility::HtmlEncode(const String &str)
 
 已编码的 Html 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpUtility](../)
@@ -72,7 +71,7 @@ static void System::Web::HttpUtility::HtmlEncode(const String &str, const Shared
 | str | const String\& | 要编码的 Html 片段。 |
 | 输出 | const SharedPtr\<IO::TextWriter\>\& | 用于输出的 TextWriter 对象。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)

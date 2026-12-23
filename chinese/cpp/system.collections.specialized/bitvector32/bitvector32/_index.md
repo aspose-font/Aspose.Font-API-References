@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::BitVector32::BitVector32 构造函数"
 linktitle: "BitVector32"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::BitVector32::BitVector32 构造函数。初始化一个新的空的 BitVector32 实例（C++）。"
+description: "System::Collections::Specialized::BitVector32::BitVector32 构造函数。初始化在 C++ 中的 BitVector32 的新空实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.specialized/bitvector32/bitvector32/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.collections.specialized/bitvector32/bitvector32/
 ## BitVector32::BitVector32() constructor
 
 
-初始化一个新的空的 [BitVector32](../) 实例。
+初始化 [BitVector32](../) 的新空实例。
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
@@ -24,7 +24,7 @@ System::Collections::Specialized::BitVector32::BitVector32()
 ## BitVector32::BitVector32(const BitVector32\&) constructor
 
 
-使用指定值中的信息初始化一个新的 [BitVector32](../) 结构实例。
+使用指定值中的信息初始化 [BitVector32](../) 结构的新实例。
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &value)
@@ -35,16 +35,15 @@ System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &va
 | --- | --- | --- |
 | value | const BitVector32\& | 其他 [BitVector32](../) 对象 |
 
-## 另见
+## 另请参阅
 
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BitVector32::BitVector32(int32_t) constructor
 
 
-使用指定的内部数据初始化一个新的 [BitVector32](../) 结构实例。
+使用指定的内部数据初始化 [BitVector32](../) 结构的新实例。
 
 ```cpp
 System::Collections::Specialized::BitVector32::BitVector32(int32_t data)
@@ -55,7 +54,7 @@ System::Collections::Specialized::BitVector32::BitVector32(int32_t data)
 | --- | --- | --- |
 | 数据 | int32_t | 内部数据 |
 
-## 另见
+## 另请参阅
 
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)

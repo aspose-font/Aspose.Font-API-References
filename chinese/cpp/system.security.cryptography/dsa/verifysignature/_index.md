@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::VerifySignature 方法"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::VerifySignature 方法。 在 C++ 中验证指定数据的 DSA 签名。"
+description: "System::Security::Cryptography::DSA::VerifySignature 方法。验证 C++ 中指定数据的 DSA 签名。"
 type: docs
 weight: 800
 url: /zh/cpp/system.security.cryptography/dsa/verifysignature/
@@ -26,7 +26,7 @@ virtual bool System::Security::Cryptography::DSA::VerifySignature(ByteArrayPtr r
 
 true - 如果 **rgb_signature** 与在 **rgb_hash** 上计算的 [DSA](../) 签名匹配，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)

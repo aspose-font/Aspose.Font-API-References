@@ -4,7 +4,7 @@ linktitle: "operator+"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::operator+ 方法。C++ 中的字符串连接。"
 type: docs
-weight: 27600
+weight: 29600
 url: /zh/cpp/system/operator+/
 ---
 ## System::operator+(const char_t, const String\&) method
@@ -20,13 +20,13 @@ String System::operator+(const char_t left, const String &right)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 左 | const char_t | 要连接到字符串的字符。 |
-| right | const String\& | [String](../string/) 用于连接。 |
+| right | const String\& | 用于连接的 [String](../string/)。 |
 
 ### ReturnValue
 
 连接后的字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)
@@ -34,7 +34,7 @@ String System::operator+(const char_t left, const String &right)
 ## System::operator+(const T\&, const Decimal\&) method
 
 
-返回一个新的 [Decimal](../decimal/) 类实例，该实例表示指定值与指定的 [Decimal](../decimal/) 对象所表示的值之和。
+返回一个新的 [Decimal](../decimal/) 类实例，表示指定值与指定的 [Decimal](../decimal/) 对象所表示的值之和。
 
 ```cpp
 template<typename T,typename _> Decimal System::operator+(const T &x, const Decimal &d)
@@ -44,13 +44,13 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | x | const T\& | 第一个加数 |
-| d | const Decimal\& | 对表示第二个加数的 [Decimal](../decimal/) 对象的常量引用 |
+| d | const Decimal\& | 指向表示第二个加数的 [Decimal](../decimal/) 对象的常量引用 |
 
 ### ReturnValue
 
 一个新的 [Decimal](../decimal/) 类实例，表示 **x** 与 **d** 所表示的值之和。
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../decimal/)
 * Namespace [System](../)
@@ -58,7 +58,7 @@ template<typename T,typename _> Decimal System::operator+(const T &x, const Deci
 ## System::operator+(const T1\&, const Nullable\<T2\>\&) method
 
 
-对非空和可空值进行求和。
+对非空值和可空值进行求和。
 
 ```cpp
 template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.get_Value())> System::operator+(const T1 &some, const Nullable<T2> &other)
@@ -79,7 +79,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some+other.
 
 求和结果。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../nullable/)
 * Namespace [System](../)
@@ -97,42 +97,14 @@ template<typename T> MulticastDelegate<T> System::operator+(MulticastDelegate<T>
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | lhv | MulticastDelegate\<T\> | 添加回调的委托。 |
-| rhv | MulticastDelegate\<T\> | 正在添加回调的委托。 |
+| rhv | MulticastDelegate\<T\> | 其回调被添加的委托。 |
 
 ### ReturnValue
 
 返回一个委托，其中包含左侧值的回调，然后是右侧的回调。
 
-## 另见
+## 另请参阅
 
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::operator+(T\&, const String\&) method
-
-
-[String](../string/) concatenation.
-
-```cpp
-template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T | [String](../string/) 字面量类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| 左 | T\& | 用于连接到字符串的文字。 |
-| right | const String\& | [String](../string/) 用于连接。 |
-
-### ReturnValue
-
-连接后的字符串。
-
-## 另见
-
-* Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::operator+(T\&, const String\&) method
@@ -151,14 +123,42 @@ template<typename T> std::enable_if<IsStringPointer<T, char_t>::value, String>::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| left | T\& | [String](../string/) 指针，用于连接到字符串。 |
-| right | const String\& | [String](../string/) 用于连接。 |
+| left | T\& | [String](../string/) 指针用于连接到字符串。 |
+| right | const String\& | 用于连接的 [String](../string/)。 |
 
 ### ReturnValue
 
 连接后的字符串。
 
-## 另见
+## 另请参阅
+
+* Class [String](../string/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::operator+(T\&, const String\&) method
+
+
+[String](../string/) concatenation.
+
+```cpp
+template<typename T> std::enable_if<IsStringLiteral<T, char_t>::value, String>::type System::operator+(T &left, const String &right)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | [String](../string/) 字面量类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| 左 | T\& | 文字用于连接到字符串。 |
+| right | const String\& | 用于连接的 [String](../string/)。 |
+
+### ReturnValue
+
+连接后的字符串。
+
+## 另请参阅
 
 * Class [String](../string/)
 * Namespace [System](../)

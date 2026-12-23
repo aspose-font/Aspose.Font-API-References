@@ -24,7 +24,7 @@ System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo(const S
 
 
 构造函数。
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CspParameters](../../cspparameters/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageCodecInfo::set_FormatID 方法"
 linktitle: "set_FormatID"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::set_FormatID 方法。设置与当前对象所表示的编解码器格式关联的 GUID，在 C++ 中。"
+description: "System::Drawing::Imaging::ImageCodecInfo::set_FormatID 方法。设置与当前对象所表示的编解码器格式关联的 GUID（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing.imaging/imagecodecinfo/set_formatid/
@@ -19,9 +19,9 @@ void System::Drawing::Imaging::ImageCodecInfo::set_FormatID(const Guid &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const Guid\\& | 要设置的值 |
+| value | const Guid\& | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [ImageCodecInfo](../)

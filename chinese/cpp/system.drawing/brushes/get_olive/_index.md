@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/brushes/get_olive/
 static SharedPtr<Brush> System::Drawing::Brushes::get_Olive()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

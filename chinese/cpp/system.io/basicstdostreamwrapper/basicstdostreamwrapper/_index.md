@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper 构造函数"
 linktitle: "BasicSTDOStreamWrapper"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper 构造函数。复制构造函数。在 C++ 中已删除。"
+description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper 构造函数。拷贝构造函数。在 C++ 中已删除。"
 type: docs
 weight: 100
 url: /zh/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
 System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const BasicSTDOStreamWrapper &)=delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,9 +34,9 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(std::bas
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | str | std::basic_ostream\<char_type, traits_type\>\& | 对流的引用 |
-| mode | STDIOStreamWrappingMode | 包装模式 |
+| 模式 | STDIOStreamWrappingMode | 包装模式 |
 
-## 另见
+## 另请参阅
 
 * Typedef [char_type](../char_type/)
 * Typedef [traits_type](../traits_type/)

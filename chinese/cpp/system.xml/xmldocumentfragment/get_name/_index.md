@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_Name 方法"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlDocumentFragment::get_Name 方法。返回节点的限定名称（在 C++ 中）。"
+description: "System::Xml::XmlDocumentFragment::get_Name 方法。 在 C++ 中返回节点的限定名称。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml/xmldocumentfragment/get_name/
@@ -21,7 +21,7 @@ String System::Xml::XmlDocumentFragment::get_Name() override
 
 对于 [XmlDocumentFragment](../)，名称为 **#document-fragment**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlDocumentFragment](../)

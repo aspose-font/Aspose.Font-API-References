@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Gold 方法"
 linktitle: "get_Gold"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Brushes::get_Gold 方法。返回十六进制值为 #FFFFD700 的实心填充颜色（C++）。"
+description: "System::Drawing::Brushes::get_Gold 方法。返回十六进制值为 #FFFFD700 的实心填充颜色（在 C++ 中）。"
 type: docs
 weight: 4900
 url: /zh/cpp/system.drawing/brushes/get_gold/
@@ -10,13 +10,13 @@ url: /zh/cpp/system.drawing/brushes/get_gold/
 ## Brushes::get_Gold method
 
 
-返回十六进制值为 #FFFFD700 的实心填充颜色.
+返回十六进制值为 #FFFFD700 的纯色填充颜色。
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Gold()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)

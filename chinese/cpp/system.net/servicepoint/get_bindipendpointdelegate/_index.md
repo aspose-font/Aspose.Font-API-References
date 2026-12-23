@@ -24,7 +24,7 @@ BindIPEndPoint System::Net::ServicePoint::get_BindIPEndPointDelegate()
 
 
 获取用于将本地 [IPEndPoint](../../ipendpoint/) 与当前实例关联的委托。
-## 另见
+## 另请参阅
 
 * Typedef [BindIPEndPoint](../../bindipendpoint/)
 * Class [ServicePoint](../)

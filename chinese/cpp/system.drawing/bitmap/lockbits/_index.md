@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::LockBits 方法"
 linktitle: "LockBits"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::LockBits 方法。将 Bitmap 锁定到系统内存中，在 C++ 中。"
+description: "System::Drawing::Bitmap::LockBits 方法。将 Bitmap 锁定到系统内存中（C++）。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing/bitmap/lockbits/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing/bitmap/lockbits/
 ## Bitmap::LockBits(const Rectangle\&, Imaging::ImageLockMode, Imaging::PixelFormat) method
 
 
-将一个 [Bitmap](../) 锁定到系统内存中。
+将 [Bitmap](../) 锁定到系统内存中。
 
 ```cpp
 Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, Imaging::ImageLockMode flags, Imaging::PixelFormat format)
@@ -27,7 +27,7 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 
 指向 BitmapData 对象的共享指针，该对象包含有关已执行锁定操作的信息
 
-## 另见
+## 另请参阅
 
 * Typedef [BitmapDataPtr](../../../system.drawing.imaging/bitmapdataptr/)
 * Class [Rectangle](../../rectangle/)
@@ -39,7 +39,7 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 ## Bitmap::LockBits(const Rectangle\&, Imaging::ImageLockMode, Imaging::PixelFormat, const Imaging::BitmapDataPtr\&) method
 
 
-将一个 [Bitmap](../) 锁定到系统内存中。
+将 [Bitmap](../) 锁定到系统内存中。
 
 ```cpp
 Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, Imaging::ImageLockMode flags, Imaging::PixelFormat format, const Imaging::BitmapDataPtr &bitmap_data)
@@ -57,7 +57,7 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 
 指向 BitmapData 对象的共享指针，该对象包含有关已执行锁定操作的信息
 
-## 另见
+## 另请参阅
 
 * Typedef [BitmapDataPtr](../../../system.drawing.imaging/bitmapdataptr/)
 * Class [Rectangle](../../rectangle/)

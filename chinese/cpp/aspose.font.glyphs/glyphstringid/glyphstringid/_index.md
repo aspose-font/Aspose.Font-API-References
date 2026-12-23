@@ -13,15 +13,15 @@ url: /zh/cpp/aspose.font.glyphs/glyphstringid/glyphstringid/
 初始化新的 [GlyphStringId](../) 对象。
 
 ```cpp
-Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(System::String value)
+Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(const System::String &value)
 ```
 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| value | System::String | [Glyph](../../glyph/) 标识符。 |
+| value | const System::String\& | [Glyph](../../glyph/) 标识符。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [GlyphStringId](../)

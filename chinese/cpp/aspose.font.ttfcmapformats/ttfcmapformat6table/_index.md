@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table 类"
 linktitle: "TtfCMapFormat6Table"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table 类。表示 C++ 中 TTF 字体文件的 Format6 CMap 子表。"
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table 类。表示 TTF 字体文件中 Format6 CMap 子表（使用 C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/aspose.font.ttfcmapformats/ttfcmapformat6table/
@@ -22,7 +22,7 @@ class TtfCMapFormat6Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBa
 | --- | --- |
 | [GetAllCodes](./getallcodes/)() override | 获取当前 CMap 子表中的所有代码。 |
 | [GetGlyphIndex](./getglyphindex/)(uint32_t) override | 获取给定字符代码的字形索引。 |
-## 另见
+## 另请参阅
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)
 * Namespace [Aspose::Font::TtfCMapFormats](../)

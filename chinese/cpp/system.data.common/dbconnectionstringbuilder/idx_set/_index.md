@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnectionStringBuilder::idx_set 方法"
 linktitle: "idx_set"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Data::Common::DbConnectionStringBuilder::idx_set 方法。设置 C++ 中的命名值。"
+description: "System::Data::Common::DbConnectionStringBuilder::idx_set 方法。在 C++ 中设置命名值。"
 type: docs
 weight: 300
 url: /zh/cpp/system.data.common/dbconnectionstringbuilder/idx_set/
@@ -19,10 +19,10 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_set(Str
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 关键字 | String | 属性名称。 |
-| 值 | Object::ptr | 已装箱的命名属性值。 |
+| 关键字 | 字符串 | 属性名称。 |
+| value | Object::ptr | 已装箱的命名属性值。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ptr](../../../system/object/ptr/)
 * Class [String](../../../system/string/)

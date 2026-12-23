@@ -19,9 +19,9 @@ void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initialize
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 列表 | std::initializer_list\<T\> | 要插入到容器中的范围。 |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) 用于插入到容器中。 |
 
-## 另见
+## 另请参阅
 
 * Class [BaseSet](../)
 * Namespace [System::Collections::Generic](../../)

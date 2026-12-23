@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaComplexContentExt
 
 复杂内容模型的 [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) 组件。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/)

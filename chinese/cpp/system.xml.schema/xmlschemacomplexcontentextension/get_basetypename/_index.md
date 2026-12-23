@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_BaseTypeName 方法"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_BaseTypeName 方法。返回此类型通过扩展派生的复合类型的名称（C++）。"
+description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_BaseTypeName 方法。返回此类型通过扩展派生自的复合类型的名称（C++）。"
 type: docs
 weight: 400
 url: /zh/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_basetypename/
@@ -19,9 +19,9 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentExtensio
 
 ### ReturnValue
 
-此类型通过扩展派生的复合类型的名称。
+此类型通过扩展派生自的复合类型的名称。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlQualifiedName](../../../system.xml/xmlqualifiedname/)

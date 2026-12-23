@@ -2,9 +2,9 @@
 title: "System::Text::ICUDecoder 类"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUDecoder 类。使用 ICU 进行解码的解码器。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Text::ICUDecoder 类。使用 ICU 进行解码的解码器。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 2000
+weight: 2200
 url: /zh/cpp/system.text/icudecoder/
 ---
 ## ICUDecoder class
@@ -25,9 +25,9 @@ class ICUDecoder : public System::Text::Decoder
 | virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int) | 获取解码缓冲区所需的字符数。 |
 | virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int, bool) | 获取解码缓冲区所需的字符数。 |
 | virtual [GetCharCount](./getcharcount/)(const uint8_t *, int, bool) | 获取解码缓冲区所需的字符数。 |
-| virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | 获取解码缓冲区后得到的字符。 |
-| virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) | 获取解码缓冲区后得到的字符。 |
-| virtual [GetChars](./getchars/)(const uint8_t *, int, char_t *, int, bool) | 获取解码缓冲区后得到的字符。 |
+| virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | 获取解码缓冲区后产生的字符。 |
+| virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) | 获取解码缓冲区后产生的字符。 |
+| virtual [GetChars](./getchars/)(const uint8_t *, int, char_t *, int, bool) | 获取解码缓冲区后产生的字符。 |
 | [ICUDecoder](./icudecoder/)(ICUEncoding *) | 构造函数。 |
 | virtual [Reset](./reset/)() | 将内部变量设置为初始状态。 |
 | virtual [~ICUDecoder](./~icudecoder/)() | 析构函数。 |
@@ -36,7 +36,7 @@ class ICUDecoder : public System::Text::Decoder
 | 类型定义 | 描述 |
 | --- | --- |
 | [Base](./base/) | [Base](./base/) 类型。 |
-## 另见
+## 另请参阅
 
 * Class [Decoder](../decoder/)
 * Namespace [System::Text](../)

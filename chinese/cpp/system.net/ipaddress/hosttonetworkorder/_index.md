@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::HostToNetworkOrder method"
+title: "System::Net::IPAddress::HostToNetworkOrder 方法"
 linktitle: "HostToNetworkOrder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::IPAddress::HostToNetworkOrder 方法。将指定的主机字节序转换为 C++ 中对应的网络字节序。"
+description: "System::Net::IPAddress::HostToNetworkOrder 方法。将指定的主机字节序转换为 C++ 中相应的网络字节序。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.net/ipaddress/hosttonetworkorder/
@@ -19,13 +19,13 @@ static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | int16_t | 要转换的值。 |
+| 主机 | int16_t | 要转换的值。 |
 
 ### ReturnValue
 
-对应的网络字节序。
+相应的网络字节序。
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
@@ -42,13 +42,13 @@ static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | int32_t | 要转换的值。 |
+| 主机 | int32_t | 要转换的值。 |
 
 ### ReturnValue
 
-对应的网络字节序。
+相应的网络字节序。
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
@@ -65,13 +65,13 @@ static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| host | int64_t | 要转换的值。 |
+| 主机 | int64_t | 要转换的值。 |
 
 ### ReturnValue
 
-对应的网络字节序。
+相应的网络字节序。
 
-## 另见
+## 另请参阅
 
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

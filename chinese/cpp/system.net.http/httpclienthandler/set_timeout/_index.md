@@ -19,9 +19,9 @@ void System::Net::Http::HttpClientHandler::set_Timeout(int32_t timeout)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 超时 | int32_t | 请求将在此毫秒数后超时的时间量。 |
+| 超时 | int32_t | 请求将在此之后超时的毫秒时间量。 |
 
-## 另见
+## 另请参阅
 
 * Class [HttpClientHandler](../)
 * Namespace [System::Net::Http](../../)

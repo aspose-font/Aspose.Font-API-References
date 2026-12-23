@@ -12,11 +12,13 @@ url: /zh/cpp/aspose.font/font/get_fonttype/
 
 获取 [Font](../) 类型。
 
+.
+
 ```cpp
 Aspose::Font::FontType Aspose::Font::Font::get_FontType() override=0
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [FontType](../../fonttype/)
 * Class [Font](../)

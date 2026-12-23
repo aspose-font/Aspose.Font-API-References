@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/_keycollection/tkey/
 typedef Dict::map_t::key_type System::Collections::Generic::_KeyCollection< Dict >::TKey
 ```
 
-## 另见
+## 另请参阅
 
 * Class [_KeyCollection](../)
 * Namespace [System::Collections::Generic](../../)

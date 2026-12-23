@@ -16,7 +16,7 @@ url: /zh/cpp/system.web.services/soap12/rpcnamespace/
 static const String System::Web::Services::Soap12::RpcNamespace
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Soap12](../)
 * Namespace [System::Web::Services](../../)

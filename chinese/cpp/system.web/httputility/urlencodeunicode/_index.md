@@ -25,7 +25,7 @@ static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
 
 已编码的 URI 片段。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [HttpUtility](../)

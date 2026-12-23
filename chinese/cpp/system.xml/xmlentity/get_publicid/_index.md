@@ -19,9 +19,9 @@ String System::Xml::XmlEntity::get_PublicId()
 
 ### ReturnValue
 
-实体上的公共标识符。如果没有公共标识符，返回 **nullptr**。
+实体上的公共标识符。如果没有公共标识符，则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlEntity](../)

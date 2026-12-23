@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font/meteredbillingservice/getcustomercredit/
 System::Decimal Aspose::Font::MeteredBillingService::GetCustomerCredit()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../../../system/decimal/)
 * Class [MeteredBillingService](../)

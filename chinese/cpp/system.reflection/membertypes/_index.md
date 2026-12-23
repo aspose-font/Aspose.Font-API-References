@@ -4,7 +4,7 @@ linktitle: "MemberTypes"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Reflection::MemberTypes 枚举。标记 C++ 中的每种成员类型。"
 type: docs
-weight: 1300
+weight: 1400
 url: /zh/cpp/system.reflection/membertypes/
 ---
 ## MemberTypes enum
@@ -20,7 +20,7 @@ enum class MemberTypes
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| 构造函数 | 1 | 指定该成员是构造函数。 |
+| Constructor | 1 | 指定该成员是构造函数。 |
 | 事件 | 2 | 指定该成员是事件。 |
 | 字段 | 4 | 指定该成员是字段。 |
 | 方法 | 8 | 指定该成员是方法。 |
@@ -30,7 +30,7 @@ enum class MemberTypes
 | NestedType | 128 | 指定该成员是嵌套类型。 |
 | 全部 | 191 | 指定所有成员类型。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [System::Reflection](../)
 * Library [Aspose.Font for C++](../../)

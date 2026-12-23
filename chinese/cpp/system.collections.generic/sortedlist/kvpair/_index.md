@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::KVPair 类型定义"
+title: "System::Collections::Generic::SortedList::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::SortedList::KVPair 类型定义。在 C++ 中的键值对类型。"
+description: "System::Collections::Generic::SortedList::KVPair typedef. 键值对类型在 C++ 中。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.collections.generic/sortedlist/kvpair/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedlist/kvpair/
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::SortedList< TKey, TValue >::KVPair
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedList](../)
 * Namespace [System::Collections::Generic](../../)

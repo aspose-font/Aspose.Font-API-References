@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_ReusePort 方法"
 linktitle: "get_ReusePort"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::ServicePointManager::get_ReusePort 方法。 获取一个值，以指示输出连接套接字是否在 C++ 中使用 ''SO_REUSE_UNICASTPORT'' 选项。"
+description: "System::Net::ServicePointManager::get_ReusePort 方法。获取一个值，指示在 C++ 中输出连接套接字是否使用 ''SO_REUSE_UNICASTPORT'' 选项。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.net/servicepointmanager/get_reuseport/
@@ -19,9 +19,9 @@ static bool System::Net::ServicePointManager::get_ReusePort()
 
 ### ReturnValue
 
-一个值，用于指示输出连接套接字是否使用 'SO_REUSE_UNICASTPORT' 选项。
+一个值，指示输出连接套接字是否使用 'SO_REUSE_UNICASTPORT' 选项。
 
-## 另见
+## 另请参阅
 
 * Class [ServicePointManager](../)
 * Namespace [System::Net](../../)

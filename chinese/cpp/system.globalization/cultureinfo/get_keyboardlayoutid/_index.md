@@ -21,7 +21,7 @@ virtual int System::Globalization::CultureInfo::get_KeyboardLayoutId() const
 
 输入区域标识符。
 
-## 另见
+## 另请参阅
 
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

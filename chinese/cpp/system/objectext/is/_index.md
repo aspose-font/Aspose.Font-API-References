@@ -2,9 +2,9 @@
 title: "System::ObjectExt::Is 方法"
 linktitle: "是"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ObjectExt::Is 方法。实现了 ''is'' 运算符的翻译。针对 C++ 中字符串字面量的特化。"
+description: "System::ObjectExt::Is 方法。实现 ''is'' 运算符的翻译。针对字符串字面量的特化实现（在 C++ 中）。"
 type: docs
-weight: 1100
+weight: 1200
 url: /zh/cpp/system/objectext/is/
 ---
 ## ObjectExt::Is(const char16_t *) method
@@ -27,9 +27,9 @@ template<class T> static bool System::ObjectExt::Is(const char16_t *str)
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ObjectExt](../)
 * Namespace [System](../../)
@@ -50,13 +50,13 @@ template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bo
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const ExceptionWrapper\<U\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const ExceptionWrapper\<U\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ExceptionWrapper](../../exceptionwrapper/)
 * Class [ObjectExt](../)
@@ -65,7 +65,7 @@ template<class T,class U> static std::enable_if<IsExceptionWrapper<T>::value, bo
 ## ObjectExt::Is(const Nullable\<U\>\&) method
 
 
-实现了 'is' 运算符的翻译。针对 [Nullable](../../nullable/) 类型的特化。
+实现 'is' 运算符的翻译。针对 [Nullable](../../nullable/) 类型的特化。
 
 ```cpp
 template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &value)
@@ -82,39 +82,11 @@ template<class T,class U> static bool System::ObjectExt::Is(const Nullable<U> &v
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Nullable](../../nullable/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const Object\&) method
-
-
-实现 'is' 运算符的翻译。针对值类型的特化。
-
-```cpp
-template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T | 目标类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | const Object\& | [Object](../../object/) 用于测试 'is' 运算符。 |
-
-### ReturnValue
-
-如果 'is' 返回 true，则为真；否则为 false。
-
-## 另见
-
-* Class [Object](../../object/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -134,25 +106,25 @@ template<class T> static std::enable_if<!std::is_convertible<T, Object>::value, 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const Object\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const Object\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
 始终返回 false，因为类型不可转换。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../object/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const SmartPtr\<Object\>\&) method
+## ObjectExt::Is(const Object\&) method
 
 
-实现 'is' 运算符的翻译。针对可空类型的特化。
+实现 'is' 运算符的翻译。针对值类型的特化。
 
 ```cpp
-template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<std::is_convertible<T, Object>::value, bool>::type System::ObjectExt::Is(const Object &obj)
 ```
 
 
@@ -162,13 +134,41 @@ template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const Object\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
+
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const SmartPtr\<Object\>\&) method
+
+
+实现 'is' 运算符的翻译。针对未定义 == 运算符的可装箱类型的特化。
+
+```cpp
+template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 目标类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | const SmartPtr\<Object\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
+
+### ReturnValue
+
+如果 'is' 返回 true，则为 true；否则为 false。
+
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
@@ -191,13 +191,13 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const SmartPtr\<Object\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
@@ -207,10 +207,10 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 ## ObjectExt::Is(const SmartPtr\<Object\>\&) method
 
 
-实现 'is' 运算符的翻译。针对未定义 == 运算符的可装箱类型的特化。
+实现 'is' 运算符的翻译。针对可空类型的特化。
 
 ```cpp
-template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullable<T>::value &&!std::is_enum<T>::value &&!detail::has_operator_equal<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
+template<class T> static std::enable_if<IsNullable<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<Object> &obj)
 ```
 
 
@@ -220,44 +220,16 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value &&!IsNullabl
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const SmartPtr\<Object\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [Object](../../object/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const SmartPtr\<U\>\&) method
-
-
-实现 'is' 运算符的翻译。针对指针类型的特化。
-
-```cpp
-template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T | 目标类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | const SmartPtr\<U\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
-
-### ReturnValue
-
-如果 'is' 返回 true，则为真；否则为 false。
-
-## 另见
-
-* Class [SmartPtr](../../smartptr/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -278,13 +250,41 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SmartPtr\<U\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const SmartPtr\<U\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
+
+* Class [SmartPtr](../../smartptr/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const SmartPtr\<U\>\&) method
+
+
+实现 'is' 运算符的翻译。针对指针类型的特化。
+
+```cpp
+template<class T,class U> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Is(const SmartPtr<U> &obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 目标类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | const SmartPtr\<U\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
+
+### ReturnValue
+
+如果 'is' 返回 true，则为 true；否则为 false。
+
+## 另请参阅
 
 * Class [SmartPtr](../../smartptr/)
 * Class [ObjectExt](../)
@@ -307,13 +307,13 @@ template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!I
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const SmartPtr\<V\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const SmartPtr\<V\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../object/)
 * Class [SmartPtr](../../smartptr/)
@@ -323,7 +323,7 @@ template<class T,class V> static std::enable_if<System::IsBoxable<T>::value &&!I
 ## ObjectExt::Is(const T\&) method
 
 
-实现 'is' 运算符的翻译。针对可装箱（值）类型的特化，即它们本身。
+实现 'is' 运算符的翻译。针对可装箱（值）类型的特化，即它们正是如此。
 
 ```cpp
 template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type System::ObjectExt::Is(const T &obj)
@@ -342,37 +342,8 @@ template<class T> static std::enable_if<System::IsBoxable<T>::value, bool>::type
 
 始终为 true
 
-## 另见
+## 另请参阅
 
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Is(const U\&) method
-
-
-实现 'is' 运算符的翻译。针对指针类型的特化，针对 'final' 类进行优化。
-
-```cpp
-template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
-```
-
-
-| 参数 | 描述 |
-| --- | --- |
-| T | 目标类型。 |
-| U | 被测试的类型。 |
-
-| 参数 | 类型 | 描述 |
-| --- | --- | --- |
-| obj | const U\& | [Object](../../object/) 用于测试 'is' 运算符。 |
-
-### ReturnValue
-
-如果 'is' 返回 true，则为真；否则为 false。
-
-## 另见
-
-* Class [Object](../../object/)
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -393,13 +364,42 @@ template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const U\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const U\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
+
+* Class [Object](../../object/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Is(const U\&) method
+
+
+实现 'is' 运算符的翻译。针对指针类型的特化，针对 'final' 类进行优化。
+
+```cpp
+template<class T,class U> static std::enable_if<std::is_convertible<T, Object>::value &&std::is_final<T>::value &&!System::IsBoxable<T>::value &&System::IsSmartPtr<U>::value, bool>::type System::ObjectExt::Is(const U &obj)
+```
+
+
+| 参数 | 描述 |
+| --- | --- |
+| T | 目标类型。 |
+| U | 被测试的类型。 |
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| obj | const U\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
+
+### ReturnValue
+
+如果 'is' 返回 true，则为 true；否则为 false。
+
+## 另请参阅
 
 * Class [Object](../../object/)
 * Class [ObjectExt](../)
@@ -422,13 +422,13 @@ template<class T,class U> static std::enable_if<std::is_enum<T>::value, bool>::t
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | const WeakPtr\<U\>\& | [Object](../../object/) 用于测试 'is' 运算符。 |
+| obj | const WeakPtr\<U\>\& | 用于测试 'is' 运算符的 [Object](../../object/)。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [WeakPtr](../../weakptr/)
 * Class [ObjectExt](../)
@@ -450,13 +450,13 @@ template<class T> static bool System::ObjectExt::Is(int32_t value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int32_t | 整数字面量。 |
+| value | int32_t | 整数字面量。 |
 
 ### ReturnValue
 
-如果 'is' 返回 true，则为真；否则为 false。
+如果 'is' 返回 true，则为 true；否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ObjectExt](../)
 * Namespace [System](../../)

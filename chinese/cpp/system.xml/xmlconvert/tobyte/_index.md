@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml/xmlconvert/tobyte/
 ## XmlConvert::ToByte method
 
 
-将 [String](../../../system/string/) 转换为 [Byte](../../../system/byte/) 等价类型。
+将 [String](../../../system/string/) 转换为 [Byte](../../../system/byte/) 等价形式。
 
 ```cpp
 static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
@@ -23,9 +23,9 @@ static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
 
 ### ReturnValue
 
-字符串的 **[Byte](../../../system/byte/)** 等价物。
+字符串的 **[Byte](../../../system/byte/)** 等价形式。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

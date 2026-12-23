@@ -19,9 +19,9 @@ void System::Xml::XmlReaderSettings::set_ConformanceLevel(System::Xml::Conforman
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | System::Xml::ConformanceLevel | 要设置的值。 |
+| value | System::Xml::ConformanceLevel | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Enum [ConformanceLevel](../../conformancelevel/)
 * Class [XmlReaderSettings](../)

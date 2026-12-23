@@ -21,7 +21,7 @@ String System::Xml::Schema::ValidationEventArgs::get_Message()
 
 文本描述。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [ValidationEventArgs](../)

@@ -19,9 +19,9 @@ System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const T\& | 要装箱的值 |
+| value | const T\& | 要装箱的值 |
 
-## 另见
+## 另请参阅
 
 * Class [DefaultBoxedValue](../)
 * Namespace [System](../../)

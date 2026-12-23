@@ -2,7 +2,7 @@
 title: "System::IO::StringWriter::GetStringBuilder 方法"
 linktitle: "GetStringBuilder"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IO::StringWriter::GetStringBuilder 方法。返回当前在 C++ 中使用的 StringBuilder。"
+description: "System::IO::StringWriter::GetStringBuilder 方法。返回当前使用的 StringBuilder（C++）。"
 type: docs
 weight: 300
 url: /zh/cpp/system.io/stringwriter/getstringbuilder/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/stringwriter/getstringbuilder/
 virtual SharedPtr<Text::StringBuilder> System::IO::StringWriter::GetStringBuilder()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../../../system.text/stringbuilder/)

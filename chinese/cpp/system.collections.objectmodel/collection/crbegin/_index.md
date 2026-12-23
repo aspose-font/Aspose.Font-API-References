@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.objectmodel/collection/crbegin/
 ## Collection::crbegin method
 
 
-获取指向集合中最后一个 const 限定元素的逆向迭代器（逆向的第一个）。
+获取指向集合中最后一个 const 限定元素的反向迭代器（反向的第一个）。
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crbegin() const noexcept
@@ -19,9 +19,9 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crbegin(
 
 ### ReturnValue
 
-指向列表中最后一个 const 限定元素（反向的第一个）的反向迭代器。
+指向列表中最后一个 const 限定元素的反向迭代器（反向的第一个）。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_reverse_iterator](../const_reverse_iterator/)
 * Class [Collection](../)

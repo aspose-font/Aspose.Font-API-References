@@ -16,7 +16,7 @@ url: /zh/cpp/system.net.http.headers/string_/removespecialvalue/
 void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::RemoveSpecialValue()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String >](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::Substring method"
+title: "System::Xml::XmlCharacterData::Substring 方法"
 linktitle: "Substring"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlCharacterData::Substring 方法。检索指定范围内完整字符串的子串（C++）。"
+description: "System::Xml::XmlCharacterData::Substring 方法。检索指定范围内的完整字符串的子串（C++）。"
 type: docs
 weight: 1200
 url: /zh/cpp/system.xml/xmlcharacterdata/substring/
@@ -24,9 +24,9 @@ virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t 
 
 ### ReturnValue
 
-对应指定范围的子字符串。
+对应指定范围的子串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlCharacterData](../)

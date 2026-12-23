@@ -22,7 +22,7 @@ System::Threading::SynchronizationContext::SynchronizationContext()
 构造一个新的 [SynchronizationContext](../) 实例。
 创建默认的同步上下文。具体行为取决于平台实现。
 
-## 另见
+## 另请参阅
 
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)

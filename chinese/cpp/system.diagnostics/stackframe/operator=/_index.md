@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackFrame::operator= 方法"
 linktitle: "operator="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Diagnostics::StackFrame::operator= 方法。在 C++ 中不进行更改。"
+description: "System::Diagnostics::StackFrame::operator= 方法。C++ 中不进行更改。"
 type: docs
 weight: 700
 url: /zh/cpp/system.diagnostics/stackframe/operator=/
@@ -16,9 +16,8 @@ url: /zh/cpp/system.diagnostics/stackframe/operator=/
 const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &) const =delete
 ```
 
-## 另见
+## 另请参阅
 
-* Class [StackFrame](../)
 * Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode 方法"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode 方法。返回包装模式（C++）。"
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode 方法. 返回 C++ 中的包装模式。"
 type: docs
 weight: 900
 url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_wrapmode/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/lineargradientbrush/get_wrapmode/
 WrapMode System::Drawing::Drawing2D::LinearGradientBrush::get_WrapMode() const
 ```
 
-## 另见
+## 另请参阅
 
 * Enum [WrapMode](../../wrapmode/)
 * Class [LinearGradientBrush](../)

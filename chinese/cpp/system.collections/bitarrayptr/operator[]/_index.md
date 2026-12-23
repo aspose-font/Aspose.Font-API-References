@@ -19,13 +19,13 @@ BitArray::Reference System::Collections::BitArrayPtr::operator[](int idx) const
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| idx | int | 要寻址的索引。 |
+| idx | int | [Index](../../../system/index/) 用于寻址。 |
 
 ### ReturnValue
 
-对已寻址位的引用。
+指向已寻址位的引用。
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../../bitarray/reference/)
 * Class [BitArrayPtr](../)

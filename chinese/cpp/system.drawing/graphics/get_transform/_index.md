@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/graphics/get_transform/
 SharedPtr<Drawing2D::Matrix> System::Drawing::Graphics::get_Transform()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../../../system.drawing.drawing2d/matrix/)

@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/isnull/
 bool System::DateTimeOffset::IsNull() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

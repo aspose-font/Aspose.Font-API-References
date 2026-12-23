@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_Proxy 方法"
+title: "System::Net::HttpWebRequest::get_Proxy method"
 linktitle: "get_Proxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::HttpWebRequest::get_Proxy 方法。获取 HTTP 代理（C++）。"
+description: "System::Net::HttpWebRequest::get_Proxy 方法。获取 C++ 中的 HTTP 代理。"
 type: docs
 weight: 2500
 url: /zh/cpp/system.net/httpwebrequest/get_proxy/
@@ -21,7 +21,7 @@ System::SharedPtr<IWebProxy> System::Net::HttpWebRequest::get_Proxy() override
 
 HTTP 代理。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IWebProxy](../../iwebproxy/)

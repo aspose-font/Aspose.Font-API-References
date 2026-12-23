@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::Ptr typedef"
+title: "System::Xml::XmlNode::Ptr 类型别名"
 linktitle: "Ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNode::Ptr typedef。该别名是指向此类实例的共享指针（C++）。"
+description: "System::Xml::XmlNode::Ptr typedef。此别名是 C++ 中指向该类实例的共享指针的别名。"
 type: docs
 weight: 4700
 url: /zh/cpp/system.xml/xmlnode/ptr/
@@ -13,10 +13,10 @@ url: /zh/cpp/system.xml/xmlnode/ptr/
 此类实例的共享指针别名。
 
 ```cpp
-using System::Xml::XmlNode::Ptr =  SharedPtr<XmlNode>
+using System::Xml::XmlNode::Ptr = SharedPtr<XmlNode>
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlNode](../)
 * Namespace [System::Xml](../../)

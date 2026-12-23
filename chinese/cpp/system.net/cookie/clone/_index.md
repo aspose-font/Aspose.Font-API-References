@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Cookie::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Cookie::Clone 方法。创建当前实例的副本（在 C++ 中）。"
+description: "System::Net::Cookie::Clone 方法。在 C++ 中创建当前实例的副本。"
 type: docs
 weight: 200
 url: /zh/cpp/system.net/cookie/clone/
@@ -21,10 +21,9 @@ System::SharedPtr<Cookie> System::Net::Cookie::Clone()
 
 当前实例的副本。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Cookie](../)
 * Class [Cookie](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

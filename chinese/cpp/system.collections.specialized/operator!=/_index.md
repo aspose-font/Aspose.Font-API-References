@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::operator!= 方法"
 linktitle: "operator!="
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::operator!= 方法。检查在 C++ 中两个指定对象是否不相等。"
+description: "System::Collections::Specialized::operator!= 方法。检查两个指定对象在 C++ 中是否不相等。"
 type: docs
 weight: 600
 url: /zh/cpp/system.collections.specialized/operator!=/
@@ -26,7 +26,7 @@ bool System::Collections::Specialized::operator!=(BitVector32::Section a, BitVec
 
 如果不相等则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [Section](../bitvector32/section/)
 * Namespace [System::Collections::Specialized](../)

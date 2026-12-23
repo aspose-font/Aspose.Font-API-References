@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::IsAmbiguousTime 方法"
 linktitle: "IsAmbiguousTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::IsAmbiguousTime 方法。检查指定的日期和时间是否模糊，并且在 C++ 中可以映射到多个 UTC 时间。"
+description: "System::TimeZoneInfo::IsAmbiguousTime 方法。检查指定的日期和时间是否模糊，并且可以映射到多个 UTC 时间（C++）。"
 type: docs
 weight: 2700
 url: /zh/cpp/system/timezoneinfo/isambiguoustime/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/timezoneinfo/isambiguoustime/
 ## TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset\&) const method
 
 
-检查指定的日期和时间是否模糊，且可能映射到多个 UTC 时间。
+检查指定的日期时间是否模糊，且可以映射到多个 UTC 时间。
 
 ```cpp
 bool System::TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset &date_time_offset) const
@@ -19,13 +19,13 @@ bool System::TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset &date_time_offse
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| date_time_offset | const DateTimeOffset\& | 日期和时间。 |
+| date_time_offset | const DateTimeOffset\\& | 日期和时间。 |
 
 ### ReturnValue
 
 如果 date_time 是模糊的，则为 True。
 
-## 另见
+## 另请参阅
 
 * Class [DateTimeOffset](../../datetimeoffset/)
 * Class [TimeZoneInfo](../)
@@ -34,7 +34,7 @@ bool System::TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset &date_time_offse
 ## TimeZoneInfo::IsAmbiguousTime(DateTime) const method
 
 
-检查指定的日期和时间是否模糊，且可能映射到多个 UTC 时间。
+检查指定的日期时间是否模糊，且可以映射到多个 UTC 时间。
 
 ```cpp
 bool System::TimeZoneInfo::IsAmbiguousTime(DateTime date_time) const
@@ -49,7 +49,7 @@ bool System::TimeZoneInfo::IsAmbiguousTime(DateTime date_time) const
 
 如果 date_time 是模糊的，则为 True。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TimeZoneInfo](../)

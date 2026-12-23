@@ -19,9 +19,9 @@ virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::SetLength(int64_t 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 要设置的字节长度 |
+| value | int64_t | 要设置的字节长度 |
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)

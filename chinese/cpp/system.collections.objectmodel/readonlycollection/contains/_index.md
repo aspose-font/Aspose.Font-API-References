@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections.objectmodel/readonlycollection/contains/
 ## ReadOnlyCollection::Contains method
 
 
-检查容器是否包含特定项目。
+检查容器是否包含特定项。
 
 ```cpp
 virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(const T &item) const override
@@ -19,13 +19,13 @@ virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(c
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要查找的项。 |
+| item | const T\& | 要查找的项。 |
 
 ### ReturnValue
 
 如果找到项则返回 true，否则返回 false。
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlyCollection](../)
 * Namespace [System::Collections::ObjectModel](../../)

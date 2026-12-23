@@ -16,7 +16,7 @@ url: /zh/cpp/system.xml.xsl.runtime/stringconcat/stringconcat/
 System::Xml::Xsl::Runtime::StringConcat::StringConcat()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [StringConcat](../)
 * Namespace [System::Xml::Xsl::Runtime](../../)

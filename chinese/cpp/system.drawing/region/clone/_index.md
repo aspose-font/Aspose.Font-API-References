@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Region::Clone 方法"
-linktitle: "克隆"
+linktitle: "Clone"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Drawing::Region::Clone 方法。返回当前对象的副本（C++）。"
 type: docs
@@ -16,10 +16,9 @@ url: /zh/cpp/system.drawing/region/clone/
 SharedPtr<Region> System::Drawing::Region::Clone() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

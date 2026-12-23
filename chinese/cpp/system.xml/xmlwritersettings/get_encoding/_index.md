@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlWriterSettings::get_Encoding method. 返回在 C++ 中使用的文本编码类型。"
+description: "System::Xml::XmlWriterSettings::get_Encoding 方法。返回在 C++ 中使用的文本编码类型。"
 type: docs
 weight: 700
 url: /zh/cpp/system.xml/xmlwritersettings/get_encoding/
@@ -21,7 +21,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlWriterSettings::get_Encoding()
 
 要使用的文本编码。默认是 Encoding::get_UTF8。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Encoding](../../../system.text/encoding/)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_OldLace 方法"
 linktitle: "get_OldLace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Pens::get_OldLace 方法。返回一个宽度为 1 且其 ARGB 颜色的十六进制表示值为 #FFFDF5E6 的 Pen 对象（在 C++ 中）。"
+description: "System::Drawing::Pens::get_OldLace 方法。返回一个宽度为 1 且其 ARGB 颜色的十六进制表示值为 #FFFDF5E6 的 Pen 对象（C++）。"
 type: docs
 weight: 9700
 url: /zh/cpp/system.drawing/pens/get_oldlace/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/pens/get_oldlace/
 static SharedPtr<Pen> System::Drawing::Pens::get_OldLace()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Pen](../../pen/)

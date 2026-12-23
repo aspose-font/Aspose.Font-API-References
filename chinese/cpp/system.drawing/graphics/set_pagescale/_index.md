@@ -21,7 +21,7 @@ void System::Drawing::Graphics::set_PageScale(float scale)
 | --- | --- | --- |
 | 缩放 | float | 要设置的值 |
 
-## 另见
+## 另请参阅
 
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)

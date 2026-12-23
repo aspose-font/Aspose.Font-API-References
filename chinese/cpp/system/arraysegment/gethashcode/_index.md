@@ -10,7 +10,7 @@ url: /zh/cpp/system/arraysegment/gethashcode/
 ## ArraySegment::GetHashCode method
 
 
-C# 中 [Object.GetHashCode()](../../object/gethashcode/) 方法的类似实现。启用自定义对象的哈希功能。
+相当于 C# 的 [Object.GetHashCode()](../../object/gethashcode/) 方法。启用自定义对象的哈希计算。
 
 ```cpp
 int32_t System::ArraySegment<T>::GetHashCode() const override
@@ -21,7 +21,7 @@ int32_t System::ArraySegment<T>::GetHashCode() const override
 
 由相应类计算的哈希码值。
 
-## 另见
+## 另请参阅
 
 * Class [ArraySegment](../)
 * Namespace [System](../../)

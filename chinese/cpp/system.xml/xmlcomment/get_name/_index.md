@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlComment::get_Name 方法"
+title: "对于注释节点，值为 **#comment**。"
 linktitle: "get_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlComment::get_Name 方法。返回节点在 C++ 中的限定名称。"
+description: "System::Xml::XmlComment::get_LocalName 方法"
 type: docs
 weight: 300
 url: /zh/cpp/system.xml/xmlcomment/get_name/
@@ -19,9 +19,9 @@ String System::Xml::XmlComment::get_Name() override
 
 ### ReturnValue
 
-对于注释节点，值为 **#comment**。
+System::Xml::XmlComment::get_LocalName 方法。返回节点的本地名称（C++）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlComment](../)

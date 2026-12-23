@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::ValueIterator constructor"
+title: "System::Collections::Generic::ValueIterator::ValueIterator 构造函数"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ValueIterator::ValueIterator 构造函数。C++ 中的构造函数。"
+description: "System::Collections::Generic::ValueIterator::ValueIterator 构造函数。 在 C++ 中的构造函数。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections.generic/valueiterator/valueiterator/
@@ -19,10 +19,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 迭代器 | const typename Dict::map_t::const_iterator\& | 用于保存的迭代器。 |
+| 迭代器 | const typename Dict::map_t::const_iterator\& | 用于持有的迭代器。 |
 | end | const typename Dict::map_t::const_iterator\& | 指向容器末尾的迭代器。 |
 
-## 另见
+## 另请参阅
 
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
@@ -39,10 +39,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 迭代器 | typename Dict::map_t::const_iterator\&& | 用于保存的迭代器。 |
+| 迭代器 | typename Dict::map_t::const_iterator\&& | 用于持有的迭代器。 |
 | end | typename Dict::map_t::const_iterator\&& | 指向容器末尾的迭代器。 |
 
-## 另见
+## 另请参阅
 
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
@@ -61,9 +61,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 | --- | --- | --- |
 | 其他 | ValueIterator\&& | 用于移动数据的迭代器。 |
 
-## 另见
+## 另请参阅
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

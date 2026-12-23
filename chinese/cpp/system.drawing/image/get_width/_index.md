@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_Width 方法"
 linktitle: "get_Width"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Image::get_Width 方法。返回图像的宽度（像素），使用 C++。"
+description: "System::Drawing::Image::get_Width 方法。返回图像的宽度（像素），在 C++ 中。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing/image/get_width/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/image/get_width/
 virtual int System::Drawing::Image::get_Width() const =0
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Image](../)
 * Namespace [System::Drawing](../../)

@@ -21,7 +21,7 @@ String System::Xml::XmlTextReader::get_BaseURI() override
 
 当前节点的基础 URI。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlTextReader](../)

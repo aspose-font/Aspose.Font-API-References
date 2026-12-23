@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/httpresponseheaders/get_cachecontrol/
 ## HttpResponseHeaders::get_CacheControl method
 
 
-获取 'Cache-Control' 标头的值。
+获取 'Cache-Control' 头部的值。
 
 ```cpp
 System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl()
@@ -19,9 +19,9 @@ System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::HttpRespo
 
 ### ReturnValue
 
-'Cache-Control' 标头的值。
+'Cache-Control' 头的值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CacheControlHeaderValue](../../cachecontrolheadervalue/)

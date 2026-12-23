@@ -21,7 +21,7 @@ String System::Net::Cookie::get_Domain() const
 
 'Domain' 属性的值。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [Cookie](../)

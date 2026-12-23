@@ -2,7 +2,7 @@
 title: "System::Char::GetUnicodeCategory 方法"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Char::GetUnicodeCategory 方法。返回一个表示 C++ 中指定字符的 Unicode 类别的值。"
+description: "System::Char::GetUnicodeCategory 方法。返回一个值，表示在 C++ 中指定字符的 Unicode 类别。"
 type: docs
 weight: 400
 url: /zh/cpp/system/char/getunicodecategory/
@@ -25,7 +25,7 @@ static Globalization::UnicodeCategory System::Char::GetUnicodeCategory(char_t ch
 
 UnicodeCategory 枚举的一个值，表示指定字符所属的 Unicode 类别。
 
-## 另见
+## 另请参阅
 
 * Enum [UnicodeCategory](../../../system.globalization/unicodecategory/)
 * Class [Char](../)

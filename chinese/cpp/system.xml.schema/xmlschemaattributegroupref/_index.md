@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroupRef 类"
 linktitle: "XmlSchemaAttributeGroupRef"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef 类。表示 XML Schema 中具有 ref 属性的 attributeGroup 元素（如规范所述）。AttributesGroupRef 是 attributeGroup 的引用，name 属性包含在 C++ 中被引用的属性组。"
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef 类。表示 XML 模式中具有 ref 属性的 attributeGroup 元素（如规范所述）。AttributesGroupRef 是 attributeGroup 的引用，name 属性包含在 C++ 中被引用的属性组。"
 type: docs
 weight: 1300
 url: /zh/cpp/system.xml.schema/xmlschemaattributegroupref/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaattributegroupref/
 ## XmlSchemaAttributeGroupRef class
 
 
-表示来自 XML [Schema](../) 且符合 [World Wide Web Consortium (W3C)](https://go.microsoft.com/fwlink/?LinkId=49454) 规范的 **attributeGroup** 元素及其 **ref** 属性。AttributesGroupRef 是 attributeGroup 的引用，name 属性包含被引用的属性组。
+表示来自 XML [Schema](../) 且具有 **ref** 属性的 **attributeGroup** 元素（如 [World Wide Web Consortium (W3C)](https://go.microsoft.com/fwlink/?LinkId=49454) 所指定）。AttributesGroupRef 是 attributeGroup 的引用，name 属性包含被引用的属性组。
 
 ```cpp
 class XmlSchemaAttributeGroupRef : public System::Xml::Schema::XmlSchemaAnnotated
@@ -34,7 +34,7 @@ class XmlSchemaAttributeGroupRef : public System::Xml::Schema::XmlSchemaAnnotate
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlSchemaAnnotated](../xmlschemaannotated/)
 * Namespace [System::Xml::Schema](../)

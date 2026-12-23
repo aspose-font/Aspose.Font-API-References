@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::ImportParameters 方法"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::ImportParameters 方法。 在 C++ 中从数据结构导入所有参数。"
+description: "System::Security::Cryptography::DSA::ImportParameters 方法。导入 C++ 中数据结构的所有参数。"
 type: docs
 weight: 400
 url: /zh/cpp/system.security.cryptography/dsa/importparameters/
@@ -19,9 +19,9 @@ virtual void System::Security::Cryptography::DSA::ImportParameters(DSAParameters
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 参数 | DSAParameters | 用于导入参数的结构。 |
+| 参数 | DSAParameters | 用于导入参数的结构体。 |
 
-## 另见
+## 另请参阅
 
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Content 方法"
 linktitle: "get_Content"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::Http::HttpRequestMessage::get_Content 方法. 在 C++ 中获取 HTTP 请求的内容。"
+description: "System::Net::Http::HttpRequestMessage::get_Content 方法。获取 C++ 中 HTTP 请求的内容。"
 type: docs
 weight: 300
 url: /zh/cpp/system.net.http/httprequestmessage/get_content/
@@ -21,7 +21,7 @@ System::SharedPtr<HttpContent> System::Net::Http::HttpRequestMessage::get_Conten
 
 HTTP 请求的内容。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpContent](../../httpcontent/)

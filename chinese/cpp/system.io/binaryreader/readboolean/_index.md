@@ -21,7 +21,7 @@ virtual bool System::IO::BinaryReader::ReadBoolean()
 
 如果读取的字节不等于 0，则为 true；否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [BinaryReader](../)
 * Namespace [System::IO](../../)

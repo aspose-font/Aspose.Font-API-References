@@ -20,10 +20,10 @@ enum class LicenseState
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Evaluation | 0 | 许可证为 Evaluation。 |
-| Licensed | 1 | 该许可证是一个适当的有效许可证。 |
+| 评估 | 0 | 许可证是评估。 |
+| 已授权 | 1 | 许可证是一个正确有效的许可证。 |
 
-## 另见
+## 另请参阅
 
 * Namespace [Aspose::Font](../)
 * Library [Aspose.Font for C++](../../)

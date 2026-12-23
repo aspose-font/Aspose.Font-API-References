@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetYear 方法"
 linktitle: "GetYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::GregorianCalendar::GetYear 方法。获取 C++ 中指定时间点的年份。"
+description: "System::Globalization::GregorianCalendar::GetYear 方法。获取指定时间点的年份（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.globalization/gregoriancalendar/getyear/
@@ -25,7 +25,7 @@ int System::Globalization::GregorianCalendar::GetYear(DateTime time) const overr
 
 传入时间点的年份。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [GregorianCalendar](../)

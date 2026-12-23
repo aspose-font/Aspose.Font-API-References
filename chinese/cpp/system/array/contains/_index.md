@@ -19,13 +19,13 @@ virtual bool System::Array<T>::Contains(const T &item) const override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 项 | const T\& | 要在数组中查找的项 |
+| item | const T\& | 数组中要查找的项 |
 
 ### ReturnValue
 
-如果数组中存在指定项则为 true，否则为 false
+如果指定的项存在于数组中则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)

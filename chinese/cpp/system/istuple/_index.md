@@ -2,9 +2,9 @@
 title: "System::IsTuple 方法"
 linktitle: "IsTuple"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::IsTuple 方法。检查对象是否为元组（实现 ITuple 接口）。在 C++ 中用于位置模式实现。"
+description: "System::IsTuple 方法。检查对象是否为元组（实现 ITuple 接口）。在 C++ 中的位置模式实现中使用。"
 type: docs
-weight: 23100
+weight: 24900
 url: /zh/cpp/system/istuple/
 ---
 ## System::IsTuple method
@@ -26,7 +26,7 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 对象是否为元组且其长度等于预期值
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [Object](../object/)

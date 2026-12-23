@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::virtualizeEndIterator 方法"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::CookieCollection::virtualizeEndIterator 方法。获取当前容器在 C++ 中的结束迭代器实现。"
+description: "System::Net::CookieCollection::virtualizeEndIterator 方法。获取当前容器的结束迭代器实现（C++）。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.net/cookiecollection/virtualizeenditerator/
@@ -21,7 +21,7 @@ System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Ne
 
 指向新创建的迭代器内核对象的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Cookie](../../cookie/)

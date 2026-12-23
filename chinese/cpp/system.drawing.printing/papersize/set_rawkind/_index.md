@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.printing/papersize/set_rawkind/
 void System::Drawing::Printing::PaperSize::set_RawKind(int32_t value)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PaperSize](../)
 * Namespace [System::Drawing::Printing](../../)

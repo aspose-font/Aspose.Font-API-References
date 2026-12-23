@@ -21,7 +21,7 @@ virtual String System::Xml::XmlNode::get_Prefix()
 
 此节点的命名空间前缀。例如，元素 **<bk:book>** 的 **Prefix** 为 **bk**。如果没有前缀，此方法返回 [String::Empty](../../../system/string/empty/)。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlNode](../)

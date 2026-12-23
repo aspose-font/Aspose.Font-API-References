@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/list/clear/
 void System::Collections::Generic::List<T>::Clear() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

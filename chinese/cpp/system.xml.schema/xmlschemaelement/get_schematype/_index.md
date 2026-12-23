@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_SchemaType 方法"
+title: "System::Xml::Schema::XmlSchemaElement::get_SchemaType method"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_SchemaType 方法。返回元素的类型。在 C++ 中，这可以是复合类型或简单类型。"
+description: "System::Xml::Schema::XmlSchemaElement::get_SchemaType method. 返回元素的类型。该类型可以是复杂类型或简单类型，在 C++ 中。"
 type: docs
 weight: 1700
 url: /zh/cpp/system.xml.schema/xmlschemaelement/get_schematype/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaElement::get_SchemaType()
 
 元素的类型。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaType](../../xmlschematype/)

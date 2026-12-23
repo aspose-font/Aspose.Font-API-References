@@ -16,7 +16,7 @@ url: /zh/cpp/system.threading/thread/~thread/
 virtual System::Threading::Thread::~Thread()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Thread](../)
 * Namespace [System::Threading](../../)

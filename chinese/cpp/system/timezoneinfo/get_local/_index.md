@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::get_Local 方法"
 linktitle: "get_Local"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::get_Local 方法。返回一个表示本地时区的 TimeZoneInfo 实例（C++）。"
+description: "System::TimeZoneInfo::get_Local 方法。返回表示本地时区的 TimeZoneInfo 实例（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system/timezoneinfo/get_local/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/get_local/
 static TimeZoneInfoPtr System::TimeZoneInfo::get_Local()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)
 * Class [TimeZoneInfo](../)

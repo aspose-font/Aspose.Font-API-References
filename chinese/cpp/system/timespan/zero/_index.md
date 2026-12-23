@@ -16,7 +16,7 @@ url: /zh/cpp/system/timespan/zero/
 static const TimeSpan System::TimeSpan::Zero
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TimeSpan](../)
 * Namespace [System](../../)

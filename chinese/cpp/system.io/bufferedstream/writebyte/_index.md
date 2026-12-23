@@ -19,9 +19,9 @@ virtual void System::IO::BufferedStream::WriteByte(uint8_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | uint8_t | 要写入的值 |
+| value | uint8_t | 要写入的值 |
 
-## 另见
+## 另请参阅
 
 * Class [BufferedStream](../)
 * Namespace [System::IO](../../)

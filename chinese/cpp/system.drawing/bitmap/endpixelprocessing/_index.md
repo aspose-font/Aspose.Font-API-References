@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::EndPixelProcessing 方法"
 linktitle: "EndPixelProcessing"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Bitmap::EndPixelProcessing 方法。禁用像素处理模式，使用 C++。"
+description: "System::Drawing::Bitmap::EndPixelProcessing 方法。 在 C++ 中禁用像素处理模式。"
 type: docs
 weight: 500
 url: /zh/cpp/system.drawing/bitmap/endpixelprocessing/
@@ -21,7 +21,7 @@ bool System::Drawing::Bitmap::EndPixelProcessing(bool update_colors=true)
 | --- | --- | --- |
 | update_colors | bool | 指定是否更新颜色。 |
 
-## 另见
+## 另请参阅
 
 * Class [Bitmap](../)
 * Namespace [System::Drawing](../../)

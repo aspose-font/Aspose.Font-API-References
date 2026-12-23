@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/socketaddress/idx_get/
 ## SocketAddress::idx_get method
 
 
-获取底层缓冲区在指定索引处的值。
+获取指定索引处底层缓冲区的值。
 
 ```cpp
 uint8_t System::Net::SocketAddress::idx_get(int32_t offset)
@@ -25,7 +25,7 @@ uint8_t System::Net::SocketAddress::idx_get(int32_t offset)
 
 底层缓冲区在指定索引处的值。
 
-## 另见
+## 另请参阅
 
 * Class [SocketAddress](../)
 * Namespace [System::Net](../../)

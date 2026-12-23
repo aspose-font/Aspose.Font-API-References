@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri 方法"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri 方法。返回在 C++ 中加载模式的文件的源位置（URI）。"
+description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri 方法。返回加载模式的文件的源位置（在 C++ 中）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.xml.schema/xmlschemaobject/get_sourceuri/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.xml.schema/xmlschemaobject/get_sourceuri/
 ## XmlSchemaObject::get_SourceUri method
 
 
-返回加载模式的文件的源位置。
+返回加载该模式的文件的源位置。
 
 ```cpp
 String System::Xml::Schema::XmlSchemaObject::get_SourceUri()
@@ -21,7 +21,7 @@ String System::Xml::Schema::XmlSchemaObject::get_SourceUri()
 
 文件的源位置（URI）。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaObject](../)

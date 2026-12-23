@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::TransitionTimeToDateTime 方法"
 linktitle: "TransitionTimeToDateTime"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::TransitionTimeToDateTime 方法。辅助函数，将年份和 TransitionTime 转换为 C++ 中的 DateTime。"
+description: "System::TimeZoneInfo::TransitionTimeToDateTime 方法。将年份和 TransitionTime 转换为 DateTime 的辅助函数（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/system/timezoneinfo/transitiontimetodatetime/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/transitiontimetodatetime/
 static DateTime System::TimeZoneInfo::TransitionTimeToDateTime(int32_t year, const TransitionTime &transitionTime)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TransitionTime](../transitiontime/)

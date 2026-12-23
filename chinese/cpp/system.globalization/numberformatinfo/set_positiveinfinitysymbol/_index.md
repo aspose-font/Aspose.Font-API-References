@@ -19,9 +19,9 @@ void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const S
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 正无穷符号。 |
+| value | const String\& | 正无穷符号。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

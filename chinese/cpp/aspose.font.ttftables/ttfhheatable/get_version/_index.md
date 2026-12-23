@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_Version 方法"
 linktitle: "get_Version"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_Version 方法。获取在 C++ 中的版本。"
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_Version 方法。获取版本（C++）。"
 type: docs
 weight: 1300
 url: /zh/cpp/aspose.font.ttftables/ttfhheatable/get_version/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttftables/ttfhheatable/get_version/
 float Aspose::Font::TtfTables::TtfHheaTable::get_Version() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfHheaTable](../)
 * Namespace [Aspose::Font::TtfTables](../../)

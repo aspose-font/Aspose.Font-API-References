@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_XmlSpace method"
+title: "System::Xml::XmlNodeReader::get_XmlSpace 方法"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlNodeReader::get_XmlSpace 方法。返回 C++ 中当前的 xml:space 范围。"
+description: "System::Xml::XmlNodeReader::get_XmlSpace 方法。返回当前的 xml:space 范围（C++）。"
 type: docs
 weight: 2300
 url: /zh/cpp/system.xml/xmlnodereader/get_xmlspace/
@@ -19,9 +19,9 @@ System::Xml::XmlSpace System::Xml::XmlNodeReader::get_XmlSpace() override
 
 ### ReturnValue
 
-是 [XmlSpace](../../xmlspace/) 值之一。如果不存在 **xml:space** 范围，则此值默认使用 [XmlSpace::None](../../xmlspace/)。
+取自 [XmlSpace](../../xmlspace/) 的一个值。如果不存在 **xml:space** 范围，则此值默认是 [XmlSpace::None](../../xmlspace/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlSpace](../../xmlspace/)
 * Class [XmlNodeReader](../)

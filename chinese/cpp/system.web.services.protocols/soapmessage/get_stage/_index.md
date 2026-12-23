@@ -21,7 +21,7 @@ SoapMessageStage System::Web::Services::Protocols::SoapMessage::get_Stage()
 
 SOAP 消息的处理阶段。
 
-## 另见
+## 另请参阅
 
 * Enum [SoapMessageStage](../../soapmessagestage/)
 * Class [SoapMessage](../)

@@ -22,7 +22,7 @@ class XmlProcessingInstruction : public System::Xml::XmlLinkedNode
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | 创建此节点的副本。 |
 | [get_Data](./get_data/)() | 返回处理指令的内容，不包括目标。 |
-| [get_InnerText](./get_innertext/)() override | 返回节点及其所有子节点的串联值。 |
+| [get_InnerText](./get_innertext/)() override | 返回节点及其所有子节点的连接值。 |
 | [get_LocalName](./get_localname/)() override | 返回节点的本地名称。 |
 | [get_Name](./get_name/)() override | 返回节点的限定名称。 |
 | [get_NodeType](./get_nodetype/)() override | 返回当前节点的类型。 |
@@ -44,7 +44,7 @@ class XmlProcessingInstruction : public System::Xml::XmlLinkedNode
 
 此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [XmlLinkedNode](../xmllinkednode/)
 * Namespace [System::Xml](../)

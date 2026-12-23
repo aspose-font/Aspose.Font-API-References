@@ -16,7 +16,7 @@ url: /zh/cpp/system.net/dns/dns/
 System::Net::Dns::Dns()=delete
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Dns](../)
 * Namespace [System::Net](../../)

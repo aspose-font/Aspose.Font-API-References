@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencySymbol 方法"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencySymbol 方法。获取 C++ 中的货币符号。"
+description: "System::Globalization::NumberFormatInfo::get_CurrencySymbol 方法。在 C++ 中获取货币符号。"
 type: docs
 weight: 900
 url: /zh/cpp/system.globalization/numberformatinfo/get_currencysymbol/
@@ -21,7 +21,7 @@ String System::Globalization::NumberFormatInfo::get_CurrencySymbol() const
 
 货币符号。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [NumberFormatInfo](../)

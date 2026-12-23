@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::Clear method"
+title: "System::Collections::CollectionBase::Clear 方法"
 linktitle: "清除"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::CollectionBase::Clear method. 移除集合实例中的所有对象。此方法在 C++ 中不能被重写。"
+description: "System::Collections::CollectionBase::Clear 方法。 删除集合实例中的所有对象。 此方法在 C++ 中不能被重写。"
 type: docs
 weight: 100
 url: /zh/cpp/system.collections/collectionbase/clear/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections/collectionbase/clear/
 void System::Collections::CollectionBase<T>::Clear()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CollectionBase](../)
 * Namespace [System::Collections](../../)

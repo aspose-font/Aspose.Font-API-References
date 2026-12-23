@@ -24,9 +24,9 @@ ResultValueTaskAwaiter<T> 此任务的 awaiter 实例。
 
 
 
-此方法使得可以使用带有 [ResultValueTask](../) 的 Await 方法。
+此方法使得可以使用 Await 方法与 [ResultValueTask](../) 一起使用。
 
-## 另见
+## 另请参阅
 
 * Class [ResultValueTaskAwaiter](../../../system.runtime.compilerservices/resultvaluetaskawaiter/)
 * Class [ResultValueTask](../)

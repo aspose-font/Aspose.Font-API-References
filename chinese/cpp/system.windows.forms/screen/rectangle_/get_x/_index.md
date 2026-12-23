@@ -21,7 +21,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_X() const
 
 X 坐标。
 
-## 另见
+## 另请参阅
 
 * Class [Rectangle_](../)
 * Class [Screen](../../)

@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::ISet 类"
 linktitle: "ISet"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::ISet 类。包含唯一元素集合的集合接口。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 System::SmartPtr 指针中，并使用该指针在 C++ 中将其作为参数传递给函数。"
+description: "System::Collections::Generic::ISet 类。包含唯一元素集合的集合接口。此类的对象只能使用 System::MakeObject() 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 System::SmartPtr 指针中，并使用该指针将其作为参数传递给 C++ 函数。"
 type: docs
-weight: 2700
+weight: 3100
 url: /zh/cpp/system.collections.generic/iset/
 ---
 ## ISet class
 
 
-集合接口，包含一组唯一元素。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+包含唯一元素集合的集合接口。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 new 运算符创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装在 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
 ```cpp
 template<typename T>class ISet : public System::Collections::Generic::ICollection<T>
@@ -32,8 +32,8 @@ template<typename T>class ISet : public System::Collections::Generic::ICollectio
 | virtual [IsSupersetOf](./issupersetof/)(IEnumerablePtr) | 检查当前集合是否是另一个容器的超集。 |
 | virtual [Overlaps](./overlaps/)(IEnumerablePtr) | 检查集合是否与另一个容器重叠。 |
 | virtual [SetEquals](./setequals/)(IEnumerablePtr) | 检查集合和容器是否包含相同的元素。 |
-| virtual [SymmetricExceptWith](./symmetricexceptwith/)(IEnumerablePtr) | 计算两个容器的对称差集。移除同时存在于两个容器中的所有元素，同时添加 **other** 中存在但当前集合中不存在的所有元素。 |
-| virtual [UnionWith](./unionwith/)(IEnumerablePtr) | 添加来自指定集合的、当前集合中尚未存在的元素。 |
+| virtual [SymmetricExceptWith](./symmetricexceptwith/)(IEnumerablePtr) | 计算两个容器的对称差集。移除两个容器中都存在的所有元素，同时添加 **other** 中存在但当前集合中不存在的所有元素。 |
+| virtual [UnionWith](./unionwith/)(IEnumerablePtr) | 添加来自指定集合且当前集合中尚未存在的元素。 |
 | virtual [~ISet](./~iset/)() | 析构函数。 |
 ## Typedefs
 
@@ -41,7 +41,7 @@ template<typename T>class ISet : public System::Collections::Generic::ICollectio
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | RTTI 信息。 |
 
-## 另见
+## 另请参阅
 
 * Class [ICollection](../icollection/)
 * Namespace [System::Collections::Generic](../)

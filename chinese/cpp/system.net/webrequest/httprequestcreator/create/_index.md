@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::HttpRequestCreator::Create 方法"
 linktitle: "Create"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebRequest::HttpRequestCreator::Create 方法。使用指定的 URI 在 C++ 中创建 WebRequest-class 的新实例。"
+description: "System::Net::WebRequest::HttpRequestCreator::Create 方法。使用指定的 URI 在 C++ 中创建 WebRequest 类的新实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.net/webrequest/httprequestcreator/create/
@@ -25,10 +25,9 @@ System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Creat
 
 新创建的 WebRequest 类实例。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

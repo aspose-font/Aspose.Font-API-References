@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::DictionaryIterator::CloneIterator 方法"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::DictionaryIterator::CloneIterator 方法。克隆当前迭代器（在 C++ 中）。"
+description: "System::Collections::Generic::DictionaryIterator::CloneIterator 方法。将在 C++ 中克隆当前迭代器。"
 type: docs
 weight: 300
 url: /zh/cpp/system.collections.generic/dictionaryiterator/cloneiterator/
@@ -19,9 +19,9 @@ System::Details::VirtualizedIteratorBase<typename Dict::KeyValuePairType> * Syst
 
 ### ReturnValue
 
-当前迭代器的副本.
+当前迭代器的副本。
 
-## 另见
+## 另请参阅
 
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)

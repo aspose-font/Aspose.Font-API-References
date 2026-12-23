@@ -2,7 +2,7 @@
 title: "System::Reflection::PropertyInfo::GetValue 方法"
 linktitle: "GetValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Reflection::PropertyInfo::GetValue 方法。获取特定对象中的属性值（C++）。"
+description: "System::Reflection::PropertyInfo::GetValue 方法。 在 C++ 中从特定对象获取属性值。"
 type: docs
 weight: 400
 url: /zh/cpp/system.reflection/propertyinfo/getvalue/
@@ -19,13 +19,13 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) 用于读取属性的对象。 |
+| obj | System::SharedPtr\<System::Object\> | 用于读取属性的 [Object](../../../system/object/)。 |
 
 ### ReturnValue
 
-指定对象的指定属性的值。
+指定对象的指定属性值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)
@@ -44,14 +44,14 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) 用于读取属性的对象。 |
+| obj | System::SharedPtr\<System::Object\> | 用于读取属性的 [Object](../../../system/object/)。 |
 | 索引器 | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | 这些是索引属性的可选索引值。对于非索引属性，此值应为 null。 |
 
 ### ReturnValue
 
-指定对象的指定属性的值。
+指定对象的指定属性值。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Object](../../../system/object/)

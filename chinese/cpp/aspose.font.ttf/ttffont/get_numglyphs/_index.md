@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::get_NumGlyphs 方法"
+title: "Aspose::Font::Ttf::TtfFont::get_NumGlyphs method"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::Ttf::TtfFont::get_NumGlyphs 方法。获取 C++ 中字体的字形数量。"
+description: "Aspose::Font::Ttf::TtfFont::get_NumGlyphs 方法。获取 C++ 中 Font 的字形数量。"
 type: docs
 weight: 1300
 url: /zh/cpp/aspose.font.ttf/ttffont/get_numglyphs/
@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.ttf/ttffont/get_numglyphs/
 int32_t Aspose::Font::Ttf::TtfFont::get_NumGlyphs() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)

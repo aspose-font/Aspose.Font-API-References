@@ -2,7 +2,7 @@
 title: "System::StringComparer::get_CurrentCultureIgnoreCase 方法"
 linktitle: "get_CurrentCultureIgnoreCase"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::StringComparer::get_CurrentCultureIgnoreCase 方法。C++ 中当前区域设置不区分大小写的比较器单例。"
+description: "System::StringComparer::get_CurrentCultureIgnoreCase 方法。C++ 中当前区域设置不区分大小写比较器的单例。"
 type: docs
 weight: 300
 url: /zh/cpp/system/stringcomparer/get_currentcultureignorecase/
@@ -10,7 +10,7 @@ url: /zh/cpp/system/stringcomparer/get_currentcultureignorecase/
 ## StringComparer::get_CurrentCultureIgnoreCase method
 
 
-当前文化不区分大小写的比较器单例。
+当前区域设置不区分大小写比较器单例。
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_CurrentCultureIgnoreCase()
@@ -21,7 +21,7 @@ static StringComparerPtr System::StringComparer::get_CurrentCultureIgnoreCase()
 
 指向当前区域设置不区分大小写比较器的指针。
 
-## 另见
+## 另请参阅
 
 * Typedef [StringComparerPtr](../../stringcomparerptr/)
 * Class [StringComparer](../)

@@ -25,7 +25,7 @@ static bool System::Uri::CheckSchemeName(const String &schemeName)
 
 如果指定的字符串是有效的方案则返回 true，否则返回 false
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Uri](../)

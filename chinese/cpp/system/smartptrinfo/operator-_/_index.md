@@ -19,9 +19,9 @@ Object * System::SmartPtrInfo::operator->() const
 
 ### ReturnValue
 
-被引用指针指向的对象。
+引用指针的 Poinee 对象。
 
-## 另见
+## 另请参阅
 
 * Class [Object](../../object/)
 * Class [SmartPtrInfo](../)

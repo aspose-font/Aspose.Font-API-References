@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Name 方法"
+title: "System::Xml::Schema::XmlSchemaElement::set_Name method"
 linktitle: "set_Name"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Name 方法。设置元素的名称（在 C++ 中）。"
+description: "System::Xml::Schema::XmlSchemaElement::set_Name method. 设置元素的名称，在 C++ 中。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.xml.schema/xmlschemaelement/set_name/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaElement::set_Name(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 要设置的值。 |
+| value | const String\& | 要设置的值。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlSchemaElement](../)

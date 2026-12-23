@@ -4,7 +4,7 @@ linktitle: "是"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Is 方法。顶层匹配函数。在 C++ 中将模式应用于值。"
 type: docs
-weight: 22000
+weight: 23700
 url: /zh/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
@@ -31,7 +31,7 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 如果模式匹配该值，则为 true。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -47,19 +47,19 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 | 参数 | 描述 |
 | --- | --- |
-| ExpressionT | 左表达式类型。 |
+| ExpressionT | 左侧表达式类型。 |
 | ConstantT | 常量表达式的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 左 | const ExpressionT\& | 将被检查的表达式。 |
-| 常量 | const ConstantT\& | 将与左侧表达式比较的表达式。 |
+| 常量 | const ConstantT\& | 将与左侧表达式进行比较的表达式。 |
 
 ### ReturnValue
 
-如果类型检查成功则返回 true，否则返回 false。
+如果类型检查成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -76,19 +76,19 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 | 参数 | 描述 |
 | --- | --- |
 | PatternT | 要检查的类型。 |
-| ExpressionT | 左表达式类型。 |
+| ExpressionT | 左侧表达式类型。 |
 | ResultT | 结果表达式的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 左 | const ExpressionT\& | 将被检查的表达式。 |
-| result | ResultT\& | 将被赋值为检查后类型的变量。 |
+| result | ResultT\& | 将被分配给已检查类型的变量。 |
 
 ### ReturnValue
 
-如果类型检查成功则返回 true，否则返回 false。
+如果类型检查成功则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

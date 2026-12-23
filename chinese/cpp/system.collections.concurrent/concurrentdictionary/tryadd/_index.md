@@ -19,14 +19,14 @@ bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 键 | const TKey\& | 要添加的键。 |
-| 值 | const TValue\& | 要添加的值。 |
+| key | const TKey\& | 要添加的键。 |
+| value | const TValue\& | 要添加的值。 |
 
 ### ReturnValue
 
-如果成功添加键/值对则为 true，否则为 false。
+如果键/值对成功添加则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ConcurrentDictionary](../)
 * Namespace [System::Collections::Concurrent](../../)

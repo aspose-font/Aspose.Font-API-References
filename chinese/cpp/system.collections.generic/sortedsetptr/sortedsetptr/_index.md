@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/sortedsetptr/sortedsetptr/
 System::Collections::Generic::SortedSetPtr<T>::SortedSetPtr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [SortedSetPtr](../)
 * Namespace [System::Collections::Generic](../../)
@@ -35,7 +35,7 @@ System::Collections::Generic::SortedSetPtr<T>::SortedSetPtr(const SharedPtr<Sort
 | --- | --- | --- |
 | obj | const SharedPtr\<SortedSet\<T\>\>\& | 要复制的指针。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SortedSet](../../sortedset/)

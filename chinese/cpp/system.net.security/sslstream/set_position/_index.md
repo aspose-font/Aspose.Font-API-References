@@ -19,9 +19,9 @@ void System::Net::Security::SslStream::set_Position(int64_t value) override
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | int64_t | 用于设置流位置的字节偏移量 |
+| value | int64_t | 用于设置 stream's 位置的字节偏移量 |
 
-## 另见
+## 另请参阅
 
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)

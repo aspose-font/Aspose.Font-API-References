@@ -2,7 +2,7 @@
 title: "System::Decimal::MinusOne 字段"
 linktitle: "MinusOne"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Decimal::MinusOne 字段。 在 C++ 中表示数字 -1。"
+description: "System::Decimal::MinusOne 字段。表示 C++ 中的数字 -1。"
 type: docs
 weight: 6100
 url: /zh/cpp/system/decimal/minusone/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/decimal/minusone/
 static const Decimal System::Decimal::MinusOne
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Decimal](../)
 * Namespace [System](../../)

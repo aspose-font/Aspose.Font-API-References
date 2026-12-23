@@ -13,10 +13,10 @@ url: /zh/cpp/system.io/basicstdostreamwrapper/char_type/
 RTTI 信息。
 
 ```cpp
-using System::IO::BasicSTDOStreamWrapper< T, typename >::char_type =  typename BaseType::char_type
+using System::IO::BasicSTDOStreamWrapper< T, typename >::char_type = typename BaseType::char_type
 ```
 
-## 另见
+## 另请参阅
 
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)

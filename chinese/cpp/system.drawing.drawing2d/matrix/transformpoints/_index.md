@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::TransformPoints 方法"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformPoints 方法。 在 C++ 中将当前对象表示的矩阵定义的几何变换应用于指定的点。"
+description: "System::Drawing::Drawing2D::Matrix::TransformPoints 方法。将当前对象表示的矩阵定义的几何变换应用于 C++ 中指定的点。"
 type: docs
 weight: 1800
 url: /zh/cpp/system.drawing.drawing2d/matrix/transformpoints/
@@ -21,7 +21,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &
 | --- | --- | --- |
 | pts | const ArrayPtr\<Point\>\& | 包含要转换的点的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Point](../../../system.drawing/point/)
@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> 
 | --- | --- | --- |
 | pts | const ArrayPtr\<PointF\>\& | 包含要转换的点的数组 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PointF](../../../system.drawing/pointf/)
@@ -63,7 +63,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 | --- | --- | --- |
 | pts | const System::Details::ArrayView\<Point\>\& | 包含要转换的点的数组视图 |
 
-## 另见
+## 另请参阅
 
 * Class [Point](../../../system.drawing/point/)
 * Class [Matrix](../)
@@ -83,7 +83,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 | --- | --- | --- |
 | pts | const System::Details::ArrayView\<PointF\>\& | 包含要转换的点的数组视图 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [Matrix](../)

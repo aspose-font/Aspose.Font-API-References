@@ -21,7 +21,7 @@ System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs(const
 | --- | --- | --- |
 | propertyName | const String\& | 已更改属性的名称。 |
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [PropertyChangedEventArgs](../)

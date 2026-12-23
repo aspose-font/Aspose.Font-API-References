@@ -19,14 +19,14 @@ static bool System::Threading::ThreadPool::SetMinThreads(int wt, int cpt)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 工作线程 | int | 工作线程的最小数量。 |
-| cpt | int | 最小的 [IO](../../../system.io/) 线程数量。 |
+| wt | int | 工作线程的最小数量。 |
+| cpt | int | [IO](../../../system.io/) 线程的最小数量。 |
 
 ### ReturnValue
 
-如果参数被接受则为 True，否则为 false。
+如果接受参数则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)

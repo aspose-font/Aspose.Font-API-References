@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::get_GenericMonospace 方法"
 linktitle: "get_GenericMonospace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::FontFamily::get_GenericMonospace 方法。返回一个 FontFamily 对象，表示 C++ 中的通用等宽字体系列。"
+description: "System::Drawing::FontFamily::get_GenericMonospace 方法。返回一个表示通用等宽字体系列的 FontFamily 对象（在 C++ 中）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system.drawing/fontfamily/get_genericmonospace/
@@ -16,10 +16,9 @@ url: /zh/cpp/system.drawing/fontfamily/get_genericmonospace/
 static SharedPtr<FontFamily> System::Drawing::FontFamily::get_GenericMonospace()
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

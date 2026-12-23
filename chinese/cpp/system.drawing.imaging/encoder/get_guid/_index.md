@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.imaging/encoder/get_guid/
 Guid System::Drawing::Imaging::Encoder::get_Guid() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Guid](../../../system/guid/)
 * Class [Encoder](../)

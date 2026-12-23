@@ -21,7 +21,7 @@ XmlNodeType System::Xml::XmlDeclaration::get_NodeType() override
 
 对于 [XmlDeclaration](../) 节点，此值为 [XmlNodeType::XmlDeclaration](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlDeclaration](../)

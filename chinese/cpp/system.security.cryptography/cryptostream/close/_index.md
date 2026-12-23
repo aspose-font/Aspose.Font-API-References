@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Close 方法"
+title: "System::Security::Cryptography::CryptoStream::Close method"
 linktitle: "Close"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::CryptoStream::Close 方法。关闭 C++ 中的连接。"
+description: "System::Security::Cryptography::CryptoStream::Close method。关闭 C++ 中的连接。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/cryptostream/close/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography/cryptostream/close/
 void System::Security::Cryptography::CryptoStream::Close() override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [CryptoStream](../)
 * Namespace [System::Security::Cryptography](../../)

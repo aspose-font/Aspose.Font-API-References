@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::begin 方法"
 linktitle: "begin"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Specialized::StringCollection::begin 方法。返回一个迭代器，指向 const 限定容器的第一个元素。如果容器为空，返回的迭代器将等于 C++ 中的 end()。"
+description: "System::Collections::Specialized::StringCollection::begin 方法。返回一个迭代器，指向 const 限定容器的第一个元素。如果容器为空，返回的迭代器将在 C++ 中等于 end()。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.specialized/stringcollection/begin/
@@ -21,7 +21,7 @@ const_iterator System::Collections::Specialized::StringCollection::begin() const
 
 一个迭代器，指向 const 限定容器的第一个元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [const_iterator](../const_iterator/)
 * Class [StringCollection](../)
@@ -41,7 +41,7 @@ iterator System::Collections::Specialized::StringCollection::begin() noexcept
 
 一个迭代器，指向容器的第一个元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [iterator](../iterator/)
 * Class [StringCollection](../)

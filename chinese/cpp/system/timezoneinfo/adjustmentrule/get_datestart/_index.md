@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::AdjustmentRule::get_DateStart 方法"
 linktitle: "get_DateStart"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DateStart 方法。返回一个 DateTime 对象，表示调整规则生效的日期和时间（C++）。"
+description: "System::TimeZoneInfo::AdjustmentRule::get_DateStart 方法。返回一个 DateTime 对象，表示在 C++ 中调整规则生效的日期和时间。"
 type: docs
 weight: 400
 url: /zh/cpp/system/timezoneinfo/adjustmentrule/get_datestart/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/timezoneinfo/adjustmentrule/get_datestart/
 DateTime System::TimeZoneInfo::AdjustmentRule::get_DateStart() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../datetime/)
 * Class [AdjustmentRule](../)

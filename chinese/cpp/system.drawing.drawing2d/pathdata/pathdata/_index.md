@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathData::PathData 构造函数"
 linktitle: "PathData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::PathData::PathData 构造函数。 在 C++ 中构造一个空的 PathData 对象。"
+description: "System::Drawing::Drawing2D::PathData::PathData 构造函数。构造一个空的 PathData 对象（C++）。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing.drawing2d/pathdata/pathdata/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing.drawing2d/pathdata/pathdata/
 System::Drawing::Drawing2D::PathData::PathData()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [PathData](../)
 * Namespace [System::Drawing::Drawing2D](../../)

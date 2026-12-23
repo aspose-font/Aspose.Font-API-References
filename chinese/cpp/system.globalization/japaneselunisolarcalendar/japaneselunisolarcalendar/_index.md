@@ -16,7 +16,7 @@ url: /zh/cpp/system.globalization/japaneselunisolarcalendar/japaneselunisolarcal
 System::Globalization::JapaneseLunisolarCalendar::JapaneseLunisolarCalendar()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [JapaneseLunisolarCalendar](../)
 * Namespace [System::Globalization](../../)

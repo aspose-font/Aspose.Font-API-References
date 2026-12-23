@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/xmldsigc14ntransform/xmldsigc14ntr
 System::Security::Cryptography::Xml::XmlDsigC14NTransform::XmlDsigC14NTransform()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
@@ -30,7 +30,7 @@ System::Security::Cryptography::Xml::XmlDsigC14NTransform::XmlDsigC14NTransform(
 System::Security::Cryptography::Xml::XmlDsigC14NTransform::XmlDsigC14NTransform(bool includeComments)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

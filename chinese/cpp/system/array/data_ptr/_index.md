@@ -2,7 +2,7 @@
 title: "System::Array::data_ptr 方法"
 linktitle: "data_ptr"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Array::data_ptr 方法。返回指向数组元素在 C++ 中存储的内存缓冲区起始位置的原始指针。"
+description: "System::Array::data_ptr 方法。返回指向数组元素存储的内存缓冲区起始位置的原始指针（在 C++ 中）。"
 type: docs
 weight: 1400
 url: /zh/cpp/system/array/data_ptr/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/array/data_ptr/
 vector_t::pointer System::Array<T>::data_ptr()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Array](../)
 * Namespace [System](../../)
@@ -30,7 +30,7 @@ vector_t::pointer System::Array<T>::data_ptr()
 const UnderlyingType * System::Array<T>::data_ptr() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [UnderlyingType](../underlyingtype/)
 * Class [Array](../)

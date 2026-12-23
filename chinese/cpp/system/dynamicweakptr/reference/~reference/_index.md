@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::~Reference method"
+title: "System::DynamicWeakPtr::Reference::~Reference 方法"
 linktitle: "~Reference"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::DynamicWeakPtr::Reference::~Reference method。销毁引用。确保在 C++ 中对已引用的智能指针调用 Apply()。"
+description: "System::DynamicWeakPtr::Reference::~Reference 方法。销毁引用。确保在 C++ 中对被引用的智能指针调用 Apply()。"
 type: docs
 weight: 200
 url: /zh/cpp/system/dynamicweakptr/reference/~reference/
@@ -16,7 +16,7 @@ url: /zh/cpp/system/dynamicweakptr/reference/~reference/
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::~Reference()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [Reference](../)
 * Class [DynamicWeakPtr](../../)

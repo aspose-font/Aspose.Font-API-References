@@ -16,7 +16,7 @@ url: /zh/cpp/system.security.cryptography.xml/transform/set_context/
 void System::Security::Cryptography::Xml::Transform::set_Context(SharedPtr<System::Xml::XmlElement> value)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlElement](../../../system.xml/xmlelement/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_Namespace 方法"
+title: "System::Web::Services::WebServiceBindingAttribute::get_Namespace method"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace 方法。获取与绑定关联的命名空间（C++）。"
+description: "System::Web::Services::WebServiceBindingAttribute::get_Namespace method. 获取与绑定关联的命名空间（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.web.services/webservicebindingattribute/get_namespace/
@@ -21,7 +21,7 @@ String System::Web::Services::WebServiceBindingAttribute::get_Namespace()
 
 与绑定关联的命名空间。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [WebServiceBindingAttribute](../)

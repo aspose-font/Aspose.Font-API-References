@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::CurveTo::CurveTo 构造函数"
 linktitle: "CurveTo"
 second_title: "Aspose.Font 适用于 C++"
-description: "Aspose::Font::RenderingPath::CurveTo::CurveTo 构造函数。初始化 C++ 中新的 CurveTo 对象。"
+description: "Aspose::Font::RenderingPath::CurveTo::CurveTo 构造函数。初始化 C++ 中的新 CurveTo 对象。"
 type: docs
 weight: 100
 url: /zh/cpp/aspose.font.renderingpath/curveto/curveto/
@@ -26,7 +26,7 @@ Aspose::Font::RenderingPath::CurveTo::CurveTo(double x1, double y1, double x2, d
 | x3 | double | 坐标 x3。 |
 | y3 | double | 坐标 y3。 |
 
-## 另见
+## 另请参阅
 
 * Class [CurveTo](../)
 * Namespace [Aspose::Font::RenderingPath](../../)

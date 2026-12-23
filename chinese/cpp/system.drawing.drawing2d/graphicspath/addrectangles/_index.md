@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles 方法"
 linktitle: "AddRectangles"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles method. 将指定的一系列矩形添加到 C++ 中当前对象所表示的路径。"
+description: "System::Drawing::Drawing2D::GraphicsPath::AddRectangles 方法。将指定的一系列矩形添加到 C++ 中当前对象所表示的路径中。"
 type: docs
 weight: 1500
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/addrectangles/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/addrectangles/
 ## GraphicsPath::AddRectangles(const ArrayPtr\<Rectangle\>\&) method
 
 
-向当前对象表示的路径添加指定的一系列矩形。
+将指定的一系列矩形添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rectangle> &rects)
@@ -19,9 +19,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rects | const ArrayPtr\<Rectangle\>\& | 一个 [Rectangle](../../../system.drawing/rectangle/) 对象数组，表示要添加的矩形。 |
+| rects | const ArrayPtr\<Rectangle\>\& | 一个 [Rectangle](../../../system.drawing/rectangle/) 对象数组，表示要添加的矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Rectangle](../../../system.drawing/rectangle/)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 ## GraphicsPath::AddRectangles(const ArrayPtr\<RectangleF\>\&) method
 
 
-向当前对象表示的路径添加指定的一系列矩形。
+将指定的一系列矩形添加到当前对象表示的路径中。
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<RectangleF> &rects)
@@ -40,9 +40,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddRectangles(const ArrayPtr<Rect
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rects | const ArrayPtr\<RectangleF\>\& | 一个 [RectangleF](../../../system.drawing/rectanglef/) 对象数组，表示要添加的矩形。 |
+| rects | const ArrayPtr\<RectangleF\>\& | 一个 [RectangleF](../../../system.drawing/rectanglef/) 对象数组，表示要添加的矩形 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [RectangleF](../../../system.drawing/rectanglef/)

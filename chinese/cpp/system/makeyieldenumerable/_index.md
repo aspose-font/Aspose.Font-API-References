@@ -4,7 +4,7 @@ linktitle: "MakeYieldEnumerable"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::MakeYieldEnumerable 方法。用于在 C++ 中从 yield 函数创建 IEnumerable。"
 type: docs
-weight: 25400
+weight: 27400
 url: /zh/cpp/system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable method
@@ -23,13 +23,13 @@ template<typename T> SharedPtr<Collections::Generic::IEnumerable<T>> System::Mak
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fnc | const Details::YieldFunction\<T\>\& | 要执行的 yield 函数 |
+| fnc | const Details::YieldFunction\<T\>\& | 执行的 yield 函数 |
 
 ### ReturnValue
 
 指向 IEnumerable 的共享指针
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../sharedptr/)
 * Class [IEnumerable](../../system.collections.generic/ienumerable/)

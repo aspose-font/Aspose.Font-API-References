@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature 方法"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature 方法。在 C++ 中为指定数据创建 DSA 签名。"
+description: "System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature 方法。为 C++ 中指定的数据创建 DSA 签名。"
 type: docs
 weight: 200
 url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/createsignature/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.security.cryptography/dsacryptoserviceprovider/createsignatu
 ## DSACryptoServiceProvider::CreateSignature method
 
 
-为指定数据创建 [DSA](../../dsa/) 签名。
+为指定的数据创建 [DSA](../../dsa/) 签名。
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature(ByteArrayPtr rgb_hash) override
@@ -19,13 +19,13 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::CreateSig
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rgb_hash | ByteArrayPtr | 要签名的 [Data](../../../system.data/)。 |
+| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) 待签名。 |
 
 ### ReturnValue
 
 [DSA](../../dsa/) signature.
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSACryptoServiceProvider](../)

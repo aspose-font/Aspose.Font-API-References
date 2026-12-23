@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::GetProxy 方法"
 linktitle: "GetProxy"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Net::WebProxy::GetProxy 方法。返回在 C++ 中针对 Web 请求的代理 URI。"
+description: "System::Net::WebProxy::GetProxy 方法。返回 C++ 中 Web 请求的代理 URI。"
 type: docs
 weight: 700
 url: /zh/cpp/system.net/webproxy/getproxy/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.net/webproxy/getproxy/
 ## WebProxy::GetProxy method
 
 
-返回针对 Web 请求的代理 URI。
+返回 Web 请求的代理 URI。
 
 ```cpp
 System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> destination)
@@ -25,7 +25,7 @@ System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> de
 
 代理的 URI。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Uri](../../../system/uri/)

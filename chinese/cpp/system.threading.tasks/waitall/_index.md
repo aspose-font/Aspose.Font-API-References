@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAll method"
+title: "System::Threading::Tasks::WaitAll 方法"
 linktitle: "WaitAll"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::WaitAll 方法。等待所有提供的 Task 对象在 C++ 中完成执行。"
+description: "System::Threading::Tasks::WaitAll 方法。等待所有提供的 Task 对象完成执行（在 C++ 中）。"
 type: docs
 weight: 2000
 url: /zh/cpp/system.threading.tasks/waitall/
@@ -19,9 +19,9 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | 一个需要等待的 [Task](../task/) 实例数组。 |
+| tasks | const ArrayPtr\<TaskPtr\>\& | 一个要等待的 [Task](../task/) 实例数组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../system/arrayptr/)
 * Typedef [TaskPtr](../../system/taskptr/)
@@ -39,10 +39,10 @@ void System::Threading::Tasks::WaitAll(const ArrayPtr<TaskPtr> &tasks, const Can
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | 一个需要等待的 [Task](../task/) 实例数组。 |
+| tasks | const ArrayPtr\<TaskPtr\>\& | 一个要等待的 [Task](../task/) 实例数组。 |
 | cancellationToken | const CancellationToken\& | 在等待任务完成期间要观察的 [CancellationToken](../../system.threading/cancellationtoken/)。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../system/arrayptr/)
 * Typedef [TaskPtr](../../system/taskptr/)

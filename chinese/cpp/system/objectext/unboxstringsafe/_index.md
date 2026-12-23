@@ -2,9 +2,9 @@
 title: "System::ObjectExt::UnboxStringSafe 方法"
 linktitle: "UnboxStringSafe"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::ObjectExt::UnboxStringSafe 方法。从装箱值中解箱字符串（适用于 C++）。"
+description: "System::ObjectExt::UnboxStringSafe 方法。从装箱的值中解箱字符串（在 C++ 中）。"
 type: docs
-weight: 1600
+weight: 1700
 url: /zh/cpp/system/objectext/unboxstringsafe/
 ---
 ## ObjectExt::UnboxStringSafe method
@@ -23,9 +23,9 @@ static String System::ObjectExt::UnboxStringSafe(const SmartPtr<Object> &obj)
 
 ### ReturnValue
 
-如果 **obj** 是装箱的字符串，则返回解箱后的值，否则返回空字符串。
+如果 **obj** 是一个装箱的字符串，则返回未装箱的值，否则返回空字符串。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [SmartPtr](../../smartptr/)

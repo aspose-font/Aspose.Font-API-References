@@ -21,7 +21,7 @@ virtual bool System::Collections::IList::get_IsFixedSize() const
 
 当列表具有固定大小时为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
 * Class [IList](../)
 * Namespace [System::Collections](../../)

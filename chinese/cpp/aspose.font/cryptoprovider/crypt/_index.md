@@ -13,10 +13,10 @@ url: /zh/cpp/aspose.font/cryptoprovider/crypt/
 
 
 ```cpp
-static System::SharedPtr<System::IO::MemoryStream> Aspose::Font::CryptoProvider::Crypt(System::SharedPtr<System::IO::FileStream> fsStream, bool encrypt=true)
+static System::SharedPtr<System::IO::MemoryStream> Aspose::Font::CryptoProvider::Crypt(const System::SharedPtr<System::IO::FileStream> &fsStream, bool encrypt=true)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MemoryStream](../../../system.io/memorystream/)

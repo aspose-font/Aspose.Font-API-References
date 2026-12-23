@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::SetAttributeNode 方法"
 linktitle: "SetAttributeNode"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::XmlElement::SetAttributeNode 方法。在 C++ 中添加指定的 XmlAttribute。"
+description: "System::Xml::XmlElement::SetAttributeNode 方法。向 C++ 中添加指定的 XmlAttribute。"
 type: docs
 weight: 2700
 url: /zh/cpp/system.xml/xmlelement/setattributenode/
@@ -25,7 +25,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(Shared
 
 如果该属性替换了同名的已有属性，则返回旧的 [XmlAttribute](../../xmlattribute/)；否则返回 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)
@@ -44,14 +44,14 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| localName | String | 属性的本地名称。 |
-| namespaceURI | String | 属性的命名空间 URI。 |
+| localName | 字符串 | 属性的本地名称。 |
+| namespaceURI | 字符串 | 属性的命名空间 URI。 |
 
 ### ReturnValue
 
 要添加的 [XmlAttribute](../../xmlattribute/)。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlAttribute](../../xmlattribute/)

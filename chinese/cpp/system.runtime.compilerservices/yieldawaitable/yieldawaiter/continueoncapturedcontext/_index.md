@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext 字段"
 linktitle: "continueOnCapturedContext"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext 字段。指定是否在 C++ 中的捕获同步上下文上继续。"
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext 字段。指定是否在 C++ 中继续使用捕获的同步上下文。"
 type: docs
 weight: 400
 url: /zh/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continueoncapturedcontext/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continu
 static bool System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext
 ```
 
-## 另见
+## 另请参阅
 
 * Class [YieldAwaiter](../)
 * Class [YieldAwaitable](../../)

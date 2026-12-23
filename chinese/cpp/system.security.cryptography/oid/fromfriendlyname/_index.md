@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Oid::FromFriendlyName 方法"
 linktitle: "FromFriendlyName"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::Oid::FromFriendlyName 方法。根据指定的 OID 友好名称在 C++ 中创建 OID 对象。"
+description: "System::Security::Cryptography::Oid::FromFriendlyName 方法。 在 C++ 中根据指定的 OID 友好名称创建 OID 对象。"
 type: docs
 weight: 600
 url: /zh/cpp/system.security.cryptography/oid/fromfriendlyname/
@@ -22,10 +22,9 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromFriendlyName(cons
 | friendly_name | const String\& | 用户友好对象名称。 |
 | group | OidGroup | 要搜索的 OID 组。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

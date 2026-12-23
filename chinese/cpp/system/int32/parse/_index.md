@@ -16,7 +16,7 @@ url: /zh/cpp/system/int32/parse/
 static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlySpan](../../readonlyspan/)
 * Class [Int32](../)
@@ -31,7 +31,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span)
 static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlySpan](../../readonlyspan/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -49,7 +49,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, Globaliz
 static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ReadOnlySpan](../../readonlyspan/)
 * Class [Int32](../)
@@ -58,7 +58,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, std::nul
 ## Int32::Parse(const String\&) method
 
 
-将包含数字字符串表示的指定字符串转换为等效的 32 位有符号整数。
+将包含数字字符串表示的指定字符串转换为等价的 32 位有符号整数。
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value)
@@ -67,13 +67,13 @@ static int32_t System::Int32::Parse(const String &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 
 ### ReturnValue
 
 等于指定字符串表示的数字的 32 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int32](../)
@@ -88,7 +88,7 @@ static int32_t System::Int32::Parse(const String &value)
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -105,7 +105,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globali
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -116,7 +116,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globali
 ## Int32::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-将包含数字字符串表示的指定字符串转换为等效的 32 位有符号整数，使用提供的格式信息。
+使用提供的格式信息，将包含数字字符串表示的指定字符串转换为等价的 32 位有符号整数。
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -125,14 +125,14 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
+| value | const String\& | 待转换的字符串。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
 等于指定字符串表示的数字的 32 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -149,7 +149,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::CultureInfo> &culture)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -167,7 +167,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<Globalization::NumberFormatInfo> &nfi)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -179,7 +179,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 ## Int32::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-将包含数字字符串表示的指定字符串转换为等效的 32 位有符号整数，使用提供的格式信息和数字样式。
+使用提供的格式信息和数字样式，将包含数字字符串表示的指定字符串转换为等价的 32 位有符号整数。
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -188,15 +188,15 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const String\& | 待转换的字符串。 |
-| styles | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，指定数字字符串表示的允许样式。 |
+| value | const String\& | 待转换的字符串。 |
+| 样式 | Globalization::NumberStyles | NumberStyles 枚举值的按位组合，用于指定数字字符串表示的允许样式。 |
 | 提供程序 | const SharedPtr\<IFormatProvider\>\& | 指向包含字符串格式信息的对象的指针。 |
 
 ### ReturnValue
 
 等于指定字符串表示的数字的 32 位有符号整数。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -214,7 +214,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, std::nullptr_t=nullptr)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
@@ -230,7 +230,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 static int32_t System::Int32::Parse(const String &value, std::nullptr_t)
 ```
 
-## 另见
+## 另请参阅
 
 * Class [String](../../string/)
 * Class [Int32](../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::CharUnicodeInfo class"
+title: "System::Globalization::CharUnicodeInfo 类"
 linktitle: "CharUnicodeInfo"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Globalization::CharUnicodeInfo 类。获取 C++ 中 Unicode 字符的信息。"
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/charunicodeinfo/
 ## CharUnicodeInfo class
 
 
-获取有关 Unicode 字符的信息。
+获取 Unicode 字符的信息。
 
 ```cpp
 class CharUnicodeInfo
@@ -28,7 +28,7 @@ class CharUnicodeInfo
 | static [GetNumericValue](./getnumericvalue/)(const String\&, int) | 获取字符串中指定索引处字符的数值。 |
 | static [GetUnicodeCategory](./getunicodecategory/)(char16_t) | 获取字符的 Unicode 类别。 |
 | static [GetUnicodeCategory](./getunicodecategory/)(const String\&, int) | 获取字符串中指定索引处字符的 Unicode 类别。 |
-## 另见
+## 另请参阅
 
 * Namespace [System::Globalization](../)
 * Library [Aspose.Font for C++](../../)

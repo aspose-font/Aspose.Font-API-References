@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAll::get_Items 方法"
 linktitle: "get_Items"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Xml::Schema::XmlSchemaAll::get_Items 方法。返回 C++ 中 all 组合器内包含的 XmlSchemaElement 元素集合。"
+description: "System::Xml::Schema::XmlSchemaAll::get_Items 方法。返回包含在 all 组合器中的 XmlSchemaElement 元素集合（在 C++ 中）。"
 type: docs
 weight: 200
 url: /zh/cpp/system.xml.schema/xmlschemaall/get_items/
@@ -21,7 +21,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaAll::get_Item
 
 包含在 [XmlSchemaAll](../) 中的元素集合。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaObjectCollection](../../xmlschemaobjectcollection/)

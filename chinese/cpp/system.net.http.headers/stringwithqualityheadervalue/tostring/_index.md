@@ -10,7 +10,7 @@ url: /zh/cpp/system.net.http.headers/stringwithqualityheadervalue/tostring/
 ## StringWithQualityHeaderValue::ToString method
 
 
-类似 C# [Object.ToString()](../../../system/object/tostring/) 方法。 实现将自定义对象转换为字符串的功能。
+相当于 C# [Object.ToString()](../../../system/object/tostring/) 方法。允许将自定义对象转换为字符串。
 
 ```cpp
 String System::Net::Http::Headers::StringWithQualityHeaderValue::ToString() const override
@@ -21,7 +21,7 @@ String System::Net::Http::Headers::StringWithQualityHeaderValue::ToString() cons
 
 [String](../../../system/string/) representation as provided by final class.
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout 方法"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout 方法。获取请求超时前等待的时间间隔，在 C++ 中。"
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout 方法。获取请求超时前等待的时间跨度（C++）。"
 type: docs
 weight: 600
 url: /zh/cpp/system.web.services.protocols/webclientprotocol/get_timeout/
@@ -21,7 +21,7 @@ int32_t System::Web::Services::Protocols::WebClientProtocol::get_Timeout()
 
 请求超时前等待的时间间隔。
 
-## 另见
+## 另请参阅
 
 * Class [WebClientProtocol](../)
 * Namespace [System::Web::Services::Protocols](../../)

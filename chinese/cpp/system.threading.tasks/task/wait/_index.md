@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::Wait 方法"
 linktitle: "等待"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Threading::Tasks::Task::Wait 方法。等待任务在 C++ 中完成。"
+description: "System::Threading::Tasks::Task::Wait 方法。等待任务完成（在 C++ 中）。"
 type: docs
-weight: 2500
+weight: 2600
 url: /zh/cpp/system.threading.tasks/task/wait/
 ---
 ## Task::Wait() method
@@ -17,7 +17,7 @@ void System::Threading::Tasks::Task::Wait()
 ```
 
 
-## 另见
+## 另请参阅
 
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -34,9 +34,9 @@ void System::Threading::Tasks::Task::Wait(const CancellationToken &cancellationT
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| cancellationToken | const CancellationToken\& | 用于在等待期间监视取消的令牌 |
+| cancellationToken | const CancellationToken\& | 在等待期间用于监视取消的令牌 |
 
-## 另见
+## 另请参阅
 
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)

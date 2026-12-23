@@ -2,7 +2,7 @@
 title: "System::Buffer::ByteLength 方法"
 linktitle: "ByteLength"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Buffer::ByteLength 方法。确定在 C++ 中指定数组的所有元素所占用的字节数。"
+description: "System::Buffer::ByteLength 方法。确定指定数组中所有元素占用的字节数（C++）。"
 type: docs
 weight: 200
 url: /zh/cpp/system/buffer/bytelength/
@@ -27,9 +27,9 @@ template<class T> static int System::Buffer::ByteLength(const SharedPtr<Array<T>
 
 ### ReturnValue
 
-指定数组的所有元素所占用的字节数
+指定数组中所有元素占用的字节数
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Array](../../array/)
@@ -48,17 +48,17 @@ template<class T> static int System::Buffer::ByteLength(const System::Details::A
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 数组视图的元素类型 |
+| T | 数组视图中元素的类型 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 数组 | const System::Details::ArrayView\<T\>\& | 一个数组视图 |
+| 数组 | const System::Details::ArrayView\<T\>\& | 数组视图 |
 
 ### ReturnValue
 
-指定数组视图的所有元素所占用的字节数
+指定数组视图中所有元素占用的字节数
 
-## 另见
+## 另请参阅
 
 * Class [Buffer](../)
 * Namespace [System](../../)
@@ -75,18 +75,18 @@ template<class T,std::size_t> static int System::Buffer::ByteLength(const System
 
 | 参数 | 描述 |
 | --- | --- |
-| T | 栈数组的元素类型 |
-| N | 栈数组的大小 |
+| T | 堆栈数组中元素的类型 |
+| N | 堆栈数组的大小 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 数组 | const System::Details::StackArray\<T, N\>\& | 一个栈数组 |
+| 数组 | const System::Details::StackArray\<T, N\>\& | 堆栈数组 |
 
 ### ReturnValue
 
-指定栈数组的所有元素所占用的字节数
+指定堆栈数组中所有元素占用的字节数
 
-## 另见
+## 另请参阅
 
 * Class [Buffer](../)
 * Namespace [System](../../)

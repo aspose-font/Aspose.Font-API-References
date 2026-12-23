@@ -2,7 +2,7 @@
 title: "System::BoxedEnum::IsBoxedEnum 方法"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::BoxedEnum::IsBoxedEnum 方法。确定当前对象是否表示 C++ 中枚举类型的装箱值。"
+description: "System::BoxedEnum::IsBoxedEnum 方法。确定当前对象是否表示 C++ 中的枚举类型的装箱值。"
 type: docs
 weight: 300
 url: /zh/cpp/system/boxedenum/isboxedenum/
@@ -21,7 +21,7 @@ bool System::BoxedEnum<E, UT>::IsBoxedEnum() override
 
 始终为 true
 
-## 另见
+## 另请参阅
 
 * Class [BoxedEnum](../)
 * Namespace [System](../../)

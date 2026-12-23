@@ -10,7 +10,7 @@ url: /zh/cpp/system.collections/bitarray/operator==/
 ## BitArray::operator== method
 
 
-按位比较运算符。
+位比较运算符。
 
 ```cpp
 bool System::Collections::BitArray::operator==(const BitArray &other) const
@@ -25,9 +25,8 @@ bool System::Collections::BitArray::operator==(const BitArray &other) const
 
 如果大小和所有位匹配则为 true，否则为 false。
 
-## 另见
+## 另请参阅
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

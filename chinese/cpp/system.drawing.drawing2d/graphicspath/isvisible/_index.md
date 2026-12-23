@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::IsVisible 方法"
+title: "System::Drawing::Drawing2D::GraphicsPath::IsVisible method"
 linktitle: "IsVisible"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible 方法。确定指定的点是否包含在当前对象在 C++ 中表示的路径内。"
+description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible 方法。确定指定的点是否位于当前对象所表示的路径中（C++）。"
 type: docs
 weight: 3100
 url: /zh/cpp/system.drawing.drawing2d/graphicspath/isvisible/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.drawing.drawing2d/graphicspath/isvisible/
 ## GraphicsPath::IsVisible(const PointF\&) method
 
 
-确定指定的点是否位于由当前对象表示的路径内部。
+确定指定的点是否位于当前对象所表示的路径内部。
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
@@ -21,7 +21,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
 | --- | --- | --- |
 | 点 | const PointF\& | 要检查的点 |
 
-## 另见
+## 另请参阅
 
 * Class [PointF](../../../system.drawing/pointf/)
 * Class [GraphicsPath](../)
@@ -30,7 +30,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
 ## GraphicsPath::IsVisible(float, float) method
 
 
-确定指定的点是否位于由当前对象表示的路径内部。
+确定指定的点是否位于当前对象所表示的路径内部。
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
@@ -42,7 +42,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
 | x | float | 要检查的点的 X 坐标 |
 | y | float | 要检查的点的 Y 坐标 |
 
-## 另见
+## 另请参阅
 
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)

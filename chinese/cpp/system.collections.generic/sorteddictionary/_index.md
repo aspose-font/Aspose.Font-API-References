@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::SortedDictionary 类"
+title: "System::Collections::Generic::SortedDictionary class"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::Collections::Generic::SortedDictionary 类。SortedDictionary 类型在 C++ 中的前向声明。"
 type: docs
-weight: 4000
+weight: 4500
 url: /zh/cpp/system.collections.generic/sorteddictionary/
 ---
 ## SortedDictionary class
@@ -28,15 +28,15 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 
 | 方法 | 描述 |
 | --- | --- |
-| [crbegin](./crbegin/)() const | 获取指向集合中最后一个 const 限定元素的逆向迭代器（逆向的第一个）。 |
-| [crend](./crend/)() const | 获取指向集合起始之前的不存在的 const 限定元素的逆向迭代器。 |
+| [crbegin](./crbegin/)() const | 获取指向集合中最后一个 const 限定元素的反向迭代器（反向的第一个）。 |
+| [crend](./crend/)() const | 获取指向集合起始前的不存在的 const 限定元素的反向迭代器。 |
 | [get_Comparer](./get_comparer/)() const | 获取用于对 SortedDictionary<TKey,TValue> 元素进行排序的 [IComparer<TKey>](../icomparer/)。 |
 | static [GetDefaultKeyComparer](./getdefaultkeycomparer/)() | 单例访问器函数。 |
 | [GetEnumerator](./getenumerator/)() override | 获取枚举器以遍历当前字典。 |
-| [rbegin](./rbegin/)() | 获取指向集合中最后一个元素的逆向迭代器（逆向的第一个）。 |
-| [rbegin](./rbegin/)() const | 获取指向 const 限定集合中最后一个元素的逆向迭代器（逆向的第一个）。 |
-| [rend](./rend/)() | 获取指向集合起始之前的不存在的元素的逆向迭代器。 |
-| [rend](./rend/)() const | 获取指向 const 限定集合起始之前的不存在的元素的逆向迭代器。 |
+| [rbegin](./rbegin/)() | 获取指向集合最后一个元素的逆向迭代器（逆向中的第一个）。 |
+| [rbegin](./rbegin/)() const | 获取指向 const 限定集合最后一个元素的逆向迭代器（逆向中的第一个）。 |
+| [rend](./rend/)() | 获取指向集合起始前的不存在元素的逆向迭代器。 |
+| [rend](./rend/)() const | 获取指向 const 限定集合起始前的不存在元素的逆向迭代器。 |
 | [SortedDictionary](./sorteddictionary/)() | 构造空字典。 |
 | [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) | 构造空字典。 |
 | [SortedDictionary](./sorteddictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | 拷贝构造函数。 |
@@ -60,9 +60,9 @@ template<typename TKey,typename TValue>class SortedDictionary : public System::C
 ## 备注
 
 
-包装 STL map 的已排序字典类。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言失败。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
+包装 STL map 的已排序字典类。此类的对象只能使用 [System::MakeObject()](../../system/makeobject/) 函数分配。切勿在栈上或使用 operator new 创建此类型的实例，因为这会导致运行时错误和/或断言故障。始终将此类包装到 [System::SmartPtr](../../system/smartptr/) 指针中，并使用该指针将其作为参数传递给函数。
 
-## 另见
+## 另请参阅
 
 * Class [BaseDictionary](../basedictionary/)
 * Namespace [System::Collections::Generic](../)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::SignData 方法"
 linktitle: "SignData"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Security::Cryptography::DSA::SignData 方法。 使用指定的哈希算法计算指定数据数组的哈希值，并在 C++ 中对结果进行签名。"
+description: "System::Security::Cryptography::DSA::SignData 方法。使用指定的哈希算法计算指定数据数组的哈希值，并在 C++ 中对结果进行签名。"
 type: docs
 weight: 500
 url: /zh/cpp/system.security.cryptography/dsa/signdata/
@@ -20,9 +20,9 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 输入数据数组。 |
-| hash_algorithm | const HashAlgorithmName\& | 哈希算法。 返回输入数据的 [DSA](../) 签名。 |
+| hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 [DSA](../) 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)
@@ -41,11 +41,11 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 数据 | const ByteArrayPtr\& | 输入数据数组。 |
-| offset | int32_t | 在 **data** 中的偏移。 |
+| offset | int32_t | 在 **data** 中的偏移量。 |
 | count | int32_t | 用作输入数据的字节数。 |
-| hash_algorithm | const HashAlgorithmName\& | 哈希算法。 返回输入数据的 [DSA](../) 签名。 |
+| hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 [DSA](../) 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Class [DSA](../)
@@ -64,9 +64,9 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stre
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 流 | const StreamPtr\& | 二进制流。 |
-| hash_algorithm | const HashAlgorithmName\& | 哈希算法。 返回输入数据的 [DSA](../) 签名。 |
+| hash_algorithm | const HashAlgorithmName\& | 哈希算法。返回输入数据的 [DSA](../) 签名。 |
 
-## 另见
+## 另请参阅
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [StreamPtr](../../../system/streamptr/)

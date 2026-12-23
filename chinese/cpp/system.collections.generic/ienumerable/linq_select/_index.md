@@ -4,7 +4,7 @@ linktitle: "LINQ_Select"
 second_title: "Aspose.Font 适用于 C++"
 description: "如何在 C++ 中使用 System::Collections::Generic::IEnumerable 类的 LINQ_Select 方法。"
 type: docs
-weight: 2600
+weight: 2800
 url: /zh/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/ienumerable/linq_select/
 template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Generic::IEnumerable<T>::LINQ_Select(const Func<Source, int32_t, Result> &selector)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)
@@ -33,7 +33,7 @@ template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Ge
 template<typename Result> SharedPtr<IEnumerable<Result>> System::Collections::Generic::IEnumerable<T>::LINQ_Select(const Func<Source, Result> &selector)
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)
@@ -53,7 +53,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | 参数 | 描述 |
 | --- | --- |
-| ResultType | 由 **selector** 返回的值的类型。 |
+| ResultType | 返回 **selector** 的值的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -61,9 +61,9 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-一个包含 **selector** 函数返回的元素的 [IEnumerable](../)。
+一个 [IEnumerable](../) ，其中包含由 **selector** 函数返回的元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)
@@ -83,7 +83,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | 参数 | 描述 |
 | --- | --- |
-| ResultType | 由 **selector** 返回的值的类型。 |
+| ResultType | 返回 **selector** 的值的类型。 |
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
@@ -91,9 +91,9 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-一个包含 **selector** 函数返回的元素的 [IEnumerable](../)。
+一个 [IEnumerable](../) ，其中包含由 **selector** 函数返回的元素。
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerable](../)

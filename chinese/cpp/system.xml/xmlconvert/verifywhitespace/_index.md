@@ -23,9 +23,9 @@ static String System::Xml::XmlConvert::VerifyWhitespace(const String &content)
 
 ### ReturnValue
 
-如果字符串参数中的所有字符都是有效的空白字符，则返回传入的字符串实例，否则为 **nullptr**。
+如果所有字符都是有效的空白字符，则返回传入的字符串实例，否则为 **nullptr**。
 
-## 另见
+## 另请参阅
 
 * Class [String](../../../system/string/)
 * Class [XmlConvert](../)

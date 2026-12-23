@@ -21,7 +21,7 @@ int32_t System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize() 
 
 以位为单位的密钥大小。
 
-## 另见
+## 另请参阅
 
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)

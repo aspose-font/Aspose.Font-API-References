@@ -19,9 +19,9 @@ XmlNodeType System::Xml::XmlEntity::get_NodeType() override
 
 ### ReturnValue
 
-节点类型。对于 [XmlEntity](../) 节点，其值为 [XmlNodeType::Entity](../../xmlnodetype/)。
+节点类型。对于 [XmlEntity](../) 节点，值为 [XmlNodeType::Entity](../../xmlnodetype/)。
 
-## 另见
+## 另请参阅
 
 * Enum [XmlNodeType](../../xmlnodetype/)
 * Class [XmlEntity](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetPreamble 方法"
+title: "System::Text::ICUEncoding::GetPreamble method"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Text::ICUEncoding::GetPreamble 方法。返回表示编码（例如 BOM）的字节序列（C++）。"
+description: "System::Text::ICUEncoding::GetPreamble method. 在 C++ 中返回表示编码（例如 BOM）的字节序列。"
 type: docs
 weight: 1000
 url: /zh/cpp/system.text/icuencoding/getpreamble/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.text/icuencoding/getpreamble/
 ## ICUEncoding::GetPreamble method
 
 
-返回表示编码的字节序列（例如 BOM）。
+返回表示该编码的字节序列（例如 BOM）。
 
 ```cpp
 ArrayPtr<uint8_t> System::Text::ICUEncoding::GetPreamble() override
@@ -21,7 +21,7 @@ ArrayPtr<uint8_t> System::Text::ICUEncoding::GetPreamble() override
 
 字节序列前导。
 
-## 另见
+## 另请参阅
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [ICUEncoding](../)

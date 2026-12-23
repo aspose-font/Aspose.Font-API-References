@@ -1,10 +1,10 @@
 ---
 title: "System::IsNaN 方法"
-linktitle: "IsNaN"
+linktitle: "是非数字"
 second_title: "Aspose.Font 适用于 C++"
 description: "System::IsNaN 方法。确定指定的值在 C++ 中是否为非数字（NaN）值。"
 type: docs
-weight: 22800
+weight: 24500
 url: /zh/cpp/system/isnan/
 ---
 ## System::IsNaN method
@@ -23,13 +23,13 @@ template<typename T> bool System::IsNaN(const T &value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | const T\& | 要检查的值 |
+| value | const T\& | 要检查的值 |
 
 ### ReturnValue
 
 如果 **value** 为 NaN 值则为 true，否则为 false
 
-## 另见
+## 另请参阅
 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

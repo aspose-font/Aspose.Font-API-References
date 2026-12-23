@@ -2,7 +2,7 @@
 title: "System::Drawing::ImageConverter::ImageConverter 构造函数"
 linktitle: "ImageConverter"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Drawing::ImageConverter::ImageConverter 构造函数。构造一个新的 ImageConverter 实例（C++）。"
+description: "System::Drawing::ImageConverter::ImageConverter 构造函数。 在 C++ 中构造一个新的 ImageConverter 实例。"
 type: docs
 weight: 100
 url: /zh/cpp/system.drawing/imageconverter/imageconverter/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.drawing/imageconverter/imageconverter/
 System::Drawing::ImageConverter::ImageConverter()
 ```
 
-## 另见
+## 另请参阅
 
 * Class [ImageConverter](../)
 * Namespace [System::Drawing](../../)

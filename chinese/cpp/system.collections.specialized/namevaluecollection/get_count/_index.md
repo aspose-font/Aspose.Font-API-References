@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.specialized/namevaluecollection/get_count/
 virtual int System::Collections::Specialized::NameValueCollection::get_Count() const override
 ```
 
-## 另见
+## 另请参阅
 
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)

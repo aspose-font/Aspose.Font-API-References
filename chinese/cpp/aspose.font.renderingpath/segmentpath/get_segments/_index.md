@@ -16,7 +16,7 @@ url: /zh/cpp/aspose.font.renderingpath/segmentpath/get_segments/
 System::SharedPtr<PathSegmentCollection> Aspose::Font::RenderingPath::SegmentPath::get_Segments() const
 ```
 
-## 另见
+## 另请参阅
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PathSegmentCollection](../../pathsegmentcollection/)

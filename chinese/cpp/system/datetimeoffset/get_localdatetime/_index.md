@@ -16,7 +16,7 @@ url: /zh/cpp/system/datetimeoffset/get_localdatetime/
 DateTime System::DateTimeOffset::get_LocalDateTime() const
 ```
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [DateTimeOffset](../)

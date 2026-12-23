@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::ConvertTimeToUtc 方法"
 linktitle: "ConvertTimeToUtc"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TimeZoneInfo::ConvertTimeToUtc 方法。将在 C++ 中将时间转换为 UTC 时间。"
+description: "System::TimeZoneInfo::ConvertTimeToUtc 方法。将时间转换为 UTC 时间（C++）。"
 type: docs
 weight: 500
 url: /zh/cpp/system/timezoneinfo/converttimetoutc/
@@ -25,7 +25,7 @@ static DateTime System::TimeZoneInfo::ConvertTimeToUtc(DateTime date_time)
 
 已转换的日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Class [TimeZoneInfo](../)
@@ -50,7 +50,7 @@ static DateTime System::TimeZoneInfo::ConvertTimeToUtc(DateTime date_time, const
 
 已转换的日期和时间。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../datetime/)
 * Typedef [TimeZoneInfoPtr](../../timezoneinfoptr/)

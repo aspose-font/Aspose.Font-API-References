@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyList::TKey typedef"
 linktitle: "TKey"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Collections::Generic::_KeyList::TKey typedef。键的类型（C++）。"
+description: "System::Collections::Generic::_KeyList::TKey typedef。C++ 中的键类型。"
 type: docs
 weight: 400
 url: /zh/cpp/system.collections.generic/_keylist/tkey/
@@ -16,7 +16,7 @@ url: /zh/cpp/system.collections.generic/_keylist/tkey/
 typedef Dict::map_t::key_type System::Collections::Generic::_KeyList< Dict >::TKey
 ```
 
-## 另见
+## 另请参阅
 
 * Class [_KeyList](../)
 * Namespace [System::Collections::Generic](../../)

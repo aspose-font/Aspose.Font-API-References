@@ -16,7 +16,7 @@ url: /zh/cpp/system.io/binarywriterptr/
 typedef SharedPtr<BinaryWriter> System::IO::BinaryWriterPtr
 ```
 
-## 另见
+## 另请参阅
 
 * Namespace [System::IO](../)
 * Library [Aspose.Font for C++](../../)

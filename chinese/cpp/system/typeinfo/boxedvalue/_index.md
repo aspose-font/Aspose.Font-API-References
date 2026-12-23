@@ -2,9 +2,9 @@
 title: "System::TypeInfo::BoxedValue 结构体"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::TypeInfo::BoxedValue 结构体。C++ 中 BoxedValue 类的 TypeInfo 结构体。"
+description: "System::TypeInfo::BoxedValue 结构体。C++ 中用于 BoxedValue 类的 TypeInfo 结构。"
 type: docs
-weight: 5700
+weight: 6100
 url: /zh/cpp/system/typeinfo/boxedvalue/
 ---
 ## BoxedValue struct
@@ -21,7 +21,12 @@ template<class T>class BoxedValue : public System::TypeInfoPtr
 | 方法 | 描述 |
 | --- | --- |
 | [BoxedValue](./boxedvalue/)() | 填充适当的类型名称。 |
-## 另见
+## 字段
+
+| 字段 | 描述 |
+| --- | --- |
+| [ptr](../../typeinfoptr/ptr/) | 指向 [TypeInfo](../) 对象的唯一指针。 |
+## 另请参阅
 
 * Class [TypeInfo](../)
 * Namespace [System](../../)

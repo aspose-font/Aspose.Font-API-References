@@ -21,7 +21,7 @@ queue_t & System::Collections::Generic::Queue<T>::data()
 
 对底层数据结构的引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [queue_t](../queue_t/)
 * Class [Queue](../)
@@ -39,9 +39,9 @@ const queue_t & System::Collections::Generic::Queue<T>::data() const
 
 ### ReturnValue
 
-对底层数据结构的 const 引用。
+对底层数据结构的常量引用。
 
-## 另见
+## 另请参阅
 
 * Typedef [queue_t](../queue_t/)
 * Class [Queue](../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetDayOfYear 方法"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font 适用于 C++"
-description: "System::Globalization::TaiwanCalendar::GetDayOfYear 方法。获取指定时间点的年份天数（C++）。"
+description: "System::Globalization::TaiwanCalendar::GetDayOfYear 方法。获取指定时间点的年中天数（C++）。"
 type: docs
 weight: 900
 url: /zh/cpp/system.globalization/taiwancalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /zh/cpp/system.globalization/taiwancalendar/getdayofyear/
 ## TaiwanCalendar::GetDayOfYear method
 
 
-获取指定时间点的年中天。
+获取指定时间点的年中天数。
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetDayOfYear(DateTime time) const override
@@ -23,9 +23,9 @@ int System::Globalization::TaiwanCalendar::GetDayOfYear(DateTime time) const ove
 
 ### ReturnValue
 
-传入时间点对应的一年中的第几天。
+传入时间点的年中天数。
 
-## 另见
+## 另请参阅
 
 * Class [DateTime](../../../system/datetime/)
 * Class [TaiwanCalendar](../)
