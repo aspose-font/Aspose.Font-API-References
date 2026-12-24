@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::set_BlockDefault Methode"
 linktitle: "set_BlockDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::set_BlockDefault Methode. Setzt das blockDefault‑Attribut, das den Standardwert des block‑Attributs für Elemente und komplexe Typen im Zielnamensraum des Schemas in C++ festlegt."
+description: "System::Xml::Schema::XmlSchema::set_BlockDefault Methode. Legt das blockDefault-Attribut fest, das den Standardwert des block-Attributs für Elemente und komplexe Typen im targetNamespace des Schemas in C++ setzt."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml.schema/xmlschema/set_blockdefault/

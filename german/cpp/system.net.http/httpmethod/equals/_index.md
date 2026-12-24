@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Http::HttpMethod::Equals Methode. Bestimmt, ob das aktuelle und das angegebene Objekt in C++ gleich sind."
 type: docs
@@ -19,7 +19,7 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | System::SharedPtr\<HttpMethod\> | Das Objekt, mit dem das aktuelle Objekt verglichen wird |
+| anderes | System::SharedPtr\<HttpMethod\> | Das Objekt, mit dem das aktuelle Objekt verglichen wird |
 
 ### ReturnValue
 
@@ -29,13 +29,12 @@ Wahr, wenn die Objekte gleich sind, sonst - falsch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../)
-* Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpMethod::Equals(System::SharedPtr\<Object\>) method
 
 
-Vergleicht Objekte unter Verwendung der C# [Object.Equals](../../../system/object/equals/) Semantik.
+Vergleicht Objekte mit den Semantiken von C# [Object.Equals](../../../system/object/equals/).
 
 ```cpp
 bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) override
@@ -48,12 +47,11 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) overri
 
 ### ReturnValue
 
-True, wenn Objekte als gleich betrachtet werden, andernfalls false.
+True, wenn Objekte als gleich betrachtet werden, und false sonst.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

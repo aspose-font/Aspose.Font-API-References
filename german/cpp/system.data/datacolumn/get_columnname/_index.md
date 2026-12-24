@@ -23,7 +23,7 @@ Spaltenname.
 ## Hinweise
 
 
-Ruft den Spaltennamen ab.
+Gibt den Spaltennamen zurück.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

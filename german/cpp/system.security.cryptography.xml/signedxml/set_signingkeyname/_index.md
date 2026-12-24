@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::set_SigningKeyName Methode"
+title: "System::Security::Cryptography::Xml::SignedXml::set_SigningKeyName-Methode"
 linktitle: "set_SigningKeyName"
 second_title: "Aspose.Font für C++"
-description: "Wie man die set_SigningKeyName Methode der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die set_SigningKeyName-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 1900
 url: /de/cpp/system.security.cryptography.xml/signedxml/set_signingkeyname/

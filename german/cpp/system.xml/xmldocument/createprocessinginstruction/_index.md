@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateProcessingInstruction-Methode"
+title: "System::Xml::XmlDocument::CreateProcessingInstruction Methode"
 linktitle: "CreateProcessingInstruction"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateProcessingInstruction-Methode. Erstellt eine XmlProcessingInstruction mit dem angegebenen Namen und den Daten in C++."
+description: "System::Xml::XmlDocument::CreateProcessingInstruction Methode. Erstellt eine XmlProcessingInstruction mit dem angegebenen Namen und den Daten in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmldocument/createprocessinginstruction/

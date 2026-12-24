@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_tomato/
 ## Color::get_Tomato method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFF6347 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FFFF6347 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Tomato()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Tomato()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

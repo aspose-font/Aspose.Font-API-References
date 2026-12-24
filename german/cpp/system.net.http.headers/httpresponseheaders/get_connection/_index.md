@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpresponseheaders/get_connection/
 ## HttpResponseHeaders::get_Connection method
 
 
-Gibt einen Wert des 'Connection'-Headers zurück.
+Gibt den Wert des 'Connection' Headers zurück.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<String>> System::Net::Http::Headers::HttpResponseHeaders::get_Connection()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::IsHttpUri Methode"
 linktitle: "IsHttpUri"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpUtilities::IsHttpUri-Methode. Prüft, ob die angegebene URI die HTTP-URI ist, in C++."
+description: "System::Net::Http::HttpUtilities::IsHttpUri Methode. Überprüft, ob die angegebene URI die HTTP‑URI ist in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http/httputilities/ishttpuri/
@@ -23,7 +23,7 @@ static bool System::Net::Http::HttpUtilities::IsHttpUri(System::SharedPtr<Uri> u
 
 ### ReturnValue
 
-True, wenn die angegebene URI die HTTP-URI ist, andernfalls false.
+Wahr, wenn die angegebene URI die HTTP‑URI ist, andernfalls falsch.
 
 ## Siehe auch
 

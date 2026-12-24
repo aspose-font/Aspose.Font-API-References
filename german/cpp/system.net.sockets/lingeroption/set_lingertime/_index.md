@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::set_LingerTime Methode"
+title: "System::Net::Sockets::LingerOption::set_LingerTime method"
 linktitle: "set_LingerTime"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::LingerOption::set_LingerTime Methode. Legt einen Verzögerungs-Timeout in Sekunden in C++ fest."
+description: "System::Net::Sockets::LingerOption::set_LingerTime method. Legt einen Verzögerungs-Timeout in Sekunden in C++ fest."
 type: docs
 weight: 500
 url: /de/cpp/system.net.sockets/lingeroption/set_lingertime/

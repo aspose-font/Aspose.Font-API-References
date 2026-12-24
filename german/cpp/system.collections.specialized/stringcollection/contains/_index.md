@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Contains-Methode"
+title: "System::Collections::Specialized::StringCollection::Contains Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::Contains-Methode. Prüft, ob eine bestimmte Zeichenkette im Container in C++ vorhanden ist."
+description: "System::Collections::Specialized::StringCollection::Contains Methode. Prüft, ob eine bestimmte Zeichenkette im Container in C++ vorhanden ist."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.specialized/stringcollection/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/contains/
 ## StringCollection::Contains method
 
 
-Überprüft, ob eine bestimmte Zeichenkette im Container vorhanden ist.
+Prüft, ob eine bestimmte Zeichenkette im Container vorhanden ist.
 
 ```cpp
 bool System::Collections::Specialized::StringCollection::Contains(const System::String &value) const

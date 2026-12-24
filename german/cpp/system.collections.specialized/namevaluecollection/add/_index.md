@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::NameValueCollection::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::NameValueCollection::Add Methode. Überschreibt die ICollection-Methode – nicht implementiert in C++."
+description: "System::Collections::Specialized::NameValueCollection::Add Methode. Überschreibt ICollection-Methode – nicht implementiert in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.specialized/namevaluecollection/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/namevaluecollection/add/
 ## NameValueCollection::Add(const String\&) method
 
 
-Überschreibe die [ICollection](../../../system.collections/icollection/)-Methode – nicht implementiert.
+Überschreibt die [ICollection](../../../system.collections/icollection/)-Methode – nicht implementiert.
 
 ```cpp
 virtual void System::Collections::Specialized::NameValueCollection::Add(const String &item) override
@@ -49,7 +49,6 @@ void System::Collections::Specialized::NameValueCollection::Add(const System::Sh
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

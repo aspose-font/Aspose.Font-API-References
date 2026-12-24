@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNodeReader::Read Methode"
-linktitle: "Read"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::Read-Methode. Liest den nächsten Knoten aus dem Stream in C++."
+description: "System::Xml::XmlNodeReader::Read Methode. Liest den nächsten Knoten aus dem Stream in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.xml/xmlnodereader/read/

@@ -21,15 +21,15 @@ enum class SecurityPermissionFlag
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | NoFlags | 0 | Kein Zugriff. |
-| Assertion | 1 | Stelle sicher, dass die Berechtigung erteilt wurde. |
-| UnmanagedCode | 2 | Rufe nicht verwalteten Code auf. |
+| Assertion | 1 | Bestätigen Sie, dass die Berechtigung erteilt ist. |
+| UnmanagedCode | 2 | Unverwalteten Code aufrufen. |
 | SkipVerification | 4 | Code-Überprüfung überspringen. |
-| Ausführung | 8 | Code ausführen. |
+| Execution | 8 | Code ausführen. |
 | ControlThread | 16 | Operationen auf Threads ausführen. |
-| ControlEvidence | 32 | CLR-Evidence steuern oder ändern. |
+| ControlEvidence | 32 | CLR-Beweise steuern oder ändern. |
 | ControlPolicy | 64 | Richtlinie anzeigen und ändern. |
 | SerializationFormatter | 128 | Serialisieren. |
-| ControlDomainPolicy | 256 | Domain-Richtlinie festlegen. |
+| ControlDomainPolicy | 256 | Domänenrichtlinie festlegen. |
 | ControlPrincipal | 512 | Principal-Objekt steuern. |
 | ControlAppDomain | 1024 | Anwendungsdomäne steuern. |
 | RemotingConfiguration | 2048 | Remoting konfigurieren. |

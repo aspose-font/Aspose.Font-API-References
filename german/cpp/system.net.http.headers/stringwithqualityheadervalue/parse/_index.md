@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse-Methode"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse-Methode. Konvertiert einen übergebenen String in eine Instanz der Klasse StringWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der Klasse StringWithQualityHeaderValue in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
 ## StringWithQualityHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [StringWithQualityHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [StringWithQualityHeaderValue](../) Klasse.
 
 ```cpp
 static System::SharedPtr<StringWithQualityHeaderValue> System::Net::Http::Headers::StringWithQualityHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<StringWithQualityHeaderValue> System::Net::Http::Header
 
 ### ReturnValue
 
-Eine Instanz der [RangeHeaderValue](../../rangeheadervalue/) Klasse.
+Eine Instanz der [RangeHeaderValue](../../rangeheadervalue/)-Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

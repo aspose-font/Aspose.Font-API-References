@@ -2,7 +2,7 @@
 title: "System::Runtime::Serialization::FormatterConverter::ToUInt16-Methode"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::FormatterConverter::ToUInt16 Methode. Konvertiert einen Wert in ein uint16_t in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToUInt16-Methode. Konvertiert einen Wert zu einem uint16_t in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.runtime.serialization/formatterconverter/touint16/
@@ -28,7 +28,6 @@ Der konvertierte Wert.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

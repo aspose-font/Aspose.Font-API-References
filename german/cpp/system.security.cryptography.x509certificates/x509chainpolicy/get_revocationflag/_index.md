@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_RevocationFlag Methode"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_RevocationFlag-Methode"
 linktitle: "get_RevocationFlag"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_RevocationFlag‑Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man die get_RevocationFlag-Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/get_revocationflag/

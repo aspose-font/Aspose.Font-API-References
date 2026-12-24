@@ -1,8 +1,8 @@
 ---
-title: "System::Console::ReadKey method"
+title: "System::Console::ReadKey-Methode"
 linktitle: "ReadKey"
 second_title: "Aspose.Font für C++"
-description: "System::Console::ReadKey-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Console::ReadKey Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/console/readkey/

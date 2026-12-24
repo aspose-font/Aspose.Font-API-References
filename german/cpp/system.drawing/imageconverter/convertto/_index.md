@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| context | const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) Konvertierungskontextinformationen |
+| context | const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) Konvertierungskontext-Informationen |
 | Kultur | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Kultur, die beim Konvertieren von Objekten verwendet wird |
 | Wert | const System::SharedPtr\<System::Object\>\& | Ein Objekt zum Konvertieren. |
 | destinationType | const System::TypeInfo\& | Ein Typ, zu dem konvertiert werden soll. |

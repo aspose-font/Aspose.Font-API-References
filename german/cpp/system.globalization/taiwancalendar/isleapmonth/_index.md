@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::IsLeapMonth Methode"
+title: "System::Globalization::TaiwanCalendar::IsLeapMonth-Methode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::IsLeapMonth Methode. Überprüft, ob der Monat ein Schaltmonat ist in C++."
+description: "System::Globalization::TaiwanCalendar::IsLeapMonth-Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.globalization/taiwancalendar/isleapmonth/

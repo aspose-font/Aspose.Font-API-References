@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_italic/
 ## Font::get_Italic method
 
 
-Bestimmt, ob die vom aktuellen Objekt dargestellte Schrift den Kursivstil angewendet hat.
+Bestimmt, ob die vom aktuellen Objekt dargestellte Schriftart den kursiven Stil angewendet hat.
 
 ```cpp
 bool System::Drawing::Font::get_Italic()

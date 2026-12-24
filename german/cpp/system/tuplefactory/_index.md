@@ -1,16 +1,16 @@
 ---
-title: "System::TupleFactory class"
+title: "System::TupleFactory Klasse"
 linktitle: "TupleFactory"
 second_title: "Aspose.Font für C++"
-description: "System::TupleFactory class. Stellt statische Methoden zum Erzeugen von Tupel‑Objekten in C++ bereit."
+description: "System::TupleFactory Klasse. Stellt statische Methoden zum Erzeugen von Tupelobjekten in C++ bereit."
 type: docs
-weight: 6500
+weight: 7400
 url: /de/cpp/system/tuplefactory/
 ---
 ## TupleFactory class
 
 
-Stellt statische Methoden zum Erzeugen von Tupel‑Objekten bereit.
+Bietet statische Methoden zum Erstellen von Tupel‑Objekten.
 
 ```cpp
 class TupleFactory
@@ -20,8 +20,8 @@ class TupleFactory
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [Create](./create/)(Args...) | Erstellt ein neues Tupel‑Objekt. |
-| static [Create](./create/)(T1, T2, T3, T4, T5, T6, T7, TRest) | Erstellt ein neues 8‑Tupel. Das 8. Element wird in [Tuple](../tuple/) gespeichert. |
+| static [Create](./create/)(Args...) | Erstellt ein neues Tupelobjekt. |
+| static [Create](./create/)(T1, T2, T3, T4, T5, T6, T7, TRest) | Erstellt ein neues 8‑Tupel. Das 8. Element wird innerhalb von [Tuple](../tuple/) gespeichert. |
 ## Hinweise
 
 

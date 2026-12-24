@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_ConformanceLevel method"
+title: "System::Xml::XmlWriterSettings::set_ConformanceLevel Methode"
 linktitle: "set_ConformanceLevel"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_ConformanceLevel method. Legt das Konformitätsniveau fest, das der XML-Writer in C++ bei der Überprüfung der XML-Ausgabe berücksichtigt."
+description: "System::Xml::XmlWriterSettings::set_ConformanceLevel Methode. Legt das Konformitätsniveau fest, das der XML-Writer in C++ für die XML-Ausgabe überprüft."
 type: docs
 weight: 2000
 url: /de/cpp/system.xml/xmlwritersettings/set_conformancelevel/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwritersettings/set_conformancelevel/
 ## XmlWriterSettings::set_ConformanceLevel method
 
 
-Legt das Konformitätsniveau fest, das der XML‑Writer bei der Überprüfung der XML‑Ausgabe berücksichtigt.
+Legt das Konformitätsniveau fest, das der XML-Writer bei der Überprüfung der XML-Ausgabe berücksichtigt.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_ConformanceLevel(System::Xml::ConformanceLevel value)

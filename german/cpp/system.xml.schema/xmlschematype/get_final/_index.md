@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_final/
 ## XmlSchemaType::get_Final method
 
 
-Gibt das final-Attribut der Typableitung zurück, das angibt, ob weitere Ableitungen erlaubt sind.
+Gibt das final-Attribut der Typableitung zurück, das anzeigt, ob weitere Ableitungen erlaubt sind.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_Final()

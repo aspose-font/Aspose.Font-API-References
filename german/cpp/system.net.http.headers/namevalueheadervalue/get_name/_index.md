@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::get_Name-Methode"
+title: "System::Net::Http::Headers::NameValueHeaderValue::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::get_Name-Methode. Gibt einen Namen der aktuellen Instanz in C++ zurück."
+description: "System::Net::Http::Headers::NameValueHeaderValue::get_Name Methode. Gibt einen Namen der aktuellen Instanz in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/namevalueheadervalue/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/namevalueheadervalue/get_name/
 ## NameValueHeaderValue::get_Name method
 
 
-Gibt den Namen der aktuellen Instanz zurück.
+Gibt einen Namen der aktuellen Instanz zurück.
 
 ```cpp
 String System::Net::Http::Headers::NameValueHeaderValue::get_Name()

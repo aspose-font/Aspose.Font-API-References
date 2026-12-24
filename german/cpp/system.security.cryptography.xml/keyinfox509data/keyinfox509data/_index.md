@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::KeyInfoX509Data Konstruktor"
 linktitle: "KeyInfoX509Data"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man den KeyInfoX509Data-Konstruktor der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++."
+description: "Wie man den KeyInfoX509Data Konstruktor der System::Security::Cryptography::Xml::KeyInfoX509Data Klasse in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/keyinfox509data/

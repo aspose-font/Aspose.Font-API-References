@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcpclient/set_client/
 ## TcpClient::set_Client method
 
 
-Setzt den Socket.
+Legt das Socket fest.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_Client(System::SharedPtr<Socket> value)

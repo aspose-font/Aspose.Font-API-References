@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::IsDefined-Methode"
+title: "System::TypeInfo::IsDefined Methode"
 linktitle: "IsDefined"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::IsDefined-Methode. NICHT IMPLEMENTIERT. Gibt an, ob ein oder mehrere Attribute des angegebenen Typs oder seiner abgeleiteten Typen auf dieses Mitglied in C++ angewendet werden."
+description: "System::TypeInfo::IsDefined Methode. NICHT IMPLEMENTIERT. Gibt an, ob ein oder mehrere Attribute des angegebenen Typs oder seiner abgeleiteten Typen auf dieses Mitglied in C++ angewendet werden."
 type: docs
-weight: 4400
+weight: 4700
 url: /de/cpp/system/typeinfo/isdefined/
 ---
 ## TypeInfo::IsDefined method
@@ -28,7 +28,6 @@ true, wenn ein oder mehrere Instanzen von attributeType oder einer seiner abgele
 
 ## Siehe auch
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

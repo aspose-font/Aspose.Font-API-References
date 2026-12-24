@@ -2,9 +2,9 @@
 title: "System::Text::EncodingEncoder Klasse"
 linktitle: "EncodingEncoder"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncodingEncoder Klasse. Encoder, der ein Kodierungsobjekt zum Kodieren verwendet. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::EncodingEncoder Klasse. Encoder, der ein Encoding-Objekt zum Codieren verwendet. Objekte dieser Klasse sollten nur mittels System::MakeObject() Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1800
+weight: 1900
 url: /de/cpp/system.text/encodingencoder/
 ---
 ## EncodingEncoder class

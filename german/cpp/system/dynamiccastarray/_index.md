@@ -1,10 +1,10 @@
 ---
-title: "System::DynamicCastArray Methode"
+title: "System::DynamicCastArray‑Methode"
 linktitle: "DynamicCastArray"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicCastArray Methode. Führt das Casten von Elementen des angegebenen Arrays in einen anderen Typ in C++ durch."
+description: "System::DynamicCastArray‑Methode. Führt das Casten von Elementen des angegebenen Arrays in einen anderen Typ in C++ durch."
 type: docs
-weight: 18000
+weight: 19500
 url: /de/cpp/system/dynamiccastarray/
 ---
 ## System::DynamicCastArray method
@@ -19,19 +19,19 @@ template<class To,class From> SharedPtr<Array<To>> System::DynamicCastArray(cons
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Zu | Der Typ, in den die Elemente des angegebenen Arrays gecastet werden sollen |
-| From | Der Typ der Elemente des Arrays, dessen Elemente gecastet werden sollen |
+| Zu | Der Typ, zu dem die Elemente des angegebenen Arrays konvertiert werden sollen |
+| From | Der Typ der Elemente der Elemente des Array-Elements, in das umgewandelt werden soll |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| from | const SharedPtr\<Array\<From\>\>\& | Shared-Pointer auf das Array, das die zu castenden Elemente enthält |
+| von | const SharedPtr\<Array\<From\>\>\& | Shared-Pointer auf das Array, das die zu konvertierenden Elemente enthält |
 
 ### ReturnValue
 
 Ein Zeiger auf ein neues Array, das Elemente des Typs **To** enthält, die den Elementen von **from** entsprechen
 
 ## Deprecated
-Hinzugefügt für die Rückwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Hinzugefügt für die Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/matrixorder/
 ## MatrixOrder enum
 
 
-Gibt die Reihenfolge der Matrix‑Transformationsoperationen an.
+Gibt die Reihenfolge von Matrix‑Transformationsoperationen an.
 
 ```cpp
 enum class MatrixOrder

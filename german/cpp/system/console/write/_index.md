@@ -1,16 +1,16 @@
 ---
-title: "System::Console::Write-Methode"
-linktitle: "Write"
+title: "System::Console::Write Methode"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::Console::Write-Methode. Gibt die Zeichenkettenrepräsentation des booleschen Werts an den Standardausgabestream in C++ aus."
+description: "System::Console::Write Methode. Gibt die Zeichenkettenrepräsentation des bool-Werts an den Standardausgabestream in C++ aus."
 type: docs
-weight: 1000
+weight: 1100
 url: /de/cpp/system/console/write/
 ---
 ## Console::Write(bool) method
 
 
-Gibt die Zeichenkettenrepräsentation eines bool‑Werts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des bool‑Werts in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(bool value)
@@ -29,7 +29,7 @@ static void System::Console::Write(bool value)
 ## Console::Write(char_t) method
 
 
-Gibt den angegebenen Zeichenwert an den Standardausgabestream aus.
+Gibt den angegebenen Zeichenwert in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(char_t value)
@@ -48,7 +48,7 @@ static void System::Console::Write(char_t value)
 ## Console::Write(const ArrayPtr\<char_t\>\&) method
 
 
-Gibt die Stringdarstellung des angegebenen Zeichenarrays an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des angegebenen Zeichen-Arrays in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer)
@@ -57,7 +57,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
+| Puffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
 
 ## Siehe auch
 
@@ -68,7 +68,7 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer)
 ## Console::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Gibt die Stringdarstellung des angegebenen Bereichs des angegebenen Zeichenarrays an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des angegebenen Bereichs des angegebenen Zeichenarray an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -77,9 +77,9 @@ static void System::Console::Write(const ArrayPtr<char_t> &buffer, int32_t index
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Zeichenarray |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Zeichenarray |
 | Index | int32_t | Der Index im Array, an dem der auszugebende Bereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im auszugebenden Bereich |
+| Anzahl | int32_t | Die Anzahl der Elemente im auszugebenden Bereich |
 
 ## Siehe auch
 
@@ -104,7 +104,7 @@ static void System::Console::Write(const char *)=delete
 ## Console::Write(const char_t *) method
 
 
-Gibt die angegebene C‑String an den Standardausgabestream aus.
+Gibt den angegebenen C‑String in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const char_t *value)
@@ -113,7 +113,7 @@ static void System::Console::Write(const char_t *value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const char_t * | Der auszugebende C-String |
+| Wert | const char_t * | Die auszugebende C‑Zeichenkette |
 
 ## Siehe auch
 
@@ -123,7 +123,7 @@ static void System::Console::Write(const char_t *value)
 ## Console::Write(const Decimal\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/)-Werts an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/) Werts an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const Decimal &value)
@@ -143,7 +143,7 @@ static void System::Console::Write(const Decimal &value)
 ## Console::Write(const SharedPtr\<T\>\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen Objekts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des angegebenen Objekts in den Standardausgabestream aus.
 
 ```cpp
 template<class T> static void System::Console::Write(const SharedPtr<T> &object)
@@ -167,7 +167,7 @@ template<class T> static void System::Console::Write(const SharedPtr<T> &object)
 ## Console::Write(const String\&, Args\&&...) method
 
 
-Gibt die Stringdarstellung der angegebenen Argumente, formatiert nach dem angegebenen Format, an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation der angegebenen Argumente, formatiert gemäß dem angegebenen Format, an den Standardausgabestream aus.
 
 ```cpp
 template<class...> static void System::Console::Write(const String &format, Args &&... args)
@@ -192,7 +192,7 @@ template<class...> static void System::Console::Write(const String &format, Args
 ## Console::Write(const String\&) method
 
 
-Gibt das angegebene String‑Objekt an den Standardausgabestream aus.
+Gibt das angegebene String‑Objekt in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const String &value)
@@ -201,7 +201,7 @@ static void System::Console::Write(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Das auszugebende Zeichenkettenobjekt |
+| Wert | const String\& | Das auszugebende String‑Objekt |
 
 ## Siehe auch
 
@@ -212,7 +212,7 @@ static void System::Console::Write(const String &value)
 ## Console::Write(const TypeInfo\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des [TypeInfo](../../typeinfo/)-Werts an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des [TypeInfo](../../typeinfo/) Werts an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(const TypeInfo &value)
@@ -232,7 +232,7 @@ static void System::Console::Write(const TypeInfo &value)
 ## Console::Write(double) method
 
 
-Gibt die Stringdarstellung des double-precision Gleitkommawerts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des double‑Präzisions‑Gleitkommawerts in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(double value)
@@ -251,7 +251,7 @@ static void System::Console::Write(double value)
 ## Console::Write(float) method
 
 
-Gibt die Stringdarstellung des single-precision Gleitkommawerts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des single‑Präzisions‑Gleitkommawerts in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(float value)
@@ -270,7 +270,7 @@ static void System::Console::Write(float value)
 ## Console::Write(int32_t) method
 
 
-Gibt die Stringdarstellung des 32‑Bit‑Ganzzahlwerts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des 32‑Bit‑Ganzzahlwerts in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(int32_t value)
@@ -289,7 +289,7 @@ static void System::Console::Write(int32_t value)
 ## Console::Write(int64_t) method
 
 
-Gibt die Stringdarstellung des 64‑Bit‑Ganzzahlwerts an den Standardausgabestream aus.
+Gibt die String‑Repräsentation des 64‑Bit‑Ganzzahlwerts in den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(int64_t value)
@@ -308,7 +308,7 @@ static void System::Console::Write(int64_t value)
 ## Console::Write(uint32_t) method
 
 
-Gibt die Stringdarstellung des unsigned 32‑Bit‑Ganzzahlwerts an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des unsigned 32‑Bit‑Integer‑Werts an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(uint32_t value)
@@ -327,7 +327,7 @@ static void System::Console::Write(uint32_t value)
 ## Console::Write(uint64_t) method
 
 
-Gibt die Stringdarstellung des unsigned 64‑Bit‑Ganzzahlwerts an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des unsigned 64‑Bit‑Integer‑Werts an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::Write(uint64_t value)

@@ -1,10 +1,10 @@
 ---
-title: "System::ForEachMemberGVName Methode"
+title: "System::ForEachMemberGVName-Methode"
 linktitle: "ForEachMemberGVName"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ForEachMemberGVName‑Methode der Klasse in C++ verwendet."
+description: "Wie man die ForEachMemberGVName-Methode der Klasse in C++ verwendet."
 type: docs
-weight: 20600
+weight: 22100
 url: /de/cpp/system/foreachmembergvname/
 ---
 ## System::ForEachMemberGVName method

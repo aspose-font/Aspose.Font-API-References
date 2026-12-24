@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyph/get_widthvectorx/
 ## Glyph::get_WidthVectorX method
 
 
-Liefert den Glyphen‑Breitenvektor. Koordinate x.
+Liest den Glyph-Breitenvektor. Koordinate x.
 
 ```cpp
 double Aspose::Font::Glyphs::Glyph::get_WidthVectorX() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::get_Version Methode"
+title: "System::Net::Http::HttpResponseMessage::get_Version-Methode"
 linktitle: "get_Version"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::get_Version Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::HttpResponseMessage::get_Version-Methode. RTTI-Informationen in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http/httpresponsemessage/get_version/
@@ -23,7 +23,7 @@ Die HTTP-Version.
 ## Hinweise
 
 
-Gibt die HTTP-Version zurück.
+Ruft die HTTP-Version ab.
 ## Siehe auch
 
 * Class [Version](../../../system/version/)

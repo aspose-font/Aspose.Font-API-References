@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::InsertData-Methode"
+title: "System::Xml::XmlCharacterData::InsertData Methode"
 linktitle: "InsertData"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCharacterData::InsertData-Methode. Fügt die angegebene Zeichenkette an dem angegebenen Zeichen-Offset in C++ ein."
+description: "System::Xml::XmlCharacterData::InsertData Methode. Fügt die angegebene Zeichenkette an dem angegebenen Zeichenversatz in C++ ein."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlcharacterdata/insertdata/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::InsertData(int32_t offset, String st
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | int32_t | Die Position innerhalb der Zeichenkette, an der die bereitgestellten Zeichenkettendaten eingefügt werden sollen. |
+| Versatz | int32_t | Die Position innerhalb der Zeichenkette, an der die bereitgestellte Zeichenkettendaten eingefügt werden sollen. |
 | strData | String | Die Zeichenkettendaten, die in die bestehende Zeichenkette eingefügt werden sollen. |
 
 ## Siehe auch

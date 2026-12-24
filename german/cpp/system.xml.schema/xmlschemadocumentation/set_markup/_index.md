@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup Methode"
+title: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup-Methode"
 linktitle: "set_Markup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup Methode. Setzt ein Array von XmlNode-Objekten, das die untergeordneten Knoten der Dokumentation in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup-Methode. Setzt ein Array von XmlNode-Objekten, das die untergeordneten Dokumentationsknoten in C++ darstellt."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemadocumentation/set_markup/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemadocumentation/set_markup/
 ## XmlSchemaDocumentation::set_Markup method
 
 
-Setzt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten, das die untergeordneten Knoten der Dokumentation darstellt.
+Setzt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten, das die untergeordneten Dokumentationsknoten darstellt.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaDocumentation::set_Markup(const ArrayPtr<SharedPtr<XmlNode>> &value)

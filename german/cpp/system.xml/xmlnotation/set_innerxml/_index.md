@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::set_InnerXml-Methode"
+title: "System::Xml::XmlNotation::set_InnerXml Methode"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNotation::set_InnerXml-Methode. Legt das Markup fest, das die Kinder dieses Knotens in C++ darstellt."
+description: "System::Xml::XmlNotation::set_InnerXml Methode. Legt das Markup fest, das die Kinder dieses Knotens in C++ darstellt."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlnotation/set_innerxml/

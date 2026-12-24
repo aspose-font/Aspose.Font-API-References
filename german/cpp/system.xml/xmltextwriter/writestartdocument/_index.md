@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteStartDocument Methode"
 linktitle: "WriteStartDocument"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteStartDocument Methode. Schreibt die XML-Deklaration mit der Version \"1.0\" in C++."
+description: "System::Xml::XmlTextWriter::WriteStartDocument Methode. Schreibt die XML-Deklaration mit der Version \\\"1.0\\\" in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system.xml/xmltextwriter/writestartdocument/
@@ -25,7 +25,7 @@ void System::Xml::XmlTextWriter::WriteStartDocument() override
 ## XmlTextWriter::WriteStartDocument(bool) method
 
 
-Schreibt die XML-Deklaration mit der Version "1.0" und dem Standalone-Attribut.
+Schreibt die XML-Deklaration mit der Version "1.0" und dem Standalone‑Attribut.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteStartDocument(bool standalone) override
@@ -34,7 +34,7 @@ void System::Xml::XmlTextWriter::WriteStartDocument(bool standalone) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| standalone | bool | Wenn **true**, schreibt es "standalone=yes"; wenn **false**, schreibt es "standalone=no". |
+| standalone | bool | Wenn **true**, schreibt es \"standalone=yes\"; wenn **false**, schreibt es \"standalone=no\". |
 
 ## Siehe auch
 

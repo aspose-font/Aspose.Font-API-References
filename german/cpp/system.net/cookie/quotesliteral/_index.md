@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::QuotesLiteral Feld"
 linktitle: "QuotesLiteral"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::QuotesLiteral Feld. Das Symbol, das verwendet wird, um die attribute''s Teile in C++ zu umschließen."
+description: "System::Net::Cookie::QuotesLiteral Feld. Das Symbol, das verwendet wird, um die Teile des Attributs in C++ zu umschließen."
 type: docs
 weight: 5600
 url: /de/cpp/system.net/cookie/quotesliteral/

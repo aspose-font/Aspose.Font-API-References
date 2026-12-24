@@ -19,7 +19,7 @@ SharedPtr<Schema::XmlSchemaSet> System::Xml::XmlDocument::get_Schemas()
 
 ### ReturnValue
 
-Ein XmlSchemaSet‑Objekt, das die mit diesem [XmlDocument](../) verknüpften XML [Schema](../../../system.xml.schema/) Definition Language (XSD)-Schemata enthält; andernfalls ein leeres XmlSchemaSet‑Objekt.
+Ein XmlSchemaSet‑Objekt, das die XML [Schema](../../../system.xml.schema/) Definition Language (XSD)-Schemata enthält, die mit diesem [XmlDocument](../) verknüpft sind; andernfalls ein leeres XmlSchemaSet‑Objekt.
 
 ## Siehe auch
 

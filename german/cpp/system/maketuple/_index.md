@@ -1,10 +1,10 @@
 ---
-title: "System::MakeTuple-Methode"
-linktitle: "MakeTuple"
+title: "System::MakeTuple Methode"
+linktitle: "ErstelleTupel"
 second_title: "Aspose.Font für C++"
-description: "System::MakeTuple-Methode. Erstellt ein Tupel auf dem Stack in C++."
+description: "System::MakeTuple Methode. Erstellt ein Tupel auf dem Stack in C++."
 type: docs
-weight: 25100
+weight: 26900
 url: /de/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
@@ -19,7 +19,7 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Args | [Tuple](../tuple/)-Mitgliedstypen. |
+| Args | [Tuple](../tuple/) Mitgliedertypen. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |

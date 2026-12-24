@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::Equals-Methode"
-linktitle: "Gleich"
+title: "System::Threading::Tasks::ResultValueTask::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultValueTask::Equals-Methode. Bestimmt, ob diese Instanz einer anderen ResultValueTask-Instanz in C++ entspricht."
+description: "System::Threading::Tasks::ResultValueTask::Equals Methode. Bestimmt, ob diese Instanz einer anderen ResultValueTask-Instanz in C++ entspricht."
 type: docs
 weight: 400
 url: /de/cpp/system.threading.tasks/resultvaluetask/equals/
@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(ResultValueTask other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | ResultValueTask | Das andere [ResultValueTask](../), mit dem diese Instanz verglichen wird. |
+| other | ResultValueTask | Das andere [ResultValueTask](../), das mit dieser Instanz verglichen wird. |
 
 ### ReturnValue
 
-bool True, wenn die Instanzen gleich sind; andernfalls false.
+bool true, wenn die Instanzen gleich sind; andernfalls false.
 
 ## Siehe auch
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::Equals(System::SharedPtr<Syst
 
 ### ReturnValue
 
-bool True, wenn das Objekt ein [ResultValueTask](../) ist und dieser Instanz entspricht; andernfalls false.
+bool true, wenn das Objekt ein [ResultValueTask](../) ist und dieser Instanz entspricht; andernfalls false.
 
 ## Siehe auch
 

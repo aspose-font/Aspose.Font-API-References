@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_initialran
 ## PrivateDictDataProvider::get_InitialRandomSeed method
 
 
-Liest/Schreibt initialRandomSeed.
+Liest/Setzt initialRandomSeed.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_InitialRandomSeed()

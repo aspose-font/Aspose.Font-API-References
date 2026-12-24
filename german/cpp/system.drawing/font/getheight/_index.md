@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Font::GetHeight-Methode"
+title: "System::Drawing::Font::GetHeight Methode"
 linktitle: "GetHeight"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::GetHeight-Methode. Gibt den Zeilenabstand der vom aktuellen Objekt dargestellten Schriftart in der aktuellen Einheit eines angegebenen Graphics-Objekts in C++ zurück."
+description: "System::Drawing::Font::GetHeight Methode. Gibt den Zeilenabstand der vom aktuellen Objekt dargestellten Schriftart in der aktuellen Einheit eines angegebenen Graphics-Objekts in C++ zurück."
 type: docs
 weight: 1900
 url: /de/cpp/system.drawing/font/getheight/
@@ -24,14 +24,13 @@ float System::Drawing::Font::GetHeight(const SharedPtr<Graphics> &graphics)
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Font::GetHeight(float) method
 
 
-Gibt die Höhe der vom aktuellen Objekt dargestellten Schriftart zurück, wenn sie auf einem Anzeigegerät mit der angegebenen vertikalen Auflösung gezeichnet wird.
+Gibt die Höhe der vom aktuellen Objekt dargestellten Schriftart zurück, wenn sie auf ein Anzeigegerät mit der angegebenen vertikalen Auflösung gezeichnet wird.
 
 ```cpp
 float System::Drawing::Font::GetHeight(float dpi=DEFAULT_FONT_OPERATIONS_DPI)
@@ -44,7 +43,7 @@ float System::Drawing::Font::GetHeight(float dpi=DEFAULT_FONT_OPERATIONS_DPI)
 
 ### ReturnValue
 
-Die Höhe der Schrift in Pixeln
+Die Höhe der Schriftart in Pixeln
 
 ## Siehe auch
 

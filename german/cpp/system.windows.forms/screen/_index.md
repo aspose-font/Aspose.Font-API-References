@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Screen Klasse"
+title: "System::Windows::Forms::Screen-Klasse"
 linktitle: "Bildschirm"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Screen class. Stellt Informationen zu Bildschirmen bereit. Nur Windows. Dies ist ein Singleton-Typ, bei dem die Speicherverwaltung über Zugriffs-Funktion(en) erfolgt. Sie sollten niemals Instanzen davon direkt in C++ erstellen."
+description: "System::Windows::Forms::Screen-Klasse. Stellt Informationen zu Bildschirmen bereit. Nur Windows. Dies ist ein Singleton-Typ, dessen Speicherverwaltung über Zugriffs-Funktionen erfolgt. Sie sollten niemals Instanzen davon direkt in C++ erzeugen."
 type: docs
 weight: 400
 url: /de/cpp/system.windows.forms/screen/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/screen/
 ## Screen class
 
 
-Stellt Informationen zu Bildschirmen bereit. Nur [Windows](../../system.windows/). Dies ist ein Singleton-Typ, bei dem die Speicherverwaltung über Zugriffs-Funktion(en) erfolgt. Sie sollten niemals Instanzen davon direkt erstellen.
+Stellt Informationen zu Bildschirmen bereit. Nur [Windows](../../system.windows/). Dies ist ein Singleton-Typ, dessen Speicherverwaltung über Zugriffs-Funktionen erfolgt. Sie sollten niemals Instanzen davon direkt erzeugen.
 
 ```cpp
 class Screen : public System::Object
@@ -23,8 +23,8 @@ class Screen : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_Bounds](./get_bounds/)() const | Liefert Bildschirmgrenzen. |
-| static [get_PrimaryScreen](./get_primaryscreen/)() | Liefert Informationen zum primären Bildschirm. |
+| [get_Bounds](./get_bounds/)() const | Ermittelt die Bildschirmgrenzen. |
+| static [get_PrimaryScreen](./get_primaryscreen/)() | Ermittelt Informationen zum primären Bildschirm. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::ScaleTransform method"
+title: "System::Drawing::Graphics::ScaleTransform Methode"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::ScaleTransform method. Wendet den angegebenen Skalierungsvektor auf die Welttransformationsmatrix des aktuellen Objekts in C++ an."
+description: "System::Drawing::Graphics::ScaleTransform Methode. Wendet den angegebenen Skalierungsvektor auf die Welttransformationsmatrix des aktuellen Objekts in C++ an."
 type: docs
 weight: 7300
 url: /de/cpp/system.drawing/graphics/scaletransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/scaletransform/
 ## Graphics::ScaleTransform method
 
 
-Wendet den angegebenen Skalierungsvektor auf die Welt-Transformationsmatrix des aktuellen Objekts an.
+Wendet den angegebenen Skalierungsvektor auf die Welttransformationsmatrix des aktuellen Objekts an.
 
 ```cpp
 void System::Drawing::Graphics::ScaleTransform(float sx, float sy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)

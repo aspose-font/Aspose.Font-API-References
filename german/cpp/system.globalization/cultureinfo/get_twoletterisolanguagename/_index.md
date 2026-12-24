@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName-Methode"
+title: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName Methode"
 linktitle: "get_TwoLetterISOLanguageName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName method. Gibt den zweibuchstabigen ISO-Sprachnamen zurück, der mit der Kultur in C++ verknüpft ist."
+description: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName Methode. Gibt den zweibuchstabigen ISO‑Sprachnamen zurück, der mit der Kultur in C++ verknüpft ist."
 type: docs
 weight: 2400
 url: /de/cpp/system.globalization/cultureinfo/get_twoletterisolanguagename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_twoletterisolanguagename/
 ## CultureInfo::get_TwoLetterISOLanguageName method
 
 
-Liefert den zweibuchstabigen ISO‑Sprachnamen, der mit der Kultur verknüpft ist.
+Ermittelt den zweibuchstabigen ISO‑Sprachnamen, der mit der Kultur verknüpft ist.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_TwoLetterISOLanguageName() const
@@ -19,7 +19,7 @@ virtual String System::Globalization::CultureInfo::get_TwoLetterISOLanguageName(
 
 ### ReturnValue
 
-Zweibuchstabiger ISO-Sprachname.
+Zweibuchstabiger ISO‑Sprachname.
 
 ## Siehe auch
 

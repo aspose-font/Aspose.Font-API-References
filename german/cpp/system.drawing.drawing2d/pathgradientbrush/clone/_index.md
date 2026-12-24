@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Drawing::Drawing2D::PathGradientBrush::Clone()
 
 ### ReturnValue
 
-Ein Shared‑Pointer auf die Kopie des aktuellen Objekts.
+Ein Shared Pointer auf die Kopie des aktuellen Objekts.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [PathGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

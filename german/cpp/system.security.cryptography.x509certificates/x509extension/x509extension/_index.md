@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension Konstruktor"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension constructor"
 linktitle: "X509Extension"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension Konstruktor. RTTI-Informationen in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension constructor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| encoded_extension | const SharedPtr\<AsnEncodedData\>\& | Kodierte Daten, die dem Zertifikat zugeordnet sind. |
+| encoded_extension | const SharedPtr\<AsnEncodedData\>\& | Kodierte Daten, die mit dem Zertifikat verbunden sind. |
 | kritisch | bool | Kritikalitätszeichen. |
 ## Hinweise
 
@@ -28,7 +28,6 @@ Konstruktor.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,8 +43,8 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) Bezeichner, der mit der Erweiterung verknüpft ist. |
-| raw_data | const ByteArrayPtr\& | Rohdaten, die dem Zertifikat zugeordnet sind. |
+| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) Bezeichner, der mit der Erweiterung verbunden ist. |
+| raw_data | const ByteArrayPtr\& | Rohdaten, die mit dem Zertifikat verbunden sind. |
 | kritisch | bool | Kritikalitätszeichen. |
 
 ## Siehe auch
@@ -68,8 +67,8 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| oid | const String\& | [Object](../../../system/object/) Bezeichner, der mit der Erweiterung verknüpft ist. |
-| raw_data | const ByteArrayPtr\& | Rohdaten, die dem Zertifikat zugeordnet sind. |
+| oid | const String\& | [Object](../../../system/object/) Bezeichner, der mit der Erweiterung verbunden ist. |
+| raw_data | const ByteArrayPtr\& | Rohdaten, die mit dem Zertifikat verbunden sind. |
 | kritisch | bool | Kritikalitätszeichen. |
 
 ## Siehe auch

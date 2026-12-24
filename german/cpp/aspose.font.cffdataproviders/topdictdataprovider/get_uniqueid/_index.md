@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId Methode"
 linktitle: "get_UniqueId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId Methode. Liest/Schreibt UniqueID in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId Methode. Liest/Setzt UniqueID in C++."
 type: docs
 weight: 2300
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_uniqueid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_uniqueid/
 ## TopDictDataProvider::get_UniqueId method
 
 
-Liest/Setzt UniqueID.
+Liest/Schreibt UniqueID.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_UniqueId()

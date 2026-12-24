@@ -10,7 +10,7 @@ url: /de/cpp/system.timers/elapsedeventargs/
 ## ElapsedEventArgs class
 
 
-Argumente des Timer‑Ereignisses.
+Argumente des Timer-Ereignisses.
 
 ```cpp
 class ElapsedEventArgs : public System::EventArgs
@@ -21,12 +21,12 @@ class ElapsedEventArgs : public System::EventArgs
 | Methode | Beschreibung |
 | --- | --- |
 | [ElapsedEventArgs](./elapsedeventargs/)(int32_t, int32_t) | RTTI-Informationen. |
-| [get_SignalTime](./get_signaltime/)() | Liest Signalzeit. |
+| [get_SignalTime](./get_signaltime/)() | Ermittelt Singal-Zeit. |
 ## Felder
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Ein statisches Mitglied, das einen "leeren" [EventArgs](../../system/eventargs/) Shared Pointer (Nullzeiger) darstellt. |
+| static [Empty](../../system/eventargs/empty/) | Ein statisches Mitglied, das einen "leeren" [EventArgs](../../system/eventargs/) Shared-Pointer (Null-Pointer) darstellt. |
 ## Siehe auch
 
 * Class [EventArgs](../../system/eventargs/)

@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplextype/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaComplexType::Ptr =  SharedPtr<XmlSchemaComplexType>
+using System::Xml::Schema::XmlSchemaComplexType::Ptr = SharedPtr<XmlSchemaComplexType>
 ```
 
 ## Siehe auch

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::MoveToElement Methode"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::MoveToElement Methode. Springt zum Element, das den aktuellen Attributknoten in C++ enthält."
+description: "System::Xml::XmlTextReader::MoveToElement Methode. Bewegt zum Element, das den aktuellen Attributknoten enthält, in C++."
 type: docs
 weight: 3900
 url: /de/cpp/system.xml/xmltextreader/movetoelement/

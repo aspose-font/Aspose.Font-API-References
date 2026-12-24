@@ -25,7 +25,6 @@ Neu erstellte Hasher-Instanz.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SHA512](../)
-* Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SHA512::Create(const String\&) method
@@ -49,7 +48,6 @@ Neu erstellte Hasher-Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [String](../../../system/string/)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)

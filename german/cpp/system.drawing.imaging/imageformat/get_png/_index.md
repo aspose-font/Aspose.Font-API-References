@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageFormat::get_Png Methode"
 linktitle: "get_Png"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Png Methode. Gibt einen Shared Pointer auf ein ImageFormat-Objekt zurück, das das W3C Portable Network Graphics (PNG)-Bildformat in C++ darstellt."
+description: "System::Drawing::Imaging::ImageFormat::get_Png Methode. Gibt einen Shared‑Pointer auf ein ImageFormat‑Objekt zurück, das das W3C Portable Network Graphics (PNG) Bildformat in C++ repräsentiert."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing.imaging/imageformat/get_png/

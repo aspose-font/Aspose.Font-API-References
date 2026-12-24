@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::DSAKeyValue::set_Key-Methode"
+title: "System::Security::Cryptography::Xml::DSAKeyValue::set_Key Methode"
 linktitle: "set_Key"
 second_title: "Aspose.Font für C++"
 description: "Wie man die set_Key-Methode der Klasse System::Security::Cryptography::Xml::DSAKeyValue in C++ verwendet."

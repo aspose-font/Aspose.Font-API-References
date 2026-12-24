@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::GetDayOfYear-Methode"
+title: "System::Globalization::Calendar::GetDayOfYear Methode"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::GetDayOfYear-Methode. Gibt den Tag des Jahres für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::Calendar::GetDayOfYear Methode. Gibt den Tag des Jahres für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 2100
 url: /de/cpp/system.globalization/calendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/getdayofyear/
 ## Calendar::GetDayOfYear method
 
 
-Liefert den Tag des Jahres für den angegebenen Zeitpunkt.
+Ermittelt den Tag des Jahres für den angegebenen Zeitpunkt.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetDayOfYear(DateTime time) const
 
 ### ReturnValue
 
-Tag des Jahres im übergebenen Zeitpunkt.
+Tag des Jahres zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

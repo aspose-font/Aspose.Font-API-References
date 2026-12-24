@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit-Methode"
 linktitle: "get_MaxStaleLimit"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit Methode. Gibt den Wert in Sekunden zurück, der die Zeit bestimmt, während der der Client abgelaufene Antworten in C++ akzeptiert."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit-Methode. Gibt den Wert in Sekunden zurück, der die Zeit bestimmt, während der der Client abgelaufene Antworten akzeptiert, in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstalelimit/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstalelimit/
 ## CacheControlHeaderValue::get_MaxStaleLimit method
 
 
-Gibt den Wert in Sekunden zurück, der die Zeit bestimmt, während der der Client abgelaufene Antworten akzeptiert.
+Ermittelt den Wert in Sekunden, der die Zeit bestimmt, während der der Client abgelaufene Antworten akzeptiert.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit()

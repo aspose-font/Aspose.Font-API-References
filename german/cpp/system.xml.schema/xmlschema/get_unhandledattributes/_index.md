@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes method"
+title: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes Methode"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes method. Gibt die qualifizierten Attribute zurück, die nicht zum Zielnamensraum des Schemas gehören, in C++."
+description: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes Methode. Gibt die qualifizierten Attribute zurück, die nicht zum Ziel‑Namespace des Schemas gehören, in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml.schema/xmlschema/get_unhandledattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/get_unhandledattributes/
 ## XmlSchema::get_UnhandledAttributes method
 
 
-Gibt die qualifizierten Attribute zurück, die nicht zum Zielnamensraum des Schemas gehören.
+Gibt die qualifizierten Attribute zurück, die nicht zum Ziel‑Namespace des Schemas gehören.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchema::get_UnhandledAttributes()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchema::get_UnhandledA
 
 ### ReturnValue
 
-Ein Array qualifizierter [XmlAttribute](../../../system.xml/xmlattribute/)-Objekte, die nicht zum Zielnamensraum des Schemas gehören.
+Ein Array qualifizierter [XmlAttribute](../../../system.xml/xmlattribute/) Objekte, die nicht zum Zielnamensraum des Schemas gehören.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/get_settings/
 ## XmlWriter::get_Settings method
 
 
-Gibt das [XmlWriterSettings](../../xmlwritersettings/) Objekt zurück, das verwendet wurde, um diese [XmlWriter](../) Instanz zu erstellen.
+Gibt das [XmlWriterSettings](../../xmlwritersettings/)‑Objekt zurück, das verwendet wurde, um diese [XmlWriter](../)‑Instanz zu erstellen.
 
 ```cpp
 virtual SharedPtr<XmlWriterSettings> System::Xml::XmlWriter::get_Settings()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriterSettings> System::Xml::XmlWriter::get_Settings()
 
 ### ReturnValue
 
-Das [XmlWriterSettings](../../xmlwritersettings/) Objekt, das verwendet wurde, um diese Writer-Instanz zu erstellen. Wenn dieser Writer nicht mit der [XmlWriter::Create](../create/) Methode erstellt wurde, gibt diese Methode **nullptr** zurück.
+Das [XmlWriterSettings](../../xmlwritersettings/)‑Objekt, das verwendet wurde, um diese Writer‑Instanz zu erstellen. Wenn dieser Writer nicht mit der [XmlWriter::Create](../create/) Methode erstellt wurde, gibt diese Methode **nullptr** zurück.
 
 ## Siehe auch
 

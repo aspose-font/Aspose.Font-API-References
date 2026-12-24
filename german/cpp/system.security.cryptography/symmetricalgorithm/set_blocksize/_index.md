@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize Methode"
+title: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize-Methode"
 linktitle: "set_BlockSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize Methode. Setzt die Blockgröße der kryptografischen Operation in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize-Methode. Legt die Blockgröße der kryptografischen Operation in C++ fest."
 type: docs
 weight: 1200
 url: /de/cpp/system.security.cryptography/symmetricalgorithm/set_blocksize/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize(i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Blockgröße in Bit. |
+| Wert | int | Blockgröße in Bits. |
 
 ## Siehe auch
 

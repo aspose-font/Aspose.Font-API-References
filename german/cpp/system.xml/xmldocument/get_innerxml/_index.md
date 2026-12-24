@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::get_InnerXml-Methode"
+title: "System::Xml::XmlDocument::get_InnerXml method"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::get_InnerXml-Methode. Gibt das Markup zurück, das die Kinder des aktuellen Knotens in C++ darstellt."

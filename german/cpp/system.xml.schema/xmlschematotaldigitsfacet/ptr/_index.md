@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschematotaldigitsfacet/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr =  SharedPtr<XmlSchemaTotalDigitsFacet>
+using System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr = SharedPtr<XmlSchemaTotalDigitsFacet>
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::PersianCalendar Konstruktor"
+title: "System::Globalization::PersianCalendar::PersianCalendar-Konstruktor"
 linktitle: "PersianCalendar"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::PersianCalendar::PersianCalendar Konstruktor. Konstruktor in C++."
+description: "System::Globalization::PersianCalendar::PersianCalendar-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/persiancalendar/persiancalendar/

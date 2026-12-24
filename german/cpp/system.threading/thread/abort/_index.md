@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Abort-Methode"
-linktitle: "Abort"
+title: "System::Threading::Thread::Abort Methode"
+linktitle: "Abbruch"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::Abort-Methode. Bricht den Thread ab. Nicht in C++ implementiert."
+description: "System::Threading::Thread::Abort Methode. Bricht den Thread ab. Nicht in C++ implementiert."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/thread/abort/

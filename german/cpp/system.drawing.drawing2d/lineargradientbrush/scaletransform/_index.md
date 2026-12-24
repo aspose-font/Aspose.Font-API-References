@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform-Methode"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform Methode. Skaliert die Transformationsmatrix des aktuellen Objekts in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::ScaleTransform-Methode. Skaliert die Transformationsmatrix des aktuellen Objekts in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/scaletransform/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_B Methode"
 linktitle: "get_B"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_B Methode. Gibt den Wert der blauen Komponente der vom aktuellen Objekt dargestellten Farbe zurück in C++."
+description: "System::Drawing::Color::get_B Methode. Gibt den Wert der blauen Komponente der Farbe zurück, die vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/color/get_b/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_b/
 ## Color::get_B method
 
 
-Gibt den Wert der blauen Komponente der vom aktuellen Objekt dargestellten Farbe zurück.
+Gibt den Wert der Blau‑Komponente der vom aktuellen Objekt dargestellten Farbe zurück.
 
 ```cpp
 int System::Drawing::Color::get_B() const

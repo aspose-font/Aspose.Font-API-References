@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator constructor"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator Konstruktor"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator constructor. Erstellt einen Enumerator in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509ExtensionEnumerator Konstruktor. Erstellt einen Enumerator in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/x509extensionenumerator/
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::X509E
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Sammlung | const SharedPtr\<X509ExtensionCollection\>\& | Sammlung, durch die iteriert werden soll. |
+| Sammlung | const SharedPtr\<X509ExtensionCollection\>\& | Sammlung zum Durchlaufen. |
 
 ## Siehe auch
 

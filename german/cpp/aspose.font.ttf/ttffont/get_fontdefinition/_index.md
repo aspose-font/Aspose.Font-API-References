@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtfFont::get_FontDefinition Methode"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfFont::get_FontDefinition Methode. Liefert die Schriftdefinition in C++."
+description: "Aspose::Font::Ttf::TtfFont::get_FontDefinition Methode. Gibt die Font-Definition in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttf/ttffont/get_fontdefinition/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffont/get_fontdefinition/
 ## TtfFont::get_FontDefinition method
 
 
-Erhält die Definition des [Font](../../../aspose.font/font/).
+Gibt die [Font](../../../aspose.font/font/) Definition zurück.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Ttf::TtfFont::get_FontDefinition() override

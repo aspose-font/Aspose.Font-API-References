@@ -19,7 +19,7 @@ System::SharedPtr<IO::Stream> System::Net::Http::HttpContent::ReadAsStream()
 
 ### ReturnValue
 
-Ein Stream, der serialisierten Inhalt darstellt.
+Ein Stream, der den serialisierten Inhalt darstellt.
 
 ## Siehe auch
 

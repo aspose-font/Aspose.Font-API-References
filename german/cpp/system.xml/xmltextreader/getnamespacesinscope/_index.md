@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::GetNamespacesInScope Methode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::GetNamespacesInScope Methode. Gibt eine Sammlung zurück, die alle derzeit im Gültigkeitsbereich liegenden Namespaces in C++ enthält."
+description: "System::Xml::XmlTextReader::GetNamespacesInScope-Methode. Gibt eine Sammlung zurück, die alle derzeit im Gültigkeitsbereich befindlichen Namespaces in C++ enthält."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmltextreader/getnamespacesinscope/
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlTex
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../xmlnamespacescope/) Wert, der den Typ der zurückzugebenden Namespace‑Knoten angibt. |
+| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../xmlnamespacescope/)-Wert, der den Typ der zurückzugebenden Namespace‑Knoten angibt. |
 
 ### ReturnValue
 
-Ein IDictionary‑Objekt, das alle aktuell im Gültigkeitsbereich liegenden Namespaces enthält. Wenn der Reader nicht auf einem Element positioniert ist, wird ein leeres Wörterbuch (keine Namespaces) zurückgegeben.
+Ein IDictionary‑Objekt, das alle aktuell im Gültigkeitsbereich befindlichen Namespaces enthält. Wenn der Reader nicht auf einem Element positioniert ist, wird ein leeres Wörterbuch (keine Namespaces) zurückgegeben.
 
 ## Siehe auch
 

@@ -2,15 +2,15 @@
 title: "System::Drawing::Image::SaveAdd-Methode"
 linktitle: "SaveAdd"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::SaveAdd-Methode. Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der Save()-Methode in C++ angegeben wurden."
+description: "System::Drawing::Image::SaveAdd-Methode. Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der Save()-Methode angegeben wurden, in C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /de/cpp/system.drawing/image/saveadd/
 ---
 ## Image::SaveAdd(const Imaging::EncoderParametersPtr\&) method
 
 
-Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der [Save()](../save/) Methode angegeben wurden.
+Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der [Save()](../save/)-Methode angegeben wurden.
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encoder_params)
@@ -30,7 +30,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 ## Image::SaveAdd(const SharedPtr\<Image\>\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der [Save()](../save/) Methode angegeben wurden.
+Fügt einen Frame zur Datei oder zum Stream hinzu, die in einem vorherigen Aufruf der [Save()](../save/)-Methode angegeben wurden.
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imaging::EncoderParametersPtr &encoder_params)
@@ -39,7 +39,7 @@ void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imagin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Ein [Image](../) Objekt, das den hinzuzufügenden Frame enthält |
+| image | const SharedPtr\<Image\>\& | Ein [Image](../)-Objekt, das den hinzuzufügenden Frame enthält. |
 | encoder_params | const Imaging::EncoderParametersPtr\& | Die Parameter des zu verwendenden Encoders |
 
 ## Siehe auch

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/iocontrol/
 ## Socket::IOControl(int32_t, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Legt niedrigstufige Betriebsmodi für den Socket fest.
+Legt Low-Level-Betriebsmodi für den Socket fest.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::IOControl(int32_t ioControlCode, System::ArrayPtr<uint8_t> optionInValue, System::ArrayPtr<uint8_t> optionOutValue)
@@ -36,7 +36,7 @@ Die Anzahl der Bytes im Parameter **optionOutValue**.
 ## Socket::IOControl(IOControlCode, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Legt niedrigstufige Betriebsmodi für den Socket fest.
+Legt Low-Level-Betriebsmodi für den Socket fest.
 
 ```cpp
 int32_t System::Net::Sockets::Socket::IOControl(IOControlCode ioControlCode, System::ArrayPtr<uint8_t> optionInValue, System::ArrayPtr<uint8_t> optionOutValue)

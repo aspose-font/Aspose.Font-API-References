@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_metricdataformat/
 ## TtfVheaTable::get_MetricDataFormat method
 
 
-Ruft MetricDataFormat ab.
+Gibt MetricDataFormat zurück.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_MetricDataFormat()

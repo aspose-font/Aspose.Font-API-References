@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readcontentasdouble/
 ## XmlReader::ReadContentAsDouble method
 
 
-Liest den Textinhalt an der aktuellen Position als double‑präzise Gleitkommazahl.
+Liest den Textinhalt an der aktuellen Position als eine double-precision Fließkommazahl.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadContentAsDouble()

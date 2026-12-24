@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::Initialize Methode"
-linktitle: "Initialisieren"
+title: "System::Xml::Schema::XmlSchemaValidator::Initialize method"
+linktitle: "Initialize"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::Initialize Methode. Initialisiert den Zustand des XmlSchemaValidator-Objekts in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::Initialize method. Initialisiert den Zustand des XmlSchemaValidator-Objekts in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschemavalidator/initialize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/initialize/
 ## XmlSchemaValidator::Initialize() method
 
 
-Initialisiert den Zustand des [XmlSchemaValidator](../) Objekts.
+Initialisiert den Zustand des [XmlSchemaValidator](../)-Objekts.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize()
@@ -25,7 +25,7 @@ void System::Xml::Schema::XmlSchemaValidator::Initialize()
 ## XmlSchemaValidator::Initialize(const SharedPtr\<XmlSchemaObject\>\&) method
 
 
-Initialisiert den Zustand des [XmlSchemaValidator](../) Objekts mithilfe des angegebenen [XmlSchemaObject](../../xmlschemaobject/) für die partielle Validierung.
+Initialisiert den Zustand des [XmlSchemaValidator](../)-Objekts mithilfe des angegebenen [XmlSchemaObject](../../xmlschemaobject/) für die partielle Validierung.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::Initialize(const SharedPtr<XmlSchemaObject> &partialValidationType)
@@ -34,7 +34,7 @@ void System::Xml::Schema::XmlSchemaValidator::Initialize(const SharedPtr<XmlSche
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| partialValidationType | const SharedPtr\<XmlSchemaObject\>\& | Ein [XmlSchemaElement](../../xmlschemaelement/), [XmlSchemaAttribute](../../xmlschemaattribute/) oder [XmlSchemaType](../../xmlschematype/) Objekt, das zum Initialisieren des Validierungskontexts des [XmlSchemaValidator](../) Objekts für die partielle Validierung verwendet wird. |
+| partialValidationType | const SharedPtr\<XmlSchemaObject\>\& | Ein [XmlSchemaElement](../../xmlschemaelement/), [XmlSchemaAttribute](../../xmlschemaattribute/)- oder [XmlSchemaType](../../xmlschematype/)-Objekt, das verwendet wird, um den Validierungskontext des [XmlSchemaValidator](../)-Objekts für die partielle Validierung zu initialisieren. |
 
 ## Siehe auch
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::SecurityProtocolType-Enum"
+title: "System::Net::SecurityProtocolType enum"
 linktitle: "SecurityProtocolType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::SecurityProtocolType-Enum. Enumeriert die Sicherheitprotokolltypen in C++."
+description: "System::Net::SecurityProtocolType enum. Enumeriert die Sicherheitprotokolltypen in C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /de/cpp/system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum
 
 
-Enumeriert die Sicherheitprotokolltypen.
+Enumeriert die Sicherheitprotokoll‑Typen.
 
 ```cpp
 enum class SecurityProtocolType
@@ -20,7 +20,7 @@ enum class SecurityProtocolType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| SystemDefault | 0 | Der standardmäßige Systemwert muss verwendet werden. |
+| SystemDefault | 0 | Der Standardwert des Systems muss verwendet werden. |
 | Ssl3 | 48 | Das SSL-3.0-Protokoll. |
 | Tls | 192 | Das TLS-1.0-Protokoll. |
 | Tls11 | 768 | Das TLS-1.1-Protokoll. |

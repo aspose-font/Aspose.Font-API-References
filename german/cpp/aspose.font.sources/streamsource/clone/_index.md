@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/streamsource/clone/
 ## StreamSource::Clone method
 
 
-Klonen des Stream‑Source‑Objekts.
+Klont das StreamSource-Objekt.
 
 ```cpp
 virtual System::SharedPtr<System::Object> Aspose::Font::Sources::StreamSource::Clone()=0

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag Methode"
+title: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag-Methode"
 linktitle: "get_Tag"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag-Methode. Ruft das Tabellentag in C++ ab."
+description: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag-Methode. Gibt den Tabellentag in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttftables/ttfgasptable/get_tag/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfgasptable/get_tag/
 ## TtfGaspTable::get_Tag method
 
 
-Liefert das Tabellentag.
+Ermittelt das Tabellentag.
 
 ```cpp
 static System::String Aspose::Font::TtfTables::TtfGaspTable::get_Tag()

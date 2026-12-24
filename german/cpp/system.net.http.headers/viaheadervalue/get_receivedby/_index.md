@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy Methode"
+title: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy-Methode"
 linktitle: "get_ReceivedBy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy Methode. Gibt den Host und Port zurück, über den die Anfrage oder Antwort in C++ empfangen wurde."
+description: "System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy-Methode. Gibt den Host und Port zurück, an dem die Anforderung oder Antwort in C++ empfangen wurde."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/viaheadervalue/get_receivedby/
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::ViaHeaderValue::get_ReceivedBy()
 
 ### ReturnValue
 
-Der Host und Port, über den die Anfrage oder Antwort empfangen wurde.
+Der Host und Port, an dem die Anforderung oder Antwort empfangen wurde.
 
 ## Siehe auch
 

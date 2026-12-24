@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchema::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchema::Write Methode. Schreibt das XML‑Schema in den bereitgestellten Datenstrom in C++."
 type: docs
@@ -107,7 +107,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| writer | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/) zum Schreiben. |
+| writer | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den geschrieben werden soll. |
 
 ## Siehe auch
 
@@ -128,7 +128,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer, c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| writer | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/) zum Schreiben. |
+| writer | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den geschrieben werden soll. |
 | namespaceManager | const SharedPtr\<XmlNamespaceManager\>\& | Der [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/). |
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::GetElementsByTagName Methode"
+title: "System::Xml::XmlElement::GetElementsByTagName-Methode"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::GetElementsByTagName Methode. Gibt eine XmlNodeList zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen XmlElement::get_LocalName- und XmlElement::get_NamespaceURI-Werten in C++ entsprechen."
+description: "System::Xml::XmlElement::GetElementsByTagName-Methode. Gibt eine XmlNodeList zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen XmlElement::get_LocalName- und XmlElement::get_NamespaceURI-Werten in C++ entsprechen."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlelement/getelementsbytagname/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(Str
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| localName | String | Der lokale Name, nach dem gesucht wird. Das Sternchen (*) ist ein spezieller Wert, der alle Tags abgleicht. |
-| namespaceURI | String | Der Namespace-URI, nach dem gesucht wird. |
+| localName | String | Der zu matchende lokale Name. Das Sternchen (*) ist ein spezieller Wert, der alle Tags matcht. |
+| namespaceURI | String | Der zu matchende Namespace-URI. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ Eine [XmlNodeList](../../xmlnodelist/) mit einer Liste aller passenden Knoten. D
 ## XmlElement::GetElementsByTagName(String) method
 
 
-Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die den angegebenen [XmlElement::get_Name](../get_name/) entsprechen.
+Gibt eine [XmlNodeList](../../xmlnodelist/) zurück, die eine Liste aller Nachfahren-Elemente enthält, die dem angegebenen [XmlElement::get_Name](../get_name/) entsprechen.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(String name)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(Str
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Das Namens-Tag, nach dem gesucht wird. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**-Wert des passenden Knotens abgeglichen. Das Sternchen (*) ist ein spezieller Wert, der alle Tags abgleicht. |
+| Name | String | Das zu matchende Namens-Tag. Dies ist ein qualifizierter Name. Er wird mit dem **get_Name**‑Wert des passenden Knotens verglichen. Das Sternchen (*) ist ein spezieller Wert, der alle Tags matcht. |
 
 ### ReturnValue
 

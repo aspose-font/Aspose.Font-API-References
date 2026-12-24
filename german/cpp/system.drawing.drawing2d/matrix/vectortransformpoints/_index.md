@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints-Methode"
+title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints Methode"
 linktitle: "VectorTransformPoints"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints-Methode. Multipliziert jeden Vektor in einem Array mit der vom aktuellen Objekt dargestellten Matrix in C++."
+description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints Methode. Multipliziert jeden Vektor in einem Array mit der von dem aktuellen Objekt dargestellten Matrix in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
 ## Matrix::VectorTransformPoints(const ArrayPtr\<Point\>\&) method
 
 
-Multipliziert jeden Vektor in einem Array mit der durch das aktuelle Objekt dargestellten Matrix.
+Multipliziert jeden Vektor in einem Array mit der von dem aktuellen Objekt dargestellten Matrix.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Point> &pts)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const ArrayPtr<Po
 ## Matrix::VectorTransformPoints(const System::Details::ArrayView\<Point\>\&) method
 
 
-Multipliziert jeden Vektor in einem Array mit der durch das aktuelle Objekt dargestellten Matrix.
+Multipliziert jeden Vektor in einem Array mit der von dem aktuellen Objekt dargestellten Matrix.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const System::Details::ArrayView<Point> &pts)

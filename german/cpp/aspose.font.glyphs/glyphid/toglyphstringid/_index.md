@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphId::ToGlyphStringId Methode"
 linktitle: "ToGlyphStringId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphId::ToGlyphStringId Methode. Virtueller Cast zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um eine Instanz zurückzugeben in C++."
+description: "Aspose::Font::Glyphs::GlyphId::ToGlyphStringId Methode. Virtuelle Umwandlung zu GlyphUInt32Id. GlyphUInt32Id überschreibt, um eine Instanz in C++ zurückzugeben."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.glyphs/glyphid/toglyphstringid/

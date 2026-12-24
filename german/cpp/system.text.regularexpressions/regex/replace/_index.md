@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Replace Methode"
-linktitle: "Ersetzen"
+title: "System::Text::RegularExpressions::Regex::Replace-Methode"
+linktitle: "Replace"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Replace Methode. Ersetzt alle Treffer des regulären Ausdrucks in einem String durch den Ersatzstring in C++."
+description: "System::Text::RegularExpressions::Regex::Replace-Methode. Ersetzt alle Übereinstimmungen des regulären Ausdrucks in einer Zeichenfolge durch die Ersatzzeichenfolge in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.text.regularexpressions/regex/replace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/replace/
 ## Regex::Replace(const String\&, const char_t *) method
 
 
-Ersetzt alle Treffer des Regex in einer Zeichenkette durch die Ersetzungszeichenkette.
+Ersetzt alle Treffer des Regex in der Zeichenkette durch die Ersetzungszeichenkette.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *replacement)
@@ -20,11 +20,11 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Ersatz | const char_t * | Ersatzstring. |
+| Ersatz | const char_t * | Ersatzzeichenfolge. |
 
 ### ReturnValue
 
-Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstring ersetzt wurden.
+Eingabezeichenfolge, bei der alle Regex‑Übereinstimmungen durch die Ersatzzeichenfolge ersetzt wurden.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstr
 ## Regex::Replace(const String\&, const MatchEvaluator\&) method
 
 
-Ersetzt alle Treffer in einer Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
+Ersetzt alle Treffer in der Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator)
@@ -45,11 +45,11 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Auswerter | const MatchEvaluator\& | Delegat zur Erzeugung von Ersatzstrings basierend auf Treffern. |
+| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen von Ersetzungszeichenketten basierend auf Übereinstimmungen. |
 
 ### ReturnValue
 
-Eingabestrings, bei denen alle Treffer ersetzt wurden.
+Eingabezeichenketten mit allen ersetzten Übereinstimmungen.
 
 ## Siehe auch
 
@@ -61,7 +61,7 @@ Eingabestrings, bei denen alle Treffer ersetzt wurden.
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int) method
 
 
-Ersetzt alle Treffer in einer Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
+Ersetzt alle Treffer in der Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count)
@@ -71,12 +71,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Auswerter | const MatchEvaluator\& | Delegat zur Erzeugung von Ersatzstrings basierend auf Treffern. |
-| count | int | Begrenzung der Anzahl von Ersetzungen. |
+| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen von Ersetzungszeichenketten basierend auf Übereinstimmungen. |
+| Anzahl | int | Begrenzung der Anzahl von Ersetzungen. |
 
 ### ReturnValue
 
-Eingabestrings, bei denen alle Treffer ersetzt wurden.
+Eingabezeichenketten mit allen ersetzten Übereinstimmungen.
 
 ## Siehe auch
 
@@ -88,7 +88,7 @@ Eingabestrings, bei denen alle Treffer ersetzt wurden.
 ## Regex::Replace(const String\&, const MatchEvaluator\&, int, int) method
 
 
-Ersetzt alle Treffer in einer Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
+Ersetzt alle Treffer in der Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const MatchEvaluator &evaluator, int count, int startat)
@@ -98,13 +98,13 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Auswerter | const MatchEvaluator\& | Delegat zur Erzeugung von Ersatzstrings basierend auf Treffern. |
-| count | int | Begrenzung der Anzahl von Ersetzungen. |
-| startat | int | Index im Eingabestring, an dem die Ersetzung beginnen soll. |
+| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen von Ersetzungszeichenketten basierend auf Übereinstimmungen. |
+| Anzahl | int | Begrenzung der Anzahl von Ersetzungen. |
+| startat | int | [Index](../../../system/index/) im Eingabestring, ab dem die Ersetzung beginnen soll. |
 
 ### ReturnValue
 
-Eingabestrings, bei denen alle Treffer ersetzt wurden.
+Eingabezeichenketten mit allen ersetzten Übereinstimmungen.
 
 ## Siehe auch
 
@@ -116,7 +116,7 @@ Eingabestrings, bei denen alle Treffer ersetzt wurden.
 ## Regex::Replace(const String\&, const String\&) method
 
 
-Ersetzt alle Treffer des Regex in einer Zeichenkette durch die Ersetzungszeichenkette.
+Ersetzt alle Treffer des Regex in der Zeichenkette durch die Ersetzungszeichenkette.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement)
@@ -126,11 +126,11 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Ersatz | const String\& | Ersatzstring. |
+| Ersatz | const String\& | Ersatzzeichenfolge. |
 
 ### ReturnValue
 
-Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstring ersetzt wurden.
+Eingabezeichenfolge, bei der alle Regex‑Übereinstimmungen durch die Ersatzzeichenfolge ersetzt wurden.
 
 ## Siehe auch
 
@@ -141,7 +141,7 @@ Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstr
 ## Regex::Replace(const String\&, const String\&, int) method
 
 
-Ersetzt Teilzeichenfolgen in einem String. Nicht implementiert.
+Ersetzt Teilzeichenketten in der Zeichenkette. Nicht implementiert.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count)
@@ -156,7 +156,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const String\&, int, int) method
 
 
-Ersetzt Teilzeichenfolgen in einem String. Nicht implementiert.
+Ersetzt Teilzeichenketten in der Zeichenkette. Nicht implementiert.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count, int startat)
@@ -171,7 +171,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const char_t *, const char_t *) method
 
 
-Ersetzt alle Treffer des Regex in einer Zeichenkette durch die Ersetzungszeichenkette.
+Ersetzt alle Treffer des Regex in der Zeichenkette durch die Ersetzungszeichenkette.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const char_t *pattern, const char_t *replacement)
@@ -181,12 +181,12 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| pattern | const char_t * | [Regex](../) Muster. |
-| Ersatz | const char_t * | Ersatzstring. |
+| pattern | const char_t * | [Regex](../)-Muster. |
+| Ersatz | const char_t * | Ersatzzeichenfolge. |
 
 ### ReturnValue
 
-Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstring ersetzt wurden.
+Eingabezeichenfolge, bei der alle Regex‑Übereinstimmungen durch die Ersatzzeichenfolge ersetzt wurden.
 
 ## Siehe auch
 
@@ -197,7 +197,7 @@ Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstr
 ## Regex::Replace(const String\&, const String\&, const char_t *) method
 
 
-Ersetzt alle Treffer des Regex in einer Zeichenkette durch die Ersetzungszeichenkette.
+Ersetzt alle Treffer des Regex in der Zeichenkette durch die Ersetzungszeichenkette.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const char_t *replacement)
@@ -207,12 +207,12 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| pattern | const String\& | [Regex](../) Muster. |
-| Ersatz | const char_t * | Ersatzstring. |
+| pattern | const String\& | [Regex](../)-Muster. |
+| Ersatz | const char_t * | Ersatzzeichenfolge. |
 
 ### ReturnValue
 
-Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstring ersetzt wurden.
+Eingabezeichenfolge, bei der alle Regex‑Übereinstimmungen durch die Ersatzzeichenfolge ersetzt wurden.
 
 ## Siehe auch
 
@@ -223,7 +223,7 @@ Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstr
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&) method
 
 
-Ersetzt Regex‑Übereinstimmungen.
+Ersetzt Regex-Treffer.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator)
@@ -234,7 +234,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen des Ersetzungsstrings für jedes Match. |
+| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen einer Ersetzungszeichenkette für jede Übereinstimmung. |
 
 ### ReturnValue
 
@@ -250,7 +250,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&, RegexOptions) method
 
 
-Ersetzt alle Übereinstimmungen in einem String durch delegatgenerierte Ersetzungszeichenfolgen (statische Funktion).
+Ersetzt alle Treffer in der Zeichenkette durch vom Delegaten erzeugte Ersetzungszeichenketten (statische Funktion).
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator, RegexOptions options)
@@ -260,13 +260,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| pattern | const String\& | [Regex](../) Muster. |
-| Auswerter | const MatchEvaluator\& | Delegat zur Erzeugung von Ersatzstrings basierend auf Treffern. |
-| options | RegexOptions | [Regex](../) Optionen. |
+| pattern | const String\& | [Regex](../)-Muster. |
+| Auswerter | const MatchEvaluator\& | Delegat zum Erzeugen von Ersetzungszeichenketten basierend auf Übereinstimmungen. |
+| options | RegexOptions | [Regex](../)-Optionen. |
 
 ### ReturnValue
 
-Eingabestrings, bei denen alle Treffer ersetzt wurden.
+Eingabezeichenketten mit allen ersetzten Übereinstimmungen.
 
 ## Siehe auch
 
@@ -279,7 +279,7 @@ Eingabestrings, bei denen alle Treffer ersetzt wurden.
 ## Regex::Replace(const String\&, const String\&, const String\&) method
 
 
-Ersetzt Regex‑Übereinstimmungen.
+Ersetzt Regex-Treffer.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement)
@@ -290,7 +290,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Ersatz | const String\& | Ersatzstring. |
+| Ersatz | const String\& | Ersatzzeichenfolge. |
 
 ### ReturnValue
 
@@ -305,7 +305,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 ## Regex::Replace(const String\&, const String\&, const String\&, RegexOptions) method
 
 
-Ersetzt alle Treffer des Regex in einer Zeichenkette durch die Ersetzungszeichenkette.
+Ersetzt alle Treffer des Regex in der Zeichenkette durch die Ersetzungszeichenkette.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement, RegexOptions options)
@@ -315,13 +315,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| pattern | const String\& | [Regex](../) Muster. |
-| Ersatz | const String\& | Ersatzstring. |
-| options | RegexOptions | [Regex](../) Optionen. |
+| pattern | const String\& | [Regex](../)-Muster. |
+| Ersatz | const String\& | Ersatzzeichenfolge. |
+| options | RegexOptions | [Regex](../)-Optionen. |
 
 ### ReturnValue
 
-Eingabestring, bei dem alle Treffer des regulären Ausdrucks durch den Ersatzstring ersetzt wurden.
+Eingabezeichenfolge, bei der alle Regex‑Übereinstimmungen durch die Ersatzzeichenfolge ersetzt wurden.
 
 ## Siehe auch
 

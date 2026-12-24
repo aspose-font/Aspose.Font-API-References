@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Crimson Methode"
 linktitle: "get_Crimson"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Crimson Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDC143C in C++ ist."
+description: "System::Drawing::Brushes::get_Crimson Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFDC143C in C++ ist."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing/brushes/get_crimson/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_crimson/
 ## Brushes::get_Crimson method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFDC143C ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDC143C ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Crimson()

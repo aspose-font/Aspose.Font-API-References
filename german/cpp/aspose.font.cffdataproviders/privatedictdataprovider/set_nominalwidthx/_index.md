@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_nominalwid
 ## PrivateDictDataProvider::set_NominalWidthX method
 
 
-Liest/Schreibt nominalWidthX.
+Liest/Setzt nominalWidthX.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_NominalWidthX(int32_t value)

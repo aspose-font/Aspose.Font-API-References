@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear-Methode"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear Methode"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear-Methode. Gibt die Anzahl der Tage im angegebenen Jahr in C++ zurück."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear Methode. Gibt die Anzahl der Tage im angegebenen Jahr in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/thaibuddhistcalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/thaibuddhistcalendar/getdaysinyear/
 ## ThaiBuddhistCalendar::GetDaysInYear(int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Anzahl der Tage im angegebenen Jahr.
 ## ThaiBuddhistCalendar::GetDaysInYear(int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDaysInYear(int year, int era) const override

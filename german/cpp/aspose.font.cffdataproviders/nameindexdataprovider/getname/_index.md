@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName Methode"
+title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName-Methode"
 linktitle: "GetName"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName-Methode. Gibt den Namen der Schriftart am angegebenen Index in C++ zurück."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetName-Methode. Ruft den Namen der Schriftart am angegebenen Index in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cffdataproviders/nameindexdataprovider/getname/
@@ -19,7 +19,7 @@ virtual System::String Aspose::Font::CffDataProviders::NameIndexDataProvider::Ge
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | int32_t | [Font](../../../aspose.font/font/) Index |
+| index | int32_t | [Schrift](../../../aspose.font/font/) Index |
 
 ### ReturnValue
 

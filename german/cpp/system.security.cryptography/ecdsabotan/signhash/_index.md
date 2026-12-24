@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::SignHash Methode"
+title: "System::Security::Cryptography::ECDsaBotan::SignHash-Methode"
 linktitle: "SignHash"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::ECDsaBotan::SignHash-Methode. Berechnet die Signatur des angegebenen Eingabewerts in C++."
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::SignHash(const ByteArra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
+| Hash | const ByteArrayPtr\& | Hashwert der zu signierenden Daten. |
 
 ### ReturnValue
 

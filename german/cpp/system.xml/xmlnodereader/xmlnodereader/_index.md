@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::XmlNodeReader Konstruktor"
+title: "System::Xml::XmlNodeReader::XmlNodeReader-Konstruktor"
 linktitle: "XmlNodeReader"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::XmlNodeReader Konstruktor. Erstellt eine Instanz der XmlNodeReader‑Klasse unter Verwendung des angegebenen XmlNode in C++."
+description: "System::Xml::XmlNodeReader::XmlNodeReader-Konstruktor. Erstellt eine Instanz der XmlNodeReader-Klasse mit dem angegebenen XmlNode in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlnodereader/xmlnodereader/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnodereader/xmlnodereader/
 ## XmlNodeReader::XmlNodeReader constructor
 
 
-Erstellt eine Instanz der [XmlNodeReader](../)-Klasse unter Verwendung des angegebenen [XmlNode](../../xmlnode/).
+Erstellt eine Instanz der [XmlNodeReader](../)-Klasse mit dem angegebenen [XmlNode](../../xmlnode/).
 
 ```cpp
 System::Xml::XmlNodeReader::XmlNodeReader(const SharedPtr<XmlNode> &node)

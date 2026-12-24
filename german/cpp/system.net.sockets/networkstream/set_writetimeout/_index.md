@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::set_WriteTimeout Methode"
 linktitle: "set_WriteTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::NetworkStream::set_WriteTimeout Methode. Legt einen Wert in Millisekunden fest, der bestimmt, wie lange der Stream versucht zu lesen, bevor ein Timeout in C++ eintritt."
+description: "System::Net::Sockets::NetworkStream::set_WriteTimeout Methode. Legt einen Wert in Millisekunden fest, der bestimmt, wie lange der Stream versucht zu lesen, bevor er in C++ eine Zeitüberschreitung erfährt."
 type: docs
 weight: 2300
 url: /de/cpp/system.net.sockets/networkstream/set_writetimeout/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation Klasse"
+title: "System::Net::Sockets::IPPacketInformation class"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::IPPacketInformation Klasse. Stellt Informationen über das Paket dar. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Net::Sockets::IPPacketInformation class. Stellt Informationen über das Paket dar. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Pointer ein und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.net.sockets/ippacketinformation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/ippacketinformation/
 ## IPPacketInformation class
 
 
-Stellt Informationen über das Paket dar. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt Informationen über das Paket dar. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Pointer ein und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class IPPacketInformation : public System::Object
@@ -20,12 +20,12 @@ class IPPacketInformation : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Equals](./equals/)(System::SharedPtr\<Object\>) override | Vergleicht zwei Objekte mithilfe der C#-[Object.Equals](../../system/object/equals/)-Semantik. |
+| [Equals](./equals/)(System::SharedPtr\<Object\>) override | Vergleicht zwei Objekte anhand der C#-Semantik von [Object.Equals](../../system/object/equals/). |
 | [get_Address](./get_address/)() | Gibt die Adresse zurück, von der das Paket empfangen wird. |
 | [get_Interface](./get_interface/)() | Gibt die Informationen zur Netzwerkschnittstelle zurück. |
 | [GetHashCode](./gethashcode/)() const override | Analog zur C#-Methode [Object.GetHashCode()](../../system/object/gethashcode/). Ermöglicht das Hashen benutzerdefinierter Objekte. |
-| [IPPacketInformation](./ippacketinformation/)(System::SharedPtr\<IPAddress\>, int32_t) | Erstellt eine neue Instanz. |
-| [IPPacketInformation](./ippacketinformation/)() | Erstellt eine neue Instanz. |
+| [IPPacketInformation](./ippacketinformation/)(System::SharedPtr\<IPAddress\>, int32_t) | Konstruiert eine neue Instanz. |
+| [IPPacketInformation](./ippacketinformation/)() | Konstruiert eine neue Instanz. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

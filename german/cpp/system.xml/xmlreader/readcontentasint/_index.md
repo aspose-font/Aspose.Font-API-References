@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsInt‑Methode"
+title: "System::Xml::XmlReader::ReadContentAsInt-Methode"
 linktitle: "ReadContentAsInt"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadContentAsInt Methode. Liest den Textinhalt an der aktuellen Position als 32‑Bit‑Vorzeichenzahl in C++."
+description: "System::Xml::XmlReader::ReadContentAsInt-Methode. Liest den Textinhalt an der aktuellen Position als 32‑Bit‑vorzeichenbehaftete Ganzzahl in C++."
 type: docs
 weight: 4800
 url: /de/cpp/system.xml/xmlreader/readcontentasint/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readcontentasint/
 ## XmlReader::ReadContentAsInt method
 
 
-Liest den Textinhalt an der aktuellen Position als 32‑Bit‑vorzeichenbehaftete Ganzzahl.
+Liest den Textinhalt an der aktuellen Position als einen 32‑Bit vorzeichenbehafteten Integer.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadContentAsInt()
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlReader::ReadContentAsInt()
 
 ### ReturnValue
 
-Der Textinhalt als 32‑Bit‑Vorzeichenzahl.
+Der Textinhalt als 32‑Bit‑vorzeichenbehaftete Ganzzahl.
 
 ## Siehe auch
 

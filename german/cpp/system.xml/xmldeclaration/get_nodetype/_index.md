@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlDeclaration::get_NodeType() override
 
 ### ReturnValue
 
-Für [XmlDeclaration](../)‑Knoten ist dieser Wert [XmlNodeType::XmlDeclaration](../../xmlnodetype/).
+Für [XmlDeclaration](../)-Knoten ist dieser Wert [XmlNodeType::XmlDeclaration](../../xmlnodetype/).
 
 ## Siehe auch
 

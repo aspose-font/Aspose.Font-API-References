@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::XmlDsigC14NTransform Konstruktor"
+title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::XmlDsigC14NTransform-Konstruktor"
 linktitle: "XmlDsigC14NTransform"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man den XmlDsigC14NTransform‑Konstruktor der Klasse System::Security::Cryptography::Xml::XmlDsigC14NTransform in C++."
+description: "Wie man den XmlDsigC14NTransform-Konstruktor der Klasse System::Security::Cryptography::Xml::XmlDsigC14NTransform in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/xmldsigc14ntransform/xmldsigc14ntransform/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength Methode"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength-Methode"
 linktitle: "GetAuthenticationLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength Methode. Analysiert die angegebene Zeichenkette und gibt den letzten Index der Zeichenkettenrepräsentation in C++ zurück."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthenticationLength-Methode. Analysiert den angegebenen String und gibt den letzten Index der String‑Darstellung in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/authenticationheadervalue/getauthenticationlength/
@@ -19,19 +19,18 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | String | Die Zeichenkette, die analysiert werden muss. |
+| Eingabe | String | Der zu parsende String. |
 | startIndex | int32_t | Eine Startposition für das Parsen. |
-| parsedValue | System::SharedPtr\<Object\>\& | Der Ausgabeparameter, dem ein analysierter Wert zugewiesen wird. |
+| parsedValue | System::SharedPtr\<Object\>\& | Der Ausgabewert, in dem ein geparster Wert zugewiesen wird. |
 
 ### ReturnValue
 
-Die Länge eines geparsten Teilstrings, sonst 0.
+Die Länge eines geparsten Teilstrings, andernfalls 0.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

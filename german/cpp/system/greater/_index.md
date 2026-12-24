@@ -1,16 +1,16 @@
 ---
-title: "System::Greater method"
-linktitle: "Größer"
+title: "System::Greater-Methode"
+linktitle: "Greater"
 second_title: "Aspose.Font für C++"
-description: "System::Greater method. Implementiert die ''>''-relative Mustersetzung in C++."
+description: "System::Greater-Methode. Implementiert die ''>''‑relative Mustersetzung in C++."
 type: docs
-weight: 21800
+weight: 23500
 url: /de/cpp/system/greater/
 ---
 ## System::Greater method
 
 
-Implementiert die '>'-relative Mustersetzung.
+Implementiert die '>'‑relative Mustersetzung.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::Greater(const ExpressionT &left, const ConstantT &constant)
@@ -20,7 +20,7 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 | Parameter | Beschreibung |
 | --- | --- |
 | ExpressionT | Typ des linken Ausdrucks. |
-| ConstantT | Typ des Konstantenausdrucks. |
+| ConstantT | Typ des konstanten Ausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 

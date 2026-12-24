@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Soap Konstruktor"
+title: "System::Web::Services::Soap::Soap-Konstruktor"
 linktitle: "Soap"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Soap Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
+description: "System::Web::Services::Soap::Soap-Konstruktor. Der Standardkonstruktor ist in C++ gelöscht."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services/soap/soap/

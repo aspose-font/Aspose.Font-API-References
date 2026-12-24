@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate Klasse"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate class"
 linktitle: "X509Certificate"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate Klasse. X.509 v.3-Zertifikat. Verschlüsselte Zertifikate werden nicht unterstützt. Nur das Flag X509KeyStorageFlags::DefaultKeySet wird unterstützt. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate class. X.509 v.3-Zertifikat. Verschlüsselte Zertifikate werden nicht unterstützt. Nur das Flag X509KeyStorageFlags::DefaultKeySet wird unterstützt. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
 type: docs
-weight: 300
+weight: 600
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/
 ---
 ## X509Certificate class
 
 
-X.509 v.3-Zertifikat. Verschlüsselte Zertifikate werden nicht unterstützt. Nur das Flag [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) wird unterstützt. Objekte dieser Klasse sollten ausschließlich mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+X.509 v.3-Zertifikat. Verschlüsselte Zertifikate werden nicht unterstützt. Nur das Flag [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) wird unterstützt. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/)‑Funktion zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class X509Certificate : public virtual System::Object,
@@ -30,15 +30,15 @@ class X509Certificate : public virtual System::Object,
 | virtual [Export](./export/)(X509ContentType, const String\&) const | Exportiert das aktuelle Objekt in ein Byte-Array unter Verwendung des angegebenen Formats. NICHT IMPLEMENTIERT. |
 | [get_Handle](./get_handle/)() const | Erhält einen Handle zum Microsoft Cryptographic API-Zertifikatskontext. |
 | [get_Issuer](./get_issuer/)() const | Erhält den Namen der Zertifizierungsstelle, die das X-509v3-Zertifikat ausgestellt hat. |
-| [get_Subject](./get_subject/)() const | Erhält den distinguished name des Subjekts aus dem Zertifikat. |
-| virtual [GetCertHash](./getcerthash/)() const | Erhält den Hash des aktuellen Objekts als Byte-Array. |
-| virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Erhält den Hash des aktuellen Objekts als Byte-Array. |
-| virtual [GetCertHashString](./getcerthashstring/)() const | Erhält den [SHA1](../../system.security.cryptography/sha1/) Hash des aktuellen Objekts als hexadezimale Zeichenkette. |
-| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Erhält den [SHA1](../../system.security.cryptography/sha1/) Hash des aktuellen Objekts als hexadezimale Zeichenkette. |
-| virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | Erhält das Gültigkeitsdatum des aktuellen Zertifikats. |
+| [get_Subject](./get_subject/)() const | Erhält den unterscheidenden Namen des Subjekts aus dem Zertifikat. |
+| virtual [GetCertHash](./getcerthash/)() const | Liefert den Hash für das aktuelle Objekt als Byte-Array. |
+| virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Liefert den Hash für das aktuelle Objekt als Byte-Array. |
+| virtual [GetCertHashString](./getcerthashstring/)() const | Liefert den [SHA1](../../system.security.cryptography/sha1/) Hash für das aktuelle Objekt als hexadezimale Zeichenkette. |
+| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Liefert den [SHA1](../../system.security.cryptography/sha1/) Hash für das aktuelle Objekt als hexadezimale Zeichenkette. |
+| virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | Liefert das Wirksamkeitsdatum des aktuellen Zertifikats. |
 | virtual [GetExpirationDateString](./getexpirationdatestring/)() const | Liefert das Ablaufdatum des aktuellen Zertifikats. |
 | virtual [GetFormat](./getformat/)() const | Liefert den Namen des Zertifikatsformats. |
-| [GetHashCode](./gethashcode/)() const override | Liefert den Hashcode des Zertifikats. |
+| [GetHashCode](./gethashcode/)() const override | Liefert den Zertifikat-Hashcode. |
 | virtual [GetIssuerName](./getissuername/)() const | Liefert den Namen der Zertifizierungsstelle, die das aktuelle Zertifikat ausgestellt hat. |
 | virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | Liefert Schlüsselinformationen für das aktuelle Zertifikat als Zeichenkette. |
 | virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | Liefert Schlüsselinformationen für das aktuelle Zertifikat als Byte-Array. |
@@ -76,7 +76,7 @@ class X509Certificate : public virtual System::Object,
 | [X509Certificate](./x509certificate/)(const ByteArrayPtr\&, const ByteArrayPtr\&, X509KeyStorageFlags) | Konstruktor. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Zeigertyp. |
 ## Siehe auch

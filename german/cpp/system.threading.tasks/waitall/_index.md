@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAll Methode"
+title: "System::Threading::Tasks::WaitAll-Methode"
 linktitle: "WaitAll"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::WaitAll Methode. Wartet darauf, dass alle bereitgestellten Task‑Objekte ihre Ausführung in C++ abschließen."
+description: "System::Threading::Tasks::WaitAll-Methode. Wartet darauf, dass alle bereitgestellten Task‑Objekte ihre Ausführung in C++ abschließen."
 type: docs
 weight: 2000
 url: /de/cpp/system.threading.tasks/waitall/

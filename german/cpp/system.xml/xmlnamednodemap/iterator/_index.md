@@ -10,10 +10,10 @@ url: /de/cpp/system.xml/xmlnamednodemap/iterator/
 ## iterator typedef
 
 
-Iteratortyp.
+Iterator-Typ.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::iterator =  SmallXmlNodeList::Iterator
+using System::Xml::XmlNamedNodeMap::iterator = SmallXmlNodeList::Iterator
 ```
 
 ## Siehe auch

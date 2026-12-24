@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/vary/
 ## Vary field
 
 
-Der 'Vary'-Headername.
+Der 'Vary'-Header-Name.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Vary

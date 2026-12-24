@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::TryParse Methode"
+title: "System::Net::IPAddress::TryParse‑Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der IPAddress-Klasse in C++ zu konvertieren."
+description: "System::Net::IPAddress::TryParse‑Methode. Versucht, einen übergebenen String in eine Instanz der IPAddress‑Klasse in C++ zu konvertieren."
 type: docs
 weight: 2200
 url: /de/cpp/system.net/ipaddress/tryparse/
@@ -20,17 +20,16 @@ static bool System::Net::IPAddress::TryParse(String ipString, System::SharedPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | ipString | String | Ein zu parsender String. |
-| address | System::SharedPtr\<IPAddress\>\& | Eine Instanz, in der ein geparstes Objekt zugewiesen wird. |
+| Adresse | System::SharedPtr\<IPAddress\>\& | Eine Instanz, in der ein geparstes Objekt zugewiesen wird. |
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

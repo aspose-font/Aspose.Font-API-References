@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed Methode"
+title: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed method"
 linktitle: "set_IsMixed"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed Methode. Setzt Informationen, die bestimmen, ob der Typ ein gemischtes Inhaltsmodell hat in C++."
+description: "System::Xml::Schema::XmlSchemaComplexContent::set_IsMixed method. Setzt Informationen, die bestimmen, ob der Typ ein gemischtes Inhaltsmodell in C++ hat."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemacomplexcontent/set_ismixed/

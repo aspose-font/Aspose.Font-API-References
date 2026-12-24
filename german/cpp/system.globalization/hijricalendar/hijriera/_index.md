@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::HijriEra Feld"
 linktitle: "HijriEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HijriCalendar::HijriEra Feld. Aktuelle HijriEra in C++."
+description: "System::Globalization::HijriCalendar::HijriEra Feld. Aktuelle Hijri-Ära in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.globalization/hijricalendar/hijriera/

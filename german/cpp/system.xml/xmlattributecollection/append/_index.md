@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::Append Methode"
 linktitle: "Anhängen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttributeCollection::Append Methode. Fügt das angegebene Attribut als letzten Knoten in die Sammlung in C++ ein."
+description: "System::Xml::XmlAttributeCollection::Append Methode. Fügt das angegebene Attribut als letztes Element in die Sammlung in C++ ein."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlattributecollection/append/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlattributecollection/append/
 ## XmlAttributeCollection::Append method
 
 
-Fügt das angegebene Attribut als letztes Element in die Sammlung ein.
+Fügt das angegebene Attribut als letzten Knoten in die Sammlung ein.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Append(const SharedPtr<XmlAttribute> &node)
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Append(const Shared
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Knoten | const SharedPtr\<XmlAttribute\>\& | Das Attribut zum Einfügen. |
+| Knoten | const SharedPtr\<XmlAttribute\>\& | Das einzufügende Attribut. |
 
 ### ReturnValue
 

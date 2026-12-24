@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::TranslateClip Methode"
+title: "System::Drawing::Graphics::TranslateClip-Methode"
 linktitle: "TranslateClip"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::TranslateClip Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Graphics::TranslateClip-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 8800
 url: /de/cpp/system.drawing/graphics/translateclip/

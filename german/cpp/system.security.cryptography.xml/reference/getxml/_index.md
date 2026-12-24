@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Reference::GetXml Methode"
 linktitle: "GetXml"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetXml-Methode der System::Security::Cryptography::Xml::Reference-Klasse in C++ verwendet."
+description: "Wie man die GetXml-Methode der Klasse System::Security::Cryptography::Xml::Reference in C++ verwendet."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography.xml/reference/getxml/

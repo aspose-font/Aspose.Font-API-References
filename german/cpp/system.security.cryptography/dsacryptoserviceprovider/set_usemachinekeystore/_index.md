@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore Methode"
 linktitle: "set_UseMachineKeyStore"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore Methode. Definiert, ob der Schlüssel im Maschinen-Store anstelle des Benutzer-Stores in C++ persistiert."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore Methode. Definiert, ob der Schlüssel im Maschinen-Store anstelle des Benutzer-Stores in C++ gespeichert wird."
 type: docs
 weight: 2100
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/set_usemachinekeystore/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/set_usemachin
 ## DSACryptoServiceProvider::set_UseMachineKeyStore method
 
 
-Definiert, ob der Schlüssel im Maschinen‑Store anstelle des Benutzer‑Stores persistiert.
+Definiert, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher gespeichert wird.
 
 ```cpp
 static void System::Security::Cryptography::DSACryptoServiceProvider::set_UseMachineKeyStore(bool value)

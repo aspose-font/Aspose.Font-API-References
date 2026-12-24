@@ -30,9 +30,9 @@ class Soap
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [Action](./action/) | Die Zeichenkettenrepräsentation des Attributnamens 'SOAPAction'. |
-| static [ArrayType](./arraytype/) | Die Zeichenkettenrepräsentation des Suffixes '[Array](../../system/array/)'. |
-| static [BasicProfile1_1](./basicprofile1_1/) | Der Konformitätsanspruch-URI. |
+| static [Action](./action/) | Die String-Darstellung des Attributnamens 'SOAPAction'. |
+| static [ArrayType](./arraytype/) | Die String-Darstellung des Suffixes '[Array](../../system/array/)'. |
+| static [BasicProfile1_1](./basicprofile1_1/) | Der URI des Konformitätsanspruchs. |
 | static [ClaimPrefix](./claimprefix/) | Das WS-I-Präfix. |
 | static [ConformanceClaim](./conformanceclaim/) | Der Wert des Attributs 'xmlns:wsi'. |
 | static [DimeContentType](./dimecontenttype/) | Die String-Darstellung des MIME-Typs 'application/dime'. |

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule Methode"
 linktitle: "get_CalendarWeekRule"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule Methode. Gibt die Kalenderwochenregel zurück, die mit dem Formatierer in C++ verknüpft ist."
+description: "System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule Methode. Gibt die Kalenderwochenregel, die mit dem Formatierer verknüpft ist, in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/datetimeformatinfo/get_calendarweekrule/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_calendarweekrule/
 ## DateTimeFormatInfo::get_CalendarWeekRule method
 
 
-Liefert dem Formatierer zugeordnete Kalenderwochenregel.
+Liefert die dem Formatierer zugehörige Kalenderwochenregel.
 
 ```cpp
 CalendarWeekRule System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule() const
@@ -19,7 +19,7 @@ CalendarWeekRule System::Globalization::DateTimeFormatInfo::get_CalendarWeekRule
 
 ### ReturnValue
 
-Kalenderwochenregel.
+Wochenregel.
 
 ## Siehe auch
 

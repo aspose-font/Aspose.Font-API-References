@@ -10,7 +10,7 @@ url: /de/cpp/system.net/ipendpoint/any/
 ## Any field
 
 
-Der Endpunkt für jede IPv4-Adresse und jeden Port.
+Der Endpunkt für jede IPv4‑Adresse und jeden Port.
 
 ```cpp
 static System::SharedPtr<IPEndPoint> System::Net::IPEndPoint::Any

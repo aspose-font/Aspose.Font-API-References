@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/virtualizeenditerator/
 ## CookieCollection::virtualizeEndIterator method
 
 
-Liefert die Implementierung des end‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<System::SharedPtr<Cookie>> * System::Net::CookieCollection::virtualizeEndIterator() override

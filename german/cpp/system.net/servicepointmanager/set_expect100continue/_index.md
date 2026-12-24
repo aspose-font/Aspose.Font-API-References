@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_Expect100Continue Methode"
 linktitle: "set_Expect100Continue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::set_Expect100Continue Methode. Legt einen Wert fest, der angibt, ob die ServicePoint-class Instanzen das 100-Continue-Verhalten in C++ verwenden."
+description: "System::Net::ServicePointManager::set_Expect100Continue Methode. Legt einen Wert fest, der angibt, ob die ServicePoint-Klasseninstanzen das 100-Continue-Verhalten in C++ verwenden."
 type: docs
 weight: 1900
 url: /de/cpp/system.net/servicepointmanager/set_expect100continue/

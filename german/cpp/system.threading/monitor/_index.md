@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Monitor Klasse"
+title: "System::Threading::Monitor‑Klasse"
 linktitle: "Monitor"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Monitor Klasse. Die Klasse Monitor stellt einen Mechanismus bereit, der den Zugriff auf Objekte in C++ synchronisiert."
+description: "System::Threading::Monitor‑Klasse. Die Klasse Monitor bietet einen Mechanismus, der den Zugriff auf Objekte in C++ synchronisiert."
 type: docs
-weight: 800
+weight: 1100
 url: /de/cpp/system.threading/monitor/
 ---
 ## Monitor class
 
 
-Klasse [Monitor](./) stellt einen Mechanismus bereit, der den Zugriff auf Objekte synchronisiert.
+Klasse [Monitor](./) bietet einen Mechanismus, der den Zugriff auf Objekte synchronisiert.
 
 ```cpp
 class Monitor : public System::Object
@@ -24,19 +24,19 @@ class Monitor : public System::Object
 | static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | Erwirbt eine exklusive Sperre für das angegebene Objekt und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
 | static [Exit](./exit/)(const SharedPtr\<Object\>\&) | Gibt eine exklusive Sperre für das angegebene Objekt frei. |
 | static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | Bestimmt, ob der aktuelle Thread die Sperre für das angegebene Objekt hält. |
-| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Benachrichtigt einen Thread in der Warteschlange über eine Änderung des Zustands des gesperrten Objekts Nicht implementiert. |
-| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Benachrichtigt alle wartenden Threads über eine Änderung des Zustands des Objekts Nicht implementiert. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Versucht, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | Versucht, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Versucht, für die angegebene Anzahl von Millisekunden, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
-| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Gibt die Sperre für ein Objekt frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Bereitschafts‑Warteschlange. Optional verlässt er die Synchronisationsdomäne für den synchronisierten Kontext vor dem Warten und erwirbt die Domäne danach erneut. Nicht implementiert. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Gibt die Sperre für ein Objekt frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Bereitschafts‑Warteschlange. Optional verlässt er die Synchronisationsdomäne für den synchronisierten Kontext vor dem Warten und erwirbt die Domäne danach erneut. Nicht implementiert. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Gibt die Sperre für ein Objekt frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Bereitschafts‑Warteschlange. Nicht implementiert. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Gibt die Sperre für ein Objekt frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Bereitschafts‑Warteschlange. Nicht implementiert. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Gibt die Sperre für ein Objekt frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt Nicht implementiert. |
+| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Benachrichtigt einen Thread in der Warteschlange über eine Änderung des Zustands des gesperrten Objekts. Nicht implementiert. |
+| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Benachrichtigt alle wartenden Threads über eine Änderung des Objektzustands. Nicht implementiert. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Versucht, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | Versucht, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Versucht, für die angegebene Anzahl von Millisekunden, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
+| static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Gibt die Sperre eines Objekts frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Ready-Warteschlange. Optional verlässt er die Synchronisationsdomäne für den synchronisierten Kontext vor dem Warten und erwirbt die Domäne danach erneut. Nicht implementiert. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Gibt die Sperre eines Objekts frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Ready-Warteschlange. Optional verlässt er die Synchronisationsdomäne für den synchronisierten Kontext vor dem Warten und erwirbt die Domäne danach erneut. Nicht implementiert. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Gibt die Sperre eines Objekts frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Ready-Warteschlange. Nicht implementiert. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Gibt die Sperre eines Objekts frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Wenn das angegebene Zeitüberschreitungsintervall abläuft, gelangt der Thread in die Ready-Warteschlange. Nicht implementiert. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Gibt die Sperre eines Objekts frei und blockiert den aktuellen Thread, bis er die Sperre erneut erwirbt. Nicht implementiert. |
 ## Hinweise
 
 

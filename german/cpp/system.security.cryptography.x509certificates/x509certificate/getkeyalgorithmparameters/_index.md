@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters-Methode"
 linktitle: "GetKeyAlgorithmParameters"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters method. Ruft Schlüsselinformationen für das aktuelle Zertifikat als Byte-Array in C++ ab."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters-Methode. Ruft Schlüsselinformationen für das aktuelle Zertifikat als Byte-Array in C++ ab."
 type: docs
 weight: 1600
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithmparameters/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 
 ### ReturnValue
 
-Die Schlüsselinformationen.
+Die Schlüsselinformation.
 
 ## Siehe auch
 

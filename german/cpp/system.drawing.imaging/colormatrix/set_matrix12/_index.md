@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::set_Matrix12 Methode"
+title: "System::Drawing::Imaging::ColorMatrix::set_Matrix12 method"
 linktitle: "set_Matrix12"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix12 Methode. Setzt einen Wert in der 1. Zeile und 2. Spalte in C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix12 method. Setzt einen Wert in der 1. Zeile und 2. Spalte in C++."
 type: docs
 weight: 3600
 url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix12/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix12/
 ## ColorMatrix::set_Matrix12 method
 
 
-Setzt einen Wert in die 1. Zeile und 2. Spalte.
+Setzt einen Wert in der 1. Zeile und 2. Spalte.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix12(float value)

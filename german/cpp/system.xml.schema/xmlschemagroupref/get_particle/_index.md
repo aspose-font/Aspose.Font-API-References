@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle-Methode"
+title: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle Methode"
 linktitle: "get_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle-Methode. Gibt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence zurück, die die nach der Kompilierung erfolgte Interpretation des Particle-Werts in C++ enthält."
+description: "System::Xml::Schema::XmlSchemaGroupRef::get_Particle Methode. Gibt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence zurück, die die nach der Kompilierung erfolgte Interpretation des Particle-Werts in C++ enthält."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemagroupref/get_particle/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaGroupBase> System::Xml::Schema::XmlSchemaGroupRef::get_Partic
 
 ### ReturnValue
 
-Die nach der Kompilierung erfolgte Interpretation des **Particle**-Werts, der eine der Klassen [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/) ist.
+Die nach der Kompilierung erfolgte Interpretation des **Particle**-Werts, die eine der Klassen [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/) oder [XmlSchemaSequence](../../xmlschemasequence/) ist.
 
 ## Siehe auch
 

@@ -23,7 +23,7 @@ bool System::Net::CookieCollection::Remove(const System::SharedPtr<Cookie> &cook
 
 ### ReturnValue
 
-True, wenn das angegebene Cookie erfolgreich entfernt wurde, andernfalls false.
+Wahr, wenn das angegebene Cookie erfolgreich entfernt wurde, andernfalls falsch.
 
 ## Siehe auch
 

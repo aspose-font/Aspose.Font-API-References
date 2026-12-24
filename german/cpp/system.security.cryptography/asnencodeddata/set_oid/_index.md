@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsnEncodedData::set_Oid Methode"
 linktitle: "set_Oid"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsnEncodedData::set_Oid-Methode. Legt den Objektbezeichner der codierten Daten in C++ fest."
+description: "System::Security::Cryptography::AsnEncodedData::set_Oid Methode. Legt die Objektkennung der codierten Daten in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography/asnencodeddata/set_oid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asnencodeddata/set_oid/
 ## AsnEncodedData::set_Oid method
 
 
-Setzt die Objektkennung der codierten Daten.
+Setzt Objektkennzeichen der codierten Daten.
 
 ```cpp
 void System::Security::Cryptography::AsnEncodedData::set_Oid(const SharedPtr<Oid> &value)

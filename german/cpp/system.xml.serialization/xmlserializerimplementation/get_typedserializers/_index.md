@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializerImplementation::get_TypedSerializers Methode"
 linktitle: "get_TypedSerializers"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_TypedSerializers Methode der Klasse System::Xml::Serialization::XmlSerializerImplementation in C++ verwendet."
+description: "Wie man die get_TypedSerializers-Methode der Klasse System::Xml::Serialization::XmlSerializerImplementation in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.serialization/xmlserializerimplementation/get_typedserializers/

@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPoolImpl::GetAvailableThreads Methode"
 linktitle: "GetAvailableThreads"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPoolImpl::GetAvailableThreads Methode. Ermittelt die Anzahl verfügbarer Threads in C++."
+description: "System::Threading::ThreadPoolImpl::GetAvailableThreads Methode. Gibt die Anzahl verfügbarer Threads in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/threadpoolimpl/getavailablethreads/

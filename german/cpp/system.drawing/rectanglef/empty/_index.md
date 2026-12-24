@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::Empty-Feld"
-linktitle: "Empty"
+title: "System::Drawing::RectangleF::Empty Feld"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::Empty-Feld. Ein leeres Rechteck, d.h. ein Rechteck, dessen Positions‑ und Größenwerte in C++ null sind."
+description: "System::Drawing::RectangleF::Empty Feld. Ein leeres Rechteck, d.h. ein Rechteck, dessen Positions‑ und Größenwerte in C++ null sind."
 type: docs
 weight: 3100
 url: /de/cpp/system.drawing/rectanglef/empty/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/empty/
 ## Empty field
 
 
-Ein leeres Rechteck, d. h. ein Rechteck, dessen Positions‑ und Größenwerte null sind.
+Ein leeres Rechteck, d.h. ein Rechteck, dessen Lage- und Größenwerte Null sind.
 
 ```cpp
 static const RectangleF System::Drawing::RectangleF::Empty

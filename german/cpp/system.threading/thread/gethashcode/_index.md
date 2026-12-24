@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Thread::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetHashCode‑Methode der Klasse System::Threading::Thread in C++ verwendet."
+description: "Wie man die GetHashCode Methode der Klasse System::Threading::Thread in C++ verwendet."
 type: docs
 weight: 1200
 url: /de/cpp/system.threading/thread/gethashcode/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup Methode"
 linktitle: "get_Markup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup Methode. Gibt ein Array von XmlNode-Objekten zurück, das die appinfo‑Kindknoten in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup-Methode. Gibt ein Array von XmlNode-Objekten zurück, das die appinfo-Unterknoten in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
 ## XmlSchemaAppInfo::get_Markup method
 
 
-Gibt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten zurück, das die **appinfo**‑Kindknoten darstellt.
+Gibt ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten zurück, das die **appinfo**-Unterknoten darstellt.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
 
 ### ReturnValue
 
-Ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten, das die **appinfo**‑Kindknoten darstellt.
+Ein Array von [XmlNode](../../../system.xml/xmlnode/) Objekten, das die **appinfo**-Unterknoten darstellt.
 
 ## Siehe auch
 

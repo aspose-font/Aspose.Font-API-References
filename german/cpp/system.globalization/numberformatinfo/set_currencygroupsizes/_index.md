@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_currencygroupsizes/
 ## NumberFormatInfo::set_CurrencyGroupSizes method
 
 
-Legt die Anzahl der Dezimalstellen pro Gruppe für die Währung fest.
+Legt die Anzahl der Dezimalstellen der Währung pro Gruppe fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes(const ArrayPtr<int> &value)

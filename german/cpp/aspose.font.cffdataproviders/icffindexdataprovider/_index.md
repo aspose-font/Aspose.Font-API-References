@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider class"
+title: "Aspose::Font::CffDataProviders::ICffIndexDataProvider Klasse"
 linktitle: "ICffIndexDataProvider"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::ICffIndexDataProvider class. Grundlegende Schnittstelle zum Zugriff auf INDEX-Strukturen von CFF-Schriften in C++."
+description: "Aspose::Font::CffDataProviders::ICffIndexDataProvider Klasse. Grundlegende Schnittstelle zum Zugriff auf INDEX-Strukturen von CFF-Schriften in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cffdataproviders/icffindexdataprovider/

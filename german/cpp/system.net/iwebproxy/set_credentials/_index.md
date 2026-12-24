@@ -10,7 +10,7 @@ url: /de/cpp/system.net/iwebproxy/set_credentials/
 ## IWebProxy::set_Credentials method
 
 
-Setzt Anmeldeinformationen für die Authentifizierung am Proxy-Server.
+Legt Anmeldeinformationen für die Authentifizierung am Proxy-Server fest.
 
 ```cpp
 virtual void System::Net::IWebProxy::set_Credentials(System::SharedPtr<ICredentials> value)=0
@@ -19,7 +19,7 @@ virtual void System::Net::IWebProxy::set_Credentials(System::SharedPtr<ICredenti
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::SharedPtr\<ICredentials\> | Anmeldeinformationen zum Festlegen. |
+| Wert | System::SharedPtr\<ICredentials\> | Zu setzende Anmeldeinformationen. |
 
 ## Siehe auch
 

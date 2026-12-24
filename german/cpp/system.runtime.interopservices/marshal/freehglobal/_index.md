@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::FreeHGlobal(IntPtr addres
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | IntPtr | Zeiger auf den zugewiesenen Speicher. |
+| Adresse | IntPtr | Zeiger auf den zugewiesenen Speicher. |
 
 ## Siehe auch
 

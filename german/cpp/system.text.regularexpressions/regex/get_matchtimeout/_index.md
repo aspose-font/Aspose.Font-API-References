@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::get_MatchTimeout Methode"
+title: "System::Text::RegularExpressions::Regex::get_MatchTimeout-Methode"
 linktitle: "get_MatchTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::get_MatchTimeout Methode. Gibt den Abgleich-Timeout in C++ zurück."
+description: "System::Text::RegularExpressions::Regex::get_MatchTimeout-Methode. Gibt das Abgleich-Timeout in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.text.regularexpressions/regex/get_matchtimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/get_matchtimeout/
 ## Regex::get_MatchTimeout method
 
 
-Gibt das Zeitlimit für das Matching zurück.
+Ermittelt das Matching-Timeout.
 
 ```cpp
 TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()

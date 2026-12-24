@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/xmlreadersettings/
 ## XmlReaderSettings::XmlReaderSettings constructor
 
 
-Initialisiert eine neue Instanz der [XmlReaderSettings](../)-Klasse.
+Initialisiert eine neue Instanz der [XmlReaderSettings](../) Klasse.
 
 ```cpp
 System::Xml::XmlReaderSettings::XmlReaderSettings()

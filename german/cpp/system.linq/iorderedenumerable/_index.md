@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::IOrderedEnumerable-Klasse"
+title: "System::Linq::IOrderedEnumerable Klasse"
 linktitle: "IOrderedEnumerable"
 second_title: "Aspose.Font für C++"
-description: "System::Linq::IOrderedEnumerable-Klasse. Stellt eine sortierte Sequenz in C++ dar."
+description: "System::Linq::IOrderedEnumerable Klasse. Stellt eine sortierte Sequenz in C++ dar."
 type: docs
 weight: 300
 url: /de/cpp/system.linq/iorderedenumerable/
@@ -24,13 +24,13 @@ template<typename T>class IOrderedEnumerable : public System::Collections::Gener
 
 | Methode | Beschreibung |
 | --- | --- |
-| [GetEnumerator](./getenumerator/)() override | Gibt Enumerator zurück. |
+| [GetEnumerator](./getenumerator/)() override | Ruft den Enumerator ab. |
 | [IOrderedEnumerable](./iorderedenumerable/)(const System::SharedPtr\<System::Collections::Generic::IEnumerable\<T\>\>\&, const Comparator\&) |  |
-| [LINQ_ThenBy](./linq_thenby/)(const Func\<T, Key\>\&) | Führt eine nachfolgende Sortierung der Elemente einer Sequenz in aufsteigender Reihenfolge gemäß einem Schlüssel durch. |
+| [LINQ_ThenBy](./linq_thenby/)(const Func\<T, Key\>\&) | Führt eine nachfolgende Sortierung der Elemente in einer Sequenz in aufsteigender Reihenfolge nach einem Schlüssel durch. |
 | [LINQ_ThenBy](./linq_thenby/)(const Func\<Source, Key\>\&) |  |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Comparator](./comparator/) | RTTI-Informationen. |
 

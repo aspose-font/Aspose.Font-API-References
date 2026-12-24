@@ -2,9 +2,9 @@
 title: "Methode System::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator!=‑Methode der Klasse in C++ verwendet."
+description: "Wie man die operator!=-Methode der Klasse in C++ verwendet."
 type: docs
-weight: 25900
+weight: 27900
 url: /de/cpp/system/operator!=/
 ---
 ## System::operator!=(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -42,7 +42,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 ### ReturnValue
 
-false, wenn Zeichenketten übereinstimmen, sonst true.
+false, wenn die Zeichenketten übereinstimmen, sonst true.
 
 ## Siehe auch
 
@@ -66,7 +66,7 @@ bool System::operator!=(const SharedPtr<Object> &left, const String &right)
 
 ### ReturnValue
 
-false, wenn die Zeichenkettenrepräsentation des Objekts der Zeichenkette entspricht, sonst true.
+false, wenn die Zeichenkettenrepräsentation des Objekts dem String entspricht, sonst true.
 
 ## Siehe auch
 
@@ -78,7 +78,7 @@ false, wenn die Zeichenkettenrepräsentation des Objekts der Zeichenkette entspr
 ## System::operator!=(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) method
 
 
-Bestimmt, ob die von den aktuellen und angegebenen Objekten dargestellten URIs nicht gleich sind.
+Bestimmt, ob die von dem aktuellen und dem angegebenen Objekt dargestellten URIs ungleich sind.
 
 ```cpp
 bool System::operator!=(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
@@ -92,7 +92,7 @@ bool System::operator!=(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 ### ReturnValue
 
-True, wenn URIs nicht gleich sind, sonst - false
+True, wenn die URIs ungleich sind, sonst false
 
 ## Siehe auch
 
@@ -122,7 +122,7 @@ template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const Sm
 
 ### ReturnValue
 
-False, wenn Zeiger übereinstimmen, sonst true.
+Falsch, wenn die Zeiger übereinstimmen, sonst wahr.
 
 ## Siehe auch
 
@@ -132,7 +132,7 @@ False, wenn Zeiger übereinstimmen, sonst true.
 ## System::operator!=(const SmartPtr\<X\>\&, const Y *) method
 
 
-Ungleichheitsvergleich eines Smart-Pointers mit einem einfachen (C)-Zeiger.
+Ungleichheitsvergleich des Smart-Pointers gegenüber einem einfachen (C)-Zeiger.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator!=(const SmartPtr<X> &x, const Y *y)
@@ -151,7 +151,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 ### ReturnValue
 
-False, wenn Zeiger übereinstimmen, sonst true.
+Falsch, wenn die Zeiger übereinstimmen, sonst wahr.
 
 ## Siehe auch
 
@@ -191,7 +191,7 @@ Wahr, wenn die Vergleichswerte nicht gleich sind, sonst - falsch
 ## System::operator!=(const X *, const SmartPtr\<Y\>\&) method
 
 
-Gleichheitsvergleich eines Smart Pointers gegenüber einem einfachen (C) Pointer.
+Gleichheitsvergleich des Smart-Pointers gegenüber einem einfachen (C)-Zeiger.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator!=(const X *x, const SmartPtr<Y> &y)
@@ -210,7 +210,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 ### ReturnValue
 
-False, wenn Zeiger übereinstimmen, sonst true.
+Falsch, wenn die Zeiger übereinstimmen, sonst wahr.
 
 ## Siehe auch
 
@@ -221,7 +221,7 @@ False, wenn Zeiger übereinstimmen, sonst true.
 ## System::operator!=(SmartPtr\<X\> const\&, std::nullptr_t) method
 
 
-Prüft, ob der Smart Pointer nicht null ist.
+Prüft, ob der Smart-Pointer nicht null ist.
 
 ```cpp
 template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
@@ -230,11 +230,11 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers. |
+| X | Typ des Zeigers, auf den verwiesen wird. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | SmartPtr\<X\> const\& | Zeiger zum Prüfen. |
+| x | SmartPtr\<X\> const\& | Zu prüfender Zeiger. |
 
 ### ReturnValue
 
@@ -262,7 +262,7 @@ bool System::operator!=(std::nullptr_t, const DateTimeOffset &)
 ## System::operator!=(std::nullptr_t, const Nullable\<T\>\&) method
 
 
-Bestimmt, ob das angegebene [Nullable](../nullable/) Objekt einen Wert darstellt, der nicht gleich null ist.
+Bestimmt, ob das angegebene [Nullable](../nullable/)-Objekt einen Wert darstellt, der nicht gleich null ist.
 
 ```cpp
 template<typename T> bool System::operator!=(std::nullptr_t, const Nullable<T> &other)
@@ -271,11 +271,11 @@ template<typename T> bool System::operator!=(std::nullptr_t, const Nullable<T> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | std::nullptr_t | Eine konstante Referenz auf ein [Nullable](../nullable/) Objekt zum Testen |
+| other | std::nullptr_t | Eine konstante Referenz zu einem [Nullable](../nullable/)-Objekt zum Testen |
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Objekt einen Nicht-Null-Wert darstellt, sonst falsch
+True, wenn das angegebene Objekt einen Nicht-Null-Wert darstellt, sonst false
 
 ## Siehe auch
 
@@ -285,7 +285,7 @@ Wahr, wenn das angegebene Objekt einen Nicht-Null-Wert darstellt, sonst falsch
 ## System::operator!=(std::nullptr_t, const String\&) method
 
 
-Prüft, ob die Zeichenkette null ist.
+Überprüft, ob die Zeichenkette null ist.
 
 ```cpp
 bool System::operator!=(std::nullptr_t, const String &str)
@@ -294,11 +294,11 @@ bool System::operator!=(std::nullptr_t, const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | std::nullptr_t | [String](../string/) zum Prüfen. |
+| str | std::nullptr_t | [String](../string/) zum Überprüfen. |
 
 ### ReturnValue
 
-falsch, wenn die Zeichenkette null ist, sonst wahr.
+false, wenn die Zeichenkette null ist, sonst true.
 
 ## Siehe auch
 
@@ -322,7 +322,7 @@ bool System::operator!=(std::nullptr_t, DateTime)
 ## System::operator!=(std::nullptr_t, SmartPtr\<X\> const\&) method
 
 
-Prüft, ob der Smart Pointer nicht null ist.
+Prüft, ob der Smart-Pointer nicht null ist.
 
 ```cpp
 template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
@@ -331,11 +331,11 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers. |
+| X | Typ des Zeigers, auf den verwiesen wird. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | std::nullptr_t | Zeiger zum Prüfen. |
+| x | std::nullptr_t | Zu prüfender Zeiger. |
 
 ### ReturnValue
 
@@ -381,7 +381,7 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 ### ReturnValue
 
-false, wenn Zeichenketten übereinstimmen, sonst true.
+false, wenn die Zeichenketten übereinstimmen, sonst true.
 
 ## Siehe auch
 

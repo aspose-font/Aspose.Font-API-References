@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::StreamImplementationPtr typedef"
 linktitle: "StreamImplementationPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::StreamImplementationPtr typedef. Typ des Zeigers auf die Implementierung in C++."
+description: "System::Net::Security::SslStream::StreamImplementationPtr typedef. Typ eines Zeigers auf die Implementierung in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system.net.security/sslstream/streamimplementationptr/

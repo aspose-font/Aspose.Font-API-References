@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_DateSeparator Methode"
 linktitle: "get_DateSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_DateSeparator Methode. Gibt das Datums-Trennzeichen in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_DateSeparator Methode. Ruft das Datums‑Trennzeichen in C++ ab."
 type: docs
 weight: 900
 url: /de/cpp/system.globalization/datetimeformatinfo/get_dateseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_dateseparator/
 ## DateTimeFormatInfo::get_DateSeparator method
 
 
-Liefert Datums-Trennzeichen.
+Liefert das Datums-Trennzeichen.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_DateSeparator() const

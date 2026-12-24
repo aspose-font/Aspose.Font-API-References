@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable-Methode"
+title: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable Methode"
 linktitle: "get_CvtTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable-Methode. Ruft die cvt-Tabelle in C++ ab."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable Methode. Ruft die cvt-Tabelle in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_cvttable/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_cvttable/
 ## TtfTableRepository::get_CvtTable method
 
 
-Ruft die cvt-Tabelle ab.
+Liefert die cvt-Tabelle.
 
 ```cpp
 System::SharedPtr<TtfCvtTable> Aspose::Font::TtfTables::TtfTableRepository::get_CvtTable() const

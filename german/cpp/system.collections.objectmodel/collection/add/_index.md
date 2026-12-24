@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::ObjectModel::Collection::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::Add Methode. Fügt einen Wert zum Container in C++ hinzu."
+description: "System::Collections::ObjectModel::Collection::Add Methode. Fügt den Wert dem Container in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.objectmodel/collection/add/

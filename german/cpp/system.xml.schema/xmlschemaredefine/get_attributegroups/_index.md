@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups-Methode"
+title: "Methode System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups"
 linktitle: "get_AttributeGroups"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups-Methode. Gibt die XmlSchemaObjectTable zurück, für alle Attribute im Schema, die die nach der Kompilierung interpretierte AttributeGroups-Wert in C++ enthält."
+description: "Methode System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups. Gibt die XmlSchemaObjectTable für alle Attribute im Schema zurück, die die nach der Kompilierung interpretierte **AttributeGroups**‑Wert in C++ enthält."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaredefine/get_attributegroups/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaredefine/get_attributegroups/
 ## XmlSchemaRedefine::get_AttributeGroups method
 
 
-Gibt die [XmlSchemaObjectTable](../../xmlschemaobjecttable/) zurück, für alle Attribute im Schema, die die nach der Kompilierung interpretierte **AttributeGroups**-Wert enthält.
+Gibt die [XmlSchemaObjectTable](../../xmlschemaobjecttable/) für alle Attribute im Schema zurück, die die nach der Kompilierung interpretierte **AttributeGroups**‑Wert enthält.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_Attr
 
 ### ReturnValue
 
-Die [XmlSchemaObjectTable](../../xmlschemaobjecttable/) für alle Attribute im Schema. Die nach der Kompilierung interpretierte **AttributeGroups**-Wert.
+Die [XmlSchemaObjectTable](../../xmlschemaobjecttable/) für alle Attribute im Schema. Die nach der Kompilierung interpretierte **AttributeGroups**‑Wert.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/bitmapdata/set_pixelformat/
 ## BitmapData::set_PixelFormat method
 
 
-Setzt das Pixel‑Format des Bitmap‑Bildes.
+Setzt das Pixel-Format des Bitmap-Bildes.
 
 ```cpp
 void System::Drawing::Imaging::BitmapData::set_PixelFormat(PixelFormat value)

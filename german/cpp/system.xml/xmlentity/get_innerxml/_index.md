@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_InnerXml() override
 
 ### ReturnValue
 
-Für [XmlEntity](../)-Knoten wird [String::Empty](../../../system/string/empty/) zurückgegeben.
+Für [XmlEntity](../)‑Knoten wird [String::Empty](../../../system/string/empty/) zurückgegeben.
 
 ## Siehe auch
 

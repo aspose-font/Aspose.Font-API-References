@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Color::GetHashCode Methode. Gibt den Hashcode des aktuellen Objekts in C++ zurück."
 type: docs

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_defaultwid
 ## PrivateDictDataProvider::get_DefaultWidthX method
 
 
-Liest/Schreibt defaultWidthX.
+Liest/Setzt defaultWidthX.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_DefaultWidthX()

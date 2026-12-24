@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element class"
+title: "System::Web::Services::Soap12::Element Klasse"
 linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Element Klasse. Enthält die Namen der Elemente von SOAP Version 1.2 in C++."
+description: "System::Web::Services::Soap12::Element Klasse. Enthält die Namen der Elemente der SOAP-Version 1.2 in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.web.services/soap12/element/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap12/element/
 ## Element class
 
 
-Enthält die Namen der Elemente von SOAP Version 1.2.
+Enthält die Namen der Elemente der SOAP-Version 1.2.
 
 ```cpp
 class Element
@@ -31,10 +31,10 @@ class Element
 | static [FaultNode](./faultnode/) | Die Zeichenkettenrepräsentation des Elementnamens 'Node'. |
 | static [FaultReason](./faultreason/) | Die Zeichenkettenrepräsentation des Elementnamens 'Reason'. |
 | static [FaultReasonText](./faultreasontext/) | Die Zeichenkettenrepräsentation des Elementnamens '[Text](../../../system.text/)'. |
-| static [FaultRole](./faultrole/) | Die Zeichenkettenrepräsentation des Elementnamens 'Role'. |
-| static [FaultSubcode](./faultsubcode/) | Die Zeichenkettenrepräsentation des Elementnamens 'Subcode'. |
-| static [Upgrade](./upgrade/) | Die Zeichenkettenrepräsentation des Elementnamens 'Upgrade'. |
-| static [UpgradeEnvelope](./upgradeenvelope/) | Die Zeichenkettenrepräsentation des Elementnamens 'SupportedEnvelope'. |
+| static [FaultRole](./faultrole/) | Die Zeichenkettenrepräsentation des 'Role'-Elementnamens. |
+| static [FaultSubcode](./faultsubcode/) | Die Zeichenkettenrepräsentation des 'Subcode'-Elementnamens. |
+| static [Upgrade](./upgrade/) | Die Zeichenkettenrepräsentation des 'Upgrade'-Elementnamens. |
+| static [UpgradeEnvelope](./upgradeenvelope/) | Die Zeichenkettenrepräsentation des 'SupportedEnvelope'-Elementnamens. |
 ## Siehe auch
 
 * Class [Soap12](../)

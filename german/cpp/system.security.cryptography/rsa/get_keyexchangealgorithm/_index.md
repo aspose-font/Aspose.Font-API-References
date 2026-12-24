@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm Methode"
+title: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm-Methode"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::RSA::get_KeyExchangeAlgorithm Methode. RTTI-Informationen in C++."
@@ -23,7 +23,7 @@ Name des Schlüsselaustauschalgorithmus.
 ## Hinweise
 
 
-Prüft den mit dem Objekt verbundenen Schlüsselaustausch‑Algorithmus.
+Prüft den Schlüsselaustauschalgorithmus, der dem Objekt zugeordnet ist.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

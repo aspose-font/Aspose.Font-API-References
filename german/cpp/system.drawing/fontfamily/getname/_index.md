@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/getname/
 ## FontFamily::GetName method
 
 
-Gibt den Namen der vom aktuellen Objekt dargestellten Schriftfamilie zurück.
+Gibt den Namen der Schriftfamilie zurück, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 String System::Drawing::FontFamily::GetName(int language) const

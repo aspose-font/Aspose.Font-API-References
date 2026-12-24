@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlatomicvalue/get_valuetype/
 ## XmlAtomicValue::get_ValueType method
 
 
-Gibt den Typ des validierten XML-Elements oder -Attributs zurück.
+Gibt den Typ des validierten XML-Elements oder Attributs zurück.
 
 ```cpp
 TypeInfo System::Xml::Schema::XmlAtomicValue::get_ValueType() override

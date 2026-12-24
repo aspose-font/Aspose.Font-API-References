@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationToken::Register Methode"
 linktitle: "Registrieren"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationToken::Register-Methode. Registriert einen Rückruf, der aufgerufen wird, wenn in C++ eine Abbruchanforderung gestellt wird."
+description: "System::Threading::CancellationToken::Register Methode. Registriert einen Rückruf, der aufgerufen wird, wenn in C++ ein Abbruch angefordert wird."
 type: docs
 weight: 400
 url: /de/cpp/system.threading/cancellationtoken/register/
@@ -19,16 +19,16 @@ CancellationTokenRegistration System::Threading::CancellationToken::Register(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| callback | const Action<>\& | Die [Action<>](../../../system/action/), die ausgeführt wird, wenn eine Abbruchanforderung gestellt wird. |
+| callback | const Action<>\& | Die [Action<>](../../../system/action/) die ausgeführt wird, wenn ein Abbruch angefordert wird. |
 
 ### ReturnValue
 
-Ein [CancellationTokenRegistration](../../cancellationtokenregistration/)-Objekt, das verwendet werden kann, um den Rückruf abzumelden.
+Ein [CancellationTokenRegistration](../../cancellationtokenregistration/) Objekt, das verwendet werden kann, um den Rückruf abzumelden.
 ## Hinweise
 
 
 
-Wenn bereits eine Abbruchanforderung gestellt wurde, wird der Rückruf sofort aufgerufen.
+Wenn bereits ein Abbruch angefordert wurde, wird der Rückruf sofort aufgerufen.
 
 ## Siehe auch
 

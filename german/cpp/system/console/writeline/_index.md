@@ -1,10 +1,10 @@
 ---
-title: "System::Console::WriteLine method"
+title: "System::Console::WriteLine-Methode"
 linktitle: "WriteLine"
 second_title: "Aspose.Font für C++"
-description: "System::Console::WriteLine method. Gibt das aktuelle Zeilenendezeichen an den Standardausgabestream in C++ aus."
+description: "System::Console::WriteLine-Methode. Gibt das aktuelle Zeilenendezeichen an den Standardausgabestream in C++ aus."
 type: docs
-weight: 1100
+weight: 1200
 url: /de/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-Gibt die Stringdarstellung des bool‑Werts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des bool‑Werts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -43,7 +43,7 @@ static void System::Console::WriteLine(bool value)
 ## Console::WriteLine(char_t) method
 
 
-Gibt den angegebenen Zeichenwert gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt den angegebenen Zeichenwert, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(char_t value)
@@ -62,7 +62,7 @@ static void System::Console::WriteLine(char_t value)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Gibt die Stringdarstellung des angegebenen Zeichenarrays gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des angegebenen Zeichenarrays, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -71,7 +71,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
+| Puffer | const ArrayPtr\<char_t\>\& | Das auszugebende Array |
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen Bereichs des angegebenen Zeichenarray aus, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des angegebenen Bereichs des angegebenen Zeichenarrays, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index, int count)
@@ -91,9 +91,9 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Zeichenarray |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Zeichenarray |
 | Index | int | Der Index im Array, an dem der auszugebende Bereich beginnt |
-| count | int | Die Anzahl der Elemente im auszugebenden Bereich |
+| Anzahl | int | Die Anzahl der Elemente im auszugebenden Bereich |
 
 ## Siehe auch
 
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-Gibt die angegebene c-string aus, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream.
+Gibt die angegebene C‑Zeichenkette, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,7 +127,7 @@ static void System::Console::WriteLine(const char_t *value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const char_t * | Der auszugebende C-String |
+| Wert | const char_t * | Die auszugebende C‑Zeichenkette |
 
 ## Siehe auch
 
@@ -137,7 +137,7 @@ static void System::Console::WriteLine(const char_t *value)
 ## Console::WriteLine(const Decimal\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/)-Werts aus, gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des [Decimal](../../decimal/)-Werts gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const Decimal &value)
@@ -157,7 +157,7 @@ static void System::Console::WriteLine(const Decimal &value)
 ## Console::WriteLine(const Exception\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des angegebenen [Exception](../../exception/)-Objekts aus, gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des angegebenen [Exception](../../exception/)-Objekts gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const Exception &e)
@@ -177,7 +177,7 @@ static void System::Console::WriteLine(const Exception &e)
 ## Console::WriteLine(const SharedPtr\<T\>\&) method
 
 
-Gibt die Stringdarstellung des angegebenen Objekts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des angegebenen Objekts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 template<class T> static void System::Console::WriteLine(const SharedPtr<T> &object)
@@ -201,7 +201,7 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 ## Console::WriteLine(const String\&, Args\&&...) method
 
 
-Gibt die Zeichenkettenrepräsentation der angegebenen Argumente, formatiert nach dem angegebenen Format, aus, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation der angegebenen Argumente, formatiert gemäß dem angegebenen Format, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 template<class...> static void System::Console::WriteLine(const String &format, Args &&... args)
@@ -226,7 +226,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 ## Console::WriteLine(const String\&) method
 
 
-Gibt das angegebene String‑Objekt gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt das angegebene Zeichenkettenobjekt, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const String &value)
@@ -235,7 +235,7 @@ static void System::Console::WriteLine(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Das auszugebende Zeichenkettenobjekt |
+| Wert | const String\& | Das auszugebende String‑Objekt |
 
 ## Siehe auch
 
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-Gibt die Zeichenkettenrepräsentation des [TypeInfo](../../typeinfo/)-Werts aus, gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des [TypeInfo](../../typeinfo/)-Werts gefolgt vom aktuellen Zeilenendezeichen an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -266,7 +266,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 ## Console::WriteLine(double) method
 
 
-Gibt die Stringdarstellung des double-precision Gleitkommawerts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des double‑Precision‑Gleitkommawerts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(double value)
@@ -285,7 +285,7 @@ static void System::Console::WriteLine(double value)
 ## Console::WriteLine(float) method
 
 
-Gibt die Stringdarstellung des single-precision Gleitkommawerts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des single‑Precision‑Gleitkommawerts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(float value)
@@ -304,7 +304,7 @@ static void System::Console::WriteLine(float value)
 ## Console::WriteLine(int32_t) method
 
 
-Gibt die Stringdarstellung des 32‑Bit‑Ganzzahlwerts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des 32‑Bit‑Integer‑Werts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(int32_t value)
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-Gibt die Stringdarstellung des 64‑Bit‑Ganzzahlwerts gefolgt vom aktuellen Zeilenabschluss an den Standardausgabestream aus.
+Gibt die Zeichenkettenrepräsentation des 64‑Bit‑Integer‑Werts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -342,7 +342,7 @@ static void System::Console::WriteLine(int64_t value)
 ## Console::WriteLine(uint32_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des unsigned 32‑Bit‑Integer‑Werts aus, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des unsigned 32‑Bit‑Integer‑Werts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(uint32_t value)
@@ -361,7 +361,7 @@ static void System::Console::WriteLine(uint32_t value)
 ## Console::WriteLine(uint64_t) method
 
 
-Gibt die Zeichenkettenrepräsentation des unsigned 64‑Bit‑Integer‑Werts aus, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream.
+Gibt die Zeichenkettenrepräsentation des unsigned 64‑Bit‑Integer‑Werts, gefolgt vom aktuellen Zeilenabschluss, an den Standardausgabestream aus.
 
 ```cpp
 static void System::Console::WriteLine(uint64_t value)

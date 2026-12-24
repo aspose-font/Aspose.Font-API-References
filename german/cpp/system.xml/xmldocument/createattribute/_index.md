@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateAttribute Methode"
+title: "System::Xml::XmlDocument::CreateAttribute-Methode"
 linktitle: "CreateAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateAttribute Methode. Erstellt ein XmlAttribute mit dem angegebenen Namen in C++."
+description: "System::Xml::XmlDocument::CreateAttribute-Methode. Erstellt ein XmlAttribute mit dem angegebenen Namen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmldocument/createattribute/
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | const String\& | Der qualifizierte Name des Attributs. Wenn der Name einen Doppelpunkt enthält, spiegelt der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens wider, der dem ersten Doppelpunkt vorausgeht, und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens wider, der dem ersten Doppelpunkt folgt. Der Wert von [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) bleibt leer, es sei denn, das Präfix ist ein anerkanntes eingebautes Präfix wie **xmlns**. In diesem Fall hat get_NamespaceURI den Wert [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
+| name | const String\& | Der qualifizierte Name des Attributs. Enthält der Name einen Doppelpunkt, spiegelt der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem ersten Doppelpunkt wider und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens nach dem ersten Doppelpunkt. Der Wert von [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) bleibt leer, es sei denn, das Präfix ist ein anerkanntes integriertes Präfix wie **xmlns**. In diesem Fall hat get_NamespaceURI den Wert [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| prefix | const String\& | Das Präfix des Attributs (falls vorhanden). [String::Empty](../../../system/string/empty/) und **nullptr** sind gleichwertig. |
+| prefix | const String\& | Das Präfix des Attributs (falls vorhanden). [String::Empty](../../../system/string/empty/) und **nullptr** sind äquivalent. |
 | localName | const String\& | Der lokale Name des Attributs. |
-| namespaceURI | const String\& | Der Namespace-URI des Attributs (falls vorhanden). [String::Empty](../../../system/string/empty/) und **nullptr** sind gleichwertig. Wenn **prefix** **xmlns** ist, muss dieser Parameter [http://www.w3.org/2000/xmlns/;](http://www.w3.org/2000/xmlns/;) sein, andernfalls wird eine Ausnahme ausgelöst. |
+| namespaceURI | const String\& | Der Namespace-URI des Attributs (falls vorhanden). [String::Empty](../../../system/string/empty/) und **nullptr** sind äquivalent. Wenn **prefix** **xmlns** ist, muss dieser Parameter [http://www.w3.org/2000/xmlns/;](http://www.w3.org/2000/xmlns/;) sein, andernfalls wird eine Ausnahme ausgelöst. |
 
 ### ReturnValue
 
@@ -73,7 +73,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| qualifiedName | const String\& | Der qualifizierte Name des Attributs. Wenn der Name einen Doppelpunkt enthält, spiegelt der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens wider, der dem Doppelpunkt vorausgeht, und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens, der nach dem Doppelpunkt kommt. |
+| qualifiedName | const String\& | Der qualifizierte Name des Attributs. Wenn der Name einen Doppelpunkt enthält, wird der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem Doppelpunkt widerspiegeln und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens nach dem Doppelpunkt. |
 | namespaceURI | const String\& | Der namespaceURI des Attributs. Wenn der qualifizierte Name ein Präfix **xmlns** enthält, muss dieser Parameter [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/) sein. |
 
 ### ReturnValue

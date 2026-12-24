@@ -23,7 +23,7 @@ bool System::Net::ServicePoint::CloseConnectionGroup(String connectionGroupName)
 
 ### ReturnValue
 
-Wahr, wenn Verbindungen erfolgreich geschlossen wurden, sonst falsch.
+Wahr, wenn Verbindungen erfolgreich geschlossen wurden, andernfalls falsch.
 
 ## Siehe auch
 

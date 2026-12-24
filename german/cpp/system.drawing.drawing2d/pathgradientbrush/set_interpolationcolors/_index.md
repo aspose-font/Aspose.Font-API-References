@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors Methode"
 linktitle: "set_InterpolationColors"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors Methode. Legt einen Wert fest, der einen mehrfarbigen linearen Farbverlauf in C++ definiert."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors Methode. Setzt einen Wert, der einen mehrfarbigen linearen Farbverlauf in C++ definiert."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/set_interpolationcolors/
 ## PathGradientBrush::set_InterpolationColors method
 
 
-Setzt einen Wert, der einen mehrfarbigen linearen Farbverlauf definiert.
+Legt einen Wert fest, der einen mehrfarbigen linearen Farbverlauf definiert.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_InterpolationColors(const SharedPtr<ColorBlend> &value)

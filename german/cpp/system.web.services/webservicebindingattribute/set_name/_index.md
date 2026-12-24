@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::set_Name method"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Name method. Setzt den Namen der Bindung in C++."
+description: "System::Web::Services::WebServiceBindingAttribute::set_Name method. Legt den Namen des Bindings in C++ fest."
 type: docs
 weight: 1000
 url: /de/cpp/system.web.services/webservicebindingattribute/set_name/

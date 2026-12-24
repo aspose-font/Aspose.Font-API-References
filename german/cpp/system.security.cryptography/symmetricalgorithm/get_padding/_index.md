@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_padding/
 ## SymmetricAlgorithm::get_Padding method
 
 
-Liefert das Padding der kryptografischen Operation.
+Gibt das Padding der kryptografischen Operation zurück.
 
 ```cpp
 virtual PaddingMode System::Security::Cryptography::SymmetricAlgorithm::get_Padding()

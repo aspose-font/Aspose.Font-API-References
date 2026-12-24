@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::DSAKeyValue::get_Key-Methode"
+title: "System::Security::Cryptography::Xml::DSAKeyValue::get_Key Methode"
 linktitle: "get_Key"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_Key-Methode der Klasse System::Security::Cryptography::Xml::DSAKeyValue in C++ verwendet."
+description: "Wie man die get_Key Methode der Klasse System::Security::Cryptography::Xml::DSAKeyValue in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.xml/dsakeyvalue/get_key/

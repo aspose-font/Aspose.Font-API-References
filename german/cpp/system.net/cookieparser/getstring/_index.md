@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookieparser/getstring/
 ## CookieParser::GetString method
 
 
-Gibt die String-Darstellung eines Cookie-Headers zurück.
+Gibt die Zeichenkettenrepräsentation eines Cookie‑Headers zurück.
 
 ```cpp
 String System::Net::CookieParser::GetString()

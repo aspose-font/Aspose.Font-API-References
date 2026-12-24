@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_SecurityProtocol Methode"
 linktitle: "set_SecurityProtocol"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::set_SecurityProtocol Methode. Legt den Sicherheitprotokolltyp fest, der von den ServicePoint-Klasseninstanzen verwendet wird, die von der aktuellen Instanz verwaltet werden, in C++."
+description: "System::Net::ServicePointManager::set_SecurityProtocol Methode. Legt den Sicherheitprotokolltyp fest, der von den ServicePoint‑Klasseninstanzen verwendet wird, die von der aktuellen Instanz in C++ verwaltet werden."
 type: docs
 weight: 2300
 url: /de/cpp/system.net/servicepointmanager/set_securityprotocol/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::Clone-Methode"
+title: "System::Net::Cookie::Clone Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::Clone-Methode. Erstellt eine Kopie der aktuellen Instanz in C++."
+description: "System::Net::Cookie::Clone Methode. Erstellt eine Kopie der aktuellen Instanz in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/cookie/clone/
@@ -24,7 +24,6 @@ Eine Kopie der aktuellen Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Cookie](../)
 * Class [Cookie](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

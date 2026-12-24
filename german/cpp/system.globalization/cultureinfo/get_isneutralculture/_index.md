@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_IsNeutralCulture-Methode"
+title: "System::Globalization::CultureInfo::get_IsNeutralCulture Methode"
 linktitle: "get_IsNeutralCulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_IsNeutralCulture-Methode. Prüft, ob die Kultur in C++ neutral ist."
+description: "System::Globalization::CultureInfo::get_IsNeutralCulture Methode. Prüft, ob die Kultur in C++ neutral ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/cultureinfo/get_isneutralculture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_isneutralculture/
 ## CultureInfo::get_IsNeutralCulture method
 
 
-Prüft, ob die Kultur neutral ist.
+Überprüft, ob die Kultur neutral ist.
 
 ```cpp
 virtual bool System::Globalization::CultureInfo::get_IsNeutralCulture() const
@@ -19,7 +19,7 @@ virtual bool System::Globalization::CultureInfo::get_IsNeutralCulture() const
 
 ### ReturnValue
 
-Falsch, wenn die Kultur mit einer Sprache, aber nicht mit einem Land oder einer Region verknüpft ist, sonst falsch.
+Falsch, wenn die Kultur mit einer Sprache, aber nicht mit einem Land oder einer Region verknüpft ist, andernfalls falsch.
 
 ## Siehe auch
 

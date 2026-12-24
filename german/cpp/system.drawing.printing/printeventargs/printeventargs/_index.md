@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs‑Konstruktor"
+title: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs Konstruktor"
 linktitle: "PrintEventArgs"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs Konstruktor. Erstellt eine neue Instanz des PrintEventArgs-Objekts in C++."

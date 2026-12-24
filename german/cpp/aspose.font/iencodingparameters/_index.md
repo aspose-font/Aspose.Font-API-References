@@ -2,7 +2,7 @@
 title: "Aspose::Font::IEncodingParameters Klasse"
 linktitle: "IEncodingParameters"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IEncodingParameters Klasse. Gemeinsame Schnittstelle zur Unterstützung von Kodierungsparametern. Einige Font‑Typen können mehrere Kodierungsalgorithmen/Karten haben. Daher sollte diese Schnittstelle verwendet werden, um konkrete Font‑Kodierungsparameter in C++ zu erstellen."
+description: "Aspose::Font::IEncodingParameters Klasse. Gemeinsame Schnittstelle zur Unterstützung von Kodierungsparametern. Einige Font‑Typen können mehrere Kodierungsalgorithmen/Karten besitzen. Daher sollte diese Schnittstelle verwendet werden, um konkrete Font‑Kodierungsparameter in C++ zu erstellen."
 type: docs
 weight: 1100
 url: /de/cpp/aspose.font/iencodingparameters/

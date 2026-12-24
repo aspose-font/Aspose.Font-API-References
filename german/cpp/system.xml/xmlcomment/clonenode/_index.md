@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlComment::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true**, um den Unterbaum unter dem angegebenen Knoten rekursiv zu klonen; **false**, um nur den Knoten selbst zu klonen. Da Kommentar-Knoten keine Kinder haben, enthält der geklonte Knoten stets den Textinhalt, unabhängig von der Parameter-Einstellung. |
+| tief | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Da Kommentar-Knoten keine Kinder haben, enthält der geklonte Knoten stets den Textinhalt, unabhängig von der Parametereinstellung. |
 
 ### ReturnValue
 

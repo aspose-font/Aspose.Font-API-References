@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpcontent/dispose/
 ## HttpContent::Dispose method
 
 
-Gibt die aktuelle Instanz frei. Diese Methode gibt auch den Stream frei, der von 'ReadAsStream' zurückgegeben wird, sowie den Speicherpuffer, falls er erstellt wurde.
+Gibt die aktuelle Instanz frei. Diese Methode gibt außerdem den Stream frei, der von 'ReadAsStream' zurückgegeben wird, sowie den Speicherpuffer, falls er erstellt wurde.
 
 ```cpp
 void System::Net::Http::HttpContent::Dispose() override

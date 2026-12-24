@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::Remove(const T &i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu entfernendes Element. |
+| Element | const T\& | Element zum Entfernen. |
 
 ### ReturnValue
 

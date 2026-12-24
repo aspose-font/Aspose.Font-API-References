@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::CultureInfo Konstruktor"
+title: "System::Globalization::CultureInfo::CultureInfo-Konstruktor"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::CultureInfo Konstruktor. Konstruktor in C++."
+description: "System::Globalization::CultureInfo::CultureInfo-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/cultureinfo/cultureinfo/
@@ -40,7 +40,7 @@ System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_use
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | const String\& | Kulturname. |
-| use_user_override | bool | Wenn wahr, benutzerdefinierte Werte anstelle von Systemwerten verwenden; PARAMETER IGNORIERT. |
+| use_user_override | bool | Wenn true, verwende benutzerdefinierte Werte anstelle von Systemwerten; PARAMETER IGNORED. |
 
 ## Siehe auch
 
@@ -83,7 +83,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Kultur | int | Kulturbezeichner. |
-| use_user_override | bool | Wenn wahr, benutzerdefinierte Werte anstelle von Systemwerten verwenden; PARAMETER IGNORIERT. |
+| use_user_override | bool | Wenn true, verwende benutzerdefinierte Werte anstelle von Systemwerten; PARAMETER IGNORED. |
 
 ## Siehe auch
 
@@ -93,7 +93,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 ## CultureInfo::CultureInfo(std::nullptr_t) constructor
 
 
-Wirft stets ArgumentNullException.
+Wirft immer ArgumentNullException.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(std::nullptr_t)

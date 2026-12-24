@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName Methode"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName Methode. Ruft den benutzerfreundlichen Namen des Zertifikats in C++ ab."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName Methode. Ruft den freundlichen Namen des Zertifikats in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_friendlyname/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate2::get_F
 
 ### ReturnValue
 
-Der benutzerfreundliche Name des Zertifikats.
+Der freundliche Name des Zertifikats.
 
 ## Siehe auch
 

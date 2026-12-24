@@ -53,7 +53,7 @@ System::Drawing::Point::Point(int dw)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dw | int | Der 32‑Bit‑Integer‑Wert, dessen hohe 16 Bits den X‑Koordinatenwert und niedrige 16 Bits den Y‑Koordinatenwert des zu erstellenden Objekts angeben. |
+| dw | int | Der 32‑Bit‑Ganzzahlwert, dessen obere 16 Bits den X‑Koordinatenwert und dessen untere 16 Bits den Y‑Koordinatenwert des zu erstellenden Objekts angeben. |
 
 ## Siehe auch
 
@@ -63,7 +63,7 @@ System::Drawing::Point::Point(int dw)
 ## Point::Point(int, int) constructor
 
 
-Erzeugt ein neues [Point](../)-Objekt und initialisiert es mit den angegebenen Werten.
+Erstellt ein neues [Point](../)-Objekt und initialisiert es mit den angegebenen Werten.
 
 ```cpp
 System::Drawing::Point::Point(int x, int y)

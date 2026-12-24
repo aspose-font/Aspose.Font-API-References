@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Metered Klasse"
-linktitle: "Metered"
+linktitle: "Messbasiert"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Metered Klasse. Stellt Methoden zum Festlegen des Metered‑Schlüssels in C++ bereit."
+description: "Aspose::Font::Metered Klasse. Stellt Methoden zum Festlegen des gemessenen Schlüssels in C++ bereit."
 type: docs
 weight: 2500
 url: /de/cpp/aspose.font/metered/
@@ -20,10 +20,10 @@ class Metered : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [GetConsumptionCredit](./getconsumptioncredit/)() | Liefert das Verbrauchsguthaben. |
-| static [GetConsumptionQuantity](./getconsumptionquantity/)() | Liefert die Verbrauchsdateigröße. |
+| static [GetConsumptionCredit](./getconsumptioncredit/)() | Liefert Verbrauchsguthaben. |
+| static [GetConsumptionQuantity](./getconsumptionquantity/)() | Liefert Verbrauchsdateigröße. |
 | [Metered](./metered/)() | Initialisiert eine neue Instanz dieser Klasse. |
-| [SetMeteredKey](./setmeteredkey/)(System::String, System::String) | Setzt den öffentlichen und privaten Metered‑Schlüssel. |
+| [SetMeteredKey](./setmeteredkey/)(const System::String\&, const System::String\&) | Setzt den gemessenen öffentlichen und privaten Schlüssel. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year, int era) cons
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

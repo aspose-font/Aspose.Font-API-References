@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::ValidationEventHandler_add Methode"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::ValidationEventHandler_add Methode. Fügt einen Ereignishandler hinzu, der auftritt, wenn der Reader Validierungsfehler in C++ feststellt."
+description: "System::Xml::XmlReaderSettings::ValidationEventHandler_add Methode. Fügt einen Ereignishandler hinzu, der auftritt, wenn der Reader Validierungsfehler in C++ erkennt."
 type: docs
 weight: 3800
 url: /de/cpp/system.xml/xmlreadersettings/validationeventhandler_add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/validationeventhandler_add/
 ## XmlReaderSettings::ValidationEventHandler_add method
 
 
-Fügt einen Ereignishandler hinzu, der ausgelöst wird, wenn der Leser Validierungsfehler feststellt.
+Fügt einen Ereignishandler hinzu, der ausgelöst wird, wenn der Reader Validierungsfehler erkennt.
 
 ```cpp
 template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_add(Args... value)
@@ -19,7 +19,7 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_a
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | Argumente... | Eine gebundene oder statische Methode oder ValidationEventHandler-Instanz. |
+| Wert | Argumente... | Eine gebundene oder statische Methode oder eine ValidationEventHandler-Instanz. |
 
 ## Siehe auch
 

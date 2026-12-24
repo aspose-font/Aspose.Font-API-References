@@ -2,15 +2,15 @@
 title: "System::TypeInfo::get_IsArray Methode"
 linktitle: "get_IsArray"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::get_IsArray Methode. Gibt einen Wert zurück, der angibt, ob der Typ ein Array ist in C++."
+description: "System::TypeInfo::get_IsArray Methode. Gibt einen Wert zurück, der angibt, ob der Typ ein Array in C++ ist."
 type: docs
-weight: 1700
+weight: 1800
 url: /de/cpp/system/typeinfo/get_isarray/
 ---
 ## TypeInfo::get_IsArray method
 
 
-Ermittelt einen Wert, der angibt, ob der Typ ein Array ist.
+Ruft einen Wert ab, der angibt, ob der Typ ein Array ist.
 
 ```cpp
 bool System::TypeInfo::get_IsArray() const

@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::ExternalException Typedef"
+title: "System::Runtime::InteropServices::ExternalException typedef"
 linktitle: "ExternalException"
 second_title: "Aspose.Font für C++"
-description: "Wie man System::Runtime::InteropServices::ExternalException Typedef in C++ verwendet."
+description: "Wie man System::Runtime::InteropServices::ExternalException typedef in C++ verwendet."
 type: docs
-weight: 400
+weight: 700
 url: /de/cpp/system.runtime.interopservices/externalexception/
 ---
 ## ExternalException typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.runtime.interopservices/externalexception/
 
 
 ```cpp
-using System::Runtime::InteropServices::ExternalException =  System::ExceptionWrapper<Details_ExternalException>
+using System::Runtime::InteropServices::ExternalException = System::ExceptionWrapper<Details_ExternalException>
 ```
 
 ## Siehe auch

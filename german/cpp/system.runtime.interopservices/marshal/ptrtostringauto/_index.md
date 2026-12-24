@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto Methode"
+title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto-Methode"
 linktitle: "PtrToStringAuto"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto Methode. Erstellt einen verwalteten String aus einem nicht verwalteten nullterminierten String in C++."
+description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto-Methode. Erstellt einen verwalteten String aus einem nicht verwalteten nullterminierten String in C++."
 type: docs
-weight: 600
+weight: 700
 url: /de/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method

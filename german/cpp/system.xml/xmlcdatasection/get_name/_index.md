@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_Name-Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCDataSection::get_Name-Methode. Gibt den qualifizierten Namen des Knotens in C++ zurück."
+description: "System::Xml::XmlCDataSection::get_Name Methode. Gibt den qualifizierten Namen des Knotens in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlcdatasection/get_name/

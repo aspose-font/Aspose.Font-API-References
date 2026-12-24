@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::SignData Methode"
 linktitle: "SignData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSA::SignData Methode. Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash‑Algorithmus und signiert das Ergebnis in C++."
+description: "System::Security::Cryptography::DSA::SignData Methode. Berechnet den Hash-Wert des angegebenen Daten-Arrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/dsa/signdata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsa/signdata/
 ## DSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
@@ -19,8 +19,8 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
-| hash_algorithm | const HashAlgorithmName\& | Hash‑Algorithmus. Gibt die [DSA](../)‑Signatur für die Eingabedaten zurück. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
+| hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die [DSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) method
 
 
-Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
@@ -40,10 +40,10 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
-| hash_algorithm | const HashAlgorithmName\& | Hash‑Algorithmus. Gibt die [DSA](../)‑Signatur für die Eingabedaten zurück. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
+| hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die [DSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 
@@ -63,8 +63,8 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stre
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | const StreamPtr\& | Binärer Stream. |
-| hash_algorithm | const HashAlgorithmName\& | Hash‑Algorithmus. Gibt die [DSA](../)‑Signatur für die Eingabedaten zurück. |
+| Stream | const StreamPtr\& | Binärer Datenstrom. |
+| hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. Gibt die [DSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 

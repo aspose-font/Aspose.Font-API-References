@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaContent class"
+title: "System::Xml::Schema::XmlSchemaContent Klasse"
 linktitle: "XmlSchemaContent"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaContent class. Eine abstrakte Klasse für Schemainhalt in C++."
+description: "System::Xml::Schema::XmlSchemaContent Klasse. Eine abstrakte Klasse für Schema‑Inhalt in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.xml.schema/xmlschemacontent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacontent/
 ## XmlSchemaContent class
 
 
-Eine abstrakte Klasse für Schemainhalt.
+Eine abstrakte Klasse für Schema‑Inhalt.
 
 ```cpp
 class XmlSchemaContent : public System::Xml::Schema::XmlSchemaAnnotated
@@ -18,7 +18,7 @@ class XmlSchemaContent : public System::Xml::Schema::XmlSchemaAnnotated
 
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Siehe auch

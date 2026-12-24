@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Prefix Methode"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::get_Prefix Methode. Gibt das Namespace‑Präfix dieses Knotens in C++ zurück."
+description: "System::Xml::XmlAttribute::get_Prefix Methode. Gibt das Namensraum‑Präfix dieses Knotens in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlattribute/get_prefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_Prefix() override
 
 ### ReturnValue
 
-Das Namensraum-Präfix dieses Knotens. Wenn kein Präfix vorhanden ist, gibt diese Methode [String::Empty](../../../system/string/empty/) zurück.
+Das Namensraum‑Präfix dieses Knotens. Wenn kein Präfix vorhanden ist, gibt diese Methode [String::Empty](../../../system/string/empty/) zurück.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Trailer Feld"
 linktitle: "Trailer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Trailer Feld. Der ''Trailer'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::Trailer Feld. Der ''Trailer''-Headername in C++."
 type: docs
 weight: 5500
 url: /de/cpp/system.net/httpknownheadernames/trailer/

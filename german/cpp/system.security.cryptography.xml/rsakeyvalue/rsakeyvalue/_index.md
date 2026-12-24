@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue Konstruktor"
+title: "System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue-Konstruktor"
 linktitle: "RSAKeyValue"
 second_title: "Aspose.Font für C++"
-description: "Wie man den RSAKeyValue Konstruktor der Klasse System::Security::Cryptography::Xml::RSAKeyValue in C++ verwendet."
+description: "Wie man den RSAKeyValue-Konstruktor der Klasse System::Security::Cryptography::Xml::RSAKeyValue in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/rsakeyvalue/rsakeyvalue/

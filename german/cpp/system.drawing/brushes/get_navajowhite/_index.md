@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_NavajoWhite Methode"
 linktitle: "get_NavajoWhite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_NavajoWhite Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFFFDEAD in C++ ist."
+description: "System::Drawing::Brushes::get_NavajoWhite Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFDEAD in C++ ist."
 type: docs
 weight: 9500
 url: /de/cpp/system.drawing/brushes/get_navajowhite/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_navajowhite/
 ## Brushes::get_NavajoWhite method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFDEAD ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FFFFDEAD ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_NavajoWhite()

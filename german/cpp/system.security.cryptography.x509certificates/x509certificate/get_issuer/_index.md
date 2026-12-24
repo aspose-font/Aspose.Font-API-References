@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer-Methode"
 linktitle: "get_Issuer"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer Methode. Gibt den Namen der Zertifizierungsstelle zurück, die das X.509v3-Zertifikat ausgestellt hat, in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer-Methode. Gibt den Namen der Zertifizierungsstelle zurück, die das X.509v3-Zertifikat in C++ ausgestellt hat."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/get_issuer/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::get_Is
 
 ### ReturnValue
 
-Ausstellername.
+Name des Ausstellers.
 
 ## Siehe auch
 

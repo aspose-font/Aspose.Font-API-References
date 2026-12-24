@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::Create-Methode"
+title: "System::Net::WebRequest::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::Create-Methode. Erstellt eine neue Instanz der WebRequest-Klasse mit der angegebenen URI in C++."
+description: "System::Net::WebRequest::Create Methode. Erstellt eine neue Instanz der WebRequest-Klasse unter Verwendung des angegebenen URI in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/webrequest/create/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/create/
 ## WebRequest::Create(String) method
 
 
-Erstellt eine neue Instanz der [WebRequest](../)-Klasse mit der angegebenen URI.
+Erstellt eine neue Instanz der [WebRequest](../)-Klasse unter Verwendung des angegebenen URI.
 
 ```cpp
 static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requestUriString)
@@ -23,12 +23,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)
@@ -36,7 +35,7 @@ Eine neu erstellte Instanz der WebRequest-Klasse.
 ## WebRequest::Create(System::SharedPtr\<Uri\>) method
 
 
-Erstellt eine neue Instanz der [WebRequest](../)-Klasse mit der angegebenen URI.
+Erstellt eine neue Instanz der [WebRequest](../)-Klasse unter Verwendung des angegebenen URI.
 
 ```cpp
 static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::SharedPtr<Uri> requestUri)
@@ -49,12 +48,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

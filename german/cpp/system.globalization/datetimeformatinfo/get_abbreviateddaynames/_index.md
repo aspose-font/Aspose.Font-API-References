@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames Methode"
 linktitle: "get_AbbreviatedDayNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames Methode. Gibt die abgekürzten Tagesnamen in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedDayNames Methode. Ruft die abgekürzten Tagesnamen in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/datetimeformatinfo/get_abbreviateddaynames/

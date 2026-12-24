@@ -21,7 +21,7 @@ class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
 | Methode | Beschreibung |
 | --- | --- |
 | [get_CffSource](./get_cffsource/)() | Rohbytes für Konturen in der kompakten [Font](../../aspose.font/font/) Formatdarstellung. |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
 ## Siehe auch
 
 * Class [TtfTableBase](../ttftablebase/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection-Konstruktor"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection Konstruktor"
 linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection-Konstruktor. Hüllt eine schreibgeschützte Sammlung um eine bestimmte Sammlung in C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection Konstruktor. Verpackt eine schreibgeschützte Sammlung um eine bestimmte Sammlung in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.objectmodel/readonlycollection/readonlycollection/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/readonlycollection/readonlycollectio
 ## ReadOnlyCollection::ReadOnlyCollection constructor
 
 
-Umwickelt eine schreibgeschützte Sammlung um eine bestimmte Sammlung.
+Wickelt eine Nur-Lese-Sammlung um eine bestimmte Sammlung.
 
 ```cpp
 System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(const SharedPtr<Generic::IList<T>> &list)
@@ -19,7 +19,7 @@ System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| list | const SharedPtr\<Generic::IList\<T\>\>\& | [Collection](../../collection/) zum Einhüllen. |
+| list | const SharedPtr\<Generic::IList\<T\>\>\& | [Collection](../../collection/) zum Einwickeln. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue-Konstruktor"
+title: "System::Security::Cryptography::Xml::DSAKeyValue::DSAKeyValue Konstruktor"
 linktitle: "DSAKeyValue"
 second_title: "Aspose.Font für C++"
-description: "Wie man den DSAKeyValue-Konstruktor der Klasse System::Security::Cryptography::Xml::DSAKeyValue in C++ verwendet."
+description: "Wie man den DSAKeyValue Konstruktor der Klasse System::Security::Cryptography::Xml::DSAKeyValue in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/dsakeyvalue/dsakeyvalue/

@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Blend::set_Positions(const ArrayPtr<float> &val
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<float\>\& | Das zu setzende Array. |
+| Wert | const ArrayPtr\<float\>\& | Das zu setzende Array |
 
 ## Siehe auch
 

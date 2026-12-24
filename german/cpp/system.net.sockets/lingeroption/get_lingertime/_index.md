@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::get_LingerTime Methode"
+title: "System::Net::Sockets::LingerOption::get_LingerTime method"
 linktitle: "get_LingerTime"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::LingerOption::get_LingerTime Methode. Gibt einen Verzögerungs-Timeout in Sekunden in C++ zurück."
+description: "System::Net::Sockets::LingerOption::get_LingerTime method. Gibt einen Verzögerungs-Timeout in Sekunden in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net.sockets/lingeroption/get_lingertime/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlQualifiedName::Equals Methode"
-linktitle: "Gleich"
+title: "System::Xml::XmlQualifiedName::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlQualifiedName::Equals Methode. Bestimmt, ob das angegebene XmlQualifiedName-Objekt dem aktuellen XmlQualifiedName-Objekt in C++ entspricht."
+description: "System::Xml::XmlQualifiedName::Equals-Methode. Bestimmt, ob das angegebene XmlQualifiedName-Objekt dem aktuellen XmlQualifiedName-Objekt in C++ entspricht."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/xmlqualifiedname/equals/
@@ -28,7 +28,6 @@ bool System::Xml::XmlQualifiedName::Equals(SharedPtr<Object> other) override
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlQualifiedName](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

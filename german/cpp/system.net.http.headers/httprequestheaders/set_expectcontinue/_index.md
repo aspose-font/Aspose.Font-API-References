@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue method"
 linktitle: "set_ExpectContinue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue Methode. Legt einen Wert fest, der angibt, ob der ''Expect''-Headerwert ''Continue'' enthält in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue method. Setzt einen Wert, der angibt, ob der Wert des ''Expect''-Headers ''Continue'' enthält, in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.net.http.headers/httprequestheaders/set_expectcontinue/

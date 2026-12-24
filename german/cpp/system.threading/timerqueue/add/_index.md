@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::TimerQueue::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::TimerQueue::Add Methode. Registriert den Timer in der Warteschlange in C++."
 type: docs

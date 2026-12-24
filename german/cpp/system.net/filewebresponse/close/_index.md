@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebresponse/close/
 ## FileWebResponse::Close method
 
 
-Schließt den Antwort-Stream.
+Schließt den Antwort‑Stream.
 
 ```cpp
 void System::Net::FileWebResponse::Close() override

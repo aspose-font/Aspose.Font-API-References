@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_OwnerElement-Methode"
+title: "System::Xml::XmlAttribute::get_OwnerElement Methode"
 linktitle: "get_OwnerElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::get_OwnerElement-Methode. Gibt das XmlElement zurück, zu dem das Attribut in C++ gehört."
+description: "System::Xml::XmlAttribute::get_OwnerElement Methode. Gibt das XmlElement zurück, zu dem das Attribut in C++ gehört."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlattribute/get_ownerelement/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlAttribute::get_OwnerElement()
 
 ### ReturnValue
 
-Das [XmlElement](../../xmlelement/), zu dem das Attribut gehört, oder **nullptr**, wenn dieses Attribut nicht Teil eines [XmlElement](../../xmlelement/) ist.
+Das [XmlElement](../../xmlelement/), zu dem das Attribut gehört, oder **nullptr**, falls dieses Attribut kein Teil eines [XmlElement](../../xmlelement/) ist.
 
 ## Siehe auch
 

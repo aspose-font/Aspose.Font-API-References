@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute Methode"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute Methode. Setzt den Wert für die XmlSchemaAnyAttribute-Komponente des komplexen Typs in C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute Methode. Legt den Wert für die XmlSchemaAnyAttribute-Komponente des komplexen Typs in C++ fest."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml.schema/xmlschemacomplextype/set_anyattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplextype/set_anyattribute/
 ## XmlSchemaComplexType::set_AnyAttribute method
 
 
-Setzt den Wert für die [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) Komponente des komplexen Typs.
+Legt den Wert für die [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) Komponente des komplexen Typs fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)

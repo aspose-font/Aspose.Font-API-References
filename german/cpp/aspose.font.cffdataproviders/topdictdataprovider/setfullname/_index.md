@@ -10,20 +10,20 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullname/
 ## TopDictDataProvider::SetFullName method
 
 
-Setzt den Zeichenkettenwert für das Feld FullName und gibt die mit dem neu gesetzten Zeichenkettenwert verbundene SID zurück.
+Setzt den Zeichenkettenwert für das FullName-Feld und gibt die mit dem neu gesetzten Zeichenkettenwert verbundene SID zurück.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(const System::String &value)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::String | Wert für das Feld FullName |
+| Wert | const System::String\& | Wert für das Feld FullName |
 
 ### ReturnValue
 
-FullName SID(String-Bezeichner)
+FullName SID(String‑Bezeichner)
 
 ## Siehe auch
 

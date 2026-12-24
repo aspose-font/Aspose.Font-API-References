@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmltypecode/
 ## XmlTypeCode enum
 
 
-Stellt die W3C XML [Schema](../) Definition Language (XSD) Schematypen dar.
+Stellt die W3C XML [Schema](../) Definition Language (XSD) Schema-Typen dar.
 
 ```cpp
 enum class XmlTypeCode
@@ -20,18 +20,18 @@ enum class XmlTypeCode
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Keine Typinformationen. |
-| Item | 1 | Ein Element wie ein Knoten oder ein atomarer Wert. |
-| Node | 2 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Document | 3 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Element | 4 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Attribute | 5 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Namensraum | 6 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| ProcessingInstruction | 7 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Comment | 8 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| Text | 9 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| AnyAtomicType | 10 | Jeder atomare Wert einer Union. |
-| UntypedAtomic | 11 | Ein untypisierter atomarer Wert. |
+| None | 0 | Keine Typinformationen. |
+| Element | 1 | Ein Element wie ein Knoten oder ein atomarer Wert. |
+| Knoten | 2 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Document | 3 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Element | 4 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Attribut | 5 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Namensraum | 6 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| ProcessingInstruction | 7 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Comment | 8 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| Text | 9 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| AnyAtomicType | 10 | Jeder atomarer Wert einer Union. |
+| UntypedAtomic | 11 | Ein ungetypter atomarer Wert. |
 | String | 12 | Ein W3C XML [Schema](../)**xs:string** Typ. |
 | Boolean | 13 | Ein W3C XML [Schema](../)**xs:boolean** Typ. |
 | Decimal | 14 | Ein W3C XML [Schema](../)**xs:decimal** Typ. |
@@ -73,8 +73,8 @@ enum class XmlTypeCode
 | UnsignedShort | 50 | Ein W3C XML [Schema](../)**xs:unsignedShort** Typ. |
 | UnsignedByte | 51 | Ein W3C XML [Schema](../)**xs:unsignedByte** Typ. |
 | PositiveInteger | 52 | Ein W3C XML [Schema](../)**xs:positiveInteger** Typ. |
-| YearMonthDuration | 53 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
-| DayTimeDuration | 54 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dazu gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| YearMonthDuration | 53 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
+| DayTimeDuration | 54 | Dieser Wert wird für interne Zwecke verwendet und ist nicht dafür gedacht, direkt aus Ihrem Code verwendet zu werden. |
 
 ## Siehe auch
 

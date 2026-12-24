@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Namespace Feld"
 linktitle: "Namensraum"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap12::Namespace Feld. Der Wert des ''xmlns:soapenv'' Attributs in C++."
+description: "System::Web::Services::Soap12::Namespace Feld. Der Wert des ''xmlns:soapenv''-Attributs in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/soap12/namespace/

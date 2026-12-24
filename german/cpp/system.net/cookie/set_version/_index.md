@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Version-Methode"
+title: "System::Net::Cookie::set_Version Methode"
 linktitle: "set_Version"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_Version-Methode. Setzt den Wert des ''Version''-Attributs in C++."
+description: "System::Net::Cookie::set_Version Methode. Setzt den Wert des ''Version''-Attributs in C++."
 type: docs
 weight: 3900
 url: /de/cpp/system.net/cookie/set_version/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/set_version/
 ## Cookie::set_Version method
 
 
-Setzt den Wert des '[Version](../../../system/version/)'-Attributs.
+Setzt den Wert des '[Version](../../../system/version/)' Attributs.
 
 ```cpp
 void System::Net::Cookie::set_Version(int32_t value)

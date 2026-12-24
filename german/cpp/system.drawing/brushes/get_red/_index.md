@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Red Methode"
 linktitle: "get_Red"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Red Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFF0000 in C++ ist."
+description: "System::Drawing::Brushes::get_Red Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFFF0000 in C++ ist."
 type: docs
 weight: 11400
 url: /de/cpp/system.drawing/brushes/get_red/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_red/
 ## Brushes::get_Red method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FFFF0000 ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFF0000 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Red()

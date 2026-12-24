@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetDaysInYear Methode"
+title: "Methode System::Globalization::JapaneseCalendar::GetDaysInYear"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::GetDaysInYear Methode. Gibt die Anzahl der Tage in einem bestimmten Jahr in C++ zurück."
+description: "Methode System::Globalization::JapaneseCalendar::GetDaysInYear. Gibt die Anzahl der Tage in einem bestimmten Jahr in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/japanesecalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japanesecalendar/getdaysinyear/
 ## JapaneseCalendar::GetDaysInYear(int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Anzahl der Tage im angegebenen Jahr.
 ## JapaneseCalendar::GetDaysInYear(int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetDaysInYear(int year, int era) const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_DashPattern-Methode"
+title: "System::Drawing::Pen::get_DashPattern Methode"
 linktitle: "get_DashPattern"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::get_DashPattern-Methode. Gibt ein Array zurück, das das benutzerdefinierte Strichmuster in einer gestrichelten Linie in C++ angibt."
+description: "System::Drawing::Pen::get_DashPattern Methode. Gibt ein Array zurück, das ein benutzerdefiniertes Strichmuster in einer gestrichelten Linie angibt, in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing/pen/get_dashpattern/

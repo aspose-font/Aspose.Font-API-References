@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension Konstruktor"
 linktitle: "XmlSchemaSimpleContentExtension"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension Konstruktor. Initialisiert eine neue Instanz der XmlSchemaSimpleContentExtension-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension Konstruktor. Initialisiert eine neue Instanz der XmlSchemaSimpleContentExtension‑Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemasimplecontentextension/xmlschemasimplecontentextension/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemasimplecontentextension/xmlschemasimpleco
 ## XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaSimpleContentExtension](../) Klasse.
+Initialisiert eine neue Instanz der [XmlSchemaSimpleContentExtension](../)‑Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleContentExtension::XmlSchemaSimpleContentExtension()

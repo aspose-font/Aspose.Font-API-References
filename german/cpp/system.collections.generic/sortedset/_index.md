@@ -4,13 +4,13 @@ linktitle: "SortedSet"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::SortedSet Klasse. Vorwärtsdeklaration der SortedSet-Klasse in C++."
 type: docs
-weight: 4400
+weight: 4900
 url: /de/cpp/system.collections.generic/sortedset/
 ---
 ## SortedSet class
 
 
-Vorwärtsdeklaration der [SortedSet](./)-Klasse.
+Vorwärtsdeklaration der [SortedSet](./) Klasse.
 
 ```cpp
 template<typename T>class SortedSet : public System::Collections::Generic::BaseSet<T, std::set<T, ComparerAdapter<T>, System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
@@ -24,12 +24,12 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 | [SortedSet](./sortedset/)() | RTTI-Informationen. |
 | [SortedSet](./sortedset/)(int) | Erstellt ein leeres Set mit der angegebenen Kapazität. |
 | [SortedSet](./sortedset/)(const SharedPtr\<IComparer\<T\>\>\&) | Erstellt ein leeres Set, das den angegebenen Gleichheitsvergleich verwendet. |
-| [SortedSet](./sortedset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Erstellt ein [SortedSet](./) basierend auf aufzählbaren Werten. |
+| [SortedSet](./sortedset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Erstellt [SortedSet](./) basierend auf aufzählbaren Werten. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [BaseType](./basetype/) | Vasentyp. |
+| [BaseType](./basetype/) | Vase-Typ. |
 | [ThisPtr](./thisptr/) | Zeigertyp. |
 | [ThisType](./thistype/) | Selbsttyp. |
 ## Hinweise

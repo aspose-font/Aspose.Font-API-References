@@ -2,7 +2,7 @@
 title: "System::Delegate< ReturnType(ArgumentTypes...)>::operator()-Methode"
 linktitle: "operator()"
 second_title: "Aspose.Font für C++"
-description: "System::Delegate< ReturnType(ArgumentTypes...)>::operator()-Methode. Ruft eine Funktion, Methode oder ein Funktionsobjekt auf, auf das das aktuelle Delegate-Objekt zeigt, in C++."
+description: "System::Delegate< ReturnType(ArgumentTypes...)>::operator()-Methode. Ruft eine Funktion, Methode oder ein Funktionsobjekt auf, auf das das aktuelle Delegate-Objekt in C++ zeigt."
 type: docs
 weight: 300
 url: /de/cpp/system/delegate_returntype(argumenttypes...)_/operator()/

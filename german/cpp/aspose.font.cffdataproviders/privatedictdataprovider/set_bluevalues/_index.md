@@ -10,10 +10,10 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluevalues
 ## PrivateDictDataProvider::set_BlueValues method
 
 
-Liest/Schreibt BlueValues.
+Liest/Setzt BlueValues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Siehe auch

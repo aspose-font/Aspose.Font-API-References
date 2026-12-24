@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeheadervalue/rangeheadervalue/
 ## RangeHeaderValue::RangeHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue()
 ## RangeHeaderValue::RangeHeaderValue(Nullable\<int64_t\>, Nullable\<int64_t\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue(Nullable<int64_t> from, Nullable<int64_t> to)
@@ -33,8 +33,8 @@ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue(Nullable<int64_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| from | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beginnen muss. |
-| to | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beendet werden muss. |
+| von | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beginnen muss. |
+| bis | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beendet werden muss. |
 
 ## Siehe auch
 

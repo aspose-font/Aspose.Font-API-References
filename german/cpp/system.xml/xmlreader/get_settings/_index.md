@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_settings/
 ## XmlReader::get_Settings method
 
 
-Gibt das [XmlReaderSettings](../../xmlreadersettings/) Objekt zurück, das verwendet wurde, um diese [XmlReader](../) Instanz zu erstellen.
+Gibt das [XmlReaderSettings](../../xmlreadersettings/)-Objekt zurück, das verwendet wurde, um diese [XmlReader](../)-Instanz zu erstellen.
 
 ```cpp
 virtual SharedPtr<XmlReaderSettings> System::Xml::XmlReader::get_Settings()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlReaderSettings> System::Xml::XmlReader::get_Settings()
 
 ### ReturnValue
 
-Das [XmlReaderSettings](../../xmlreadersettings/) Objekt, das verwendet wurde, um diese Reader‑Instanz zu erstellen. Wenn dieser Reader nicht mit der [XmlReader::Create](../create/)‑Methode erstellt wurde, gibt diese Methode **nullptr** zurück.
+Das [XmlReaderSettings](../../xmlreadersettings/)-Objekt, das verwendet wurde, um diese Reader-Instanz zu erstellen. Wenn dieser Reader nicht mit der [XmlReader::Create](../create/)-Methode erstellt wurde, gibt diese Methode **nullptr** zurück.
 
 ## Siehe auch
 

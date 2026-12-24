@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextreader/get_isdefault/
 ## XmlTextReader::get_IsDefault method
 
 
-Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem im DTD oder Schema definierten Standardwert generiert wurde.
+Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der DTD oder dem Schema definierten Standardwert generiert wurde.
 
 ```cpp
 bool System::Xml::XmlTextReader::get_IsDefault() override

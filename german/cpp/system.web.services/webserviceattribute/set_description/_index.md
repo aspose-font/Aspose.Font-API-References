@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::set_Description-Methode"
+title: "System::Web::Services::WebServiceAttribute::set_Description Methode"
 linktitle: "set_Description"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute::set_Description-Methode. Legt eine Nachricht fest, die die XML-Webservice-Beschreibung in C++ enthält."
+description: "System::Web::Services::WebServiceAttribute::set_Description Methode. Legt eine Nachricht fest, die die XML-Webdienstbeschreibung in C++ enthält."
 type: docs
 weight: 500
 url: /de/cpp/system.web.services/webserviceattribute/set_description/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/set_description/
 ## WebServiceAttribute::set_Description method
 
 
-Legt eine Nachricht fest, die die XML-[Web](../../../system.web/)-Servicebeschreibung enthält.
+Legt eine Nachricht fest, die die XML [Web](../../../system.web/)-Dienstbeschreibung enthält.
 
 ```cpp
 void System::Web::Services::WebServiceAttribute::set_Description(String value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet Konstruktor"
+title: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor"
 linktitle: "XmlSchemaEnumerationFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaEnumerationFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaEnumerationFacet::XmlSchemaEnumerationFacet constructor. Initialisiert eine neue Instanz der XmlSchemaEnumerationFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaenumerationfacet/xmlschemaenumerationfacet/

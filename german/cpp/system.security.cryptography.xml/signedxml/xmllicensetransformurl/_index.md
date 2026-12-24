@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::XmlLicenseTransformUrl Feld"
 linktitle: "XmlLicenseTransformUrl"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlLicenseTransformUrl der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlLicenseTransformUrl-Feld der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 4300
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmllicensetransformurl/

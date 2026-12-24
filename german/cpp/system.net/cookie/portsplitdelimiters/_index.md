@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/portsplitdelimiters/
 ## PortSplitDelimiters field
 
 
-Das Array, das Trennzeichen für die Werte des Attributs 'Port' enthält.
+Das Array, das Trennzeichen für die Werte des 'Port'-Attributs enthält.
 
 ```cpp
 static System::ArrayPtr<char16_t> System::Net::Cookie::PortSplitDelimiters

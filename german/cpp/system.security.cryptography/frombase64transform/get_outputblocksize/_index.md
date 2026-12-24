@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize Methode"
 linktitle: "get_OutputBlockSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize Methode. Blockgröße der Ausgabe in C++."
+description: "System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize Methode. Ausgabeblockgröße in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography/frombase64transform/get_outputblocksize/
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::FromBase64Transform::get_OutputBlockSize
 
 ### ReturnValue
 
-Anzahl der Bytes im Ausgabeblock.
+Anzahl der Bytes im Ausgabe-Block.
 
 ## Siehe auch
 

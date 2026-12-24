@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::set_Style Methode"
+title: "Aspose::Font::Ttf::TtfFont::set_Style method"
 linktitle: "set_Style"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfFont::set_Style Methode. Ruft den Font-Stil ab oder legt ihn fest. Dies ist ein Rohzeichenkettenwert, der von einer Font-Datei in C++ bereitgestellt wird."
+description: "Aspose::Font::Ttf::TtfFont::set_Style method. Liest oder setzt den Schriftstil. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei in C++ bereitgestellt wird."
 type: docs
 weight: 2300
 url: /de/cpp/aspose.font.ttf/ttffont/set_style/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffont/set_style/
 ## TtfFont::set_Style method
 
 
-Ruft den [Font](../../../aspose.font/font/) Stil ab oder legt ihn fest. Dies ist ein Rohzeichenkettenwert, der von einer [Font](../../../aspose.font/font/) Datei bereitgestellt wird.
+Liest oder setzt den Stil der [Font](../../../aspose.font/font/). Dies ist ein Rohzeichenkettenwert, der von der [Font](../../../aspose.font/font/) Datei bereitgestellt wird.
 
 ```cpp
 void Aspose::Font::Ttf::TtfFont::set_Style(System::String value) override

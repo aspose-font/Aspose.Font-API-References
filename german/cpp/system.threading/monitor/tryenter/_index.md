@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Monitor::TryEnter Methode"
+title: "System::Threading::Monitor::TryEnter method"
 linktitle: "TryEnter"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Monitor::TryEnter Methode. Versucht, eine exklusive Sperre für das angegebene Objekt zu erwerben. Nicht in C++ implementiert."
+description: "System::Threading::Monitor::TryEnter method. Versucht, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht in C++ implementiert."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/monitor/tryenter/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/monitor/tryenter/
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&) method
 
 
-Versucht, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert.
+Versucht, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
@@ -20,14 +20,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj)
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, int32_t) method
 
 
-Versucht, für die angegebene Anzahl von Millisekunden, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert.
+Versucht, für die angegebene Anzahl von Millisekunden, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, int32_t millisecondsTimeout)
@@ -37,14 +36,13 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, i
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const SharedPtr\<Object\>\&, TimeSpan) method
 
 
-Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben Nicht implementiert.
+Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben. Nicht implementiert.
 
 ```cpp
 static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, TimeSpan timeout)
@@ -54,7 +52,6 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, T
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
@@ -62,7 +59,7 @@ static bool System::Threading::Monitor::TryEnter(const SharedPtr<Object> &obj, T
 ## Monitor::TryEnter(const System::SharedPtr\<Object\>\&, bool\&) method
 
 
-Versucht, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
+Versucht, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
 
 ```cpp
 static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object> &obj, bool &lockTaken)
@@ -71,14 +68,13 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const System::SharedPtr\<Object\>\&, int32_t, bool\&) method
 
 
-Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
+Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
 
 ```cpp
 static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object> &obj, int32_t millisecondsTimeout, bool &lockTaken)
@@ -87,14 +83,13 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::TryEnter(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) method
 
 
-Versucht, für die angegebene Zeitdauer, eine exklusive Sperre für das angegebene Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
+Versucht, für die angegebene Zeitdauer, eine exklusive Sperre auf dem angegebenen Objekt zu erwerben und setzt atomar einen Wert, der angibt, ob die Sperre übernommen wurde.
 
 ```cpp
 static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object> &obj, TimeSpan timeout, bool &lockTaken)
@@ -103,7 +98,6 @@ static void System::Threading::Monitor::TryEnter(const System::SharedPtr<Object>
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)

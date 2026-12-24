@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData method"
 linktitle: "VerifyData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData Methode. Prüft die Datensignatur in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData method. Überprüft die Datensignatur in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/verifydata/
@@ -19,19 +19,18 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyData(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Daten](../../../system.data/) zur Überprüfung der Signatur. |
-| halg | const SharedPtr\<Object\>\& | Hash-Algorithmus zur Verwendung. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) zum Prüfen der Signatur für. |
+| halg | const SharedPtr\<Object\>\& | Hash-Algorithmus, der verwendet werden soll. |
 | Signatur | const ByteArrayPtr\& | Signatur wie empfangen. |
 
 ### ReturnValue
 
-True, wenn die Signatur gültig ist, false sonst.
+True, wenn die Signatur gültig ist, sonst false.
 
 ## Siehe auch
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

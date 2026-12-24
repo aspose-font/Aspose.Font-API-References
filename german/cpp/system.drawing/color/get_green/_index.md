@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Green-Methode"
+title: "System::Drawing::Color::get_Green Methode"
 linktitle: "get_Green"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_Green-Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF008000 in C++ ist."
+description: "System::Drawing::Color::get_Green Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF008000 ist, in C++."
 type: docs
 weight: 7300
 url: /de/cpp/system.drawing/color/get_green/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Green()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

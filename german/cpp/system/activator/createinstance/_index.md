@@ -1,8 +1,8 @@
 ---
-title: "System::Activator::CreateInstance-Methode"
+title: "System::Activator::CreateInstance Methode"
 linktitle: "CreateInstance"
 second_title: "Aspose.Font für C++"
-description: "System::Activator::CreateInstance-Methode. Erstellt eine Instanz des angegebenen Typs mithilfe des parameterlosen Konstruktors dieses Typs in C++."
+description: "System::Activator::CreateInstance Methode. Erstellt eine Instanz des angegebenen Typs mithilfe des parameterlosen Konstruktors dieses Typs in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/activator/createinstance/

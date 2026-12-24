@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode-Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode‑Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode-Methode. Ermittelt den Hashcode für einen beliebigen Typ. Ruft Object::GetHashCode() auf, um dies in C++ zu tun."
+description: "System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode‑Methode. Ermittelt den Hashcode für einen beliebigen Typ. Ruft dazu Object::GetHashCode() in C++ auf."
 type: docs
 weight: 100
 url: /de/cpp/system.runtime.compilerservices/runtimehelpers/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.runtime.compilerservices/runtimehelpers/gethashcode/
 ## RuntimeHelpers::GetHashCode method
 
 
-Ermittelt den Hashcode für einen beliebigen Typ. Ruft [Object::GetHashCode()](../../../system/object/gethashcode/) auf, um dies zu tun.
+Ermittelt den Hashcode für einen beliebigen Typ. Ruft dazu [Object::GetHashCode()](../../../system/object/gethashcode/) auf.
 
 ```cpp
 template<typename T> static int System::Runtime::CompilerServices::RuntimeHelpers::GetHashCode(SmartPtr<T> const &obj)

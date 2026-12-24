@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/getformat/
 ## CultureInfo::GetFormat method
 
 
-Liefert ein Formatobjekt für einen bestimmten Typ.
+Gibt ein Formatobjekt für einen bestimmten Typ zurück.
 
 ```cpp
 SharedPtr<Object> System::Globalization::CultureInfo::GetFormat(const TypeInfo &format_type) override
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Globalization::CultureInfo::GetFormat(const TypeInfo &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| format_type | const TypeInfo\& | Typ des Formatobjekts. |
+| format_type | const TypeInfo\& | Format-Objekttyp. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Format-Info-Objekt oder null, falls nicht gefunden.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

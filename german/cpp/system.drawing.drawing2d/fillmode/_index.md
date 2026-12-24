@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::FillMode Enum"
+title: "System::Drawing::Drawing2D::FillMode‑Enum"
 linktitle: "FillMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::FillMode Enum. Gibt an, wie das Innere eines geschlossenen Pfades in C++ gefüllt wird."
+description: "System::Drawing::Drawing2D::FillMode‑Enum. Gibt an, wie das Innere eines geschlossenen Pfads in C++ gefüllt wird."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing.drawing2d/fillmode/
@@ -20,7 +20,7 @@ enum class FillMode
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Alternate | 0 | Alternate Füllmodus. |
+| Alternate | 0 | Alternativer Füllmodus. |
 | Winding | 1 |  |
 
 ## Siehe auch

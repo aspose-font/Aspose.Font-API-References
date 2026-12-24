@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount Methode"
+title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount-Methode"
 linktitle: "get_AxisValueCount"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount Methode. Gibt die Anzahl der Achsenwerttabellen in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount-Methode. Gibt die Anzahl der Achsenwerttabellen in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluecount/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/get_axisvaluecount/
 ## TtfStatTable::get_AxisValueCount method
 
 
-Gibt die Anzahl der Achsenwerttabellen zurück.
+Gibt die Anzahl der Axis-Value-Tables zurück.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::get_AxisValueCount()

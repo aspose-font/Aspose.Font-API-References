@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute-Methode"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute Methode"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute-Methode. Gibt den Wert für die XmlSchemaAnyAttribute-Komponente des komplexen Typs in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AnyAttribute Methode. Gibt den Wert für die XmlSchemaAnyAttribute-Komponente des komplexen Typs in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemacomplextype/get_anyattribute/

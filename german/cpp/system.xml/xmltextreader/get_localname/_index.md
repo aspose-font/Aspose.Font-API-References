@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_LocalName Methode"
+title: "System::Xml::XmlTextReader::get_LocalName-Methode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_LocalName Methode. Gibt den lokalen Namen des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlTextReader::get_LocalName-Methode. Gibt den lokalen Namen des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmltextreader/get_localname/

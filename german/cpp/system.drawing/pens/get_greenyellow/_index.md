@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_GreenYellow Methode"
+title: "System::Drawing::Pens::get_GreenYellow-Methode"
 linktitle: "get_GreenYellow"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_GreenYellow Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFADFF2F in C++ hat."
+description: "System::Drawing::Pens::get_GreenYellow-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFADFF2F in C++ hat."
 type: docs
 weight: 5300
 url: /de/cpp/system.drawing/pens/get_greenyellow/

@@ -10,17 +10,17 @@ url: /de/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 ## FontSpecificEncodings::RegisterEncoding method
 
 
-Registriert Kodierung für verbraucherbewusste Fonts.
+Codierung für verbraucherbewusste Schriftarten registrieren.
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) Name. |
-| encoding | System::ArrayPtr\<System::String\> | Kodierung. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) Name. |
+| encoding | const System::ArrayPtr\<System::String\>\& | Kodierung. |
 
 ## Siehe auch
 

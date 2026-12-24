@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecontainer/get_capacity/
 ## CookieContainer::get_Capacity method
 
 
-Liefert die Kapazität der Sammlung.
+Ermittelt die Kapazität der Sammlung.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_Capacity()

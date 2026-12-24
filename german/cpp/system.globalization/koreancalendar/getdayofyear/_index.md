@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/koreancalendar/getdayofyear/
 ## KoreanCalendar::GetDayOfYear method
 
 
-Liefert den Tag des Jahres für den angegebenen Zeitpunkt.
+Ermittelt den Tag des Jahres für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDayOfYear(DateTime time) const override
@@ -23,7 +23,7 @@ int System::Globalization::KoreanCalendar::GetDayOfYear(DateTime time) const ove
 
 ### ReturnValue
 
-Tag des Jahres im übergebenen Zeitpunkt.
+Tag des Jahres zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

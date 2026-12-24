@@ -1,16 +1,16 @@
 ---
-title: "System::DynamicWeakPtr-Klasse"
+title: "Klasse System::DynamicWeakPtr"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr-Klasse. Smart-Pointer-Klasse, die die Zeigermodi der Template-Argumente des gespeicherten Objekts verfolgt und nach jeder Zuweisung aktualisiert. Dieser Typ ist ein Zeiger, um die Löschung anderer Objekte zu verwalten. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz übergeben werden in C++."
+description: "Klasse System::DynamicWeakPtr. Smart‑Pointer‑Klasse, die die Zeigermodi der Template‑Argumente des gespeicherten Objekts verfolgt und nach jeder Zuweisung aktualisiert. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack allokiert und in C++ an Funktionen entweder per Wert oder per const‑Referenz übergeben werden."
 type: docs
-weight: 2200
+weight: 2400
 url: /de/cpp/system/dynamicweakptr/
 ---
 ## DynamicWeakPtr class
 
 
-Smart‑Pointer‑Klasse, die die Zeigermodi von Template‑Argumenten des gespeicherten Objekts verfolgt und nach jeder Zuweisung aktualisiert. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und per Wert oder als const‑Referenz an Funktionen übergeben werden.
+Smart‑Pointer‑Klasse, die die Zeigermodi von Template‑Argumenten des gespeicherten Objekts verfolgt und nach jeder Zuweisung aktualisiert. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const‑Referenz übergeben werden.
 
 ```cpp
 template<typename T,SmartPtrMode,unsigned int ...>class DynamicWeakPtr : public System::SmartPtr<T>
@@ -20,8 +20,8 @@ template<typename T,SmartPtrMode,unsigned int ...>class DynamicWeakPtr : public 
 | Parameter | Beschreibung |
 | --- | --- |
 | Pointee | Typ. |
-| trunkMode | Modus des Smart-Pointers selbst, shared oder weak. |
-| weakLeafs | Indizes der Template-Argumente des gespeicherten Typs, die auf den Weak-Pointer-Modus gesetzt werden sollen. |
+| trunkMode | Modus des Smart Pointers selbst, shared oder weak. |
+| weakLeafs | Indizes der Template‑Argumente des gespeicherten Typs, die auf den Weak‑Pointer‑Modus gesetzt werden sollen. |
 ## Nested classes
 
 * Class [Reference](./reference/)
@@ -29,24 +29,24 @@ template<typename T,SmartPtrMode,unsigned int ...>class DynamicWeakPtr : public 
 
 | Methode | Beschreibung |
 | --- | --- |
-| [DynamicWeakPtr](./dynamicweakptr/)(std::nullptr_t) | Erstellt einen Null-Smart-Pointer. |
-| [DynamicWeakPtr](./dynamicweakptr/)(Pointee_ *) | Erstellt einen Smart-Pointer, der auf das gegebene Objekt zeigt. |
-| [DynamicWeakPtr](./dynamicweakptr/)(const SmartPtr_\&) | Kopiert Smart-Pointer. |
-| [DynamicWeakPtr](./dynamicweakptr/)(const SmartPtr\<Q\>\&) | Kopiert Smart-Pointer. |
-| [DynamicWeakPtr](./dynamicweakptr/)(const DynamicWeakPtr_\&) | Kopiert Smart-Pointer. |
-| [DynamicWeakPtr](./dynamicweakptr/)(SmartPtr_\&&) | Move-konstruiert Smart-Pointer. |
-| [operator=](./operator=/)(SmartPtr_\&&) | Move-zuweist Smart-Pointer. |
-| [operator=](./operator=/)(const SmartPtr_\&) | Copy-zuweist Smart-Pointer. |
-| [operator=](./operator=/)(const SmartPtr\<Q\>\&) | Copy-zuweist Smart-Pointer. |
+| [DynamicWeakPtr](./dynamicweakptr/)(std::nullptr_t) | Erstellt einen null Smart Pointer. |
+| [DynamicWeakPtr](./dynamicweakptr/)(Pointee_ *) | Erstellt einen Smart Pointer, der auf das gegebene Objekt zeigt. |
+| [DynamicWeakPtr](./dynamicweakptr/)(const SmartPtr_\&) | Kopiert einen Smart Pointer. |
+| [DynamicWeakPtr](./dynamicweakptr/)(const SmartPtr\<Q\>\&) | Kopiert einen Smart Pointer. |
+| [DynamicWeakPtr](./dynamicweakptr/)(const DynamicWeakPtr_\&) | Kopiert einen Smart Pointer. |
+| [DynamicWeakPtr](./dynamicweakptr/)(SmartPtr_\&&) | Move‑konstruiert einen Smart Pointer. |
+| [operator=](./operator=/)(SmartPtr_\&&) | Move‑zuweist einen Smart Pointer. |
+| [operator=](./operator=/)(const SmartPtr_\&) | Kopiert zuweist einen Smart Pointer. |
+| [operator=](./operator=/)(const SmartPtr\<Q\>\&) | Kopiert zuweist einen Smart Pointer. |
 | [operator=](./operator=/)(typename SmartPtr_::Pointee_ *) | Weist Smart-Pointer zu. |
-| [operator=](./operator=/)(std::nullptr_t) | Setzt Smart-Pointer auf Null. |
-| [operator==](./operator==/)(std::nullptr_t) const | Überprüft, ob der Smart-Pointer null ist. |
+| [operator=](./operator=/)(std::nullptr_t) | Setzt Smart-Pointer auf null. |
+| [operator==](./operator==/)(std::nullptr_t) const | Prüft, ob der Smart-Pointer null ist. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [DynamicWeakPtr_](./dynamicweakptr_/) | Alias für den eigenen Typ. |
-| [Pointee_](./pointee_/) | Typ, auf den gezeigt wird. |
+| [DynamicWeakPtr_](./dynamicweakptr_/) | Selbsttyp-Alias. |
+| [Pointee_](./pointee_/) | Pointee-Typ-Alias. |
 | [SmartPtr_](./smartptr_/) | [SmartPtr](../smartptr/) Basisklassen-Alias. |
 
 ## Siehe auch

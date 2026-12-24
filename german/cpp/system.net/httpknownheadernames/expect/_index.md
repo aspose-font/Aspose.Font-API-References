@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Expect Feld"
 linktitle: "Expect"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Expect Feld. Der ''Expect''-Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::Expect Feld. Der ''Expect'' Header-Name in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.net/httpknownheadernames/expect/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseLunisolarCalendar::GetYear Methode"
+title: "System::Globalization::JapaneseLunisolarCalendar::GetYear-Methode"
 linktitle: "GetYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetYear Methode. Gibt das Jahr für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::JapaneseLunisolarCalendar::GetYear-Methode. Gibt das Jahr für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/japaneselunisolarcalendar/getyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japaneselunisolarcalendar/getyear/
 ## JapaneseLunisolarCalendar::GetYear method
 
 
-Ermittelt das Jahr für den angegebenen Zeitpunkt.
+Liefert das Jahr für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::JapaneseLunisolarCalendar::GetYear(DateTime time) const override

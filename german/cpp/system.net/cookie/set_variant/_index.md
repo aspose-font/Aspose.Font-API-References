@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Variant Methode"
 linktitle: "set_Variant"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_Variant Methode. Legt die Spezifikation des Cookies in C++ fest."
+description: "System::Net::Cookie::set_Variant Methode. Setzt die Spezifikation des cookie''s in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.net/cookie/set_variant/

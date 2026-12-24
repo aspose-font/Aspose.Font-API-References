@@ -42,8 +42,8 @@ static double System::Globalization::CharUnicodeInfo::GetNumericValue(const Stri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | Die Zeichenkette, die das Unicode-Zeichen enthält. |
-| Index | int | Der Index des Unicode-Zeichens. |
+| str | const String\& | Die Zeichenkette, die das Unicode‑Zeichen enthält. |
+| Index | int | Der Index des Unicode‑Zeichens. |
 
 ### ReturnValue
 

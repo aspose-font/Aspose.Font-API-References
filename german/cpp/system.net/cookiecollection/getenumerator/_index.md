@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieCollection::GetEnumerator Methode. Gibt den Enumerator in C++ zurück."
+description: "System::Net::CookieCollection::GetEnumerator method. Ruft den Enumerator in C++ ab."
 type: docs
 weight: 700
 url: /de/cpp/system.net/cookiecollection/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/getenumerator/
 ## CookieCollection::GetEnumerator method
 
 
-Gibt Enumerator zurück.
+Ruft den Enumerator ab.
 
 ```cpp
 System::SharedPtr<Collections::Generic::IEnumerator<System::SharedPtr<Cookie>>> System::Net::CookieCollection::GetEnumerator() override
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<System::SharedPtr<Cookie>>> 
 
 ### ReturnValue
 
-Zeiger auf das neu erstellte Enumerator‑Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
+Zeiger auf das neu erstellte Enumerator-Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::MapToIPv6-Methode"
+title: "System::Net::IPAddress::MapToIPv6 Methode"
 linktitle: "MapToIPv6"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::MapToIPv6-Methode. Mappt die Adresse auf die IPv6-Adresse in C++."
+description: "System::Net::IPAddress::MapToIPv6 Methode. Wandelt die Adresse in die IPv6-Adresse in C++ um."
 type: docs
 weight: 1400
 url: /de/cpp/system.net/ipaddress/maptoipv6/
@@ -24,7 +24,6 @@ Die entsprechende IPv6-Adresse.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

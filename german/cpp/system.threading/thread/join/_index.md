@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Join-Methode"
+title: "System::Threading::Thread::Join Methode"
 linktitle: "Join"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::Join-Methode. Verbindet den verwalteten Thread. Führt bei Bedarf unbegrenztes Warten in C++ aus."
+description: "System::Threading::Thread::Join Methode. Wartet auf den verwalteten Thread. Führt bei Bedarf unbegrenztes Warten in C++ aus."
 type: docs
 weight: 1400
 url: /de/cpp/system.threading/thread/join/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/join/
 ## Thread::Join() method
 
 
-Wartet auf den verwalteten Thread. Führt bei Bedarf unbegrenztes Warten aus.
+Tritt dem verwalteten Thread bei. Führt bei Bedarf unbegrenztes Warten aus.
 
 ```cpp
 void System::Threading::Thread::Join()
@@ -24,7 +24,7 @@ void System::Threading::Thread::Join()
 ## Thread::Join(int) method
 
 
-Wartet auf den verwalteten Thread. Führt begrenztes Warten aus.
+Tritt dem verwalteten Thread bei. Führt begrenztes Warten aus.
 
 ```cpp
 bool System::Threading::Thread::Join(int millisecondsTimeout)
@@ -33,11 +33,11 @@ bool System::Threading::Thread::Join(int millisecondsTimeout)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| millisecondsTimeout | int | Wartezeit-Timeout in Millisekunden. |
+| millisecondsTimeout | int | Wartezeitlimit in Millisekunden. |
 
 ### ReturnValue
 
-Wahr, wenn der Thread erfolgreich verbunden wurde, falsch, wenn das Timeout überschritten wurde.
+True, wenn der Thread erfolgreich beigetreten ist, false, wenn das Zeitlimit überschritten wurde.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ Wahr, wenn der Thread erfolgreich verbunden wurde, falsch, wenn das Timeout übe
 ## Thread::Join(TimeSpan) method
 
 
-Wartet auf den verwalteten Thread. Führt begrenztes Warten aus.
+Tritt dem verwalteten Thread bei. Führt begrenztes Warten aus.
 
 ```cpp
 bool System::Threading::Thread::Join(TimeSpan timeout)
@@ -56,11 +56,11 @@ bool System::Threading::Thread::Join(TimeSpan timeout)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| timeout | TimeSpan | Ein [TimeSpan](../../../system/timespan/) festgelegt auf die Zeit, die gewartet werden soll, bis der Thread beendet ist. |
+| timeout | TimeSpan | Ein [TimeSpan](../../../system/timespan/) festgelegt auf die Zeitdauer, die gewartet werden soll, bis der Thread beendet ist. |
 
 ### ReturnValue
 
-Wahr, wenn der Thread erfolgreich verbunden wurde, falsch, wenn das Timeout überschritten wurde.
+True, wenn der Thread erfolgreich beigetreten ist, false, wenn das Zeitlimit überschritten wurde.
 
 ## Siehe auch
 

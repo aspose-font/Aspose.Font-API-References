@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Region::Transform-Methode"
-linktitle: "Transformation"
+linktitle: "Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Transform-Methode. Transformiert diese Region mit der angegebenen Matrix in C++."
+description: "System::Drawing::Region::Transform-Methode. Transformiert diesen Bereich mit der angegebenen Matrix in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/region/transform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/transform/
 ## Region::Transform(const SharedPtr\<Drawing2D::Matrix\>\&) method
 
 
-Transformiert diese Region mittels der angegebenen Matrix.
+Transformiert diese Region mit der angegebenen Matrix.
 
 ```cpp
 void System::Drawing::Region::Transform(const SharedPtr<Drawing2D::Matrix> &matrix)
@@ -31,7 +31,7 @@ void System::Drawing::Region::Transform(const SharedPtr<Drawing2D::Matrix> &matr
 ## Region::Transform(const SkMatrix\&) method
 
 
-Transformiert diese Region mittels der angegebenen Matrix.
+Transformiert diese Region mit der angegebenen Matrix.
 
 ```cpp
 void System::Drawing::Region::Transform(const SkMatrix &matrix)

@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::Escape Methode"
 linktitle: "Escape"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::Escape Methode. Escaped Zeichen in einer XML-Zeichenkette in C++."
+description: "System::Security::SecurityElement::Escape Methode. Escapet Zeichen in einer XML-Zeichenkette in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.security/securityelement/escape/

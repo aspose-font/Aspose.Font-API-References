@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/clearaxisvaluetables/
 ## TtfStatTable::ClearAxisValueTables method
 
 
-Entfernt alle Achsenwerttabellen aus der Tabelle.
+Entfernt alle Axis-Value-Tables aus der Tabelle.
 
 ```cpp
 void Aspose::Font::TtfTables::TtfStatTable::ClearAxisValueTables()

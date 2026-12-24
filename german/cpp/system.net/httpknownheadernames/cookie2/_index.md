@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Cookie2 Feld"
 linktitle: "Cookie2"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Cookie2 Feld. Der ''Cookie2'' Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::Cookie2 Feld. Der ''Cookie2'' Header-Name in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.net/httpknownheadernames/cookie2/

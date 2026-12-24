@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::StringInfo::get_String Methode"
+title: "System::Globalization::StringInfo::get_String-Methode"
 linktitle: "get_String"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::StringInfo::get_String Methode. Gibt den Wert des StringInfo‑Objekts in C++ zurück."
+description: "System::Globalization::StringInfo::get_String-Methode. Gibt den Wert des StringInfo-Objekts in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.globalization/stringinfo/get_string/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/stringinfo/get_string/
 ## StringInfo::get_String method
 
 
-Gibt den Wert des [StringInfo](../) Objekts zurück.
+Gibt den Wert des [StringInfo](../)-Objekts zurück.
 
 ```cpp
 String System::Globalization::StringInfo::get_String() const

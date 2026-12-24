@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_currencypositivepattern/
 ## NumberFormatInfo::get_CurrencyPositivePattern method
 
 
-Gibt das positive Währungsmuster zurück.
+Liefert das positive Währungsformat.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern() const
@@ -19,7 +19,7 @@ int System::Globalization::NumberFormatInfo::get_CurrencyPositivePattern() const
 
 ### ReturnValue
 
-Index des Musters im Array {"$n", "n$", "$ n", "n $"}, wobei "n" die Zahl und "$" das Währungssymbol ist.
+[Index](../../../system/index/) of the pattern in array {"$n", "n$", "$ n", "n $"}, where "n" is number and "$" is currency symbol.
 
 ## Siehe auch
 

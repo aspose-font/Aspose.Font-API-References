@@ -2,7 +2,7 @@
 title: "System::Console::get_Error Methode"
 linktitle: "get_Error"
 second_title: "Aspose.Font für C++"
-description: "System::Console::get_Error Methode. Gibt einen Shared Pointer zurück, der auf das Objekt zeigt, das den Standardfehlerstrom in C++ repräsentiert."
+description: "System::Console::get_Error Methode. Gibt einen SharedPointer zurück, der auf das Objekt zeigt, das den Standardfehlerstrom in C++ repräsentiert."
 type: docs
 weight: 200
 url: /de/cpp/system/console/get_error/
@@ -10,7 +10,7 @@ url: /de/cpp/system/console/get_error/
 ## Console::get_Error method
 
 
-Gibt einen Shared‑Pointer zurück, der auf das Objekt zeigt, das den Standardfehlerstream repräsentiert.
+Gibt einen Shared Pointer zurück, der auf das Objekt zeigt, das den Standardfehlerstream darstellt.
 
 ```cpp
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Error()

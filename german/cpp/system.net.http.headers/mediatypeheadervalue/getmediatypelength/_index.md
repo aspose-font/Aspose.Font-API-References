@@ -21,7 +21,7 @@ static int32_t System::Net::Http::Headers::MediaTypeHeaderValue::GetMediaTypeLen
 | --- | --- | --- |
 | Eingabe | String | Ein zu parsender String. |
 | startIndex | int32_t | Eine Startposition für das Parsen. |
-| mediaTypeCreator | HeaderFunc\<System::SharedPtr\<MediaTypeHeaderValue\>\> | Der Delegat, der verwendet wird, um Instanzen der [MediaTypeHeaderValue](../)-Klasse zu erstellen. |
+| mediaTypeCreator | HeaderFunc\<System::SharedPtr\<MediaTypeHeaderValue\>\> | Der Delegat, der zum Erzeugen von Instanzen der [MediaTypeHeaderValue](../)-Klasse verwendet wird. |
 | parsedValue | System::SharedPtr\<MediaTypeHeaderValue\>\& | Eine Instanz, in der ein geparstes Objekt zugewiesen wird. |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ Gibt die Länge eines geparsten Teilstrings zurück, andernfalls 0.
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

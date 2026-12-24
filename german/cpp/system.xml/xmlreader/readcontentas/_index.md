@@ -20,16 +20,15 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Der Typ des zurückzugebenden Werts. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) Objekt, das verwendet wird, um alle Namespace‑Präfixe im Zusammenhang mit Typkonvertierung aufzulösen. Zum Beispiel kann dies verwendet werden, wenn ein [XmlQualifiedName](../../xmlqualifiedname/) Objekt in einen **xs:string** konvertiert wird. Dieser Wert kann **nullptr** sein. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Ein [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) Objekt, das verwendet wird, um alle Namespace‑Präfixe im Zusammenhang mit Typkonvertierung aufzulösen. Zum Beispiel kann dies beim Konvertieren eines [XmlQualifiedName](../../xmlqualifiedname/) Objekts zu einem **xs:string** verwendet werden. Dieser Wert kann **nullptr** sein. |
 
 ### ReturnValue
 
-Der zusammengeführte Textinhalt oder Attributwert, der in den angeforderten Typ konvertiert wurde.
+Der zusammengefügte Textinhalt oder Attributwert, der in den angeforderten Typ konvertiert wurde.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)

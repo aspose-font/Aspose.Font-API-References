@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::GetAttribute-Methode"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::GetAttribute-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie den Wert des Attributs mit dem angegebenen Index in C++ zurück."
+description: "System::Xml::XmlReader::GetAttribute-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie den Wert des Attributs mit dem angegebenen Index in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.xml/xmlreader/getattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/getattribute/
 ## XmlReader::GetAttribute(int32_t) method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den Wert des Attributs mit dem angegebenen Index zurück.
+Wird in einer abgeleiteten Klasse überschrieben, liefert den Wert des Attributs mit dem angegebenen Index.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
@@ -23,7 +23,7 @@ virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
 
 ### ReturnValue
 
-Der Wert des angegebenen Attributs. Diese Methode verschiebt den Reader nicht.
+Der Wert des angegebenen Attributs. Diese Methode bewegt den Reader nicht.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Der Wert des angegebenen Attributs. Diese Methode verschiebt den Reader nicht.
 ## XmlReader::GetAttribute(String) method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie den Wert des Attributs mit dem angegebenen [XmlReader::get_Name](../get_name/) zurück.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie den Wert des Attributs mit dem angegebenen [XmlReader::get_Name](../get_name/)-Wert.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name)=0
@@ -58,7 +58,7 @@ Der Wert des angegebenen Attributs. Wenn das Attribut nicht gefunden wird oder d
 ## XmlReader::GetAttribute(String, String) method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie den Wert des Attributs mit den angegebenen [XmlReader::get_LocalName](../get_localname/) und [XmlReader::get_NamespaceURI](../get_namespaceuri/) zurück.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie den Wert des Attributs mit den angegebenen [XmlReader::get_LocalName](../get_localname/)- und [XmlReader::get_NamespaceURI](../get_namespaceuri/)-Werten.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name, String namespaceURI)=0

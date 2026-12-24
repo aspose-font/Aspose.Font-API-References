@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator Methode"
+title: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator-Methode"
 linktitle: "get_PercentGroupSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator Methode. Ermittelt das Gruppentrennzeichen in Prozentwerten in C++."
+description: "System::Globalization::NumberFormatInfo::get_PercentGroupSeparator-Methode. Gibt das Gruppentrennzeichen für Prozentwerte in C++ zurück."
 type: docs
 weight: 2300
 url: /de/cpp/system.globalization/numberformatinfo/get_percentgroupseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_percentgroupseparator/
 ## NumberFormatInfo::get_PercentGroupSeparator method
 
 
-Gibt das Gruppentrennzeichen in Prozentwerten zurück.
+Ermittelt das Gruppentrennzeichen in Prozentwerten.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PercentGroupSeparator() const

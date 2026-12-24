@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PageSettings::get_PrinterResolution‑Methode"
+title: "System::Drawing::Printing::PageSettings::get_PrinterResolution Methode"
 linktitle: "get_PrinterResolution"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PageSettings::get_PrinterResolution‑Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Printing::PageSettings::get_PrinterResolution Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.printing/pagesettings/get_printerresolution/

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::ConfigureAwait Methode"
+title: "System::Threading::Tasks::Task::ConfigureAwait-Methode"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::ConfigureAwait Methode. Konfiguriert, wie Await-Operationen für diese Aufgabe in Bezug auf die Kontextaufnahme in C++ sich verhalten sollen."
+description: "System::Threading::Tasks::Task::ConfigureAwait-Methode. Legt fest, wie Await-Operationen für diese Aufgabe in Bezug auf die Kontextübernahme in C++ verhalten sollen."
 type: docs
 weight: 700
 url: /de/cpp/system.threading.tasks/task/configureawait/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/task/configureawait/
 ## Task::ConfigureAwait method
 
 
-Konfiguriert, wie Await-Operationen für diese Aufgabe in Bezug auf die Kontextaufnahme verhalten sollen.
+Konfiguriert, wie Await‑Aufrufe auf dieser Aufgabe sich hinsichtlich der Kontextübernahme verhalten sollen.
 
 ```cpp
 Runtime::CompilerServices::ConfiguredTaskAwaitable System::Threading::Tasks::Task::ConfigureAwait(bool continueOnCapturedContext) const

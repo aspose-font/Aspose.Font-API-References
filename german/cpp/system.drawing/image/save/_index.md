@@ -1,10 +1,10 @@
 ---
 title: "System::Drawing::Image::Save Methode"
-linktitle: "Save"
+linktitle: "Speichern"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::Save Methode. Speichert das durch das aktuelle Objekt dargestellte Bild in den angegebenen Stream unter Verwendung des angegebenen Encoders und der Encoder-Parameter in C++."
+description: "System::Drawing::Image::Save Methode. Speichert das vom aktuellen Objekt dargestellte Bild in den angegebenen Stream unter Verwendung des angegebenen Encoders und der Encoder‑Parameter in C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /de/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
@@ -21,7 +21,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 | --- | --- | --- |
 | Stream | const SharedPtr\<System::IO::Stream\>\& | Ein Stream, in den das Bild gespeichert wird |
 | Encoder | const Imaging::ImageCodecInfoPtr\& | Der zu verwendende Encoder |
-| encoder_params | const Imaging::EncoderParametersPtr\& | Die Parameter des zu verwendenden Encoders |
+| encoder_params | const Imaging::EncoderParametersPtr\& | Die Parameter des Encoders, die verwendet werden |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::set_RequestMessage Methode"
 linktitle: "set_RequestMessage"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::set_RequestMessage Methode. Setzt die HTTP-Anforderungsnachricht in C++."
+description: "System::Net::Http::HttpResponseMessage::set_RequestMessage Methode. Legt die HTTP-Anforderungsnachricht in C++ fest."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http/httpresponsemessage/set_requestmessage/

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag Methode"
 linktitle: "get_ETag"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag Methode. Holt einen Wert des ''ETag''-Headers in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_ETag Methode. Erhält einen Wert des ''ETag''-Headers in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_etag/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpresponseheaders/get_etag/
 ## HttpResponseHeaders::get_ETag method
 
 
-Gibt einen Wert des 'ETag'-Headers zurück.
+Ermittelt einen Wert des 'ETag'-Headers.
 
 ```cpp
 System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_ETag()

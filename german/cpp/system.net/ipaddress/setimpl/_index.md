@@ -19,7 +19,7 @@ void System::Net::IPAddress::SetImpl(ImplPtr impl)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| impl | ImplPtr | Ein Zeiger, der gesetzt werden muss. |
+| Implementierung | ImplPtr | Ein Zeiger, der gesetzt werden muss. |
 
 ## Siehe auch
 

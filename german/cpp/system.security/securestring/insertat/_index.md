@@ -2,7 +2,7 @@
 title: "System::Security::SecureString::InsertAt Methode"
 linktitle: "InsertAt"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecureString::InsertAt Methode. Fügt ein Zeichen an der angegebenen Position in C++ ein."
+description: "System::Security::SecureString::InsertAt method. Fügt ein Zeichen an der angegebenen Position in C++ ein."
 type: docs
 weight: 800
 url: /de/cpp/system.security/securestring/insertat/
@@ -20,7 +20,7 @@ void System::Security::SecureString::InsertAt(int32_t index, char16_t c)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int32_t | Die Position, an der das Zeichen eingefügt wird. |
-| c | char16_t | Ein Zeichen zum Einfügen. |
+| c | char16_t | Ein einzufügendes Zeichen. |
 
 ## Siehe auch
 

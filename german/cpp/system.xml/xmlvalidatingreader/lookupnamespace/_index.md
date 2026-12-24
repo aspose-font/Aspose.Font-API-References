@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::LookupNamespace Methode"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::LookupNamespace Methode. Löst ein Namespace-Präfix im Geltungsbereich des aktuellen Elements'' in C++ auf."
+description: "System::Xml::XmlValidatingReader::LookupNamespace Methode. Löst ein Namespace-Präfix im Geltungsbereich des aktuellen Elements''s in C++ auf."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmlvalidatingreader/lookupnamespace/
@@ -19,11 +19,11 @@ String System::Xml::XmlValidatingReader::LookupNamespace(const String &prefix) o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Präfix | const String\& | Das Präfix, dessen Namespace Uniform Resource Identifier (URI) Sie auflösen möchten. Um den Standard‑Namespace zu verwenden, übergeben Sie eine leere Zeichenfolge. |
+| Präfix | const String\& | Das Präfix, dessen Namespace-Uniform Resource Identifier (URI) Sie auflösen möchten. Um den Standard‑Namespace zu verwenden, übergeben Sie eine leere Zeichenfolge. |
 
 ### ReturnValue
 
-Der Namespace‑URI, auf den das Präfix abbildet, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
+Der Namespace‑URI, dem das Präfix zugeordnet ist, oder **nullptr**, wenn kein passendes Präfix gefunden wird.
 
 ## Siehe auch
 

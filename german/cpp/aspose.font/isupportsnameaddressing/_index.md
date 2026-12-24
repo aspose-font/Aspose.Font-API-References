@@ -2,7 +2,7 @@
 title: "Aspose::Font::ISupportsNameAddressing Klasse"
 linktitle: "ISupportsNameAddressing"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::ISupportsNameAddressing Klasse. Definiert Mitglieder, die spezifisch für Codierungen sind, die die Glyphen‑Namensadressierung in C++ unterstützen."
+description: "Aspose::Font::ISupportsNameAddressing Klasse. Definiert Mitglieder, die spezifisch für Codierungen sind, die die Glyph‑Namensadressierung in C++ unterstützen."
 type: docs
 weight: 2200
 url: /de/cpp/aspose.font/isupportsnameaddressing/

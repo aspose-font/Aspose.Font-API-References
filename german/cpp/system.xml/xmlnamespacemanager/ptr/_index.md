@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlNamespaceManager::Ptr =  SharedPtr<XmlNamespaceManager>
+using System::Xml::XmlNamespaceManager::Ptr = SharedPtr<XmlNamespaceManager>
 ```
 
 ## Siehe auch

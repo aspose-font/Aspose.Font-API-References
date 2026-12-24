@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_HaveResponse Methode"
 linktitle: "get_HaveResponse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_HaveResponse Methode. Gibt einen Wert zurück, der angibt, ob eine Antwort in C++ empfangen wurde."
+description: "System::Net::HttpWebRequest::get_HaveResponse Methode. Gibt einen Wert zurück, der anzeigt, ob eine Antwort empfangen wurde in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.net/httpwebrequest/get_haveresponse/
@@ -19,7 +19,7 @@ virtual bool System::Net::HttpWebRequest::get_HaveResponse()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob eine Antwort empfangen wurde.
+Ein Wert, der anzeigt, ob eine Antwort empfangen wurde.
 
 ## Siehe auch
 

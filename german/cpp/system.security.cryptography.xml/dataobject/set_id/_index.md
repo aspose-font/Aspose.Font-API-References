@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::DataObject::set_Id Methode"
 linktitle: "set_Id"
 second_title: "Aspose.Font für C++"
-description: "Wie man die set_Id Methode der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
+description: "Wie man die set_Id-Methode der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.xml/dataobject/set_id/

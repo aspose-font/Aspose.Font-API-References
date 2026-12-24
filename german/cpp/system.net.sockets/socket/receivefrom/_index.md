@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::ReceiveFrom Methode"
+title: "System::Net::Sockets::Socket::ReceiveFrom-Methode"
 linktitle: "ReceiveFrom"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::ReceiveFrom Methode. Empfängt Daten vom angegebenen Endpunkt und schreibt sie in das angegebene Byte-Array in C++."
+description: "System::Net::Sockets::Socket::ReceiveFrom-Methode. Empfängt Daten vom angegebenen Endpunkt und schreibt sie in das angegebene Byte-Array in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system.net.sockets/socket/receivefrom/
@@ -19,9 +19,9 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -50,37 +50,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
-| socketFlags | SocketFlags | Das Empfangsverhalten. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
-
-### ReturnValue
-
-Die Anzahl der empfangenen Bytes.
-
-## Siehe auch
-
-* Typedef [ArrayPtr](../../../system/arrayptr/)
-* Enum [SocketFlags](../../socketflags/)
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EndPoint](../../../system.net/endpoint/)
-* Class [Socket](../)
-* Namespace [System::Net::Sockets](../../)
-* Library [Aspose.Font for C++](../../../)
-## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
-
-
-Empfängt Daten vom angegebenen Endpunkt und schreibt sie in das angegebene Byte-Array.
-
-```cpp
-int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
-```
-
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -109,7 +80,36 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| socketFlags | SocketFlags | Das Empfangsverhalten. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
+
+### ReturnValue
+
+Die Anzahl der empfangenen Bytes.
+
+## Siehe auch
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Enum [SocketFlags](../../socketflags/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [EndPoint](../../../system.net/endpoint/)
+* Class [Socket](../)
+* Namespace [System::Net::Sockets](../../)
+* Library [Aspose.Font for C++](../../../)
+## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
+
+
+Empfängt Daten vom angegebenen Endpunkt und schreibt sie in das angegebene Byte-Array.
+
+```cpp
+int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -138,7 +138,7 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
 ### ReturnValue
@@ -165,9 +165,9 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -195,8 +195,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -224,7 +224,7 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -252,7 +252,7 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
 ### ReturnValue
@@ -278,9 +278,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -308,8 +308,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
@@ -337,7 +337,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 
 ### ReturnValue

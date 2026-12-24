@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::GetCompareInfo Methode"
+title: "System::Globalization::CompareInfo::GetCompareInfo-Methode"
 linktitle: "GetCompareInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CompareInfo::GetCompareInfo Methode. Ruft das CompareInfo ab, das mit der angegebenen Kultur in C++ verknüpft ist."
+description: "System::Globalization::CompareInfo::GetCompareInfo-Methode. Ruft das mit der angegebenen Kultur verbundene CompareInfo in C++ ab."
 type: docs
 weight: 1500
 url: /de/cpp/system.globalization/compareinfo/getcompareinfo/
@@ -45,7 +45,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | const String\& | Kulturname. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, das Methoden zum Vergleich von Zeichenketten enthält. |
+| Assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, die String-Vergleichsmethoden enthält. |
 
 ### ReturnValue
 
@@ -97,7 +97,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Kultur | int | Kulturbezeichner (LCID). |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, das Methoden zum Vergleich von Zeichenketten enthält. |
+| Assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly, die String-Vergleichsmethoden enthält. |
 
 ### ReturnValue
 

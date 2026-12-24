@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode-Methode"
-linktitle: "HashCodeAbrufen"
+title: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode-Methode. GetHashCode-Implementierung in C++."
+description: "Aspose::Font::Glyphs::GlyphStringId::GetHashCode Methode. GetHashCode-Implementierung in C++."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.glyphs/glyphstringid/gethashcode/

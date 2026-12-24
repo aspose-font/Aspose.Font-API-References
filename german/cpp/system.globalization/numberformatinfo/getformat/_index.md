@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/getformat/
 ## NumberFormatInfo::GetFormat method
 
 
-Gibt den Formatter des angegebenen Typs zurück.
+Ermittelt den Formatierer eines bestimmten Typs.
 
 ```cpp
 SharedPtr<Object> System::Globalization::NumberFormatInfo::GetFormat(const TypeInfo &format_type) override
@@ -19,16 +19,15 @@ SharedPtr<Object> System::Globalization::NumberFormatInfo::GetFormat(const TypeI
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| format_type | const TypeInfo\& | Typ des zu erhaltenden Formatters; nur der Typ [NumberFormatInfo](../) wird unterstützt. |
+| format_type | const TypeInfo\& | Typ des zu holenden Formatters; nur der Typ [NumberFormatInfo](../) wird unterstützt. |
 
 ### ReturnValue
 
-Formatter oder null, falls nicht verfügbar.
+Formatter oder null, wenn nicht verfügbar.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)

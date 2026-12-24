@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::Timer::Timer Konstruktor"
+title: "System::Timers::Timer::Timer-Konstruktor"
 linktitle: "Timer"
 second_title: "Aspose.Font für C++"
-description: "System::Timers::Timer::Timer Konstruktor. RTTI-Informationen in C++."
+description: "System::Timers::Timer::Timer-Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.timers/timer/timer/
@@ -19,7 +19,7 @@ System::Timers::Timer::Timer()
 ## Hinweise
 
 
-Konstruiert gestoppten Timer mit nicht angegebenem Intervall.
+Erstellt einen gestoppten Timer mit nicht angegebenem Intervall.
 ## Siehe auch
 
 * Class [Timer](../)
@@ -28,7 +28,7 @@ Konstruiert gestoppten Timer mit nicht angegebenem Intervall.
 ## Timer::Timer(double) constructor
 
 
-Konstruiert einen gestoppten Timer mit dem angegebenen Intervall.
+Erzeugt einen gestoppten Timer mit dem angegebenen Intervall.
 
 ```cpp
 System::Timers::Timer::Timer(double interval)

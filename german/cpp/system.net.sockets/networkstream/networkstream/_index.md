@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/networkstream/networkstream/
 ## NetworkStream::NetworkStream(System::SharedPtr\<System::Net::Sockets::Socket\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net::Sockets::Socket> socket)
@@ -19,7 +19,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 ## NetworkStream::NetworkStream(System::SharedPtr\<System::Net::Sockets::Socket\>, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net::Sockets::Socket> socket, bool ownsSocket)
@@ -40,8 +40,8 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
-| ownsSocket | bool | Ein Wert, der angibt, ob die aktuelle Instanz das angegebene Socket übernimmt, wenn der Wert wahr ist. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
+| ownsSocket | bool | Ein Wert, der angibt, ob die aktuelle Instanz die Eigentümerschaft des angegebenen Sockets übernimmt, wenn der Wert wahr ist. |
 
 ## Siehe auch
 
@@ -53,7 +53,7 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 ## NetworkStream::NetworkStream(System::SharedPtr\<System::Net::Sockets::Socket\>, System::IO::FileAccess, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net::Sockets::Socket> socket, System::IO::FileAccess access, bool ownsSocket)
@@ -62,9 +62,9 @@ System::Net::Sockets::NetworkStream::NetworkStream(System::SharedPtr<System::Net
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
+| socket | System::SharedPtr\<System::Net::Sockets::Socket\> | Das Socket, das zum Senden und Empfangen von Daten verwendet wird. |
 | Zugriff | System::IO::FileAccess | Gibt den Zugriffstyp an, der der Instanz über den angegebenen Socket zugewiesen wird. |
-| ownsSocket | bool | Ein Wert, der angibt, ob die aktuelle Instanz das angegebene Socket übernimmt, wenn der Wert wahr ist. |
+| ownsSocket | bool | Ein Wert, der angibt, ob die aktuelle Instanz die Eigentümerschaft des angegebenen Sockets übernimmt, wenn der Wert wahr ist. |
 
 ## Siehe auch
 

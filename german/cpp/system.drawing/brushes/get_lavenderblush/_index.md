@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LavenderBlush Methode"
 linktitle: "get_LavenderBlush"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LavenderBlush Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFF0F5 ist in C++."
+description: "System::Drawing::Brushes::get_LavenderBlush Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFF0F5 in C++ ist."
 type: docs
 weight: 6100
 url: /de/cpp/system.drawing/brushes/get_lavenderblush/

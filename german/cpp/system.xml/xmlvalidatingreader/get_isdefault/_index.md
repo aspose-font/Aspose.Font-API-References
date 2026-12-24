@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_IsDefault Methode"
+title: "System::Xml::XmlValidatingReader::get_IsDefault-Methode"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_IsDefault Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der Dokumenttypdefinition (DTD) oder dem Schema definierten Standardwert generiert wurde, in C++."
+description: "System::Xml::XmlValidatingReader::get_IsDefault-Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der Dokumenttypdefinition (DTD) oder dem Schema definierten Standardwert in C++ generiert wurde."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlvalidatingreader/get_isdefault/

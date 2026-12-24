@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSubset class"
+title: "Aspose::Font::IFontSubset Klasse"
 linktitle: "IFontSubset"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontSubset class. Stellt die Schriftart-Subset-Schnittstelle in C++ dar."
+description: "Aspose::Font::IFontSubset Klasse. Repräsentiert die Font-Subset-Schnittstelle in C++."
 type: docs
 weight: 2000
 url: /de/cpp/aspose.font/ifontsubset/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontsubset/
 ## IFontSubset class
 
 
-Stellt die Font‑Subset‑Schnittstelle dar.
+Stellt das Schriftart‑Subset‑Interface dar.
 
 ```cpp
 class IFontSubset : public virtual Aspose::Font::IFont
@@ -22,7 +22,7 @@ class IFontSubset : public virtual Aspose::Font::IFont
 | --- | --- |
 | virtual [get_OriginalFont](./get_originalfont/)() | Ermittelt die Originalschriftart des [Font](../font/) Subsets. |
 | virtual [get_SubsetName](./get_subsetname/)() | Name des Subsets. Wenn gesetzt, ersetzt es den Namen der Originalschriftart. Andernfalls wird der Name der Originalschriftart als Subset-Name verwendet. |
-| virtual [get_UsedGlyphs](./get_usedglyphs/)() | Ermittelt die Liste der verwendeten Glyphen-IDs. |
+| virtual [get_UsedGlyphs](./get_usedglyphs/)() | Ermittelt die Liste der verwendeten Glyph-IDs. |
 | virtual [set_SubsetName](./set_subsetname/)(System::String) | Name des Subsets. Wenn gesetzt, ersetzt es den Namen der Originalschriftart. Andernfalls wird der Name der Originalschriftart als Subset-Name verwendet. |
 ## Siehe auch
 

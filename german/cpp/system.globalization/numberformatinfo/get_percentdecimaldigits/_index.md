@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_percentdecimaldigits/
 ## NumberFormatInfo::get_PercentDecimalDigits method
 
 
-Gibt die Anzahl der Dezimalstellen in Prozentwerten zurück.
+Ermittelt die Anzahl der Dezimalstellen in Prozentwerten.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_PercentDecimalDigits() const

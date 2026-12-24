@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Expires Feld"
 linktitle: "Expires"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Expires Feld. Der ''Expires'' Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::Expires Feld. Der ''Expires'' Header-Name in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.net/httpknownheadernames/expires/

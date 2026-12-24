@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ValueTask::operator==(const ValueTask &other) con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | const ValueTask\& | Das andere [ValueTask](../), das mit dieser Instanz verglichen wird. |
+| other | const ValueTask\& | Das andere [ValueTask](../) zum Vergleich mit dieser Instanz. |
 
 ### ReturnValue
 
-bool true, wenn beide Tasks dieselbe zugrunde liegende Task haben; andernfalls false.
+bool True, wenn beide Aufgaben dieselbe zugrunde liegende Aufgabe haben; andernfalls false.
 
 ## Siehe auch
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

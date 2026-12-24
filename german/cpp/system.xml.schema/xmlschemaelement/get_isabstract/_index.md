@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_IsAbstract Methode"
 linktitle: "get_IsAbstract"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_IsAbstract Methode. Gibt Informationen zurück, die angeben, ob das Element in einem Instanzdokument in C++ verwendet werden kann."
+description: "System::Xml::Schema::XmlSchemaElement::get_IsAbstract Methode. Gibt Informationen zurück, die anzeigen, ob das Element in einem Instanzdokument in C++ verwendet werden kann."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_isabstract/

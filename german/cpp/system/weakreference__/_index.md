@@ -2,9 +2,9 @@
 title: "System::WeakReference<> Klasse"
 linktitle: "WeakReference<>"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference<> Klasse. Stellt eine schwache Referenz dar, die ein Objekt referenziert, während das Objekt weiterhin in C++ gelöscht werden kann."
+description: "System::WeakReference<> Klasse. Stellt eine schwache Referenz dar, die ein Objekt referenziert, während das Objekt in C++ weiterhin gelöscht werden kann."
 type: docs
-weight: 7800
+weight: 8700
 url: /de/cpp/system/weakreference__/
 ---
 ## WeakReference<> class
@@ -20,9 +20,9 @@ class WeakReference<> : public System::WeakReference<System::Object>
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_IsAlive](./get_isalive/)() const | Gibt einen Hinweis darauf, ob das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt gelöscht wurde. |
-| [get_Target](./get_target/)() const | Gibt das Objekt (das Ziel) zurück, das vom aktuellen [WeakReference](../weakreference/) Objekt referenziert wird. |
-| [set_Target](./set_target/)(const SmartPtr\<Object\>\&) | Setzt das Objekt (das Ziel), das vom aktuellen [WeakReference](../weakreference/) Objekt referenziert wird. |
+| [get_IsAlive](./get_isalive/)() const | Gibt an, ob das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt gelöscht wurde. |
+| [get_Target](./get_target/)() const | Gibt das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt (das Ziel) zurück. |
+| [set_Target](./set_target/)(const SmartPtr\<Object\>\&) | Setzt das vom aktuellen [WeakReference](../weakreference/) Objekt referenzierte Objekt (das Ziel). |
 | [WeakReference](./weakreference/)() | Standardkonstruktor. |
 | [WeakReference](./weakreference/)(std::nullptr_t) | Konstruktor von nullptr. |
 | [WeakReference](./weakreference/)(const SmartPtr\<Object\>\&) | Initialisiert eine neue Instanz der [WeakReference](../weakreference/) Klasse, die das angegebene Objekt referenziert. |

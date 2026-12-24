@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ValueTask::ConfigureAwait-Methode"
+title: "System::Threading::Tasks::ValueTask::ConfigureAwait Methode"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ValueTask::ConfigureAwait-Methode. Konfiguriert einen Awaiter für diese Aufgabe in C++."
+description: "System::Threading::Tasks::ValueTask::ConfigureAwait Methode. Konfiguriert einen Awaiter für diese Aufgabe in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.threading.tasks/valuetask/configureawait/
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ConfiguredValueTaskAwaitable System::Threading::Tasks
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true, um zu versuchen, die Fortsetzung zurück zum erfassten ursprünglichen Kontext zu marshallen; andernfalls false. |
+| continueOnCapturedContext | bool | true, um zu versuchen, die Fortsetzung zurück in den erfassten ursprünglichen Kontext zu marshallen; andernfalls false. |
 
 ### ReturnValue
 

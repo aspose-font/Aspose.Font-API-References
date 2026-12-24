@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue Konstruktor"
+title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue-Konstruktor"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue-Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
 ## ViaHeaderValue::ViaHeaderValue(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersion, String receivedBy)
@@ -20,7 +20,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | protocolVersion | String | Die Protokollversion. |
-| receivedBy | String | Der Host und Port, über den die Anfrage oder Antwort empfangen wurde. |
+| receivedBy | String | Der Host und Port, an dem die Anforderung oder Antwort empfangen wurde. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 ## ViaHeaderValue::ViaHeaderValue(String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersion, String receivedBy, String protocolName)
@@ -41,7 +41,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | protocolVersion | String | Die Protokollversion. |
-| receivedBy | String | Der Host und Port, über den die Anfrage oder Antwort empfangen wurde. |
+| receivedBy | String | Der Host und Port, an dem die Anforderung oder Antwort empfangen wurde. |
 | protocolName | String | Der Protokollname. |
 
 ## Siehe auch
@@ -53,7 +53,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 ## ViaHeaderValue::ViaHeaderValue(String, String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersion, String receivedBy, String protocolName, String comment)
@@ -63,7 +63,7 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | protocolVersion | String | Die Protokollversion. |
-| receivedBy | String | Der Host und Port, über den die Anfrage oder Antwort empfangen wurde. |
+| receivedBy | String | Der Host und Port, an dem die Anforderung oder Antwort empfangen wurde. |
 | protocolName | String | Der Protokollname. |
 | Kommentar | String | Der Kommentar. |
 

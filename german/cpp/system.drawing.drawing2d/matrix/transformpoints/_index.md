@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformPoints-Methode"
+title: "System::Drawing::Drawing2D::Matrix::TransformPoints Methode"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformPoints-Methode. Wendet die durch die vom aktuellen Objekt dargestellte Matrix definierte geometrische Transformation auf die angegebenen Punkte in C++ an."
+description: "System::Drawing::Drawing2D::Matrix::TransformPoints Methode. Wendet die geometrische Transformation an, die durch die von dem aktuellen Objekt dargestellte Matrix definiert ist, auf die angegebenen Punkte in C++ an."
 type: docs
 weight: 1800
 url: /de/cpp/system.drawing.drawing2d/matrix/transformpoints/

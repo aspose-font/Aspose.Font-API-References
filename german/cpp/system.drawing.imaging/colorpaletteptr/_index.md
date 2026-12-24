@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorPalettePtr typedef"
 linktitle: "ColorPalettePtr"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorPalettePtr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz der ColorPalette‑Klasse in C++."
+description: "System::Drawing::Imaging::ColorPalettePtr typedef. Ein Alias für einen Shared Pointer zu einer Instanz der Klasse ColorPalette in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.drawing.imaging/colorpaletteptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colorpaletteptr/
 ## ColorPalettePtr typedef
 
 
-Ein Alias für einen Shared‑Pointer auf eine Instanz der [ColorPalette](../colorpalette/)‑Klasse.
+Ein Alias für einen Shared Pointer zu einer Instanz der Klasse [ColorPalette](../colorpalette/).
 
 ```cpp
 typedef SharedPtr<ColorPalette> System::Drawing::Imaging::ColorPalettePtr

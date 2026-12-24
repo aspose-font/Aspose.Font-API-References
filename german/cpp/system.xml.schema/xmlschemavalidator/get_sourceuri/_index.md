@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri Methode"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri Methode. Gibt die Quell-URI für den zu validierenden XML-Knoten in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri Methode. Gibt die Quell-URI für den in C++ zu validierenden XML-Knoten zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemavalidator/get_sourceuri/
@@ -19,7 +19,7 @@ SharedPtr<Uri> System::Xml::Schema::XmlSchemaValidator::get_SourceUri()
 
 ### ReturnValue
 
-Ein [Uri](../../../system/uri/)-Objekt, das die Quell-URI für den zu validierenden XML-Knoten darstellt; standardmäßig ist **nullptr**.
+Ein [Uri](../../../system/uri/) Objekt, das die Quell-URI für den zu validierenden XML-Knoten darstellt; standardmäßig ist **nullptr**.
 
 ## Siehe auch
 

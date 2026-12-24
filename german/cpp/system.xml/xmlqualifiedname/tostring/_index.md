@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlQualifiedName::ToString-Methode"
+title: "System::Xml::XmlQualifiedName::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlQualifiedName::ToString-Methode. Gibt den Zeichenkettenwert des XmlQualifiedName in C++ zurück."
+description: "System::Xml::XmlQualifiedName::ToString Methode. Gibt den Zeichenkettenwert des XmlQualifiedName in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlqualifiedname/tostring/

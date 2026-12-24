@@ -1,16 +1,16 @@
 ---
-title: "System::ForceStaticCast Methode"
+title: "System::ForceStaticCast method"
 linktitle: "ForceStaticCast"
 second_title: "Aspose.Font für C++"
-description: "System::ForceStaticCast Methode. Führt ein echtes static_cast auf SmartPtr-Objekten in C++ durch."
+description: "System::ForceStaticCast method. Führt ein echtes static cast auf SmartPtr-Objekten in C++ durch."
 type: docs
-weight: 20500
+weight: 22000
 url: /de/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method
 
 
-Führt ein echtes static_cast auf [SmartPtr](../smartptr/)-Objekten durch.
+Führt ein echtes static cast auf [SmartPtr](../smartptr/)-Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticCast(SmartPtr<TFrom> const &obj)
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ForceStaticC
 
 ### ReturnValue
 
-Das Cast-Ergebnis, falls das Casten erlaubt ist; andernfalls ist das Verhalten undefiniert.
+Gibt das Cast-Ergebnis zurück, wenn das Casten erlaubt ist, andernfalls ist das Verhalten undefiniert.
 
 ## Siehe auch
 

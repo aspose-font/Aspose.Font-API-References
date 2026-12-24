@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::PropertyItem::get_Type Methode"
 linktitle: "get_Type"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::PropertyItem::get_Type Methode. Gibt den Typ der Eigenschaft zurück, die vom aktuellen Objekt in Bytes dargestellt wird, in C++."
+description: "System::Drawing::Imaging::PropertyItem::get_Type Methode. Gibt den Typ der durch das aktuelle Objekt dargestellten Eigenschaft in Bytes in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.imaging/propertyitem/get_type/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/propertyitem/get_type/
 ## PropertyItem::get_Type method
 
 
-Gibt den Typ der von dem aktuellen Objekt dargestellten Eigenschaft in Bytes zurück.
+Gibt den Typ der vom aktuellen Objekt dargestellten Eigenschaft in Bytes zurück.
 
 ```cpp
 int16_t System::Drawing::Imaging::PropertyItem::get_Type() const

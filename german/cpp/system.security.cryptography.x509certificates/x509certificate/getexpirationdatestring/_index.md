@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetExpirationDateString Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetExpirationDateString-Methode"
 linktitle: "GetExpirationDateString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetExpirationDateString Methode. Gibt das Ablaufdatum des aktuellen Zertifikats in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetExpirationDateString-Methode. Gibt das Ablaufdatum des aktuellen Zertifikats in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getexpirationdatestring/

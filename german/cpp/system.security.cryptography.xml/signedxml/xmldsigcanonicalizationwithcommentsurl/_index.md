@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl Feld"
 linktitle: "XmlDsigCanonicalizationWithCommentsUrl"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlDsigCanonicalizationWithCommentsUrl der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDsigCanonicalizationWithCommentsUrl-Feld der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 2500
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigcanonicalizationwithcommentsurl/

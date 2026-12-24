@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDaysInYear Methode"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::GregorianCalendar::GetDaysInYear Methode. Ermittelt die Anzahl der Tage in einem bestimmten Jahr in C++."
+description: "System::Globalization::GregorianCalendar::GetDaysInYear Methode. Gibt die Anzahl der Tage im angegebenen Jahr in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/gregoriancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/getdaysinyear/
 ## GregorianCalendar::GetDaysInYear(int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Anzahl der Tage im angegebenen Jahr.
 ## GregorianCalendar::GetDaysInYear(int, int) const method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Jahr.
+Ermittelt die Anzahl der Tage in einem bestimmten Jahr.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetDaysInYear(int year, int era) const override

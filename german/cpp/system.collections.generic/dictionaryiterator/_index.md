@@ -29,7 +29,7 @@ template<typename Dict>class DictionaryIterator : public System::Details::Native
 | [DecrementIterator](./decrementiterator/)() override | Bewegt den Iterator einen Schritt zurück. |
 | [DictionaryIterator](./dictionaryiterator/)(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) | Konstruktor. |
 | [DictionaryIterator](./dictionaryiterator/)(const typename Dict::map_t::const_iterator\&, const typename Dict::map_t::const_iterator\&) | Konstruktor. |
-| [DictionaryIterator](./dictionaryiterator/)(DictionaryIterator\&&) | Move-Konstruktor. |
+| [DictionaryIterator](./dictionaryiterator/)(DictionaryIterator\&&) | Move‑Konstruktor. |
 | [IncrementIterator](./incrementiterator/)() override | Bewegt den Iterator einen Schritt vorwärts. |
 | [ShiftIteratorBy](./shiftiteratorby/)(std::ptrdiff_t) override | Bewegt den Iterator um die angegebene Anzahl von Schritten. |
 | virtual [~DictionaryIterator](./~dictionaryiterator/)() | Destruktor. |

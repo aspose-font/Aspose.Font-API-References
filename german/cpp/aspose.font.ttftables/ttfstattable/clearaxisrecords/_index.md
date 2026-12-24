@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/clearaxisrecords/
 ## TtfStatTable::ClearAxisRecords method
 
 
-Entfernt alle Achsenrecord‑Einträge aus der Tabelle.
+Entfernt alle Axis-Records aus der Tabelle.
 
 ```cpp
 void Aspose::Font::TtfTables::TtfStatTable::ClearAxisRecords()

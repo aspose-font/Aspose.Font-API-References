@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::GetAddressBytes-Methode"
+title: "System::Net::IPAddress::GetAddressBytes‑Methode"
 linktitle: "GetAddressBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::GetAddressBytes-Methode. Gibt ein Byte‑Array der IP‑Adresse in C++ zurück."
+description: "System::Net::IPAddress::GetAddressBytes‑Methode. Gibt ein Byte‑Array der IP‑Adresse in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.net/ipaddress/getaddressbytes/

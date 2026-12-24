@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingheadervalue/transfercodinghea
 ## TransferCodingHeaderValue::TransferCodingHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue
 ## TransferCodingHeaderValue::TransferCodingHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue(String value)

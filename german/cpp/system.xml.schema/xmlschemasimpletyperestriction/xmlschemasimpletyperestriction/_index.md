@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction Konstruktor"
 linktitle: "XmlSchemaSimpleTypeRestriction"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction Konstruktor. Initialisiert eine neue Instanz der XmlSchemaSimpleTypeRestriction-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction Konstruktor. Erstellt eine neue Instanz der XmlSchemaSimpleTypeRestriction-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemasimpletyperestriction/xmlschemasimpletyperestriction/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemasimpletyperestriction/xmlschemasimpletyp
 ## XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaSimpleTypeRestriction](../)-Klasse.
+Erstellt eine neue Instanz der [XmlSchemaSimpleTypeRestriction](../)-Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleTypeRestriction::XmlSchemaSimpleTypeRestriction()

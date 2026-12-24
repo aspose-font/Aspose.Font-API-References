@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream::Seek Methode"
-linktitle: "Suchen"
+title: "System::Security::Cryptography::CryptoStream::Seek-Methode"
+linktitle: "Seek"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::CryptoStream::Seek Methode. Sucht die Position im Stream. Nicht unterstützt in C++."
+description: "System::Security::Cryptography::CryptoStream::Seek-Methode. Sucht die Position im Stream. Nicht unterstützt in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography/cryptostream/seek/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cryptostream/seek/
 ## CryptoStream::Seek method
 
 
-Setzt die Position im Stream. Nicht unterstützt.
+Position im Stream suchen. Nicht unterstützt.
 
 ```cpp
 int64_t System::Security::Cryptography::CryptoStream::Seek(int64_t offset, IO::SeekOrigin origin) override

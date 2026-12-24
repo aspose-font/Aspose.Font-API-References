@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_ManagedThreadId-Methode"
+title: "System::Threading::Thread::get_ManagedThreadId Methode"
 linktitle: "get_ManagedThreadId"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::get_ManagedThreadId-Methode. Gibt die Kennung des Threads zurück. Kann vom Betriebssystem erhalten werden, aber wenn die OS-Thread-Kennung die int-Grenzen überschreitet, können sich Thread-IDs in C++ überschneiden."
+description: "System::Threading::Thread::get_ManagedThreadId Methode. Gibt die Kennung des Threads zurück. Kann vom Betriebssystem erhalten werden, aber wenn die Betriebssystem‑Thread‑Kennung die int‑Grenzen überschreitet, können sich Thread‑IDs in C++ überschneiden."
 type: docs
 weight: 900
 url: /de/cpp/system.threading/thread/get_managedthreadid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/get_managedthreadid/
 ## Thread::get_ManagedThreadId method
 
 
-Liefert die Kennung des Threads. Kann vom Betriebssystem erhalten werden, aber wenn die OS-Thread-Kennung die int-Grenzen überschreitet, können Thread-IDs kollidieren.
+Ermittelt die Kennung des Threads. Kann vom Betriebssystem bezogen werden, aber wenn die OS-Thread-Kennung die int-Grenzen überschreitet, können Thread-IDs kollidieren.
 
 ```cpp
 int System::Threading::Thread::get_ManagedThreadId() const
@@ -19,7 +19,7 @@ int System::Threading::Thread::get_ManagedThreadId() const
 
 ### ReturnValue
 
-Pseudo-eindeutige Thread-Kennung.
+Pseudo‑einzigartige Thread‑Kennung.
 
 ## Siehe auch
 

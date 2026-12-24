@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Attribute-Klasse"
-linktitle: "Attribute"
+title: "System::Web::Services::Soap::Attribute Klasse"
+linktitle: "Attribut"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Attribute-Klasse. Enthält die Namen der SOAP-Attribute in C++."
+description: "System::Web::Services::Soap::Attribute Klasse. Enthält die Namen der SOAP-Attribute in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.web.services/soap/attribute/
@@ -25,11 +25,11 @@ class Attribute
 
 | Feld | Beschreibung |
 | --- | --- |
-| static [Actor](./actor/) | Die Zeichenkettenrepräsentation des Attributnamens 'actor'. |
-| static [ConformsTo](./conformsto/) | Die Zeichenkettenrepräsentation des Attributnamens 'conformsTo'. |
-| static [EncodingStyle](./encodingstyle/) | Die Zeichenkettenrepräsentation des Attributnamens 'encodingStyle'. |
-| static [Lang](./lang/) | Die Zeichenkettenrepräsentation des Attributnamens 'lang'. |
-| static [MustUnderstand](./mustunderstand/) | Die Zeichenkettenrepräsentation des Attributnamens 'mustUnderstand'. |
+| static [Actor](./actor/) | Die String-Darstellung des Attributnamens 'actor'. |
+| static [ConformsTo](./conformsto/) | Die String-Darstellung des Attributnamens 'conformsTo'. |
+| static [EncodingStyle](./encodingstyle/) | Die String-Darstellung des Attributnamens 'encodingStyle'. |
+| static [Lang](./lang/) | Die String-Darstellung des Attributnamens 'lang'. |
+| static [MustUnderstand](./mustunderstand/) | Die String-Darstellung des Attributnamens 'mustUnderstand'. |
 ## Siehe auch
 
 * Class [Soap](../)

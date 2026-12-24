@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength Methode"
+title: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength method"
 linktitle: "GetViaLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength Methode. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der ViaHeaderValue-Klasse in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength method. Konvertiert einen übergebenen String ab dem angegebenen Index in eine Instanz der ViaHeaderValue-Klasse in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net.http.headers/viaheadervalue/getvialength/
@@ -31,7 +31,6 @@ Gibt die Länge eines geparsten Teilstrings zurück, andernfalls 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/retryconditionheadervalue/parse/
 ## RetryConditionHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [RetryConditionHeaderValue](../) Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [RetryConditionHeaderValue](../)-Klasse.
 
 ```cpp
 static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::RetryConditionHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<RetryConditionHeaderValue> System::Net::Http::Headers::
 
 ### ReturnValue
 
-Eine Instanz der [RangeHeaderValue](../../rangeheadervalue/) Klasse.
+Eine Instanz der [RangeHeaderValue](../../rangeheadervalue/)-Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

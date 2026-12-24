@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Rectangle::Offset Methode"
-linktitle: "Offset"
+linktitle: "Versatz"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Rectangle::Offset Methode. Verschiebt die Position des durch das aktuelle Objekt dargestellten Rechtecks um die angegebenen Beträge in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/offset/
 ## Rectangle::Offset(const Point\&) method
 
 
-Verschiebt die Position des durch das aktuelle Objekt dargestellten Rechtecks um die angegebenen Beträge.
+Verschiebt die Position des vom aktuellen Objekt dargestellten Rechtecks um die angegebenen Beträge.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(const Point &pos)
@@ -30,7 +30,7 @@ void System::Drawing::Rectangle::Offset(const Point &pos)
 ## Rectangle::Offset(int, int) method
 
 
-Verschiebt die Position des durch das aktuelle Objekt dargestellten Rechtecks um die angegebenen Beträge.
+Verschiebt die Position des vom aktuellen Objekt dargestellten Rechtecks um die angegebenen Beträge.
 
 ```cpp
 void System::Drawing::Rectangle::Offset(int x, int y)
@@ -39,8 +39,8 @@ void System::Drawing::Rectangle::Offset(int x, int y)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | int | Der Wert, der zur aktuellen X‑Koordinate des Rechtecks addiert wird |
-| y | int | Der Wert, der zur aktuellen Y‑Koordinate des Rechtecks addiert wird |
+| x | int | Der Wert, der zur aktuellen X‑Koordinate des Rechtecks addiert wird. |
+| y | int | Der Wert, der zur aktuellen Y‑Koordinate des Rechtecks addiert wird. |
 
 ## Siehe auch
 

@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::operator==-Methode"
+title: "System::TypeInfo::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::operator== Methode. Bestimmt, ob das aktuelle und das angegebene TypeInfo-Objekt in C++ gleich sind."
+description: "System::TypeInfo::operator== Methode. Bestimmt, ob die aktuellen und die angegebenen TypeInfo-Objekte in C++ gleich sind."
 type: docs
-weight: 4800
+weight: 5100
 url: /de/cpp/system/typeinfo/operator==/
 ---
 ## TypeInfo::operator==(const TypeInfo\&) const method
 
 
-Bestimmt, ob das aktuelle und das angegebene [TypeInfo](../)-Objekte gleich sind.
+Bestimmt, ob die aktuellen und die angegebenen [TypeInfo](../)-Objekte gleich sind.
 
 ```cpp
 bool System::TypeInfo::operator==(const TypeInfo &info) const
@@ -19,15 +19,14 @@ bool System::TypeInfo::operator==(const TypeInfo &info) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| info | const TypeInfo\& | Das [TypeInfo](../)-Objekt zum Vergleichen mit |
+| info | const TypeInfo\& | Das [TypeInfo](../)-Objekt zum Vergleichen |
 
 ### ReturnValue
 
-Wahr, wenn die Hashwerte der Objekte gleich sind, sonst – falsch.
+True, wenn die Hashwerte der Objekte gleich sind, sonst - false
 
 ## Siehe auch
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ bool System::TypeInfo::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Wahr, wenn das aktuelle [TypeInfo](../)-Objekt ein Null-Objekt ist, sonst – falsch.
+True, wenn das aktuelle [TypeInfo](../)-Objekt ein Null-Objekt ist, sonst - false
 
 ## Siehe auch
 

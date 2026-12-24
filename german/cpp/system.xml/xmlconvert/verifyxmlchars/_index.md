@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::VerifyXmlChars Methode"
 linktitle: "VerifyXmlChars"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::VerifyXmlChars Methode. Gibt die übergebene Zeichenkette zurück, wenn alle Zeichen und Surrogat‑Paar‑Zeichen im Zeichenkettenargument gültige XML‑Zeichen sind, andernfalls wird eine XmlException mit Informationen über das erste ungültige Zeichen ausgelöst in C++."
+description: "System::Xml::XmlConvert::VerifyXmlChars Methode. Gibt die übergebene Zeichenkette zurück, wenn alle Zeichen und Surrogat‑Paar‑Zeichen im Zeichenkettenargument gültige XML‑Zeichen sind, andernfalls wird eine XmlException mit Informationen über das erste ungültige Zeichen in C++ ausgelöst."
 type: docs
 weight: 3500
 url: /de/cpp/system.xml/xmlconvert/verifyxmlchars/
@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::VerifyXmlChars(const String &content)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| content | const String\& | [String](../../../system/string/) die Zeichen zum Überprüfen enthält. |
+| content | const String\& | [String](../../../system/string/) die zu überprüfenden Zeichen enthält. |
 
 ### ReturnValue
 

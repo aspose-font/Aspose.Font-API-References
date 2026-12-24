@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RotateFlipType‑Enum"
+title: "System::Drawing::RotateFlipType enum"
 linktitle: "RotateFlipType"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RotateFlipType-Enum. Gibt den Typ der Dreh- und/oder Spiegelungsoperation in C++ an."
+description: "System::Drawing::RotateFlipType enum. Gibt den Typ der Dreh- und/oder Spiegelungsoperation in C++ an."
 type: docs
 weight: 3400
 url: /de/cpp/system.drawing/rotatefliptype/
@@ -20,10 +20,10 @@ enum class RotateFlipType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| RotateNoneFlipNone | 0 | Keine Drehung und keine Spiegelung. |
-| Rotate90FlipNone | 1 | Drehen um 90 Grad im Uhrzeigersinn und keine Spiegelung. |
-| Rotate180FlipNone | 2 | Drehen um 180 Grad im Uhrzeigersinn und keine Spiegelung. |
-| Rotate270FlipNone | 3 | Drehen um 270 Grad im Uhrzeigersinn und keine Spiegelung. |
+| RotateNoneFlipNone | 0 | Keine Drehung und kein Spiegeln. |
+| Rotate90FlipNone | 1 | Drehen um 90 Grad im Uhrzeigersinn und kein Spiegeln. |
+| Rotate180FlipNone | 2 | Drehen um 180 Grad im Uhrzeigersinn und kein Spiegeln. |
+| Rotate270FlipNone | 3 | Drehen um 270 Grad im Uhrzeigersinn und kein Spiegeln. |
 | RotateNoneFlipX | 4 | Horizontales Spiegeln und keine Drehung. |
 | Rotate90FlipX | 5 | Drehen um 90 Grad im Uhrzeigersinn und horizontal spiegeln. |
 | Rotate180FlipX | 6 | Drehen um 180 Grad im Uhrzeigersinn und horizontal spiegeln. |
@@ -32,10 +32,10 @@ enum class RotateFlipType
 | Rotate90FlipY | n/a | Drehen um 90 Grad im Uhrzeigersinn und vertikal spiegeln. |
 | Rotate180FlipY | n/a | Drehen um 180 Grad im Uhrzeigersinn und vertikal spiegeln. |
 | Rotate270FlipY | n/a | Drehen um 270 Grad im Uhrzeigersinn und vertikal spiegeln. |
-| RotateNoneFlipXY | n/a | Horizontales und vertikales Spiegeln ohne Rotation. |
-| Rotate90FlipXY | n/a | Um 90 Grad im Uhrzeigersinn drehen und horizontal sowie vertikal spiegeln. |
-| Rotate180FlipXY | n/a | Um 180 Grad im Uhrzeigersinn drehen und horizontal sowie vertikal spiegeln. |
-| Rotate270FlipXY | n/a | Um 270 Grad im Uhrzeigersinn drehen und horizontal sowie vertikal spiegeln. |
+| RotateNoneFlipXY | n/a | Horizontales und vertikales Spiegeln und keine Drehung. |
+| Rotate90FlipXY | n/a | Drehen um 90 Grad im Uhrzeigersinn und horizontal sowie vertikal spiegeln. |
+| Rotate180FlipXY | n/a | Drehen um 180 Grad im Uhrzeigersinn und horizontal sowie vertikal spiegeln. |
+| Rotate270FlipXY | n/a | Drehen um 270 Grad im Uhrzeigersinn und horizontal sowie vertikal spiegeln. |
 
 ## Siehe auch
 

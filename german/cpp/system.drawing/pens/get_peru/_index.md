@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_peru/
 ## Pens::get_Peru method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFCD853F hat.
+Gibt ein [Pen](../../pen/)-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFCD853F hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Peru()

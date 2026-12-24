@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_HasAttributes Methode"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_HasAttributes Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten irgendwelche Attribute in C++ hat."
+description: "System::Xml::XmlNodeReader::get_HasAttributes Methode. Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten in C++ Attribute hat."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlnodereader/get_hasattributes/

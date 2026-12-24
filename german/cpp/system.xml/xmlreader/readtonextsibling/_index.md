@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToNextSibling(String localName, String 
 ## XmlReader::ReadToNextSibling(String) method
 
 
-Verschiebt den [XmlReader](../) zum nächsten Geschwisterelement mit dem angegebenen qualifizierten Namen.
+Bewegt den [XmlReader](../) zum nächsten Geschwisterelement mit dem angegebenen qualifizierten Namen.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToNextSibling(String name)

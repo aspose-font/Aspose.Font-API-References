@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::SignData Methode"
 linktitle: "SignData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::SignData-Methode. Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und der Auffüllung und signiert das Ergebnis in C++."
+description: "System::Security::Cryptography::RSA::SignData Methode. Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und Padding und signiert das Ergebnis in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.security.cryptography/rsa/signdata/
@@ -19,9 +19,9 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Auffüllungsmodus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 
@@ -43,11 +43,11 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const ByteArrayPtr\& | Eingabedatenarray. |
-| Offset | int32_t | Versatz in **data**. |
-| count | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
+| Daten | const ByteArrayPtr\& | Eingabedaten-Array. |
+| Versatz | int32_t | Versatz in **data**. |
+| Anzahl | int32_t | Anzahl der Bytes, die als Eingabedaten verwendet werden sollen. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Auffüllungsmodus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 
@@ -60,7 +60,7 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 ## RSA::SignData(const StreamPtr\&, const HashAlgorithmName\&, const SharedPtr\<RSASignaturePadding\>\&) method
 
 
-Berechnet den Hashwert des angegebenen Binärstroms mithilfe des angegebenen Hash‑Algorithmus und der Auffüllung und signiert das Ergebnis.
+Berechnet den Hashwert des angegebenen Binärstroms mit dem angegebenen Hash-Algorithmus und Auffüllung und signiert das Ergebnis.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm, const SharedPtr<RSASignaturePadding> &padding)
@@ -69,9 +69,9 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stre
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | const StreamPtr\& | Binärer Stream. |
+| Stream | const StreamPtr\& | Binärer Datenstrom. |
 | hash_algorithm | const HashAlgorithmName\& | Hash-Algorithmus. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Auffüllungsmodus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
+| padding | const SharedPtr\<RSASignaturePadding\>\& | Padding-Modus. Gibt die [RSA](../)-Signatur für die Eingabedaten zurück. |
 
 ## Siehe auch
 

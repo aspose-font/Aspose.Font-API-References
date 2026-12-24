@@ -35,8 +35,8 @@ System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String n
 | --- | --- | --- |
 | Art | PaperKind | Die Art des Papiers. |
 | Name | System::String | Der Name des Papiers. |
-| width | int32_t | Die Breite des Papiers in Hundertstel Zoll. |
-| height | int32_t | Die Höhe des Papiers in Hundertstel Zoll. |
+| Breite | int32_t | Die Breite des Papiers in Hundertstel Zoll. |
+| Höhe | int32_t | Die Höhe des Papiers in Hundertstel Zoll. |
 
 ## Siehe auch
 
@@ -58,8 +58,8 @@ System::Drawing::Printing::PaperSize::PaperSize(System::String name, int32_t wid
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | System::String | Der Name des Papiers. |
-| width | int32_t | Die Breite des Papiers in Hundertstel Zoll. |
-| height | int32_t | Die Höhe des Papiers in Hundertstel Zoll. |
+| Breite | int32_t | Die Breite des Papiers in Hundertstel Zoll. |
+| Höhe | int32_t | Die Höhe des Papiers in Hundertstel Zoll. |
 
 ## Siehe auch
 

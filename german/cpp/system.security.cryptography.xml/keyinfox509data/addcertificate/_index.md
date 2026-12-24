@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddCertificate Methode"
 linktitle: "AddCertificate"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die Methode AddCertificate der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++."
+description: "Wie man die Methode AddCertificate der Klasse System::Security::Cryptography::Xml::KeyInfoX509Data in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.xml/keyinfox509data/addcertificate/

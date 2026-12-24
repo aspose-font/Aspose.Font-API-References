@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 Methode"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 method"
 linktitle: "get_Matrix24"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 Methode. Gibt einen Wert in der 2. Zeile und 4. Spalte in C++ zurück."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 method. Gibt einen Wert in der 2. Zeile und 4. Spalte in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix24/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix24/
 ## ColorMatrix::get_Matrix24 method
 
 
-Gibt einen Wert in Zeile 2 und Spalte 4 zurück.
+Gibt einen Wert in der 2. Zeile und der 4. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix24() const

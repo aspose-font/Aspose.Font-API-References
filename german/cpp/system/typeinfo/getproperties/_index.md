@@ -1,16 +1,16 @@
 ---
-title: "Methode System::TypeInfo::GetProperties"
+title: "System::TypeInfo::GetProperties Methode"
 linktitle: "GetProperties"
 second_title: "Aspose.Font für C++"
-description: "Methode System::TypeInfo::GetProperties. Gibt alle öffentlichen Eigenschaften des aktuellen Typs in C++ zurück."
+description: "System::TypeInfo::GetProperties Methode. Gibt alle öffentlichen Eigenschaften des aktuellen Typs in C++ zurück."
 type: docs
-weight: 4000
+weight: 4300
 url: /de/cpp/system/typeinfo/getproperties/
 ---
 ## TypeInfo::GetProperties() const method
 
 
-Gibt alle öffentlichen Eigenschaften des aktuellen Type zurück.
+Gibt alle öffentlichen Eigenschaften des aktuellen Typs zurück.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetPrope
 ## TypeInfo::GetProperties(System::Reflection::BindingFlags) const method
 
 
-Sucht nach den Eigenschaften des aktuellen Type unter Verwendung der angegebenen Bindungsbeschränkungen.
+Durchsucht die Eigenschaften des aktuellen Typs unter Verwendung der angegebenen Bindungsbeschränkungen.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties(System::Reflection::BindingFlags bindingAttr) const

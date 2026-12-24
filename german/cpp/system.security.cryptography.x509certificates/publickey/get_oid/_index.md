@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/publickey/get_oid/
 ## PublicKey::get_Oid method
 
 
-Ermittelt die Kennung (OID) des öffentlichen Schlüssels.
+Liefert den Bezeichner (OID) des öffentlichen Schlüssels.
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::X509Certificates::PublicKey::get_Oid() const

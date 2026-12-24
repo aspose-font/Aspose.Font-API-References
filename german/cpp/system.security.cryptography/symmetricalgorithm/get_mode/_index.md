@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_mode/
 ## SymmetricAlgorithm::get_Mode method
 
 
-Liefert den Modus der kryptografischen Operation.
+Gibt den Modus der kryptografischen Operation zurück.
 
 ```cpp
 virtual CipherMode System::Security::Cryptography::SymmetricAlgorithm::get_Mode()
@@ -19,7 +19,7 @@ virtual CipherMode System::Security::Cryptography::SymmetricAlgorithm::get_Mode(
 
 ### ReturnValue
 
-Chiffremodus.
+Verschlüsselungsmodus.
 
 ## Siehe auch
 

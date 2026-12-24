@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/set_name/
 ## XmlSchemaType::set_Name method
 
 
-Legt den Namen des Typs fest.
+Setzt den Namen des Typs.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaType::set_Name(const String &value)

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleContent::set_Content Methode"
 linktitle: "set_Content"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContent::set_Content Methode. Gibt eines der XmlSchemaSimpleContentRestriction oder XmlSchemaSimpleContentExtension in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSimpleContent::set_Content Methode. Gibt eines der Elemente XmlSchemaSimpleContentRestriction oder XmlSchemaSimpleContentExtension in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemasimplecontent/set_content/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemasimplecontent/set_content/
 ## XmlSchemaSimpleContent::set_Content method
 
 
-Gibt eines der [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) oder [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/) zurück.
+Gibt eines der Elemente [XmlSchemaSimpleContentRestriction](../../xmlschemasimplecontentrestriction/) oder [XmlSchemaSimpleContentExtension](../../xmlschemasimplecontentextension/) zurück.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContent::set_Content(SharedPtr<XmlSchemaContent> value) override

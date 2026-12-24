@@ -19,7 +19,7 @@ System::Xml::NewLineHandling System::Xml::XmlWriterSettings::get_NewLineHandling
 
 ### ReturnValue
 
-Einer der [NewLineHandling](../../newlinehandling/)-Werte. Der Standard ist [NewLineHandling::Replace](../../newlinehandling/).
+Einer der [NewLineHandling](../../newlinehandling/)-Werte. Der Standardwert ist [NewLineHandling::Replace](../../newlinehandling/).
 
 ## Siehe auch
 

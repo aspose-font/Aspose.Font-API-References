@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::PlatformId enum"
+title: "Aspose::Font::TtfTables::TtfNameTable::PlatformId Enum"
 linktitle: "PlatformId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::PlatformId enum. Stellt die PlatformId-Aufzählung in C++ dar."
+description: "Aspose::Font::TtfTables::TtfNameTable::PlatformId Enum. Stellt die PlatformId‑Aufzählung in C++ dar."
 type: docs
 weight: 1700
 url: /de/cpp/aspose.font.ttftables/ttfnametable/platformid/
@@ -21,9 +21,9 @@ enum class PlatformId
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Unicode | 0 | Wert 0 Unicode. |
-| Macintosh | 1 | Wert 1 Macintosh Script Manager-Code. |
-| ISO | 2 | Wert2 Apple-Spezifikation: (reserviert; nicht verwenden) MS-Spezifikation: ISO-Codierung. Hinweis: Die Plattform-ID 2 (ISO) ist seit der OpenType-Spezifikation v1.3 veraltet. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen. |
-| Microsoft | 3 | Wert 3 Microsoft-Codierung. |
+| Macintosh | 1 | Wert 1 Macintosh Script Manager‑Code. |
+| ISO | 2 | Wert2 Apple-Spezifikation: (reserviert; nicht verwenden) MS-Spezifikation: ISO‑Kodierung. Hinweis: Die Plattform‑ID 2 (ISO) wurde mit der OpenType Specification v1.3 veraltet. Sie sollte ISO/IEC 10646 darstellen, im Gegensatz zu Unicode; beide Standards haben identische Zeichenkodierungszuweisungen. |
+| Microsoft | 3 | Wert 3 Microsoft‑Kodierung. |
 
 ## Siehe auch
 

@@ -28,11 +28,10 @@ Der konvertierte Wert.
 ## Hinweise
 
 
-Konvertiert einen Wert zum angegebenen [System::TypeInfo](../../../system/typeinfo/).
+Konvertiert einen Wert in das angegebene [System::TypeInfo](../../../system/typeinfo/).
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
@@ -40,7 +39,7 @@ Konvertiert einen Wert zum angegebenen [System::TypeInfo](../../../system/typein
 ## FormatterConverter::Convert(System::SharedPtr\<Object\>, TypeCode) method
 
 
-Konvertiert einen Wert zum angegebenen [System::TypeCode](../../../system/typecode/).
+Konvertiert einen Wert in den angegebenen [System::TypeCode](../../../system/typecode/).
 
 ```cpp
 System::SharedPtr<Object> System::Runtime::Serialization::FormatterConverter::Convert(System::SharedPtr<Object> value, TypeCode typeCode) override
@@ -59,7 +58,6 @@ Der konvertierte Wert.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [TypeCode](../../../system/typecode/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)

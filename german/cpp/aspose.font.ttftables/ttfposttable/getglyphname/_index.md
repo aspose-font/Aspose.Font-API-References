@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfposttable/getglyphname/
 ## TtfPostTable::GetGlyphName method
 
 
-Liefert den Glyphen‑Namen nach Glyphen‑Index.
+Liefert den Glyphennamen nach Glyphenindex.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfPostTable::GetGlyphName(uint32_t glyphIndex)
@@ -19,11 +19,11 @@ System::String Aspose::Font::TtfTables::TtfPostTable::GetGlyphName(uint32_t glyp
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphIndex | uint32_t | Glyph-Index. |
+| glyphIndex | uint32_t | Glyph‑Index. |
 
 ### ReturnValue
 
-Glyph-Name. Wenn keine PostScript-Namensinformationen für die Glyphen in dieser Schriftdatei bereitgestellt werden, wird null zurückgegeben.
+Glyph-Name. Wenn keine PostScript-Namensinformationen für die Glyphen in dieser Fontdatei bereitgestellt werden, wird null zurückgegeben.
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::FileWebRequest::GetResponse-Methode"
+title: "System::Net::FileWebRequest::GetResponse Methode"
 linktitle: "GetResponse"
 second_title: "Aspose.Font für C++"
 description: "System::Net::FileWebRequest::GetResponse Methode. Gibt die Webantwort zurück, die mit der aktuellen Webanforderung in C++ verknüpft ist."

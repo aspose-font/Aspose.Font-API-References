@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::StringFormat Konstruktor"
+title: "System::Drawing::StringFormat::StringFormat‑Konstruktor"
 linktitle: "StringFormat"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringFormat::StringFormat Konstruktor. Erstellt eine neue Instanz der StringFormat‑Klasse in C++."
+description: "System::Drawing::StringFormat::StringFormat‑Konstruktor. Erstellt eine neue Instanz der Klasse StringFormat in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/stringformat/stringformat/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/stringformat/stringformat/
 ## StringFormat::StringFormat() constructor
 
 
-Erstellt eine neue Instanz der [StringFormat](../)-Klasse.
+Erstellt eine neue Instanz der Klasse [StringFormat](../).
 
 ```cpp
 System::Drawing::StringFormat::StringFormat()
@@ -39,13 +39,12 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
 
 
-Erstellt eine neue Instanz der [StringFormat](../)-Klasse mit den angegebenen Formatflags und der Sprache.
+Erstellt eine neue Instanz der Klasse [StringFormat](../) mit den angegebenen Format‑Flags und der Sprache.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t language=0)
@@ -54,7 +53,7 @@ System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t l
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| options | StringFormatFlags | Eine bitweise Kombination des [StringFormatFlags](../../stringformatflags/)-Enum‑Werts, der das vom zu erstellenden Objekt zu repräsentierende Zeichenformat angibt |
+| options | StringFormatFlags | Eine bitweise Kombination des Aufzählungswerts [StringFormatFlags](../../stringformatflags/), die das Zeichenformat angibt, das vom zu erstellenden Objekt dargestellt werden soll |
 | Sprache | int32_t | Eine Sprache des Textes |
 
 ## Siehe auch

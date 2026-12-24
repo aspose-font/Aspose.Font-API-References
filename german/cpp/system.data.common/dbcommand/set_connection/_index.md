@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::set_Connection Methode"
 linktitle: "set_Connection"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbCommand::set_Connection Methode. Ruft die mit dem Befehl verbundene Datenbankverbindung in C++ ab."
+description: "System::Data::Common::DbCommand::set_Connection Methode. Holt die mit dem Befehl verbundene Datenbankverbindung in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.data.common/dbcommand/set_connection/

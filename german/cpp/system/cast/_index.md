@@ -1,16 +1,16 @@
 ---
-title: "Methode System::Cast"
+title: "System::Cast Methode"
 linktitle: "Cast"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Cast. Führt einen Cast auf SmartPtr‑Objekten in C++ durch."
+description: "System::Cast Methode. Führt einen Cast auf SmartPtr‑Objekten in C++ durch."
 type: docs
-weight: 15400
+weight: 16700
 url: /de/cpp/system/cast/
 ---
 ## System::Cast method
 
 
-Führt einen Cast auf [SmartPtr](../smartptr/)-Objekten durch.
+Führt einen Cast auf [SmartPtr](../smartptr/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::Cast(SmartPtr<TFrom> const &obj)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_Specified-Methode"
+title: "System::Xml::XmlAttribute::get_Specified Methode"
 linktitle: "get_Specified"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::get_Specified-Methode. Gibt einen Wert zurück, der angibt, ob der Attributwert in C++ explizit gesetzt wurde."
+description: "System::Xml::XmlAttribute::get_Specified Methode. Gibt einen Wert zurück, der angibt, ob der Attributwert in C++ explizit gesetzt wurde."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlattribute/get_specified/

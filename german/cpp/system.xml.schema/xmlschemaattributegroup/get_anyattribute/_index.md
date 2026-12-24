@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute Methode"
 linktitle: "get_AnyAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute method. Gibt die XmlSchemaAnyAttribute-Komponente der Attributgruppe in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_AnyAttribute Methode. Gibt die XmlSchemaAnyAttribute‑Komponente der Attributgruppe in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaattributegroup/get_anyattribute/

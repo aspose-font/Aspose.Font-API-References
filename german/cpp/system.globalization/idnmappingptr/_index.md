@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMappingPtr Typedef"
+title: "System::Globalization::IdnMappingPtr typedef"
 linktitle: "IdnMappingPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::IdnMappingPtr Typedef. IdnMapping-Zeigertyp in C++."
+description: "System::Globalization::IdnMappingPtr typedef. IdnMapping Zeigertyp in C++."
 type: docs
 weight: 5100
 url: /de/cpp/system.globalization/idnmappingptr/

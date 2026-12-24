@@ -1,10 +1,10 @@
 ---
-title: "System::UriPartial Enum"
+title: "System::UriPartial Aufzählung"
 linktitle: "UriPartial"
 second_title: "Aspose.Font für C++"
-description: "System::UriPartial Enum. Stellt die Teile einer URI für die Methode Uri.GetLeftPart in C++ dar."
+description: "System::UriPartial Aufzählung. Stellt die Teile einer URI für die Methode Uri.GetLeftPart in C++ dar."
 type: docs
-weight: 9300
+weight: 10300
 url: /de/cpp/system/uripartial/
 ---
 ## UriPartial enum
@@ -21,9 +21,9 @@ enum class UriPartial
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Schema | 0 | Die Schema-Komponente der URI. |
-| Authority | 1 | Die Schema- und Authority-Komponenten der URI. |
-| Path | 2 | Die Schema-, Authority- und Pfad-Komponenten der URI. |
-| Query | 3 | Die Schema-, Authority-, Pfad- und Abfrage-Komponenten der URI. |
+| Autorität | 1 | Die Schema- und Autoritätskomponenten der URI. |
+| Pfad | 2 | Die Schema-, Autoritäts- und Pfadkomponenten der URI. |
+| Abfrage | 3 | Die Schema-, Autoritäts-, Pfad- und Abfragekomponenten der URI. |
 
 ## Siehe auch
 

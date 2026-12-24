@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::KeySizes::get_MaxSize Methode"
 linktitle: "get_MaxSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::KeySizes::get_MaxSize Methode. Gibt die maximal gültige Schlüssellänge in C++ zurück."
+description: "System::Security::Cryptography::KeySizes::get_MaxSize Methode. Gibt die maximale gültige Schlüssellänge in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/keysizes/get_maxsize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/keysizes/get_maxsize/
 ## KeySizes::get_MaxSize method
 
 
-Ermittelt die maximal gültige Schlüssellänge.
+Ermittelt die maximal zulässige Schlüssellänge.
 
 ```cpp
 int System::Security::Cryptography::KeySizes::get_MaxSize() const

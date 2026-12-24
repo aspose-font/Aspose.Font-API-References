@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawBeziers Methode"
+title: "System::Drawing::Graphics::DrawBeziers-Methode"
 linktitle: "DrawBeziers"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawBeziers Methode. Zeichnet eine Reihe von Bézier‑Splines mit dem angegebenen Stift in C++."
+description: "System::Drawing::Graphics::DrawBeziers-Methode. Zeichnet eine Reihe von Bézier‑Splines mit dem angegebenen Stift in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing/graphics/drawbeziers/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/drawbeziers/
 ## Graphics::DrawBeziers(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) method
 
 
-Zeichnet eine Reihe von Bézier-Kurven mit dem angegebenen Stift.
+Zeichnet eine Reihe von Bézier‑Splines mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawBeziers(const SharedPtr<Pen> &pen, const ArrayPtr<Point> &points)
@@ -34,7 +34,7 @@ void System::Drawing::Graphics::DrawBeziers(const SharedPtr<Pen> &pen, const Arr
 ## Graphics::DrawBeziers(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) method
 
 
-Zeichnet eine Reihe von Bézier-Kurven mit dem angegebenen Stift.
+Zeichnet eine Reihe von Bézier‑Splines mit dem angegebenen Stift.
 
 ```cpp
 void System::Drawing::Graphics::DrawBeziers(const SharedPtr<Pen> &pen, const ArrayPtr<PointF> &points)

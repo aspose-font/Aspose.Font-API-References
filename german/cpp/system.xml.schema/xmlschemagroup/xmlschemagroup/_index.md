@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::XmlSchemaGroup Konstruktor"
+title: "System::Xml::Schema::XmlSchemaGroup::XmlSchemaGroup constructor"
 linktitle: "XmlSchemaGroup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroup::XmlSchemaGroup Konstruktor. Initialisiert eine neue Instanz der XmlSchemaGroup-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaGroup::XmlSchemaGroup constructor. Initialisiert eine neue Instanz der XmlSchemaGroup-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemagroup/xmlschemagroup/

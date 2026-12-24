@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_AttributeCount-Methode"
+title: "System::Xml::XmlTextReader::get_AttributeCount Methode"
 linktitle: "get_AttributeCount"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_AttributeCount-Methode. Gibt die Anzahl der Attribute im aktuellen Knoten in C++ zurück."
+description: "System::Xml::XmlTextReader::get_AttributeCount Methode. Gibt die Anzahl der Attribute des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmltextreader/get_attributecount/

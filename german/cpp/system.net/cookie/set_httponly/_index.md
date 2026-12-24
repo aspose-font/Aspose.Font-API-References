@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_HttpOnly Methode"
 linktitle: "set_HttpOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::set_HttpOnly Methode. Setzt den Wert des ''HttpOnly''-Attributs in C++."
+description: "System::Net::Cookie::set_HttpOnly Methode. Setzt den ''HttpOnly''-Attributwert in C++."
 type: docs
 weight: 3200
 url: /de/cpp/system.net/cookie/set_httponly/

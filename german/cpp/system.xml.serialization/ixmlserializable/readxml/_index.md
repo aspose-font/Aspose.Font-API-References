@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/ixmlserializable/readxml/
 ## IXmlSerializable::ReadXml method
 
 
-Deserialisiert ein Objekt aus seiner XML-Darstellung.
+Deserialisiert das Objekt aus seiner XML-Darstellung.
 
 ```cpp
 virtual void System::Xml::Serialization::IXmlSerializable::ReadXml(System::SharedPtr<System::Xml::XmlReader> reader)=0

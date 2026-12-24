@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_Name Methode"
+title: "System::Globalization::RegionInfo::get_Name-Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::RegionInfo::get_Name Methode. Gibt den Namen der Region in C++ zurück."
+description: "System::Globalization::RegionInfo::get_Name-Methode. Gibt den Namen der Region in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.globalization/regioninfo/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/regioninfo/get_name/
 ## RegionInfo::get_Name method
 
 
-Liefert den Namen der Region.
+Liefert den Regionsnamen.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_Name() const

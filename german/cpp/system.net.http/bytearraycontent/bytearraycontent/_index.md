@@ -23,7 +23,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -33,7 +33,7 @@ Erstellt eine neue Instanz.
 ## ByteArrayContent::ByteArrayContent(System::ArrayPtr\<uint8_t\>, int32_t, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> content, int32_t offset, int32_t count)
@@ -43,8 +43,8 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Inhalt | System::ArrayPtr\<uint8_t\> | Inhalt, der verwendet wird, um eine neue Instanz zu initialisieren. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| count | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Anzahl | int32_t | Die Anzahl der Bytes im angegebenen Array, beginnend beim Parameter 'offset'. |
 
 ## Siehe auch
 

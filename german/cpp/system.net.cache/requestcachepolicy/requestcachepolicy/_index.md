@@ -10,7 +10,7 @@ url: /de/cpp/system.net.cache/requestcachepolicy/requestcachepolicy/
 ## RequestCachePolicy::RequestCachePolicy() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::RequestCachePolicy::RequestCachePolicy()

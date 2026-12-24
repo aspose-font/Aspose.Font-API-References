@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_skyblue/
 ## Pens::get_SkyBlue method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF87CEEB hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF87CEEB hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SkyBlue()

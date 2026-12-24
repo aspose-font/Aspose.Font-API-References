@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::get_Left Methode"
+title: "System::Drawing::RectangleF::get_Left-Methode"
 linktitle: "get_Left"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::get_Left Methode. Gibt die X‑Koordinate der linken Kante des vom aktuellen Objekt dargestellten Rechtecks in C++ zurück."
+description: "System::Drawing::RectangleF::get_Left-Methode. Gibt die X‑Koordinate der linken Kante des durch das aktuelle Objekt dargestellten Rechtecks in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing/rectanglef/get_left/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/get_left/
 ## RectangleF::get_Left method
 
 
-Gibt die X‑Koordinate der linken Kante des durch das aktuelle Objekt dargestellten Rechtecks zurück.
+Gibt die X‑Koordinate der linken Kante des vom aktuellen Objekt dargestellten Rechtecks zurück.
 
 ```cpp
 float System::Drawing::RectangleF::get_Left() const

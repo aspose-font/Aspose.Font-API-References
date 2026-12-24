@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse-Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der CacheControlHeaderValue-Klasse zu konvertieren, in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der CacheControlHeaderValue-Klasse zu konvertieren, in C++."
 type: docs
 weight: 3600
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/tryparse/
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::CacheControlHeaderValue::TryParse(String
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

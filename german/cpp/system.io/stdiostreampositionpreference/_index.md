@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamPositionPreference Enum"
+title: "System::IO::STDIOStreamPositionPreference enum"
 linktitle: "STDIOStreamPositionPreference"
 second_title: "Aspose.Font für C++"
-description: "System::IO::STDIOStreamPositionPreference Enum. Bestimmt, welche Position im Stream als gemeinsame Lese‑ und Schreibposition bevorzugt wird, wenn std::basic_iostream und seine Ableitungen zum Zeitpunkt der Wrapper‑Erstellung in C++ unterschiedliche Lese‑ und Schreibpositionen haben."
+description: "System::IO::STDIOStreamPositionPreference enum. Bestimmt, welche Position im Stream als gemeinsame Lese‑ und Schreibposition bevorzugt wird, wenn std::basic_iostream und seine Ableitungen zum Zeitpunkt der Wrapper-Erstellung in C++ unterschiedliche Lese‑ und Schreibpositionen haben."
 type: docs
 weight: 3600
 url: /de/cpp/system.io/stdiostreampositionpreference/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/stdiostreampositionpreference/
 ## STDIOStreamPositionPreference enum
 
 
-Bestimmt, welche Position im Stream als gemeinsamer Lese‑ und Schreibposition bevorzugt wird, wenn std::basic_iostream und seine Ableitungen zum Zeitpunkt der Wrapper-Erstellung unterschiedliche Lese‑ und Schreibpositionen haben.
+Bestimmt, welche Position im Stream als gemeinsamer Lese‑ und Schreibposition bevorzugt wird, wenn std::basic_iostream und seine Ableitungen zum Zeitpunkt der Wrapper‑Erstellung unterschiedliche Lese‑ und Schreibpositionen haben.
 
 ```cpp
 enum class STDIOStreamPositionPreference
@@ -20,9 +20,9 @@ enum class STDIOStreamPositionPreference
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Null | 0 | Die Nullposition wird als Lese‑ und Schreibposition festgelegt. |
-| ReadPosition | 1 | gptr-Position wird als Lese- und Schreibposition festgelegt. |
-| WritePosition | 2 | pptr-Position wird als Lese- und Schreibposition festgelegt. |
+| Zero | 0 | Zero‑Position wird als Lese‑ und Schreibposition festgelegt. |
+| ReadPosition | 1 | gptr‑Position wird als Lese‑ und Schreibposition festgelegt. |
+| WritePosition | 2 | pptr‑Position wird als Lese‑ und Schreibposition festgelegt. |
 
 ## Siehe auch
 

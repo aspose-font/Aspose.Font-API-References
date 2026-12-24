@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_UseNagleAlgorithm Methode"
+title: "System::Net::ServicePointManager::set_UseNagleAlgorithm-Methode"
 linktitle: "set_UseNagleAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Net::ServicePointManager::set_UseNagleAlgorithm Methode. Legt einen Wert fest, der angibt, ob die ServicePoint‑Klasseninstanzen den Nagle-Algorithmus in C++ verwenden."
+description: "System::Net::ServicePointManager::set_UseNagleAlgorithm-Methode. Legt einen Wert fest, der angibt, ob die ServicePoint-Klasseninstanzen den Nagle-Algorithmus in C++ verwenden."
 type: docs
 weight: 2500
 url: /de/cpp/system.net/servicepointmanager/set_usenaglealgorithm/

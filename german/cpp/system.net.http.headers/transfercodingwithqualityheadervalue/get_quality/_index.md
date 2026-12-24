@@ -23,7 +23,7 @@ Der Qualitätswert des 'Accept-Encoding'-Headers.
 ## Hinweise
 
 
-Liest den Qualitätswert des 'Accept-Encoding'-Headers.
+Liefert den Qualitätswert des 'Accept-Encoding'-Headers.
 ## Siehe auch
 
 * Class [Nullable](../../../system/nullable/)

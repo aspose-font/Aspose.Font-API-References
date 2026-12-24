@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_numbergroupseparator/
 ## NumberFormatInfo::get_NumberGroupSeparator method
 
 
-Gibt das Tausendertrennzeichen zurück.
+Liefert das Tausendertrennzeichen.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NumberGroupSeparator() const

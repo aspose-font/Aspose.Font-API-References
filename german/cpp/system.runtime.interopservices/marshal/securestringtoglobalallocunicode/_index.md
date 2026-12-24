@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode Methode"
 linktitle: "SecureStringToGlobalAllocUnicode"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode Methode. Kopiert den Inhalt einer angegebenen sicheren Zeichenkette in nicht verwalteten Speicher in C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode Methode. Kopiert den Inhalt der angegebenen sicheren Zeichenfolge in nicht verwalteten Speicher in C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /de/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocunicode/
 ---
 ## Marshal::SecureStringToGlobalAllocUnicode method
 
 
-Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher.
+Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher.
 
 ```cpp
 static IntPtr System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocUnicode(const SharedPtr<Security::SecureString> &s)

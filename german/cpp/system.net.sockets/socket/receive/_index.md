@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Receive Methode"
-linktitle: "Receive"
+title: "System::Net::Sockets::Socket::Receive-Methode"
+linktitle: "Empfangen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Receive Methode. Empfängt Daten vom Socket und schreibt sie in das angegebene Byte-Array in C++."
+description: "System::Net::Sockets::Socket::Receive-Methode. Empfängt Daten vom Socket und schreibt sie in das angegebene Byte-Array in C++."
 type: docs
 weight: 4300
 url: /de/cpp/system.net.sockets/socket/receive/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -71,11 +71,11 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
-| errorCode | SocketError\& | Der Ausgabeparameter, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
 
 ### ReturnValue
 
@@ -101,8 +101,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 
 ### ReturnValue
 
@@ -177,9 +177,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -204,11 +204,11 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
-| errorCode | SocketError\& | Der Ausgabeparameter, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
 
 ### ReturnValue
 
@@ -233,8 +233,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 
 ### ReturnValue
 
@@ -307,9 +307,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -334,11 +334,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
-| errorCode | SocketError\& | Der Ausgabeparameter, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
 
 ### ReturnValue
 
@@ -363,8 +363,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
 
 ### ReturnValue
@@ -470,7 +470,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 | --- | --- | --- |
 | Puffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Die Byte-Arrays, in denen die empfangenen Daten zugewiesen werden. |
 | socketFlags | SocketFlags | Das Empfangsverhalten. |
-| errorCode | SocketError\& | Der Ausgabeparameter, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
+| errorCode | SocketError\& | Der Ausgabewert, dem der Fehlercode zugewiesen wird, wenn der Empfangsvorgang fehlschlägt. |
 
 ### ReturnValue
 

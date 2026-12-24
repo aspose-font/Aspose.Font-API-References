@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::GetIdElement Methode"
 linktitle: "GetIdElement"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die GetIdElement-Methode der Klasse System::Security::Cryptography::Xml::SignedXml in C++."
+description: "Wie man die Methode GetIdElement der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography.xml/signedxml/getidelement/

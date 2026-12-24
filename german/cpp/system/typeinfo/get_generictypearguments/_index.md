@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::get_GenericTypeArguments-Methode"
+title: "System::TypeInfo::get_GenericTypeArguments Methode"
 linktitle: "get_GenericTypeArguments"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::get_GenericTypeArguments-Methode. Gibt ein Array der generischen Typargumente für diesen Typ in C++ zurück."
+description: "System::TypeInfo::get_GenericTypeArguments Methode. Gibt ein Array der generischen Typargumente für diesen Typ in C++ zurück."
 type: docs
-weight: 1500
+weight: 1600
 url: /de/cpp/system/typeinfo/get_generictypearguments/
 ---
 ## TypeInfo::get_GenericTypeArguments method
 
 
-Ermittelt ein Array der generischen Typargumente für diesen Typ.
+Ermittelt ein Array der generischen Typ‑Argumente für diesen Typ.
 
 ```cpp
 ArrayPtr<TypeInfo> System::TypeInfo::get_GenericTypeArguments() const
@@ -19,7 +19,6 @@ ArrayPtr<TypeInfo> System::TypeInfo::get_GenericTypeArguments() const
 ## Siehe auch
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

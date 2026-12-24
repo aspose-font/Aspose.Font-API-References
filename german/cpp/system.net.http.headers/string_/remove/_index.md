@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove Methode"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove-Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove Methode. Löscht ein Element aus der Sammlung in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Remove-Methode. Löscht ein Element aus der Sammlung in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/string_/remove/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Remo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const String\& | Zu entfernendes Element. |
+| Element | const String\& | Element zum Entfernen. |
 
 ### ReturnValue
 

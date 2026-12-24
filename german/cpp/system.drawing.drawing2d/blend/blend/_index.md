@@ -33,7 +33,7 @@ System::Drawing::Drawing2D::Blend::Blend(int count)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | int | Die Anzahl der Elemente in den Factors- und Positions-Arrays. |
+| Anzahl | int | Die Anzahl der Elemente in den Factors- und Positions-Arrays. |
 
 ## Siehe auch
 

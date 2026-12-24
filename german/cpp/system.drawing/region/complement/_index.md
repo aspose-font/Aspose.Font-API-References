@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Complement-Methode"
-linktitle: "Komplement"
+title: "System::Drawing::Region::Complement Methode"
+linktitle: "Complement"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Complement-Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert wird und nicht mit dieser Region in C++ überschneidet."
+description: "System::Drawing::Region::Complement Methode. Ersetzt die von dem aktuellen Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert wird und nicht mit dieser Region in C++ überschneidet."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/region/complement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/complement/
 ## Region::Complement(const Rectangle\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert ist und nicht mit dieser Region überschneidet.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert ist und nicht mit dieser Region überschneidet.
 
 ```cpp
 void System::Drawing::Region::Complement(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Complement(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das eine zu komplementierende Region definiert. |
+| rect | const Rectangle\& | Ein Rechteck, das eine zu ergänzende Region definiert |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Complement(const Rectangle &rect)
 ## Region::Complement(const RectangleF\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert ist und nicht mit dieser Region überschneidet.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch den Teil der Region, der durch das angegebene Rechteck definiert ist und nicht mit dieser Region überschneidet.
 
 ```cpp
 void System::Drawing::Region::Complement(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Complement(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein Rechteck, das eine zu komplementierende Region definiert. |
+| rect | const RectangleF\& | Ein Rechteck, das eine zu ergänzende Region definiert |
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Complement(const RectangleF &rect)
 ## Region::Complement(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch den Teil der Region, der durch den angegebenen Pfad definiert ist und nicht mit dieser Region überschneidet.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch den Teil der Region, der durch den angegebenen Pfad definiert ist und nicht mit dieser Region überschneidet.
 
 ```cpp
 void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine zu komplementierende Region definiert. |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine zu ergänende Region definiert |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Complement(const SharedPtr<Drawing2D::GraphicsPath
 ## Region::Complement(const SharedPtr\<Region\>\&) method
 
 
-Ersetzt die vom aktuellen Objekt dargestellte Region durch den Teil der angegebenen Region, der nicht mit dieser Region überschneidet.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch den Teil der angegebenen Region, der nicht mit dieser Region überschneidet.
 
 ```cpp
 void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Complement(const SharedPtr<Region> &region)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Region | const SharedPtr\<Region\>\& | Eine zu komplementierende Region. |
+| Region | const SharedPtr\<Region\>\& | Eine Region zum Ergänzen |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

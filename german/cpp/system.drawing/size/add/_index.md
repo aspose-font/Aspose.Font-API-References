@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Size::Add Methode. Gibt ein neues Size‑Objekt zurück, das die Summe des angegebenen Size‑Objekts ist, d. h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte in C++ ist."
+description: "System::Drawing::Size::Add Methode. Gibt ein neues Size-Objekt zurück, das die Summe des angegebenen Size-Objekts ist, d.h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte in C++ ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing/size/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/size/add/
 ## Size::Add method
 
 
-Gibt ein neues [Size](../) Objekt zurück, das die Summe des angegebenen [Size](../) Objekts ist, d. h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte ist.
+Gibt ein neues [Size](../)-Objekt zurück, das die Summe des angegebenen [Size](../)-Objekts ist, d.h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte ist.
 
 ```cpp
 static Size System::Drawing::Size::Add(const Size &size1, const Size &size2)
@@ -24,11 +24,10 @@ static Size System::Drawing::Size::Add(const Size &size1, const Size &size2)
 
 ### ReturnValue
 
-Das [Size](../) Objekt, das die Summe von **size1** und **size2** ist
+Das [Size](../)-Objekt, das die Summe von **size1** und **size2** ist
 
 ## Siehe auch
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

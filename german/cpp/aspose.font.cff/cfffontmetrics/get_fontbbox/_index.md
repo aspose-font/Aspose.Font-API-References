@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox-Methode"
+title: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox method"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox-Methode. Gibt den FontBBox-Wert in C++ zurück."
+description: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox method. Liefert den FontBBox‑Wert in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cff/cfffontmetrics/get_fontbbox/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffontmetrics/get_fontbbox/
 ## CffFontMetrics::get_FontBBox method
 
 
-Ruft den [FontBBox](../../../aspose.font/fontbbox/) Wert ab.
+Gibt den Wert von [FontBBox](../../../aspose.font/fontbbox/) zurück.
 
 ```cpp
 System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::Cff::CffFontMetrics::get_FontBBox() override

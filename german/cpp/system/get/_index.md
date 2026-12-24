@@ -1,10 +1,10 @@
 ---
 title: "System::Get Methode"
-linktitle: "Holen"
+linktitle: "Get"
 second_title: "Aspose.Font für C++"
 description: "System::Get Methode. Funktion, um das N-te Element eines Tupels zu erhalten. Überladung für Basisobjekt in C++."
 type: docs
-weight: 20800
+weight: 22300
 url: /de/cpp/system/get/
 ---
 ## System::Get(const SharedPtr\<Object\>\&) method
@@ -56,7 +56,7 @@ template<std::size_t,typename T> auto System::Get(const SharedPtr<T> &pointer)
 
 ### ReturnValue
 
-Wert des N-ten Tupel-Elements.
+Wert des N‑ten Tupel-Elements.
 
 ## Siehe auch
 
@@ -66,7 +66,7 @@ Wert des N-ten Tupel-Elements.
 ## System::Get(const T\&) method
 
 
-Funktion, um das N-te Element eines Tupels zu erhalten. Überladung für Objekte mit Deconstruct-Methode.
+Funktion, um das gegebene N‑te Element eines Tupels zu erhalten. Überladung für Objekte mit Deconstruct‑Methode.
 
 ```cpp
 template<std::size_t,typename T> auto System::Get(const T &object)
@@ -84,7 +84,7 @@ template<std::size_t,typename T> auto System::Get(const T &object)
 
 ### ReturnValue
 
-Wert des N-ten Tupel-Elements.
+Wert des N‑ten Tupel-Elements.
 
 ## Siehe auch
 
@@ -93,7 +93,7 @@ Wert des N-ten Tupel-Elements.
 ## System::Get(const ValueTuple\<Args...\>\&) method
 
 
-Erhält das N-te Element des Wert-Tupels.
+Gibt das N‑te Element eines Wert‑Tupels zurück.
 
 ```cpp
 template<std::size_t,typename...> auto System::Get(const ValueTuple<Args...> &tuple)
@@ -103,18 +103,70 @@ template<std::size_t,typename...> auto System::Get(const ValueTuple<Args...> &tu
 | Parameter | Beschreibung |
 | --- | --- |
 | N | Elementindex. |
-| Argumente | Tuple-Elemente. |
+| Args | Tupel‑Elemente. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Tuple | const ValueTuple\<Args...\>\& | Tuple, um ein Element zu erhalten. |
+| Tupel | const ValueTuple\<Args...\>\& | Tupel, aus dem das Element erhalten werden soll. |
 
 ### ReturnValue
 
-Wert des N-ten Tupel-Elements.
+Wert des N‑ten Tupel-Elements.
 
 ## Siehe auch
 
 * Class [ValueTuple](../valuetuple/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::Get(T\&, const Index\&) method
+
+
+Implementierung für collection[index]-Ausdrücke.
+
+```cpp
+template<typename T> auto & System::Get(T &collection, const Index &index)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| T | Sammlungstyp. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Sammlung | T\& | Sammlungsobjekt. |
+| index | const Index\& | Elementindex vom Typ [System.Index](../index/). |
+
+### ReturnValue
+
+Sammlungs‑Element am berechneten Offset.
+
+## Siehe auch
+
+* Class [Index](../index/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::Get(T\&, const Range\&) method
+
+
+Gibt einen Ausschnitt der angegebenen Sammlung zurück, definiert durch den bereitgestellten Bereich.
+
+```cpp
+template<typename T> auto System::Get(T &collection, const Range &range)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Sammlung | T\& | Die zu schneidende Sammlung. |
+| Bereich | const Range\& | Der Bereich, der die Grenzen des Ausschnitts angibt. |
+
+### ReturnValue
+
+Eine Ansicht oder ein Ausschnitt der Sammlung ab dem berechneten Start‑Offset und der Länge.
+
+## Siehe auch
+
+* Class [Range](../range/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

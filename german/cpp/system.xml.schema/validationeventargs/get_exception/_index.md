@@ -19,7 +19,7 @@ XmlSchemaException System::Xml::Schema::ValidationEventArgs::get_Exception()
 
 ### ReturnValue
 
-Die [XmlSchemaException](../../xmlschemaexception/) verknüpft mit dem Validierungsereignis.
+Die [XmlSchemaException](../../xmlschemaexception/) ist mit dem Validierungsereignis verknüpft.
 
 ## Siehe auch
 

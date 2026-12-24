@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/create/
 ## SymmetricAlgorithm::Create method
 
 
-Erstellt eine Instanz des Algorithmus.
+Erstellt eine Algorithmusinstanz.
 
 ```cpp
 static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAlgorithm::Create(const String &algName)
@@ -28,7 +28,6 @@ Neu erstellter Algorithmus.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

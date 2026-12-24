@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::ToString Methode"
+title: "System::Xml::Schema::XmlAtomicValue::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::ToString Methode. Gibt den String-Wert des validierten XML-Elements oder Attributs in C++ zurück."
+description: "System::Xml::Schema::XmlAtomicValue::ToString-Methode. Gibt den String-Wert des validierten XML-Elements oder Attributs in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml.schema/xmlatomicvalue/tostring/

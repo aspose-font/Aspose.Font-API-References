@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter-Klasse"
+title: "Aspose::Font::CffDataProviders::IStringIndexAdapter class"
 linktitle: "IStringIndexAdapter"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Aspose::Font::CffDataProviders::IStringIndexAdapter-Klasse in C++ verwendet."
+description: "Wie man die Aspose::Font::CffDataProviders::IStringIndexAdapter class in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.cffdataproviders/istringindexadapter/
@@ -20,13 +20,13 @@ class IStringIndexAdapter : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [AddItem](./additem/)(System::String) |  |
+| virtual [AddItem](./additem/)(const System::String\&) |  |
 | virtual [GetItem](./getitem/)(int32_t) |  |
 | virtual [GetRawBytes](./getrawbytes/)() |  |
 | virtual [idx_get](./idx_get/)(int32_t) |  |
 | virtual [idx_set](./idx_set/)(int32_t, System::String) |  |
 | virtual [RemoveItem](./removeitem/)(int32_t) |  |
-| virtual [SetItem](./setitem/)(System::String, int32_t) |  |
+| virtual [SetItem](./setitem/)(const System::String\&, int32_t) |  |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

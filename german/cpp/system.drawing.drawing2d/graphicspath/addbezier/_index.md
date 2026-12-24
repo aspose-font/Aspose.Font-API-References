@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier-Methode"
 linktitle: "AddBezier"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier Methode. Fügt die angegebene kubische Bézierkurve dem vom aktuellen Objekt dargestellten Pfad in C++ hinzu."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier-Methode. Fügt die angegebene kubische Bézierkurve zum Pfad hinzu, der durch das aktuelle Objekt in C++ repräsentiert wird."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addbezier/
@@ -69,10 +69,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, flo
 | y1 | float | Die Y-Koordinate des Startpunkts der hinzuzufügenden Kurve |
 | x2 | float | Die X-Koordinate des ersten Kontrollpunkts der hinzuzufügenden Kurve |
 | y2 | float | Die Y-Koordinate des ersten Kontrollpunkts der hinzuzufügenden Kurve |
-| x3 | float | Die X-Koordinate des zweiten Kontrollpunkts der hinzuzufügenden Kurve |
-| y3 | float | Die Y-Koordinate des zweiten Kontrollpunkts der hinzuzufügenden Kurve |
-| x4 | float | Die X-Koordinate des Endpunkts der hinzuzufügenden Kurve |
-| y4 | float | Die Y-Koordinate des Endpunkts der hinzuzufügenden Kurve |
+| x3 | float | Die X‑Koordinate des 2. Steuerpunkts der hinzuzufügenden Kurve |
+| y3 | float | Die Y‑Koordinate des 2. Steuerpunkts der hinzuzufügenden Kurve |
+| x4 | float | Die X‑Koordinate des Endpunkts der hinzuzufügenden Kurve |
+| y4 | float | Die Y‑Koordinate des Endpunkts der hinzuzufügenden Kurve |
 
 ## Siehe auch
 
@@ -95,10 +95,10 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(int x1, int y1, int x2,
 | y1 | int | Die Y-Koordinate des Startpunkts der hinzuzufügenden Kurve |
 | x2 | int | Die X-Koordinate des ersten Kontrollpunkts der hinzuzufügenden Kurve |
 | y2 | int | Die Y-Koordinate des ersten Kontrollpunkts der hinzuzufügenden Kurve |
-| x3 | int | Die X-Koordinate des zweiten Kontrollpunkts der hinzuzufügenden Kurve |
-| y3 | int | Die Y-Koordinate des zweiten Kontrollpunkts der hinzuzufügenden Kurve |
-| x4 | int | Die X-Koordinate des Endpunkts der hinzuzufügenden Kurve |
-| y4 | int | Die Y-Koordinate des Endpunkts der hinzuzufügenden Kurve |
+| x3 | int | Die X‑Koordinate des 2. Steuerpunkts der hinzuzufügenden Kurve |
+| y3 | int | Die Y‑Koordinate des 2. Steuerpunkts der hinzuzufügenden Kurve |
+| x4 | int | Die X‑Koordinate des Endpunkts der hinzuzufügenden Kurve |
+| y4 | int | Die Y‑Koordinate des Endpunkts der hinzuzufügenden Kurve |
 
 ## Siehe auch
 

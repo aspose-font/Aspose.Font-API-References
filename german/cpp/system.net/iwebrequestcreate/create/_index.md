@@ -19,15 +19,15 @@ virtual System::SharedPtr<WebRequest> System::Net::IWebRequestCreate::Create(Sys
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | Der URI der Ressource. |
+| uri | System::SharedPtr\<Uri\> | Die URI der Ressource. |
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 ## Hinweise
 
 
-Erstellt eine Instanz der WebRequest-Klasse für die URI der angegebenen Ressource.
+Erstellt eine WebRequest-class-Instanz für die angegebene URI der Ressource.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

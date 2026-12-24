@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_BaseURI Methode"
+title: "System::Xml::XmlParserContext::set_BaseURI-Methode"
 linktitle: "set_BaseURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_BaseURI Methode. Setzt die Basis‑URI in C++."
+description: "System::Xml::XmlParserContext::set_BaseURI-Methode. Legt die Basis-URI in C++ fest."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlparsercontext/set_baseuri/

@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::CopyTo(const ArrayPtr<Share
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| array | const ArrayPtr\<SharedPtr\<XmlSchemaObject\>\>\& | Das Array, das das Ziel der aus der [XmlSchemaObjectCollection](../) kopierten Elemente ist. Das Array muss nullbasiert indiziert sein. |
+| array | const ArrayPtr\<SharedPtr\<XmlSchemaObject\>\>\& | Das Array, das das Ziel der aus der [XmlSchemaObjectCollection](../) kopierten Elemente ist. Das Array muss nullbasierte Indizierung haben. |
 | Index | int32_t | Der nullbasierte Index im Array, an dem das Kopieren beginnt. |
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsBoolean Methode"
+title: "System::Xml::XmlReader::ReadElementContentAsBoolean-Methode"
 linktitle: "ReadElementContentAsBoolean"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadElementContentAsBoolean Methode. Liest das aktuelle Element und gibt den Inhalt als Boolean-Objekt in C++ zurück."
+description: "System::Xml::XmlReader::ReadElementContentAsBoolean-Methode. Liest das aktuelle Element und gibt den Inhalt als Boolean-Objekt in C++ zurück."
 type: docs
 weight: 5500
 url: /de/cpp/system.xml/xmlreader/readelementcontentasboolean/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readelementcontentasboolean/
 ## XmlReader::ReadElementContentAsBoolean() method
 
 
-Liest das aktuelle Element und gibt den Inhalt als [Boolean](../../../system/boolean/) Objekt zurück.
+Liest das aktuelle Element und gibt den Inhalt als [Boolean](../../../system/boolean/)-Objekt zurück.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean()
@@ -19,7 +19,7 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean()
 
 ### ReturnValue
 
-Der Elementinhalt als [Boolean](../../../system/boolean/) Objekt.
+Der Elementinhalt als [Boolean](../../../system/boolean/)-Objekt.
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ Der Elementinhalt als [Boolean](../../../system/boolean/) Objekt.
 ## XmlReader::ReadElementContentAsBoolean(String, String) method
 
 
-Prüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [Boolean](../../../system/boolean/) Objekt zurück.
+Prüft, ob der angegebene lokale Name und die Namespace-URI mit denen des aktuellen Elements übereinstimmen, liest dann das aktuelle Element und gibt den Inhalt als [Boolean](../../../system/boolean/)-Objekt zurück.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localName, String namespaceURI)
@@ -43,7 +43,7 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localNam
 
 ### ReturnValue
 
-Der Elementinhalt als [Boolean](../../../system/boolean/) Objekt.
+Der Elementinhalt als [Boolean](../../../system/boolean/)-Objekt.
 
 ## Siehe auch
 

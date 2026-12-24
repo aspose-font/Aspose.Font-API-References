@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Khaki Methode"
 linktitle: "get_Khaki"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Khaki Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF0E68C ist, in C++."
+description: "System::Drawing::Brushes::get_Khaki Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF0E68C in C++ ist."
 type: docs
 weight: 5900
 url: /de/cpp/system.drawing/brushes/get_khaki/

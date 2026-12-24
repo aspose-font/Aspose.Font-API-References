@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_DefaultValue Methode"
 linktitle: "set_DefaultValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_DefaultValue Methode. Legt den Standardwert des Elements fest, wenn dessen Inhalt ein einfacher Typ ist oder der Inhalt des Elements nur Text (textOnly) in C++ enthält."
+description: "System::Xml::Schema::XmlSchemaElement::set_DefaultValue Methode. Legt den Standardwert des Elements fest, wenn sein Inhalt ein einfacher Typ ist oder der Inhalt des Elements nur textOnly ist, in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_defaultvalue/

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_whitesmoke/
 ## Brushes::get_WhiteSmoke method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFF5F5F5 ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FFF5F5F5 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_WhiteSmoke()

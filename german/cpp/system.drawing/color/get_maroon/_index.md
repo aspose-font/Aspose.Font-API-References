@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Maroon Methode"
 linktitle: "get_Maroon"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_Maroon Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF800000 ist in C++."
+description: "System::Drawing::Color::get_Maroon-Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF800000 ist in C++."
 type: docs
 weight: 10200
 url: /de/cpp/system.drawing/color/get_maroon/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Maroon()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

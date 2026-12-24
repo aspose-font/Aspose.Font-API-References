@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/get_targetnamespace/
 ## XmlSchema::get_TargetNamespace method
 
 
-Gibt den Uniform Resource Identifier (URI) des Zielnamensraums des Schemas zurück.
+Gibt den Uniform Resource Identifier (URI) des Ziel‑Namespaces des Schemas zurück.
 
 ```cpp
 String System::Xml::Schema::XmlSchema::get_TargetNamespace()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchema::get_TargetNamespace()
 
 ### ReturnValue
 
-Der Zielnamensraum des Schemas.
+Der Ziel-Namespace des Schemas.
 
 ## Siehe auch
 

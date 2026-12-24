@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData-Konstruktor"
+title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData Konstruktor"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData-Konstruktor. Konstruktor in C++."
+description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/asnencodeddata/asnencodeddata/
@@ -19,7 +19,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Codierte Daten im Rohbyte-Format. |
+| raw_data | const ByteArrayPtr\& | Kodierte Daten im Rohbyte-Format. |
 
 ## Siehe auch
 
@@ -39,7 +39,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<A
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) zum Kopieren von Daten. |
+| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) zum Kopieren von Daten aus. |
 ## Hinweise
 
 
@@ -47,7 +47,6 @@ Kopierkonstruktor.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../)
 * Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -64,7 +63,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) Bezeichner der codierten Daten. |
-| raw_data | const ByteArrayPtr\& | Codierte Daten im Rohbyte-Format. |
+| raw_data | const ByteArrayPtr\& | Kodierte Daten im Rohbyte-Format. |
 
 ## Siehe auch
 
@@ -87,7 +86,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) Bezeichner der codierten Daten. |
-| raw_data | const ByteArrayPtr\& | Codierte Daten im Rohbyte-Format. |
+| raw_data | const ByteArrayPtr\& | Kodierte Daten im Rohbyte-Format. |
 
 ## Siehe auch
 

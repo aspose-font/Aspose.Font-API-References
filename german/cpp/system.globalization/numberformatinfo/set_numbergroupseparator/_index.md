@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator Methode"
 linktitle: "set_NumberGroupSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator Methode. Legt das Gruppentrennzeichen für Zahlen in C++ fest."
+description: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator Methode. Legt das Trennzeichen für Zahlengruppen in C++ fest."
 type: docs
 weight: 4700
 url: /de/cpp/system.globalization/numberformatinfo/set_numbergroupseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_numbergroupseparator/
 ## NumberFormatInfo::set_NumberGroupSeparator method
 
 
-Legt das Tausendertrennzeichen für Zahlen fest.
+Legt das Tausendertrennzeichen fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NumberGroupSeparator(const String &value)

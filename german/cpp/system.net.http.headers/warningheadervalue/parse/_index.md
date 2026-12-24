@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der Klasse WarningHeaderValue in C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der WarningHeaderValue Klasse in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http.headers/warningheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/warningheadervalue/parse/
 ## WarningHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [WarningHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [WarningHeaderValue](../) Klasse.
 
 ```cpp
 static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::WarningHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<WarningHeaderValue> System::Net::Http::Headers::Warning
 
 ### ReturnValue
 
-Eine Instanz der [WarningHeaderValue](../)-Klasse.
+Eine Instanz der [WarningHeaderValue](../) Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

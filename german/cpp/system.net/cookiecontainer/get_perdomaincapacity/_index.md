@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecontainer/get_perdomaincapacity/
 ## CookieContainer::get_PerDomainCapacity method
 
 
-Liefert die Sammlungs‑Kapazität pro Domain.
+Ermittelt die Sammlungs-Kapazität pro Domain.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_PerDomainCapacity()

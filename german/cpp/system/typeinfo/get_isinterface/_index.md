@@ -1,16 +1,16 @@
 ---
-title: "Methode System::TypeInfo::get_IsInterface"
+title: "System::TypeInfo::get_IsInterface Methode"
 linktitle: "get_IsInterface"
 second_title: "Aspose.Font für C++"
-description: "Methode System::TypeInfo::get_IsInterface. Gibt einen Wert zurück, der angibt, ob der Typ ein Interface ist; das heißt, weder eine Klasse noch ein Werttyp in C++."
+description: "System::TypeInfo::get_IsInterface Methode. Gibt einen Wert zurück, der angibt, ob der Typ ein Interface ist; das heißt, keine Klasse oder ein Werttyp in C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /de/cpp/system/typeinfo/get_isinterface/
 ---
 ## TypeInfo::get_IsInterface method
 
 
-Gibt einen Wert zurück, der angibt, ob der Type ein Interface ist; das heißt, keine Klasse oder ein Werttyp.
+Ruft einen Wert ab, der angibt, ob der Typ ein Interface ist; das heißt, keine Klasse oder ein Werttyp.
 
 ```cpp
 bool System::TypeInfo::get_IsInterface() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_datatype/
 ## XmlSchemaType::get_Datatype method
 
 
-Gibt den nach der Kompilierung ermittelten Wert für den Datentyp des komplexen Typs zurück.
+Gibt den nach der Kompilierung erzeugten Wert für den Datentyp des komplexen Typs zurück.
 
 ```cpp
 SharedPtr<XmlSchemaDatatype> System::Xml::Schema::XmlSchemaType::get_Datatype()

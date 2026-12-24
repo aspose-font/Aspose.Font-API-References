@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentrangeheadervalue/set_unit/
 ## ContentRangeHeaderValue::set_Unit method
 
 
-Legt die im Bereich verwendeten Einheiten fest.
+Setzt die im Bereich verwendeten Einheiten.
 
 ```cpp
 void System::Net::Http::Headers::ContentRangeHeaderValue::set_Unit(String value)

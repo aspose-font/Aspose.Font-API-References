@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_caretsloperun/
 ## TtfVheaTable::get_CaretSlopeRun method
 
 
-Ruft CaretSlopeRun ab.
+Gibt CaretSlopeRun zurück.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_CaretSlopeRun()

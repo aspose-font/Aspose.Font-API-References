@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::set_InnerXml Methode"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::set_InnerXml Methode. Legt das Markup fest, das nur die Kinder dieses Knotens in C++ repräsentiert."
+description: "System::Xml::XmlElement::set_InnerXml Methode. Setzt das Markup, das nur die Kinder dieses Knotens in C++ darstellt."
 type: docs
 weight: 2300
 url: /de/cpp/system.xml/xmlelement/set_innerxml/

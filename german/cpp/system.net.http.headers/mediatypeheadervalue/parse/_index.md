@@ -28,7 +28,6 @@ Eine Instanz der [MediaTypeHeaderValue](../)-Klasse.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [MediaTypeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::LastIndexOf Methode"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CompareInfo::LastIndexOf Methode. Sucht das letzte Vorkommen des angegebenen Zeichens in C++."
+description: "System::Globalization::CompareInfo::LastIndexOf-Methode. Sucht das letzte Vorkommen des angegebenen Zeichens in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/compareinfo/lastindexof/
@@ -19,12 +19,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -44,13 +44,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -71,13 +71,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -97,14 +97,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -125,14 +125,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -152,15 +152,15 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | char16_t | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -172,7 +172,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::LastIndexOf(const String\&, const String\&) const method
 
 
-Sucht das letzte Vorkommen der angegebenen Teilzeichenfolge.
+Durchsucht das letzte Vorkommen der angegebenen Teilzeichenkette.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source, const String &value) const
@@ -181,12 +181,12 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -206,13 +206,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -233,13 +233,13 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -259,14 +259,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -287,14 +287,14 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 
@@ -305,7 +305,7 @@ Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
 ## CompareInfo::LastIndexOf(const String\&, const String\&, int, int, CompareOptions) const method
 
 
-Sucht das letzte Vorkommen der angegebenen Teilzeichenfolge unter Verwendung der angegebenen Vergleichsoptionen.
+Durchsucht das letzte Vorkommen der angegebenen Teilzeichenkette unter Verwendung der angegebenen Vergleichsoptionen.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source, const String &value, int start_index, int count, CompareOptions options) const
@@ -314,15 +314,15 @@ virtual int System::Globalization::CompareInfo::LastIndexOf(const String &source
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
 | Wert | const String\& | Nachschlagewert. |
-| start_index | int | Startindex für die Suche im Quellstring. |
-| count | int | Anzahl der Zeichen im Quellstring. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| start_index | int | Nachschlage-Startindex im Quellstring. |
+| Anzahl | int | Anzahl der Zeichen im Quellstring. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Index des Nachschlagewerts im Quellstring oder -1, falls nicht gefunden.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Siehe auch
 

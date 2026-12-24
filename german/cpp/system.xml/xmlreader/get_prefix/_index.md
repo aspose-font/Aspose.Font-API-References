@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_prefix/
 ## XmlReader::get_Prefix method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt das Namespace‑Präfix zurück, das dem aktuellen Knoten zugeordnet ist.
+Wird in einer abgeleiteten Klasse überschrieben, gibt das dem aktuellen Knoten zugeordnete Namespace-Präfix zurück.
 
 ```cpp
 virtual String System::Xml::XmlReader::get_Prefix()=0

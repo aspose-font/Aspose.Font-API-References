@@ -1,16 +1,16 @@
 ---
-title: "System::IFormatProvider Klasse"
+title: "System::IFormatProvider‑Klasse"
 linktitle: "IFormatProvider"
 second_title: "Aspose.Font für C++"
-description: "System::IFormatProvider Klasse. Definiert eine Methode, die Formatierungsinformationen bereitstellt. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
+description: "System::IFormatProvider‑Klasse. Definiert eine Methode, die Formatierungsinformationen bereitstellt. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn in C++ als Argument an Funktionen zu übergeben."
 type: docs
-weight: 3800
+weight: 4100
 url: /de/cpp/system/iformatprovider/
 ---
 ## IFormatProvider class
 
 
-Definiert eine Methode, die Formatierungsinformationen bereitstellt. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen zu übergeben.
+Definiert eine Methode, die Formatierungsinformationen bereitstellt. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class IFormatProvider : public virtual System::Object

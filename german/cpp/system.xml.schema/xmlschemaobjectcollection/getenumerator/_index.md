@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator Methode"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator-Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator Methode. Gibt einen Enumerator zurück, um durch die im XmlSchemaObjectCollection enthaltenen XmlSchemaObjects in C++ zu iterieren."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator-Methode. Gibt einen Enumerator zurück, mit dem man durch die im XmlSchemaObjectCollection enthaltenen XmlSchemaObjects in C++ iterieren kann."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobjectcollection/getenumerator/
 ## XmlSchemaObjectCollection::GetEnumerator method
 
 
-Gibt einen Enumerator zurück, um durch die im [XmlSchemaObjectCollection](../) enthaltenen XmlSchemaObjects zu iterieren.
+Gibt einen Enumerator zurück, mit dem man durch die im [XmlSchemaObjectCollection](../) enthaltenen XmlSchemaObjects iterieren kann.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchemaObject>>> System::Xml::Schema::XmlSchemaObjectCollection::GetEnumerator() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] Methode"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[]-Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[] Methode. Zugriff in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::operator[]-Methode. Zugriff in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/operator[]/
@@ -19,7 +19,7 @@ SharedPtr<X509Extension> & System::Security::Cryptography::X509Certificates::X50
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| idx | int32_t | Index des abzurufenden Zertifikats. |
+| idx | int32_t | [Index](../../../system/index/) des Zertifikats zum Abrufen. |
 
 ### ReturnValue
 

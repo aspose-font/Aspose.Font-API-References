@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice Methode"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice-Methode"
 linktitle: "get_Notice"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice Methode. Liest/Setzt Notice in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Notice-Methode. Liest/Schreibt Notice in C++."
 type: docs
 weight: 1400
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_notice/

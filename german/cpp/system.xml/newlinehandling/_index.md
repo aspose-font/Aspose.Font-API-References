@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NewLineHandling Enum"
+title: "System::Xml::NewLineHandling Aufzählung"
 linktitle: "NewLineHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::NewLineHandling Enum. Gibt an, wie Zeilenumbrüche in C++ behandelt werden."
+description: "System::Xml::NewLineHandling Aufzählung. Gibt an, wie Zeilenumbrüche in C++ behandelt werden."
 type: docs
 weight: 5200
 url: /de/cpp/system.xml/newlinehandling/
@@ -22,7 +22,7 @@ enum class NewLineHandling
 | --- | --- | --- |
 | Replace | 0 | Zeilenumbruchzeichen werden ersetzt, um dem in [XmlWriterSettings::set_NewLineChars](../xmlwritersettings/set_newlinechars/) angegebenen Zeichen zu entsprechen. |
 | Entitize | 1 | Zeilenumbruchzeichen werden entifiziert. Diese Einstellung bewahrt alle Zeichen, wenn die Ausgabe von einem normalisierenden [XmlReader](../xmlreader/) gelesen wird. |
-| Keine | 2 | Die Zeilenumbruchzeichen bleiben unverändert. Die Ausgabe ist identisch mit der Eingabe. |
+| None | 2 | Die Zeilenumbruchzeichen bleiben unverändert. Die Ausgabe ist identisch mit der Eingabe. |
 
 ## Siehe auch
 

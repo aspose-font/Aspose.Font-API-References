@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_PrefixList method"
+title: "System::Net::WebRequest::get_PrefixList Methode"
 linktitle: "get_PrefixList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_PrefixList method. Ruft die Präfixliste in C++ ab."
+description: "System::Net::WebRequest::get_PrefixList Methode. Gibt die Präfixliste in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.net/webrequest/get_prefixlist/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/get_prefixlist/
 ## WebRequest::get_PrefixList method
 
 
-Ruft die Präfixliste ab.
+Liefert die Präfixliste.
 
 ```cpp
 static System::SharedPtr<Collections::Generic::List<System::SharedPtr<WebRequest::WebRequestPrefixElement>>> System::Net::WebRequest::get_PrefixList()

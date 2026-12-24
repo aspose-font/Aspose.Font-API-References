@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture Methode"
+title: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture-Methode"
 linktitle: "set_DefaultThreadCurrentUICulture"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture Methode. Legt die Standard-UI-Kultur im aktuellen Anwendungsdomäne in C++ fest."
+description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentUICulture-Methode. Legt die Standard-UI-Kultur im aktuellen Anwendungsdomäne in C++ fest."
 type: docs
 weight: 4900
 url: /de/cpp/system.globalization/cultureinfo/set_defaultthreadcurrentuiculture/

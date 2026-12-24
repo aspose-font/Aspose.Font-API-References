@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/udpclient/close/
 ## UdpClient::Close method
 
 
-Schließt die UDP-Verbindung.
+Schließt die UDP‑Verbindung.
 
 ```cpp
 void System::Net::Sockets::UdpClient::Close()

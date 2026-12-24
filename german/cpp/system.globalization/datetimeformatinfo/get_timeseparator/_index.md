@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator Methode"
+title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator-Methode"
 linktitle: "get_TimeSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator Methode. Gibt das Zeittrennzeichen in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator-Methode. Gibt das Zeittrennzeichen in C++ zurück."
 type: docs
 weight: 2600
 url: /de/cpp/system.globalization/datetimeformatinfo/get_timeseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_timeseparator/
 ## DateTimeFormatInfo::get_TimeSeparator method
 
 
-Liefert das Zeittrennzeichen.
+Ruft das Zeittrennzeichen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_TimeSeparator() const

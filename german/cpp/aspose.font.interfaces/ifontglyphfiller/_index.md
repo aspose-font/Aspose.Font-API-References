@@ -20,9 +20,9 @@ class IFontGlyphFiller : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [AddGlyph](./addglyph/)(System::SharedPtr\<Glyphs::Glyph\>) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t, System::String) |  |
+| virtual [AddGlyph](./addglyph/)(const System::SharedPtr\<Glyphs::Glyph\>\&) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t, const System::String\&) |  |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

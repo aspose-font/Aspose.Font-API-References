@@ -1,10 +1,10 @@
 ---
-title: "System::MakeScopeGuard-Methode"
-linktitle: "MakeScopeGuard"
+title: "System::MakeScopeGuard Methode"
+linktitle: "ErstelleScopeGuard"
 second_title: "Aspose.Font für C++"
-description: "System::MakeScopeGuard-Methode. Eine Fabrikfunktion, die Instanzen der Klasse ScopedGuard in C++ erstellt."
+description: "System::MakeScopeGuard Methode. Eine Fabrikfunktion, die Instanzen der Klasse ScopedGuard in C++ erstellt."
 type: docs
-weight: 24800
+weight: 26600
 url: /de/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method
@@ -19,15 +19,15 @@ template<typename F> ScopeGuard<F> System::MakeScopeGuard(F f)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Der | Typ des Funktionsobjekts, das vom konstruierten ScopedGuard-Objekt aufgerufen wird |
+| Der | Typ des Funktionsobjekts, das vom konstruierten ScopedGuard-Objekt aufgerufen wird. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| f | F | Das Funktionsobjekt, das an den Konstruktor der ScopedGuard-Klasse übergeben wird. |
+| f | F | Das Funktionsobjekt, das dem Konstruktor der Klasse ScopedGuard übergeben wird. |
 
 ### ReturnValue
 
-Eine neue Instanz der ScopedGuard-Klasse
+Eine neue Instanz der Klasse ScopedGuard
 
 ## Siehe auch
 

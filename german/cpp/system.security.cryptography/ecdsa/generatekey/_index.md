@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::ECDsa::GenerateKey(const ECCurve &c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| curve | const ECCurve\& | Kurve, die zum Erzeugen der Schlüssel verwendet wird. |
+| Kurve | const ECCurve\& | Kurve, die zum Erzeugen der Schlüssel verwendet wird. |
 
 ## Siehe auch
 

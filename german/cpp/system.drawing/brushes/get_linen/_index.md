@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_linen/
 ## Brushes::get_Linen method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFAF0E6 ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FFFAF0E6 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Linen()

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Ivory Methode"
 linktitle: "get_Ivory"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Ivory Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFFFF0 in C++ ist."
+description: "System::Drawing::Brushes::get_Ivory Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFFFF0 in C++ ist."
 type: docs
 weight: 5800
 url: /de/cpp/system.drawing/brushes/get_ivory/

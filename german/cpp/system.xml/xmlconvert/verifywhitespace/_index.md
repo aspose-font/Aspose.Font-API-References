@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::VerifyWhitespace-Methode"
+title: "System::Xml::XmlConvert::VerifyWhitespace Methode"
 linktitle: "VerifyWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::VerifyWhitespace Methode. Gibt die übergebene Zeichenketteninstanz zurück, wenn alle Zeichen im Zeichenkettenargument gültige Leerzeichenzeichen in C++ sind."
+description: "System::Xml::XmlConvert::VerifyWhitespace Methode. Gibt die übergebene Zeichenketteninstanz zurück, wenn alle Zeichen im Zeichenkettenargument gültige Whitespace-Zeichen in C++ sind."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmlconvert/verifywhitespace/
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyWhitespace(const String &content)
 
 ### ReturnValue
 
-Die übergebene Zeichenketteninstanz, wenn alle Zeichen im Zeichenkettenargument gültige Leerzeichenzeichen sind, andernfalls **nullptr**.
+Die übergebene Zeichenketteninstanz, wenn alle Zeichen im Zeichenkettenargument gültige Whitespace-Zeichen sind, andernfalls **nullptr**.
 
 ## Siehe auch
 

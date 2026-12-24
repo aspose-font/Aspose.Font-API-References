@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::BitmapData::set_Width Methode"
+title: "System::Drawing::Imaging::BitmapData::set_Width-Methode"
 linktitle: "set_Width"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::BitmapData::set_Width Methode. Setzt die Breite des Bildes in Pixeln in C++."
+description: "System::Drawing::Imaging::BitmapData::set_Width-Methode. Legt die Breite des Bildes in Pixeln in C++ fest."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing.imaging/bitmapdata/set_width/

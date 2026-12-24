@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush Konstruktor"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush-Konstruktor"
 linktitle: "LinearGradientBrush"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush Konstruktor. Erstellt eine neue Instanz von LinearGradientBrush in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush-Konstruktor. Erstellt eine neue Instanz von LinearGradientBrush in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ## LinearGradientBrush::LinearGradientBrush(const Point\&, const Point\&, const Color\&, const Color\&) constructor
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point &point1, const Point &point2, const Color &color1, const Color &color2)
@@ -50,7 +50,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## Hinweise
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 ## Siehe auch
 
 * Class [PointF](../../../system.drawing/pointf/)
@@ -61,7 +61,7 @@ Konstruiert eine neue Instanz von [LinearGradientBrush](../).
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -70,10 +70,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein begrenzendes Rechteck des Farbverlaufs |
+| rect | const Rectangle\& | Ein Begrenzungsrechteck des Farbverlaufs |
 | color1 | const Color\& | Die Startfarbe des Farbverlaufs |
 | color2 | const Color\& | Die Endfarbe des Farbverlaufs |
-| Winkel | float | Der Winkel der Orientierungslinie des Farbverlaufs; gemessen in Grad im Uhrzeigersinn von der x-Achse |
+| Winkel | float | Der Winkel der Ausrichtungslinie des Farbverlaufs; gemessen in Grad im Uhrzeigersinn von der x‑Achse |
 | isAngleScaleable | bool | Gibt an, ob der Winkel des Farbverlaufs von der mit dem Pinsel verbundenen Transformation beeinflusst wird |
 
 ## Siehe auch
@@ -86,7 +86,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -95,7 +95,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein begrenzendes Rechteck des Farbverlaufs |
+| rect | const Rectangle\& | Ein Begrenzungsrechteck des Farbverlaufs |
 | color1 | const Color\& | Die Startfarbe des Farbverlaufs |
 | color2 | const Color\& | Die Endfarbe des Farbverlaufs |
 | linearGradientMode | LinearGradientMode | Die Richtung des Farbverlaufs |
@@ -111,7 +111,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -120,10 +120,10 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein begrenzendes Rechteck des Farbverlaufs |
+| rect | const RectangleF\& | Ein Begrenzungsrechteck des Farbverlaufs |
 | color1 | const Color\& | Die Startfarbe des Farbverlaufs |
 | color2 | const Color\& | Die Endfarbe des Farbverlaufs |
-| Winkel | float | Der Winkel der Orientierungslinie des Farbverlaufs; gemessen in Grad im Uhrzeigersinn von der x-Achse |
+| Winkel | float | Der Winkel der Ausrichtungslinie des Farbverlaufs; gemessen in Grad im Uhrzeigersinn von der x‑Achse |
 | isAngleScaleable | bool | Gibt an, ob der Winkel des Farbverlaufs von der mit dem Pinsel verbundenen Transformation beeinflusst wird |
 
 ## Siehe auch
@@ -136,7 +136,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Konstruiert eine neue Instanz von [LinearGradientBrush](../).
+Erstellt eine neue Instanz von [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -145,7 +145,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein begrenzendes Rechteck des Farbverlaufs |
+| rect | const RectangleF\& | Ein Begrenzungsrechteck des Farbverlaufs |
 | color1 | const Color\& | Die Startfarbe des Farbverlaufs |
 | color2 | const Color\& | Die Endfarbe des Farbverlaufs |
 | linearGradientMode | LinearGradientMode | Die Richtung des Farbverlaufs |

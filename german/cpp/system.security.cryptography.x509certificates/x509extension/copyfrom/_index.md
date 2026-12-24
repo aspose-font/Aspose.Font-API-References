@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom method"
 linktitle: "CopyFrom"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom Methode. Kopiert Erweiterungsdaten von einem anderen Objekt in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::CopyFrom method. Kopiert Erweiterungsdaten von einem anderen Objekt in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.x509certificates/x509extension/copyfrom/
@@ -19,12 +19,11 @@ virtual void System::Security::Cryptography::X509Certificates::X509Extension::Co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) zum Kopieren von Daten. |
+| asn_encoded_data | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

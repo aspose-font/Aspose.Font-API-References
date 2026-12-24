@@ -1,16 +1,16 @@
 ---
-title: "System::IComparable class"
+title: "System::IComparable‑Klasse"
 linktitle: "IComparable"
 second_title: "Aspose.Font für C++"
-description: "System::IComparable class. Definiert eine Methode, die zwei Objekte vergleicht. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstelle niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führen kann. Wickele diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwende diesen Zeiger, um sie als Argument an Funktionen zu übergeben in C++."
+description: "System::IComparable‑Klasse. Definiert eine Methode, die zwei Objekte vergleicht. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 3300
+weight: 3600
 url: /de/cpp/system/icomparable/
 ---
 ## IComparable class
 
 
-Definiert eine Methode, die zwei Objekte vergleicht. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erstelle niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führen kann. Wickele diese Klasse immer in einen [System::SmartPtr](../smartptr/)-Zeiger ein und verwende diesen Zeiger, um sie als Argument an Funktionen zu übergeben.
+Definiert eine Methode, die zwei Objekte vergleicht. Objekte dieser Klasse sollten ausschließlich mit der Funktion [System::MakeObject()](../makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<typename T>class IComparable : public virtual System::Object

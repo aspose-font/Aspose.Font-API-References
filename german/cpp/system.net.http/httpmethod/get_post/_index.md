@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpmethod/get_post/
 ## HttpMethod::get_Post method
 
 
-Gibt die 'POST' HTTP-Methode zurück.
+Gibt die HTTP-Methode 'POST' zurück.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Post()
@@ -24,7 +24,6 @@ Die 'POST'-HTTP-Methode.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

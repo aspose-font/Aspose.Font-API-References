@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_lime/
 ## Brushes::get_Lime method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF00FF00 ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FF00FF00 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Lime()

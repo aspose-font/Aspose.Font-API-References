@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_LCID Methode"
+title: "System::Globalization::TextInfo::get_LCID-Methode"
 linktitle: "get_LCID"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_LCID Methode. Gibt die Gebietsschema-ID in C++ zurück."
+description: "System::Globalization::TextInfo::get_LCID-Methode. Gibt die Gebietsschema-ID in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.globalization/textinfo/get_lcid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/get_lcid/
 ## TextInfo::get_LCID method
 
 
-Ermittelt die Gebietsschema-ID.
+Liefert die Locale-ID.
 
 ```cpp
 int System::Globalization::TextInfo::get_LCID() const

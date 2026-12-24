@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaobject/set_sourceuri/
 ## XmlSchemaObject::set_SourceUri method
 
 
-Setzt den Quellort für die Datei, die das Schema geladen hat.
+Legt den Quellort für die Datei fest, die das Schema geladen hat.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObject::set_SourceUri(const String &value)

@@ -2,24 +2,24 @@
 title: "Aspose::Font::Ttf::TtfFont::GetGlyphById Methode"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfFont::GetGlyphById Methode. Gibt ein Glyph anhand der Glyph-ID zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Die Glyph-ID eines TTF-Fonts kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) sein. Die Glyph-Adressierung nach Name (String) wird für TTF-Fonts über die Post-Tabellen-Zuordnung unterstützt. Im Falle eines CFF-Fonts werden die CFF-Strukturen verwendet, um Glyphs über ihren Namen anzusprechen in C++."
+description: "Aspose::Font::Ttf::TtfFont::GetGlyphById method. Gibt ein Glyph anhand der Glyph-ID zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Die Glyph-ID eines TTF-Fonts kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) sein. Die Glyph-Adressierung per Name (String) wird für TTF-Fonts über die Post‑Tabellenzuordnung unterstützt. Im Falle eines CFF-Fonts werden die CFF-Strukturen verwendet, um Glyphs per Name anzusprechen in C++."
 type: docs
 weight: 1800
 url: /de/cpp/aspose.font.ttf/ttffont/getglyphbyid/
 ---
-## TtfFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## TtfFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Gibt ein Glyph anhand der Glyph-ID zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Die Glyph-ID eines TTF [Font](../../../aspose.font/font/) kann eine Instanz der Klasse ([GlyphStringId](../)) oder der Klasse ([GlyphUInt32Id](../)) sein. Die Glyph-Adressierung nach Name (String) wird für TTF-Fonts über die Post-Tabellen-Zuordnung unterstützt. Im Falle eines CFF [Font](../../../aspose.font/font/) wird die CFF-Struktur verwendet, um Glyphs über ihren Namen anzusprechen.
+Gibt ein Glyph anhand der Glyph-ID zurück. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Die Glyph-ID eines TTF [Font](../../../aspose.font/font/) kann eine Instanz der Klasse ([GlyphStringId](../)) oder der Klasse ([GlyphUInt32Id](../)) sein. Die Glyph-Adressierung per Name (String) wird für TTF-Fonts über die Post‑Tabellenzuordnung unterstützt. Im Falle eines CFF [Font](../../../aspose.font/font/) wird die CFF-Struktur verwendet, um Glyphs per Name anzusprechen.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Glyph-ID. |
+| ID | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph‑ID. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glyph.
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(System::String) method
+## TtfFont::GetGlyphById(const System::String\&) method
 
 
-Gibt ein Glyph anhand des Glyph-Namens zurück. Die Glyph-Adressierung nach Name (String) wird für TTF-Fonts über die Post-Tabellen-Zuordnung unterstützt. Im Falle eines CFF [Font](../../../aspose.font/font/) wird die CFF-Struktur verwendet, um Glyphs über ihren Namen anzusprechen.
+Gibt ein Glyph anhand des Glyph-Namens zurück. Die Glyph-Adressierung per Name (String) wird für TTF-Fonts über die Post‑Tabellenzuordnung unterstützt. Im Falle eines CFF [Font](../../../aspose.font/font/) wird die CFF-Struktur verwendet, um Glyphs per Name anzusprechen.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(System::String glyphName)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const System::String &glyphName)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphName | System::String | Glyph-String-Bezeichner. |
+| glyphName | const System::String\& | Glyph-String‑Bezeichner. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glyph.
 * Class [TtfFont](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFont::GetGlyphById(uint32_t) method
+## TtfFont::GetGlyphById(const uint32_t\&) method
 
 
-Gibt die Glyphe anhand ihrer Glyphen‑ID zurück.
+Gibt ein Glyph anhand der Glyph‑ID zurück.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Ttf::TtfFont::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | uint32_t | Glyph-Index. |
+| ID | const uint32_t\& | Glyph‑Index. |
 
 ### ReturnValue
 

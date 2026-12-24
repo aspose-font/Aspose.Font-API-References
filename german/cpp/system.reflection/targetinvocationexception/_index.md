@@ -1,10 +1,10 @@
 ---
-title: "System::Reflection::TargetInvocationException-Typedef"
+title: "System::Reflection::TargetInvocationException typedef"
 linktitle: "TargetInvocationException"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::TargetInvocationException-Typedef. TargetInvocationException wird von Methoden geworfen, die über Reflection aufgerufen werden. Wickeln Sie die TargetInvocationException-Klasseninstanzen niemals in System::SmartPtr in C++ ein."
+description: "System::Reflection::TargetInvocationException typedef. TargetInvocationException wird von Methoden geworfen, die über Reflexion aufgerufen werden. Wickeln Sie die Instanzen der Klasse TargetInvocationException niemals in System::SmartPtr in C++ ein."
 type: docs
-weight: 1500
+weight: 1600
 url: /de/cpp/system.reflection/targetinvocationexception/
 ---
 ## TargetInvocationException typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.reflection/targetinvocationexception/
 [TargetInvocationException](./) is thrown by methods invoked through reflection. Never wrap the [TargetInvocationException](./) class instances into [System::SmartPtr](../../system/smartptr/).
 
 ```cpp
-using System::Reflection::TargetInvocationException =  System::ExceptionWrapper<Details_TargetInvocationException>
+using System::Reflection::TargetInvocationException = System::ExceptionWrapper<Details_TargetInvocationException>
 ```
 
 ## Siehe auch

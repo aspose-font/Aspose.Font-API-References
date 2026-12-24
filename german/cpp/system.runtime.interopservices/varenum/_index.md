@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::VarEnum Enum"
+title: "System::Runtime::InteropServices::VarEnum enum"
 linktitle: "VarEnum"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::VarEnum Enum. Definiert, wie Array-Elemente in C++ marshalled werden sollen."
+description: "System::Runtime::InteropServices::VarEnum enum. Definiert, wie Array-Elemente in C++ marshalled werden sollen."
 type: docs
-weight: 300
+weight: 600
 url: /de/cpp/system.runtime.interopservices/varenum/
 ---
 ## VarEnum enum
@@ -22,8 +22,8 @@ enum class VarEnum
 | --- | --- | --- |
 | VT_EMPTY | 0 | Wert nicht angegeben. |
 | VT_NULL | 1 | [Marshal](../marshal/) als null. |
-| VT_I2 | 2 | 2-Byte-Ganzzahl. |
-| VT_I4 | 3 | 4-Byte-Ganzzahl. |
+| VT_I2 | 2 | 2-Byte-Integer. |
+| VT_I4 | 3 | 4-Byte-Integer. |
 | VT_R4 | 4 | 4-Byte-Gleitkommazahl. |
 | VT_R8 | 5 | 8-Byte-Gleitkommazahl. |
 | VT_CY | 6 | Verwende Währungsregeln. |
@@ -37,23 +37,23 @@ enum class VarEnum
 | VT_DECIMAL | 14 | [Decimal](../../system/decimal/) Wert. |
 | VT_I1 | 16 | [Byte](../../system/byte/) Wert. |
 | VT_UI1 | 17 | Vorzeichenloser Byte-Wert. |
-| VT_UI2 | 18 | Vorzeichenlose 2-Byte-Ganzzahl. |
-| VT_UI4 | 19 | Vorzeichenlose 4-Byte-Ganzzahl. |
+| VT_UI2 | 18 | Vorzeichenloser 2-Byte-Ganzzahl. |
+| VT_UI4 | 19 | Vorzeichenloser 4-Byte-Ganzzahl. |
 | VT_I8 | 20 | 8-Byte-Ganzzahl. |
-| VT_UI8 | 21 | Vorzeichenlose 8-Byte-Ganzzahl. |
+| VT_UI8 | 21 | Vorzeichenloser 8-Byte-Ganzzahl. |
 | VT_INT | 22 | Ganzzahlwert. |
 | VT_UINT | 23 | Vorzeichenloser Ganzzahlwert. |
-| VT_VOID | 24 | C-Style void. |
+| VT_VOID | 24 | C-ähnlicher void. |
 | VT_HRESULT | 25 | HRESULT-kompatibler Wert. |
 | VT_PTR | 26 | Zeigerwert. |
-| VT_SAFEARRAY | 27 | Sicherer Array-Wert. |
-| VT_CARRAY | 28 | C-Style Array. |
+| VT_SAFEARRAY | 27 | Wert des sicheren Arrays. |
+| VT_CARRAY | 28 | C-ähnliches Array. |
 | VT_USERDEFINED | 29 | Benutzerdefinierter Typ. |
-| VT_LPSTR | 30 | Nullterminierter Zeichen-String. |
-| VT_LPWSTR | 31 | Nullterminierter String aus wchar_ts. |
+| VT_LPSTR | 30 | Nullterminierte Zeichenkette von Zeichen. |
+| VT_LPWSTR | 31 | Nullterminierte Zeichenkette von wchar_ts. |
 | VT_RECORD | 36 | Benutzerdefinierter Typ. |
 | VT_FILETIME | 64 | Dateiname. |
-| VT_BLOB | 65 | Längenpräfixiertes Byte-Array. |
+| VT_BLOB | 65 | Längenpräfixiertes Array von Bytes. |
 | VT_STREAM | 66 | Stream-Name. |
 | VT_STORAGE | 67 | Speichername. |
 | VT_STREAMED_OBJECT | 68 | [Object](../../system/object/) serialisiert im Stream. |

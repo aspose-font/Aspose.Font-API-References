@@ -13,13 +13,13 @@ url: /de/cpp/aspose.font.glyphs/glyphstringid/glyphstringid/
 Initialisiert ein neues [GlyphStringId](../)-Objekt.
 
 ```cpp
-Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(System::String value)
+Aspose::Font::Glyphs::GlyphStringId::GlyphStringId(const System::String &value)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | System::String | [Glyph](../../glyph/) Bezeichner. |
+| value | const System::String\& | [Glyph](../../glyph/) Bezeichner. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrinterResolution::get_X‑Methode"
+title: "System::Drawing::Printing::PrinterResolution::get_X Methode"
 linktitle: "get_X"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PrinterResolution::get_X‑Methode. Gibt die horizontale Auflösung in C++ zurück."
+description: "System::Drawing::Printing::PrinterResolution::get_X Methode. Gibt die horizontale Auflösung in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.printing/printerresolution/get_x/

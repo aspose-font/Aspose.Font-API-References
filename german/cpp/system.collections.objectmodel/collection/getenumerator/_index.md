@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::GetEnumerator-Methode"
+title: "System::Collections::ObjectModel::Collection::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::GetEnumerator-Methode. Gibt einen Enumerator zurück, um durch die Sammlung in C++ zu iterieren."
+description: "System::Collections::ObjectModel::Collection::GetEnumerator Methode. Gibt einen Enumerator zurück, um durch die Sammlung in C++ zu iterieren."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.objectmodel/collection/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/getenumerator/
 ## Collection::GetEnumerator method
 
 
-Liefert einen Enumerator, um durch die Sammlung zu iterieren.
+Ruft den Enumerator ab, um durch die Sammlung zu iterieren.
 
 ```cpp
 SharedPtr<Generic::IEnumerator<T>> System::Collections::ObjectModel::Collection<T>::GetEnumerator() override

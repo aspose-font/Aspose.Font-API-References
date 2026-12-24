@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_QuoteChar Methode"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::get_QuoteChar Methode. Gibt das Zeichen zurück, das zum Anführen von Attributwerten in C++ verwendet werden soll."
+description: "System::Xml::XmlTextWriter::get_QuoteChar Methode. Gibt zurück, welches Zeichen zum Zitieren von Attributwerten in C++ verwendet wird."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmltextwriter/get_quotechar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/get_quotechar/
 ## XmlTextWriter::get_QuoteChar method
 
 
-Gibt zurück, welches Zeichen zum Zitieren von Attributwerten verwendet werden soll.
+Gibt zurück, welches Zeichen zum Zitieren von Attributwerten verwendet wird.
 
 ```cpp
 char16_t System::Xml::XmlTextWriter::get_QuoteChar()
@@ -19,7 +19,7 @@ char16_t System::Xml::XmlTextWriter::get_QuoteChar()
 
 ### ReturnValue
 
-Das Zeichen, das zum Anführen von Attributwerten verwendet wird. Es muss ein einfaches Anführungszeichen **'** oder ein doppeltes Anführungszeichen **\"** sein. Standardmäßig ist ein doppeltes Anführungszeichen eingestellt.
+Das Zeichen, das zum Zitieren von Attributwerten verwendet wird. Es muss ein einfaches Anführungszeichen **'** oder ein doppeltes Anführungszeichen **\"** sein. Standard ist ein doppeltes Anführungszeichen.
 
 ## Siehe auch
 

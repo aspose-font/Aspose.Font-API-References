@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingHeaderValue::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::ToString Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::ToString Methode. Analogie zur C# Object.ToString() Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/transfercodingheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingheadervalue/tostring/
 ## TransferCodingHeaderValue::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::Http::Headers::TransferCodingHeaderValue::ToString() const override

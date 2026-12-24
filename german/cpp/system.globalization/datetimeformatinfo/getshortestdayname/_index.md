@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getshortestdayname/
 ## DateTimeFormatInfo::GetShortestDayName method
 
 
-Ermittelt den kürzesten Namen für den angegebenen Wochentag.
+Ruft den kürzesten Namen für den angegebenen Wochentag ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetShortestDayName(DayOfWeek day_of_week) const

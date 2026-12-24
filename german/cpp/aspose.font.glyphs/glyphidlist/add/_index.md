@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Add-Methode"
-linktitle: "Add"
+title: "Aspose::Font::Glyphs::GlyphIdList::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Add-Methode. Fügt der Liste in C++ eine Glyph-ID hinzu."
+description: "Aspose::Font::Glyphs::GlyphIdList::Add-Methode. Fügt der Liste eine Glyph-ID in C++ hinzu."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.glyphs/glyphidlist/add/
@@ -19,7 +19,7 @@ void Aspose::Font::Glyphs::GlyphIdList::Add(const System::SharedPtr<GlyphId> &gl
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph‑Bezeichner |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph-Identifikator |
 
 ## Siehe auch
 

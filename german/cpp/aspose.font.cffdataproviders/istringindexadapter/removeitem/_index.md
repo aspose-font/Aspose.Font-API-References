@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem Methode"
 linktitle: "RemoveItem"
 second_title: "Aspose.Font für C++"
-description: "Wie man die RemoveItem-Methode der Klasse Aspose::Font::CffDataProviders::IStringIndexAdapter in C++ verwendet."
+description: "Wie man die RemoveItem Methode der Aspose::Font::CffDataProviders::IStringIndexAdapter Klasse in C++ verwendet."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.cffdataproviders/istringindexadapter/removeitem/

@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Connection Feld"
 linktitle: "Connection"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Connection Feld. Der ''Connection'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::Connection Feld. Der ''Connection''-Headername in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net/httpknownheadernames/connection/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::get_Discard method"
+title: "System::Net::Cookie::get_Discard Methode"
 linktitle: "get_Discard"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_Discard method. Ermittelt den Wert des ''Discard''-Attributs in C++."
+description: "System::Net::Cookie::get_Discard Methode. Gibt den Wert des ''Discard''-Attributs in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.net/cookie/get_discard/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_discard/
 ## Cookie::get_Discard method
 
 
-Liefert den Wert des Attributs 'Discard'.
+Ermittelt den Wert des 'Discard'-Attributs.
 
 ```cpp
 bool System::Net::Cookie::get_Discard() const

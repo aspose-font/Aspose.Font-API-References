@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set Methode"
+title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set-Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set-Methode. Liest/legt den Schriftartnamen am angegebenen Index in C++ fest."
@@ -19,7 +19,7 @@ virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_set(int3
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | int32_t | [Font](../../../aspose.font/font/) Index |
+| index | int32_t | [Schrift](../../../aspose.font/font/) Index |
 | value | System::String | [Font](../../../aspose.font/font/) Name |
 
 ## Siehe auch

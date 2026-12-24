@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestring/copy/
 ## SecureString::Copy method
 
 
-Erstellt ein Duplikat dieser sicheren Zeichenkette.
+Erstellt ein Duplikat dieses Secure-Strings.
 
 ```cpp
 SecureStringPtr System::Security::SecureString::Copy() const

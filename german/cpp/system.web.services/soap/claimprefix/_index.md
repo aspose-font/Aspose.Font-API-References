@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::ClaimPrefix Feld"
+title: "System::Web::Services::Soap::ClaimPrefix-Feld"
 linktitle: "ClaimPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::ClaimPrefix Feld. Das WS-I-Präfix in C++."
+description: "System::Web::Services::Soap::ClaimPrefix-Feld. Das WS-I-Präfix in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.web.services/soap/claimprefix/

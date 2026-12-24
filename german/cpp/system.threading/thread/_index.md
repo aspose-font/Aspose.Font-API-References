@@ -2,9 +2,9 @@
 title: "System::Threading::Thread Klasse"
 linktitle: "Thread"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread Klasse. Thread-Implementierung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Threading::Thread Klasse. Thread-Implementierung. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 1200
+weight: 1500
 url: /de/cpp/system.threading/thread/
 ---
 ## Thread class
@@ -21,27 +21,27 @@ class Thread : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [Abort](./abort/)() | Bricht den Thread ab. Nicht implementiert. |
-| [get_CurrentCulture](./get_currentculture/)() | Liefert die Thread-Kultur. |
-| static [get_CurrentThread](./get_currentthread/)() | Liefert das Objekt, das den aktuellen Thread beschreibt. |
-| [get_CurrentUICulture](./get_currentuiculture/)() | Liefert die vom Thread verwendete Benutzeroberflächenkultur. |
-| [get_IsAlive](./get_isalive/)() | Überprüft, ob der Thread aktiv ist. |
-| [get_IsBackground](./get_isbackground/)() | Überprüft, ob der Thread im Hintergrund läuft. |
-| [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | Überprüft, ob der Thread von einem Thread-Pool verwaltet wird. |
-| [get_ManagedThreadId](./get_managedthreadid/)() const | Liefert die Kennung des Threads. Kann vom Betriebssystem erhalten werden, aber wenn die OS-Thread-Kennung die int-Grenzen überschreitet, können Thread-IDs kollidieren. |
-| [get_Name](./get_name/)() | Liefert den Thread-Namen. |
-| [get_ThreadState](./get_threadstate/)() | Liefert den Thread-Zustand. |
-| static [GetCurrentThreadId](./getcurrentthreadid/)() | Liefert die Kennung des aktuellen Threads. |
+| [get_CurrentCulture](./get_currentculture/)() | Ermittelt die Thread-Kultur. |
+| static [get_CurrentThread](./get_currentthread/)() | Ermittelt das Objekt, das den aktuellen Thread beschreibt. |
+| [get_CurrentUICulture](./get_currentuiculture/)() | Ermittelt die vom Thread verwendete Benutzeroberflächenkultur. |
+| [get_IsAlive](./get_isalive/)() | Prüft, ob der Thread aktiv ist. |
+| [get_IsBackground](./get_isbackground/)() | Prüft, ob der Thread im Hintergrund läuft. |
+| [get_IsThreadPoolThread](./get_isthreadpoolthread/)() | Prüft, ob der Thread von einem Thread-Pool besessen wird. |
+| [get_ManagedThreadId](./get_managedthreadid/)() const | Ermittelt die Kennung des Threads. Kann vom Betriebssystem bezogen werden, aber wenn die OS-Thread-Kennung die int-Grenzen überschreitet, können Thread-IDs kollidieren. |
+| [get_Name](./get_name/)() | Ermittelt den Thread-Namen. |
+| [get_ThreadState](./get_threadstate/)() | Ermittelt den Thread-Zustand. |
+| static [GetCurrentThreadId](./getcurrentthreadid/)() | Ermittelt die Kennung des aktuellen Threads. |
 | [GetHashCode](./gethashcode/)() const override |  |
-| [Interrupt](./interrupt/)() | Unterbricht den Thread. Nicht implementiert. |
-| [Join](./join/)() | Wartet auf den verwalteten Thread. Führt bei Bedarf unbegrenztes Warten aus. |
-| [Join](./join/)(int) | Wartet auf den verwalteten Thread. Führt begrenztes Warten aus. |
-| [Join](./join/)(TimeSpan) | Wartet auf den verwalteten Thread. Führt begrenztes Warten aus. |
+| [Interrupt](./interrupt/)() | Unterbricht einen Thread, der sich im Zustand WaitSleepJoin befindet. Befindet sich der Thread derzeit im Running-Zustand, wird die Unterbrechung als ausstehend vermerkt und beim nächsten Aufruf von [Sleep()](./sleep/) zugestellt. Hat keine Wirkung auf einen Thread, der noch nicht gestartet wurde oder bereits gestoppt ist. Entspricht dem .NET-Verhalten für den Running-Fall. |
+| [Join](./join/)() | Tritt dem verwalteten Thread bei. Führt bei Bedarf unbegrenztes Warten aus. |
+| [Join](./join/)(int) | Tritt dem verwalteten Thread bei. Führt begrenztes Warten aus. |
+| [Join](./join/)(TimeSpan) | Tritt dem verwalteten Thread bei. Führt begrenztes Warten aus. |
 | static [MemoryBarrier](./memorybarrier/)() | Synchronisiert den Speicherzugriff. |
 | [operator=](./operator=/)(const Thread\&) | Kopiert TLS-Daten von einem anderen Thread. |
 | [set_CurrentCulture](./set_currentculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Setzt die Thread-Kultur. |
 | [set_CurrentUICulture](./set_currentuiculture/)(const SharedPtr\<Globalization::CultureInfo\>\&) | Setzt die vom Thread verwendete Benutzeroberflächenkultur. |
-| [set_IsBackground](./set_isbackground/)(bool) | Setzt den Thread in den Hintergrund oder Vordergrund. |
-| [set_Name](./set_name/)(const System::String\&) | Setzt den Thread-Namen. |
+| [set_IsBackground](./set_isbackground/)(bool) | Setzt den Thread auf Hintergrund oder Vordergrund. |
+| [set_Name](./set_name/)(const System::String\&) | Setzt den Threadnamen. |
 | static [Sleep](./sleep/)(int) | Stoppt den aktuellen Thread für die angegebene Zeitüberschreitung. |
 | static [Sleep](./sleep/)(TimeSpan) | Stoppt den aktuellen Thread für die angegebene Zeitüberschreitung. |
 | static [SpinWait](./spinwait/)(int) | Wartet auf eine bestimmte Anzahl von Schleifendurchläufen. |
@@ -51,7 +51,7 @@ class Thread : public System::Object
 | [Thread](./thread/)(ThreadStart) | Konstruktor. |
 | [Thread](./thread/)(ParameterizedThreadStart) | Konstruktor. |
 | [Thread](./thread/)(Thread\&) | Kopierkonstruktor. |
-| static [Yield](./yield/)() | Erzeugt Thread. |
+| static [Yield](./yield/)() | Gibt den Thread frei. |
 | virtual [~Thread](./~thread/)() | Destruktor. |
 ## Hinweise
 

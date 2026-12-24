@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitTimeout-Feld"
+title: "System::Threading::WaitHandle::WaitTimeout Feld"
 linktitle: "WaitTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitHandle::WaitTimeout-Feld. Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn die Zeitüberschreitung überschritten wird und nichts in C++ signalisiert."
+description: "System::Threading::WaitTimeout Feld. Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn die Zeitüberschreitung überschritten wird und in C++ nichts signalisiert."
 type: docs
 weight: 700
 url: /de/cpp/system.threading/waithandle/waittimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/waithandle/waittimeout/
 ## WaitTimeout field
 
 
-Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn das Zeitlimit überschritten wird und nichts signalisiert.
+Spezialwert, der von der Funktion zurückgegeben wird, andernfalls wird der Index des signalisierten Objekts im Array zurückgegeben, wenn die Zeitüberschreitung überschritten wird und nichts signalisiert.
 
 ```cpp
 static const int System::Threading::WaitHandle::WaitTimeout

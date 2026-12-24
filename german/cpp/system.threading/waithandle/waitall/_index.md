@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitAll-Methode"
+title: "System::Threading::WaitHandle::WaitAll Methode"
 linktitle: "WaitAll"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitHandle::WaitAll-Methode. Wartet darauf, dass alle Handles in C++ ausgelöst werden."
+description: "System::Threading::WaitHandle::WaitAll Methode. Wartet darauf, dass alle Handles in C++ ausgelöst werden."
 type: docs
 weight: 100
 url: /de/cpp/system.threading/waithandle/waitall/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/waithandle/waitall/
 ## WaitHandle::WaitAll(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&) method
 
 
-Wartet, bis alle Handles ausgelöst werden.
+Wartet, bis alle Handles ausgelöst wurden.
 
 ```cpp
 static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles)
@@ -29,7 +29,6 @@ Wahr, wenn jedes Element in waitHandles ein Signal erhalten hat; andernfalls keh
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -54,19 +53,18 @@ Wahr, wenn alle Handles ausgelöst wurden, falsch, wenn die Zeitüberschreitung 
 ## Hinweise
 
 
-Wartet, bis alle Handles ausgelöst werden.
+Wartet, bis alle Handles ausgelöst wurden.
 ## Siehe auch
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAll(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, TimeSpan) method
 
 
-Wartet, bis alle Handles ausgelöst werden.
+Wartet, bis alle Handles ausgelöst wurden.
 
 ```cpp
 static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles, TimeSpan timeout)
@@ -86,7 +84,6 @@ Wahr, wenn alle Handles ausgelöst wurden, falsch, wenn die Zeitüberschreitung 
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

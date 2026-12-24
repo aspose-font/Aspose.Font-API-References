@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::ReplaceChild Methode"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::ReplaceChild method. Ersetzt den Kindknoten oldChild durch den newChild-Knoten in C++."
+description: "System::Xml::XmlNode::ReplaceChild-Methode. Ersetzt den Kindknoten oldChild durch den newChild-Knoten in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system.xml/xmlnode/replacechild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/replacechild/
 ## XmlNode::ReplaceChild method
 
 
-Ersetzt den Kindknoten **oldChild** durch den Knoten **newChild**.
+Ersetzt den Kindknoten **oldChild** durch den **newChild**-Knoten.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::ReplaceChild(SharedPtr<XmlNode> newChild, SharedPtr<XmlNode> oldChild)

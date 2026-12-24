@@ -31,7 +31,7 @@ class RSAEncryptionPadding : public System::IEquatable<SharedPtr<RSAEncryptionPa
 | static [get_OaepSHA512](./get_oaepsha512/)() | Liefert den OAEP-Modus mit dem [SHA512](../sha512/)-Hash-Algorithmus. |
 | static [get_Pkcs1](./get_pkcs1/)() | RTTI-Informationen. |
 | [GetHashCode](./gethashcode/)() const override | Analog zur C#-Methode [Object.GetHashCode()](../../system/object/gethashcode/). Ermöglicht das Hashen benutzerdefinierter Objekte. |
-| [ToString](./tostring/)() const override | Analog zur C#-Methode [Object.ToString()](../../system/object/tostring/). Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String. |
+| [ToString](./tostring/)() const override | Analog zur C#‑Methode [Object.ToString()](../../system/object/tostring/). Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String. |
 ## Siehe auch
 
 * Class [IEquatable](../../system/iequatable/)

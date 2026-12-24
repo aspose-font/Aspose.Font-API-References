@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::ReadOnly Methode"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::ReadOnly-Methode. Gibt die schreibgeschützte Version des Formatierers in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::ReadOnly Methode. Ermittelt die schreibgeschützte Version des Formatierers in C++."
 type: docs
 weight: 6300
 url: /de/cpp/system.globalization/numberformatinfo/readonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/readonly/
 ## NumberFormatInfo::ReadOnly method
 
 
-Gibt die schreibgeschützte Version des Formatters zurück.
+Ermittelt die schreibgeschützte Version des Formatierers.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(NumberFormatInfoPtr nfi)

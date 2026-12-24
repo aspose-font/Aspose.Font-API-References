@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/compositeglyph/
 ## CompositeGlyph class
 
 
-Stellt ein zusammengesetztes Schriftzeichen einer Schriftart dar.
+Stellt ein zusammengesetztes Schriftglyph dar.
 
 ```cpp
 class CompositeGlyph : public Aspose::Font::Glyphs::Glyph

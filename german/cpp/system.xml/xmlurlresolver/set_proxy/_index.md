@@ -2,7 +2,7 @@
 title: "System::Xml::XmlUrlResolver::set_Proxy Methode"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlUrlResolver::set_Proxy Methode. Legt den Netzwerk‑Proxy für das zugrunde liegende WebRequest‑Objekt in C++ fest."
+description: "System::Xml::XmlUrlResolver::set_Proxy Methode. Legt den Netzwerk-Proxy für das zugrunde liegende WebRequest-Objekt in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlurlresolver/set_proxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlurlresolver/set_proxy/
 ## XmlUrlResolver::set_Proxy method
 
 
-Legt den Netzwerkproxy für das zugrunde liegende WebRequest-Objekt fest.
+Legt den Netzwerk-Proxy für das zugrunde liegende WebRequest-Objekt fest.
 
 ```cpp
 void System::Xml::XmlUrlResolver::set_Proxy(const SharedPtr<Net::IWebProxy> &value)

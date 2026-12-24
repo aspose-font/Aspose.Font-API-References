@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::TryGetValues-Methode"
+title: "System::Net::Http::Headers::HttpHeaders::TryGetValues Methode"
 linktitle: "TryGetValues"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryGetValues-Methode. Versucht, die entsprechenden Werte anhand des angegebenen Namens in C++ zu erhalten."
+description: "System::Net::Http::Headers::HttpHeaders::TryGetValues Methode. Versucht, die entsprechenden Werte anhand des angegebenen Namens in C++ zu erhalten."
 type: docs
 weight: 1900
 url: /de/cpp/system.net.http.headers/httpheaders/trygetvalues/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheaders/trygetvalues/
 ## HttpHeaders::TryGetValues method
 
 
-Versucht, die entsprechenden Werte für den angegebenen Namen zu erhalten.
+Versucht, die entsprechenden Werte anhand des angegebenen Namens zu erhalten.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaders::TryGetValues(String name, System::SharedPtr<Collections::Generic::IEnumerable<String>> &values)
@@ -24,7 +24,7 @@ bool System::Net::Http::Headers::HttpHeaders::TryGetValues(String name, System::
 
 ### ReturnValue
 
-True, wenn die Header-Werte anhand des angegebenen Namens gefunden werden, sonst false.
+True, wenn die Header-Werte anhand des angegebenen Namens gefunden werden, andernfalls false.
 
 ## Siehe auch
 

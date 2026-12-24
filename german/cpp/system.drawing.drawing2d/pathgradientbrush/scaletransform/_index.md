@@ -20,7 +20,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::ScaleTransform(float sx, flo
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | sx | float | Skalierungsfaktor, mit dem die Skalierung in X-Richtung durchgeführt wird |
-| sy | float | Skalierungsfaktor, mit dem die Skalierung in Y‑Richtung durchgeführt wird |
+| sy | float | Skalierungsfaktor, mit dem die Skalierung in Y-Achsenrichtung durchgeführt wird |
 | Reihenfolge | Drawing2D::MatrixOrder | Gibt die Reihenfolge der Operation an |
 
 ## Siehe auch

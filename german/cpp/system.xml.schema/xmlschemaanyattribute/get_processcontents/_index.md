@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaanyattribute/get_processcontents/
 ## XmlSchemaAnyAttribute::get_ProcessContents method
 
 
-Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML‑Prozessor die Validierung von XML‑Dokumenten für die durch das **anyAttribute** Element angegebenen Attribute handhaben soll.
+Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML-Prozessor die Validierung von XML-Dokumenten für die durch das **anyAttribute**-Element angegebenen Attribute handhaben soll.
 
 ```cpp
 XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAnyAttribute::get_ProcessContents()
@@ -19,7 +19,7 @@ XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAnyAttribute::get_Proce
 
 ### ReturnValue
 
-Einer der Werte von [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). Wenn kein **processContents**-Attribut angegeben ist, ist der Standard **Strict**.
+Einer der Werte von [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). Wenn kein **processContents** Attribut angegeben ist, ist der Standardwert **Strict**.
 
 ## Siehe auch
 

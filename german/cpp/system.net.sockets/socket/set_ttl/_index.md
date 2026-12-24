@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_Ttl Methode"
 linktitle: "set_Ttl"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_Ttl Methode. Setzt den TTL-Wert in C++."
+description: "System::Net::Sockets::Socket::set_Ttl method. Legt den TTL-Wert in C++ fest."
 type: docs
 weight: 6100
 url: /de/cpp/system.net.sockets/socket/set_ttl/

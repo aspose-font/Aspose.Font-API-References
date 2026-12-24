@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version11-Feld"
+title: "System::Net::HttpVersion::Version11 Feld"
 linktitle: "Version11"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpVersion::Version11-Feld. Stellt die HTTP-Version 1.1 in C++ dar."
+description: "System::Net::HttpVersion::Version11 Feld. Stellt die HTTP-Version 1.1 in C++ dar."
 type: docs
 weight: 400
 url: /de/cpp/system.net/httpversion/version11/

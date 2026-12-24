@@ -4,7 +4,7 @@ linktitle: "HttpStatusCode"
 second_title: "Aspose.Font für C++"
 description: "Wie man die System::Net::HttpStatusCode Aufzählung in C++ verwendet."
 type: docs
-weight: 4600
+weight: 4700
 url: /de/cpp/system.net/httpstatuscode/
 ---
 ## HttpStatusCode enum
@@ -22,15 +22,15 @@ enum class HttpStatusCode
 | --- | --- | --- |
 | Continue | 100 | Der Statuscode 'Continue', der dem HTTP-Status 100 entspricht. |
 | SwitchingProtocols | 101 | Der Statuscode 'Switching Protocol', der dem HTTP-Status 101 entspricht. |
-| OK | 200 | Der Statuscode 'OK', der dem HTTP-Status 200 entspricht. |
-| Erstellt | 201 | Der Statuscode 'Created', der dem HTTP-Status 201 entspricht. |
-| Accepted | 202 | Der Statuscode 'Accepted', der dem HTTP-Status 202 entspricht. |
-| NonAuthoritativeInformation | 203 | Der Statuscode 'Non-Authoritative Information', der dem HTTP-Status 203 entspricht. |
-| NoContent | 204 | Der Statuscode 'No Content', der dem HTTP-Status 204 entspricht. |
-| ResetContent | 205 | Der 'Reset Content'-Statuscode, der dem HTTP-Status 205 entspricht. |
-| PartialContent | 206 | Der 'Partial Content'-Statuscode, der dem HTTP-Status 206 entspricht. |
-| MultipleChoices | 300 | Der 'Multiple Choice'-Statuscode, der dem HTTP-Status 300 entspricht. |
-| Ambiguous | 300 | Der 'Ambiguous'-Statuscode, der dem HTTP-Status 300 entspricht. |
+| OK | 200 | Der 'OK' Statuscode, der dem HTTP-Status 200 entspricht. |
+| Erstellt | 201 | Der 'Created' Statuscode, der dem HTTP-Status 201 entspricht. |
+| Accepted | 202 | Der 'Accepted' Statuscode, der dem HTTP-Status 202 entspricht. |
+| NonAuthoritativeInformation | 203 | Der 'Non-Authoritative Information' Statuscode, der dem HTTP-Status 203 entspricht. |
+| NoContent | 204 | Der 'No Content' Statuscode, der dem HTTP-Status 204 entspricht. |
+| ResetContent | 205 | Der 'Reset Content' Statuscode, der dem HTTP-Status 205 entspricht. |
+| PartialContent | 206 | Der 'Partial Content' Statuscode, der dem HTTP-Status 206 entspricht. |
+| MultipleChoices | 300 | Der 'Multiple Choice' Statuscode, der dem HTTP-Status 300 entspricht. |
+| Ambiguous | 300 | Der 'Ambiguous' Statuscode, der dem HTTP-Status 300 entspricht. |
 | MovedPermanently | 301 | Der 'Moved Permanently'-Statuscode, der dem HTTP-Status 301 entspricht. |
 | Moved | 301 | Der 'Moved'-Statuscode, der dem HTTP-Status 301 entspricht. |
 | Found | 302 | Der 'Found'-Statuscode, der dem HTTP-Status 302 entspricht. |
@@ -49,17 +49,17 @@ enum class HttpStatusCode
 | Forbidden | 403 | Der 'Forbidden'-Statuscode, der dem HTTP-Status 403 entspricht. |
 | NotFound | 404 | Der 'Not Found'-Statuscode, der dem HTTP-Status 404 entspricht. |
 | MethodNotAllowed | 405 | Der 'Method Not Allowed'-Statuscode, der dem HTTP-Status 405 entspricht. |
-| NotAcceptable | 406 | Der 'Not Acceptable'-Statuscode, der dem HTTP-Status 406 entspricht. |
-| ProxyAuthenticationRequired | 407 | Der 'Proxy Authentication Required'-Statuscode, der dem HTTP-Status 407 entspricht. |
-| RequestTimeout | 408 | Der 'Request Timeout'-Statuscode, der dem HTTP-Status 408 entspricht. |
-| Conflict | 409 | Der 'Conflict'-Statuscode, der dem HTTP-Status 409 entspricht. |
-| Gone | 410 | Der 'Gone'-Statuscode, der dem HTTP-Status 410 entspricht. |
+| NotAcceptable | 406 | Der 'Not Acceptable' Statuscode, der dem HTTP-Status 406 entspricht. |
+| ProxyAuthenticationRequired | 407 | Der 'Proxy Authentication Required' Statuscode, der dem HTTP-Status 407 entspricht. |
+| RequestTimeout | 408 | Der 'Request Timeout' Statuscode, der dem HTTP-Status 408 entspricht. |
+| Conflict | 409 | Der 'Conflict' Statuscode, der dem HTTP-Status 409 entspricht. |
+| Gone | 410 | Der 'Gone' Statuscode, der dem HTTP-Status 410 entspricht. |
 | LengthRequired | 411 | Der 'Length Required' Statuscode, der dem HTTP-Status 411 entspricht. |
 | PreconditionFailed | 412 | Der 'Precondition Failed' Statuscode, der dem HTTP-Status 412 entspricht. |
 | RequestEntityTooLarge | 413 | Der 'Request Entity Too Large' Statuscode, der dem HTTP-Status 413 entspricht. |
 | RequestUriTooLong | 414 | Der 'Request-URI Too Long' Statuscode, der dem HTTP-Status 414 entspricht. |
 | UnsupportedMediaType | 415 | Der 'Unsupported Media Type' Statuscode, der dem HTTP-Status 415 entspricht. |
-| RequestedRangeNotSatisfiable | 416 | Der 'Requested Range Not Satisfiable' Statuscode, der dem HTTP-Status 416 entspricht. |
+| RequestedRangeNotSatisfiable | 416 | Der 'Requested [Range](../../system/range/) Not Satisfiable' Statuscode, der dem HTTP-Status 416 entspricht. |
 | ExpectationFailed | 417 | Der 'Expectation Failed' Statuscode, der dem HTTP-Status 417 entspricht. |
 | UpgradeRequired | 426 | Der 'Upgrade Required' Statuscode, der dem HTTP-Status 426 entspricht. |
 | InternalServerError | 500 | Der 'Internal Server Error' Statuscode, der dem HTTP-Status 500 entspricht. |

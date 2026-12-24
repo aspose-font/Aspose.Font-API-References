@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontRendering Klasse"
 linktitle: "IFontRendering"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontRendering Klasse. Stellt eine Font in C++ dar."
+description: "Aspose::Font::IFontRendering Klasse. Stellt eine Schriftart in C++ dar."
 type: docs
 weight: 1700
 url: /de/cpp/aspose.font/ifontrendering/
@@ -20,7 +20,7 @@ class IFontRendering : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [get_RenderingContext](./get_renderingcontext/)() | [Font](../font/) Rendering‑Kontext. |
+| virtual [get_RenderingContext](./get_renderingcontext/)() | [Font](../font/) Rendering-Kontext. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

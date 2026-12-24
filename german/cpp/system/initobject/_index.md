@@ -1,10 +1,10 @@
 ---
-title: "System::InitObject Methode"
-linktitle: "InitObjekt"
+title: "System::InitObject-Methode"
+linktitle: "InitObject"
 second_title: "Aspose.Font für C++"
-description: "System::InitObject Methode. Startet die Initialisierung eines Objekts mit gemeinsamem Besitz in C++."
+description: "System::InitObject-Methode. Startet die Initialisierung eines Objekts mit gemeinsamem Besitz in C++."
 type: docs
-weight: 21900
+weight: 23600
 url: /de/cpp/system/initobject/
 ---
 ## System::InitObject method
@@ -27,7 +27,7 @@ template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(
 
 ### ReturnValue
 
-ObjectBuilder konfiguriert für die Konstruktion von Shared-Pointer
+ObjectBuilder konfiguriert für die Konstruktion von Shared-Pointern
 ## Hinweise
 
 

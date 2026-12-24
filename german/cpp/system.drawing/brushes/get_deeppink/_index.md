@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DeepPink Methode"
 linktitle: "get_DeepPink"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DeepPink Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFF1493 ist, in C++."
+description: "System::Drawing::Brushes::get_DeepPink Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFF1493 in C++ ist."
 type: docs
 weight: 3900
 url: /de/cpp/system.drawing/brushes/get_deeppink/

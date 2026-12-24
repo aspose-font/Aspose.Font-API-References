@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ImageFormatConverter::ConvertFrom method"
+title: "System::Drawing::ImageFormatConverter::ConvertFrom Methode"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::ImageFormatConverter::ConvertFrom method. Konvertiert Objekte in C++."
+description: "System::Drawing::ImageFormatConverter::ConvertFrom Methode. Konvertiert Objekte in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.drawing/imageformatconverter/convertfrom/
@@ -30,7 +30,6 @@ konvertiertes Objekt.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITypeDescriptorContext](../../../system.componentmodel/itypedescriptorcontext/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ImageFormatConverter](../)
@@ -67,7 +66,7 @@ konvertiertes Objekt.
 ## ImageFormatConverter::ConvertFrom(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::String\&) method
 
 
-Konvertiert Zeichenkette in Objekt.
+Konvertiert Zeichenfolge in ein Objekt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertFrom(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::String &value)

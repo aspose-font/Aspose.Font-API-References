@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DaylightTime::get_End Methode"
+title: "System::Globalization::DaylightTime::get_End-Methode"
 linktitle: "get_End"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DaylightTime::get_End Methode. Gibt Datum und Uhrzeit zurück, zu der die Sommerzeit endet, in C++."
+description: "System::Globalization::DaylightTime::get_End-Methode. Gibt Datum und Uhrzeit zurück, zu der die Sommerzeit endet, in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/daylighttime/get_end/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/daylighttime/get_end/
 ## DaylightTime::get_End method
 
 
-Ermittelt Datum und Uhrzeit, wann die Sommerzeit endet.
+Liefert Datum und Uhrzeit, zu denen die Sommerzeit endet.
 
 ```cpp
 DateTime System::Globalization::DaylightTime::get_End() const

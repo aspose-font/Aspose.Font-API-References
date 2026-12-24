@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::CloneNode Methode"
+title: "System::Xml::XmlDocument::CloneNode method"
 linktitle: "CloneNode"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::CloneNode Methode. Erstellt ein Duplikat dieses Knotens in C++."
@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlDocument::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
+| tief | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
 
 ### ReturnValue
 
-Der geklonte [XmlDocument](../) Knoten.
+Der geklonte [XmlDocument](../)-Knoten.
 
 ## Siehe auch
 

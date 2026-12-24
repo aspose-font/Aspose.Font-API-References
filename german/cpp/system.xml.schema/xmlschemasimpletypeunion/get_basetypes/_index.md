@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes Methode"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes-Methode"
 linktitle: "get_BaseTypes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes Methode. Gibt die Sammlung der Basistypen in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_BaseTypes-Methode. Gibt die Sammlung von Basistypen in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemasimpletypeunion/get_basetypes/

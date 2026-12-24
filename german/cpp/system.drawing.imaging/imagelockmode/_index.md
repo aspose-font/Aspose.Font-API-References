@@ -22,8 +22,8 @@ enum class ImageLockMode
 | --- | --- | --- |
 | ReadOnly | 1 | Der Bereich ist nur zum Lesen gesperrt. |
 | WriteOnly | 2 | Der Bereich ist nur zum Schreiben gesperrt. |
-| ReadWrite | n/a | Der Bereich ist sowohl für das Lesen als auch für das Schreiben gesperrt. |
-| UserInputBuffer | 4 | Das Bild befindet sich in einem Benutzer-Eingabepuffer, dessen Zugriff vom Benutzer gesteuert wird. |
+| ReadWrite | n/a | Der Bereich ist sowohl zum Lesen als auch zum Schreiben gesperrt. |
+| UserInputBuffer | 4 | Das Bild befindet sich in einem Benutzereingabepuffer, dessen Zugriff vom Benutzer gesteuert wird. |
 
 ## Siehe auch
 

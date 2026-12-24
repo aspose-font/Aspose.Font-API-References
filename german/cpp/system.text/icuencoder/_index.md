@@ -2,9 +2,9 @@
 title: "System::Text::ICUEncoder Klasse"
 linktitle: "ICUEncoder"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUEncoder Klasse. Encoder, der ICU für die Kodierung verwendet. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::ICUEncoder Klasse. Encoder, der ICU für die Codierung verwendet. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 2100
+weight: 2300
 url: /de/cpp/system.text/icuencoder/
 ---
 ## ICUEncoder class
@@ -22,18 +22,18 @@ class ICUEncoder : public System::Text::Encoder
 | --- | --- |
 | virtual [Convert](./convert/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, int, bool, int\&, int\&, bool\&) | Konvertiert Zeichen in Bytes. |
 | virtual [Convert](./convert/)(const char_t *, int, uint8_t *, int, bool, int\&, int\&, bool\&) | Konvertiert Zeichen in Bytes. |
-| virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int, bool) | Ermittelt die Anzahl der Bytes, die zum Kodieren eines Puffers benötigt werden. |
-| virtual [GetByteCount](./getbytecount/)(const char_t *, int, bool) | Ermittelt die Anzahl der Bytes, die zum Kodieren eines Puffers benötigt werden. |
-| virtual [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) | Gibt die Bytes zurück, die durch das Kodieren eines Puffers entstehen. |
-| virtual [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int, bool) | Gibt die Bytes zurück, die durch das Kodieren eines Puffers entstehen. |
+| virtual [GetByteCount](./getbytecount/)(ArrayPtr\<char_t\>, int, int, bool) | Ermittelt die Anzahl der Bytes, die zum Codieren eines Puffers benötigt werden. |
+| virtual [GetByteCount](./getbytecount/)(const char_t *, int, bool) | Ermittelt die Anzahl der Bytes, die zum Codieren eines Puffers benötigt werden. |
+| virtual [GetBytes](./getbytes/)(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) | Gibt die Bytes zurück, die durch das Codieren eines Puffers entstehen. |
+| virtual [GetBytes](./getbytes/)(const char_t *, int, uint8_t *, int, bool) | Gibt die Bytes zurück, die durch das Codieren eines Puffers entstehen. |
 | [ICUEncoder](./icuencoder/)(ICUEncoding *) | Konstruktor. |
 | virtual [Reset](./reset/)() | Setzt interne Variablen auf den Ausgangszustand. |
 | [~ICUEncoder](./~icuencoder/)() | Destruktor. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [Base](./base/) | [Base](./base/) Typ. |
+| [Base](./base/) | Typ [Base](./base/). |
 ## Siehe auch
 
 * Class [Encoder](../encoder/)

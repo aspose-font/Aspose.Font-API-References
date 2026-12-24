@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName method. set_BaseFontName Methode"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName Methode"
 linktitle: "set_BaseFontName"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName method. Liest/Schreibt BaseFontName in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName Methode. Liest/Setzt BaseFontName in C++."
 type: docs
 weight: 2800
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_basefontname/
@@ -10,10 +10,10 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_basefontname/
 ## TopDictDataProvider::set_BaseFontName method
 
 
-Liest/Schreibt BaseFontName.
+Liest/Setzt BaseFontName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_BaseFontName(const System::String &value)
 ```
 
 ## Siehe auch

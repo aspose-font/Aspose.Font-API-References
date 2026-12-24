@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAppInfo::set_Source Methode"
+title: "System::Xml::Schema::XmlSchemaAppInfo::set_Source-Methode"
 linktitle: "set_Source"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::set_Source Methode. Legt die Quelle der Anwendungsinformationen in C++ fest."
+description: "System::Xml::Schema::XmlSchemaAppInfo::set_Source-Methode. Legt die Quelle der Anwendungsinformationen in C++ fest."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaappinfo/set_source/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaappinfo/set_source/
 ## XmlSchemaAppInfo::set_Source method
 
 
-Legt die Quelle der Anwendungsinformationen fest.
+Setzt die Quelle der Anwendungsinformationen.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAppInfo::set_Source(const String &value)

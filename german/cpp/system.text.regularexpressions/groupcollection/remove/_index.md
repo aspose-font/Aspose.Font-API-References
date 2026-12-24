@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::Remove-Methode"
+title: "System::Text::RegularExpressions::GroupCollection::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
 description: "System::Text::RegularExpressions::GroupCollection::Remove-Methode. Deaktiviert das Entfernen von Elementen aus der Sammlung in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/groupcollection/remove/
 ## GroupCollection::Remove method
 
 
-Deaktiviert das Entfernen von Elementen aus der Sammlung.
+Deaktiviert das Entfernen eines Elements aus der Sammlung.
 
 ```cpp
 bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &item) override
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const GroupPtr\& | Element zum Entfernen; ignoriert. |
+| Element | const GroupPtr\& | Zu entfernendes Element; ignoriert. |
 
 ## Siehe auch
 

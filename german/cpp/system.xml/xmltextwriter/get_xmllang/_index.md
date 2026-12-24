@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/get_xmllang/
 ## XmlTextWriter::get_XmlLang method
 
 
-Gibt den aktuellen **xml:lang**-Bereich zurück.
+Gibt den aktuellen **xml:lang**‑Bereich zurück.
 
 ```cpp
 String System::Xml::XmlTextWriter::get_XmlLang() override
@@ -19,7 +19,7 @@ String System::Xml::XmlTextWriter::get_XmlLang() override
 
 ### ReturnValue
 
-Das aktuelle **xml:lang** oder **nullptr**, falls kein **xml:lang** im aktuellen Gültigkeitsbereich vorhanden ist.
+Der aktuelle **xml:lang** oder **nullptr**, falls kein **xml:lang** im aktuellen Gültigkeitsbereich vorhanden ist.
 
 ## Siehe auch
 

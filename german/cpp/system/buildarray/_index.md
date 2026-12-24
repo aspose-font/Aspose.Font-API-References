@@ -1,10 +1,10 @@
 ---
-title: "System::BuildArray-Methode"
+title: "System::BuildArray method"
 linktitle: "BuildArray"
 second_title: "Aspose.Font für C++"
-description: "System::BuildArray-Methode. Erstelle ein Array in C++."
+description: "System::BuildArray-Methode. Erstellt ein Array in C++."
 type: docs
-weight: 15200
+weight: 16500
 url: /de/cpp/system/buildarray/
 ---
 ## System::BuildArray method

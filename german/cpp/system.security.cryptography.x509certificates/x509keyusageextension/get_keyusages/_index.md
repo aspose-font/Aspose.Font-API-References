@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages Methode"
 linktitle: "get_KeyUsages"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages Methode. Gibt Schlüsselverwendungen in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509KeyUsageExtension::get_KeyUsages Methode. Ermittelt Schlüsselverwendungen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.x509certificates/x509keyusageextension/get_keyusages/

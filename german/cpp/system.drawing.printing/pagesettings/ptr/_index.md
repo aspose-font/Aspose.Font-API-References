@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PageSettings::ptr‑Typedef"
+title: "System::Drawing::Printing::PageSettings::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PageSettings::ptr‑Typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Drawing::Printing::PageSettings::ptr typedef. Ein Alias für einen gemeinsamen Zeiger auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.printing/pagesettings/ptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/pagesettings/ptr/
 ## ptr typedef
 
 
-Ein Alias für einen Shared‑Pointer zu einer Instanz dieser Klasse.
+Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse.
 
 ```cpp
 typedef SharedPtr<PageSettings> System::Drawing::Printing::PageSettings::ptr

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::UmAlQuraCalendar::GetLeapMonth-Methode"
+title: "System::Globalization::UmAlQuraCalendar::GetLeapMonth Methode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::UmAlQuraCalendar::GetLeapMonth-Methode. RTTI-Informationen in C++."
+description: "System::Globalization::UmAlQuraCalendar::GetLeapMonth Methode. RTTI-Informationen in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/umalquracalendar/getleapmonth/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## UmAlQuraCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::UmAlQuraCalendar::GetLeapMonth(int year, int era) const override

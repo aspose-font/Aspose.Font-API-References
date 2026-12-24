@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets-Methode"
+title: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets Methode"
 linktitle: "get_Offsets"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets-Methode. Gibt die Glyphen‑Offset‑Liste in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfLocaTable::get_Offsets Methode. Gibt Glyph-Offsets-Liste in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttftables/ttflocatable/get_offsets/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttflocatable/get_offsets/
 ## TtfLocaTable::get_Offsets method
 
 
-Ermittelt Glyphen‑Offsetliste.
+Liefert Glyph‑Offset‑Liste.
 
 ```cpp
 virtual System::SharedPtr<TtfLocaTable::OffsetsList> Aspose::Font::TtfTables::TtfLocaTable::get_Offsets()

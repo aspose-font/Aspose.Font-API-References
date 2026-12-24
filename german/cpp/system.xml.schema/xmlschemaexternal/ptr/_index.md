@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaExternal::Ptr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaExternal::Ptr typedef. Ein Alias für einen Shared‑Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschemaexternal/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemaexternal/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaExternal::Ptr =  SharedPtr<XmlSchemaExternal>
+using System::Xml::Schema::XmlSchemaExternal::Ptr = SharedPtr<XmlSchemaExternal>
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_SystemId-Methode"
+title: "System::Xml::XmlParserContext::get_SystemId method"
 linktitle: "get_SystemId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::get_SystemId-Methode. Gibt den Systembezeichner in C++ zurück."
+description: "System::Xml::XmlParserContext::get_SystemId method. Gibt den Systembezeichner in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlparsercontext/get_systemid/

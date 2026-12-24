@@ -2,9 +2,9 @@
 title: "System::Runtime::InteropServices::Marshal::WriteInt16 Methode"
 linktitle: "WriteInt16"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt16 Methode. Schreibt einen short in den Speicher in C++."
+description: "System::Runtime::InteropServices::Marshal::WriteInt16-Methode. Schreibt short in den Speicher in C++."
 type: docs
-weight: 1800
+weight: 2000
 url: /de/cpp/system.runtime.interopservices/marshal/writeint16/
 ---
 ## Marshal::WriteInt16 method
@@ -19,8 +19,8 @@ static void System::Runtime::InteropServices::Marshal::WriteInt16(IntPtr ptr, in
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ptr | IntPtr | Speicherpuffer. |
-| Offset | int | Versatz zum Speicherpuffer. |
+| ptr | IntPtr | [Memory](../../../system/memory/) Puffer. |
+| Versatz | int | Versatz zum Speicherpuffer. |
 | Wert | int16_t | zum Schreiben. |
 
 ## Siehe auch

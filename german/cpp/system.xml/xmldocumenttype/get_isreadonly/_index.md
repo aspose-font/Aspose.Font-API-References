@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentType::get_IsReadOnly-Methode"
+title: "System::Xml::XmlDocumentType::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_IsReadOnly-Methode. Gibt einen Wert zurück, der angibt, ob der Knoten in C++ schreibgeschützt ist."
+description: "System::Xml::XmlDocumentType::get_IsReadOnly Methode. Gibt einen Wert zurück, der angibt, ob der Knoten schreibgeschützt ist in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmldocumenttype/get_isreadonly/

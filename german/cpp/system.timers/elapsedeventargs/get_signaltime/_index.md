@@ -10,7 +10,7 @@ url: /de/cpp/system.timers/elapsedeventargs/get_signaltime/
 ## ElapsedEventArgs::get_SignalTime method
 
 
-Liest Signalzeit.
+Ermittelt Singal-Zeit.
 
 ```cpp
 DateTime System::Timers::ElapsedEventArgs::get_SignalTime()

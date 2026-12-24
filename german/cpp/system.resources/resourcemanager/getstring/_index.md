@@ -2,7 +2,7 @@
 title: "System::Resources::ResourceManager::GetString Methode"
 linktitle: "GetString"
 second_title: "Aspose.Font für C++"
-description: "System::Resources::ResourceManager::GetString Methode. Ruft die Zeichenkettenressource in C++ ab."
+description: "System::Resources::ResourceManager::GetString Methode. Holt eine Zeichenkettenressource in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.resources/resourcemanager/getstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.resources/resourcemanager/getstring/
 ## ResourceManager::GetString(String) method
 
 
-Liefert Zeichenkettenressource.
+Liest Zeichenketten‑Ressource.
 
 ```cpp
 virtual String System::Resources::ResourceManager::GetString(String name)
@@ -34,7 +34,7 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 ## ResourceManager::GetString(String, SharedPtr\<System::Globalization::CultureInfo\>) method
 
 
-Liefert Zeichenkettenressource.
+Liest Zeichenketten‑Ressource.
 
 ```cpp
 virtual String System::Resources::ResourceManager::GetString(String name, SharedPtr<System::Globalization::CultureInfo> culture)
@@ -44,7 +44,7 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | String | Ressourcenname. |
-| Kultur | SharedPtr\<System::Globalization::CultureInfo\> | Kultur, die bei der Ressourcensuche und dem Dekodieren verwendet wird. |
+| Kultur | SharedPtr\<System::Globalization::CultureInfo\> | Kultur, die bei der Ressourcensuche und -dekodierung verwendet wird. |
 
 ### ReturnValue
 

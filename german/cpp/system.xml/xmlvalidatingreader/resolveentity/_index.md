@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::ResolveEntity Methode"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::ResolveEntity Methode. Löst die Entity‑Referenz für EntityReference‑Knoten in C++ auf."
+description: "System::Xml::XmlValidatingReader::ResolveEntity Methode. Löst die Entity-Referenz für EntityReference-Knoten in C++ auf."
 type: docs
 weight: 4700
 url: /de/cpp/system.xml/xmlvalidatingreader/resolveentity/

@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SizeF::ToString Methode. Gibt die Zeichenkettenrepräsentation des Paares aus Breiten- und Höhenwerten zurück, das vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::Drawing::SizeF::ToString Methode. Gibt die Zeichenkettenrepräsentation des Paares aus Breiten‑ und Höhenwerten zurück, das vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing/sizef/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/sizef/tostring/
 ## SizeF::ToString method
 
 
-Gibt die Zeichenkettenrepräsentation des Paares von Breiten- und Höhenwerten zurück, das vom aktuellen Objekt dargestellt wird.
+Gibt die Zeichenkettenrepräsentation des Paars von Breiten‑ und Höhenwerten zurück, die vom aktuellen Objekt dargestellt werden.
 
 ```cpp
 System::String System::Drawing::SizeF::ToString() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved-Methode"
 linktitle: "get_FinalResolved"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved Methode. Gibt die nach der Kompilierung erfolgende Interpretation des Final-Werts in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved-Methode. Gibt die nach der Kompilierung erfolgte Interpretation des Final-Wertes in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_finalresolved/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/get_finalresolved/
 ## XmlSchemaElement::get_FinalResolved method
 
 
-Gibt die nach der Kompilierung erfolgte Interpretation des **Final**‑Werts zurück.
+Gibt die Interpretation des **Final**-Wertes nach der Kompilierung zurück.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_FinalResolved()
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaElement::get_FinalResolv
 
 ### ReturnValue
 
-Die nach der Kompilierung erfolgende Interpretation des **Final**-Werts. Der Standardwert ist der **FinalDefault**-Wert im **schema**-Element.
+Die nach der Kompilierung erfolgte Interpretation des **Final**-Wertes. Der Standardwert ist der **FinalDefault**-Wert im **schema**-Element.
 
 ## Siehe auch
 

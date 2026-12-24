@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData Methode"
 linktitle: "GetRawCertData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData Methode. Erhält Rohdaten aus dem Zertifikat als Byte-Array in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData Methode. Ruft Rohdaten aus dem Zertifikat als Byte‑Array in C++ ab."
 type: docs
 weight: 2100
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getrawcertdata/

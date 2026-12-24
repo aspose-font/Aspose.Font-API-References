@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfoPtr typedef"
 linktitle: "CompareInfoPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CompareInfoPtr typedef. CompareInfo Zeigertyp in C++."
+description: "System::Globalization::CompareInfoPtr typedef. CompareInfo-Zeigertyp in C++."
 type: docs
 weight: 4300
 url: /de/cpp/system.globalization/compareinfoptr/

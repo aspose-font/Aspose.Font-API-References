@@ -1,10 +1,10 @@
 ---
-title: "System::Tuple Klasse"
+title: "System::Tuple class"
 linktitle: "Tuple"
 second_title: "Aspose.Font für C++"
-description: "System::Tuple Klasse. Klasse, die eine Tupel‑Datenstruktur darstellt. Die maximale Anzahl von Elementen beträgt 8 in C++."
+description: "System::Tuple class. Klasse, die eine Tupel-Datenstruktur darstellt. Die maximale Anzahl von Elementen beträgt in C++ 8."
 type: docs
-weight: 6400
+weight: 7300
 url: /de/cpp/system/tuple/
 ---
 ## Tuple class
@@ -19,14 +19,14 @@ template<typename ...>class Tuple : public System::Runtime::CompilerServices::IT
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Die Typen der Tupel‑Elemente. |
+| Args | Die Typen der Tupel-Elemente. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Bestimmt, ob das aktuelle und das angegebene Objekt identisch sind. |
 | [get_Item](./get_item/)() const | Liefert den Wert der Komponente des [Tuple](./)-Objekts. |
-| [Tuple](./tuple/)(Args...) | Konstruiert ein Tupel‑Objekt. |
+| [Tuple](./tuple/)(Args...) | Erstellt ein Tupel-Objekt. |
 ## Hinweise
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ToLower-Methode"
+title: "System::Globalization::TextInfo::ToLower Methode"
 linktitle: "ToLower"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::ToLower-Methode. Konvertiert ein Zeichen in Kleinbuchstaben in C++."
+description: "System::Globalization::TextInfo::ToLower Methode. Konvertiert ein Zeichen in Kleinbuchstaben in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.globalization/textinfo/tolower/
@@ -19,7 +19,7 @@ virtual char_t System::Globalization::TextInfo::ToLower(char_t c) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| c | char_t | Zu konvertierendes Zeichen. |
+| c | char_t | Zeichen zum Konvertieren. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ virtual String System::Globalization::TextInfo::ToLower(String str) const
 
 ### ReturnValue
 
-Konvertierter String.
+Konvertierte Zeichenkette.
 
 ## Siehe auch
 

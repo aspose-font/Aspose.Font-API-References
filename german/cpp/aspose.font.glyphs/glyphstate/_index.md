@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphState Enum"
+title: "Aspose::Font::Glyphs::GlyphState enum"
 linktitle: "GlyphState"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphState Enum. Gibt den Glyphen‑Zustand in C++ an."
+description: "Aspose::Font::Glyphs::GlyphState enum. Gibt den Glyph-Zustand in C++ an."
 type: docs
 weight: 1200
 url: /de/cpp/aspose.font.glyphs/glyphstate/
@@ -20,8 +20,8 @@ enum class GlyphState
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Success | 0 | [Glyph](../glyph/) wurde erfolgreich geparst. |
-| ParsedWithErrors | 1 | [Glyph](../glyph/) wurde mit Fehlern geparst. |
+| Success | 0 | Der [Glyph](../glyph/) wurde erfolgreich geparst. |
+| ParsedWithErrors | 1 | Der [Glyph](../glyph/) wurde mit Fehlern geparst. |
 
 ## Siehe auch
 

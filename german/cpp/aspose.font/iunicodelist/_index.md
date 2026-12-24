@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IUnicodeList Klasse"
+title: "Aspose::Font::IUnicodeList class"
 linktitle: "IUnicodeList"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IUnicodeList Klasse. Stellt eine Unicode-Liste in C++ dar."
+description: "Aspose::Font::IUnicodeList class. Stellt eine Unicode-Liste in C++ dar."
 type: docs
 weight: 2300
 url: /de/cpp/aspose.font/iunicodelist/
@@ -20,10 +20,10 @@ class IUnicodeList : public virtual System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [CodesCount](./codescount/)(System::String) |  |
+| virtual [CodesCount](./codescount/)(const System::String\&) |  |
 | virtual [NamesCount](./namescount/)(uint32_t) |  |
-| virtual [NameToUnicode](./nametounicode/)(System::String, int32_t) |  |
-| virtual [NameToUnicode](./nametounicode/)(System::String) |  |
+| virtual [NameToUnicode](./nametounicode/)(const System::String\&, int32_t) |  |
+| virtual [NameToUnicode](./nametounicode/)(const System::String\&) |  |
 | virtual [UnicodeToName](./unicodetoname/)(uint32_t, int32_t) |  |
 | virtual [UnicodeToName](./unicodetoname/)(uint32_t) |  |
 ## Siehe auch

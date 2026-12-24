@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntity::WriteTo-Methode"
+title: "System::Xml::XmlEntity::WriteTo Methode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntity::WriteTo-Methode. Speichert den Knoten in den angegebenen XmlWriter. Für XmlEntity‑Knoten hat diese Methode in C++ keine Wirkung."
+description: "System::Xml::XmlEntity::WriteTo Methode. Speichert den Knoten in den angegebenen XmlWriter. Für XmlEntity‑Knoten hat diese Methode in C++ keine Wirkung."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml/xmlentity/writeto/

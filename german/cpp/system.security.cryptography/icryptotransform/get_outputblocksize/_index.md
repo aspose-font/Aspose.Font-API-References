@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::get_OutputBlockSiz
 
 ### ReturnValue
 
-Anzahl der Bytes im Ausgabeblock.
+Anzahl der Bytes im Ausgabe-Block.
 
 ## Siehe auch
 

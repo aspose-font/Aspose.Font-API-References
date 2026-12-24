@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle Methode"
+title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle-Methode"
 linktitle: "set_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle Methode. Legt eine der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ fest."
+description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle-Methode. Legt eine der Klassen XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ fest."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_particle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_particle/
 ## XmlSchemaComplexContentExtension::set_Particle method
 
 
-Setzt eine der Klassen [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) Klassen.
+Legt eine der [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), oder [XmlSchemaSequence](../../xmlschemasequence/) Klassen fest.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_Particle(const SharedPtr<XmlSchemaParticle> &value)

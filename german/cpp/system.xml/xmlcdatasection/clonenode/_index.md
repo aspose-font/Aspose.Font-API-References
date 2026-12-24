@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlCDataSection::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Da CDATA-Knoten keine Kinder haben, wird der geklonte Knoten unabhängig von der Parameter-Einstellung immer den Dateninhalt enthalten. |
+| tief | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Da CDATA-Knoten keine Kinder haben, wird der geklonte Knoten unabhängig von der Parameter-Einstellung stets den Dateninhalt enthalten. |
 
 ### ReturnValue
 

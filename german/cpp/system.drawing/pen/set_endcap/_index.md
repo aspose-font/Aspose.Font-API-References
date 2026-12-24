@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_EndCap Methode"
 linktitle: "set_EndCap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_EndCap Methode. Setzt die Endlinienkappe des aktuellen Pen-Objekts in C++."
+description: "System::Drawing::Pen::set_EndCap Methode. Setzt die Endkappe der Linie des aktuellen Pen-Objekts in C++."
 type: docs
 weight: 3300
 url: /de/cpp/system.drawing/pen/set_endcap/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_endcap/
 ## Pen::set_EndCap method
 
 
-Setzt die Endlinienkappe des aktuellen [Pen](../)-Objekts.
+Setzt die Endkappe der Linie des aktuellen [Pen](../) Objekts.
 
 ```cpp
 void System::Drawing::Pen::set_EndCap(Drawing2D::LineCap value)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcplistener/tcplistener/
 ## TcpListener::TcpListener(int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpListener::TcpListener(int32_t port)
@@ -19,7 +19,7 @@ System::Net::Sockets::TcpListener::TcpListener(int32_t port)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| port | int32_t | Eine Portnummer zum Lauschen. |
+| Port | int32_t | Eine Portnummer zum Abhören. |
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ System::Net::Sockets::TcpListener::TcpListener(int32_t port)
 ## TcpListener::TcpListener(System::SharedPtr\<IPAddress\>, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> localaddr, int32_t port)
@@ -39,7 +39,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> loca
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localaddr | System::SharedPtr\<IPAddress\> | Die lokale IP-Adresse. |
-| port | int32_t | Eine Portnummer zum Lauschen. |
+| Port | int32_t | Eine Portnummer zum Abhören. |
 
 ## Siehe auch
 
@@ -51,7 +51,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> loca
 ## TcpListener::TcpListener(System::SharedPtr\<IPEndPoint\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPEndPoint> localEP)
@@ -60,7 +60,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPEndPoint> loc
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| localEP | System::SharedPtr\<IPEndPoint\> | Der lokale Endpunkt, an den das Listener‑Socket gebunden werden muss. |
+| localEP | System::SharedPtr\<IPEndPoint\> | Der lokale Endpunkt, an den das Listener-Socket gebunden werden muss. |
 
 ## Siehe auch
 

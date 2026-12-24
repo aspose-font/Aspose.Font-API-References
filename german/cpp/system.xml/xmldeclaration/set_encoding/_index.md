@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldeclaration/set_encoding/
 ## XmlDeclaration::set_Encoding method
 
 
-Setzt die Kodierungsebene des XML‑Dokuments.
+Setzt die Kodierungsebene des XML-Dokuments.
 
 ```cpp
 void System::Xml::XmlDeclaration::set_Encoding(const String &value)

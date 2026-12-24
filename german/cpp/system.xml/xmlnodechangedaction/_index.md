@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNodeChangedAction‑Enum"
+title: "System::Xml::XmlNodeChangedAction-Enum"
 linktitle: "XmlNodeChangedAction"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlNodeChangedAction-Enum. Gibt den Typ der Knotenänderung in C++ an."
@@ -22,7 +22,7 @@ enum class XmlNodeChangedAction
 | --- | --- | --- |
 | Einfügen | 0 | Ein Knoten wird in den Baum eingefügt. |
 | Entfernen | 1 | Ein Knoten wird aus dem Baum entfernt. |
-| Änderung | 2 | Ein Knotenwert wird geändert. |
+| Ändern | 2 | Ein Knotenwert wird geändert. |
 
 ## Siehe auch
 

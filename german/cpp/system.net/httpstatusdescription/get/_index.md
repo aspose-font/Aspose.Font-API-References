@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpStatusDescription::Get-Methode"
-linktitle: "Holen"
+linktitle: "Get"
 second_title: "Aspose.Font für C++"
 description: "System::Net::HttpStatusDescription::Get-Methode. RTTI-Informationen in C++."
 type: docs
@@ -27,7 +27,7 @@ Eine Zeichenkettenbeschreibung des angegebenen HTTP-Statuscodes.
 ## Hinweise
 
 
-Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP‑Statuscodes zurück.
+Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP-Statuscodes zurück.
 ## Siehe auch
 
 * Class [String](../../../system/string/)
@@ -38,7 +38,7 @@ Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP‑Statuscodes zurück.
 ## HttpStatusDescription::Get(int32_t) method
 
 
-Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP‑Statuscodes zurück.
+Gibt eine Zeichenkettenbeschreibung des angegebenen HTTP-Statuscodes zurück.
 
 ```cpp
 static String System::Net::HttpStatusDescription::Get(int32_t code)

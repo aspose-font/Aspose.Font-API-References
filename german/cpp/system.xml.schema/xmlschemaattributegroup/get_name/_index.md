@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name method. Gibt den Namen der Attributgruppe in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::get_Name Methode. Gibt den Namen der Attributgruppe in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaattributegroup/get_name/

@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::Run Methode"
 linktitle: "Run"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Run Methode. Stellt die angegebene Arbeit in die Thread-Pool-Warteschlange ein und gibt in C++ einen Task-Handle für diese Arbeit zurück."
+description: "System::Threading::Tasks::Run Methode. Wartet die angegebene Arbeit in die Thread‑Pool-Warteschlange ein und gibt in C++ ein Task‑Handle für diese Arbeit zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.threading.tasks/run/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/run/
 ## System::Threading::Tasks::Run(const Action<>\&) method
 
 
-Stellt die angegebene Arbeit in die Thread-Pool-Warteschlange ein und gibt einen [Task](../task/)-Handle für diese Arbeit zurück.
+Stellt die angegebene Arbeit in die Thread‑Pool-Warteschlange ein und gibt ein [Task](../task/) Handle für diese Arbeit zurück.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action)
@@ -23,7 +23,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 
 ### ReturnValue
 
-Ein [Task](../task/), der die in die Thread-Pool-Warteschlange eingestellte Arbeit repräsentiert.
+Ein [Task](../task/), der die in die Thread‑Pool-Warteschlange eingestellte Arbeit repräsentiert.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Ein [Task](../task/), der die in die Thread-Pool-Warteschlange eingestellte Arbe
 ## System::Threading::Tasks::Run(const Action<>\&, const CancellationToken\&) method
 
 
-Stellt die angegebene Arbeit in die Thread-Pool-Warteschlange ein und gibt einen [Task](../task/)-Handle für diese Arbeit zurück.
+Stellt die angegebene Arbeit in die Thread‑Pool-Warteschlange ein und gibt ein [Task](../task/) Handle für diese Arbeit zurück.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action, const CancellationToken &cancellationToken)
@@ -44,11 +44,11 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Aktion | const Action<>\& | Die Arbeit, die asynchron ausgeführt werden soll. |
-| cancellationToken | const CancellationToken\& | Ein Abbruch-Token, das verwendet werden kann, um die Arbeit abzubrechen, falls sie noch nicht gestartet wurde. |
+| cancellationToken | const CancellationToken\& | Ein Abbruch‑Token, das verwendet werden kann, um die Arbeit abzubrechen, falls sie noch nicht gestartet wurde. |
 
 ### ReturnValue
 
-Ein [Task](../task/), der die in die Thread-Pool-Warteschlange eingestellte Arbeit repräsentiert.
+Ein [Task](../task/), der die in die Thread‑Pool-Warteschlange eingestellte Arbeit repräsentiert.
 
 ## Siehe auch
 
@@ -60,7 +60,7 @@ Ein [Task](../task/), der die in die Thread-Pool-Warteschlange eingestellte Arbe
 ## System::Threading::Tasks::Run(const Func\<TaskPtr\>\&) method
 
 
-Stellt die angegebene Arbeit in die Thread-Pool-Warteschlange ein und gibt ein Proxy-Objekt für den von der Funktion zurückgegebenen [Task](../task/) zurück.
+Stellt die angegebene Arbeit in die Thread‑Pool-Warteschlange ein und gibt einen Proxy für den von der Funktion zurückgegebenen [Task](../task/) zurück.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
@@ -73,7 +73,7 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 
 ### ReturnValue
 
-Ein [Task](../task/), der ein Proxy für den von der Funktion zurückgegebenen [Task](../task/) darstellt.
+Ein [Task](../task/), der einen Proxy für den von der Funktion zurückgegebenen [Task](../task/) darstellt.
 
 ## Siehe auch
 
@@ -84,7 +84,7 @@ Ein [Task](../task/), der ein Proxy für den von der Funktion zurückgegebenen [
 ## System::Threading::Tasks::Run(const Func\<TResult\>\&) method
 
 
-Stellt die angegebene Arbeit in die Thread‑Pool-Warteschlange und gibt einen [Task<TResult>](../task/)‑Handle für diese Arbeit zurück.
+Stellt die angegebene Arbeit in die Thread‑Pool-Warteschlange ein und gibt ein [Task<TResult>](../task/) Handle für diese Arbeit zurück.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const Func<TResult> &function)
@@ -93,7 +93,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TResult | Der Typ des vom Task zurückgegebenen Ergebnisses. |
+| TResult | Der Typ des von dem Task zurückgegebenen Ergebnisses. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |

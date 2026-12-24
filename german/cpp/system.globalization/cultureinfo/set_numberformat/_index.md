@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::set_NumberFormat-Methode"
+title: "System::Globalization::CultureInfo::set_NumberFormat Methode"
 linktitle: "set_NumberFormat"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::set_NumberFormat-Methode. Ruft Zahlenformatinformationen in C++ ab."
+description: "System::Globalization::CultureInfo::set_NumberFormat Methode. Gibt Zahlenformatinformationen in C++ zurück."
 type: docs
 weight: 3300
 url: /de/cpp/system.globalization/cultureinfo/set_numberformat/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/set_numberformat/
 ## CultureInfo::set_NumberFormat method
 
 
-Liefert Informationen zum Zahlenformat.
+Ermittelt Informationen zum Zahlenformat.
 
 ```cpp
 virtual void System::Globalization::CultureInfo::set_NumberFormat(NumberFormatInfoPtr value)
@@ -19,7 +19,7 @@ virtual void System::Globalization::CultureInfo::set_NumberFormat(NumberFormatIn
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | NumberFormatInfoPtr | Zahlenformatinformationen. |
+| Wert | NumberFormatInfoPtr | Informationen zum Zahlenformat. |
 
 ## Siehe auch
 

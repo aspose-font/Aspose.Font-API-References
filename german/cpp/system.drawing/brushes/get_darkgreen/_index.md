@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkGreen Methode"
 linktitle: "get_DarkGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkGreen Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF006400 ist, in C++."
+description: "System::Drawing::Brushes::get_DarkGreen Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF006400 in C++ ist."
 type: docs
 weight: 2600
 url: /de/cpp/system.drawing/brushes/get_darkgreen/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_darkgreen/
 ## Brushes::get_DarkGreen method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FF006400 ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF006400 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkGreen()

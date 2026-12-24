@@ -33,7 +33,7 @@ static int32_t System::Collections::Specialized::BitVector32::CreateMask(int32_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| vorherige | int32_t | vorherige Reihe |
+| vorherige | int32_t | vorherige Serie |
 
 ## Siehe auch
 

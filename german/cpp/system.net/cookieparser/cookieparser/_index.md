@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::CookieParser Konstruktor"
+title: "System::Net::CookieParser::CookieParser-Konstruktor"
 linktitle: "CookieParser"
 second_title: "Aspose.Font für C++"
-description: "System::Net::CookieParser::CookieParser Konstruktor. RTTI-Informationen in C++."
+description: "System::Net::CookieParser::CookieParser-Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/cookieparser/cookieparser/
@@ -19,11 +19,11 @@ System::Net::CookieParser::CookieParser(String cookieString)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cookieString | String | Die Zeichenkettenrepräsentation eines Cookie-Headers zum Parsen. |
+| cookieString | String | Die Zeichenkettenrepräsentation eines zu parsenden Cookie-Headers. |
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

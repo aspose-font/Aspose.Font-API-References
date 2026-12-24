@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::get_NodeType Methode"
+title: "System::Xml::XmlDocument::get_NodeType method"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::get_NodeType Methode. Gibt den Typ des aktuellen Knotens in C++ zurück."

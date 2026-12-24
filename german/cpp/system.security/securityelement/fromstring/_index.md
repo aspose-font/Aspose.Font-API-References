@@ -27,7 +27,6 @@ Neu erstelltes Element.
 
 ## Siehe auch
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

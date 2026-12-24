@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/set_persistke
 ## DSACryptoServiceProvider::set_PersistKeyInCsp method
 
 
-Definiert, ob der Schlüssel im CSP‑Objekt persistiert ist.
+Definiert, ob der Schlüssel im CSP-Objekt gespeichert wird.
 
 ```cpp
 void System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInCsp(bool value)

@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::AuthenticateAsClient Methode"
 linktitle: "AuthenticateAsClient"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::AuthenticateAsClient Methode. Authentifiziert die Client-Seite der Verbindung in C++."
+description: "System::Net::Security::SslStream::AuthenticateAsClient Methode. Authentifiziert die Client‑Seite der Verbindung in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net.security/sslstream/authenticateasclient/
@@ -40,9 +40,9 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | targetHost | String | Der Name des Servers, der die aktuelle Instanz freigibt. |
-| clientCertificates | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | Die Client-Zertifikate. |
+| clientCertificates | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | Die Clientzertifikate. |
 | enabledSslProtocols | System::Security::Authentication::SslProtocols | Die SSL-Protokolle, die für die Authentifizierung verwendet werden. |
-| checkCertificateRevocation | bool | Ein Wert, der angibt, ob die Zertifikatswiderrufsliste während der Authentifizierung geprüft werden muss. |
+| checkCertificateRevocation | bool | Ein Wert, der angibt, ob die Zertifikatswiderrufsliste während der Authentifizierung überprüft werden muss. |
 
 ## Siehe auch
 

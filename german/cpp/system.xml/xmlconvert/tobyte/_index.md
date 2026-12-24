@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToByte-Methode"
+title: "System::Xml::XmlConvert::ToByte Methode"
 linktitle: "ToByte"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToByte-Methode. Konvertiert den String in ein Byte‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToByte Methode. Konvertiert den String in ein Byte‑Äquivalent in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlconvert/tobyte/
@@ -19,11 +19,11 @@ static uint8_t System::Xml::XmlConvert::ToByte(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Ein **[Byte](../../../system/byte/)** Äquivalent der Zeichenkette.
+Ein **[Byte](../../../system/byte/)** Äquivalent des Strings.
 
 ## Siehe auch
 

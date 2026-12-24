@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont Methode"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method"
 linktitle: "get_PrimaryFont"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont-Methode. Gibt die primäre Schriftart in C++ zurück."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont method. Ruft die Primärschriftart in C++ ab."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_primaryfont/
 ## FontCharactersMerger::get_PrimaryFont method
 
 
-Gibt die primäre Schrift zurück.
+Gibt die primäre Schriftart zurück.
 
 ```cpp
 virtual System::SharedPtr<Font> Aspose::Font::Common_FontMerger::FontCharactersMerger::get_PrimaryFont()=0

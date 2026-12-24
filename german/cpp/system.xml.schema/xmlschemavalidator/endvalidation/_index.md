@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::EndValidation Methode"
+title: "System::Xml::Schema::XmlSchemaValidator::EndValidation method"
 linktitle: "EndValidation"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::EndValidation Methode. Beendet die Validierung und prüft Identitätsbedingungen für das gesamte XML-Dokument in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::EndValidation method. Beendet die Validierung und prüft Identitätsbedingungen für das gesamte XML-Dokument in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemavalidator/endvalidation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemavalidator/endvalidation/
 ## XmlSchemaValidator::EndValidation method
 
 
-Beendet die Validierung und prüft Identitätsbeschränkungen für das gesamte XML‑Dokument.
+Beendet die Validierung und prüft Identitäts‑Constraints für das gesamte XML‑Dokument.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::EndValidation()

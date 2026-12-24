@@ -19,7 +19,7 @@ String System::Xml::XmlWhitespace::get_Name() override
 
 ### ReturnValue
 
-Für [XmlWhitespace](../)-Knoten gibt diese Methode **#whitespace** zurück.
+Für [XmlWhitespace](../) Knoten gibt diese Methode **#whitespace** zurück.
 
 ## Siehe auch
 

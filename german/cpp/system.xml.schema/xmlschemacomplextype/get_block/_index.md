@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaComplexType::get_Block()
 
 ### ReturnValue
 
-Das **block**-Attribut verhindert, dass ein komplexer Typ in der angegebenen Ableitungsart verwendet wird. Der Standardwert ist [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Optional.
+Das **block**-Attribut verhindert, dass ein komplexer Typ im angegebenen Ableitungstyp verwendet wird. Der Standardwert ist [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Optional.
 
 ## Siehe auch
 

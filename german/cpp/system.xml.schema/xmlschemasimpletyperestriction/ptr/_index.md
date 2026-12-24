@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemasimpletyperestriction/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr =  SharedPtr<XmlSchemaSimpleTypeRestriction>
+using System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr = SharedPtr<XmlSchemaSimpleTypeRestriction>
 ```
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XmlDataType Enum"
+title: "System::Xml::XPath::XmlDataType enum"
 linktitle: "XmlDataType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XmlDataType Enum. Gibt den Datentyp an, der zur Bestimmung der Sortierreihenfolge in C++ verwendet wird."
+description: "System::Xml::XPath::XmlDataType enum. Gibt den Datentyp an, der zur Bestimmung der Sortierreihenfolge in C++ verwendet wird."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.xpath/xmldatatype/

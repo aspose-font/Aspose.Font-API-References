@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle-Methode"
+title: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle Methode"
 linktitle: "get_HatchStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle-Methode. Gibt einen Wert zurück, der den Schraffurstil dieses Pinsels in C++ angibt."
+description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle Methode. Gibt einen Wert zurück, der den Hatch-Stil dieses Pinsels in C++ angibt."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.drawing2d/hatchbrush/get_hatchstyle/

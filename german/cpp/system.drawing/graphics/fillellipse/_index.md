@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillEllipse Methode"
 linktitle: "FillEllipse"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::FillEllipse Methode. Füllt das Innere der durch das Begrenzungsrechteck angegebenen Ellipse mit dem angegebenen Pinsel in C++."
+description: "System::Drawing::Graphics::FillEllipse-Methode. Füllt das Innere der durch das Begrenzungsrechteck angegebenen Ellipse mit dem angegebenen Pinsel in C++."
 type: docs
 weight: 3300
 url: /de/cpp/system.drawing/graphics/fillellipse/
@@ -19,11 +19,11 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
-| x | float | Die X-Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
-| y | float | Die Y-Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
-| width | float | Die Breite des Begrenzungsrechtecks |
-| height | float | Die Höhe des Begrenzungsrechtecks |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
+| x | float | Die X‑Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
+| y | float | Die Y‑Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
+| Breite | float | Die Breite des Begrenzungsrechtecks |
+| Höhe | float | Die Höhe des Begrenzungsrechtecks |
 
 ## Siehe auch
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
-| x | int | Die X-Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
-| y | int | Die Y-Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
-| width | int | Die Breite des Begrenzungsrechtecks |
-| height | int | Die Höhe des Begrenzungsrechtecks |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
+| x | int | Die X‑Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
+| y | int | Die Y‑Koordinate der oberen linken Ecke des Begrenzungsrechtecks |
+| Breite | int | Die Breite des Begrenzungsrechtecks |
+| Höhe | int | Die Höhe des Begrenzungsrechtecks |
 
 ## Siehe auch
 
@@ -69,8 +69,8 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
-| rect | Rechteck | Das Begrenzungsrechteck, das die zu füllende Ellipse definiert |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
+| rect | Rectangle | Das Begrenzungsrechteck, das die zu füllende Ellipse definiert |
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, Recta
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Ausfüllen |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt, das zum Füllen verwendet wird |
 | rect | RectangleF | Das Begrenzungsrechteck, das die zu füllende Ellipse definiert |
 
 ## Siehe auch

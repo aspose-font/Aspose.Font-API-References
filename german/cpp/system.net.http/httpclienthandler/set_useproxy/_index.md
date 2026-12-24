@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::set_UseProxy Methode"
+title: "System::Net::Http::HttpClientHandler::set_UseProxy method"
 linktitle: "set_UseProxy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::set_UseProxy Methode. Setzt den Wert, der angibt, ob die aktuelle Instanz den Proxy zum Senden von Anfragen in C++ verwendet."
+description: "System::Net::Http::HttpClientHandler::set_UseProxy-Methode. Legt den Wert fest, der angibt, ob die aktuelle Instanz den Proxy zum Senden von Anfragen in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http/httpclienthandler/set_useproxy/

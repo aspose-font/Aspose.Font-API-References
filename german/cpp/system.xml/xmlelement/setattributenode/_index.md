@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::SetAttributeNode Methode"
+title: "System::Xml::XmlElement::SetAttributeNode‑Methode"
 linktitle: "SetAttributeNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::SetAttributeNode Methode. Fügt das angegebene XmlAttribute in C++ hinzu."
+description: "System::Xml::XmlElement::SetAttributeNode‑Methode. Fügt das angegebene XmlAttribute in C++ hinzu."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml/xmlelement/setattributenode/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(Shared
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newAttr | SharedPtr\<XmlAttribute\> | Der [XmlAttribute](../../xmlattribute/)-Knoten, der zur Attributsammlung dieses Elements hinzugefügt werden soll. |
+| newAttr | SharedPtr\<XmlAttribute\> | Der [XmlAttribute](../../xmlattribute/) Knoten, der zur Attributsammlung für dieses Element hinzugefügt werden soll. |
 
 ### ReturnValue
 
@@ -49,7 +49,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 
 ### ReturnValue
 
-Das hinzuzufügende [XmlAttribute](../../xmlattribute/).
+Das [XmlAttribute](../../xmlattribute/) zum Hinzufügen.
 
 ## Siehe auch
 

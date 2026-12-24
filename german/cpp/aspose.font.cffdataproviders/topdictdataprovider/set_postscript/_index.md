@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript Methode"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript-Methode"
 linktitle: "set_PostScript"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript Methode. Liest/Schreibt PostScript in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript-Methode. Liest/Schreibt PostScript in C++."
 type: docs
 weight: 4300
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_postscript/
 Liest/Schreibt PostScript.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_PostScript(const System::String &value)
 ```
 
 ## Siehe auch

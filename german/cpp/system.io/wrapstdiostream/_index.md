@@ -1,8 +1,8 @@
 ---
-title: "System::IO::WrapSTDIOStream Methode"
+title: "System::IO::WrapSTDIOStream-Methode"
 linktitle: "WrapSTDIOStream"
 second_title: "Aspose.Font für C++"
-description: "System::IO::WrapSTDIOStream Methode. Wrapper‑Funktion für std::basic_iostream‑ähnliche Streams in C++."
+description: "System::IO::WrapSTDIOStream-Methode. Wrapper-Funktion für std::basic_iostream-ähnliche Streams in C++."
 type: docs
 weight: 5400
 url: /de/cpp/system.io/wrapstdiostream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/wrapstdiostream/
 ## System::IO::WrapSTDIOStream(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) method
 
 
-Wrapper‑Funktion für std::basic_iostream‑ähnliche Streams.
+Wrapper-Funktion für std::basic_iostream-ähnliche Streams.
 
 ```cpp
 template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::WrapSTDIOStream(std::basic_iostream<char_type, traits_type> &stream, STDIOStreamWrappingMode mode=STDIOStreamWrappingMode::Binary, STDIOStreamPositionPreference pref_pos=STDIOStreamPositionPreference::Zero)
@@ -19,9 +19,9 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::basic_iostream\<char_type, traits_type\>\& | std::basic_iostream‑ähnlicher Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
-| pref_pos | STDIOStreamPositionPreference | Position, die als Lese- und Schreibposition bevorzugt wird, wenn sie unterschiedlich sind |
+| Stream | std::basic_iostream\<char_type, traits_type\>\& | std::basic_iostream-ähnlicher Stream |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
+| pref_pos | STDIOStreamPositionPreference | Position, die als Lese- und Schreibposition bevorzugt wird, falls sie unterschiedlich sind. |
 
 ### ReturnValue
 
@@ -48,7 +48,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stream | std::basic_istream\<char_type, traits_type\>\& | std::basic_istream-ähnlicher Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
 
 ### ReturnValue
 
@@ -74,7 +74,7 @@ template<typename char_type,typename traits_type> SharedPtr<Stream> System::IO::
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stream | std::basic_ostream\<char_type, traits_type\>\& | std::basic_ostream-ähnlicher Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
 
 ### ReturnValue
 

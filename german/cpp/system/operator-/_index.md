@@ -2,15 +2,15 @@
 title: "System::operator- Methode"
 linktitle: "operator-"
 second_title: "Aspose.Font für C++"
-description: "System::operator- Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Subtraktion des von dem angegebenen Decimal-Objekt repräsentierten Wertes vom angegebenen Wert in C++ ist."
+description: "System::operator- Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Subtraktion des von dem angegebenen Decimal-Objekt dargestellten Wertes vom angegebenen Wert in C++ ist."
 type: docs
-weight: 28200
+weight: 30200
 url: /de/cpp/system/operator-/
 ---
 ## System::operator-(const T\&, const Decimal\&) method
 
 
-Gibt eine neue Instanz der Klasse [Decimal](../decimal/) zurück, die einen Wert darstellt, der das Ergebnis der Subtraktion des von dem angegebenen [Decimal](../decimal/) Objekts dargestellten Wertes vom angegebenen Wert ist.
+Gibt eine neue Instanz der [Decimal](../decimal/) Klasse zurück, die einen Wert darstellt, der das Ergebnis der Subtraktion des von dem angegebenen [Decimal](../decimal/) Objekt dargestellten Wertes vom angegebenen Wert ist.
 
 ```cpp
 template<typename T,typename _> Decimal System::operator-(const T &x, const Decimal &d)
@@ -20,11 +20,11 @@ template<typename T,typename _> Decimal System::operator-(const T &x, const Deci
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | x | const T\& | Der Wert, von dem subtrahiert wird |
-| d | const Decimal\& | Das [Decimal](../decimal/) Objekt, das den subtrahierten Wert darstellt. |
+| d | const Decimal\& | Das [Decimal](../decimal/) Objekt, das den subtrahierten Wert darstellt |
 
 ### ReturnValue
 
-Eine neue Instanz der Klasse [Decimal](../decimal/), die einen Wert darstellt, der das Ergebnis der Subtraktion des von **d** dargestellten Wertes von **x** ist.
+Eine neue Instanz der [Decimal](../decimal/) Klasse, die einen Wert darstellt, der das Ergebnis der Subtraktion des von **d** dargestellten Wertes von **x** ist.
 
 ## Siehe auch
 
@@ -49,7 +49,7 @@ template<typename T1,typename T2,typename> System::Nullable<decltype(some - othe
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | einige | const T1\& | Linker Operand. |
-| andere | const Nullable\<T2\>\& | Rechter Operand. |
+| anderes | const Nullable\<T2\>\& | Rechter Operand. |
 
 ### ReturnValue
 
@@ -77,7 +77,7 @@ auto System::operator-(DayOfWeek a, DayOfWeek b)
 
 ### ReturnValue
 
-Die Anzahl der Tage zwischen den Wochentagen **a** und **b**; der Rückgabewert ist eine negative Zahl, wenn *goes* nach ****
+Die Anzahl der Tage zwischen den Wochentagen **a** und **b**; der Rückgabewert ist eine negative Zahl, wenn *geht* nach ****
 
 ## Siehe auch
 
@@ -96,7 +96,7 @@ template<typename T> MulticastDelegate<T> System::operator-(MulticastDelegate<T>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| lhv | MulticastDelegate\<T\> | Der Delegat, aus dem Rückrufe entfernt werden. |
+| lhv | MulticastDelegate\<T\> | Der Delegat, von dem die Rückrufe entfernt werden. |
 | rhv | MulticastDelegate\<T\> | Der Delegat, dessen Rückrufe entfernt werden. |
 
 ### ReturnValue

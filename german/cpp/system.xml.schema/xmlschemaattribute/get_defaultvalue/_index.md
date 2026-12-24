@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue Methode"
 linktitle: "get_DefaultValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue Methode. Gibt den Standardwert für das Attribut in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_DefaultValue-Methode. Gibt den Standardwert für das Attribut in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaattribute/get_defaultvalue/

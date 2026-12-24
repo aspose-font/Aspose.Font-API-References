@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/contentdispos
 ## ContentDispositionHeaderValue::ContentDispositionHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHea
 ## ContentDispositionHeaderValue::ContentDispositionHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ContentDispositionHeaderValue::ContentDispositionHeaderValue(String dispositionType)

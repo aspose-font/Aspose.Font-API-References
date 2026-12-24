@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::set_HotkeyPrefix Methode"
+title: "System::Drawing::StringFormat::set_HotkeyPrefix‑Methode"
 linktitle: "set_HotkeyPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringFormat::set_HotkeyPrefix Methode. Legt den Wert fest, der bestimmt, wie das Hotkey‑Präfix in C++ angezeigt werden soll."
+description: "System::Drawing::StringFormat::set_HotkeyPrefix‑Methode. Legt den Wert fest, der angibt, wie das Hotkey‑Präfix in C++ angezeigt werden soll."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/stringformat/set_hotkeyprefix/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/stringformat/set_hotkeyprefix/
 ## StringFormat::set_HotkeyPrefix method
 
 
-Setzt den Wert, der angibt, wie das Hotkey-Präfix angezeigt werden soll.
+Legt den Wert fest, der angibt, wie das Hotkey-Präfix angezeigt werden soll.
 
 ```cpp
 void System::Drawing::StringFormat::set_HotkeyPrefix(Text::HotkeyPrefix value)

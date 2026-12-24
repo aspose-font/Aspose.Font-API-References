@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NamespaceHandling Enum"
+title: "System::Xml::NamespaceHandling Aufzählung"
 linktitle: "NamespaceHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::NamespaceHandling‑Enum. Gibt an, ob doppelte Namespace‑Deklarationen im XmlWriter in C++ entfernt werden sollen."
+description: "System::Xml::NamespaceHandling Aufzählung. Gibt an, ob doppelte Namespace-Deklarationen im XmlWriter in C++ entfernt werden sollen."
 type: docs
 weight: 5100
 url: /de/cpp/system.xml/namespacehandling/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/namespacehandling/
 ## NamespaceHandling enum
 
 
-Gibt an, ob doppelte Namespace‑Deklarationen im [XmlWriter](../xmlwriter/) entfernt werden sollen.
+Gibt an, ob doppelte Namespace-Deklarationen im [XmlWriter](../xmlwriter/) entfernt werden sollen.
 
 ```cpp
 enum class NamespaceHandling
@@ -20,8 +20,8 @@ enum class NamespaceHandling
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Standard | 0 | Gibt an, dass doppelte Namespace‑Deklarationen nicht entfernt werden. |
-| OmitDuplicates | 1 | Gibt an, dass doppelte Namespace‑Deklarationen entfernt werden. Damit ein doppelter Namespace entfernt wird, müssen Präfix und Namespace übereinstimmen. |
+| Default | 0 | Gibt an, dass doppelte Namespace-Deklarationen nicht entfernt werden. |
+| OmitDuplicates | 1 | Gibt an, dass doppelte Namespace-Deklarationen entfernt werden. Damit ein doppelter Namespace entfernt wird, müssen Präfix und Namespace übereinstimmen. |
 
 ## Siehe auch
 

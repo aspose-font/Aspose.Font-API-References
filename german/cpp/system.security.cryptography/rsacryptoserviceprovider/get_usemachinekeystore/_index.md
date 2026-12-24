@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore method"
 linktitle: "get_UseMachineKeyStore"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore Methode. Prüft, ob der Schlüssel im Maschinenspeicher anstelle des Benutzerspeichers in C++ erhalten bleibt."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore method. Überprüft, ob der Schlüssel im Maschinen-Store anstelle des Benutzer-Stores in C++ gespeichert bleibt."
 type: docs
 weight: 2000
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_usemachinekeystore/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_usemachin
 ## RSACryptoServiceProvider::get_UseMachineKeyStore method
 
 
-Prüft, ob der Schlüssel im Maschinen‑Store anstelle des Benutzer‑Stores persistiert.
+Prüft, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher gespeichert wird.
 
 ```cpp
 static bool System::Security::Cryptography::RSACryptoServiceProvider::get_UseMachineKeyStore()

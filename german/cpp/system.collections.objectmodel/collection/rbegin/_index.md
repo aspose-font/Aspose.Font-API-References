@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::rbegin Methode"
+title: "System::Collections::ObjectModel::Collection::rbegin method"
 linktitle: "rbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::rbegin Methode. Gibt einen Reverse-Iterator zum letzten Element der const‑qualifizierten Sammlung (erstes im Reverse) in C++ zurück."
+description: "System::Collections::ObjectModel::Collection::rbegin method. Ruft einen Reverse-Iterator auf das letzte Element der const-qualifizierten Sammlung (erstes im Rückwärtslauf) in C++ ab."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.objectmodel/collection/rbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/rbegin/
 ## Collection::rbegin() const method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der const‑qualifizierten Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der const-qualifizierten Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin()
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte Element in der const‑qualifizierten Liste (erstes im Reverse) zeigt.
+Ein Reverse-Iterator, der auf das letzte Element der const-qualifizierten Liste (erstes im Rückwärtslauf) zeigt.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das letzte Element in der const‑qualifizierten L
 ## Collection::rbegin() method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() noexc
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte Element in der Liste (erstes im Reverse) zeigt.
+Ein Reverse-Iterator, der auf das letzte Element der Liste (erstes im Rückwärtslauf) zeigt.
 
 ## Siehe auch
 

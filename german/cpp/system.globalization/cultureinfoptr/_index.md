@@ -1,8 +1,8 @@
 ---
-title: "Typedef für System::Globalization::CultureInfoPtr"
+title: "System::Globalization::CultureInfoPtr Typedef"
 linktitle: "CultureInfoPtr"
 second_title: "Aspose.Font für C++"
-description: "Typedef für System::Globalization::CultureInfoPtr. CultureInfo Zeigertyp in C++."
+description: "System::Globalization::CultureInfoPtr Typedef. CultureInfo-Zeigertyp in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system.globalization/cultureinfoptr/

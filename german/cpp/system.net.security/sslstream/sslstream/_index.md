@@ -10,7 +10,7 @@ url: /de/cpp/system.net.security/sslstream/sslstream/
 ## SslStream::SslStream(System::SharedPtr\<IO::Stream\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerStream)
@@ -31,7 +31,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 ## SslStream::SslStream(System::SharedPtr\<IO::Stream\>, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerStream, bool leaveInnerStreamOpen)
@@ -53,7 +53,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 ## SslStream::SslStream(System::SharedPtr\<IO::Stream\>, bool, RemoteCertificateValidationCallback) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerStream, bool leaveInnerStreamOpen, RemoteCertificateValidationCallback userCertificateValidationCallback)
@@ -64,7 +64,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Der Stream, der zum Senden und Empfangen von Daten verwendet wird. |
 | leaveInnerStreamOpen | bool | Wenn true, hat das Schließen der aktuellen Instanz keine Auswirkung auf 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des vom Remote-Partner bereitgestellten Zertifikats verwendet wird. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des von der Gegenstelle bereitgestellten Zertifikats verwendet wird. |
 
 ## Siehe auch
 
@@ -77,7 +77,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 ## SslStream::SslStream(System::SharedPtr\<IO::Stream\>, bool, RemoteCertificateValidationCallback, LocalCertificateSelectionCallback) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerStream, bool leaveInnerStreamOpen, RemoteCertificateValidationCallback userCertificateValidationCallback, LocalCertificateSelectionCallback userCertificateSelectionCallback)
@@ -88,7 +88,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Der Stream, der zum Senden und Empfangen von Daten verwendet wird. |
 | leaveInnerStreamOpen | bool | Wenn true, hat das Schließen der aktuellen Instanz keine Auswirkung auf 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des vom Remote-Partner bereitgestellten Zertifikats verwendet wird. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des von der Gegenstelle bereitgestellten Zertifikats verwendet wird. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | Der Delegat, der zum Auswählen des für die Authentifizierung verwendeten Zertifikats verwendet wird. |
 
 ## Siehe auch
@@ -103,7 +103,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 ## SslStream::SslStream(System::SharedPtr\<IO::Stream\>, bool, RemoteCertificateValidationCallback, LocalCertificateSelectionCallback, EncryptionPolicy) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerStream, bool leaveInnerStreamOpen, RemoteCertificateValidationCallback userCertificateValidationCallback, LocalCertificateSelectionCallback userCertificateSelectionCallback, EncryptionPolicy encryptionPolicy)
@@ -114,7 +114,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 | --- | --- | --- |
 | innerStream | System::SharedPtr\<IO::Stream\> | Der Stream, der zum Senden und Empfangen von Daten verwendet wird. |
 | leaveInnerStreamOpen | bool | Wenn true, hat das Schließen der aktuellen Instanz keine Auswirkung auf 'InnerStream'. |
-| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des vom Remote-Partner bereitgestellten Zertifikats verwendet wird. |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | Der Delegat, der zum Validieren des von der Gegenstelle bereitgestellten Zertifikats verwendet wird. |
 | userCertificateSelectionCallback | LocalCertificateSelectionCallback | Der Delegat, der zum Auswählen des für die Authentifizierung verwendeten Zertifikats verwendet wird. |
 | encryptionPolicy | EncryptionPolicy | Die Verschlüsselungsrichtlinie. |
 

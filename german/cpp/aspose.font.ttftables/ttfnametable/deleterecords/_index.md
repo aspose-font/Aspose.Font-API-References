@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method"
+title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords Methode"
 linktitle: "DeleteRecords"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method. Löscht alle Datensätze, die zur angegebenen Plattform in C++ gehören."
+description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords Methode. Löscht alle Datensätze, die zur angegebenen Plattform in C++ gehören."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttftables/ttfnametable/deleterecords/
@@ -19,8 +19,8 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| platformId | TtfNameTable::PlatformId | Plattform-Identifikator |
-| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsidentifikator |
+| platformId | TtfNameTable::PlatformId | Plattformidentifikator |
+| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsbezeichner |
 
 ## Siehe auch
 
@@ -40,9 +40,9 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| platformId | TtfNameTable::PlatformId | Plattform-Identifikator |
-| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsidentifikator |
-| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/)‑Aufzählung |
+| platformId | TtfNameTable::PlatformId | Plattformidentifikator |
+| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsbezeichner |
+| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/) Aufzählung |
 
 ## Siehe auch
 
@@ -63,9 +63,9 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| platformId | TtfNameTable::PlatformId | Plattform-Identifikator |
-| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsidentifikator |
-| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/)‑Aufzählung |
+| platformId | TtfNameTable::PlatformId | Plattformidentifikator |
+| platformSpecificId | uint16_t | Plattform-spezifischer Kodierungsbezeichner |
+| nameId | TtfNameTable::NameId | Namensidentifikator, logische Zeichenkettenkategorie, angegeben durch die [NameId](../nameid/) Aufzählung |
 | languageId | uint16_t | Sprachidentifikator |
 
 ## Siehe auch

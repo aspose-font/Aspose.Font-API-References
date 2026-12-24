@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable::GetAwaiter-Methode"
+title: "System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable::GetAwaiter‑Methode"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetAwaiter-Methode der Klasse System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable in C++ verwendet."
+description: "Wie man die GetAwaiter‑Methode der Klasse System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.runtime.compilerservices/configuredvaluetaskawaitable/getawaiter/

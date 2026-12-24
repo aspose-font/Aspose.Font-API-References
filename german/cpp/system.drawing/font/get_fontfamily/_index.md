@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_fontfamily/
 ## Font::get_FontFamily method
 
 
-Gibt die Schriftfamilie der vom aktuellen Objekt dargestellten Schrift zurück.
+Gibt die Schriftfamilie der vom aktuellen Objekt dargestellten Schriftart zurück.
 
 ```cpp
 SharedPtr<FontFamily> System::Drawing::Font::get_FontFamily()

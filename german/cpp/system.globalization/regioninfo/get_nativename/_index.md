@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/regioninfo/get_nativename/
 ## RegionInfo::get_NativeName method
 
 
-Liefert den nativen Namen der Region.
+Liefert den nativen Regionsnamen.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_NativeName() const

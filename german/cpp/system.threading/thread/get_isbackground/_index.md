@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::get_IsBackground Methode"
 linktitle: "get_IsBackground"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::get_IsBackground Methode. Prüft, ob der Thread in C++ ein Hintergrundthread ist."
+description: "System::Threading::Thread::get_IsBackground Methode. Prüft, ob der Thread in C++ im Hintergrund läuft."
 type: docs
 weight: 700
 url: /de/cpp/system.threading/thread/get_isbackground/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/get_isbackground/
 ## Thread::get_IsBackground method
 
 
-Überprüft, ob der Thread im Hintergrund läuft.
+Prüft, ob der Thread im Hintergrund läuft.
 
 ```cpp
 bool System::Threading::Thread::get_IsBackground()
@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsBackground()
 
 ### ReturnValue
 
-True, wenn der Thread ein Hintergrundthread ist, sonst false.
+True, wenn der Thread im Hintergrund ist, sonst false.
 
 ## Siehe auch
 

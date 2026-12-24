@@ -19,8 +19,8 @@ void System::Drawing::StringFormat::SetTabStops(float first_tab_offset, const Ar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| first_tab_offset | float | Die Anzahl der Leerzeichen zwischen dem Beginn einer Textzeile und dem ersten Tabulator. |
-| tab_stops | const ArrayPtr\<float\>\& | Ein Array, das Werte enthält, die die Anzahl der Leerzeichen zwischen Tabulatoren darstellen. |
+| first_tab_offset | float | Die Anzahl der Leerzeichen zwischen dem Beginn einer Textzeile und dem ersten Tabstopp |
+| tab_stops | const ArrayPtr\<float\>\& | Ein Array, das Werte enthält, die die Anzahl der Leerzeichen zwischen Tabstopps darstellen. |
 
 ## Siehe auch
 

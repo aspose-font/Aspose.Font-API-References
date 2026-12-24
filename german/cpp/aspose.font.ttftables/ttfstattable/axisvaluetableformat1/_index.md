@@ -21,7 +21,7 @@ class AxisValueTableFormat1 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 | Methode | Beschreibung |
 | --- | --- |
 | [AxisValueTableFormat1](./axisvaluetableformat1/)(uint16_t, uint16_t, uint16_t, float) | Konstruktor. |
-| [get_AxisIndex](./get_axisindex/)() const | Liefert den nullbasierten Index in das Achsenaufzeichnungs-Array, das die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. |
+| [get_AxisIndex](./get_axisindex/)() const | Liefert den nullbasierten Index im Achsenaufzeichnungsarray, der die Achse der Designvariation identifiziert, für die die Achsenwerttabelle gilt. |
 | [get_Value](./get_value/)() const | Der numerische Wert für diesen Attributwert. |
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix40/
 ## ColorMatrix::get_Matrix40 method
 
 
-Gibt einen Wert in Zeile 4 und Spalte 0 zurück.
+Gibt einen Wert in der 4. Zeile und der 0. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix40() const

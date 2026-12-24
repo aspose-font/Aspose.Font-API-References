@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::Close(int timeout)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| timeout | int | Eine Anzahl von Millisekunden zum Warten. |
+| Zeitüberschreitung | int | Eine Anzahl von Millisekunden zum Warten. |
 
 ## Siehe auch
 

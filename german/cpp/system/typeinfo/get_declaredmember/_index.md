@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::get_DeclaredMember Methode"
+title: "System::TypeInfo::get_DeclaredMember-Methode"
 linktitle: "get_DeclaredMember"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::get_DeclaredMember Methode. Gibt eine Liste der Mitglieder mit dem angegebenen Namen in C++ zurück."
+description: "System::TypeInfo::get_DeclaredMember-Methode. Gibt eine Liste der Mitglieder mit dem angegebenen Namen in C++ zurück."
 type: docs
-weight: 1300
+weight: 1400
 url: /de/cpp/system/typeinfo/get_declaredmember/
 ---
 ## TypeInfo::get_DeclaredMember method

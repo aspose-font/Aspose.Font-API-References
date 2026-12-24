@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::IEnumerator Klasse"
 linktitle: "IEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerator Klasse. Schnittstelle eines Enumerators, der verwendet werden kann, um durch einige Elemente zu iterieren. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::Generic::IEnumerator Klasse. Schnittstelle des Enumerators, die verwendet werden kann, um durch einige Elemente zu iterieren. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 2300
+weight: 2400
 url: /de/cpp/system.collections.generic/ienumerator/
 ---
 ## IEnumerator class
 
 
-Schnittstelle des Enumerators, die verwendet werden kann, um durch einige Elemente zu iterieren. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Schnittstelle des Enumerators, die verwendet werden kann, um durch einige Elemente zu iterieren. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<typename T>class IEnumerator : public virtual System::IDisposable,
@@ -28,18 +28,18 @@ template<typename T>class IEnumerator : public virtual System::IDisposable,
 | --- | --- |
 | [AsVirtualizedIterator](./asvirtualizediterator/)() | Bereitet den Iterator vor, der von der VirtualizedIterator Klasse verwendet werden soll. |
 | [CloneIterator](./cloneiterator/)() const override | Klonen des aktuellen Iterators. |
-| virtual [Current](./current/)() const | Gibt das aktuelle Element zurück. |
-| virtual [get_Current](./get_current/)() const | Gibt das aktuelle Element zurück. |
+| virtual [Current](./current/)() const | Liest das aktuelle Element. |
+| virtual [get_Current](./get_current/)() const | Liest das aktuelle Element. |
 | [IEnumerator](./ienumerator/)() |  |
 | [IncrementIterator](./incrementiterator/)() override | Bewegt den Iterator einen Schritt vorwärts. |
-| [InitializeIterator](./initializeiterator/)() override | Führt den ersten Aufruf von [MoveNext()](./movenext/) aus und bereitet das Enumerator-Objekt für die Verwendung durch VirtualizedIterator vor. |
+| [InitializeIterator](./initializeiterator/)() override | Führt den ersten Aufruf von [MoveNext()](./movenext/) aus und bereitet das Enumerator‑Objekt zur Verwendung durch VirtualizedIterator vor. |
 | [MarkOwnedByVirtualizedIterator](./markownedbyvirtualizediterator/)() | Markiert den vom virtualisierten Iterator besessenen Enumerator. |
-| virtual [MoveNext](./movenext/)() | Bewegt den Enumerator zum nächsten Element. Wenn zuvor kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wird das Ende des Containers erreicht, geschieht nichts. |
+| virtual [MoveNext](./movenext/)() | Bewegt den Enumerator zum nächsten Element. Wenn zuvor kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wenn das Ende des Containers erreicht ist, passiert nichts. |
 | virtual [Reset](./reset/)() | Setzt den Enumerator auf die Position vor dem ersten Element zurück. |
 | virtual [~IEnumerator](./~ienumerator/)() |  |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [ValueType](./valuetype/) | Werttyp. |
 ## Hinweise
@@ -55,7 +55,7 @@ using namespace System::Collections::Generic;
 
 int main()
 {
-  // Erstelle die List-Klasseninstanz.
+  // Erstelle die List‑Klasseninstanz.
   auto collection = MakeObject<List<int>>();
 
   // Fülle die Liste.

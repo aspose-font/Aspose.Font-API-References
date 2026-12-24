@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::FontCollection::Dispose method"
+title: "System::Drawing::Text::FontCollection::Dispose Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Text::FontCollection::Dispose‑Methode. Gibt die vom aktuellen Objekt in C++ erworbenen Betriebssystemressourcen frei."
+description: "System::Drawing::Text::FontCollection::Dispose Methode. Gibt vom aktuellen Objekt in C++ erworbene Betriebssystemressourcen frei."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.text/fontcollection/dispose/

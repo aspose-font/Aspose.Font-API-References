@@ -19,7 +19,7 @@ bool Aspose::Font::Glyphs::GlyphIdList::Remove(const System::SharedPtr<GlyphId> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph‑Bezeichner |
+| glyphId | const System::SharedPtr\<GlyphId\>\& | Glyph-Identifikator |
 
 ### ReturnValue
 

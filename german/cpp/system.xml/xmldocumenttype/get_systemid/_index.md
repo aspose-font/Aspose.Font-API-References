@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentType::get_SystemId Methode"
 linktitle: "get_SystemId"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_SystemId Methode. Gibt den Wert des Systemidentifikators in der DOCTYPE‑Deklaration in C++ zurück."
+description: "System::Xml::XmlDocumentType::get_SystemId Methode. Gibt den Wert des Systemidentifikators in der DOCTYPE-Deklaration in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmldocumenttype/get_systemid/

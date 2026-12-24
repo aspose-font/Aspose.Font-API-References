@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Id method"
+title: "System::Xml::Schema::XmlSchema::get_Id Methode"
 linktitle: "get_Id"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::get_Id method. Gibt die Zeichenketten‑ID zurück, in C++."
+description: "System::Xml::Schema::XmlSchema::get_Id Methode. Gibt die Zeichenketten‑ID in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml.schema/xmlschema/get_id/

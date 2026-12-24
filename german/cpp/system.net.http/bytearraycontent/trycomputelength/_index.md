@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/bytearraycontent/trycomputelength/
 ## ByteArrayContent::TryComputeLength method
 
 
-Versucht, die Länge des Byte-Arrays zu berechnen.
+Versucht, die Länge des Byte‑Arrays zu berechnen.
 
 ```cpp
 bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) override
@@ -23,7 +23,7 @@ bool System::Net::Http::ByteArrayContent::TryComputeLength(int64_t &length) over
 
 ### ReturnValue
 
-True, wenn die Länge erfolgreich berechnet wurde, sonst false.
+Wahr, wenn die Länge erfolgreich berechnet wurde, sonst falsch.
 
 ## Siehe auch
 

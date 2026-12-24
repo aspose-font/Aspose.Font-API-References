@@ -2,7 +2,7 @@
 title: "System::Net::IPHostEntry::get_AddressList Methode"
 linktitle: "get_AddressList"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPHostEntry::get_AddressList Methode. Ruft die Sammlung von IP‑Adressen des Hosts in C++ ab."
+description: "System::Net::IPHostEntry::get_AddressList Methode. Gibt die Sammlung von IP-Adressen des Hosts in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.net/iphostentry/get_addresslist/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/iphostentry/get_addresslist/
 ## IPHostEntry::get_AddressList method
 
 
-Ruft die Sammlung der IP‑Adressen des Hosts ab.
+Liefert die Sammlung von IP-Adressen des Hosts.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::IPHostEntry::get_AddressList()
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::IPHostEntry::get_Add
 
 ### ReturnValue
 
-Die Sammlung von IP‑Adressen des Hosts.
+Die Sammlung von IP-Adressen des Hosts.
 
 ## Siehe auch
 

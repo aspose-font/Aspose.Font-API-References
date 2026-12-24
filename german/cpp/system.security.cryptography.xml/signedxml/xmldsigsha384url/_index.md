@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA384Url Feld"
 linktitle: "XmlDsigSHA384Url"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlDsigSHA384Url der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDsigSHA384Url-Feld der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 3900
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigsha384url/

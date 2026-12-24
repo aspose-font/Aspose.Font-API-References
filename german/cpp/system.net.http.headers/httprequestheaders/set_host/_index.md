@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Host Methode"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Host-Methode"
 linktitle: "set_Host"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Host Methode. Legt einen Wert des ''Host''-Headers in C++ fest."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Host-Methode. Setzt einen Wert des ''Host''-Headers in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system.net.http.headers/httprequestheaders/set_host/

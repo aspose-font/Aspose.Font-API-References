@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Xml::XmlReader::get_IsDefault"
+title: "System::Xml::XmlReader::get_IsDefault Methode"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Xml::XmlReader::get_IsDefault. Gibt, wenn sie in einer abgeleiteten Klasse überschrieben wird, einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der DTD oder dem Schema definierten Standardwert erzeugt wurde, in C++."
+description: "System::Xml::XmlReader::get_IsDefault Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der DTD oder dem Schema definierten Standardwert generiert wurde in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlreader/get_isdefault/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_isdefault/
 ## XmlReader::get_IsDefault method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der DTD oder dem Schema definierten Standardwert generiert wurde.
+Wird in einer abgeleiteten Klasse überschrieben, gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein Attribut ist, das aus dem in der DTD oder dem Schema definierten Standardwert generiert wurde.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_IsDefault()

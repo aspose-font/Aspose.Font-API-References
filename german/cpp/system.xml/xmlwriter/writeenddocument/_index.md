@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlwriter/writeenddocument/
 ## XmlWriter::WriteEndDocument method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, schließt alle offenen Elemente oder Attribute und versetzt den Writer zurück in den Start‑Zustand.
+Wenn in einer abgeleiteten Klasse überschrieben, schließt es alle offenen Elemente oder Attribute und versetzt den Writer zurück in den Start‑Zustand.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndDocument()=0

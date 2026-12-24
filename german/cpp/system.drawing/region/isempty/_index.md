@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::IsEmpty method"
+title: "System::Drawing::Region::IsEmpty Methode"
 linktitle: "IsEmpty"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::IsEmpty method. Bestimmt, ob die vom aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche in C++ ein leeres Inneres hat."
+description: "System::Drawing::Region::IsEmpty Methode. Bestimmt, ob die vom aktuellen Objekt dargestellte Region eine leere Innenfläche auf der angegebenen Zeichenfläche in C++ hat."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing/region/isempty/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/isempty/
 ## Region::IsEmpty method
 
 
-Bestimmt, ob die von dem aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche ein leeres Inneres hat.
+Bestimmt, ob die vom aktuellen Objekt dargestellte Region auf der angegebenen Zeichenfläche ein leeres Inneres hat.
 
 ```cpp
 bool System::Drawing::Region::IsEmpty(const SharedPtr<Graphics> &g) const
@@ -24,7 +24,6 @@ bool System::Drawing::Region::IsEmpty(const SharedPtr<Graphics> &g) const
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -20,15 +20,15 @@ enum class SocketFlags
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Für diesen Aufruf werden keine Flags verwendet. |
+| None | 0 | Für diesen Aufruf werden keine Flags verwendet. |
 | OutOfBand | 1 | Die Out-of-Band-Daten werden verarbeitet. |
-| Peek | 2 | Vorschau auf eine eingehende Nachricht. |
+| Peek | 2 | Eine eingehende Nachricht ansehen. |
 | DontRoute | 4 | Sende eine Nachricht, ohne Routing-Tabellen zu verwenden. |
 | Truncated | 256 | Eine Nachricht ist zu groß, um in den angegebenen Puffer zu passen. Sie wurde abgeschnitten. |
-| ControlDataTruncated | 512 | Die Steuerdaten sind größer als 64 KB und passen nicht in den internen Puffer. Sie wurden abgeschnitten. |
+| ControlDataTruncated | 512 | Die Steuerdaten sind größer als 64 KB und passen nicht in den internen Puffer. Sie wurden abgeschnitten. |
 | Broadcast | 1024 | Ein Broadcast-Paket. |
 | Multicast | 2048 | Ein Multicast-Paket. |
-| Teilweise | 32768 | Eine Nachricht, die teilweise gesendet oder empfangen wurde. |
+| Partial | 32768 | Eine Nachricht, die teilweise gesendet oder empfangen wurde. |
 
 ## Siehe auch
 

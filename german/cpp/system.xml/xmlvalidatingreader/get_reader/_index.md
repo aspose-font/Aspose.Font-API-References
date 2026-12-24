@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Reader Methode"
 linktitle: "get_Reader"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_Reader Methode. Gibt den XmlReader zurück, der zum Erzeugen dieses XmlValidatingReader verwendet wurde, in C++."
+description: "System::Xml::XmlValidatingReader::get_Reader Methode. Gibt den XmlReader zurück, der verwendet wird, um diesen XmlValidatingReader in C++ zu erstellen."
 type: docs
 weight: 2400
 url: /de/cpp/system.xml/xmlvalidatingreader/get_reader/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_reader/
 ## XmlValidatingReader::get_Reader method
 
 
-Gibt den zum Erzeugen dieses [XmlValidatingReader](../) verwendeten [XmlReader](../../xmlreader/) zurück.
+Gibt den [XmlReader](../../xmlreader/) zurück, der verwendet wird, um diesen [XmlValidatingReader](../) zu erstellen.
 
 ```cpp
 SharedPtr<XmlReader> System::Xml::XmlValidatingReader::get_Reader()
@@ -19,7 +19,7 @@ SharedPtr<XmlReader> System::Xml::XmlValidatingReader::get_Reader()
 
 ### ReturnValue
 
-Der im Konstruktor angegebene [XmlReader](../../xmlreader/).
+Der [XmlReader](../../xmlreader/), der im Konstruktor angegeben wurde.
 
 ## Siehe auch
 

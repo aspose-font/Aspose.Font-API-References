@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::DialogResult enum"
+title: "System::Windows::Forms::DialogResult-Enum"
 linktitle: "DialogResult"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::DialogResult enum. Ergebnis der Dialoginteraktion mit dem Benutzer in C++."
+description: "System::Windows::Forms::DialogResult-Enum. Ergebnis der Dialoginteraktion mit dem Benutzer in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.windows.forms/dialogresult/
@@ -20,14 +20,14 @@ enum class DialogResult
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Läuft noch. |
-| OK | 1 | OK-Button gedrückt. |
-| Abbrechen | 2 | Abbrechen-Button gedrückt. |
-| Abort | 3 | Abbruch-Button gedrückt. |
-| Erneut versuchen | 4 | Erneut-Versuchen-Button gedrückt. |
-| Ignorieren | 5 | Ignorieren-Button gedrückt. |
-| Ja | 6 | Ja-Button gedrückt. |
-| Nein | 7 | Nein-Button gedrückt. |
+| None | 0 | Läuft noch. |
+| OK | 1 | OK‑Button gedrückt. |
+| Abbrechen | 2 | Abbrechen‑Button gedrückt. |
+| Abbruch | 3 | Abbruch‑Button gedrückt. |
+| Erneut versuchen | 4 | Erneut‑Versuchen‑Button gedrückt. |
+| Ignorieren | 5 | Ignorieren‑Button gedrückt. |
+| Ja | 6 | Ja‑Button gedrückt. |
+| Nein | 7 | Nein‑Button gedrückt. |
 
 ## Siehe auch
 

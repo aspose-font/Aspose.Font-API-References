@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_removable/
 ## CspKeyContainerInfo::get_Removable method
 
 
-Ruft ein Flag ab, das angibt, ob ein Schlüssel aus einem Behälter entfernt werden kann.
+Liefert ein Flag, das angibt, ob ein Schlüssel aus einem Container entfernt werden kann.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Removable() const

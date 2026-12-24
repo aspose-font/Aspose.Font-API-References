@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::get_IsReadOnly-Methode"
+title: "System::Globalization::Calendar::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::get_IsReadOnly-Methode. Prüft, ob der Kalender schreibgeschützt ist in C++."
+description: "System::Globalization::Calendar::get_IsReadOnly Methode. Prüft, ob der Kalender in C++ schreibgeschützt ist."
 type: docs
 weight: 1500
 url: /de/cpp/system.globalization/calendar/get_isreadonly/
@@ -19,7 +19,7 @@ bool System::Globalization::Calendar::get_IsReadOnly() const
 
 ### ReturnValue
 
-Wahr, wenn der Kalender schreibgeschützt ist, andernfalls falsch.
+True, wenn der Kalender schreibgeschützt ist, sonst false.
 
 ## Siehe auch
 

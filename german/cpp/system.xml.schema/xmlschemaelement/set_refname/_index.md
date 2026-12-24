@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_RefName-Methode"
+title: "System::Xml::Schema::XmlSchemaElement::set_RefName Methode"
 linktitle: "set_RefName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_RefName-Methode. Legt den Referenznamen eines in diesem Schema (oder einem anderen, durch den angegebenen Namespace bezeichneten Schema) deklarierten Elements in C++ fest."
+description: "System::Xml::Schema::XmlSchemaElement::set_RefName Methode. Legt den Referenznamen eines in diesem Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) deklarierten Elements in C++ fest."
 type: docs
 weight: 2800
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_refname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/set_refname/
 ## XmlSchemaElement::set_RefName method
 
 
-Setzt den Referenznamen eines in diesem Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) deklarierten Elements.
+Setzt den Referenznamen eines in diesem Schema (oder einem anderen, durch den angegebenen Namespace bezeichneten) deklarierten Elements.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_RefName(const SharedPtr<XmlQualifiedName> &value)

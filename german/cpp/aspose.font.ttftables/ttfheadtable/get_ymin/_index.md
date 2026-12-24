@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin-Methode"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin Methode"
 linktitle: "get_YMin"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin-Methode. Gibt das FWord yMin für alle Glyphen‑Bounding‑Boxen in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_YMin Methode. Gibt das FWord yMin für alle Glyph‑Bounding‑Boxen in C++ zurück."
 type: docs
 weight: 1800
 url: /de/cpp/aspose.font.ttftables/ttfheadtable/get_ymin/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfheadtable/get_ymin/
 ## TtfHeadTable::get_YMin method
 
 
-Liest FWord yMin für alle Glyph‑Bounding‑Boxen.
+Liest FWord yMin für alle Glyphenbegrenzungsrahmen.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_YMin() const

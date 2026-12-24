@@ -2,7 +2,7 @@
 title: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo-Methode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo-Methode. Kopiert Container-Elemente in vorhandene Array-Elemente in C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo-Methode. Kopiert Containerelemente in vorhandene Array-Elemente in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.concurrent/concurrentdictionary/copyto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.concurrent/concurrentdictionary/copyto/
 ## ConcurrentDictionary::CopyTo method
 
 
-Kopiert Container‑Elemente in vorhandene Array‑Elemente.
+Kopiert Container-Elemente in vorhandene Array-Elemente.
 
 ```cpp
 virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::CopyTo(ArrayPtr<System::Collections::Generic::KeyValuePair<TKey, TValue>> arr, int index) override
@@ -20,7 +20,7 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\> | Ziel-Array. |
-| Index | int | Index im Zielarray. |
+| index | int | [Index](../../../system/index/) im Ziel-Array. |
 
 ## Siehe auch
 

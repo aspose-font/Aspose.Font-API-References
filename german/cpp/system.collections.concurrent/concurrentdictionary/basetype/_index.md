@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary::BaseType-Typedef"
+title: "System::Collections::Concurrent::ConcurrentDictionary::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::BaseType-Typedef. Implementierungstyp in C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::BaseType typedef. Implementierungstyp in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.concurrent/concurrentdictionary/basetype/
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.concurrent/concurrentdictionary/basetype/
 Implementierungstyp.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType =  System::Collections::Generic::Dictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType = System::Collections::Generic::Dictionary<TKey, TValue>
 ```
 
 ## Siehe auch

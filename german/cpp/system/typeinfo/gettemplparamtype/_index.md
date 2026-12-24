@@ -2,15 +2,15 @@
 title: "System::TypeInfo::GetTemplParamType Methode"
 linktitle: "GetTemplParamType"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::GetTemplParamType Methode. Gibt den Typdeskriptor des Template‑Parameters in C++ zurück."
+description: "System::TypeInfo::GetTemplParamType Methode. Ruft den Deskriptor des Template-Parameter-Typs in C++ ab."
 type: docs
-weight: 4100
+weight: 4400
 url: /de/cpp/system/typeinfo/gettemplparamtype/
 ---
 ## TypeInfo::GetTemplParamType method
 
 
-Gibt den Deskriptor des Typparameters der Vorlage zurück.
+Ermittelt den Typ-Deskriptor des Template-Parameters.
 
 ```cpp
 TypeInfo System::TypeInfo::GetTemplParamType() const
@@ -18,7 +18,6 @@ TypeInfo System::TypeInfo::GetTemplParamType() const
 
 ## Siehe auch
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

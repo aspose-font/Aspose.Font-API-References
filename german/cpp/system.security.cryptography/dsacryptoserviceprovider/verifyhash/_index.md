@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash Methode"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash Methode. Prüft die Datensignatur in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash-Methode. Prüft die Datensignatur in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/verifyhash/
@@ -25,7 +25,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 
 ### ReturnValue
 
-True, wenn die Signatur gültig ist, false sonst.
+True, wenn die Signatur gültig ist, sonst false.
 
 ## Siehe auch
 

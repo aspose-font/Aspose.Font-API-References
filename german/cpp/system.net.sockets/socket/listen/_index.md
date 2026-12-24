@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Listen(int32_t backlog)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| backlog | int32_t | Die maximale Anzahl ausstehender Verbindungen. |
+| Backlog | int32_t | Die maximale Anzahl ausstehender Verbindungen. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_MonthNames Methode"
 linktitle: "set_MonthNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_MonthNames Methode. Legt die Monatsnamen in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_MonthNames Methode. Setzt die Monatsnamen in C++."
 type: docs
 weight: 5600
 url: /de/cpp/system.globalization/datetimeformatinfo/set_monthnames/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_monthnames/
 ## DateTimeFormatInfo::set_MonthNames method
 
 
-Legt Monatsnamen fest.
+Legt die Monatsnamen fest.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_MonthNames(const ArrayPtr<String> &value)

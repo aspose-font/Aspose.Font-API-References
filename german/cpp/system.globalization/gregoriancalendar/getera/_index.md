@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/gregoriancalendar/getera/
 ## GregorianCalendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetEra(DateTime time) const override

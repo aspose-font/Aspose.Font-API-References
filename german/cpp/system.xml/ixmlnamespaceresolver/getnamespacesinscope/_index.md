@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope Methode"
+title: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope-Methode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope Methode. Gibt eine Sammlung definierter Präfix-Namespace-Zuordnungen zurück, die derzeit in C++ im Geltungsbereich sind."
+description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope-Methode. Gibt eine Sammlung der definierten Präfix-Namespace-Zuordnungen zurück, die derzeit in C++ im Geltungsbereich sind."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
@@ -19,11 +19,11 @@ virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../xmlnamespacescope/) Wert, der den Typ der zurückzugebenden Namespace‑Knoten angibt. |
+| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../xmlnamespacescope/)-Wert, der den Typ der zurückzugebenden Namespace‑Knoten angibt. |
 
 ### ReturnValue
 
-Eine IDictionary‑Sammlung, die die aktuell im Geltungsbereich befindlichen Namespaces enthält.
+Eine IDictionary-Sammlung, die die aktuell im Geltungsbereich befindlichen Namespaces enthält.
 
 ## Siehe auch
 

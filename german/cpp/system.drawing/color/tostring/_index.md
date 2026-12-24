@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::ToString-Methode"
+title: "System::Drawing::Color::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::ToString-Methode. Gibt die Zeichenkettenrepräsentation des aktuellen Objekts in C++ zurück."
+description: "System::Drawing::Color::ToString Methode. Gibt die Zeichenkettenrepräsentation des aktuellen Objekts in C++ zurück."
 type: docs
 weight: 1800
 url: /de/cpp/system.drawing/color/tostring/

@@ -23,7 +23,7 @@ Tabellensammlungsobjekt.
 ## Hinweise
 
 
-Gibt die im Datensatz vorhandenen Tabellen zurück.
+Ermittelt die im Datensatz vorhandenen Tabellen.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Location method"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Location Methode"
 linktitle: "get_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Location method. Ruft einen Wert des ''Location''-Headers in C++ ab."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Location Methode. Ruft einen Wert des ''Location''-Headers in C++ ab."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_location/

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/filesystemstreamsource/getfontstream/
 ## FileSystemStreamSource::GetFontStream method
 
 
-Gibt den Schriftart‑Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
+Gibt den Font-Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen.
 
 ```cpp
 System::SharedPtr<System::IO::Stream> Aspose::Font::Sources::FileSystemStreamSource::GetFontStream() override

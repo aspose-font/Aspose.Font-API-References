@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_AttributeGroups method"
+title: "System::Xml::Schema::XmlSchema::get_AttributeGroups Methode"
 linktitle: "get_AttributeGroups"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::get_AttributeGroups method. Gibt den nach der Schema‑Kompilierung ermittelten Wert aller globalen Attributgruppen im Schema zurück, in C++."
+description: "System::Xml::Schema::XmlSchema::get_AttributeGroups Methode. Gibt den nach Schema‑Kompilierung‑Wert aller globalen Attributgruppen im Schema in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschema/get_attributegroups/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_AttributeGro
 
 ### ReturnValue
 
-Eine [XmlSchemaObjectTable](../../xmlschemaobjecttable/)-Sammlung aller globalen Attributgruppen im Schema.
+Eine [XmlSchemaObjectTable](../../xmlschemaobjecttable/) Sammlung aller globalen Attributgruppen im Schema.
 
 ## Siehe auch
 

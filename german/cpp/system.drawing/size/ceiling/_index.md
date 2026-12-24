@@ -23,11 +23,10 @@ static Size System::Drawing::Size::Ceiling(const SizeF &size)
 
 ### ReturnValue
 
-Ein [Size](../)-Objekt, das aus **size** konstruiert wurde
+Ein [Size](../)-Objekt, das aus **size** erstellt wurde
 
 ## Siehe auch
 
-* Class [Size](../)
 * Class [SizeF](../../sizef/)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::Rectangle Konstruktor"
-linktitle: "Rechteck"
+linktitle: "Rectangle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::Rectangle Konstruktor. Erstellt eine neue Instanz eines Rectangle-Objekts, das ein Rechteck mit X‑ und Y‑Koordinaten sowie Breiten‑ und Höhenwerten von 0 darstellt in C++."
+description: "System::Drawing::Rectangle::Rectangle Konstruktor. Erstellt eine neue Instanz des Rectangle-Objekts, das ein Rechteck mit X- und Y-Koordinaten sowie Breiten- und Höhenwerten von 0 in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/rectangle/rectangle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/rectangle/
 ## Rectangle::Rectangle() constructor
 
 
-Konstruiert eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck mit X‑ und Y‑Koordinaten sowie Breiten‑ und Höhenwerten von 0 darstellt.
+Erstellt eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck mit X- und Y-Koordinaten sowie Breiten- und Höhenwerten von 0 darstellt.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle()
@@ -24,7 +24,7 @@ System::Drawing::Rectangle::Rectangle()
 ## Rectangle::Rectangle(const Point\&, const Size\&) constructor
 
 
-Konstruiert eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck darstellt, dessen Koordinaten der oberen linken Ecke als Instanz der Klasse [Point](../../point/) angegeben sind und dessen Breite und Höhe als Instanz der Klasse [Size](../../size/) angegeben werden.
+Erstellt eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck mit den Koordinaten seiner oberen linken Ecke, angegeben als Instanz der [Point](../../point/)-Klasse, und seiner Breite und Höhe als Instanz der [Size](../../size/)-Klasse darstellt.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
@@ -33,8 +33,8 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| location | const Point\& | Gibt den Ort der oberen linken Ecke des Rechtecks an. |
-| size | const Size\& | Gibt die Breite und Höhe des Rechtecks an. |
+| location | const Point\& | Gibt den Ort der oberen linken Ecke des Rechtecks an |
+| Größe | const Size\& | Gibt die Breite und Höhe des Rechtecks an |
 
 ## Siehe auch
 
@@ -46,7 +46,7 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 ## Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_\&) constructor
 
 
-Konstruiert eine neue Instanz des [Rectangle](../)-Objekts, das das dem angegebenen Rechteck entsprechende Rechteck darstellt.
+Erstellt eine neue Instanz des [Rectangle](../)-Objekts, das das dem angegebenen Rechteck entsprechende Rechteck darstellt.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_ &rect)
@@ -55,7 +55,7 @@ System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rect
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const System::Windows::Forms::Screen::Rectangle_\& | Eine Instanz der Klasse [System::Windows::Forms::Screen::Rectangle_](../../../system.windows.forms/screen/rectangle_/) , die die Position und Größe des Rechtecks angibt, das vom zu erstellenden Objekt dargestellt werden soll. |
+| rect | const System::Windows::Forms::Screen::Rectangle_\& | Eine Instanz der Klasse [System::Windows::Forms::Screen::Rectangle_](../../../system.windows.forms/screen/rectangle_/) , die die Position und Größe des Rechtecks angibt, das durch das zu erstellende Objekt dargestellt werden soll. |
 
 ## Siehe auch
 
@@ -66,7 +66,7 @@ System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rect
 ## Rectangle::Rectangle(int, int, int, int) constructor
 
 
-Konstruiert eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck mit den angegebenen Koordinaten seiner oberen linken Ecke sowie Breite und Höhe darstellt.
+Erstellt eine neue Instanz des [Rectangle](../)-Objekts, das ein Rechteck mit den angegebenen Koordinaten seiner oberen linken Ecke sowie Breite und Höhe darstellt.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(int x, int y, int width, int height)
@@ -75,10 +75,10 @@ System::Drawing::Rectangle::Rectangle(int x, int y, int width, int height)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | int | Ein Wert der X-Koordinate der oberen linken Ecke des Rechtecks. |
-| y | int | Ein Wert der Y-Koordinate der oberen linken Ecke des Rechtecks. |
-| width | int | Die Breite des Rechtecks. |
-| height | int | Die Höhe des Rechtecks. |
+| x | int | Ein Wert der X‑Koordinate der oberen linken Ecke des Rechtecks |
+| y | int | Ein Wert der Y‑Koordinate der oberen linken Ecke des Rechtecks |
+| Breite | int | Die Breite des Rechtecks |
+| Höhe | int | Die Höhe des Rechtecks |
 
 ## Siehe auch
 

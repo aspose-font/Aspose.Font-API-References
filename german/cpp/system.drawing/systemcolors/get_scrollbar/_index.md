@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ScrollBar Methode"
 linktitle: "get_ScrollBar"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SystemColors::get_ScrollBar Methode. Gibt ein Color Objekt zurück, das die Farbe des Hintergrunds einer Bildlaufleiste in C++ darstellt."
+description: "System::Drawing::SystemColors::get_ScrollBar Methode. Gibt ein Color-Objekt zurück, das die Farbe des Hintergrunds einer Bildlaufleiste in C++ darstellt."
 type: docs
 weight: 3000
 url: /de/cpp/system.drawing/systemcolors/get_scrollbar/

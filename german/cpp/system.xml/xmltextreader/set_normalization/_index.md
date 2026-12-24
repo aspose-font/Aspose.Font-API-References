@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::set_Normalization Methode"
+title: "System::Xml::XmlTextReader::set_Normalization-Methode"
 linktitle: "set_Normalization"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::set_Normalization Methode. Legt einen Wert fest, der angibt, ob Leerzeichen und Attributwerte in C++ normalisiert werden sollen."
+description: "System::Xml::XmlTextReader::set_Normalization-Methode. Legt einen Wert fest, der angibt, ob Leerzeichen und Attributwerte in C++ normalisiert werden sollen."
 type: docs
 weight: 5700
 url: /de/cpp/system.xml/xmltextreader/set_normalization/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringAlignment Enum"
+title: "System::Drawing::StringAlignment Aufzählung"
 linktitle: "StringAlignment"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringAlignment Enum. Gibt die Ausrichtung des Strings relativ zu seinem Layoutrechteck in C++ an."
+description: "System::Drawing::StringAlignment Aufzählung. Gibt die Ausrichtung der Zeichenfolge relativ zu ihrem Layoutrechteck in C++ an."
 type: docs
 weight: 3500
 url: /de/cpp/system.drawing/stringalignment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/stringalignment/
 ## StringAlignment enum
 
 
-Gibt die Ausrichtung des Strings relativ zu seinem Layout-Rechteck an.
+Gibt die Ausrichtung des Strings relativ zu seinem Layoutrechteck an.
 
 ```cpp
 enum class StringAlignment

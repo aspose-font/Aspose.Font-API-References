@@ -1,16 +1,16 @@
 ---
-title: "System::static_pointer_cast-Methode"
+title: "System::static_pointer_cast Methode"
 linktitle: "static_pointer_cast"
 second_title: "Aspose.Font für C++"
-description: "System::static_pointer_cast-Methode. Castet Smart-Pointer mittels static_cast in C++."
+description: "System::static_pointer_cast Methode. Castet Smart‑Pointer mit static_cast in C++."
 type: docs
-weight: 38500
+weight: 40500
 url: /de/cpp/system/static_pointer_cast/
 ---
 ## System::static_pointer_cast method
 
 
-Casts Smart-Pointer mittels static_cast.
+Wandelt Smart‑Pointer mit static_cast um.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::static_pointer_cast(SmartPtr<X> const &x)
@@ -19,8 +19,8 @@ template<class Y,class X> SmartPtr<Y> System::static_pointer_cast(SmartPtr<X> co
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers, auf den der Quell-Pointer zeigt. |
-| Y | Typ des Zeigers, auf den der Ziel-Pointer zeigt. |
+| X | Typ des Zeigers, auf den der Quellzeiger zeigt. |
+| Y | Typ des Zeigers, auf den der Zielzeiger zeigt. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<class Y,class X> SmartPtr<Y> System::static_pointer_cast(SmartPtr<X> co
 
 ### ReturnValue
 
-Pointer nach dem Cast.
+Zeiger nach dem Cast.
 
 ## Siehe auch
 

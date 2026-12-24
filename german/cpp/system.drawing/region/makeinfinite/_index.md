@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::MakeInfinite-Methode"
 linktitle: "MakeInfinite"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::MakeInfinite-Methode. Initialisiert dieses Regionsobjekt zu einem unendlichen Inneren in C++."
+description: "System::Drawing::Region::MakeInfinite-Methode. Initialisiert dieses Regionsobjekt zu einem unendlichen Innenbereich in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing/region/makeinfinite/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate Konstruktor"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate-Konstruktor"
 linktitle: "X509Certificate"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate Konstruktor. Konstruktor in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::X509Certificate-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/x509certificate/
@@ -168,12 +168,11 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cert | const SharedPtr\<X509Certificate\>\& | Ein Zertifikat, das verwendet wird, um dieses Objekt zu initialisieren. |
+| cert | const SharedPtr\<X509Certificate\>\& | Ein Zertifikat, das zum Initialisieren dieses Objekts verwendet wird. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -298,7 +297,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 ## Siehe auch
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

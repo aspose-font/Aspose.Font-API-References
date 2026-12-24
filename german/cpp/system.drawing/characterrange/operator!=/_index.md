@@ -19,15 +19,14 @@ bool System::Drawing::CharacterRange::operator!=(const CharacterRange &cr) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cr | const CharacterRange\& | Das [CharacterRange](../)-Objekt, mit dem das aktuelle Objekt verglichen wird. |
+| cr | const CharacterRange\& | Das [CharacterRange](../)-Objekt, mit dem das aktuelle Objekt verglichen werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn **cr** und die aktuellen Objekte unterschiedliche Bereiche darstellen, sonst - falsch
+Wahr, wenn **cr** und die aktuellen Objekte unterschiedliche Bereiche darstellen, andernfalls – falsch
 
 ## Siehe auch
 
-* Class [CharacterRange](../)
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,6 +19,5 @@ System::Threading::TimerQueue::TimerQueue(const TimerQueue &)=delete
 ## Siehe auch
 
 * Class [TimerQueue](../)
-* Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

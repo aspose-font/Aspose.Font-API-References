@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToDateTimeOffset-Methode"
+title: "System::Xml::XmlConvert::ToDateTimeOffset Methode"
 linktitle: "ToDateTimeOffset"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToDateTimeOffset-Methode. Konvertiert die bereitgestellte String in ein DateTimeOffset‑Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToDateTimeOffset Methode. Konvertiert den übergebenen String in ein DateTimeOffset‑Äquivalent in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlconvert/todatetimeoffset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/todatetimeoffset/
 ## XmlConvert::ToDateTimeOffset(const String\&) method
 
 
-Konvertiert die bereitgestellte [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent.
+Konvertiert den übergebenen [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent.
 
 ```cpp
 static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s)
@@ -19,11 +19,11 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die zu konvertierende Zeichenkette. Die Zeichenkette muss einem Teil der W3C-Empfehlung für den XML dateTime‑Typ entsprechen. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) der XML [Schema](../../../system.xml.schema/) Spezifikation. |
+| s | const String\& | Der zu konvertierende String. Der String muss einem Teil der W3C-Empfehlung für den XML‑dateTime‑Typ entsprechen. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) des XML-[Schema](../../../system.xml.schema/)-Spezifikation. |
 
 ### ReturnValue
 
-Das [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent der bereitgestellten Zeichenkette.
+Das [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent des übergebenen Strings.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Das [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent der bereitgest
 ## XmlConvert::ToDateTimeOffset(const String\&, const ArrayPtr\<String\>\&) method
 
 
-Konvertiert die bereitgestellte [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent.
+Konvertiert den übergebenen [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent.
 
 ```cpp
 static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s, const ArrayPtr<String> &formats)
@@ -44,12 +44,12 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
-| formats | const ArrayPtr\<String\>\& | Ein Array von Formaten, aus denen **s** konvertiert werden kann. Jedes Format in **formats** kann ein beliebiger Teil der W3C-Empfehlung für den XML dateTime‑Typ sein. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) der XML [Schema](../../../system.xml.schema/)‑Spezifikation. Die Zeichenkette **s** wird gegen eines dieser Formate validiert. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
+| formats | const ArrayPtr\<String\>\& | Ein Array von Formaten, aus denen **s** konvertiert werden kann. Jedes Format in **formats** kann ein beliebiger Teil der W3C-Empfehlung für den XML‑dateTime‑Typ sein. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) des XML-[Schema](../../../system.xml.schema/)-Spezifikation. Der String **s** wird gegen eines dieser Formate validiert. |
 
 ### ReturnValue
 
-Das [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent der bereitgestellten Zeichenkette.
+Das [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent des übergebenen Strings.
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ Das [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent der bereitgest
 ## XmlConvert::ToDateTimeOffset(const String\&, const String\&) method
 
 
-Konvertiert die bereitgestellte [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent.
+Konvertiert den übergebenen [String](../../../system/string/) in ein [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent.
 
 ```cpp
 static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s, const String &format)
@@ -71,12 +71,12 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
-| format | const String\& | Das Format, aus dem **s** konvertiert wird. Der Format‑Parameter kann ein beliebiger Teil der W3C-Empfehlung für den XML dateTime‑Typ sein. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) der XML [Schema](../../../system.xml.schema/)‑Spezifikation. Die Zeichenkette **s** wird gegen dieses Format validiert. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
+| format | const String\& | Das Format, aus dem **s** konvertiert wird. Der Formatparameter kann ein beliebiger Teil der W3C-Empfehlung für den XML‑dateTime‑Typ sein. Weitere Informationen finden Sie im Abschnitt [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) des XML-[Schema](../../../system.xml.schema/)-Spezifikation. Der String **s** wird gegen dieses Format validiert. |
 
 ### ReturnValue
 
-Das [DateTimeOffset](../../../system/datetimeoffset/) Äquivalent der bereitgestellten Zeichenkette.
+Das [DateTimeOffset](../../../system/datetimeoffset/)-Äquivalent des übergebenen Strings.
 
 ## Siehe auch
 

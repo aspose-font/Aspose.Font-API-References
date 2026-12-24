@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_RequestUri-Methode"
+title: "System::Net::WebRequest::get_RequestUri Methode"
 linktitle: "get_RequestUri"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::get_RequestUri-Methode. Gibt die Anforderungs-URI in C++ zurück."
+description: "System::Net::WebRequest::get_RequestUri Methode. Gibt den Anforderungs-URI in C++ zurück."
 type: docs
 weight: 2300
 url: /de/cpp/system.net/webrequest/get_requesturi/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Uri> System::Net::WebRequest::get_RequestUri()=0
 
 ### ReturnValue
 
-Die Anforderungs-URI.
+Die Anforderungs‑URI.
 
 ## Siehe auch
 

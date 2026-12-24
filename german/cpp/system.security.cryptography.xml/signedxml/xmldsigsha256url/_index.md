@@ -1,8 +1,8 @@
 ---
-title: "Feld System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA256Url"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA256Url Feld"
 linktitle: "XmlDsigSHA256Url"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlDsigSHA256Url der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDsigSHA256Url Feld der System::Security::Cryptography::Xml::SignedXml Klasse in C++ verwendet."
 type: docs
 weight: 3800
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigsha256url/

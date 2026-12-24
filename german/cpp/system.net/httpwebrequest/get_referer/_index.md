@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_Referer Methode"
+title: "System::Net::HttpWebRequest::get_Referer-Methode"
 linktitle: "get_Referer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_Referer Methode. Gibt den Wert des ''Referer''-Headers in C++ zurück."
+description: "System::Net::HttpWebRequest::get_Referer-Methode. Ruft einen Wert des ''Referer''-Headers in C++ ab."
 type: docs
 weight: 2600
 url: /de/cpp/system.net/httpwebrequest/get_referer/

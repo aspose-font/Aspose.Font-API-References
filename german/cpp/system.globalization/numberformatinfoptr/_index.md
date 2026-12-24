@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfoPtr typedef"
 linktitle: "NumberFormatInfoPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfoPtr typedef. NumberFormatInfo-Zeiger in C++."
+description: "System::Globalization::NumberFormatInfoPtr typedef. NumberFormatInfo Zeiger in C++."
 type: docs
 weight: 5700
 url: /de/cpp/system.globalization/numberformatinfoptr/

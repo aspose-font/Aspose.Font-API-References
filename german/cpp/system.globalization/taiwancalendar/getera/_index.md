@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetEra Methode"
 linktitle: "GetEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetEra Methode. Gibt die Ära für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetEra Methode. Ermittelt die Ära für den angegebenen Zeitpunkt in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.globalization/taiwancalendar/getera/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwancalendar/getera/
 ## TaiwanCalendar::GetEra method
 
 
-Liefert die Ära für den angegebenen Zeitpunkt.
+Ermittelt die Ära für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetEra(DateTime time) const override

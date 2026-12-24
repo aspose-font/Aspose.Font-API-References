@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/set_quotechar/
 ## XmlTextWriter::set_QuoteChar method
 
 
-Legt fest, welches Zeichen zum Zitieren von Attributwerten verwendet werden soll.
+Legt fest, welches Zeichen zum Zitieren von Attributwerten verwendet wird.
 
 ```cpp
 void System::Xml::XmlTextWriter::set_QuoteChar(char16_t value)

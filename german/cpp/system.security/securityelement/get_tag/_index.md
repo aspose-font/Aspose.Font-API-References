@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::get_Tag-Methode"
+title: "System::Security::SecurityElement::get_Tag Methode"
 linktitle: "get_Tag"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::get_Tag-Methode. Gibt den Tag-Namen in C++ zurück."
+description: "System::Security::SecurityElement::get_Tag Methode. Gibt den Tag-Namen in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.security/securityelement/get_tag/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securityelement/get_tag/
 ## SecurityElement::get_Tag method
 
 
-Ermittelt den Tag-Namen.
+Ruft den Tag-Namen ab.
 
 ```cpp
 String System::Security::SecurityElement::get_Tag()

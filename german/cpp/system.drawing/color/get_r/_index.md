@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_R Methode"
+title: "System::Drawing::Color::get_R-Methode"
 linktitle: "get_R"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_R-Methode. Gibt den Wert der roten Komponente der Farbe zurück, die vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Color::get_R-Methode. Gibt den Wert der roten Komponente der vom aktuellen Objekt dargestellten Farbe in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/color/get_r/

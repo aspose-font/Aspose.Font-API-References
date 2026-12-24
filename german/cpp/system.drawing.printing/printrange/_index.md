@@ -23,7 +23,7 @@ enum class PrintRange
 | AllPages | 0 | Alle Seiten drucken. |
 | Selection | 1 | Ausgewählte Seiten drucken. |
 | SomePages | 2 | Seiten aus dem angegebenen Bereich drucken. |
-| CurrentPage | 4194304 | Aktuell angezeigte Seite drucken. |
+| CurrentPage | 4194304 | Drucke die aktuell angezeigte Seite. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::GetCellAscent Methode"
+title: "System::Drawing::FontFamily::GetCellAscent method"
 linktitle: "GetCellAscent"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontFamily::GetCellAscent Methode. Gibt den Zellaufstieg der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftstil in C++ repräsentiert wird."
+description: "System::Drawing::FontFamily::GetCellAscent method. Gibt den Zellaufstieg der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftstil in C++ repräsentiert wird."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing/fontfamily/getcellascent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/getcellascent/
 ## FontFamily::GetCellAscent method
 
 
-Gibt den Zellaufstieg der vom aktuellen Objekt dargestellten Schriftfamilie für den angegebenen Schriftsstil zurück.
+Gibt den Zellaufstieg der Schriftfamilie zurück, die vom aktuellen Objekt für den angegebenen Schriftschnitt repräsentiert wird.
 
 ```cpp
 int System::Drawing::FontFamily::GetCellAscent(FontStyle style)

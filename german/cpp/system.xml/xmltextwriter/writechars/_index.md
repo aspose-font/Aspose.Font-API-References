@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteChars Methode"
+title: "System::Xml::XmlTextWriter::WriteChars-Methode"
 linktitle: "WriteChars"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteChars Methode. Schreibt Text jeweils einen Puffer nach dem anderen in C++."
+description: "System::Xml::XmlTextWriter::WriteChars-Methode. Schreibt Text ein Puffer nach dem anderen in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.xml/xmltextwriter/writechars/
@@ -19,9 +19,9 @@ void System::Xml::XmlTextWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
+| Puffer | ArrayPtr\<char16_t\> | Zeichenarray, das den zu schreibenden Text enthält. |
 | Index | int32_t | Die Position im Puffer, die den Beginn des zu schreibenden Textes angibt. |
-| count | int32_t | Die Anzahl der zu schreibenden Zeichen. |
+| Anzahl | int32_t | Die Anzahl der zu schreibenden Zeichen. |
 
 ## Siehe auch
 

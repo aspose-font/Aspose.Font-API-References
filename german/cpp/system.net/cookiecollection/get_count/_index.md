@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecollection/get_count/
 ## CookieCollection::get_Count method
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 
 ```cpp
 int32_t System::Net::CookieCollection::get_Count() const override

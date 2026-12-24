@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::EndGetResponse-Methode"
+title: "System::Net::WebRequest::EndGetResponse Methode"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::EndGetResponse-Methode. Wartet, bis die angegebene asynchrone Anforderung für die Ressource in C++ abgeschlossen ist."
+description: "System::Net::WebRequest::EndGetResponse Methode. Wartet, bis die angegebene asynchrone Anforderung für die Ressource in C++ abgeschlossen ist."
 type: docs
 weight: 1300
 url: /de/cpp/system.net/webrequest/endgetresponse/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<WebResponse> System::Net::WebRequest::EndGetResponse(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)-Objekt, das eine asynchrone Anforderung für die Ressource darstellt. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das eine asynchrone Anforderung für die Ressource darstellt. |
 
 ### ReturnValue
 

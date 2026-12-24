@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name Methode. Gibt den Distinguished Name des Zertifikats in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name Methode. Ruft den Distinguished Name des Zertifikats in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.x509certificates/x500distinguishedname/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x500distinguishedname
 ## X500DistinguishedName::get_Name method
 
 
-Ermittelt den Distinguished Name des Zertifikats.
+Liefert den Distinguished Name des Zertifikats.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name() const
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 ### ReturnValue
 
-Name, wie intern gespeichert.
+Name wie intern gespeichert.
 
 ## Siehe auch
 

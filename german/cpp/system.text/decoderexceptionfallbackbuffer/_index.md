@@ -2,9 +2,9 @@
 title: "System::Text::DecoderExceptionFallbackBuffer Klasse"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderExceptionFallbackBuffer Klasse. Puffer für eine Ausnahme‑werfende Dekodierungs‑Fallback‑Strategie. Speichert tatsächlich nichts, wirft stattdessen eine Ausnahme. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::DecoderExceptionFallbackBuffer Klasse. Puffer für eine Ausnahmewürfende Dekodierungs‑Fallback‑Strategie. Speichert tatsächlich nichts, wirft aber stattdessen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 400
+weight: 500
 url: /de/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class
@@ -23,7 +23,7 @@ class DecoderExceptionFallbackBuffer : public System::Text::DecoderFallbackBuffe
 | [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | Konstruktor. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | Behandelt Dekodierungsfehler. |
 | [get_Remaining](./get_remaining/)() const override | Ermittelt die Anzahl verbleibender Zeichen. |
-| [GetNextChar](./getnextchar/)() override | Liefert das nächste verfügbare Zeichen. |
+| [GetNextChar](./getnextchar/)() override | Ermittelt das nächste verfügbare Zeichen. |
 | [MovePrevious](./moveprevious/)() override | Bewegt zum vorherigen Zeichen. |
 ## Siehe auch
 

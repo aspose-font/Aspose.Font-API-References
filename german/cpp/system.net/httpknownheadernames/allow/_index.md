@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Allow Feld"
 linktitle: "Allow"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Allow Feld. Der ''Allow'' Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::Allow Feld. Der ''Allow'' Header-Name in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net/httpknownheadernames/allow/

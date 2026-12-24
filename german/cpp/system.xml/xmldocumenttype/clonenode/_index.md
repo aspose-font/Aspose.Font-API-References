@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlDocumentType::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true**, um den Teilbaum unter dem angegebenen Knoten rekursiv zu klonen; **false**, um nur den Knoten selbst zu klonen. Für Dokumenttyp‑Knoten enthält der geklonte Knoten stets den Teilbaum, unabhängig von der Parameter­einstellung. |
+| tief | bool | **true**, um den Unterbaum unter dem angegebenen Knoten rekursiv zu klonen; **false**, um nur den Knoten selbst zu klonen. Für Dokumenttyp‑Knoten enthält der geklonte Knoten immer den Unterbaum, unabhängig von der Parametereinstellung. |
 
 ### ReturnValue
 

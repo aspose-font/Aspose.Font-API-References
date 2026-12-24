@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::cbegin-Methode"
+title: "System::Collections::Specialized::StringCollection::cbegin Methode"
 linktitle: "cbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::cbegin-Methode. Gibt einen Iterator auf das erste const-qualifizierte Element des Containers zurück. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich cend() in C++."
+description: "System::Collections::Specialized::StringCollection::cbegin Methode. Gibt einen Iterator auf das erste const‑qualifizierte Element des Containers zurück. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich cend() in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.specialized/stringcollection/cbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/cbegin/
 ## StringCollection::cbegin method
 
 
-Gibt einen Iterator auf das erste const-qualifizierte Element des Containers zurück. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich [cend()](../cend/).
+Gibt einen Iterator auf das erste const‑qualifizierte Element des Containers zurück. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich [cend()](../cend/).
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::cbegin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::cbegin() cons
 
 ### ReturnValue
 
-Ein Iterator, der auf das erste const-qualifizierte Element des Containers zeigt.
+Ein Iterator, der auf das erste const‑qualifizierte Element des Containers zeigt.
 
 ## Siehe auch
 

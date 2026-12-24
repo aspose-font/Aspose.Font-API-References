@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::IsPrefix Methode"
 linktitle: "IsPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CompareInfo::IsPrefix Methode. Prüft, ob die angegebene Zeichenkette mit dem angegebenen Präfix in C++ beginnt."
+description: "System::Globalization::CompareInfo::IsPrefix Methode. Prüft, ob die angegebene Zeichenfolge mit dem angegebenen Präfix in C++ beginnt."
 type: docs
 weight: 1000
 url: /de/cpp/system.globalization/compareinfo/isprefix/
@@ -19,12 +19,12 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
-| Präfix | const String\& | Präfixzeichenkette. |
+| Quelle | const String\& | Quellzeichenfolge. |
+| Präfix | const String\& | Präfixzeichenfolge. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenkette mit dem Präfix beginnt; andernfalls falsch.
+Wahr, wenn die Zeichenfolge mit dem Präfix beginnt; andernfalls falsch.
 
 ## Siehe auch
 
@@ -44,13 +44,13 @@ virtual bool System::Globalization::CompareInfo::IsPrefix(const String &source, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const String\& | Quellzeichenkette. |
-| Präfix | const String\& | Präfixzeichenkette. |
-| Optionen | CompareOptions | Vergleichsoptionen. |
+| Quelle | const String\& | Quellzeichenfolge. |
+| Präfix | const String\& | Präfixzeichenfolge. |
+| options | CompareOptions | Vergleichsoptionen. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenkette mit dem Präfix beginnt; andernfalls falsch.
+Wahr, wenn die Zeichenfolge mit dem Präfix beginnt; andernfalls falsch.
 
 ## Siehe auch
 

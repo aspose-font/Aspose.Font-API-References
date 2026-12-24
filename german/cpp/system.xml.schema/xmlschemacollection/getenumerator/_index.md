@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemacollection/getenumerator/
 ## XmlSchemaCollection::GetEnumerator method
 
 
-Bietet Unterstützung für die Iteration über die Sammlung von Schemas.
+Bietet Unterstützung für die Iteration über die Schemasammlung.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaCollection::GetEnumerator() override

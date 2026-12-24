@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::ColorBlend::get_Positions-Methode"
+title: "System::Drawing::Drawing2D::ColorBlend::get_Positions Methode"
 linktitle: "get_Positions"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::ColorBlend::get_Positions-Methode. Gibt das Array der Mischpositionen entlang eines Farbverlaufs in C++ zurück."
+description: "System::Drawing::Drawing2D::ColorBlend::get_Positions Methode. Gibt das Array der Blend-Positionen entlang eines Farbverlaufs in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.drawing2d/colorblend/get_positions/

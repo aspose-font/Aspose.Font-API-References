@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::ColorBlend::set_Colors-Methode"
+title: "System::Drawing::Drawing2D::ColorBlend::set_Colors Methode"
 linktitle: "set_Colors"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::ColorBlend::set_Colors-Methode. Legt ein Array von Farben fest, das an den entsprechenden Positionen entlang eines Farbverlaufs in C++ verwendet wird."
+description: "System::Drawing::Drawing2D::ColorBlend::set_Colors Methode. Legt ein Array von Farben fest, das an den entsprechenden Positionen entlang eines Farbverlaufs in C++ verwendet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing.drawing2d/colorblend/set_colors/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::ColorBlend::set_Colors(const ArrayPtr<Color> &v
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<Color\>\& | Das zu setzende Array. |
+| Wert | const ArrayPtr\<Color\>\& | Das zu setzende Array |
 
 ## Siehe auch
 

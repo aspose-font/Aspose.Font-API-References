@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Compile method"
-linktitle: "Compile"
+title: "System::Xml::Schema::XmlSchemaSet::Compile Methode"
+linktitle: "Kompilieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::Compile method. Kompiliert die zum XmlSchemaSet hinzugefügten XML Schema Definitionssprache (XSD) Schemas zu einem logischen Schema in C++."
+description: "System::Xml::Schema::XmlSchemaSet::Compile Methode. Kompiliert die XML Schema-Definitionssprache (XSD)-Schemata, die dem XmlSchemaSet hinzugefügt wurden, zu einem logischen Schema in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaset/compile/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaset/compile/
 ## XmlSchemaSet::Compile method
 
 
-Kompiliert die zum [XmlSchemaSet](../) hinzugefügten XML [Schema](../../) der Definitionssprache (XSD) Schemas zu einem logischen Schema.
+Kompiliert die XML [Schema](../../) Definitionssprache (XSD)-Schemata, die dem [XmlSchemaSet](../) hinzugefügt wurden, zu einem logischen Schema.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::Compile()

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcpclient/set_receivebuffersize/
 ## TcpClient::set_ReceiveBufferSize method
 
 
-Setzt die Größe des Puffers, der zum Empfangen von Daten verwendet wird.
+Legt die Größe des Puffers fest, der zum Empfangen von Daten verwendet wird.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_ReceiveBufferSize(int32_t value)

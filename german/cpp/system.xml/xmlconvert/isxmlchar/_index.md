@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::IsXmlChar-Methode"
+title: "System::Xml::XmlConvert::IsXmlChar Methode"
 linktitle: "IsXmlChar"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::IsXmlChar-Methode. Prüft, ob das übergebene Zeichen ein gültiges XML-Zeichen in C++ ist."
+description: "System::Xml::XmlConvert::IsXmlChar Methode. Prüft, ob das übergebene Zeichen ein gültiges XML-Zeichen in C++ ist."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlconvert/isxmlchar/

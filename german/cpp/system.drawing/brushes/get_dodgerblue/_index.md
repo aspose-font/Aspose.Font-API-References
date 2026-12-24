@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DodgerBlue Methode"
 linktitle: "get_DodgerBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DodgerBlue Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF1E90FF ist in C++."
+description: "System::Drawing::Brushes::get_DodgerBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF1E90FF in C++ ist."
 type: docs
 weight: 4200
 url: /de/cpp/system.drawing/brushes/get_dodgerblue/

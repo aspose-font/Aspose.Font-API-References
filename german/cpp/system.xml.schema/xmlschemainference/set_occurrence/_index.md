@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::set_Occurrence Methode"
+title: "System::Xml::Schema::XmlSchemaInference::set_Occurrence-Methode"
 linktitle: "set_Occurrence"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInference::set_Occurrence Methode. Setzt den XmlSchemaInference::InferenceOption-Wert, der die aus dem XML-Dokument abgeleiteten Schema‑Vorkommens‑Deklarationen in C++ beeinflusst."
+description: "System::Xml::Schema::XmlSchemaInference::set_Occurrence-Methode. Setzt den XmlSchemaInference::InferenceOption-Wert, der die aus dem XML-Dokument abgeleiteten Schema‑Vorkommens‑Deklarationen in C++ beeinflusst."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemainference/set_occurrence/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainference/set_occurrence/
 ## XmlSchemaInference::set_Occurrence method
 
 
-Setzt den [XmlSchemaInference::InferenceOption](../inferenceoption/) Wert, der die aus dem XML-Dokument abgeleiteten Schema‑Vorkommens‑Deklarationen beeinflusst.
+Setzt den Wert [XmlSchemaInference::InferenceOption](../inferenceoption/), der die aus dem XML-Dokument abgeleiteten Schema‑Vorkommens‑Deklarationen beeinflusst.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInference::set_Occurrence(XmlSchemaInference::InferenceOption value)

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm Methode"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm Methode. Ermittelt den zu verwendenden Signaturalgorithmus in C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm Methode. Ermittelt den Signaturalgorithmus, der in C++ verwendet wird."
 type: docs
 weight: 700
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_signaturealgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_signaturealgor
 ## AsymmetricAlgorithm::get_SignatureAlgorithm method
 
 
-Ruft den zu verwendenden Signaturalgorithmus ab.
+Liefert den zu verwendenden Signatur‑Algorithmus.
 
 ```cpp
 virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm()

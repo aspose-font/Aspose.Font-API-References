@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Printing::PrintDocument::Print Methode"
-linktitle: "Print"
+linktitle: "Drucken"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Printing::PrintDocument::Print Methode. NICHT IMPLEMENTIERT in C++."
 type: docs

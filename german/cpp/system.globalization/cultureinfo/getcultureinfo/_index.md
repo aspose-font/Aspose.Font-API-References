@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::GetCultureInfo Methode"
 linktitle: "GetCultureInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::GetCultureInfo-Methode. Ruft die Kultur anhand ihres Namens ab. Entspricht CreateSpecificCulture in C++."
+description: "System::Globalization::CultureInfo::GetCultureInfo Methode. Ermittelt die Kultur anhand ihres Namens. Gleichbedeutend mit CreateSpecificCulture in C++."
 type: docs
 weight: 4200
 url: /de/cpp/system.globalization/cultureinfo/getcultureinfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/getcultureinfo/
 ## CultureInfo::GetCultureInfo(const String\&) method
 
 
-Liefert die Kultur anhand ihres Namens. Entspricht CreateSpecificCulture.
+Ermittelt die Kultur anhand ihres Namens. Entspricht CreateSpecificCulture.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const String &name)
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | const String\& | Vordefinierter Kulturname oder Name eines bestehenden Kulturobjekts. |
+| Name | const String\& | Vordefinierter Kulturname oder Name eines vorhandenen Kulturobjekts. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Neu erstelltes Kulturobjekt.
 ## CultureInfo::GetCultureInfo(const String\&, const String\&) method
 
 
-Liefert die Kultur anhand ihres Namens.
+Ermittelt die Kultur anhand ihres Namens.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const String &name, const String &text_and_compare_culture_name)
@@ -61,7 +61,7 @@ Kulturobjekt.
 ## CultureInfo::GetCultureInfo(int32_t) method
 
 
-Liefert die Kultur anhand ihrer ID.
+Ermittelt die Kultur anhand ihrer ID.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(int32_t culture)

@@ -19,7 +19,7 @@ virtual SharedPtr<XmlSignificantWhitespace> System::Xml::XmlDocument::CreateSign
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Text | const String\& | Der String darf nur die folgenden Zeichen enthalten **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| Text | const String\& | Die Zeichenkette darf nur die folgenden Zeichen enthalten **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
 
 ### ReturnValue
 

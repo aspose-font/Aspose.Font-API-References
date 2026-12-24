@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Rectangle::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Rectangle::GetHashCode Methode. Gibt einen Hashcode des aktuellen Objekts in C++ zurück."
 type: docs

@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi Methode"
+title: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi method"
 linktitle: "SecureStringToGlobalAllocAnsi"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi Methode. Kopiert den Inhalt einer angegebenen sicheren Zeichenkette in nicht verwalteten Speicher und konvertiert sie in das ANSI-Format in C++."
+description: "System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi method. Kopiert den Inhalt einer angegebenen sicheren Zeichenkette in nicht verwalteten Speicher und konvertiert sie dabei in das ANSI-Format in C++."
 type: docs
-weight: 1200
+weight: 1400
 url: /de/cpp/system.runtime.interopservices/marshal/securestringtoglobalallocansi/
 ---
 ## Marshal::SecureStringToGlobalAllocAnsi method
 
 
-Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format.
+Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher und konvertiert ihn in das ANSI-Format.
 
 ```cpp
 static IntPtr System::Runtime::InteropServices::Marshal::SecureStringToGlobalAllocAnsi(const SharedPtr<Security::SecureString> &s)

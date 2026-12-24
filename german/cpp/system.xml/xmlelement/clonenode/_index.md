@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::CloneNode-Methode"
+title: "System::Xml::XmlElement::CloneNode Methode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::CloneNode-Methode. Erstellt ein Duplikat dieses Knotens in C++."
+description: "System::Xml::XmlElement::CloneNode Methode. Erstellt ein Duplikat dieses Knotens in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlelement/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlElement::CloneNode(bool deep) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** um den Teilbaum unter dem angegebenen Knoten rekursiv zu klonen; **false** um nur den Knoten selbst zu klonen (und seine Attribute, wenn der Knoten ein [XmlElement](../) ist). |
+| deep | bool | **true**, um den Unterbaum unter dem angegebenen Knoten rekursiv zu klonen; **false**, um nur den Knoten selbst zu klonen (und seine Attribute, falls der Knoten ein [XmlElement](../) ist). |
 
 ### ReturnValue
 

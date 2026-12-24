@@ -24,7 +24,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::operator=(Delegate\&&) method
 
 
-Move-Zuweisungsoperator. Übernimmt das Eigentum einer Entität, auf die der angegebene Delegat zeigt.
+Move-Zuweisungsoperator. Übernimmt den Besitz einer Entität, auf die das angegebene Delegat zeigt.
 
 ```cpp
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&o) noexcept
@@ -33,7 +33,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| o | Delegate\\&& | Das Delegate-Objekt, von dem die referenzierte Entität verschoben werden soll |
+| o | Delegate\&& | Das Delegate-Objekt, von dem die referenzierte Entität verschoben werden soll |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultValueTask::AsTask Methode"
 linktitle: "AsTask"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultValueTask::AsTask Methode. Konvertiert dieses ResultValueTask in einen Shared Pointer zu ResultTask<T> in C++."
+description: "System::Threading::Tasks::ResultValueTask::AsTask Methode. Konvertiert dieses ResultValueTask in einen Shared‑Pointer zu ResultTask<T> in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.threading.tasks/resultvaluetask/astask/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/resultvaluetask/astask/
 ## ResultValueTask::AsTask method
 
 
-Konvertiert dieses [ResultValueTask](../) in einen Shared Pointer zu [ResultTask<T>](../../resulttask/).
+Konvertiert dieses [ResultValueTask](../) in einen Shared‑Pointer zu [ResultTask<T>](../../resulttask/).
 
 ```cpp
 RTaskPtr<T> System::Threading::Tasks::ResultValueTask<T>::AsTask() const
@@ -24,7 +24,7 @@ RTaskPtr<T> System::Threading::Tasks::ResultValueTask<T>::AsTask() const
 
 
 
-Wenn das [ResultValueTask](../) einen direkten Ergebniswert enthält, wird eine abgeschlossene Aufgabe mit diesem Ergebnis erstellt. Wenn es eine Aufgabe enthält, wird ein Shared Pointer zu dieser Aufgabe zurückgegeben.
+Wenn das [ResultValueTask](../) ein direktes Ergebnis enthält, wird eine abgeschlossene Aufgabe mit diesem Ergebnis erstellt. Wenn es eine Aufgabe enthält, wird ein Shared‑Pointer zu dieser Aufgabe zurückgegeben.
 
 ## Siehe auch
 

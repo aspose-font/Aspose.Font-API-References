@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::IsLeapMonth Methode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JulianCalendar::IsLeapMonth Methode. Überprüft, ob der Monat ein Schaltmonat ist in C++."
+description: "System::Globalization::JulianCalendar::IsLeapMonth Methode. Prüft, ob der Monat ein Schaltmonat ist in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.globalization/juliancalendar/isleapmonth/

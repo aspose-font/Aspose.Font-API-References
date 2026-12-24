@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_Parent Methode"
 linktitle: "get_Parent"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CultureInfo::get_Parent method. Gibt die übergeordnete Kultur in C++ zurück."
+description: "System::Globalization::CultureInfo::get_Parent Methode. Ermittelt die übergeordnete Kultur in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.globalization/cultureinfo/get_parent/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/cultureinfo/get_parent/
 ## CultureInfo::get_Parent method
 
 
-Liefert die übergeordnete Kultur.
+Ermittelt die übergeordnete Kultur.
 
 ```cpp
 virtual CultureInfoPtr System::Globalization::CultureInfo::get_Parent() const
@@ -19,7 +19,7 @@ virtual CultureInfoPtr System::Globalization::CultureInfo::get_Parent() const
 
 ### ReturnValue
 
-Übergeordnetes Kulturobjekt.
+Elternkulturobjekt.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::get_Id Methode"
+title: "System::Security::Cryptography::Xml::DataObject::get_Id-Methode"
 linktitle: "get_Id"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_Id Methode der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
+description: "Wie man die get_Id-Methode der Klasse System::Security::Cryptography::Xml::DataObject in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.xml/dataobject/get_id/

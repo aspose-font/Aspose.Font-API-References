@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/isncnamechar/
 ## XmlConvert::IsNCNameChar method
 
 
-Prüft, ob das übergebene Zeichen ein gültiger Nicht‑Doppelpunkt‑Zeichentyp ist.
+Prüft, ob das übergebene Zeichen ein gültiger Nicht-Doppelpunkt-Zeichentyp ist.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
@@ -19,7 +19,7 @@ static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ch | char16_t | Das Zeichen, das als Nicht‑Doppelpunkt‑Zeichen zu überprüfen ist. |
+| ch | char16_t | Das zu prüfende Zeichen als Nicht‑Doppelpunkt‑Zeichen. |
 
 ### ReturnValue
 

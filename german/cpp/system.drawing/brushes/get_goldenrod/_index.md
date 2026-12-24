@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Goldenrod Methode"
 linktitle: "get_Goldenrod"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Goldenrod Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDAA520 ist in C++."
+description: "System::Drawing::Brushes::get_Goldenrod Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFDAA520 in C++ ist."
 type: docs
 weight: 5000
 url: /de/cpp/system.drawing/brushes/get_goldenrod/

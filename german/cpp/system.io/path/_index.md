@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path Klasse"
-linktitle: "Path"
+title: "Klasse System::IO::Path"
+linktitle: "Pfad"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path Klasse. Stellt Methoden zum Manipulieren von Pfaden bereit. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten unter keinen Umständen Instanzen davon in C++ erstellen."
+description: "Klasse System::IO::Path. Stellt Methoden zum Manipulieren von Pfaden bereit. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten niemals Instanzen davon auf irgendeine Weise in C++ erstellen."
 type: docs
 weight: 1900
 url: /de/cpp/system.io/path/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/path/
 ## Path class
 
 
-Bietet Methoden zur Manipulation von Pfaden. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten niemals Instanzen davon auf irgendeine Weise erstellen.
+Bietet Methoden zum Manipulieren von Pfaden. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten unter keinen Umständen Instanzen davon erstellen.
 
 ```cpp
 class Path
@@ -21,11 +21,11 @@ class Path
 | Methode | Beschreibung |
 | --- | --- |
 | static [ChangeExtension](./changeextension/)(const String\&, const String\&) | Ändert die Erweiterung im angegebenen Dateipfad. |
-| static [CheckPath](./checkpath/)(const String\&, const String\&, bool) | Bestimmt, ob der angegebene Pfad gültig ist, indem geprüft wird, ob er ungültige Zeichen enthält. Es wird eine Ausnahme ausgelöst, wenn der Pfad ungültige Zeichen enthält. |
-| static [Combine](./combine/)(const ArrayPtr\<String\>\&) | Kombiniert die angegebenen Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein. |
-| static [Combine](./combine/)(const String\&, const String\&) | Kombiniert zwei angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf ein Verzeichnistrennzeichen zwischen den Segmenten ein. |
-| static [Combine](./combine/)(const String\&, const String\&, const String\&) | Kombiniert drei angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein. |
-| static [Combine](./combine/)(const String\&, const String\&, const String\&, const String\&) | Kombiniert vier angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein. |
+| static [CheckPath](./checkpath/)(const String\&, const String\&, bool) | Ermittelt, ob der angegebene Pfad gültig ist, indem geprüft wird, ob er ungültige Zeichen enthält. Es wird eine Ausnahme ausgelöst, wenn der Pfad ungültige Zeichen enthält. |
+| static [Combine](./combine/)(const ArrayPtr\<String\>\&) | Fügt die angegebenen Pfadsegmente zu einem einzigen Pfad zusammen und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein. |
+| static [Combine](./combine/)(const String\&, const String\&) | Fügt zwei angegebene Pfadsegmente zu einem einzigen Pfad zusammen und fügt bei Bedarf ein Trennzeichen für Verzeichnisse zwischen den Segmenten ein. |
+| static [Combine](./combine/)(const String\&, const String\&, const String\&) | Kombiniert drei angegebene Pfadsegmente zu einem einzelnen Pfad und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein. |
+| static [Combine](./combine/)(const String\&, const String\&, const String\&, const String\&) | Kombiniert vier angegebene Pfadsegmente zu einem einzelnen Pfad und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein. |
 | static [GetDirectoryName](./getdirectoryname/)(const String\&) | Gibt den Namen des Verzeichnisses zurück, auf das der angegebene Pfad verweist. |
 | static [GetExtension](./getextension/)(const String\&) | Gibt die Erweiterung der Datei zurück, auf die der angegebene Pfad verweist. |
 | static [GetFileName](./getfilename/)(const String\&) | Gibt den Namen der Datei zurück, auf die der angegebene Pfad verweist. |
@@ -63,10 +63,10 @@ int main()
 {
   using namespace System::IO;
 
-  // Erzeugt einen zufälligen Dateinamen.
+  // Erstelle einen zufälligen Dateinamen.
   auto filename = Path::GetRandomFileName();
 
-  // Gibt Informationen über den Dateinamen aus.
+  // Gib Informationen über den Dateinamen aus.
   std::cout <<
     "Filename: " << Path::GetFileName(filename) << std::endl <<
     "Filename w/o an extension: " << Path::GetFileNameWithoutExtension(filename) << std::endl <<

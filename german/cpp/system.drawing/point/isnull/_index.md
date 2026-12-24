@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::IsNull method"
-linktitle: "IsNull"
+title: "System::Drawing::Point::IsNull Methode"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Point::IsNull method. Gibt immer false zurück in C++."
+description: "System::Drawing::Point::IsNull Methode. Gibt immer false zurück in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/point/isnull/

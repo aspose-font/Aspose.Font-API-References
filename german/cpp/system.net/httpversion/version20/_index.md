@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version20-Feld"
+title: "System::Net::HttpVersion::Version20 Feld"
 linktitle: "Version20"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpVersion::Version20-Feld. Stellt die HTTP-Version 2.0 in C++ dar."
+description: "System::Net::HttpVersion::Version20 Feld. Stellt HTTP-Version 2.0 in C++ dar."
 type: docs
 weight: 500
 url: /de/cpp/system.net/httpversion/version20/

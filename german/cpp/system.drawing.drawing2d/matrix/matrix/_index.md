@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::Matrix Konstruktor"
 linktitle: "Matrix"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::Matrix Konstruktor. Erstellt eine neue Instanz der Matrix-Klasse, die eine Einheitsmatrix in C++ darstellt."
+description: "System::Drawing::Drawing2D::Matrix::Matrix Konstruktor. Erstellt eine neue Instanz der Matrix-Klasse, die in C++ eine Einheitsmatrix darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.drawing2d/matrix/matrix/
@@ -24,7 +24,7 @@ System::Drawing::Drawing2D::Matrix::Matrix()
 ## Matrix::Matrix(const Rectangle\&, const ArrayPtr\<Point\>\&) constructor
 
 
-Erstellt eine neue Instanz der [Matrix](../)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punktarray definiert ist.
+Konstruiert eine neue Instanz der [Matrix](../)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punktarray definiert ist.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr<Point> &plgpts)
@@ -41,7 +41,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const Rectangle &rect, const ArrayPtr
 ## Matrix::Matrix(const RectangleF\&, const ArrayPtr\<PointF\>\&) constructor
 
 
-Erstellt eine neue Instanz der [Matrix](../)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punktarray definiert ist.
+Konstruiert eine neue Instanz der [Matrix](../)-Klasse für die geometrische Transformation, die durch das angegebene Rechteck und das Punktarray definiert ist.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPtr<PointF> &plgpts)
@@ -58,7 +58,7 @@ System::Drawing::Drawing2D::Matrix::Matrix(const RectangleF &rect, const ArrayPt
 ## Matrix::Matrix(float, float, float, float, float, float) constructor
 
 
-Erstellt eine neue Instanz der [Matrix](../)-Klasse und initialisiert sie mit den angegebenen Werten.
+Konstruiert eine neue Instanz der [Matrix](../)-Klasse und initialisiert sie mit den angegebenen Werten.
 
 ```cpp
 System::Drawing::Drawing2D::Matrix::Matrix(float m11, float m12, float m21, float m22, float dx, float dy)

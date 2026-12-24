@@ -10,7 +10,7 @@ url: /de/cpp/system.net/socketaddress/socketaddress/
 ## SocketAddress::SocketAddress(Sockets::AddressFamily) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family)
@@ -30,7 +30,7 @@ System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family)
 ## SocketAddress::SocketAddress(Sockets::AddressFamily, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family, int32_t size)
@@ -40,7 +40,7 @@ System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family, int32_t
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Familie | Sockets::AddressFamily | Die Adressfamilie. |
-| size | int32_t | Die Größe des zugrunde liegenden Puffers. |
+| Größe | int32_t | Die Größe des zugrunde liegenden Puffers. |
 
 ## Siehe auch
 

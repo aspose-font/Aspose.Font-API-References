@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_invariantinfo/
 ## DateTimeFormatInfo::get_InvariantInfo method
 
 
-Liefert unveränderlichen Datums- und Zeitformatierer.
+Liefert den invarianten Datums- und Zeitformatierer.
 
 ```cpp
 static const DateTimeFormatInfoPtr & System::Globalization::DateTimeFormatInfo::get_InvariantInfo()

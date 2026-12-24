@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::RectangleF::FromLTRB-Methode"
+title: "System::Drawing::RectangleF::FromLTRB Methode"
 linktitle: "FromLTRB"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::RectangleF::FromLTRB Methode. Erstellt ein neues RectangleF-Objekt, das ein Rechteck mit den angegebenen Kantenpositionen in C++ darstellt."
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/fromltrb/
 ## RectangleF::FromLTRB method
 
 
-Erstellt ein neues [RectangleF](../)-Objekt, das ein Rechteck mit den angegebenen Kantenpositionen darstellt.
+Erstellt ein neues [RectangleF](../) Objekt, das ein Rechteck mit den angegebenen Kantenpositionen darstellt.
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, float right, float bottom)
@@ -19,18 +19,17 @@ static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, f
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| links | float | Die X-Koordinate der linken Kante des Rechtecks |
-| oben | float | Die Y-Koordinate der oberen Kante des Rechtecks |
-| rechts | float | Die X-Koordinate der rechten Kante des Rechtecks |
-| unten | float | Die Y-Koordinate der unteren Kante des Rechtecks |
+| links | float | Die X‑Koordinate der linken Kante des Rechtecks |
+| oben | float | Die Y‑Koordinate der oberen Kante des Rechtecks |
+| rechts | float | Die X‑Koordinate der rechten Kante des Rechtecks |
+| unten | float | Die Y‑Koordinate der unteren Kante des Rechtecks |
 
 ### ReturnValue
 
-Eine Instanz der [RectangleF](../)-Klasse, die das angegebene Rechteck darstellt.
+Eine Instanz der Klasse [RectangleF](../), die das angegebene Rechteck darstellt
 
 ## Siehe auch
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

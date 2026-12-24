@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffontmetrics/get_fontbbox/
 ## TtfFontMetrics::get_FontBBox method
 
 
-Ruft den [FontBBox](../../../aspose.font/fontbbox/) Wert ab.
+Gibt den Wert von [FontBBox](../../../aspose.font/fontbbox/) zurück.
 
 ```cpp
 System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::Ttf::TtfFontMetrics::get_FontBBox() override

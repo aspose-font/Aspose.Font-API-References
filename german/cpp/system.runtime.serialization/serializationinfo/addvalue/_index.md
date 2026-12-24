@@ -2,7 +2,7 @@
 title: "System::Runtime::Serialization::SerializationInfo::AddValue Methode"
 linktitle: "AddValue"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::SerializationInfo::AddValue-Methode. Fügt booleschen Wert ein. Nicht in C++ implementiert."
+description: "System::Runtime::Serialization::SerializationInfo::AddValue Methode. Fügt einen booleschen Wert ein. Nicht in C++ implementiert."
 type: docs
 weight: 200
 url: /de/cpp/system.runtime.serialization/serializationinfo/addvalue/

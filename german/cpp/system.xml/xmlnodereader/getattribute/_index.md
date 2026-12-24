@@ -58,7 +58,7 @@ Der Wert des angegebenen Attributs. Wenn das Attribut nicht gefunden wird, wird 
 ## XmlNodeReader::GetAttribute(String, String) method
 
 
-Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und Namespace-URI zurück.
+Gibt den Wert des Attributs mit dem angegebenen lokalen Namen und der Namespace-URI zurück.
 
 ```cpp
 String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI) override

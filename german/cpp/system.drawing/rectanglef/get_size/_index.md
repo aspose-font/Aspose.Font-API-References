@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Size Methode"
 linktitle: "get_Size"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::get_Size Methode. Gibt eine Instanz der SizeF-Klasse zurück, die die Breite und Höhe des durch das aktuelle Objekt in C++ dargestellten Rechtecks angibt."
+description: "System::Drawing::RectangleF::get_Size Methode. Gibt eine Instanz der Klasse SizeF zurück, die die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks in C++ angibt."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing/rectanglef/get_size/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/get_size/
 ## RectangleF::get_Size method
 
 
-Gibt eine Instanz der [SizeF](../../sizef/) Klasse zurück, die die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks angibt.
+Gibt eine Instanz der [SizeF](../../sizef/)‑Klasse zurück, die die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks angibt.
 
 ```cpp
 SizeF System::Drawing::RectangleF::get_Size() const

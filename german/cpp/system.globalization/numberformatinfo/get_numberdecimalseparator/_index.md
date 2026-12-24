@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_numberdecimalseparator/
 ## NumberFormatInfo::get_NumberDecimalSeparator method
 
 
-Gibt das Dezimaltrennzeichen zurück.
+Liefert das Dezimaltrennzeichen.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator() const

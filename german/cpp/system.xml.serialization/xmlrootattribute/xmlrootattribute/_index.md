@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute Konstruktor"
 linktitle: "XmlRootAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute Konstruktor. Erstellt eine neue Instanz der XmlRootAttribute-Klasse in C++."
+description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute Konstruktor. Erstellt eine neue Instanz der XmlRootAttribute‑Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/
@@ -24,7 +24,7 @@ System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute()
 ## XmlRootAttribute::XmlRootAttribute(const System::String\&) constructor
 
 
-Erstellt eine neue Instanz der [XmlRootAttribute](../)-Klasse und initialisiert sie mit dem angegebenen Elementnamen.
+Konstruiert eine neue Instanz der Klasse [XmlRootAttribute](../) und initialisiert sie mit dem angegebenen Elementnamen.
 
 ```cpp
 System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute(const System::String &elementName)

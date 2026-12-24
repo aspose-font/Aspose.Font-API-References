@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltMessageEncounteredEventHandler typedef"
+title: "System::Xml::Xsl::XsltMessageEncounteredEventHandler Typedef"
 linktitle: "XsltMessageEncounteredEventHandler"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltMessageEncounteredEventHandler typedef. Stellt die Methode dar, die das Ereignis XsltArgumentList::XsltMessageEncountered in C++ behandelt."
+description: "System::Xml::Xsl::XsltMessageEncounteredEventHandler Typedef. Stellt die Methode dar, die das Ereignis XsltArgumentList::XsltMessageEncountered in C++ verarbeitet."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
@@ -10,10 +10,10 @@ url: /de/cpp/system.xml.xsl/xsltmessageencounteredeventhandler/
 ## XsltMessageEncounteredEventHandler typedef
 
 
-Stellt die Methode dar, die das Ereignis **XsltArgumentList::XsltMessageEncountered** verarbeitet.
+Stellt die Methode dar, die das Ereignis [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/) verarbeitet.
 
 ```cpp
-using System::Xml::Xsl::XsltMessageEncounteredEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
+using System::Xml::Xsl::XsltMessageEncounteredEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<XsltMessageEncounteredEventArgs> )>
 ```
 
 

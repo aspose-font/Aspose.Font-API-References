@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cryptostream/get_canwrite/
 ## CryptoStream::get_CanWrite method
 
 
-Prüft, ob der Stream beschreibbar ist.
+Prüft, ob der Stream schreibbar ist.
 
 ```cpp
 bool System::Security::Cryptography::CryptoStream::get_CanWrite() const override

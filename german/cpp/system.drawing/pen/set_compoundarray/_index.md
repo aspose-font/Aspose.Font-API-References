@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_compoundarray/
 ## Pen::set_CompoundArray method
 
 
-Setzt ein Array von Werten, das einen zusammengesetzten Stift spezifiziert.
+Setzt ein Array von Werten, das einen zusammengesetzten Stift definiert.
 
 ```cpp
 void System::Drawing::Pen::set_CompoundArray(const System::ArrayPtr<float> &value)

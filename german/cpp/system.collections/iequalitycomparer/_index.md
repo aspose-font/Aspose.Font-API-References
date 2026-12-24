@@ -4,7 +4,7 @@ linktitle: "IEqualityComparer"
 second_title: "Aspose.Font für C++"
 description: "Wie man die System::Collections::IEqualityComparer Klasse in C++ verwendet."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system.collections/iequalitycomparer/
 ---
 ## IEqualityComparer class
@@ -21,7 +21,7 @@ class IEqualityComparer : public virtual System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | virtual [Equals](./equals/)(const SharedPtr\<Object\>\&, const SharedPtr\<Object\>\&) const | RTTI-Informationen. |
-| virtual [GetHashCode](./gethashcode/)(const SharedPtr\<Object\>\&) const | Gibt den Hashcode für ein Objekt zurück. |
+| virtual [GetHashCode](./gethashcode/)(const SharedPtr\<Object\>\&) const | Ermittelt den Hashcode für ein Objekt. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

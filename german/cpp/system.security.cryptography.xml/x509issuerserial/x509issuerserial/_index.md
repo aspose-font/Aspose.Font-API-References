@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::X509IssuerSerial::X509IssuerSerial Konstruktor"
 linktitle: "X509IssuerSerial"
 second_title: "Aspose.Font für C++"
-description: "Wie man den X509IssuerSerial‑Konstruktor der Klasse System::Security::Cryptography::Xml::X509IssuerSerial in C++ verwendet."
+description: "Wie man den X509IssuerSerial-Konstruktor der Klasse System::Security::Cryptography::Xml::X509IssuerSerial in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/x509issuerserial/x509issuerserial/

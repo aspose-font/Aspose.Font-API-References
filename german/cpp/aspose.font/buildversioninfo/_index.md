@@ -21,8 +21,8 @@ class BuildVersionInfo
 | Methode | Beschreibung |
 | --- | --- |
 | [BuildVersionInfo](./buildversioninfo/)() |  |
-| static [get_Product](./get_product/)() | Ruft den vollständigen Namen des Produkts ab. |
-| static [get_Version](./get_version/)() | Ruft die Produktversion ab. |
+| static [get_Product](./get_product/)() | Ermittelt den vollständigen Namen des Produkts. |
+| static [get_Version](./get_version/)() | Ermittelt die Produktversion. |
 ## Siehe auch
 
 * Namespace [Aspose::Font](../)

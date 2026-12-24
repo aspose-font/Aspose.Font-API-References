@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_LongDatePattern Methode"
 linktitle: "set_LongDatePattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_LongDatePattern Methode. Legt das lange Datumsformat in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_LongDatePattern Methode. Setzt das lange Datumsformat in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system.globalization/datetimeformatinfo/set_longdatepattern/

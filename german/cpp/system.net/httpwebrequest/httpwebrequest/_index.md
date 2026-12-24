@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/httpwebrequest/
 ## HttpWebRequest::HttpWebRequest constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::HttpWebRequest::HttpWebRequest(System::SharedPtr<Uri> uri)
@@ -19,7 +19,7 @@ System::Net::HttpWebRequest::HttpWebRequest(System::SharedPtr<Uri> uri)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | Der URI der Ressource. |
+| uri | System::SharedPtr\<Uri\> | Die URI der Ressource. |
 
 ## Siehe auch
 

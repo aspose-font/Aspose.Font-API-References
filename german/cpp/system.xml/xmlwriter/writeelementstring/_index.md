@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteElementString Methode"
 linktitle: "WriteElementString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteElementString Methode. Schreibt ein Element mit dem angegebenen lokalen Namen, dem Namespace-URI und dem Wert in C++."
+description: "System::Xml::XmlWriter::WriteElementString Methode. Schreibt ein Element mit dem angegebenen lokalen Namen, dem Namespace‑URI und dem Wert in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmlwriter/writeelementstring/

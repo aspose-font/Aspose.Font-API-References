@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::GetElementById-Methode"
+title: "System::Xml::XmlDocument::GetElementById Methode"
 linktitle: "GetElementById"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::GetElementById-Methode. Gibt das XmlElement mit der angegebenen ID in C++ zurück."
+description: "System::Xml::XmlDocument::GetElementById Methode. Gibt das XmlElement mit der angegebenen ID in C++ zurück."
 type: docs
 weight: 3100
 url: /de/cpp/system.xml/xmldocument/getelementbyid/

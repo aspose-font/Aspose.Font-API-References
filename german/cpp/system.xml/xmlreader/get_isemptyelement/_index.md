@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_IsEmptyElement Methode"
 linktitle: "get_IsEmptyElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::get_IsEmptyElement Methode. Wenn in einer abgeleiteten Klasse überschrieben, wird ein Wert zurückgegeben, der angibt, ob der aktuelle Knoten ein leeres Element ist (z. B. <MyElement/> ) in C++."
+description: "System::Xml::XmlReader::get_IsEmptyElement Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie einen Wert zurück, der angibt, ob das aktuelle Knoten ein leeres Element ist (zum Beispiel <MyElement/>) in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml/xmlreader/get_isemptyelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_isemptyelement/
 ## XmlReader::get_IsEmptyElement method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein leeres Element ist (zum Beispiel **<MyElement/>**).
+Wird in einer abgeleiteten Klasse überschrieben, gibt einen Wert zurück, der angibt, ob der aktuelle Knoten ein leeres Element ist (zum Beispiel **<MyElement/>**).
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_IsEmptyElement()=0

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/headervariantinfo/headervariantinfo/
 ## HeaderVariantInfo::HeaderVariantInfo() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::HeaderVariantInfo::HeaderVariantInfo()
@@ -24,7 +24,7 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo()
 ## HeaderVariantInfo::HeaderVariantInfo(String, CookieVariant) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant variant)
@@ -34,7 +34,7 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant var
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | String | Der Name des Cookies. |
-| variant | CookieVariant | Die cookie''s Spezifikation. |
+| variant | CookieVariant | Die Spezifikation des Cookies. |
 
 ## Siehe auch
 

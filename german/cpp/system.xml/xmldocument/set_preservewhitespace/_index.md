@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::set_PreserveWhitespace-Methode"
 linktitle: "set_PreserveWhitespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::set_PreserveWhitespace-Methode. Setzt einen Wert, der angibt, ob Leerzeichen im Elementinhalt in C++ erhalten bleiben sollen."
+description: "System::Xml::XmlDocument::set_PreserveWhitespace-Methode. Legt einen Wert fest, der angibt, ob Leerzeichen im Elementinhalt in C++ erhalten bleiben sollen."
 type: docs
 weight: 4000
 url: /de/cpp/system.xml/xmldocument/set_preservewhitespace/

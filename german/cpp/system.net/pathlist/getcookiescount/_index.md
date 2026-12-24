@@ -10,7 +10,7 @@ url: /de/cpp/system.net/pathlist/getcookiescount/
 ## PathList::GetCookiesCount method
 
 
-Gibt die Anzahl der Cookies aller Sammlungs‑Elemente zurück.
+Gibt die Anzahl der Cookies aller Sammlungselemente zurück.
 
 ```cpp
 int32_t System::Net::PathList::GetCookiesCount()

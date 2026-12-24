@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::get_SchemaInfo Methode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::get_SchemaInfo Methode. Gibt das nach der Schema‑Validierung zugewiesene Infoset zurück, das diesem Knoten als Ergebnis der Schema‑Validierung in C++ zugewiesen wurde."
+description: "System::Xml::XmlElement::get_SchemaInfo Methode. Gibt das Infoset nach der Schema‑Validierung zurück, das diesem Knoten als Ergebnis der Schema‑Validierung in C++ zugewiesen wurde."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmlelement/get_schemainfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlelement/get_schemainfo/
 ## XmlElement::get_SchemaInfo method
 
 
-Gibt das nach der Schema-Validierung zugewiesene Infoset zurück, das diesem Knoten als Ergebnis der Schema-Validierung zugewiesen wurde.
+Gibt das nach der Schemavalidierung zugewiesene Infoset zurück, das diesem Knoten als Ergebnis der Schemavalidierung zugewiesen wurde.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() override
@@ -19,7 +19,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() over
 
 ### ReturnValue
 
-Ein IXmlSchemaInfo‑Objekt, das das nach der Schema‑Validierung zugewiesene Infoset dieses Knotens enthält.
+Ein IXmlSchemaInfo‑Objekt, das das Infoset nach der Schema‑Validierung dieses Knotens enthält.
 
 ## Siehe auch
 

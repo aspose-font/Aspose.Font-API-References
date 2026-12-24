@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType Methode"
 linktitle: "get_DispositionType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType Methode. RTTI‑Informationen in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_DispositionType Methode. RTTI-Informationen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_dispositiontype/
@@ -23,7 +23,7 @@ Ein Dispositionstyp.
 ## Hinweise
 
 
-Liefert einen Dispositionstyp.
+Gibt einen Dispositionstyp zurück.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

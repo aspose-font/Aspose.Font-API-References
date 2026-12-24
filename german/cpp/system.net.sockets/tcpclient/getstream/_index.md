@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::GetStream Methode"
 linktitle: "GetStream"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::GetStream Methode. Gibt den Stream zurück, der zum Senden und Empfangen von Daten in C++ verwendet wird."
+description: "System::Net::Sockets::TcpClient::GetStream method. Gibt den Stream zurück, der zum Senden und Empfangen von Daten in C++ verwendet wird."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.sockets/tcpclient/getstream/

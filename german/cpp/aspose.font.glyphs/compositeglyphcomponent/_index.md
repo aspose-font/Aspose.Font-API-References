@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent Klasse"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponent class"
 linktitle: "CompositeGlyphComponent"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent Klasse. Stellt ein zusammengesetztes Glyphen‑Komponente (Glyph mit Platzierungs‑Matrix) in C++ dar."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent class. Stellt eine zusammengesetzte Glyph-Komponente (Glyph mit Platzierungsmatrix) in C++ dar."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.glyphs/compositeglyphcomponent/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/compositeglyphcomponent/
 ## CompositeGlyphComponent class
 
 
-Stellt ein zusammengesetztes Glyphen‑Komponente (Glyph mit Platzierungs‑Matrix) dar.
+Stellt ein zusammengesetztes Glyph‑Komponente dar (Glyph mit Platzierungs‑Matrix).
 
 ```cpp
 class CompositeGlyphComponent : public System::Object
@@ -20,9 +20,9 @@ class CompositeGlyphComponent : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
-| [get_Glyph](./get_glyph/)() const | Liefert das Komponenten‑Glyph. |
-| [get_Matrix](./get_matrix/)() const | Liefert die Transformationsmatrix der Komponente. |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
+| [get_Glyph](./get_glyph/)() const | Liest das Komponenten-Glyph aus. |
+| [get_Matrix](./get_matrix/)() const | Liest die Transformationsmatrix der Komponente aus. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

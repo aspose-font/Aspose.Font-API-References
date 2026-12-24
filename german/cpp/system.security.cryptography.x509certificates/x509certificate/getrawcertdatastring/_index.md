@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString Methode"
 linktitle: "GetRawCertDataString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString Methode. Gibt die Rohdaten des Zertifikats als hexadezimale Zeichenkette in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertDataString-Methode. Ruft Rohdaten aus dem Zertifikat als hexadezimale Zeichenkette in C++ ab."
 type: docs
 weight: 2200
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getrawcertdatastring/

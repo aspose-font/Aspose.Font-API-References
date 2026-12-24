@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_negativeinfinitysymbol/
 ## NumberFormatInfo::get_NegativeInfinitySymbol method
 
 
-Gibt das Symbol für negative Unendlichkeit zurück.
+Liefert das Symbol für negative Unendlichkeit.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol() const

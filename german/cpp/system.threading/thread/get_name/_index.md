@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::get_Name-Methode"
+title: "System::Threading::Thread::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::get_Name-Methode. Gibt den Thread-Namen in C++ zurück."
+description: "System::Threading::Thread::get_Name Methode. Gibt den Threadnamen in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.threading/thread/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/thread/get_name/
 ## Thread::get_Name method
 
 
-Liefert den Thread-Namen.
+Ermittelt den Thread-Namen.
 
 ```cpp
 System::String System::Threading::Thread::get_Name()

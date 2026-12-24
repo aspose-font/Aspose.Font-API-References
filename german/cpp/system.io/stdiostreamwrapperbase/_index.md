@@ -2,7 +2,7 @@
 title: "System::IO::STDIOStreamWrapperBase Klasse"
 linktitle: "STDIOStreamWrapperBase"
 second_title: "Aspose.Font für C++"
-description: "System::IO::STDIOStreamWrapperBase Klasse. Stellt eine Basisklasse für System.IO.Stream‑ähnliche Wrapper dar. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::IO::STDIOStreamWrapperBase Klasse. Stellt eine Basisklasse für System.IO.Stream-ähnliche Wrapper dar. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/stdiostreamwrapperbase/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/stdiostreamwrapperbase/
 ## STDIOStreamWrapperBase class
 
 
-Stellt eine Basisklasse für [System.IO.Stream](../stream/)-ähnliche Wrapper dar. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Stellt eine Basisklasse für [System.IO.Stream](../stream/)-ähnliche Wrapper dar. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/) Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in den [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 template<typename T,typename>class STDIOStreamWrapperBase : public System::IO::Stream
@@ -26,7 +26,7 @@ template<typename T,typename>class STDIOStreamWrapperBase : public System::IO::S
 | [get_Length](./get_length/)() const override | Gibt die Länge des Streams zurück. |
 | [get_Position](./get_position/)() const override | Gibt die aktuelle Position des Streams zurück. |
 | [operator=](./operator=/)(const STDIOStreamWrapperBase\&) | Kopierzuweisungsoperator. Gelöscht. |
-| [Seek](./seek/)(int64_t, SeekOrigin) override | Setzt die Position des Streams, die durch das aktuelle Objekt repräsentiert wird. |
+| [Seek](./seek/)(int64_t, SeekOrigin) override | Setzt die Position des Streams, die vom aktuellen Objekt repräsentiert wird. |
 | [set_Position](./set_position/)(int64_t) override | Setzt die Position des Streams. |
 | [STDIOStreamWrapperBase](./stdiostreamwrapperbase/)(const STDIOStreamWrapperBase\&) | Kopierkonstruktor. Gelöscht. |
 ## Felder
@@ -36,7 +36,7 @@ template<typename T,typename>class STDIOStreamWrapperBase : public System::IO::S
 | static [Null](../stream/null/) | Ein Stream ohne zugrunde liegenden Speicher. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BaseType](./basetype/) |  |
 | [char_type](./char_type/) | RTTI-Informationen. |

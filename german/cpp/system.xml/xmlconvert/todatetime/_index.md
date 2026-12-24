@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToDateTime-Methode"
+title: "System::Xml::XmlConvert::ToDateTime Methode"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::ToDateTime-Methode. Konvertiert den String in ein DateTime-Äquivalent in C++."
+description: "System::Xml::XmlConvert::ToDateTime Methode. Konvertiert den String in ein DateTime-Äquivalent in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlconvert/todatetime/
@@ -19,11 +19,11 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Äquivalent des Strings.
+Ein [DateTime](../../../system/datetime/) Äquivalent der Zeichenkette.
 
 ## Siehe auch
 
@@ -44,12 +44,12 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Array
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
 | formats | const ArrayPtr\<String\>\& | Ein Array, das die Formatstrukturen enthält, die auf das konvertierte [DateTime](../../../system/datetime/) angewendet werden sollen. Gültige Formate umfassen "yyyy-MM-ddTHH:mm:sszzzzzz" und dessen Untergruppen. |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Äquivalent des Strings.
+Ein [DateTime](../../../system/datetime/) Äquivalent der Zeichenkette.
 
 ## Siehe auch
 
@@ -71,12 +71,12 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, const Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkette zum Konvertieren. |
-| format | const String\& | Die Formatstruktur, die auf das konvertierte [DateTime](../../../system/datetime/) angewendet werden soll. Gültige Formate umfassen "yyyy-MM-ddTHH:mm:sszzzzzz" und dessen Untergruppen. Die Zeichenkette wird anhand dieses Formats validiert. |
+| s | const String\& | Die zu konvertierende Zeichenkette. |
+| format | const String\& | Die Formatstruktur, die auf das konvertierte [DateTime](../../../system/datetime/) angewendet werden soll. Gültige Formate umfassen "yyyy-MM-ddTHH:mm:sszzzzzz" und dessen Untergruppen. Die Zeichenkette wird gegen dieses Format validiert. |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Äquivalent des Strings.
+Ein [DateTime](../../../system/datetime/) Äquivalent der Zeichenkette.
 
 ## Siehe auch
 
@@ -88,7 +88,7 @@ Ein [DateTime](../../../system/datetime/)-Äquivalent des Strings.
 ## XmlConvert::ToDateTime(const String\&, XmlDateTimeSerializationMode) method
 
 
-Konvertiert den [String](../../../system/string/) in ein [DateTime](../../../system/datetime/) unter Verwendung des angegebenen [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/).
+Konvertiert den [String](../../../system/string/) zu einem [DateTime](../../../system/datetime/), wobei der angegebene [XmlDateTimeSerializationMode](../../xmldatetimeserializationmode/) verwendet wird.
 
 ```cpp
 static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTimeSerializationMode dateTimeOption)
@@ -97,12 +97,12 @@ static DateTime System::Xml::XmlConvert::ToDateTime(const String &s, XmlDateTime
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Der zu konvertierende [String](../../../system/string/)-Wert. |
+| s | const String\& | Der zu konvertierende [String](../../../system/string/) Wert. |
 | dateTimeOption | XmlDateTimeSerializationMode | Einer der Enumerationswerte, der angibt, ob das Datum in die lokale Zeit konvertiert oder als koordinierte Weltzeit (UTC) beibehalten werden soll, falls es ein UTC-Datum ist. |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Äquivalent des [String](../../../system/string/).
+Ein [DateTime](../../../system/datetime/) Äquivalent des [String](../../../system/string/).
 
 ## Siehe auch
 

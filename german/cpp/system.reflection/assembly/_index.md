@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly Klasse"
 linktitle: "Assembly"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly Klasse. Reflexionsklasse, die eine Assembly beschreibt. Die Unterstützung ist eingeschränkt, da die Regeln zwischen C# und C++ stark unterschiedlich sind. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() erstellt werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Pointer ein und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Reflection::Assembly Klasse. Reflexionsklasse, die eine Assembly beschreibt. Die Unterstützung ist begrenzt, da die Regeln zwischen C# und C++ stark unterschiedlich sind. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.reflection/assembly/
@@ -21,17 +21,17 @@ class Assembly : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [Assembly](./assembly/)() | Konstruktor. |
-| virtual [get_CodeBase](./get_codebase/)() const | Liefert das Verzeichnis der aktuellen Assembly. Unterstützung ist eingeschränkt. |
+| virtual [get_CodeBase](./get_codebase/)() const | Liefert das Verzeichnis der aktuellen Assembly. Unterstützung ist begrenzt. |
 | virtual [get_FullName](./get_fullname/)() const | Liefert den vollständigen Namen der Assembly. |
 | virtual [get_Location](./get_location/)() const | Liefert den Speicherort der Assembly. Nicht implementiert. |
 | static [GetAssembly](./getassembly/)(const TypeInfo\&) | Liefert die Assembly, die den spezifischen Typ definiert. |
 | static [GetCallingAssembly](./getcallingassembly/)() | Liefert die aufrufende Assembly. |
-| static [GetEntryAssembly](./getentryassembly/)() | Liefert die Einstiegs-Assembly. |
-| static [GetExecutingAssembly](./getexecutingassembly/)() | Liefert die ausführende Assembly. |
-| virtual [GetManifestResourceNames](./getmanifestresourcenames/)() const | Liefert die Namen der Manifest-Ressourcen. |
-| virtual [GetManifestResourceStream](./getmanifestresourcestream/)(String) const | Liefert den Stream, der mit der Manifest-Ressource verbunden ist. |
-| virtual [GetName](./getname/)() const | Liefert den Namen der Assembly. |
-| virtual [GetTypes](./gettypes/)() const | Liefert die von der Assembly deklarierten Typen. |
+| static [GetEntryAssembly](./getentryassembly/)() | Gibt die Einstieg-Assembly zurück. |
+| static [GetExecutingAssembly](./getexecutingassembly/)() | Gibt die ausführende Assembly zurück. |
+| virtual [GetManifestResourceNames](./getmanifestresourcenames/)() const | Gibt die Namen der Manifest-Ressourcen zurück. |
+| virtual [GetManifestResourceStream](./getmanifestresourcestream/)(String) const | Gibt den Stream zurück, der mit der Manifest-Ressource verbunden ist. |
+| virtual [GetName](./getname/)() const | Gibt den Namen der Assembly zurück. |
+| virtual [GetTypes](./gettypes/)() const | Gibt die von der Assembly deklarierten Typen zurück. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

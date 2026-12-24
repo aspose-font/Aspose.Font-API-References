@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasRange method"
 linktitle: "get_HasRange"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasRange method. Ermittelt einen Wert, der angibt, ob der Bereich für den aktuellen Header in C++ angegeben ist."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_HasRange method. Gibt einen Wert zurück, der angibt, ob für den aktuellen Header ein Bereich angegeben ist, in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/contentrangeheadervalue/get_hasrange/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentrangeheadervalue/get_hasrange/
 ## ContentRangeHeaderValue::get_HasRange method
 
 
-Gibt einen Wert zurück, der angibt, ob der Bereich für den aktuellen Header angegeben ist.
+Ermittelt einen Wert, der angibt, ob der Bereich für den aktuellen Header angegeben ist.
 
 ```cpp
 bool System::Net::Http::Headers::ContentRangeHeaderValue::get_HasRange() const

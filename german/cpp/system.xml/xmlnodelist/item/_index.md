@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeList::Item-Methode"
-linktitle: "Item"
+title: "System::Xml::XmlNodeList::Item Methode"
+linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeList::Item-Methode. Ruft einen Knoten am angegebenen Index in C++ ab."
+description: "System::Xml::XmlNodeList::Item Methode. Ruft einen Knoten am angegebenen Index in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlnodelist/item/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::Item(int32_t index)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int32_t | Der nullbasierte Index in die Knoteliste. |
+| Index | int32_t | Der nullbasierte Index in die Liste der Knoten. |
 
 ### ReturnValue
 

@@ -2,15 +2,15 @@
 title: "System::Text::ICUEncodingPtr typedef"
 linktitle: "ICUEncodingPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUEncodingPtr typedef. ICU‑Kodierungszeiger in C++."
+description: "System::Text::ICUEncodingPtr typedef. ICU‑Kodierungspointer in C++."
 type: docs
-weight: 3200
+weight: 3500
 url: /de/cpp/system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef
 
 
-ICU‑Kodierungspointer.
+ICU‑Kodierungszeiger.
 
 ```cpp
 typedef System::SharedPtr< ICUEncoding > System::Text::ICUEncodingPtr

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/networkcredential/networkcredential/
 ## NetworkCredential::NetworkCredential() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::NetworkCredential::NetworkCredential()
@@ -24,7 +24,7 @@ System::Net::NetworkCredential::NetworkCredential()
 ## NetworkCredential::NetworkCredential(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::NetworkCredential::NetworkCredential(String userName, String password)
@@ -45,7 +45,7 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 ## NetworkCredential::NetworkCredential(String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::NetworkCredential::NetworkCredential(String userName, String password, String domain)
@@ -56,7 +56,7 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 | --- | --- | --- |
 | userName | String | Der Benutzername. |
 | password | String | Das Passwort. |
-| Domain | String | Die Domäne, die die Anmeldeinformationen verifiziert. |
+| domain | String | Die Domäne, die die Anmeldeinformationen überprüft. |
 
 ## Siehe auch
 

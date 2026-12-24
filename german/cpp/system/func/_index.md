@@ -2,15 +2,15 @@
 title: "System::Func class"
 linktitle: "Func"
 second_title: "Aspose.Font für C++"
-description: "System::Func class. Funktions-Delegate. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse System::SmartPtr, um Objekte dieses Typs in C++ zu verwalten."
+description: "System::Func class. Funktionsdelegat. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse System::SmartPtr, um Objekte dieses Typs in C++ zu verwalten."
 type: docs
-weight: 2800
+weight: 3000
 url: /de/cpp/system/func/
 ---
 ## Func class
 
 
-Funktions-Delegate. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse [System::SmartPtr](../smartptr/), um Objekte dieses Typs zu verwalten.
+Funktionsdelegat. Dieser Typ sollte auf dem Stack alloziert und an Funktionen per Wert oder Referenz übergeben werden. Verwenden Sie niemals die Klasse [System::SmartPtr](../smartptr/), um Objekte dieses Typs zu verwalten.
 
 ```cpp
 template<typename...>class Func : public System::MulticastDelegate<::System::Detail::FuncArgsReorderer<void(), Args...>::type>
@@ -19,15 +19,15 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Aufrufargumente, gefolgt vom obligatorischen Rückgabetyp. |
+| Args | Aufrufargumente, gefolgt vom obligatorischen Rückgabetyp. |
 ## Methoden
 
 | Methode | Beschreibung |
 | --- | --- |
 | [Func](./func/)() | Standardkonstruktor, der ein null-Func erstellt. |
-| [Func](./func/)(T\&&) | Konstruktor, der ein [Func](./)-Objekt erstellt und ihm einen Wert zuweist (entweder den tatsächlichen Rückruf oder nullptr). |
+| [Func](./func/)(T\&&) | Konstruktor, der ein [Func](./)-Objekt erstellt und ihm einen Wert zuweist (entweder einen tatsächlichen Callback oder nullptr). |
 | [Func](./func/)(const Func\&) | Kopierkonstruktor. |
-| [Func](./func/)(Func\&&) | Move-Konstruktor. |
+| [Func](./func/)(Func\&&) | Move‑Konstruktor. |
 | [operator=](./operator=/)(const Func\&) | Kopierzuweisung. |
 | [operator=](./operator=/)(Func\&&) | Move-Zuweisung. |
 | [~Func](./~func/)() | Destruktor. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::AddObject Methode"
+title: "System::Security::Cryptography::Xml::SignedXml::AddObject-Methode"
 linktitle: "AddObject"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode AddObject der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die AddObject-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.xml/signedxml/addobject/

@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_CommentUri Methode"
 linktitle: "get_CommentUri"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_CommentUri method. Ruft den Wert des ''CommentURL''-Attributs in C++ ab."
+description: "System::Net::Cookie::get_CommentUri Methode. Gibt den Wert des ''CommentURL''-Attributs in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.net/cookie/get_commenturi/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_commenturi/
 ## Cookie::get_CommentUri method
 
 
-Liefert den Wert des Attributs 'CommentURL'.
+Ermittelt den Wert des 'CommentURL'-Attributs.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Cookie::get_CommentUri() const

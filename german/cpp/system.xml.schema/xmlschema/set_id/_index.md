@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/set_id/
 ## XmlSchema::set_Id method
 
 
-Setzt die String-ID.
+Setzt die Zeichenketten‑ID.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_Id(const String &value)

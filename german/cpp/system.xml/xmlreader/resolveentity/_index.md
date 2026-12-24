@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ResolveEntity Methode"
+title: "System::Xml::XmlReader::ResolveEntity-Methode"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ResolveEntity Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, löst sie die Entity-Referenz für EntityReference-Knoten in C++ auf."
+description: "System::Xml::XmlReader::ResolveEntity-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, löst sie die Entity-Referenz für EntityReference-Knoten in C++ auf."
 type: docs
 weight: 7500
 url: /de/cpp/system.xml/xmlreader/resolveentity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/resolveentity/
 ## XmlReader::ResolveEntity method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, löst es die Entity‑Referenz für **EntityReference**‑Knoten auf.
+Wird in einer abgeleiteten Klasse überschrieben, löst die Entitätsreferenz für **EntityReference**-Knoten auf.
 
 ```cpp
 virtual void System::Xml::XmlReader::ResolveEntity()=0

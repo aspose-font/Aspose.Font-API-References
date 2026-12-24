@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::WrapMode enum"
+title: "System::Drawing::Drawing2D::WrapMode‑Enum"
 linktitle: "WrapMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::WrapMode enum. Gibt an, wie eine Textur oder ein Verlauf gekachelt wird, wenn sie kleiner ist als der zu füllende Bereich in C++."
+description: "System::Drawing::Drawing2D::WrapMode‑Enum. Gibt an, wie eine Textur oder ein Farbverlauf gekachelt wird, wenn sie kleiner ist als der zu füllende Bereich in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.drawing.drawing2d/wrapmode/
@@ -20,11 +20,11 @@ enum class WrapMode
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Tile | 0 | Kachelt den Verlauf oder die Textur. |
-| TileFlipX | 1 | Spiegelt die Textur oder den Verlauf horizontal und kachelt anschließend die Textur oder den Verlauf. |
-| TileFlipY | 2 | Spiegelt die Textur oder den Verlauf vertikal und kachelt anschließend die Textur oder den Verlauf. |
-| TileFlipXY | 3 | Spiegelt die Textur oder den Verlauf horizontal und vertikal und kachelt anschließend die Textur oder den Verlauf. |
-| Clamp | 4 | Klemmt die Textur oder den Verlauf an die Objektgrenze. |
+| Tile | 0 | Kachelt den Farbverlauf oder die Textur. |
+| TileFlipX | 1 | Spiegelt die Textur oder den Farbverlauf horizontal und kachelt sie anschließend. |
+| TileFlipY | 2 | Spiegelt die Textur oder den Farbverlauf vertikal und kachelt sie anschließend. |
+| TileFlipXY | 3 | Spiegelt die Textur oder den Farbverlauf horizontal und vertikal und kachelt sie anschließend. |
+| Clamp | 4 | Klemmt die Textur oder den Farbverlauf an die Objektgrenze. |
 
 ## Siehe auch
 

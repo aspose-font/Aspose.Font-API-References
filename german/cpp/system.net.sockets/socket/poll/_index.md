@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Poll-Methode"
+title: "System::Net::Sockets::Socket::Poll Methode"
 linktitle: "Poll"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Poll-Methode. Gibt den Status des Sockets basierend auf dem angegebenen Abfragemodus in C++ zurück."
+description: "System::Net::Sockets::Socket::Poll Methode. Gibt den Status des Sockets basierend auf dem angegebenen Abfragemodus in C++ zurück."
 type: docs
 weight: 4200
 url: /de/cpp/system.net.sockets/socket/poll/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/poll/
 ## Socket::Poll method
 
 
-Gibt den Status des Sockets basierend auf dem angegebenen Abfragemodus zurück.
+Gibt den Status des Sockets basierend auf dem angegebenen Polling-Modus zurück.
 
 ```cpp
 bool System::Net::Sockets::Socket::Poll(int32_t microSeconds, SelectMode mode)
@@ -20,7 +20,7 @@ bool System::Net::Sockets::Socket::Poll(int32_t microSeconds, SelectMode mode)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | microSeconds | int32_t | Die Zeitdauer in Millisekunden, die auf eine Antwort gewartet wird. |
-| mode | SelectMode | Der Abfragemodus. |
+| Modus | SelectMode | Der Abfragemodus. |
 
 ### ReturnValue
 

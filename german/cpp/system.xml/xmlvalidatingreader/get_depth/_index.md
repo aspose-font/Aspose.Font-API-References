@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Depth Methode"
+title: "System::Xml::XmlValidatingReader::get_Depth-Methode"
 linktitle: "get_Depth"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::get_Depth Methode. Gibt die Tiefe des aktuellen Knotens im XML-Dokument in C++ zurück."
+description: "System::Xml::XmlValidatingReader::get_Depth-Methode. Gibt die Tiefe des aktuellen Knotens im XML-Dokument in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlvalidatingreader/get_depth/

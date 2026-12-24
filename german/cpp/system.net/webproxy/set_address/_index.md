@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::set_Address method"
 linktitle: "set_Address"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebProxy::set_Address method. Legt die Adresse des aktuellen Proxy-Servers in C++ fest."
+description: "System::Net::WebProxy::set_Address method. Setzt die Adresse des aktuellen Proxy-Servers in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net/webproxy/set_address/

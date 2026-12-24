@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der MediaTypeWithQualityHeaderValue‑Klasse in C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der MediaTypeWithQualityHeaderValue Klasse in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/mediatypewithqualityheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/mediatypewithqualityheadervalue/parse/
 ## MediaTypeWithQualityHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [MediaTypeWithQualityHeaderValue](../)-Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [MediaTypeWithQualityHeaderValue](../) Klasse.
 
 ```cpp
 static System::SharedPtr<MediaTypeWithQualityHeaderValue> System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<MediaTypeWithQualityHeaderValue> System::Net::Http::Hea
 
 ### ReturnValue
 
-Eine Instanz der [MediaTypeWithQualityHeaderValue](../)-Klasse.
+Eine Instanz der [MediaTypeWithQualityHeaderValue](../) Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

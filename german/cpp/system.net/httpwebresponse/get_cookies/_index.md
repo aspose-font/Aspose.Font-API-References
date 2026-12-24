@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebresponse/get_cookies/
 ## HttpWebResponse::get_Cookies method
 
 
-Gibt Cookies zurück, die mit der Webantwort verknüpft sind.
+Gibt die mit der Webantwort verknüpften Cookies zurück.
 
 ```cpp
 virtual System::SharedPtr<CookieCollection> System::Net::HttpWebResponse::get_Cookies()

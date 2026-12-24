@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/font/get_height/
 ## Font::get_Height method
 
 
-Gibt den Zeilenabstand der vom aktuellen Objekt dargestellten Schrift in Pixeln zurück.
+Gibt den Zeilenabstand der vom aktuellen Objekt dargestellten Schriftart in Pixeln zurück.
 
 ```cpp
 int System::Drawing::Font::get_Height()

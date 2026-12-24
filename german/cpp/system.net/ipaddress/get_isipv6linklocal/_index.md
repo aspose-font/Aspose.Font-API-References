@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::get_IsIPv6LinkLocal Methode"
 linktitle: "get_IsIPv6LinkLocal"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::get_IsIPv6LinkLocal Methode. Gibt einen Wert zurück, der angibt, ob die Adresse eine IPv6-Link-Local-Adresse ist, in C++."
+description: "System::Net::IPAddress::get_IsIPv6LinkLocal Methode. Gibt einen Wert zurück, der angibt, ob die Adresse eine IPv6-Link-Local-Adresse in C++ ist."
 type: docs
 weight: 500
 url: /de/cpp/system.net/ipaddress/get_isipv6linklocal/

@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_NamespaceURI() override
 
 ### ReturnValue
 
-Die Namespace-URI dieses Knotens. Wenn dem Attribut nicht explizit ein Namespace zugewiesen ist, gibt diese Methode [String::Empty](../../../system/string/empty/) zurück.
+Die Namespace-URI dieses Knotens. Wenn dem Attribut kein Namespace explizit zugewiesen wurde, gibt diese Methode [String::Empty](../../../system/string/empty/) zurück.
 
 ## Siehe auch
 

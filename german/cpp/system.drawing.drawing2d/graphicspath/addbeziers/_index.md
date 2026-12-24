@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method"
 linktitle: "AddBeziers"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method. Fügt eine Sequenz verbundener kubischer Bézierkurven zur aktuellen Figur in C++ hinzu."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers method. Fügt eine Sequenz verbundener kubischer Bezierkurven zur aktuellen Figur in C++ hinzu."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addbeziers/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<Point> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| points | const ArrayPtr\<Point\>\& | Ein Array von [Point](../../../system.drawing/point/) Strukturen, das die Punkte darstellt, die die Kurven definieren. |
+| points | const ArrayPtr\<Point\>\& | Ein Array von [Point](../../../system.drawing/point/) Strukturen, das die Punkte darstellt, die die Kurven definieren |
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBeziers(const ArrayPtr<PointF>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| points | const ArrayPtr\<PointF\>\& | Ein Array von [PointF](../../../system.drawing/pointf/) Strukturen, das die Punkte darstellt, die die Kurven definieren. |
+| points | const ArrayPtr\<PointF\>\& | Ein Array von [PointF](../../../system.drawing/pointf/) Strukturen, das die Punkte darstellt, die die Kurven definieren |
 
 ## Siehe auch
 

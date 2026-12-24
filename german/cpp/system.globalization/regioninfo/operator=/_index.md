@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::operator= Methode"
+title: "System::Globalization::RegionInfo::operator=-Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
 description: "Wie man die operator=-Methode der Klasse System::Globalization::RegionInfo in C++ verwendet."
@@ -18,7 +18,6 @@ RegionInfo & System::Globalization::RegionInfo::operator=(const RegionInfo &)=de
 
 ## Siehe auch
 
-* Class [RegionInfo](../)
 * Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

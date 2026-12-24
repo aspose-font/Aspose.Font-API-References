@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_mediumblue/
 ## Brushes::get_MediumBlue method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF0000CD ist.
+Gibt die Volltonfarbe zurück, deren hexadezimale Wert #FF0000CD ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumBlue()

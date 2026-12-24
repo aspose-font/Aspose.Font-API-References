@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMinLengthFacet::XmlSchemaMinLengthFacet Konstruktor"
+title: "System::Xml::Schema::XmlSchemaMinLengthFacet::XmlSchemaMinLengthFacet constructor"
 linktitle: "XmlSchemaMinLengthFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaMinLengthFacet::XmlSchemaMinLengthFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaMinLengthFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaMinLengthFacet::XmlSchemaMinLengthFacet constructor. Initialisiert eine neue Instanz der XmlSchemaMinLengthFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaminlengthfacet/xmlschemaminlengthfacet/

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperise/
 ## TtfHheaTable::get_CaretSlopeRise method
 
 
-Liefert caret slop rise.
+Liefert den caret slop rise.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpclient/httpclient/
 ## HttpClient::HttpClient() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpClient::HttpClient()
@@ -24,7 +24,7 @@ System::Net::Http::HttpClient::HttpClient()
 ## HttpClient::HttpClient(System::SharedPtr\<HttpMessageHandler\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> handler)
@@ -33,7 +33,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
+| Handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
 
 ## Siehe auch
 
@@ -45,7 +45,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 ## HttpClient::HttpClient(System::SharedPtr\<HttpMessageHandler\>, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> handler, bool disposeHandler)
@@ -54,7 +54,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
+| Handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
 | disposeHandler | bool | Der Wert, der angibt, ob der Handler freigegeben werden muss, wenn diese Instanz freigegeben wird. |
 
 ## Siehe auch

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName-Methode"
 linktitle: "get_SubjectName"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName Methode. Ermittelt den Betreffnamen aus einem Zertifikat in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName-Methode. Gibt den Betreffnamen aus einem Zertifikat in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_subjectname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_SubjectName method
 
 
-Liefert den Betreffnamen aus einem Zertifikat.
+Gibt den Betreffnamen aus einem Zertifikat zurück.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_SubjectName() const

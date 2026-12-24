@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::ExecuteReader Methode"
 linktitle: "ExecuteReader"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbCommand::ExecuteReader Methode. Führt einen Abfrage‑Befehl in C++ aus."
+description: "System::Data::Common::DbCommand::ExecuteReader Methode. Führt den Abfragebefehl in C++ aus."
 type: docs
 weight: 200
 url: /de/cpp/system.data.common/dbcommand/executereader/
@@ -19,7 +19,7 @@ virtual SharedPtr<DbDataReader> System::Data::Common::DbCommand::ExecuteReader()
 
 ### ReturnValue
 
-Datenbank‑Datenleser‑Objekt.
+Datenbank-Datenleserobjekt.
 
 ## Siehe auch
 

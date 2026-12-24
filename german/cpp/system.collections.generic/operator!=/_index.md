@@ -4,7 +4,7 @@ linktitle: "operator!="
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::operator!= Methode. Vergleicht zwei Schlüssel‑Wert‑Paare unter Verwendung der inversen ''equals''‑Semantik in C++."
 type: docs
-weight: 5300
+weight: 5800
 url: /de/cpp/system.collections.generic/operator!=/
 ---
 ## System::Collections::Generic::operator!= method
@@ -24,8 +24,8 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| links | const KeyValuePair\<TKey, TValue\>\& | LHS-Operand. |
-| rechts | const KeyValuePair\<TKey, TValue\>\& | RHS-Operand. |
+| links | const KeyValuePair\<TKey, TValue\>\& | LHS‑Operand. |
+| rechts | const KeyValuePair\<TKey, TValue\>\& | RHS‑Operand. |
 
 ### ReturnValue
 

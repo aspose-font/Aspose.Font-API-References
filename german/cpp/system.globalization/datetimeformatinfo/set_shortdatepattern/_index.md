@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern Methode"
+title: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern-Methode"
 linktitle: "set_ShortDatePattern"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern Methode. Legt das kurze Datumsformat in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_ShortDatePattern-Methode. Legt das Kurzdatumsformat in C++ fest."
 type: docs
 weight: 5800
 url: /de/cpp/system.globalization/datetimeformatinfo/set_shortdatepattern/

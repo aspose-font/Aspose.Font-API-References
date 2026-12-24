@@ -1,16 +1,16 @@
 ---
-title: "System::const_pointer_cast-Methode"
+title: "System::const_pointer_cast Methode"
 linktitle: "const_pointer_cast"
 second_title: "Aspose.Font für C++"
-description: "System::const_pointer_cast-Methode. Castet Smart-Pointer mit const_cast in C++."
+description: "System::const_pointer_cast Methode. Castet Smart Pointers mit const_cast in C++."
 type: docs
-weight: 16100
+weight: 17500
 url: /de/cpp/system/const_pointer_cast/
 ---
 ## System::const_pointer_cast method
 
 
-Castet Smart-Pointer mit const_cast.
+Wandelt Smart Pointers mittels const_cast um.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> const &x)
@@ -19,8 +19,8 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers, auf den der Quell-Pointer zeigt. |
-| Y | Typ des Zeigers, auf den der Ziel-Pointer zeigt. |
+| X | Typ des Zeigers, auf den der Quellzeiger zeigt. |
+| Y | Typ des Zeigers, auf den der Zielzeiger zeigt. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 ### ReturnValue
 
-Pointer nach dem Cast.
+Zeiger nach dem Cast.
 
 ## Siehe auch
 

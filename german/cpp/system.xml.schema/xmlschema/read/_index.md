@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::Read method"
-linktitle: "Read"
+title: "System::Xml::Schema::XmlSchema::Read Methode"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::Read method. Liest ein XML‑Schema aus dem bereitgestellten Stream, in C++."
+description: "System::Xml::Schema::XmlSchema::Read Methode. Liest ein XML‑Schema aus dem bereitgestellten Stream in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.xml.schema/xmlschema/read/
@@ -20,16 +20,15 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Stream | const SharedPtr\<IO::Stream\>\& | Der bereitgestellte Datenstrom. |
-| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignishandler, der Informationen über Syntaxfehler des XML‑[Schema](../../) erhält. |
+| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignis‑Handler, der Informationen über Syntaxfehler des XML‑[Schema](../../) erhält. |
 
 ### ReturnValue
 
-Das [XmlSchema](../)-Objekt, das das XML‑[Schema](../../) darstellt.
+Das [XmlSchema](../) Objekt, das das XML‑[Schema](../../) darstellt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [Stream](../../../system.io/stream/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -47,17 +46,16 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| reader | const SharedPtr\<IO::TextReader\>\& | Der [IO::TextReader](../../../system.io/textreader/), der das zu lesende XML‑[Schema](../../) enthält. |
-| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignishandler, der Informationen über Syntaxfehler des XML‑[Schema](../../) erhält. |
+| reader | const SharedPtr\<IO::TextReader\>\& | Der [IO::TextReader](../../../system.io/textreader/) enthält das zu lesende XML‑[Schema](../../). |
+| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignis‑Handler, der Informationen über die Syntaxfehler des XML‑[Schema](../../) erhält. |
 
 ### ReturnValue
 
-Das [XmlSchema](../)-Objekt, das das XML‑[Schema](../../) darstellt.
+Das [XmlSchema](../) Objekt, das das XML‑[Schema](../../) darstellt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [TextReader](../../../system.io/textreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -75,17 +73,16 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| reader | const SharedPtr\<XmlReader\>\& | Der [XmlReader](../../../system.xml/xmlreader/), der das zu lesende XML‑[Schema](../../) enthält. |
-| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignishandler, der Informationen über Syntaxfehler des XML‑[Schema](../../) erhält. |
+| reader | const SharedPtr\<XmlReader\>\& | Der [XmlReader](../../../system.xml/xmlreader/) enthält das zu lesende XML‑[Schema](../../). |
+| validationEventHandler | ValidationEventHandler | Der Validierungs‑Ereignis‑Handler, der Informationen über die Syntaxfehler des XML‑[Schema](../../) erhält. |
 
 ### ReturnValue
 
-Das [XmlSchema](../)-Objekt, das das XML‑[Schema](../../) darstellt.
+Das [XmlSchema](../) Objekt, das das XML‑[Schema](../../) darstellt.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)

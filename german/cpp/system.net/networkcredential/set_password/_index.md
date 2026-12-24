@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::set_Password Methode"
 linktitle: "set_Password"
 second_title: "Aspose.Font für C++"
-description: "System::Net::NetworkCredential::set_Password Methode. Legt das Passwort in C++ fest."
+description: "System::Net::NetworkCredential::set_Password Methode. Setzt das Passwort in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net/networkcredential/set_password/
@@ -19,7 +19,7 @@ void System::Net::NetworkCredential::set_Password(String value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | String | Das festzulegende Passwort. |
+| Wert | String | Das zu setzende Passwort. |
 
 ## Siehe auch
 

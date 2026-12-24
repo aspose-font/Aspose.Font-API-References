@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr Konstruktor"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr Konstruktor. Null‑Zeiger‑Konstruktor in C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr Konstruktor. Nullzeiger-Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/
@@ -24,7 +24,7 @@ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr()
 ## GroupCollectionPtr::GroupCollectionPtr(const SharedPtr\<GroupCollection\>\&) constructor
 
 
-Typumwandlungs-Konstruktor.
+Typkonvertierungs-Konstruktor.
 
 ```cpp
 System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr(const SharedPtr<GroupCollection> &obj)

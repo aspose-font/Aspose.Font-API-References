@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup-Methode"
+title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup Methode"
 linktitle: "set_SubstitutionGroup"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup-Methode. Legt den Namen eines Elements fest, das durch dieses Element ersetzt wird, in C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup Methode. Legt den Namen eines Elements fest, das durch dieses Element in C++ ersetzt wird."
 type: docs
 weight: 3100
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/
 ## XmlSchemaElement::set_SubstitutionGroup method
 
 
-Legt den Namen eines Elements fest, das durch dieses Element ersetzt wird.
+Setzt den Namen eines Elements, das durch dieses Element ersetzt wird.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup(const SharedPtr<XmlQualifiedName> &value)

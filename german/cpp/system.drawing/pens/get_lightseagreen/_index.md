@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_lightseagreen/
 ## Pens::get_LightSeaGreen method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF20B2AA hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF20B2AA hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightSeaGreen()

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Name-Methode. Gibt den Namen des Elements in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_Name Methode. Gibt den Namen des Elements in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_name/

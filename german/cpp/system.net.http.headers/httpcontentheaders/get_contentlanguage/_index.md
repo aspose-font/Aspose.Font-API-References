@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage Methode"
 linktitle: "get_ContentLanguage"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage Methode. Erhält einen Wert des ''Content-Language''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage Methode. Ermittelt einen Wert des ''Content-Language''-Headers in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentlanguage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentlanguage/
 ## HttpContentHeaders::get_ContentLanguage method
 
 
-Ruft einen Wert des 'Content-Language'-Headers ab.
+Liest den Wert des 'Content-Language'-Headers.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage()

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_uniqueid/
 ## TopDictDataProvider::set_UniqueId method
 
 
-Liest/Setzt UniqueID.
+Liest/Schreibt UniqueID.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_UniqueId(int32_t value)

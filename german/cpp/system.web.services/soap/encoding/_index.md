@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap::Encoding Feld"
-linktitle: "Encoding"
+linktitle: "Kodierung"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Encoding Feld. Der Wert des Attributs ''xmlns:soapenc'' in C++."
+description: "System::Web::Services::Soap::Encoding-Feld. Der Wert des ''xmlns:soapenc''-Attributs in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.web.services/soap/encoding/

@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::Serialization::SerializationInfo::SerializationInfo-Konstruktor"
+title: "System::Runtime::Serialization::SerializationInfo::SerializationInfo Konstruktor"
 linktitle: "SerializationInfo"
 second_title: "Aspose.Font für C++"
 description: "System::Runtime::Serialization::SerializationInfo::SerializationInfo-Konstruktor. RTTI-Informationen in C++."
@@ -24,7 +24,7 @@ System::Runtime::Serialization::SerializationInfo::SerializationInfo(const Syste
 ## Hinweise
 
 
-Erstellt eine neue Instanz der [SerializationInfo](../)-Klasse.
+Erstellt eine neue Instanz der Klasse [SerializationInfo](../).
 ## Siehe auch
 
 * Class [TypeInfo](../../../system/typeinfo/)

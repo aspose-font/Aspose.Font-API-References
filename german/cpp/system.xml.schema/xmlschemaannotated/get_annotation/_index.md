@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation Methode"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation Methode. Gibt die annotation‑Eigenschaft in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAnnotated::get_Annotation Methode. Gibt die Annotation‑Eigenschaft in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaannotated/get_annotation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaannotated/get_annotation/
 ## XmlSchemaAnnotated::get_Annotation method
 
 
-Gibt die **annotation**‑Eigenschaft zurück.
+Gibt die **annotation**-Eigenschaft zurück.
 
 ```cpp
 SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaAnnotated::get_Annotation()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaAnnotated::get_Anno
 
 ### ReturnValue
 
-Ein [XmlSchemaAnnotation](../../xmlschemaannotation/) repräsentiert die **annotation**‑Eigenschaft.
+Ein [XmlSchemaAnnotation](../../xmlschemaannotation/) das die **annotation** Eigenschaft darstellt.
 
 ## Siehe auch
 

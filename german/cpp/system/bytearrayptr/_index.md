@@ -1,16 +1,16 @@
 ---
-title: "System::ByteArrayPtr typedef"
+title: "System::ByteArrayPtr‑Typedef"
 linktitle: "ByteArrayPtr"
 second_title: "Aspose.Font für C++"
-description: "System::ByteArrayPtr typedef. Ein Alias für ein Smart-Pointer-Objekt, das auf ein Array von vorzeichenlosen 8-Bit-Ganzzahlen in C++ zeigt."
+description: "System::ByteArrayPtr‑Typedef. Ein Alias für ein Smart‑Pointer‑Objekt, das auf ein Array von vorzeichenlosen 8‑Bit‑Ganzzahlen in C++ zeigt."
 type: docs
-weight: 9900
+weight: 11100
 url: /de/cpp/system/bytearrayptr/
 ---
 ## ByteArrayPtr typedef
 
 
-Ein Alias für ein Smart‑Pointer‑Objekt, das auf ein Array von vorzeichenlosen 8‑Bit‑Integern zeigt.
+Ein Alias für ein Smart‑Pointer‑Objekt, das auf ein Array von vorzeichenlosen 8‑Bit‑Ganzzahlen zeigt.
 
 ```cpp
 typedef System::ArrayPtr<uint8_t> System::ByteArrayPtr

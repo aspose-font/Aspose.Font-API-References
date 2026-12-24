@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-Fügt der aktuellen Anforderung den Header 'Range' hinzu.
+Fügt den '[Range](../../../system/range/)'-Header zur aktuellen Anforderung hinzu.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-Fügt der aktuellen Anforderung den Header 'Range' hinzu.
+Fügt den '[Range](../../../system/range/)'-Header zur aktuellen Anforderung hinzu.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -39,8 +39,8 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rangeSpecifier | System::String | Die Einheit, in der Bereiche angegeben werden. |
-| from | int32_t | Der Anfang des Anforderungsbereichs. |
-| to | int32_t | Das Ende des Anforderungsbereichs. |
+| von | int32_t | Der Anfang des Anforderungsbereichs. |
+| bis | int32_t | Das Ende des Anforderungsbereichs. |
 
 ## Siehe auch
 

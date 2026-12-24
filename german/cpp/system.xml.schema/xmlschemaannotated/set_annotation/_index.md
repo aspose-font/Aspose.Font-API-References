@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation-Methode"
+title: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation Methode"
 linktitle: "set_Annotation"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation-Methode. Setzt die Annotations-Eigenschaft in C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated::set_Annotation Methode. Setzt die Annotation‑Eigenschaft in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemaannotated/set_annotation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaannotated/set_annotation/
 ## XmlSchemaAnnotated::set_Annotation method
 
 
-Setzt die **annotation**‑Eigenschaft.
+Setzt die **annotation**-Eigenschaft.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnnotated::set_Annotation(const SharedPtr<XmlSchemaAnnotation> &value)

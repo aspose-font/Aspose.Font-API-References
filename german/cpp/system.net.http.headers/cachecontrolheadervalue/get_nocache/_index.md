@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache method"
 linktitle: "get_NoCache"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache method. RTTI-Informationen in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_nocache/
@@ -23,7 +23,7 @@ Der Wert, der bestimmt, ob der Client eine zwischengespeicherte Antwort akzeptie
 ## Hinweise
 
 
-Gibt den Wert zurück, der bestimmt, ob der Client eine zwischengespeicherte Antwort akzeptiert.
+Ruft den Wert ab, der bestimmt, ob der Client eine zwischengespeicherte Antwort akzeptiert.
 ## Siehe auch
 
 * Class [CacheControlHeaderValue](../)

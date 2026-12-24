@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_slategray/
 ## Color::get_SlateGray method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF708090 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF708090 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_SlateGray()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SlateGray()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

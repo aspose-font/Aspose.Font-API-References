@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Schemas-Methode"
-linktitle: "Schemas"
+title: "System::Xml::Schema::XmlSchemaSet::Schemas method"
+linktitle: "Schemata"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::Schemas-Methode. Gibt eine Sammlung aller XML Schema Definition Language (XSD)-Schemata im XmlSchemaSet in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSet::Schemas method. Gibt eine Sammlung aller XML Schema-Definitionssprache (XSD)-Schemata im XmlSchemaSet in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml.schema/xmlschemaset/schemas/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaset/schemas/
 ## XmlSchemaSet::Schemas() method
 
 
-Gibt eine Sammlung aller XML [Schema](../../) Definition Language (XSD)-Schemata im [XmlSchemaSet](../) zurück.
+Gibt eine Sammlung aller XML [Schema](../../)-Definitionssprache (XSD)-Schemata im [XmlSchemaSet](../) zurück.
 
 ```cpp
 SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas()
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema
 
 ### ReturnValue
 
-Ein IList-Objekt, das alle Schemata enthält, die zum [XmlSchemaSet](../) hinzugefügt wurden. Wenn dem [XmlSchemaSet](../) keine Schemata hinzugefügt wurden, wird eine leere Sammlung zurückgegeben.
+Ein IList-Objekt, das alle Schemata enthält, die dem [XmlSchemaSet](../) hinzugefügt wurden. Wenn dem [XmlSchemaSet](../) keine Schemata hinzugefügt wurden, wird eine leere Sammlung zurückgegeben.
 
 ## Siehe auch
 
@@ -32,7 +32,7 @@ Ein IList-Objekt, das alle Schemata enthält, die zum [XmlSchemaSet](../) hinzug
 ## XmlSchemaSet::Schemas(String) method
 
 
-Gibt eine Sammlung aller XML [Schema](../../) Definition Language (XSD)-Schemata im [XmlSchemaSet](../) zurück, die zum angegebenen Namespace gehören.
+Gibt eine Sammlung aller XML [Schema](../../)-Definitionssprache (XSD)-Schemata im [XmlSchemaSet](../) zurück, die zum angegebenen Namespace gehören.
 
 ```cpp
 SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas(String targetNamespace)
@@ -41,11 +41,11 @@ SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| targetNamespace | String | Die **targetNamespace**-Eigenschaft des Schemas. |
+| targetNamespace | String | Die Eigenschaft **targetNamespace** des Schemas. |
 
 ### ReturnValue
 
-Ein IList-Objekt, das alle Schemata enthält, die zum [XmlSchemaSet](../) hinzugefügt wurden und zum angegebenen Namespace gehören. Wenn dem [XmlSchemaSet](../) keine Schemata hinzugefügt wurden, wird eine leere Sammlung zurückgegeben.
+Ein IList-Objekt, das alle Schemata enthält, die dem [XmlSchemaSet](../) hinzugefügt wurden und zum angegebenen Namespace gehören. Wenn dem [XmlSchemaSet](../) keine Schemata hinzugefügt wurden, wird eine leere Sammlung zurückgegeben.
 
 ## Siehe auch
 

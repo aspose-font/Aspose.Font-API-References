@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::get_Location-Methode"
+title: "System::Drawing::RectangleF::get_Location Methode"
 linktitle: "get_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::get_Location-Methode. Gibt eine Instanz der PointF-Klasse zurück, die den Ort der oberen linken Ecke des durch das aktuelle Objekt dargestellten Rechtecks in C++ angibt."
+description: "System::Drawing::RectangleF::get_Location Methode. Gibt eine Instanz der PointF-Klasse zurück, die den Ort der oberen linken Ecke des durch das aktuelle Objekt dargestellten Rechtecks in C++ angibt."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/rectanglef/get_location/

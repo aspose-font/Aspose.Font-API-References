@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_defaultwebproxy/
 ## WebRequest::set_DefaultWebProxy method
 
 
-Legt den globalen HTTP-Proxy fest.
+Setzt den globalen HTTP‑Proxy.
 
 ```cpp
 static void System::Net::WebRequest::set_DefaultWebProxy(System::SharedPtr<IWebProxy> value)

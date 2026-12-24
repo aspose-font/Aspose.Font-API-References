@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_NameTable Methode"
+title: "System::Xml::XmlReader::get_NameTable-Methode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::get_NameTable Methode. Wenn in einer abgeleiteten Klasse überschrieben, wird das mit dieser Implementierung verbundene XmlNameTable in C++ abgerufen."
+description: "System::Xml::XmlReader::get_NameTable-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie die XmlNameTable, die mit dieser Implementierung in C++ verknüpft ist."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmlreader/get_nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_nametable/
 ## XmlReader::get_NameTable method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, wird das mit dieser Implementierung verbundene [XmlNameTable](../../xmlnametable/) abgerufen.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, liefert sie die [XmlNameTable](../../xmlnametable/), die mit dieser Implementierung verknüpft ist.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
 
 ### ReturnValue
 
-Der [XmlNameTable](../../xmlnametable/) ermöglicht es Ihnen, die atomisierte Version einer Zeichenkette innerhalb des Knotens zu erhalten.
+Die [XmlNameTable](../../xmlnametable/) ermöglicht es Ihnen, die atomisierte Version einer Zeichenkette innerhalb des Knotens zu erhalten.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/texturebrush/texturebrush/
 ## TextureBrush::TextureBrush(const SharedPtr\<Image\>\&, Drawing2D::WrapMode, Rectangle) constructor
 
 
-Erstellt eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
+Konstruiert eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
 
 ```cpp
 System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawing2D::WrapMode wrap_mode, Rectangle dst_rect)
@@ -21,7 +21,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Ein Bild, das vom Pinsel verwendet wird, um das Innere einer Form zu füllen |
 | wrap_mode | Drawing2D::WrapMode | Gibt an, wie das Pinselobjekt gekachelt wird |
-| dst_rect | Rechteck | Gibt das Begrenzungsrechteck für den Pinsel an |
+| dst_rect | Rectangle | Gibt das Begrenzungsrechteck für den Pinsel an |
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 ## TextureBrush::TextureBrush(const SharedPtr\<Image\>\&, Drawing2D::WrapMode, RectangleF) constructor
 
 
-Erstellt eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
+Konstruiert eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
 
 ```cpp
 System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawing2D::WrapMode wrap_mode, RectangleF dst_rect)
@@ -60,7 +60,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 ## TextureBrush::TextureBrush(const SharedPtr\<Image\>\&, Drawing2D::WrapMode) constructor
 
 
-Erstellt eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
+Konstruiert eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
 
 ```cpp
 System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawing2D::WrapMode wrap_mode=Drawing2D::WrapMode::Tile)
@@ -83,7 +83,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 ## TextureBrush::TextureBrush(const SharedPtr\<Image\>\&, Rectangle, const SharedPtr\<Imaging::ImageAttributes\>\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
+Konstruiert eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
 
 ```cpp
 System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Rectangle dst_rect, const SharedPtr<Imaging::ImageAttributes> &image_attrs=nullptr)
@@ -93,7 +93,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Ein Bild, das vom Pinsel verwendet wird, um das Innere einer Form zu füllen |
-| dst_rect | Rechteck | Gibt das Begrenzungsrechteck für den Pinsel an |
+| dst_rect | Rectangle | Gibt das Begrenzungsrechteck für den Pinsel an |
 | image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Die Bildeigenschaften |
 
 ## Siehe auch
@@ -108,7 +108,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 ## TextureBrush::TextureBrush(const SharedPtr\<Image\>\&, RectangleF, const SharedPtr\<Imaging::ImageAttributes\>\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
+Konstruiert eine neue Instanz der Klasse [TextureBrush](../), die das angegebene Bild verwendet.
 
 ```cpp
 System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, RectangleF dst_rect, const SharedPtr<Imaging::ImageAttributes> &image_attrs=nullptr)
