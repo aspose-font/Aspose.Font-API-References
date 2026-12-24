@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Collections::Generic::LinkedList::Enumerator"
-linktitle: "Énumérateur"
+title: "System::Collections::Generic::LinkedList::Enumerator classe"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::LinkedList::Enumerator. Énumérateur pour parcourir la liste chaînée en C++."
+description: "System::Collections::Generic::LinkedList::Enumerator classe. Énumérateur pour parcourir la liste chaînée en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.collections.generic/linkedlist/enumerator/
@@ -23,7 +23,7 @@ class Enumerator : public virtual System::Object,
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<LinkedList\<T\>\>\&) | Crée un énumérateur. |
 | [get_Current](./get_current/)() const override | Obtient l'élément actuel. |
-| [MoveNext](./movenext/)() override | Pointe l'énumérateur vers l'élément suivant (le cas échéant). |
+| [MoveNext](./movenext/)() override | Déplace l'énumérateur vers l'élément suivant (le cas échéant). |
 ## Voir aussi
 
 * Class [Object](../../../system/object/)

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sorteddictionary/crbegin/
 ## SortedDictionary::crbegin method
 
 
-Obtient un itérateur inverse vers le dernier élément const de la collection (premier en sens inverse).
+Obtient un itérateur inverse vers le dernier élément const-qualified de la collection (premier en sens inverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers le dernier élément const-qualifié de la map (premier en sens inverse).
+Un itérateur inverse pointant vers le dernier élément const-qualifié du map (premier en sens inverse).
 
 ## Voir aussi
 

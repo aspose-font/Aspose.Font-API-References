@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::ConvertTo méthode"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::EnumConverter::ConvertTo méthode. Effectue la conversion de type réelle ; non implémenté en C++."
+description: "Méthode System::ComponentModel::EnumConverter::ConvertTo. Effectue la conversion de type réelle ; non implémentée en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.componentmodel/enumconverter/convertto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.componentmodel/enumconverter/convertto/
 ## EnumConverter::ConvertTo method
 
 
-Effectue la conversion réelle de type ; non implémenté.
+Effectue la conversion de type réelle ; non implémenté.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::EnumConverter::ConvertTo(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType) override

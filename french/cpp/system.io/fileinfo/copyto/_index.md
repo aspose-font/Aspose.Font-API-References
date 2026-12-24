@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::CopyTo méthode"
+title: "Méthode System::IO::FileInfo::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::CopyTo méthode. Copie le fichier représenté par l'objet actuel vers l'emplacement spécifié. Si le fichier de destination existe déjà, la copie échoue en C++."
+description: "Méthode System::IO::FileInfo::CopyTo. Copie le fichier représenté par l'objet actuel vers l'emplacement spécifié. Si le fichier de destination existe déjà, la copie échoue en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io/fileinfo/copyto/
@@ -45,7 +45,7 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | destFileName | const String\& | Le nom du fichier de destination |
-| écraser | bool | Vrai si le fichier de destination existant doit être écrasé, faux si la copie doit échouer lorsque le fichier de destination existe déjà |
+| overwrite | bool | Vrai si le fichier de destination existant doit être écrasé, faux si la copie doit échouer lorsque le fichier de destination existe déjà |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference< T >::SetTarget méthode"
+title: "Méthode SetTarget de System::WeakReference< T >"
 linktitle: "SetTarget"
 second_title: "Aspose.Font pour C++"
-description: "System::WeakReference< T >::SetTarget méthode. Définit l'objet (la cible) référencé par l'objet WeakReference actuel en C++."
+description: "Méthode SetTarget de System::WeakReference< T >. Définit l'objet (la cible) référencé par l'objet WeakReference actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/weakreference_t_/settarget/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_CreationTimeUtc méthode"
+title: "Méthode System::IO::FileSystemInfo::set_CreationTimeUtc"
 linktitle: "set_CreationTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileSystemInfo::set_CreationTimeUtc méthode. Définit l'heure de création de l'entité représentée par l'objet actuel en temps UTC dans C++."
+description: "Méthode System::IO::FileSystemInfo::set_CreationTimeUtc. Définit l'heure de création de l'entité représentée par l'objet actuel en temps UTC dans C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.io/filesysteminfo/set_creationtimeutc/

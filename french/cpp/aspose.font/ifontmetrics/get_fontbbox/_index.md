@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontMetrics::get_FontBBox"
+title: "Aspose::Font::IFontMetrics::get_FontBBox méthode"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::get_FontBBox méthode. Obtient la boîte englobante du Font en C++."
+description: "Aspose::Font::IFontMetrics::get_FontBBox méthode. Obtient la boîte englobante de la police en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font/ifontmetrics/get_fontbbox/

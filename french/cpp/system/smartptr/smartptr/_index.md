@@ -2,38 +2,11 @@
 title: "Constructeur System::SmartPtr::SmartPtr"
 linktitle: "SmartPtr"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::SmartPtr::SmartPtr. Convertit le type du tableau référencé en créant un nouveau tableau d’un type différent. Utile si en C# il existe un cast de tableau qui n’est pas supporté en C++."
+description: "Constructeur System::SmartPtr::SmartPtr. Construit un SmartPtr qui partage les informations de propriété avec la valeur initiale de ptr, mais détient un pointeur p non lié et non géré en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/smartptr/smartptr/
 ---
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>\&, SmartPtrMode) constructor
-
-
-Convertit le type du tableau référencé en créant un nouveau tableau d'un type différent. Utile si, en C#, il existe un transtypage de tableau qui n'est pas supporté en C++.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| Y | Type du tableau source. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| src | const SmartPtr\<Array\<Y\>\>\& | Pointeur vers le tableau à copier, mais avec un type d’éléments différent. |
-| mode | SmartPtrMode | Mode du pointeur. |
-
-## Voir aussi
-
-* Class [SmartPtr](../)
-* Class [Array](../../array/)
-* Enum [SmartPtrMode](../../smartptrmode/)
-* Class [SmartPtr](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## SmartPtr::SmartPtr(const SmartPtr\<P\>\&, Pointee_ *, SmartPtrMode) constructor
 
 
@@ -46,13 +19,12 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const SmartPtr\<P\>\& | Un autre pointeur intelligent pour partager la propriété avec celui d’origine. |
+| ptr | const SmartPtr\<P\>\& | Un autre pointeur intelligent pour partager la propriété provenant de. |
 | p | Pointee_ * | Pointeur vers un objet à gérer. |
 | mode | SmartPtrMode | Mode du pointeur. |
 
 ## Voir aussi
 
-* Class [SmartPtr](../)
 * Typedef [Pointee_](../pointee_/)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
@@ -61,7 +33,7 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 ## SmartPtr::SmartPtr(const SmartPtr\<Q\>\&, SmartPtrMode) constructor
 
 
-La copie construit un objet [SmartPtr](../). Les deux pointeurs pointent vers le même objet par la suite. Effectue la conversion de type si autorisée.
+Construit par copie un objet [SmartPtr](../). Les deux pointeurs pointent ensuite vers le même objet. Effectue une conversion de type si autorisée.
 
 ```cpp
 template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -70,7 +42,7 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Type de l’objet pointé par x. |
+| Q | Type de l'objet pointé par x. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -79,7 +51,6 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 
 ## Voir aussi
 
-* Class [SmartPtr](../)
 * Enum [SmartPtrMode](../../smartptrmode/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
@@ -87,7 +58,7 @@ template<class Q,typename> System::SmartPtr<T>::SmartPtr(const SmartPtr<Q> &x, S
 ## SmartPtr::SmartPtr(const SmartPtr_\&, SmartPtrMode) constructor
 
 
-La copie construit un objet [SmartPtr](../). Les deux pointeurs pointent vers le même objet par la suite.
+Construit par copie un objet [SmartPtr](../). Les deux pointeurs pointent ensuite vers le même objet.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(const SmartPtr_ &ptr, SmartPtrMode mode=SmartPtrMode::Shared)
@@ -150,7 +121,7 @@ System::SmartPtr<T>::SmartPtr(Pointee_ *object, SmartPtrMode mode=SmartPtrMode::
 ## SmartPtr::SmartPtr(SmartPtr_\&&, SmartPtrMode) constructor
 
 
-Le déplacement construit un objet [SmartPtr](../). En pratique, échange deux pointeurs, s'ils sont tous deux du même mode. x peut devenir inutilisable après l'appel.
+Construit par déplacement un objet [SmartPtr](../). Effectivement, échange deux pointeurs s'ils sont tous deux du même mode. x peut être inutilisable après l'appel.
 
 ```cpp
 System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Shared) noexcept

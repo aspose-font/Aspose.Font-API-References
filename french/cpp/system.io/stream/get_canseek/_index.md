@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stream/get_canseek/
 ## Stream::get_CanSeek method
 
 
-Détermine si le flux prend en charge le repositionnement.
+Détermine si le flux prend en charge le positionnement.
 
 ```cpp
 virtual bool System::IO::Stream::get_CanSeek() const =0

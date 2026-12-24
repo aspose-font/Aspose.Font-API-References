@@ -2,9 +2,9 @@
 title: "System::TypeInfo::GetInterfaces méthode"
 linktitle: "GetInterfaces"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::GetInterfaces method. Obtient toutes les interfaces implémentées ou héritées par le Type actuel en C++."
+description: "System::TypeInfo::GetInterfaces méthode. Obtient toutes les interfaces implémentées ou héritées par le Type actuel en C++."
 type: docs
-weight: 3700
+weight: 3900
 url: /fr/cpp/system/typeinfo/getinterfaces/
 ---
 ## TypeInfo::GetInterfaces method
@@ -19,7 +19,6 @@ ArrayPtr<TypeInfo> System::TypeInfo::GetInterfaces() const
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

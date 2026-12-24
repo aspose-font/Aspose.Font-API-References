@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::DefaultBoxedValue::GetHashCode méthode. Retourne un code de hachage pour l'objet actuel en C++."
+description: "Méthode System::DefaultBoxedValue::GetHashCode. Retourne un code de hachage pour l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/defaultboxedvalue/gethashcode/

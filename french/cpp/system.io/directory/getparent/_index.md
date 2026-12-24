@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetParent method"
 linktitle: "GetParent"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Directory::GetParent method. Retourne un pointeur partagé vers un objet DirectoryInfo représentant le répertoire parent de l'entité spécifiée en C++."
+description: "System::IO::Directory::GetParent method. Retourne un pointeur partagé vers un objet DirectoryInfo représentant le répertoire parent de l'entité spécifiée en C++"
 type: docs
 weight: 1900
 url: /fr/cpp/system.io/directory/getparent/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/getparent/
 ## Directory::GetParent method
 
 
-Retourne un pointeur partagé vers un objet [DirectoryInfo](../../directoryinfo/) représentant le répertoire parent de l'entité spécifiée.
+Retourne un pointeur partagé vers l'objet [DirectoryInfo](../../directoryinfo/) représentant le répertoire parent de l'entité spécifiée
 
 ```cpp
 static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
@@ -23,7 +23,7 @@ static DirectoryInfoPtr System::IO::Directory::GetParent(const String &path)
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet [DirectoryInfo](../../directoryinfo/) représentant le répertoire parent de l'entité spécifiée par **path**
+Un pointeur partagé vers l'objet [DirectoryInfo](../../directoryinfo/) représentant le répertoire parent de l'entité spécifiée par **path**
 
 ## Voir aussi
 

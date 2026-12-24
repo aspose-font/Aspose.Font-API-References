@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<Link
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud avant lequel insérer |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud avant lequel insérer |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | Nouveau nœud à ajouter |
 
 ## Voir aussi
@@ -41,8 +41,8 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddBef
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud avant lequel insérer |
-| élément | const T\& | Élément à ajouter |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud avant lequel insérer |
+| element | const T\& | Élément à ajouter |
 
 ### ReturnValue
 

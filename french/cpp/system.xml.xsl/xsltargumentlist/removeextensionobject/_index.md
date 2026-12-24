@@ -23,12 +23,11 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 
 ### ReturnValue
 
-L'objet avec l'URI d'espace de noms ou **nullptr** s'il n'a pas été trouvé.
+L'objet avec l'URI d'espace de noms ou **nullptr** si aucun n'a été trouvé.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

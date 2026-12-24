@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Queue::Enumerator::Enumerator constructeur"
-linktitle: "Énumérateur"
+title: "Constructeur System::Collections::Generic::Queue::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::Queue::Enumerator::Enumerator constructeur. Construit un énumérateur pointant vers une file spécifique en C++."
+description: "Constructeur System::Collections::Generic::Queue::Enumerator::Enumerator. Construit un énumérateur pointant vers une file d'attente spécifique en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/queue/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::Queue<T>::Enumerator::Enumerator(const ThisPtr &da
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| data | const ThisPtr\& | [Queue](../../) à pointer vers. |
+| data | const ThisPtr\& | [Queue](../../) pour pointer vers. |
 
 ## Voir aussi
 

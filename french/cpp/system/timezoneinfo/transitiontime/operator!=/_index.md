@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::TimeZoneInfo::TransitionTime::operator!="
+title: "System::TimeZoneInfo::TransitionTime::operator!= méthode"
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator!= de la classe System::TimeZoneInfo::TransitionTime en C++."
@@ -18,7 +18,6 @@ bool System::TimeZoneInfo::TransitionTime::operator!=(const TransitionTime &othe
 
 ## Voir aussi
 
-* Class [TransitionTime](../)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)
 * Namespace [System](../../../)

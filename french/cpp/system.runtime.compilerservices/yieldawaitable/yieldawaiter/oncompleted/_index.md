@@ -10,7 +10,7 @@ url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompl
 ## YieldAwaiter::OnCompleted method
 
 
-Planifie l'action de continuation pour lorsque l'opération de yield se termine.
+Planifie l'action de continuation lorsque l'opération de yield se termine.
 
 ```cpp
 void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted(const Action<> &continuation)

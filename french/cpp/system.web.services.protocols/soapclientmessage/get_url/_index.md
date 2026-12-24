@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapclientmessage/get_url/
 ## SoapClientMessage::get_Url method
 
 
-Retourne l'URL du service XML [Web](../../../system.web/).
+Retourne l'URL du service [Web](../../../system.web/) XML.
 
 ```cpp
 String System::Web::Services::Protocols::SoapClientMessage::get_Url() override
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapClientMessage::get_Url() override
 
 ### ReturnValue
 
-L'URL du service XML [Web](../../../system.web/).
+L'URL du service [Web](../../../system.web/) XML.
 
 ## Voir aussi
 

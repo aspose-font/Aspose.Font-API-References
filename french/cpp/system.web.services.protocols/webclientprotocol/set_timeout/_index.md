@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/webclientprotocol/set_timeout/
 ## WebClientProtocol::set_Timeout method
 
 
-Définit la durée d'attente avant l'expiration de la requête.
+Définit la durée d'attente avant que la requête n'expire.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_Timeout(int32_t value)

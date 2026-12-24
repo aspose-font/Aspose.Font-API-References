@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::operator= méthode"
+title: "Méthode System::TimeSpan::operator="
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::TimeSpan::operator= méthode. Définit l'intervalle de temps représenté par l'objet TimeSpan spécifié sur l'objet TimeSpan actuel en C++."
+description: "Méthode System::TimeSpan::operator=. Définit l'intervalle de temps représenté par l'objet TimeSpan spécifié sur l'objet TimeSpan actuel en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/timespan/operator=/
@@ -23,7 +23,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

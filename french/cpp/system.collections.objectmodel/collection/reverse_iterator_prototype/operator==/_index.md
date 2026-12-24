@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator=="
+title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator== de la classe System::Collections::ObjectModel::Collection::reverse_iterator_prototype en C++."
@@ -18,7 +18,6 @@ bool System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype
 
 ## Voir aussi
 
-* Class [reverse_iterator_prototype](../)
 * Class [reverse_iterator_prototype](../)
 * Class [Collection](../../)
 * Namespace [System::Collections::ObjectModel](../../../)

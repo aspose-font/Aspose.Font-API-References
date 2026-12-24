@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::AddMonths méthode"
-linktitle: "AjouterMois"
+linktitle: "AddMonths"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::AddMonths méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de mois en C++."
+description: "System::DateTime::AddMonths méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de mois spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/datetime/addmonths/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/addmonths/
 ## DateTime::AddMonths method
 
 
-Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de mois.
+Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de mois spécifié.
 
 ```cpp
 DateTime System::DateTime::AddMonths(int value) const
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la valeur de da
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

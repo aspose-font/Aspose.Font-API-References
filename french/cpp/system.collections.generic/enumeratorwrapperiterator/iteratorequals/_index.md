@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals méthode"
 linktitle: "IteratorEquals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals. Vérifie si deux itérateurs pointent vers le même élément en C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::IteratorEquals méthode. Vérifie si deux itérateurs pointent vers le même élément en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.generic/enumeratorwrapperiterator/iteratorequals/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::EnumeratorWrapperIterator<Element>::IteratorE
 
 ### ReturnValue
 
-Vrai si cet itérateur et **other** pointent vers le même élément, faux sinon.
+Vrai si cet itérateur et **other** pointent vers le même élément, sinon faux.
 
 ## Voir aussi
 

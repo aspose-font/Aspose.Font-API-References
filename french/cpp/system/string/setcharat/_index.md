@@ -1,10 +1,10 @@
 ---
-title: "System::String::SetCharAt méthode"
+title: "Méthode System::String::SetCharAt"
 linktitle: "SetCharAt"
 second_title: "Aspose.Font pour C++"
-description: "System::String::SetCharAt méthode. Définit le caractère à la position spécifiée en C++."
+description: "Méthode System::String::SetCharAt. Définit le caractère à la position spécifiée en C++."
 type: docs
-weight: 4200
+weight: 4300
 url: /fr/cpp/system/string/setcharat/
 ---
 ## String::SetCharAt method
@@ -19,7 +19,7 @@ String & System::String::SetCharAt(int index, char_t ch)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice où définir le caractère. |
+| index | int | [Index](../../index/) pour définir le caractère à. |
 | ch | char_t | Caractère à placer à la position spécifiée. |
 
 ### ReturnValue
@@ -28,7 +28,6 @@ Référence à soi-même.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

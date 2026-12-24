@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::get_Local"
+title: "System::TimeZoneInfo::get_Local méthode"
 linktitle: "get_Local"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::get_Local. Retourne une instance de TimeZoneInfo qui représente le fuseau horaire local en C++."
+description: "System::TimeZoneInfo::get_Local méthode. Retourne une instance de TimeZoneInfo qui représente un fuseau horaire local en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system/timezoneinfo/get_local/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/get_local/
 ## TimeZoneInfo::get_Local method
 
 
-Retourne une instance de [TimeZoneInfo](../) qui représente le fuseau horaire local.
+Retourne une instance de [TimeZoneInfo](../) qui représente un fuseau horaire local.
 
 ```cpp
 static TimeZoneInfoPtr System::TimeZoneInfo::get_Local()

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes méthode"
+title: "Méthode System::Web::HttpUtility::UrlEncodeUnicodeToBytes"
 linktitle: "UrlEncodeUnicodeToBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::HttpUtility::UrlEncodeUnicodeToBytes méthode. Encode le fragment d'URI en utilisant Unicode en C++."
+description: "Méthode System::Web::HttpUtility::UrlEncodeUnicodeToBytes. Encode le fragment URI en utilisant Unicode en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.web/httputility/urlencodeunicodetobytes/
@@ -19,11 +19,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeUnicodeToByt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment URI à encoder. |
+| str | const String\& | Fragment d'URI à encoder. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 

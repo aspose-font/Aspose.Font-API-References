@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::VectorTransformPoints"
 linktitle: "VectorTransformPoints"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints méthode. Multiplie chaque vecteur d'un tableau par la matrice représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::VectorTransformPoints. Multiplie chaque vecteur d'un tableau par la matrice représentée par l'objet actuel en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/

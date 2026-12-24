@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::Subtract"
+title: "System::DateTimeOffset::Subtract méthode"
 linktitle: "Soustraire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::Subtract. Soustrait une valeur DateTimeOffset spécifiée de l'objet actuel en C++."
+description: "System::DateTimeOffset::Subtract méthode. Soustrait une valeur DateTimeOffset spécifiée de l'objet actuel en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system/datetimeoffset/subtract/
@@ -29,7 +29,6 @@ Résultat de l'opération.
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::Subtract(TimeSpan) const method
@@ -52,7 +51,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

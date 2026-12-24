@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerator::get_Current méthode"
+title: "Méthode System::Collections::Generic::IEnumerator::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerator::get_Current méthode. Obtient l'élément actuel en C++."
+description: "Méthode System::Collections::Generic::IEnumerator::get_Current. Obtient l'élément actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/ienumerator/get_current/

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::IFont::Convert méthode"
-linktitle: "Convert"
+linktitle: "Convertir"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::IFont::Convert méthode. Convertit la police en un autre format en C++."
 type: docs
@@ -23,7 +23,7 @@ virtual System::SharedPtr<Font> Aspose::Font::IFont::Convert(Aspose::Font::FontT
 
 ### ReturnValue
 
-police convertie dans le format spécifié
+police convertie au format spécifié
 
 ## Voir aussi
 

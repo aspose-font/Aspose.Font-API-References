@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint méthode"
 linktitle: "get_CenterPoint"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint method. Obtient le point central du dégradé en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_CenterPoint méthode. Obtient le point central du dégradé en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/get_centerpoint/

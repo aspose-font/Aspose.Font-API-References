@@ -2,7 +2,7 @@
 title: "System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES méthode"
 linktitle: "ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES"
 second_title: "Aspose.Font pour C++"
-description: "System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES méthode. La chaîne est un type valeur du côté C++ qui implémente implicitement (sans héritage) certaines interfaces en C++."
+description: "System::String::ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES méthode. String est un type valeur du côté C++ qui implémente implicitement (sans héritage) certaines interfaces en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/string/asposecpp_value_type_implements_interfaces/

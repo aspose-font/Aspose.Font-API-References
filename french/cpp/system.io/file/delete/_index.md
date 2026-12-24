@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::Delete"
+title: "System::IO::File::Delete méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::Delete. Supprime le fichier ou le répertoire spécifié en C++."
+description: "System::IO::File::Delete method. Supprime le fichier ou le répertoire spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/file/delete/

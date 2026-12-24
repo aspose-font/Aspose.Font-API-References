@@ -1,5 +1,5 @@
 ---
-title: "Constructeur System::Guid::Guid"
+title: "constructeur System::Guid::Guid"
 linktitle: "Guid"
 second_title: "Aspose.Font pour C++"
 description: "Constructeur System::Guid::Guid. Construit un objet qui représente un GUID composé de tous les zéros en C++."
@@ -24,7 +24,7 @@ System::Guid::Guid()
 ## Guid::Guid(const ArrayPtr\<uint8_t\>\&) constructor
 
 
-Construit un objet qui représente un GUID spécifié sous forme de tableau de valeurs entières non signées de 8 bits.
+Construit un objet qui représente un GUID spécifié sous forme d'un tableau de valeurs entières non signées de 8 bits.
 
 ```cpp
 System::Guid::Guid(const ArrayPtr<uint8_t> &b)
@@ -58,7 +58,6 @@ System::Guid::Guid(const Guid &guid)
 ## Voir aussi
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Guid::Guid(const String\&) constructor
@@ -84,7 +83,7 @@ System::Guid::Guid(const String &g)
 ## Guid::Guid(const System::Details::ArrayView\<uint8_t\>\&) constructor
 
 
-Construit un objet qui représente un GUID spécifié sous forme de vue de tableau de valeurs entières non signées de 8 bits.
+Construit un objet qui représente un GUID spécifié sous forme d'une vue de tableau de valeurs entières non signées de 8 bits.
 
 ```cpp
 System::Guid::Guid(const System::Details::ArrayView<uint8_t> &b)

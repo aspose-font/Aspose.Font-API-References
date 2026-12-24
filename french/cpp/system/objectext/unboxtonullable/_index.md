@@ -1,16 +1,16 @@
 ---
-title: "méthode System::ObjectExt::UnboxToNullable"
+title: "System::ObjectExt::UnboxToNullable méthode"
 linktitle: "UnboxToNullable"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::ObjectExt::UnboxToNullable. Déballe l’objet en type nullable en C++."
+description: "System::ObjectExt::UnboxToNullable méthode. Désencapsule l'objet en type nullable en C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /fr/cpp/system/objectext/unboxtonullable/
 ---
 ## ObjectExt::UnboxToNullable method
 
 
-Déboîte l'objet en type nullable.
+Déboxe l'objet en type nullable.
 
 ```cpp
 template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const SmartPtr<Object> &obj, bool safe=true)
@@ -24,11 +24,11 @@ template<class T> static Nullable<T> System::ObjectExt::UnboxToNullable(const Sm
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | obj | const SmartPtr\<Object\>\& | [Object](../../object/) à déballer. |
-| sûr | bool | Si vrai, renvoie nullptr en cas d'échec, sinon lève InvalidCastException. |
+| sûr | bool | Si vrai, renvoie nullptr en cas d'échec, sinon lance InvalidCastException. |
 
 ### ReturnValue
 
-Valeur nullable non emballée (peut être nulle).
+Valeur nullable non encapsulée (peut être nulle).
 
 ## Voir aussi
 

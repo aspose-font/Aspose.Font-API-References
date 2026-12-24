@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sorteddictionary/const_reverse_iterator/
 ## const_reverse_iterator typedef
 
 
-Type d'itérateur inverse const.
+Type d'itérateur inverse constant.
 
 ```cpp
 typedef map_t::const_reverse_iterator System::Collections::Generic::SortedDictionary< TKey, TValue >::const_reverse_iterator

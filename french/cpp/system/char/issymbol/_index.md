@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::IsSymbol"
+title: "System::Char::IsSymbol méthode"
 linktitle: "IsSymbol"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::IsSymbol. Détermine si le caractère spécifié est classé comme caractère symbole en C++."
+description: "System::Char::IsSymbol méthode. Détermine si le caractère spécifié est classé comme un caractère symbole en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system/char/issymbol/
@@ -23,7 +23,7 @@ static bool System::Char::IsSymbol(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un caractère symbole, sinon - faux
+Vrai si le caractère spécifié est un caractère symbole, sinon - false
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsSymbol(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un caractère symbole, sinon - faux
+Vrai si le caractère à l'index spécifié est un caractère symbole, sinon - false
 
 ## Voir aussi
 

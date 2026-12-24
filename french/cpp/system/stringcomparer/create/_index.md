@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::Create"
-linktitle: "Créer"
+title: "System::StringComparer::Create method"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::Create. Crée un comparateur spécifique à une culture en C++."
+description: "System::StringComparer::Create method. Crée un comparateur spécifique à la culture en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/stringcomparer/create/

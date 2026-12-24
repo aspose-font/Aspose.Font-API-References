@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MaxOffset champ"
+title: "Champ System::DateTimeOffset::MaxOffset"
 linktitle: "MaxOffset"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::MaxOffset field. Obtient le décalage maximal en ticks en C++."
+description: "Champ System::DateTimeOffset::MaxOffset. Obtient le décalage maximal en ticks en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system/datetimeoffset/maxoffset/

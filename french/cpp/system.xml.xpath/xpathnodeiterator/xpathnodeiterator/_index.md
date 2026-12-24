@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::XPath::XPathNodeIterator::XPathNodeIterator"
+title: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator constructor"
 linktitle: "XPathNodeIterator"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::XPath::XPathNodeIterator::XPathNodeIterator. Initialise une nouvelle instance de la classe XPathNodeIterator en C++."
+description: "System::Xml::XPath::XPathNodeIterator::XPathNodeIterator constructor. Initialise une nouvelle instance de la classe XPathNodeIterator en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xpath/xpathnodeiterator/xpathnodeiterator/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoderreplacementfallbackbuffer/getnextchar/
 ## EncoderReplacementFallbackBuffer::GetNextChar method
 
 
-Obtient le caractère disponible suivant.
+Obtient le caractère suivant disponible.
 
 ```cpp
 virtual char_t System::Text::EncoderReplacementFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderReplacementFallbackBuffer::GetNextChar() ove
 
 ### ReturnValue
 
-Caractère suivant dans la chaîne de remplacement ou 0x00 s'il est lu jusqu'à la fin.
+Caractère suivant dans la chaîne de remplacement ou 0x00 s'il a été lu jusqu'à la fin.
 
 ## Voir aussi
 

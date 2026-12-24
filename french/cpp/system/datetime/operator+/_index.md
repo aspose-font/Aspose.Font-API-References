@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::operator+ méthode"
-linktitle: "opérateur+"
+title: "Méthode System::DateTime::operator+"
+linktitle: "operator+"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::operator+ méthode. Retourne une nouvelle instance de la classe DateTime qui représente la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié en C++."
+description: "Méthode System::DateTime::operator+. Retourne une nouvelle instance de la classe DateTime qui représente la valeur de date et d'heure correspondant à la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system/datetime/operator+/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/operator+/
 ## DateTime::operator+ method
 
 
-Retourne une nouvelle instance de la classe [DateTime](../) qui représente la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié.
+Retourne une nouvelle instance de la classe [DateTime](../) qui représente la valeur de date et d'heure correspondant à la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié.
 
 ```cpp
 DateTime System::DateTime::operator+(TimeSpan value) const
@@ -23,11 +23,10 @@ DateTime System::DateTime::operator+(TimeSpan value) const
 
 ### ReturnValue
 
-Une nouvelle instance de la classe [DateTime](../) qui représente la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et **value**.
+Une nouvelle instance de la classe [DateTime](../) qui représente la valeur de date et d'heure correspondant à la somme de la valeur représentée par l'objet actuel et **value**.
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

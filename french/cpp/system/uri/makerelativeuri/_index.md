@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Uri::MakeRelativeUri"
+title: "System::Uri::MakeRelativeUri méthode"
 linktitle: "MakeRelativeUri"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Uri::MakeRelativeUri. Détermine la différence entre les URI représentés par l'objet actuel et les objets Uri spécifiés en C++."
+description: "System::Uri::MakeRelativeUri méthode. Détermine la différence entre les URI représentés par l'objet actuel et les objets Uri spécifiés en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system/uri/makerelativeuri/
@@ -28,7 +28,6 @@ Si le nom d'hôte et le schéma des URI représentés par l'objet actuel et **to
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

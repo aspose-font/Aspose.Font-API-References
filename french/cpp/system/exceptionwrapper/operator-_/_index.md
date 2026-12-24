@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::ExceptionWrapper::operator->"
+title: "System::ExceptionWrapper::operator-> méthode"
 linktitle: "operator->"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ExceptionWrapper::operator->. Permet d'accéder aux membres de l'objet Exception en C++."
+description: "System::ExceptionWrapper::operator-> méthode. Permet d'accéder aux membres de l'objet Exception en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/exceptionwrapper/operator-_/

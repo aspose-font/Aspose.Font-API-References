@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::Ftp::DeleteFile champ"
-linktitle: "SupprimerFichier"
+linktitle: "DeleteFile"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::WebRequestMethods::Ftp::DeleteFile champ. La représentation sous forme de chaîne de la méthode ''DELE'' du FTP en C++."
 type: docs

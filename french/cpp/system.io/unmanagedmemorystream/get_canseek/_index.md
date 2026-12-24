@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::UnmanagedMemoryStream::get_CanSeek"
+title: "System::IO::UnmanagedMemoryStream::get_CanSeek method"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::UnmanagedMemoryStream::get_CanSeek. Détermine si le flux prend en charge la recherche en C++."
+description: "System::IO::UnmanagedMemoryStream::get_CanSeek method. Détermine si le flux supporte le repositionnement en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.io/unmanagedmemorystream/get_canseek/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/unmanagedmemorystream/get_canseek/
 ## UnmanagedMemoryStream::get_CanSeek method
 
 
-Détermine si le flux prend en charge le repositionnement.
+Détermine si le flux prend en charge le positionnement.
 
 ```cpp
 virtual bool System::IO::UnmanagedMemoryStream::get_CanSeek() const override

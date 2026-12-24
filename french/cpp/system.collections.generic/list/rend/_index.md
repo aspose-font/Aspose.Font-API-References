@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::rend method"
+title: "Méthode System::Collections::Generic::List::rend"
 linktitle: "rend"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::rend method. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
+description: "Méthode System::Collections::Generic::List::rend. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.collections.generic/list/rend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/rend/
 ## List::rend() const method
 
 
-Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const.
+Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const-qualified.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::rend() const noexcept

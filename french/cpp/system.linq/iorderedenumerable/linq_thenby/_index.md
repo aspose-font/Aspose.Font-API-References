@@ -19,7 +19,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)
@@ -36,7 +35,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 
 | Paramètre | Description |
 | --- | --- |
-| Clé | Le type de la clé renvoyée par keySelector. |
+| Key | Le type de la clé renvoyée par keySelector. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -49,7 +48,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

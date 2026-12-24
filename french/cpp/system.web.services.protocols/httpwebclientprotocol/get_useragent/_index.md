@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UserAgent méthode"
-linktitle: "obtenir_UserAgent"
+linktitle: "get_UserAgent"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UserAgent méthode. Obtient une valeur de l'en-tête ''User-Agent'' en C++."
 type: docs

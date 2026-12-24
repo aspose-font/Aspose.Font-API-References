@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::get_Utc"
+title: "System::TimeZoneInfo::get_Utc méthode"
 linktitle: "get_Utc"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::get_Utc. Retourne une instance de TimeZoneInfo qui représente un fuseau horaire UTC en C++."
+description: "System::TimeZoneInfo::get_Utc méthode. Retourne une instance de TimeZoneInfo qui représente un fuseau horaire UTC en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/timezoneinfo/get_utc/

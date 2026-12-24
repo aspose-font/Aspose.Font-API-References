@@ -2,7 +2,7 @@
 title: "System::Collections::InvalidatableTracker::InvalidatableTracker constructeur"
 linktitle: "InvalidatableTracker"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::InvalidatableTracker::InvalidatableTracker constructeur. Construit un objet de suivi en C++."
+description: "System::Collections::InvalidatableTracker::InvalidatableTracker constructeur. Construit un objet suiveur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/invalidatabletracker/invalidatabletracker/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/invalidatabletracker/invalidatabletracker/
 ## InvalidatableTracker::InvalidatableTracker constructor
 
 
-Construit un objet suiveur.
+Construit un objet traqueur.
 
 ```cpp
 System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *invalidator)
@@ -19,7 +19,7 @@ System::Collections::InvalidatableTracker::InvalidatableTracker(Invalidatable *i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| invalidator | Invalidatable * | Un objet [Invalidatable](../../invalidatable/), qui doit être suivi |
+| invalidator | Invalidatable * | Un objet [Invalidatable](../../invalidatable/) qui doit être suivi |
 
 ## Voir aussi
 

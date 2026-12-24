@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Open méthode"
-linktitle: "Ouvrir"
+title: "Méthode System::IO::File::Open"
+linktitle: "Open"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::Open méthode. Ouvre le fichier spécifié dans le mode spécifié pour la lecture et l'écriture sans partage en C++."
+description: "Méthode System::IO::File::Open. Ouvre le fichier spécifié dans le mode spécifié pour la lecture et l'écriture sans partage en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.io/file/open/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/open/
 ## File::Open(const String\&, FileMode) method
 
 
-Ouvre le fichier spécifié dans le mode spécifié pour la lecture et l'écriture sans partage.
+Ouvre le fichier spécifié dans le mode spécifié pour la lecture et l'écriture, sans partage.
 
 ```cpp
 static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
@@ -24,7 +24,7 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 
 ### ReturnValue
 
-Un objet [FileStream](../../filestream/) associé au fichier ouvert.
+Un objet [FileStream](../../filestream/) associé au fichier ouvert
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 ### ReturnValue
 
-Un objet [FileStream](../../filestream/) associé au fichier ouvert.
+Un objet [FileStream](../../filestream/) associé au fichier ouvert
 
 ## Voir aussi
 

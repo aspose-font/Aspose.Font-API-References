@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::TraceListener::Fail méthode"
+title: "Méthode System::Diagnostics::TraceListener::Fail"
 linktitle: "Fail"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::TraceListener::Fail méthode. Écrit le message d'échec dans le débogueur en C++."
+description: "Méthode System::Diagnostics::TraceListener::Fail. Écrit un message d'échec dans le débogueur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.diagnostics/tracelistener/fail/

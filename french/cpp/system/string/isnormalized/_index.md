@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsNormalized méthode"
+title: "Méthode System::String::IsNormalized"
 linktitle: "IsNormalized"
 second_title: "Aspose.Font pour C++"
-description: "System::String::IsNormalized méthode. Vérifie si la chaîne Unicode est normalisée en utilisant la forme de normalisation spécifiée en C++."
+description: "Méthode System::String::IsNormalized. Vérifie si la chaîne Unicode est normalisée en utilisant la forme de normalisation spécifiée en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system/string/isnormalized/

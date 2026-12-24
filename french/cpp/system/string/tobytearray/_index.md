@@ -1,10 +1,10 @@
 ---
-title: "méthode System::String::ToByteArray"
+title: "Méthode System::String::ToByteArray"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::ToByteArray. Convertit une chaîne ou une sous‑chaîne en tableau d’octets en C++."
+description: "Méthode System::String::ToByteArray. Convertit une chaîne ou une sous-chaîne en tableau d'octets en C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /fr/cpp/system/string/tobytearray/
 ---
 ## String::ToByteArray method
@@ -19,9 +19,9 @@ ArrayPtr<uint8_t> System::String::ToByteArray(int32_t startIndex=0, int32_t leng
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| startIndex | int32_t | Indice de début de la sous‑chaîne. |
-| longueur | int32_t | Longueur de la sous‑chaîne. |
-| LE | bool | Si vrai, encode les caractères en utilisant le petit‑endiannement ; sinon, utilisez le gros‑endiannement. |
+| startIndex | int32_t | Indice de début de la sous-chaîne. |
+| longueur | int32_t | Longueur de la sous-chaîne. |
+| LE | bool | Si vrai, encode les caractères en little endian ; sinon, utilise le big endian. |
 
 ### ReturnValue
 

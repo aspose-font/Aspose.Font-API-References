@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::ReadToEnd method"
+title: "System::IO::StreamReader::ReadToEnd méthode"
 linktitle: "ReadToEnd"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamReader::ReadToEnd method. Lit les caractères du flux jusqu'à la fin du flux en C++."
+description: "System::IO::StreamReader::ReadToEnd méthode. Lit les caractères du flux jusqu'à la fin du flux en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/streamreader/readtoend/

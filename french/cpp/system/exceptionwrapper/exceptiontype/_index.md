@@ -13,7 +13,7 @@ url: /fr/cpp/system/exceptionwrapper/exceptiontype/
 Utilisé pour les fonctions de conversion.
 
 ```cpp
-using System::ExceptionWrapper< T >::ExceptionType =  T
+using System::ExceptionWrapper< T >::ExceptionType = T
 ```
 
 ## Voir aussi

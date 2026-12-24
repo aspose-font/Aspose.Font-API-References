@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/soapclientmessage/get_oneway/
 ## SoapClientMessage::get_OneWay method
 
 
-Renvoie une valeur indiquant si un client n'attend pas que le serveur termine le traitement d'une méthode.
+Renvoie une valeur qui indique si un client n'attend pas que le serveur termine le traitement d'une méthode.
 
 ```cpp
 virtual bool System::Web::Services::Protocols::SoapClientMessage::get_OneWay()
@@ -19,7 +19,7 @@ virtual bool System::Web::Services::Protocols::SoapClientMessage::get_OneWay()
 
 ### ReturnValue
 
-Une valeur qui indique si un client n'attend pas qu'un serveur termine le traitement d'une méthode.
+Une valeur indiquant si un client n'attend pas que le serveur termine le traitement d'une méthode.
 
 ## Voir aussi
 

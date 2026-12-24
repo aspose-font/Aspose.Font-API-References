@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_Action méthode"
 linktitle: "get_Action"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Action method. Retourne une valeur de l'attribut ''SOAPAction'' en C++."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Action méthode. Renvoie une valeur de l'attribut ''SOAPAction'' en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.web.services.protocols/soapclientmessage/get_action/

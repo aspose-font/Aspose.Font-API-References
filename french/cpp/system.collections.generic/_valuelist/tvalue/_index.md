@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::_ValueList::TValue"
+title: "System::Collections::Generic::_ValueList::TValue typedef"
 linktitle: "TValue"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Collections::Generic::_ValueList::TValue. Type de valeur en C++."
+description: "System::Collections::Generic::_ValueList::TValue typedef. Type de valeur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/_valuelist/tvalue/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush constructeur"
 linktitle: "PathGradientBrush"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush constructor. Construit une nouvelle instance de la classe PathGradientBrush en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush constructeur. Crée une nouvelle instance de la classe PathGradientBrush en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/pathgradientbrush/
 ## PathGradientBrush::PathGradientBrush(const ArrayPtr\<Point\>\&, WrapMode) constructor
 
 
-Construit une nouvelle instance de la classe [PathGradientBrush](../).
+Crée une nouvelle instance de la classe [PathGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<Point> &points, WrapMode wrapMode=WrapMode::Clamp)
@@ -19,7 +19,7 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| points | const ArrayPtr\<Point\>\& | Un tableau contenant les sommets du chemin |
+| points | const ArrayPtr\<Point\>\& | Un tableau qui contient les sommets du chemin |
 | wrapMode | WrapMode | Spécifie comment les remplissages dessinés par un pinceau représenté par l'objet en cours de création doivent être carrelés |
 
 ## Voir aussi
@@ -42,12 +42,12 @@ System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const ArrayPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| points | const ArrayPtr\<PointF\>\& | Un tableau contenant les sommets du chemin |
+| points | const ArrayPtr\<PointF\>\& | Un tableau qui contient les sommets du chemin |
 | wrapMode | WrapMode | Spécifie comment les remplissages dessinés par un pinceau représenté par l'objet en cours de création doivent être carrelés |
 ## Remarques
 
 
-Construit une nouvelle instance de la classe [PathGradientBrush](../).
+Crée une nouvelle instance de la classe [PathGradientBrush](../).
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
@@ -59,7 +59,7 @@ Construit une nouvelle instance de la classe [PathGradientBrush](../).
 ## PathGradientBrush::PathGradientBrush(const SharedPtr\<GraphicsPath\>\&) constructor
 
 
-Construit une nouvelle instance de la classe [PathGradientBrush](../).
+Crée une nouvelle instance de la classe [PathGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathGradientBrush::PathGradientBrush(const SharedPtr<GraphicsPath> &path)

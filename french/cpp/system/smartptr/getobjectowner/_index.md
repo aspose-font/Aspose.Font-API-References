@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::GetObjectOwner méthode"
+title: "Méthode System::SmartPtr::GetObjectOwner"
 linktitle: "GetObjectOwner"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::GetObjectOwner méthode. Obtient l'objet référencé en C++."
+description: "Méthode System::SmartPtr::GetObjectOwner. Obtient l'objet référencé en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/smartptr/getobjectowner/

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::BitArray::Enumerator::Enumerator"
-linktitle: "Énumérateur"
+title: "System::Collections::BitArray::Enumerator::Enumerator constructeur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::BitArray::Enumerator::Enumerator. Crée un énumérateur en C++."
+description: "System::Collections::BitArray::Enumerator::Enumerator constructeur. Crée un énumérateur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/bitarray/enumerator/enumerator/
@@ -24,7 +24,6 @@ System::Collections::BitArray::Enumerator::Enumerator(const SharedPtr<BitArray> 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [BitArray](../../)
 * Class [Enumerator](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

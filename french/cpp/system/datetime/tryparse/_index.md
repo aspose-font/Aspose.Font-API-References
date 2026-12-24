@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::DateTime::TryParse"
+title: "System::DateTime::TryParse méthode"
 linktitle: "TryParse"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode TryParse de la classe System::DateTime en C++."
@@ -23,7 +23,6 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -42,13 +41,12 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Convertit la représentation sous forme de chaîne spécifiée d'une valeur date et heure en l'objet [DateTime](../) équivalent en utilisant les informations de format et le style spécifiques à la culture spécifiée.
+Convertit la représentation sous forme de chaîne spécifiée d'une valeur de date et d'heure en l'objet [DateTime](../) équivalent en utilisant les informations de format et le style spécifiques à la culture spécifiée.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -59,7 +57,7 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatP
 | --- | --- | --- |
 | s | const String\& | La représentation sous forme de chaîne d'une valeur de date et d'heure à convertir. |
 | provider | const SharedPtr\<IFormatProvider\>\& | L'objet [IFormatProvider](../../iformatprovider/) qui fournit des informations de format spécifiques à la culture. |
-| styles | Globalization::DateTimeStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en objet [DateTime](../). |
+| styles | Globalization::DateTimeStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en un objet [DateTime](../). |
 | résultat | DateTime\& | Le paramètre de sortie qui, si la conversion réussit, contient le résultat de la conversion. |
 
 ### ReturnValue
@@ -73,13 +71,12 @@ Vrai si la conversion réussit, sinon - faux.
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, DateTime\&) method
 
 
-Convertit la représentation sous forme de chaîne spécifiée d'une valeur de date et d'heure en l'objet [DateTime](../) équivalent.
+Convertit la représentation sous forme de chaîne spécifiée d’une valeur de date et d’heure en l’objet [DateTime](../) équivalent.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, DateTime &result)
@@ -99,7 +96,6 @@ Vrai si la conversion réussit, sinon - faux.
 
 * Class [String](../../string/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, std::nullptr_t, Globalization::DateTimeStyles, DateTime\&) method
@@ -115,7 +111,6 @@ static bool System::DateTime::TryParse(const String &s, std::nullptr_t, Globaliz
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

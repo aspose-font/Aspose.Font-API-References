@@ -19,7 +19,7 @@ String System::Nullable<T>::ToString() const
 
 ### ReturnValue
 
-Une représentation sous forme de chaîne de la valeur représentée par l'objet actuel ou une chaîne vide si la valeur représentée par l'objet actuel est nulle.
+Une représentation sous forme de chaîne de la valeur représentée par l'objet actuel ou une chaîne vide si la valeur représentée par l'objet actuel est nulle
 
 ## Voir aussi
 

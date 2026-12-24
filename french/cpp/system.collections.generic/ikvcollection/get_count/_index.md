@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::get_Count méthode"
+title: "méthode System::Collections::Generic::IKVCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IKVCollection::get_Count méthode. Obtient le nombre d'éléments du conteneur en C++."
+description: "méthode System::Collections::Generic::IKVCollection::get_Count. Obtient le nombre d'éléments dans le conteneur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/ikvcollection/get_count/

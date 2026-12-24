@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::ContainsKey(const key_t 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé à rechercher. |
+| key | const key_t\& | Clé à rechercher. |
 
 ### ReturnValue
 

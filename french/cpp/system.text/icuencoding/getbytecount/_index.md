@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUEncoding::GetByteCount"
+title: "System::Text::ICUEncoding::GetByteCount méthode"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUEncoding::GetByteCount. RTTI en C++."
+description: "System::Text::ICUEncoding::GetByteCount méthode. RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/icuencoding/getbytecount/

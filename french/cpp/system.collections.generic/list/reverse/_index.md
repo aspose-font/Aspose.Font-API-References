@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::List::Reverse méthode"
-linktitle: "Inverser"
+linktitle: "Reverse"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::List::Reverse méthode. Inverse l'ordre des éléments de la liste entière en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "Méthode System::IConvertible::ToSByte"
 linktitle: "ToSByte"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IConvertible::ToSByte. Convertit la valeur de cette instance en un entier signé 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToSByte. Convertit la valeur de cette instance en un entier signé 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system/iconvertible/tosbyte/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/tosbyte/
 ## IConvertible::ToSByte method
 
 
-Convertit la valeur de cette instance en un entier signé 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en un entier signé de 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
 
 ```cpp
 virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatProvider> provider)=0

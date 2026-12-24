@@ -10,7 +10,7 @@ url: /fr/cpp/system/int64/minvalue/
 ## MinValue field
 
 
-Valeur la plus petite possible.
+Valeur minimale possible.
 
 ```cpp
 static int64_t System::Int64::MinValue

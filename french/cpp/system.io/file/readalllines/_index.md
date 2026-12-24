@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadAllLines méthode"
+title: "méthode System::IO::File::ReadAllLines"
 linktitle: "ReadAllLines"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::ReadAllLines méthode. Lit le contenu du fichier texte spécifié ligne par ligne dans un tableau de chaînes en utilisant le codage de caractères spécifié en C++."
+description: "Méthode System::IO::File::ReadAllLines. Lit le contenu du fichier texte spécifié ligne par ligne dans un tableau de chaînes en utilisant le codage de caractères spécifié en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.io/file/readalllines/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/readalllines/
 ## File::ReadAllLines method
 
 
-Lit le contenu du fichier texte spécifié ligne par ligne dans un tableau de chaînes en utilisant l'encodage de caractères spécifié.
+Lit le contenu du fichier texte spécifié ligne par ligne dans un tableau de chaînes en utilisant le codage de caractères spécifié.
 
 ```cpp
 static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -20,7 +20,7 @@ static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à lire |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::begin méthode"
-linktitle: "début"
+title: "Méthode System::SmartPtr::begin"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::SmartPtr::begin. Accesseur pour la méthode begin() d’une collection sous-jacente. Ne compile que si SmartPtr_ est un type de spécialisation avec une méthode begin() en C++."
+description: "Méthode System::SmartPtr::begin. Accesseur de la méthode begin() d'une collection sous-jacente. Ne compile que si SmartPtr_ est un type spécialisé avec une méthode begin() en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/smartptr/begin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/begin/
 ## SmartPtr::begin() method
 
 
-Accesseur pour la méthode [begin()](./) d’une collection sous-jacente. Ne compile que si [SmartPtr_](../smartptr_/) est un type de spécialisation avec la méthode [begin()](./).
+Accesseur de la méthode [begin()](./) d'une collection sous-jacente. Ne compile que si [SmartPtr_](../smartptr_/) est un type spécialisé avec la méthode [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<Q>().begin()) System::SmartPtr<T>::begin()
@@ -29,7 +29,7 @@ itérateur vers le début de la collection
 ## SmartPtr::begin() const method
 
 
-Accesseur pour la méthode [begin()](./) d’une collection sous-jacente. Ne compile que si [SmartPtr_](../smartptr_/) est un type de spécialisation avec la méthode [begin()](./).
+Accesseur de la méthode [begin()](./) d'une collection sous-jacente. Ne compile que si [SmartPtr_](../smartptr_/) est un type spécialisé avec la méthode [begin()](./).
 
 ```cpp
 template<typename Q> decltype(std::declval<const Q>().begin()) System::SmartPtr<T>::begin() const

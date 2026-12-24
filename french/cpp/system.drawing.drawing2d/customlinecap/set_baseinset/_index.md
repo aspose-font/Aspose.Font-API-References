@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/set_baseinset/
 ## CustomLineCap::set_BaseInset method
 
 
-Définit la distance entre la ligne et le cap.
+Définit la distance entre la ligne et le bouchon.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::set_BaseInset(float value)

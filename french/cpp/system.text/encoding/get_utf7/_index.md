@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_UTF7 méthode"
 linktitle: "get_UTF7"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::get_UTF7 méthode. Obtient l’objet d’encodage UTF-7 standard en C++."
+description: "System::Text::Encoding::get_UTF7 méthode. Obtient l'objet d'encodage UTF-7 standard en C++."
 type: docs
 weight: 3800
 url: /fr/cpp/system.text/encoding/get_utf7/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/get_utf7/
 ## Encoding::get_UTF7 method
 
 
-Obtient l'objet d'encodage UTF-7 standard.
+Obtient l'objet d'encodage standard UTF-7.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_UTF7()

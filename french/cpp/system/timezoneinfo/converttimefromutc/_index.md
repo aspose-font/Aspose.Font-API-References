@@ -2,7 +2,7 @@
 title: "Méthode System::TimeZoneInfo::ConvertTimeFromUtc"
 linktitle: "ConvertTimeFromUtc"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::ConvertTimeFromUtc. Convertit le temps UTC en l'heure d'un fuseau horaire spécifié en C++."
+description: "Méthode System::TimeZoneInfo::ConvertTimeFromUtc. Convertit le temps UTC en temps dans un fuseau horaire spécifié en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/timezoneinfo/converttimefromutc/

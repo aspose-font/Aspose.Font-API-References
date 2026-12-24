@@ -1,10 +1,10 @@
 ---
-title: "Méthode Remove de System::Text::StringBuilder"
+title: "System::Text::StringBuilder::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Remove de System::Text::StringBuilder. Supprime un fragment du builder en C++."
+description: "System::Text::StringBuilder::Remove méthode. Supprime un fragment du StringBuilder en C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /fr/cpp/system.text/stringbuilder/remove/
 ---
 ## StringBuilder::Remove method
@@ -28,7 +28,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

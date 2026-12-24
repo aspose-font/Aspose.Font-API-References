@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::RenderingPath::MoveTo::Shift méthode"
-linktitle: "Shift"
+linktitle: "Maj"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::RenderingPath::MoveTo::Shift méthode. Effectue un déplacement selon les coordonnées x et y en C++."
 type: docs

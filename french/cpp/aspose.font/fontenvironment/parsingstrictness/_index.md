@@ -1,8 +1,8 @@
 ---
-title: "Enum Aspose::Font::FontEnvironment::ParsingStrictness"
+title: "Aspose::Font::FontEnvironment::ParsingStrictness énum"
 linktitle: "ParsingStrictness"
 second_title: "Aspose.Font pour C++"
-description: "Enum Aspose::Font::FontEnvironment::ParsingStrictness. Types de sévérité d'analyse en C++."
+description: "Aspose::Font::FontEnvironment::ParsingStrictness énum. Types de sévérité d'analyse en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font/fontenvironment/parsingstrictness/

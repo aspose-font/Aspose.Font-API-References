@@ -141,7 +141,7 @@ static int64_t System::Int64::Parse(const String &value, Globalization::NumberSt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| styles | Globalization::NumberStyles | Une combinaison bit à bit des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Un pointeur vers un objet qui contient les informations de format de chaîne. |
 
 ### ReturnValue

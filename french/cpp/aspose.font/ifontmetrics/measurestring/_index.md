@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontMetrics::MeasureString"
+title: "Aspose::Font::IFontMetrics::MeasureString méthode"
 linktitle: "MeasureString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontMetrics::MeasureString. Mesure la chaîne et renvoie la largeur de la chaîne en C++."
+description: "Aspose::Font::IFontMetrics::MeasureString méthode. Mesure la chaîne et renvoie la largeur de la chaîne en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/aspose.font/ifontmetrics/measurestring/
@@ -13,14 +13,14 @@ url: /fr/cpp/aspose.font/ifontmetrics/measurestring/
 Mesure la chaîne et renvoie la largeur de la chaîne.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::MeasureString(System::String unicode, double fontSize)=0
+virtual double Aspose::Font::IFontMetrics::MeasureString(const System::String &unicode, double fontSize)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| unicode | System::String | Chaîne Unicode. |
-| fontSize | double | Taille du [Font](../../font/). |
+| unicode | const System::String\& | Chaîne Unicode. |
+| fontSize | double | taille du [Font](../../font/). |
 
 ### ReturnValue
 

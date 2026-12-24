@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_ValueType méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::get_ValueType"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueType méthode. Retourne le type du nœud actuel en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::get_ValueType. Retourne le type du nœud actuel en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_valuetype/

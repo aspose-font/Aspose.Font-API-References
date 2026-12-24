@@ -4,7 +4,7 @@ linktitle: "get_IsFixedSize"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IList::get_IsFixedSize méthode. Vérifie si la collection a une taille fixe en C++."
 type: docs
-weight: 100
+weight: 200
 url: /fr/cpp/system.collections.generic/ilist/get_isfixedsize/
 ---
 ## IList::get_IsFixedSize method

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator~ méthode"
+title: "Méthode System::Collections::BitArray::Reference::operator~"
 linktitle: "operator~"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Reference::operator~ méthode. Inverse la valeur référencée en C++."
+description: "Méthode System::Collections::BitArray::Reference::operator~. Inverse la valeur référencée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections/bitarray/reference/operator~/

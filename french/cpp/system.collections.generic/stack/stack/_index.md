@@ -33,7 +33,7 @@ System::Collections::Generic::Stack<T>::Stack(IEnumerablePtr collection)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| collection | IEnumerablePtr | Collection dont il faut copier les éléments. |
+| collection | IEnumerablePtr | Collection à partir de laquelle copier les éléments. |
 
 ## Voir aussi
 

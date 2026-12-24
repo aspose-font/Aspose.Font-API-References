@@ -2,7 +2,7 @@
 title: "Méthode System::SmartPtr::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::operator== méthode. Vérifie si le pointeur pointe vers nullptr en C++."
+description: "Méthode System::SmartPtr::operator==. Vérifie si le pointeur pointe vers nullptr en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system/smartptr/operator==/

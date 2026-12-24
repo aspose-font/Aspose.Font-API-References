@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::UTF8Encoding constructeur"
+title: "Constructeur System::Text::UTF8Encoding::UTF8Encoding"
 linktitle: "UTF8Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF8Encoding::UTF8Encoding constructeur. Constructeur en C++."
+description: "Constructeur System::Text::UTF8Encoding::UTF8Encoding. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/utf8encoding/utf8encoding/

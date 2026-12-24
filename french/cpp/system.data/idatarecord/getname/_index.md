@@ -19,7 +19,7 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | const int32_t | Index pour obtenir le nom du champ. |
+| index | const int32_t | [Index](../../../system/index/) pour obtenir le nom du champ à. |
 
 ### ReturnValue
 

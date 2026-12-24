@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::Generic::_ValueList::_ValueList"
+title: "System::Collections::Generic::_ValueList::_ValueList constructeur"
 linktitle: "_ValueList"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::_ValueList::_ValueList. Initialise la collection en référant le dictionnaire spécifié en C++."
+description: "System::Collections::Generic::_ValueList::_ValueList constructeur. Initialise la collection en référant le dictionnaire spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/_valuelist/_valuelist/

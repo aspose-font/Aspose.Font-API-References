@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_LastAccessTime méthode"
+title: "Méthode System::IO::FileSystemInfo::get_LastAccessTime"
 linktitle: "get_LastAccessTime"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileSystemInfo::get_LastAccessTime méthode. Retourne l'heure du dernier accès de l'entité représentée par l'objet actuel en heure locale dans C++."
+description: "System::IO::FileSystemInfo::get_LastAccessTime méthode. Retourne la dernière heure d'accès de l'entité représentée par l'objet actuel en tant que temps local en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/filesysteminfo/get_lastaccesstime/

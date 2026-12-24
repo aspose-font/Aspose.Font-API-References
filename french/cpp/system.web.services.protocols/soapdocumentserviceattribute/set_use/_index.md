@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use method"
+title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use méthode"
 linktitle: "set_Use"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use method. Définit le format des paramètres en C++."
+description: "Méthode System::Web::Services::Protocols::SoapDocumentServiceAttribute::set_Use. Définit le format des paramètres en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.web.services.protocols/soapdocumentserviceattribute/set_use/

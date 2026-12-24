@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::TypeConverter::ConvertToInvariantString méthode"
+title: "Méthode System::ComponentModel::TypeConverter::ConvertToInvariantString"
 linktitle: "ConvertToInvariantString"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::TypeConverter::ConvertToInvariantString méthode. Convertit un objet en chaîne invariante en C++."
+description: "Méthode System::ComponentModel::TypeConverter::ConvertToInvariantString. Convertit un objet en chaîne invariante en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.componentmodel/typeconverter/converttoinvariantstring/
@@ -19,7 +19,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToInvariantString(c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à convertir. |
 
 ### ReturnValue

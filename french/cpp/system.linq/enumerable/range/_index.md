@@ -2,7 +2,7 @@
 title: "System::Linq::Enumerable::Range méthode"
 linktitle: "Range"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Linq::Enumerable::Range. Génère une séquence de nombres entiers dans une plage spécifiée en C++."
+description: "System::Linq::Enumerable::Range méthode. Génère une séquence de nombres entiers dans une plage spécifiée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.linq/enumerable/range/
@@ -19,12 +19,12 @@ static SharedPtr<Collections::Generic::IEnumerable<int32_t>> System::Linq::Enume
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| début | int32_t | La valeur du premier entier de la séquence. |
+| start | int32_t | La valeur du premier entier de la séquence. |
 | count | int32_t | Le nombre d'entiers séquentiels à générer. |
 
 ### ReturnValue
 
-Un IEnumerable de int32_t contenant une plage de nombres entiers séquentiels.
+Un IEnumerable d'int32_t contenant une plage de nombres entiers séquentiels.
 
 ## Voir aussi
 

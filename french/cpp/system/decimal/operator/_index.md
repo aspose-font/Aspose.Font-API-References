@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Decimal::operator/"
-linktitle: "opérateur/"
+linktitle: "operator/"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Decimal::operator/. Retourne une nouvelle instance de la classe Decimal qui représente une valeur résultant de la division de la valeur représentée par l'objet actuel par la valeur représentée par l'objet spécifié en C++."
 type: docs
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [Decimal](../) qui représente une valeur ré
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

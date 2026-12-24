@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/lineargradientbrush/lineargradientbrush/
 ## LinearGradientBrush::LinearGradientBrush(const Point\&, const Point\&, const Color\&, const Color\&) constructor
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point &point1, const Point &point2, const Color &color1, const Color &color2)
@@ -50,7 +50,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Point
 ## Remarques
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 ## Voir aussi
 
 * Class [PointF](../../../system.drawing/pointf/)
@@ -61,7 +61,7 @@ Construit une nouvelle instance de [LinearGradientBrush](../).
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -73,7 +73,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const Rectangle\& | Un rectangle englobant du dégradé |
 | color1 | const Color\& | La couleur de départ du dégradé |
 | color2 | const Color\& | La couleur finale du dégradé |
-| angle | float | L'angle de la ligne d'orientation du dégradé ; mesuré en degrés dans le sens horaire à partir de l'axe x |
+| angle | float | L'angle de la ligne d'orientation du dégradé ; mesuré en degrés dans le sens des aiguilles d'une montre à partir de l'axe x |
 | isAngleScaleable | bool | Spécifie si l'angle du dégradé est affecté par la transformation associée au pinceau |
 
 ## Voir aussi
@@ -86,7 +86,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const Rectangle\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Rectangle &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -98,7 +98,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const Rectangle\& | Un rectangle englobant du dégradé |
 | color1 | const Color\& | La couleur de départ du dégradé |
 | color2 | const Color\& | La couleur finale du dégradé |
-| linearGradientMode | ModeDégradéLinéaire | La direction du dégradé |
+| linearGradientMode | LinearGradientMode | La direction du dégradé |
 
 ## Voir aussi
 
@@ -111,7 +111,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, float, bool) constructor
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, float angle, bool isAngleScaleable=false)
@@ -123,7 +123,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const RectangleF\& | Un rectangle englobant du dégradé |
 | color1 | const Color\& | La couleur de départ du dégradé |
 | color2 | const Color\& | La couleur finale du dégradé |
-| angle | float | L'angle de la ligne d'orientation du dégradé ; mesuré en degrés dans le sens horaire à partir de l'axe x |
+| angle | float | L'angle de la ligne d'orientation du dégradé ; mesuré en degrés dans le sens des aiguilles d'une montre à partir de l'axe x |
 | isAngleScaleable | bool | Spécifie si l'angle du dégradé est affecté par la transformation associée au pinceau |
 
 ## Voir aussi
@@ -136,7 +136,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 ## LinearGradientBrush::LinearGradientBrush(const RectangleF\&, const Color\&, const Color\&, LinearGradientMode) constructor
 
 
-Construit une nouvelle instance de [LinearGradientBrush](../).
+Crée une nouvelle instance de [LinearGradientBrush](../).
 
 ```cpp
 System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const RectangleF &rect, const Color &color1, const Color &color2, LinearGradientMode linearGradientMode)
@@ -148,7 +148,7 @@ System::Drawing::Drawing2D::LinearGradientBrush::LinearGradientBrush(const Recta
 | rect | const RectangleF\& | Un rectangle englobant du dégradé |
 | color1 | const Color\& | La couleur de départ du dégradé |
 | color2 | const Color\& | La couleur finale du dégradé |
-| linearGradientMode | ModeDégradéLinéaire | La direction du dégradé |
+| linearGradientMode | LinearGradientMode | La direction du dégradé |
 
 ## Voir aussi
 

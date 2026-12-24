@@ -1,8 +1,8 @@
 ---
-title: "méthode System::IAsyncResult::~IAsyncResult"
+title: "System::IAsyncResult::~IAsyncResult méthode"
 linktitle: "~IAsyncResult"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::IAsyncResult::~IAsyncResult. Destructeur en C++."
+description: "System::IAsyncResult::~IAsyncResult méthode. Destructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/iasyncresult/~iasyncresult/

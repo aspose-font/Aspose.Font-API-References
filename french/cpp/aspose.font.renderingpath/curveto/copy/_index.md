@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::CurveTo::Copy méthode"
-linktitle: "Copy"
+title: "Méthode Copy de Aspose::Font::RenderingPath::CurveTo"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::CurveTo::Copy méthode. Crée une copie de l'objet segment en C++."
+description: "Méthode Aspose::Font::RenderingPath::CurveTo::Copy. Crée une copie de l'objet segment en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.renderingpath/curveto/copy/

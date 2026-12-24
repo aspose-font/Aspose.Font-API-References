@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::WriteLine méthode"
+title: "Méthode System::IO::StreamWriter::WriteLine"
 linktitle: "WriteLine"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamWriter::WriteLine méthode. Écrit les caractères de terminaison de ligne dans le flux en C++."
+description: "Méthode System::IO::StreamWriter::WriteLine. Écrit les caractères de terminaison de ligne dans le flux en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/streamwriter/writeline/
@@ -24,7 +24,7 @@ void System::IO::StreamWriter::WriteLine() override
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Écrit tous les caractères du tableau spécifié suivis des caractères de terminaison de ligne dans le flux.
+Écrit tous les caractères du tableau spécifié, suivis des caractères de fin de ligne, dans le flux.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -44,7 +44,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Écrit la sous-plage spécifiée de caractères UTF-16 du tableau de caractères spécifié suivie des caractères de terminaison de ligne dans le flux.
+Écrit la sous-plage spécifiée de caractères UTF-16 du tableau de caractères spécifié, suivie des caractères de fin de ligne, dans le flux.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -54,8 +54,8 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les caractères à écrire |
-| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
-| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
+| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
 
 ## Voir aussi
 
@@ -66,7 +66,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 ## StreamWriter::WriteLine(const char_t *) method
 
 
-Écrit la chaîne C spécifiée suivie des caractères de terminaison de ligne dans le flux.
+Écrit la chaîne C spécifiée, suivie des caractères de fin de ligne, dans le flux.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
@@ -75,7 +75,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const char_t * | La c-string à écrire |
+| tampon | const char_t * | La chaîne C à écrire |
 
 ## Voir aussi
 
@@ -99,14 +99,13 @@ void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StreamWriter::WriteLine(const String\&) method
 
 
-Écrit la chaîne spécifiée suivie des caractères de terminaison de ligne dans le flux.
+Écrit la chaîne spécifiée, suivie des caractères de fin de ligne, dans le flux.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const String &value) override

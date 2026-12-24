@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddEllipse"
-linktitle: "AjouterEllipse"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddEllipse méthode"
+linktitle: "AddEllipse"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::GraphicsPath::AddEllipse. Ajoute l'ellipse spécifiée au chemin représenté par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddEllipse méthode. Ajoute l'ellipse spécifiée au chemin représenté par l'objet actuel en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/addellipse/
@@ -61,8 +61,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(float x, float y, floa
 | --- | --- | --- |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
-| width | float | La largeur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
-| height | float | La hauteur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
+| largeur | float | La largeur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
+| hauteur | float | La hauteur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
 
 ## Voir aussi
 
@@ -83,8 +83,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddEllipse(int x, int y, int widt
 | --- | --- | --- |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
-| width | int | La largeur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
-| height | int | La hauteur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
+| largeur | int | La largeur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
+| hauteur | int | La hauteur du coin supérieur gauche du rectangle qui délimite l'ellipse à ajouter |
 
 ## Voir aussi
 

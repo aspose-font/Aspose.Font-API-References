@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::DataRelation::get_ParentTable"
-linktitle: "obtenir_TableParent"
+title: "System::Data::DataRelation::get_ParentTable method"
+linktitle: "get_ParentTable"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::DataRelation::get_ParentTable. Informations RTTI en C++."
+description: "System::Data::DataRelation::get_ParentTable method. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.data/datarelation/get_parenttable/

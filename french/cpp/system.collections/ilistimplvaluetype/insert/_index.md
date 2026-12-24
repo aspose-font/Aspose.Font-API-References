@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::IListImplValueType::Insert"
+title: "System::Collections::IListImplValueType::Insert méthode"
 linktitle: "Insérer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::IListImplValueType::Insert. Insère un élément à la position spécifiée, en décalant les autres éléments en C++."
+description: "System::Collections::IListImplValueType::Insert méthode. Insère un élément à la position spécifiée, en décalant les autres éléments en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections/ilistimplvaluetype/insert/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/ilistimplvaluetype/insert/
 ## IListImplValueType::Insert method
 
 
-Insère l'élément à la position spécifiée, en décalant les autres éléments.
+Insère un élément à la position spécifiée, en décalant les autres éléments.
 
 ```cpp
 virtual void System::Collections::IListImplValueType<T>::Insert(int index, System::SharedPtr<System::Object> value) override
@@ -19,8 +19,8 @@ virtual void System::Collections::IListImplValueType<T>::Insert(int index, Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice où insérer les éléments. |
-| valeur | System::SharedPtr\<System::Object\> | Élément à insérer à l'indice spécifié. |
+| index | int | [Index](../../../system/index/) sur lequel insérer des éléments. |
+| valeur | System::SharedPtr\<System::Object\> | Élément à insérer à l'index spécifié. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::BitConverter::GetBytes méthode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::BitConverter::GetBytes méthode. Convertit la valeur booléenne spécifiée en un tableau d'octets en C++."
+description: "Méthode System::BitConverter::GetBytes. Convertit la valeur booléenne spécifiée en un tableau d'octets en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/bitconverter/getbytes/
@@ -106,7 +106,7 @@ Tableau de 4 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(int) method
 
 
-Convertit la valeur entière de 32 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière 32 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
@@ -130,7 +130,7 @@ Tableau de 4 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(int16_t) method
 
 
-Convertit la valeur entière de 16 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière 16 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
@@ -154,7 +154,7 @@ Tableau de 2 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(int64_t) method
 
 
-Convertit la valeur entière de 64 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière 64 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
@@ -178,7 +178,7 @@ Tableau de 8 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(uint16_t) method
 
 
-Convertit la valeur entière non signée de 16 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière non signée 16 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
@@ -202,7 +202,7 @@ Tableau de 2 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(uint32_t) method
 
 
-Convertit la valeur entière non signée de 32 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière non signée 32 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
@@ -226,7 +226,7 @@ Tableau de 4 octets représentant la valeur spécifiée
 ## BitConverter::GetBytes(uint64_t) method
 
 
-Convertit la valeur entière non signée de 64 bits spécifiée en un tableau d'octets.
+Convertit la valeur entière non signée 64 bits spécifiée en un tableau d'octets.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint64_t value)

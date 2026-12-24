@@ -19,12 +19,11 @@ static SharedPtr<Stopwatch> System::Diagnostics::Stopwatch::StartNew()
 
 ### ReturnValue
 
-Pointeur vers le nouvel objet [Stopwatch](../) créé.
+Pointeur vers le nouvel objet [Stopwatch](../).
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Stopwatch](../)
 * Class [Stopwatch](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Uri constructeur"
+title: "Constructeur System::Uri::Uri"
 linktitle: "Uri"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::Uri constructeur. Construit un objet Uri à partir des URI de base et relatives spécifiés en C++."
+description: "Constructeur System::Uri::Uri. Construit un objet Uri à partir des URI de base et relatives spécifiés en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/uri/uri/
@@ -26,7 +26,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUr
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&) constructor
@@ -47,7 +46,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -55,7 +53,7 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri)
 ## Uri::Uri(const SharedPtr\<Uri\>\&, const String\&, bool) constructor
 
 
-Construit un [Uri](../) objet à partir du [Uri](../) spécifié représentant l'URI de base et de la représentation sous forme de chaîne de l'URI relative ; un argument indique si l'URI doit être échappé.
+Construit un [Uri](../) objet à partir de l'[Uri](../) spécifié représentant l'URI de base et de la représentation sous forme de chaîne de l'URI relative ; un argument indique si l'URI doit être échappé.
 
 ```cpp
 System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool dontEscape)
@@ -71,7 +69,6 @@ System::Uri::Uri(const SharedPtr<Uri> &baseUri, const String &relativeUri, bool 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -99,7 +96,7 @@ System::Uri::Uri(const String &uriString)
 ## Uri::Uri(const String\&, bool) constructor
 
 
-Construit un objet [Uri](../) qui représente l'URI spécifié ; un argument indique si l'URI doit être échappé.
+Construit un objet [Uri](../) qui représente l'URI spécifié ; un argument indique si l'URI doit être échappé.
 
 ```cpp
 System::Uri::Uri(const String &uriString, bool dontEscape)

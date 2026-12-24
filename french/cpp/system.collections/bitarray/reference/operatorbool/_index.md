@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::BitArray::Reference::operator bool"
-linktitle: "opérateur bool"
+title: "System::Collections::BitArray::Reference::operator bool méthode"
+linktitle: "operator bool"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::BitArray::Reference::operator bool. Convertit la valeur référencée en booléen en C++."
+description: "System::Collections::BitArray::Reference::operator bool méthode. Convertit la valeur référencée en booléen en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections/bitarray/reference/operatorbool/

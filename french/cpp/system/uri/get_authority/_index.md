@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Uri::get_Authority"
+title: "System::Uri::get_Authority méthode"
 linktitle: "get_Authority"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Uri::get_Authority. Retourne le nom d'hôte et le numéro de port d'un serveur en C++."
+description: "System::Uri::get_Authority méthode. Retourne le nom d'hôte et le numéro de port d'un serveur en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/uri/get_authority/

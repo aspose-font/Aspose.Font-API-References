@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_CanSeek method"
+title: "System::IO::MemoryStream::get_CanSeek méthode"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::get_CanSeek method. Détermine si le flux prend en charge la recherche en C++."
+description: "System::IO::MemoryStream::get_CanSeek méthode. Détermine si le flux prend en charge la recherche en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.io/memorystream/get_canseek/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/memorystream/get_canseek/
 ## MemoryStream::get_CanSeek method
 
 
-Détermine si le flux prend en charge le repositionnement.
+Détermine si le flux prend en charge le positionnement.
 
 ```cpp
 bool System::IO::MemoryStream::get_CanSeek() const override

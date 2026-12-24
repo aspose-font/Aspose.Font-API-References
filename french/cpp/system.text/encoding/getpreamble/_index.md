@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/getpreamble/
 ## Encoding::GetPreamble method
 
 
-Renvoie une séquence d'octets qui indique l'encodage (par ex. BOM).
+Renvoie une séquence d'octets qui désigne l'encodage (p. ex. BOM).
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Text::Encoding::GetPreamble()
@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetPreamble()
 
 ### ReturnValue
 
-Séquence d'octets d'en-tête.
+Préambule de la séquence d'octets.
 
 ## Voir aussi
 

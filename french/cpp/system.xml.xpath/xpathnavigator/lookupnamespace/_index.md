@@ -19,7 +19,7 @@ String System::Xml::XPath::XPathNavigator::LookupNamespace(const String &prefix)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prefix | const String\& | Le préfixe dont vous souhaitez résoudre l'URI d'espace de noms. Pour correspondre à l'espace de noms par défaut, passez [String::Empty](../../../system/string/empty/). |
+| prefix | const String\& | Le préfixe dont vous souhaitez résoudre l’URI de l’espace de noms. Pour correspondre à l’espace de noms par défaut, passez [String::Empty](../../../system/string/empty/). |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableFormat3 constructeur"
+title: "Constructeur Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableFormat3"
 linktitle: "AxisValueTableFormat3"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableFormat3 constructeur. Constructeur en C++."
+description: "Constructeur Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableFormat3. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/axisvaluetableformat3/
@@ -19,9 +19,9 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableForm
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indicateurs | uint16_t | Indicateurs |
+| drapeaux | uint16_t | Drapeaux |
 | valueNameId | uint16_t | L'ID de nom pour les entrées de la table 'name' qui fournissent une chaîne d'affichage pour cette valeur d'attribut |
-| axisIndex | uint16_t | Spéc.: Index à base zéro dans le tableau d'enregistrements d'axes identifiant l'axe de variation de conception auquel la table de valeurs d'axe s'applique. Doit être inférieur à designAxisCount. |
+| axisIndex | uint16_t | Spéc.: Index à base zéro dans le tableau des enregistrements d'axe identifiant l'axe de variation de conception auquel la table de valeurs d'axe s'applique. Doit être inférieur à designAxisCount. |
 | valeur | float | La valeur numérique pour cette valeur d'attribut. |
 | linkedValue | float | La valeur numérique pour une correspondance liée au style à partir de cette valeur. |
 

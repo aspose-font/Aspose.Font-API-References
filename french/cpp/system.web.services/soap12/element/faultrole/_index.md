@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/element/faultrole/
 ## FaultRole field
 
 
-La représentation sous forme de chaîne du nom d'élément 'Role'.
+La représentation sous forme de chaîne du nom de l'élément 'Role'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultRole

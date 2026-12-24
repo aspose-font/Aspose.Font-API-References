@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetString de System::Text::UTF7Encoding"
+title: "méthode System::Text::UTF7Encoding::GetString"
 linktitle: "GetString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetString de System::Text::UTF7Encoding. Décode un tampon d'octets en une chaîne en C++."
+description: "méthode System::Text::UTF7Encoding::GetString. Décode un tampon d'octets en une chaîne en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.text/utf7encoding/getstring/
@@ -19,7 +19,7 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les octets. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
-| indice | int | Décalage du tampon d'entrée. |
+| bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les octets. |
+| indice | int | Offset du tampon d'entrée. |
 | count | int | Taille du tampon d'entrée. |
 
 ### ReturnValue
@@ -56,6 +56,31 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [UTF7Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## UTF7Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Décode un tampon d'octets en une chaîne.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) pour lire les octets. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## Voir aussi
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +96,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) pour lire les octets. |
 
 ### ReturnValue
 
@@ -95,8 +120,8 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) à lire les octets depuis. |
-| indice | int | Décalage du tampon d'entrée. |
+| bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) pour lire les octets. |
+| indice | int | Offset du tampon d'entrée. |
 | count | int | Taille du tampon d'entrée. |
 
 ### ReturnValue
@@ -121,7 +146,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | System::Details::StackArray\<uint8_t, N\>\& | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | System::Details::StackArray\<uint8_t, N\>\& | [Buffer](../../../system/buffer/) pour lire les octets. |
 
 ### ReturnValue
 
@@ -145,8 +170,8 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) à lire les octets depuis. |
-| indice | int | Décalage du tampon d'entrée. |
+| bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) pour lire les octets. |
+| indice | int | Offset du tampon d'entrée. |
 | count | int | Taille du tampon d'entrée. |
 
 ### ReturnValue
@@ -171,7 +196,7 @@ virtual String System::Text::Encoding::GetString(uint8_t *bytes, int byte_count)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytes | uint8_t * | [Buffer](../../../system/buffer/) à lire les octets depuis. |
+| bytes | uint8_t * | [Buffer](../../../system/buffer/) pour lire les octets. |
 | byte_count | int | Taille du tampon d'entrée. |
 
 ### ReturnValue

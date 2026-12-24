@@ -2,7 +2,7 @@
 title: "System::Array::Enumerator::Reset méthode"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Enumerator::Reset méthode. Réinitialise l'index de l'élément'' actuel en C++."
+description: "System::Array::Enumerator::Reset méthode. Réinitialise l'index de l'élément actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/array/enumerator/reset/

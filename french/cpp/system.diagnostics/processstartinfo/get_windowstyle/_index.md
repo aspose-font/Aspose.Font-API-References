@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::get_WindowStyle méthode"
+title: "Méthode System::Diagnostics::ProcessStartInfo::get_WindowStyle"
 linktitle: "get_WindowStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::ProcessStartInfo::get_WindowStyle méthode. Obtient le style de fenêtre en C++."
+description: "Méthode System::Diagnostics::ProcessStartInfo::get_WindowStyle. Obtient le style de fenêtre en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.diagnostics/processstartinfo/get_windowstyle/

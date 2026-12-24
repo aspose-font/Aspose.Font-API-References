@@ -4,13 +4,13 @@ linktitle: "SetError"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Console::SetError. Assigne l'objet spécifié à la propriété Error de la classe en C++."
 type: docs
-weight: 700
+weight: 800
 url: /fr/cpp/system/console/seterror/
 ---
 ## Console::SetError method
 
 
-Assigne l'objet spécifié à la propriété Error de la classe.
+Assigne l’objet spécifié à la propriété Error de la classe.
 
 ```cpp
 static void System::Console::SetError(const SharedPtr<System::IO::TextWriter> &value)

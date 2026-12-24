@@ -1,16 +1,16 @@
 ---
-title: "System::Array::rbegin method"
+title: "Méthode System::Array::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::rbegin méthode. Retourne un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur retourné est égal à rend() en C++."
+description: "Méthode System::Array::rbegin. Retourne un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur retourné est égal à rend() en C++."
 type: docs
-weight: 3600
+weight: 3700
 url: /fr/cpp/system/array/rbegin/
 ---
 ## Array::rbegin() const method
 
 
-Renvoie un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur renvoyé est égal à [rend()](../rend/).
+Retourne un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur retourné est égal à [rend()](../rend/).
 
 ```cpp
 const_reverse_iterator System::Array<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::rbegin() const noexcept
 
 ### ReturnValue
 
-Un itérateur pointant vers le dernier élément du conteneur qualifié const.
+Un itérateur pointant vers le dernier élément du conteneur const‑qualifié.
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ Un itérateur pointant vers le dernier élément du conteneur qualifié const.
 ## Array::rbegin() method
 
 
-Renvoie un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur renvoyé est égal à [rend()](../rend/).
+Retourne un itérateur inverse vers le premier élément du conteneur inversé. Il correspond au dernier élément du conteneur non inversé. Si le conteneur est vide, l'itérateur retourné est égal à [rend()](../rend/).
 
 ```cpp
 reverse_iterator System::Array<T>::rbegin() noexcept

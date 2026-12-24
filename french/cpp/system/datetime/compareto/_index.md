@@ -19,7 +19,7 @@ int System::DateTime::CompareTo(DateTime value) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | DateTime | Une instance de la classe [DateTime](../) avec laquelle comparer l'objet actuel |
+| value | DateTime | Une instance de la classe [DateTime](../) pour comparer l'objet actuel avec |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Une valeur inférieure à 0 si l'objet actuel représente une valeur antérieure
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

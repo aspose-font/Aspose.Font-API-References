@@ -2,7 +2,7 @@
 title: "Méthode System::Collections::Generic::SortedList::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::SortedList::GetEnumerator. Obtient un énumérateur parcourant la liste actuelle en C++."
+description: "Méthode System::Collections::Generic::SortedList::GetEnumerator. Obtient l'énumérateur parcourant la liste actuelle en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.generic/sortedlist/getenumerator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sortedlist/getenumerator/
 ## SortedList::GetEnumerator method
 
 
-Obtient un énumérateur parcourant la liste actuelle.
+Obtient l'énumérateur parcourant la liste actuelle.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::SortedList<TKey, TValue>::GetEnumer
 
 ### ReturnValue
 
-Pointeur vers l'énumérateur nouvellement créé parcourant la liste actuelle.
+Pointeur vers le nouvel énumérateur créé parcourant la liste actuelle.
 
 ## Voir aussi
 

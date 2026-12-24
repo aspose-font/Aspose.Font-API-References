@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::set_TX méthode"
 linktitle: "set_TX"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TransformationMatrix::set_TX méthode. Définit la valeur TX de la matrice de transformation en C++."
+description: "Aspose::Font::TransformationMatrix::set_TX méthode. Définit la valeur de la matrice de transformation TX en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/aspose.font/transformationmatrix/set_tx/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/set_tx/
 ## TransformationMatrix::set_TX method
 
 
-Définit la valeur de la matrice de transformation TX.
+Définit la valeur TX de la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_TX(double value)

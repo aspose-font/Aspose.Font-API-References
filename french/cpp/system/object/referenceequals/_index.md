@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Object::ReferenceEquals."
+title: "Méthode System::Object::ReferenceEquals"
 linktitle: "ReferenceEquals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Object::ReferenceEquals. Spécialisation de Object::ReferenceEquals pour le cas d'une chaîne et nullptr en C++."
+description: "Méthode System::Object::ReferenceEquals. Spécialisation de Object::ReferenceEquals pour le cas d’une chaîne et nullptr en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/object/referenceequals/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/object/referenceequals/
 ## Object::ReferenceEquals(String const\&, std::nullptr_t) method
 
 
-Spécialisation de [Object::ReferenceEquals](./) pour le cas d'une chaîne et nullptr.
+Spécialisation de [Object::ReferenceEquals](./) pour le cas d’une chaîne et nullptr.
 
 ```cpp
 bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
@@ -48,7 +48,7 @@ bool System::Object::ReferenceEquals(String const &str1, String const &str2)
 
 ### ReturnValue
 
-vrai si les chaînes correspondent, faux sinon.
+true si les chaînes correspondent, false sinon.
 
 ## Voir aussi
 
@@ -84,7 +84,7 @@ Vrai si les pointeurs correspondent et faux sinon.
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-Compare par référence un objet de type valeur avec nullptr.
+Compare par référence l'objet de type valeur avec nullptr.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -93,7 +93,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type de l'objet à comparer. |
+| T | Type d'objet à comparer. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type des objets à comparer. |
+| T | Type d'objets à comparer. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-Vrai si les adresses des objets correspondent et faux sinon.
+Vrai si les adresses d'objet correspondent et faux sinon.
 
 ## Voir aussi
 

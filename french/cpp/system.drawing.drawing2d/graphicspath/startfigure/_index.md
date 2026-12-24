@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::StartFigure méthode"
+title: "Méthode System::Drawing::Drawing2D::GraphicsPath::StartFigure"
 linktitle: "StartFigure"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::StartFigure méthode. Démarre une nouvelle figure en C++."
+description: "Méthode System::Drawing::Drawing2D::GraphicsPath::StartFigure. Démarre une nouvelle figure en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/startfigure/

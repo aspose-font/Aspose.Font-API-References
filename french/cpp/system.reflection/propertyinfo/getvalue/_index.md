@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/propertyinfo/getvalue/
 ## PropertyInfo::GetValue(System::SharedPtr\<System::Object\>) method
 
 
-Obtient la valeur de la propriété à partir d'un objet spécifique.
+Obtient la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(System::SharedPtr<System::Object> obj)
@@ -35,7 +35,7 @@ Valeur de la propriété spécifiée pour l'objet spécifié.
 ## PropertyInfo::GetValue(System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) method
 
 
-Obtient la valeur de la propriété à partir d'un objet spécifique.
+Obtient la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(System::SharedPtr<System::Object> obj, System::ArrayPtr<System::SharedPtr<System::Object>> indexer)

@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallback::get_MaxCharCount méthode"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::DecoderReplacementFallback::get_MaxCharCount méthode. Obtient le nombre maximal de caractères que l'instance peut retourner en C++."
+description: "System::Text::DecoderReplacementFallback::get_MaxCharCount méthode. Obtient le nombre maximal de caractères que l'instance peut renvoyer en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/decoderreplacementfallback/get_maxcharcount/

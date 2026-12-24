@@ -4,13 +4,13 @@ linktitle: "LINQ_Take"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Take méthode. Retourne un nombre spécifié d'éléments contigus depuis le début d'une séquence en C++."
 type: docs
-weight: 2800
+weight: 3500
 url: /fr/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method
 
 
-Renvoie un nombre spécifié d'éléments contigus depuis le début d'une séquence.
+Renvoie un nombre spécifié d'éléments contigus du début d'une séquence.
 
 ```cpp
 SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>::LINQ_Take(int32_t count)
@@ -23,7 +23,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-Une [System.Collections.Generic.IEnumerable](../) qui contient le nombre spécifié d'éléments depuis le début de la séquence d'entrée.
+Un [System.Collections.Generic.IEnumerable](../) qui contient le nombre spécifié d'éléments depuis le début de la séquence d'entrée.
 
 ## Voir aussi
 

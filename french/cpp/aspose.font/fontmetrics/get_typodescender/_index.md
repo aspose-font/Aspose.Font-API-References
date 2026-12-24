@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_TypoDescender method"
+title: "Aspose::Font::FontMetrics::get_TypoDescender méthode"
 linktitle: "get_TypoDescender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontMetrics::get_TypoDescender method. Obtient la valeur TypoDescender en C++."
+description: "Aspose::Font::FontMetrics::get_TypoDescender méthode. Obtient la valeur TypoDescender en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font/fontmetrics/get_typodescender/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::Seek méthode"
+title: "System::IO::Stream::Seek method"
 linktitle: "Seek"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Stream::Seek méthode. Définit la position du flux représenté par l'objet actuel en C++."
+description: "System::IO::Stream::Seek method. Définit la position du flux représenté par l'objet actuel en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.io/stream/seek/
@@ -19,8 +19,8 @@ virtual int64_t System::IO::Stream::Seek(int64_t offset, SeekOrigin origin)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| décalage | int64_t | Le décalage d'octet relatif à une position spécifiée par **origin** |
-| origine | SeekOrigin | Spécifie la position à partir de laquelle et la direction vers laquelle le décalage est calculé |
+| décalage | int64_t | Le décalage en octets relatif à une position spécifiée par **origin** |
+| origin | SeekOrigin | Spécifie la position de départ et la direction vers laquelle le décalage est calculé |
 
 ### ReturnValue
 

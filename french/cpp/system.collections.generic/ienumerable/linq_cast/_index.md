@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Cast méthode"
+title: "Méthode System::Collections::Generic::IEnumerable::LINQ_Cast"
 linktitle: "LINQ_Cast"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Cast méthode. Convertit les éléments vers le type spécifié en C++."
+description: "Méthode System::Collections::Generic::IEnumerable::LINQ_Cast. Convertit les éléments vers le type spécifié en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/system.collections.generic/ienumerable/linq_cast/
 ---
 ## IEnumerable::LINQ_Cast() method

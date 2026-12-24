@@ -1,10 +1,10 @@
 ---
-title: "méthode System::String::operator+"
-linktitle: "opérateur+"
+title: "Méthode System::String::operator+"
+linktitle: "operator+"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::operator+. Ajoute un caractère à la fin de la chaîne en C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /fr/cpp/system/string/operator+/
 ---
 ## String::operator+(char_t) const method
@@ -28,7 +28,6 @@ String System::String::operator+(char_t x) const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(const String\&) const method
@@ -43,7 +42,7 @@ String System::String::operator+(const String &str) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | [String](../) à ajouter à la fin de l’actuelle. |
+| str | const String\& | [String](../) à ajouter à la fin de celle actuelle. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Chaîne concaténée.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -67,7 +65,7 @@ template<typename T,std::enable_if_t< IsStringLiteral< T, char_t >::value > *> S
 
 | Paramètre | Description |
 | --- | --- |
-| T | L’une des formes littérale de chaîne ou pointeur de chaîne de caractères. |
+| T | L'une des formes de littéral de chaîne ou de pointeur de chaîne de caractères. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -80,6 +78,32 @@ Chaîne concaténée.
 ## Voir aussi
 
 * Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::operator+(const T\&) const method
+
+
+Ajoute la représentation sous forme de chaîne d'un objet de type valeur à la fin de la chaîne.
+
+```cpp
+template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Type de valeur sur lequel appeler [ToString()](../tostring/). |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| value | const T\& | [Object](../../object/) à convertir en chaîne en utilisant l'appel [ToString()](../tostring/) et à ajouter à la chaîne actuelle. |
+
+### ReturnValue
+
+[String](../) concatenation result.
+
+## Voir aussi
+
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -99,7 +123,7 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const T\& | [Object](../../object/) à convertir en chaîne en appelant [ToString()](../tostring/) et à ajouter à la chaîne actuelle. |
+| value | const T\& | [Object](../../object/) à convertir en chaîne en utilisant l'appel [ToString()](../tostring/) et à ajouter à la chaîne actuelle. |
 
 ### ReturnValue
 
@@ -107,35 +131,6 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 ## Voir aussi
 
-* Class [String](../)
-* Class [String](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## String::operator+(const T\&) const method
-
-
-Ajoute la représentation sous forme de chaîne d’un objet de type valeur à la fin de la chaîne.
-
-```cpp
-template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T | Type valeur sur lequel appeler [ToString()](../tostring/). |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| value | const T\& | [Object](../../object/) à convertir en chaîne en appelant [ToString()](../tostring/) et à ajouter à la chaîne actuelle. |
-
-### ReturnValue
-
-[String](../) concatenation result.
-
-## Voir aussi
-
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -160,7 +155,6 @@ String System::String::operator+(double d) const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int) const method
@@ -184,7 +178,6 @@ String System::String::operator+(int i) const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int64_t) const method
@@ -207,7 +200,6 @@ String System::String::operator+(int64_t v) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -236,7 +228,6 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(uint32_t) const method
@@ -259,7 +250,6 @@ String System::String::operator+(uint32_t i) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

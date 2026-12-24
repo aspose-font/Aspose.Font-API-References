@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted méthode"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted méthode. Obtient si l'opération de yield est terminée en C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsCompleted méthode. Obtient si l’opération de yield est terminée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/get_iscompleted/
@@ -19,7 +19,7 @@ bool System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::get_IsComp
 
 ### ReturnValue
 
-Retourne toujours false, indiquant que l'opération n'est pas encore terminée.
+Retourne toujours false, indiquant que l’opération n’est pas encore terminée.
 
 ## Voir aussi
 

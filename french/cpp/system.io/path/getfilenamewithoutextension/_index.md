@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Path::GetFileNameWithoutExtension"
+title: "System::IO::Path::GetFileNameWithoutExtension méthode"
 linktitle: "GetFileNameWithoutExtension"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Path::GetFileNameWithoutExtension. Retourne le nom sans extension du fichier référencé par le chemin spécifié en C++."
+description: "System::IO::Path::GetFileNameWithoutExtension méthode. Retourne le nom sans extension du fichier référencé par le chemin spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.io/path/getfilenamewithoutextension/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/path/getfilenamewithoutextension/
 ## Path::GetFileNameWithoutExtension method
 
 
-Renvoie le nom du fichier référencé par le chemin spécifié, sans extension.
+Renvoie le nom du fichier référencé par le chemin spécifié, sans son extension.
 
 ```cpp
 static String System::IO::Path::GetFileNameWithoutExtension(const String &path)

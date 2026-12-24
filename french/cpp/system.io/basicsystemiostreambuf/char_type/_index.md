@@ -1,5 +1,5 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::char_type typedef"
+title: "typedef System::IO::BasicSystemIOStreamBuf::char_type"
 linktitle: "char_type"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::IO::BasicSystemIOStreamBuf::char_type de la classe System::IO::BasicSystemIOStreamBuf en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemiostreambuf/char_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::char_type =  Elem
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::char_type = Elem
 ```
 
 ## Voir aussi

@@ -19,8 +19,8 @@ int64_t System::IO::MemoryStream::Seek(int64_t offset, SeekOrigin origin) overri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| décalage | int64_t | Le décalage d'octet relatif à une position spécifiée par **origin** |
-| origine | SeekOrigin | Spécifie la position à partir de laquelle et la direction vers laquelle le décalage est calculé |
+| décalage | int64_t | Le décalage en octets relatif à une position spécifiée par **origin** |
+| origin | SeekOrigin | Spécifie la position de départ et la direction vers laquelle le décalage est calculé |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_trustservercer
 ## SqlConnectionStringBuilder::set_TrustServerCertificate method
 
 
-Détermine si la connexion est protégée en utilisant le certificat de serveur de confiance.
+Détermine si la connexion est protégée en utilisant le certificat de confiance du serveur.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertificate(bool value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_TrustServerCertifi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | Si vrai, active l'utilisation du certificat de serveur de confiance, sinon la désactive. |
+| valeur | bool | Si vrai, active l'utilisation du certificat de serveur de confiance, sinon le désactive. |
 
 ## Voir aussi
 

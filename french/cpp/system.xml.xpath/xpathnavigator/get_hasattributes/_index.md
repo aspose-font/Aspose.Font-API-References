@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XPath::XPathNavigator::get_HasAttributes"
+title: "System::Xml::XPath::XPathNavigator::get_HasAttributes méthode"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XPath::XPathNavigator::get_HasAttributes. Retourne une valeur indiquant si le nœud actuel possède des attributs en C++."
+description: "System::Xml::XPath::XPathNavigator::get_HasAttributes méthode. Retourne une valeur indiquant si le nœud actuel possède des attributs en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_hasattributes/

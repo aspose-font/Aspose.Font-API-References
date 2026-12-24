@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToType méthode"
+title: "Méthode System::IConvertible::ToType"
 linktitle: "ToType"
 second_title: "Aspose.Font pour C++"
-description: "System::IConvertible::ToType méthode. Convertit la valeur de cette instance en un System::Object du System::Type spécifié qui possède une valeur équivalente, en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToType. Convertit la valeur de cette instance en un System::Object du System::Type spécifié qui possède une valeur équivalente, en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/iconvertible/totype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/totype/
 ## IConvertible::ToType method
 
 
-Convertit la valeur de cette instance en un [System::Object](../../object/) du System::Type spécifié qui possède une valeur équivalente, en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en un [System::Object](../../object/) du System::Type spécifié qui possède une valeur équivalente, en utilisant les informations de formatage spécifiques à la culture indiquées.
 
 ```cpp
 virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const TypeInfo &conversionType, System::SharedPtr<System::IFormatProvider> provider)=0
@@ -24,7 +24,7 @@ virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const Typ
 
 ### ReturnValue
 
-Une instance [System::Object](../../object/) de type conversionType dont la valeur est équivalente à la valeur de cette instance.
+Une instance de [System::Object](../../object/) de type conversionType dont la valeur est équivalente à celle de cette instance.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Collections::Generic::Dictionary::Ptr"
+title: "System::Collections::Generic::Dictionary::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Collections::Generic::Dictionary::Ptr. Type de pointeur en C++."
+description: "System::Collections::Generic::Dictionary::Ptr typedef. Type de pointeur en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/dictionary/ptr/

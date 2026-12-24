@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_Position méthode"
+title: "Méthode System::IO::STDIOStreamWrapperBase::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::STDIOStreamWrapperBase::get_Position méthode. Renvoie la position actuelle du flux en C++."
+description: "Méthode System::IO::STDIOStreamWrapperBase::get_Position. Retourne la position actuelle du flux en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/stdiostreamwrapperbase/get_position/

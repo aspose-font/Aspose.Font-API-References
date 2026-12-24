@@ -19,15 +19,14 @@ static DateTimeOffset System::DateTimeOffset::FromFileTime(int64_t file_time)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| file_time | int64_t | Temps de fichier [Windows](../../../system.windows/). |
+| file_time | int64_t | [Windows](../../../system.windows/) temps de fichier. |
 
 ### ReturnValue
 
-Date et heure avec le décalage horaire local.
+Date et heure avec décalage horaire local.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::BitArray::Enumerator::get_Current"
+title: "System::Collections::BitArray::Enumerator::get_Current méthode"
 linktitle: "get_Current"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::BitArray::Enumerator::get_Current. Obtient le bit ciblé sous forme booléenne en C++."
+description: "System::Collections::BitArray::Enumerator::get_Current méthode. Obtient le bit ciblé sous forme booléenne en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections/bitarray/enumerator/get_current/

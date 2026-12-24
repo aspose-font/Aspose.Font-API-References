@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::BitArray::Add méthode. Ajoute une valeur à la fin du conteneur en C++."
 type: docs

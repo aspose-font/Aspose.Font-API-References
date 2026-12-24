@@ -19,11 +19,11 @@ static TransitionTime System::TimeZoneInfo::TransitionTime::CreateTransitionTime
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| time_of_day | DateTime | L'heure précise à laquelle le changement d'heure se produit. |
-| mois | int | Le mois de l'année où le changement d'heure se produit. |
-| semaine | int | La semaine du mois où le changement d'heure se produit. |
+| time_of_day | DateTime | L'heure spécifique à laquelle le changement d'heure se produit. |
+| mois | int | Le mois de l'année auquel le changement d'heure se produit. |
+| semaine | int | La semaine du mois à laquelle le changement d'heure se produit. |
 | jour | int | Le jour auquel le changement d'heure se produit. |
-| jour_de_la_semaine | JourDeLaSemaine | Le jour de la semaine où le changement d'heure se produit. |
+| day_of_week | DayOfWeek | Le jour de la semaine auquel le changement d'heure se produit. |
 | is_fixed_date_rule | bool | Valeur qui indique si le changement d'heure se produit à une date et heure fixes ou à une date et heure flottantes. |
 
 ### ReturnValue
@@ -32,7 +32,6 @@ Une instance de la classe [TransitionTime](../) qui représente le changement d'
 
 ## Voir aussi
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

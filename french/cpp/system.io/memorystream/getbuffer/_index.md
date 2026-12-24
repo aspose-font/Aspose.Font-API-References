@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::GetBuffer method"
+title: "System::IO::MemoryStream::GetBuffer méthode"
 linktitle: "GetBuffer"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::GetBuffer method. Retourne un pointeur vers le tampon sous-jacent en C++."
+description: "System::IO::MemoryStream::GetBuffer méthode. Retourne un pointeur vers le tampon sous-jacent en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.io/memorystream/getbuffer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/memorystream/getbuffer/
 ## MemoryStream::GetBuffer method
 
 
-Renvoie un pointeur vers le tampon sous-jacent.
+Renvoie un pointeur vers le tampon sous‑jacent.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::IO::MemoryStream::GetBuffer()

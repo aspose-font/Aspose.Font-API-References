@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Guid::Parse"
+title: "méthode System::Guid::Parse"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Guid::Parse. Convertit la représentation sous forme de chaîne spécifiée d'un GUID en un objet Guid équivalent en C++."
+description: "méthode System::Guid::Parse. Convertit la représentation sous forme de chaîne d'un GUID spécifié en un objet Guid équivalent en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/guid/parse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/guid/parse/
 ## Guid::Parse method
 
 
-Convertit la représentation sous forme de chaîne spécifiée d'un GUID en un objet [Guid](../) équivalent.
+Convertit la représentation sous forme de chaîne d'un GUID spécifié en un objet [Guid](../) équivalent.
 
 ```cpp
 static Guid System::Guid::Parse(const String &input)
@@ -19,7 +19,7 @@ static Guid System::Guid::Parse(const String &input)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | La chaîne contenant la représentation sous forme de chaîne du GUID |
+| entrée | const String\& | La chaîne contenant la représentation sous forme de chaîne du GUID |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Un objet [Guid](../) représentant un GUID équivalent à celui représenté par
 
 ## Voir aussi
 
-* Class [Guid](../)
 * Class [String](../../string/)
 * Class [Guid](../)
 * Namespace [System](../../)

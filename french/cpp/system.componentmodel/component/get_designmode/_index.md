@@ -19,7 +19,7 @@ bool System::ComponentModel::Component::get_DesignMode()
 
 ### ReturnValue
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ## Voir aussi
 

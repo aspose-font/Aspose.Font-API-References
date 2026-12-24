@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_Descender method"
+title: "Aspose::Font::FontMetrics::get_Descender méthode"
 linktitle: "get_Descender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontMetrics::get_Descender method. Obtient la valeur Descender en C++."
+description: "Aspose::Font::FontMetrics::get_Descender méthode. Obtient la valeur Descender en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font/fontmetrics/get_descender/

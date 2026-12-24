@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::FindLast méthode"
 linktitle: "FindLast"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::FindLast méthode. Recherche le dernier élément respectant un prédicat spécifique en C++."
+description: "System::Collections::Generic::List::FindLast méthode. Recherche le dernier élément répondant à un prédicat spécifique en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.collections.generic/list/findlast/

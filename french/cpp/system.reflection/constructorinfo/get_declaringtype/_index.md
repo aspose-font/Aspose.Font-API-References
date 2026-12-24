@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Reflection::ConstructorInfo::get_DeclaringType"
+title: "System::Reflection::ConstructorInfo::get_DeclaringType méthode"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::ConstructorInfo::get_DeclaringType. Obtient la classe qui déclare ce membre. NON IMPLEMENTÉ en C++."
+description: "System::Reflection::ConstructorInfo::get_DeclaringType méthode. Obtient la classe qui déclare ce membre. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.reflection/constructorinfo/get_declaringtype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/constructorinfo/get_declaringtype/
 ## ConstructorInfo::get_DeclaringType method
 
 
-Obtient la classe qui déclare ce membre. NON IMPLEMENTÉ.
+Obtient la classe qui déclare ce membre. NOT IMPLEMENTED.
 
 ```cpp
 TypeInfo System::Reflection::ConstructorInfo::get_DeclaringType()

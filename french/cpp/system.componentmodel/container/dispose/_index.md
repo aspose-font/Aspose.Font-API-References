@@ -19,7 +19,7 @@ void System::ComponentModel::Container::Dispose()
 ## Remarques
 
 
-Prise en charge du modèle Disposable ; ne fait rien.
+Prise en charge du modèle Disposable ; ne fait rien.
 ## Voir aussi
 
 * Class [Container](../)
@@ -28,7 +28,7 @@ Prise en charge du modèle Disposable ; ne fait rien.
 ## Container::Dispose(bool) method
 
 
-Prise en charge du modèle Disposable ; ne fait rien.
+Prise en charge du modèle Disposable ; ne fait rien.
 
 ```cpp
 void System::ComponentModel::Container::Dispose(bool disposing)
@@ -37,7 +37,7 @@ void System::ComponentModel::Container::Dispose(bool disposing)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| disposing | bool | Indique si la méthode [Dispose()](./) est appelée depuis la méthode [Dispose()](./) plutôt que depuis le finaliseur ; ignoré. |
+| disposing | bool | Indique si la méthode [Dispose()](./) est appelée depuis la méthode [Dispose()](./) plutôt que depuis le finaliseur ; ignoré. |
 
 ## Voir aussi
 

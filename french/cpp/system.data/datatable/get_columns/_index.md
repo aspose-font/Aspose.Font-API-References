@@ -1,6 +1,6 @@
 ---
 title: "System::Data::DataTable::get_Columns méthode"
-linktitle: "obtenir_Columns"
+linktitle: "get_Columns"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::DataTable::get_Columns méthode. Obtient les colonnes présentes dans la table en C++."
 type: docs

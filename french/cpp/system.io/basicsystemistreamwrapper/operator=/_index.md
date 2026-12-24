@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper::operator= method"
+title: "Méthode operator= de System::IO::BasicSystemIStreamWrapper"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSystemIStreamWrapper::operator= method. Opérateur d'affectation par déplacement en C++."
+description: "Méthode operator= de System::IO::BasicSystemIStreamWrapper. Opérateur d'affectation par déplacement en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io/basicsystemistreamwrapper/operator=/
@@ -28,13 +28,12 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 ## Voir aussi
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::operator=(const BasicSystemIStreamWrapper\&) method
 
 
-Opérateur d'affectation par copie. Supprimé.
+Opérateur d'affectation de copie. Supprimé.
 
 ```cpp
 BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>::operator=(const BasicSystemIStreamWrapper &)=delete
@@ -42,7 +41,6 @@ BasicSystemIStreamWrapper & System::IO::BasicSystemIStreamWrapper<Elem, Traits>:
 
 ## Voir aussi
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

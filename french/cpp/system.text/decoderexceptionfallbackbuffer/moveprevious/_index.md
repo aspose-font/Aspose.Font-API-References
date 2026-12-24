@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::DecoderExceptionFallbackBuffer::MovePrevious"
+title: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious méthode"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderExceptionFallbackBuffer::MovePrevious. Se déplace vers le caractère précédent en C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious méthode. Se déplace vers le caractère précédent en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/moveprevious/

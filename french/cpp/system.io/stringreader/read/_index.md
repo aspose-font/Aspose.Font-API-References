@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::StringReader::Read méthode. Lit un seul caractère du flux en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stringreader/read/
 ## StringReader::Read() method
 
 
-Lit un caractère unique du flux.
+Lit un seul caractère du flux.
 
 ```cpp
 virtual int System::IO::StringReader::Read() override

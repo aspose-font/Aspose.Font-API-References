@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ToLocalTime méthode"
+title: "Méthode System::DateTime::ToLocalTime"
 linktitle: "ToLocalTime"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::ToLocalTime méthode. Retourne une nouvelle instance de la classe DateTime qui représente la valeur de date et d'heure représentée par l'objet actuel en tant qu'heure locale en C++."
+description: "Méthode System::DateTime::ToLocalTime. Retourne une nouvelle instance de la classe DateTime qui représente la valeur de date et d'heure représentée par l'objet actuel en tant qu'heure locale en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system/datetime/tolocaltime/
@@ -18,7 +18,6 @@ DateTime System::DateTime::ToLocalTime() const
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueType method"
+title: "System::Xml::XPath::XPathItem::get_ValueType méthode"
 linktitle: "get_ValueType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathItem::get_ValueType. Lorsqu'elle est remplacée dans une classe dérivée, récupère le type de l'élément en C++."
+description: "System::Xml::XPath::XPathItem::get_ValueType méthode. Lorsqu'elle est remplacée dans une classe dérivée, renvoie le type de l'élément en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml.xpath/xpathitem/get_valuetype/

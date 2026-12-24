@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::Matches méthode"
-linktitle: "Correspondances"
+linktitle: "Matches"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XPath::XPathNavigator::Matches méthode. Détermine si le nœud actuel correspond à l'XPathExpression spécifié en C++."
 type: docs

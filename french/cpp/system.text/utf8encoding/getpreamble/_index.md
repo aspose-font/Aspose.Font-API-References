@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::GetPreamble méthode"
+title: "Méthode System::Text::UTF8Encoding::GetPreamble"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF8Encoding::GetPreamble méthode. Obtient le préambule du jeu de caractères en C++."
+description: "Méthode System::Text::UTF8Encoding::GetPreamble. Obtient le préambule du jeu de caractères en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.text/utf8encoding/getpreamble/

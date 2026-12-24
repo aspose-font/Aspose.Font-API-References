@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver constructeur"
+title: "Constructeur System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver"
 linktitle: "XmlPreloadedResolver"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver constructeur. Initialise une nouvelle instance de la classe XmlPreloadedResolver en C++."
+description: "Constructeur System::Xml::Resolvers::XmlPreloadedResolver::XmlPreloadedResolver. Initialise une nouvelle instance de la classe XmlPreloadedResolver en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/xmlpreloadedresolver/

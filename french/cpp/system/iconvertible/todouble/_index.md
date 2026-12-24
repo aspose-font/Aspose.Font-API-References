@@ -2,7 +2,7 @@
 title: "Méthode System::IConvertible::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IConvertible::ToDouble. Convertit la valeur de cette instance en un nombre à virgule flottante double précision équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToDouble. Convertit la valeur de cette instance en un nombre à virgule flottante double précision équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/iconvertible/todouble/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/todouble/
 ## IConvertible::ToDouble method
 
 
-Convertit la valeur de cette instance en un nombre à virgule flottante double précision équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées..
+Convertit la valeur de cette instance en un nombre à virgule flottante double précision équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
 
 ```cpp
 virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatProvider> provider)=0

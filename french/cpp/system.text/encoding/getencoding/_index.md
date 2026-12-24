@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::GetEncoding méthode"
+title: "Méthode System::Text::Encoding::GetEncoding"
 linktitle: "GetEncoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::GetEncoding méthode. Obtient l'encodage par nom en C++."
+description: "Méthode System::Text::Encoding::GetEncoding. Obtient l'encodage par nom en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.text/encoding/getencoding/
@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Nom [Encoding](../). |
+| name | const String\& | Nom de [Encoding](../). |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Nom [Encoding](../). |
-| encoder_fallback | const EncoderFallbackPtr\& | Valeur de repli à utiliser pour l'encodage. |
+| name | const String\& | Nom de [Encoding](../). |
+| encoder_fallback | const EncoderFallbackPtr\& | Solution de repli à utiliser pour l'encodage. |
 | decoder_fallback | const DecoderFallbackPtr\& | Valeur de repli à utiliser pour le décodage. |
 
 ### ReturnValue
@@ -98,7 +98,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const Encod
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | codepage | int | Numéro de page de code. |
-| encoder_fallback | const EncoderFallbackPtr\& | Valeur de repli à utiliser pour l'encodage. |
+| encoder_fallback | const EncoderFallbackPtr\& | Solution de repli à utiliser pour l'encodage. |
 | decoder_fallback | const DecoderFallbackPtr\& | Valeur de repli à utiliser pour le décodage. |
 
 ### ReturnValue

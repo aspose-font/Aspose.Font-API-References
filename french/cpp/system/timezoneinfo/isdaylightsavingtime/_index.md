@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTime(const DateTimeOffset &date_time_
 
 ### ReturnValue
 
-Vrai si date_time est une heure d'été.
+Vrai si date_time est en heure d'été.
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTime(DateTime date_time) const
 
 ### ReturnValue
 
-Vrai si date_time est une heure d'été.
+Vrai si date_time est en heure d'été.
 
 ## Voir aussi
 

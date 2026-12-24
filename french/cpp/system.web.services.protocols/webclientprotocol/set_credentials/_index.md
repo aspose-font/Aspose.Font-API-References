@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials method"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials méthode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials method. Définit les informations d'authentification en C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Credentials méthode. Définit les informations d'authentification en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.web.services.protocols/webclientprotocol/set_credentials/

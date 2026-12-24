@@ -1,10 +1,10 @@
 ---
-title: "System::Array::reverse_iterator typedef"
+title: "typedef System::Array::reverse_iterator"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font pour C++"
 description: "System::Array::reverse_iterator typedef. Type d'itérateur inverse en C++."
 type: docs
-weight: 6500
+weight: 6700
 url: /fr/cpp/system/array/reverse_iterator/
 ---
 ## reverse_iterator typedef

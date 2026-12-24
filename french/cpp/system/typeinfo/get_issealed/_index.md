@@ -1,10 +1,10 @@
 ---
-title: "méthode System::TypeInfo::get_IsSealed"
+title: "Méthode System::TypeInfo::get_IsSealed"
 linktitle: "get_IsSealed"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::TypeInfo::get_IsSealed. Obtient une valeur indiquant si le type est déclaré scellé en C++."
+description: "Méthode System::TypeInfo::get_IsSealed. Obtient une valeur indiquant si le type est déclaré scellé en C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /fr/cpp/system/typeinfo/get_issealed/
 ---
 ## TypeInfo::get_IsSealed method

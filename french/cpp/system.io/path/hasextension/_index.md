@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/path/hasextension/
 ## Path::HasExtension method
 
 
-Détermine si le chemin spécifié référence un fichier avec extension.
+Détermine si le chemin spécifié fait référence à un fichier avec extension.
 
 ```cpp
 static bool System::IO::Path::HasExtension(const String &path)

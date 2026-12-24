@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToNext méthode"
+title: "System::Xml::XPath::XPathNavigator::MoveToNext method"
 linktitle: "MoveToNext"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNext méthode. Lorsqu'il est remplacé dans une classe dérivée, déplace le XPathNavigator vers le nœud frère suivant du nœud actuel en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNext méthode. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator vers le nœud frère suivant du nœud actuel en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetonext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/movetonext/
 ## XPathNavigator::MoveToNext() method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, déplace le [XPathNavigator](../) vers le nœud frère suivant du nœud actuel.
+Lorsqu'elle est remplacée dans une classe dérivée, déplace le [XPathNavigator](../) vers le nœud frère suivant du nœud actuel.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
@@ -38,8 +38,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local du nœud frère suivant vers lequel se déplacer. |
-| namespaceURI | String | L'URI d'espace de noms du nœud frère suivant vers lequel se déplacer. |
+| localName | Chaîne | Le nom local du nœud frère suivant vers lequel se déplacer. |
+| namespaceURI | Chaîne | L'URI d'espace de noms du nœud frère suivant vers lequel se déplacer. |
 
 ### ReturnValue
 

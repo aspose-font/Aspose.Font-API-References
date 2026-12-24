@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_EncodedMustUnderstand12(S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

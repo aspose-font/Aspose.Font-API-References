@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::ISet::Overlaps méthode"
-linktitle: "Overlaps"
+linktitle: "Chevauchements"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ISet::Overlaps méthode. Vérifie si l'ensemble se chevauche avec un autre conteneur en C++."
+description: "System::Collections::Generic::ISet::Overlaps méthode. Vérifie si l'ensemble chevauche un autre conteneur en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/iset/overlaps/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::GetGlyphsForText méthode"
-linktitle: "ObtenirGlyphesPourTexte"
+title: "Méthode Aspose::Font::Font::GetGlyphsForText"
+linktitle: "GetGlyphsForText"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Font::GetGlyphsForText méthode. Obtient la représentation des glyphes pour le texte en C++."
+description: "Méthode Aspose::Font::Font::GetGlyphsForText. Obtient la représentation des glyphes pour le texte en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/aspose.font/font/getglyphsfortext/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font/font/getglyphsfortext/
 Obtient la représentation des glyphes pour le texte.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Font::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| texte | System::String | Texte d'entrée. |
+| text | const System::String\& | Texte d'entrée. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Decimal::Compare méthode"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
-description: "System::Decimal::Compare méthode. Détermine si la valeur représentée par le premier objet Decimal est inférieure, égale ou supérieure à la valeur représentée par le second objet Decimal en C++."
+description: "System::Decimal::Compare méthode. Détermine si la valeur représentée par le premier objet Decimal est inférieure, égale ou supérieure à la valeur représentée par le deuxième objet Decimal en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system/decimal/compare/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/decimal/compare/
 ## Decimal::Compare method
 
 
-Détermine si la valeur représentée par le premier objet [Decimal](../) est inférieure, égale ou supérieure à la valeur représentée par le second objet [Decimal](../).
+Détermine si la valeur représentée par le premier objet [Decimal](../) est inférieure, égale ou supérieure à la valeur représentée par le deuxième objet [Decimal](../).
 
 ```cpp
 static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
@@ -19,8 +19,8 @@ static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d1 | const Decimal\& | Le premier comparande |
-| d2 | const Decimal\& | Le deuxième comparande |
+| d1 | const Decimal\& | Le premier comparand |
+| d2 | const Decimal\& | Le deuxième comparand |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static int System::Decimal::Compare(const Decimal &d1, const Decimal &d2)
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

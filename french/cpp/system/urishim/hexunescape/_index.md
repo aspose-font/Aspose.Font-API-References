@@ -1,8 +1,8 @@
 ---
-title: "System::UriShim::HexUnescape méthode"
+title: "Méthode System::UriShim::HexUnescape"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font pour C++"
-description: "System::UriShim::HexUnescape méthode. Convertit le caractère depuis la forme hexadécimale échappée en C++."
+description: "Méthode System::UriShim::HexUnescape. Convertit un caractère depuis la forme hexadécimale échappée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/urishim/hexunescape/

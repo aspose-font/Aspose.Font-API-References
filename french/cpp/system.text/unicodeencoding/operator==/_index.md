@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::UnicodeEncoding::operator=="
+title: "System::Text::UnicodeEncoding::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::UnicodeEncoding::operator==. Compare les encodages par pages de code et indicateurs en C++."
+description: "System::Text::UnicodeEncoding::operator== méthode. Compare les encodages par pages de code et indicateurs en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text/unicodeencoding/operator==/
@@ -23,7 +23,6 @@ Vrai si les pages de code et les indicateurs correspondent, faux sinon.
 
 ## Voir aussi
 
-* Class [UnicodeEncoding](../)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::Blend::set_Positions"
+title: "System::Drawing::Drawing2D::Blend::set_Positions méthode"
 linktitle: "set_Positions"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::Blend::set_Positions. Définit le tableau des positions de mélange du dégradé en C++."
+description: "System::Drawing::Drawing2D::Blend::set_Positions méthode. Définit le tableau des positions de mélange du dégradé en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.drawing2d/blend/set_positions/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/blend/set_positions/
 ## Blend::set_Positions method
 
 
-Définit le tableau des positions de fusion du dégradé.
+Définit le tableau des positions de mélange du dégradé.
 
 ```cpp
 void System::Drawing::Drawing2D::Blend::set_Positions(const ArrayPtr<float> &value)

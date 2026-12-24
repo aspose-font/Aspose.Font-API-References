@@ -1,5 +1,5 @@
 ---
-title: "Méthode Aspose::Font::MeteredBillingService::GetCustomerData"
+title: "Aspose::Font::MeteredBillingService::GetCustomerData méthode"
 linktitle: "GetCustomerData"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetCustomerData de la classe Aspose::Font::MeteredBillingService en C++."

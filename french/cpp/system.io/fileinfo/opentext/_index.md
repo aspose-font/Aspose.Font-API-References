@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/fileinfo/opentext/
 ## FileInfo::OpenText method
 
 
-Ouvre le fichier existant à l'emplacement spécifié par le chemin représenté par l'objet actuel pour lire du texte en utilisant l'encodage UTF-8 sans partage.
+Ouvre le fichier existant à l'emplacement indiqué par le chemin représenté par l'objet actuel pour lire du texte en utilisant l'encodage UTF-8, sans partage.
 
 ```cpp
 StreamReaderPtr System::IO::FileInfo::OpenText()
@@ -19,7 +19,7 @@ StreamReaderPtr System::IO::FileInfo::OpenText()
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert.
+Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert
 
 ## Voir aussi
 

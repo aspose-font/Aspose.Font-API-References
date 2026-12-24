@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::GetCustomAttribute méthode"
+title: "Méthode System::TypeInfo::GetCustomAttribute"
 linktitle: "GetCustomAttribute"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::TypeInfo::GetCustomAttribute. Recherche l'attribut personnalisé appliqué ayant le type spécifié et appliqué au type représenté par l'objet actuel en C++."
+description: "Méthode System::TypeInfo::GetCustomAttribute. Recherche l'attribut personnalisé appliqué ayant le type spécifié et appliqué au type représenté par l'objet actuel en C++."
 type: docs
-weight: 3000
+weight: 3200
 url: /fr/cpp/system/typeinfo/getcustomattribute/
 ---
 ## TypeInfo::GetCustomAttribute method
 
 
-Recherche l’attribut personnalisé appliqué ayant le type spécifié et appliqué au type représenté par l’objet actuel.
+Recherche l'attribut personnalisé appliqué ayant le type spécifié et appliqué au type représenté par l'objet actuel.
 
 ```cpp
 ObjectPtr System::TypeInfo::GetCustomAttribute(const TypeInfo &attributeType) const
@@ -23,12 +23,10 @@ ObjectPtr System::TypeInfo::GetCustomAttribute(const TypeInfo &attributeType) co
 
 ### ReturnValue
 
-Un pointeur vers un objet représentant l'attribut trouvé, ou un pointeur nul si aucun attribut ne correspond aux critères de recherche.
+Un pointeur vers un objet représentant l'attribut trouvé, ou un pointeur nul si aucun attribut correspondant aux critères de recherche n'a été trouvé
 
 ## Voir aussi
 
-* Class [SmartPtr](../../smartptr/)
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

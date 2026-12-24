@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog méthode"
 linktitle: "set_InitialCatalog"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog. Définit le nom de la base de données associée à la connexion en C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_InitialCatalog méthode. Définit le nom de la base de données associée à la connexion en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_initialcatalog/

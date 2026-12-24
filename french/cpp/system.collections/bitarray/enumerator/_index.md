@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Enumerator classe"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::BitArray::Enumerator classe. Type d'énumérateur pour les besoins d'itération en C++."
 type: docs
@@ -24,7 +24,7 @@ class Enumerator : public virtual System::Object,
 | [Enumerator](./enumerator/)(const SharedPtr\<BitArray\>\&) | Crée un énumérateur. |
 | [get_Current](./get_current/)() const override | Obtient le bit ciblé sous forme booléenne. |
 | [MoveNext](./movenext/)() override | Passe au bit suivant. |
-| [Reset](./reset/)() override | Réinitialise l'énumérateur à la position précédant le premier élément. |
+| [Reset](./reset/)() override | Réinitialise l'énumérateur à la position avant le premier élément. |
 ## Voir aussi
 
 * Class [Object](../../../system/object/)

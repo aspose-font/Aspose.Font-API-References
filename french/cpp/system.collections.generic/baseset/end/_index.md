@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::end méthode"
-linktitle: "fin"
+title: "Méthode System::Collections::Generic::BaseSet::end"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::end méthode. Obtient un itérateur pour un élément inexistant situé après la fin de la collection const‑qualified en C++."
+description: "Méthode System::Collections::Generic::BaseSet::end. Obtient un itérateur pour un élément inexistant situé après la fin de la collection const‑qualifiée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/baseset/end/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/baseset/end/
 ## BaseSet::end method
 
 
-Obtient un itérateur pour un élément inexistant situé après la fin de la collection const-qualifiée.
+Obtient un itérateur pour un élément inexistant const‑qualifié situé après la fin de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::end() const noex
 
 ### ReturnValue
 
-Un itérateur pointant vers l'élément théorique placé après l'élément de fin dans l'instance const‑qualified du hash set.
+Un itérateur pointant vers l'élément théorique placé après l'élément de fin dans l'instance const‑qualifiée de l'ensemble de hachage.
 
 ## Voir aussi
 

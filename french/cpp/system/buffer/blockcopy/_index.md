@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Buffer::BlockCopy"
+title: "System::Buffer::BlockCopy méthode"
 linktitle: "BlockCopy"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Buffer::BlockCopy. Interprète deux tableaux typés spécifiés comme des tableaux d'octets bruts et copie les données de l'un à l'autre en C++."
+description: "System::Buffer::BlockCopy méthode. Interprète deux tableaux typés spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/buffer/blockcopy/
@@ -19,8 +19,8 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 
 | Paramètre | Description |
 | --- | --- |
-| TSrc | Le type d'éléments du tableau source |
-| TDst | Le type d'éléments du tableau de destination |
+| TSrc | Le type des éléments du tableau source |
+| TDst | Le type des éléments du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 
 | Paramètre | Description |
 | --- | --- |
-| TSrc | Le type d'éléments du tableau source |
+| TSrc | Le type des éléments du tableau source |
 | TDst | Le type d'éléments de la vue du tableau de destination |
 
 | Paramètre | Type | Description |
@@ -79,7 +79,7 @@ template<typename TSrc,typename TDst,std::size_t> static void System::Buffer::Bl
 
 | Paramètre | Description |
 | --- | --- |
-| TSrc | Le type d'éléments du tableau source |
+| TSrc | Le type des éléments du tableau source |
 | TDst | Le type d'éléments du tableau de pile de destination |
 | ND | La taille du tableau de pile de destination |
 
@@ -98,6 +98,31 @@ template<typename TSrc,typename TDst,std::size_t> static void System::Buffer::Bl
 * Class [Buffer](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Buffer::BlockCopy(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) method
+
+
+Interprète deux tableaux spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre.
+
+```cpp
+static void System::Buffer::BlockCopy(const SharedPtr<ArrayBase> &src, int srcOffset, const SharedPtr<ArrayBase> &dst, int dstOffset, int count)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| src | const SharedPtr\<ArrayBase\>\& | Le tableau source |
+| srcOffset | int | Un décalage d'octet dans le tableau source à partir duquel la copie commence |
+| dst | const SharedPtr\<ArrayBase\>\& | Le tableau de destination |
+| dstOffset | int | Un décalage d'octet dans le tableau de destination à partir duquel commencer l'insertion de données |
+| count | int | Le nombre d'octets à copier |
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../sharedptr/)
+* Class [ArrayBase](../../arraybase/)
+* Class [Buffer](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Buffer::BlockCopy(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) method
 
 
@@ -111,12 +136,12 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | Paramètre | Description |
 | --- | --- |
 | TSrc | Le type d'éléments de la vue du tableau source |
-| TDst | Le type d'éléments du tableau de destination |
+| TDst | Le type des éléments du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | src | const System::Details::ArrayView\<TSrc\>\& | La vue du tableau source |
-| srcOffset | int | Un décalage d'octet dans la vue du tableau source tho à partir duquel la copie commence |
+| srcOffset | int | Un décalage d'octet dans la vue du tableau source à partir duquel la copie commence |
 | dst | const SharedPtr\<Array\<TDst\>\>\& | Le tableau de destination |
 | dstOffset | int | Un décalage d'octet dans le tableau de destination à partir duquel commencer l'insertion de données |
 | count | int | Le nombre d'octets à copier |
@@ -146,7 +171,7 @@ template<typename TSrc,typename TDst> static void System::Buffer::BlockCopy(cons
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | src | const System::Details::ArrayView\<TSrc\>\& | La vue du tableau source |
-| srcOffset | int | Un décalage d'octet dans la vue du tableau source tho à partir duquel la copie commence |
+| srcOffset | int | Un décalage d'octet dans la vue du tableau source à partir duquel la copie commence |
 | dst | const System::Details::ArrayView\<TDst\>\& | La vue du tableau de destination |
 | dstOffset | int | Un décalage d'octet dans la vue du tableau de destination à partir duquel commencer l'insertion de données |
 | count | int | Le nombre d'octets à copier |
@@ -170,7 +195,7 @@ template<typename TSrc,std::size_t,typename TDst> static void System::Buffer::Bl
 | --- | --- |
 | TSrc | Le type d'éléments du tableau de pile source |
 | NS | La taille du tableau de pile source |
-| TDst | Le type d'éléments du tableau de destination |
+| TDst | Le type des éléments du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

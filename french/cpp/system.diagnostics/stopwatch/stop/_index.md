@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::Stopwatch::Stop méthode"
-linktitle: "Arrêter"
+linktitle: "Arrêt"
 second_title: "Aspose.Font pour C++"
 description: "System::Diagnostics::Stopwatch::Stop méthode. Arrête la mesure du temps en C++."
 type: docs

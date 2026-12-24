@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/get_fragment/
 ## Uri::get_Fragment method
 
 
-Renvoie le fragment d'URI échappé.
+Renvoie le fragment URI échappé.
 
 ```cpp
 String System::Uri::get_Fragment() const

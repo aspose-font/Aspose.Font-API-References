@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::ParseExact méthode"
+title: "Méthode System::TimeSpan::ParseExact"
 linktitle: "ParseExact"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode ParseExact de la classe System::TimeSpan en C++."
@@ -18,7 +18,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 ## TimeSpan::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) method
 
 
-Convertit la chaîne en un objet [TimeSpan](../) équivalent en utilisant les formats spécifiés, le fournisseur de format et les styles.
+Convertit une chaîne en un objet [TimeSpan](../) équivalent en utilisant les formats spécifiés, le fournisseur de format et les styles.
 
 ```cpp
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
@@ -59,7 +57,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) de chaînes de format. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Fournisseur de format qui fournit des informations de formatage spécifiques à la culture. |
 | styles | Globalization::TimeSpanStyles | Définit les éléments qui peuvent être présents dans la chaîne d'entrée. |
@@ -70,7 +68,6 @@ Intervalle de temps qui correspond à la chaîne.
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -108,7 +104,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 ## TimeSpan::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles) method
 
 
-Convertit la chaîne en un objet [TimeSpan](../) équivalent en utilisant le format spécifié, le fournisseur de format et les styles.
+Convertit une chaîne en un objet [TimeSpan](../) équivalent en utilisant le format spécifié, le fournisseur de format et les styles.
 
 ```cpp
 static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::TimeSpanStyles styles=Globalization::TimeSpanStyles::None)
@@ -147,7 +141,7 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | format | const String\& | Chaîne de format standard ou personnalisée. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Fournisseur de format qui fournit des informations de formatage spécifiques à la culture. |
 | styles | Globalization::TimeSpanStyles | Définit les éléments qui peuvent être présents dans la chaîne d'entrée. |
@@ -158,7 +152,6 @@ Intervalle de temps qui correspond à la chaîne.
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

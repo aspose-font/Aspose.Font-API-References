@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::File::UploadFile champ"
 linktitle: "UploadFile"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequestMethods::File::UploadFile champ. La représentation sous forme de chaîne de la méthode ''PUT'' de FILE en C++."
+description: "System::Net::WebRequestMethods::File::UploadFile champ. La représentation sous forme de chaîne de la méthode ''PUT'' du FILE en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/webrequestmethods/file/uploadfile/

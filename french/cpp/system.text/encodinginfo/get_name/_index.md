@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::EncodingInfo::get_Name"
+title: "System::Text::EncodingInfo::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::EncodingInfo::get_Name. Obtient le nom court du codage en C++."
+description: "System::Text::EncodingInfo::get_Name méthode. Obtient le nom court de l'encodage en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/encodinginfo/get_name/

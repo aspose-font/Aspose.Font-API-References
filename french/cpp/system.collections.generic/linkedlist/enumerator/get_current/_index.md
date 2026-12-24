@@ -19,7 +19,7 @@ MakeConstRef_t<T> System::Collections::Generic::LinkedList<T>::Enumerator::get_C
 
 ### ReturnValue
 
-L'énumérateur d'élément pointe vers.
+Élément pointé par l'énumérateur.
 
 ## Voir aussi
 

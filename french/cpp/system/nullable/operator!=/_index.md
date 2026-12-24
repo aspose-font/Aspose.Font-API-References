@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator!= méthode"
+title: "Méthode System::Nullable::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Nullable::operator!=. Détermine si la valeur représentée par l'objet actuel n'est pas égale à la valeur représentée par l'objet Nullable spécifié en C++."
+description: "System::Nullable::operator!= méthode. Détermine si la valeur représentée par l'objet actuel n'est pas égale à la valeur représentée par l'objet Nullable spécifié en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/nullable/operator!=/
@@ -19,19 +19,18 @@ template<typename T1> bool System::Nullable<T>::operator!=(const Nullable<T1> &o
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer. |
+| T1 | Le type sous-jacent de l'objet [Nullable](../) à comparer |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer. |
+| other | const Nullable\<T1\>\& | Une référence constante à l'objet [Nullable](../) à comparer |
 
 ### ReturnValue
 
-Vrai si la valeur représentée par l'objet actuel n'est pas égale à la valeur représentée par l'objet [Nullable](../) spécifié, sinon - faux.
+Vrai si la valeur représentée par l'objet actuel n'est pas égale à la valeur représentée par l'objet [Nullable](../) spécifié, sinon - faux
 
 ## Voir aussi
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,11 +46,11 @@ template<typename T1> std::enable_if<!IsNullable<T1>::value, bool>::type System:
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type de la valeur à comparer. |
+| T1 | Le type de la valeur à comparer avec |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | const T1\& | Une référence constante à la valeur à comparer |
+| autre | const T1\& | Une référence constante à la valeur à comparer avec |
 
 ### ReturnValue
 
@@ -74,7 +73,7 @@ bool System::Nullable<T>::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-Vrai si la valeur représentée par l'objet actuel n'est pas nulle, sinon - faux
+Vrai si la valeur représentée par l'objet actuel n'est pas null, sinon - faux
 
 ## Voir aussi
 

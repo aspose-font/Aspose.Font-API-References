@@ -4,7 +4,7 @@ linktitle: "GetProperties"
 second_title: "Aspose.Font pour C++"
 description: "System::TypeInfo::GetProperties méthode. Renvoie toutes les propriétés publiques du Type actuel en C++."
 type: docs
-weight: 4000
+weight: 4300
 url: /fr/cpp/system/typeinfo/getproperties/
 ---
 ## TypeInfo::GetProperties() const method

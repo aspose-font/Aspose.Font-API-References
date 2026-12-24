@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::SetAttributes méthode"
+title: "méthode System::IO::File::SetAttributes"
 linktitle: "SetAttributes"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::SetAttributes méthode. Définit les attributs spécifiés sur le fichier spécifié en C++."
+description: "Méthode System::IO::File::SetAttributes. Définit les attributs spécifiés sur le fichier spécifié en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.io/file/setattributes/

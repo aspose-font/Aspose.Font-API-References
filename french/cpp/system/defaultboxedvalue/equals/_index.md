@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::DefaultBoxedValue::Equals méthode. Détermine l'égalité des valeurs encapsulées représentées par l'objet actuel et l'objet spécifié en C++."
+description: "Méthode System::DefaultBoxedValue::Equals. Détermine l'égalité des valeurs empaquetées représentées par l'objet actuel et l'objet spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/defaultboxedvalue/equals/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/defaultboxedvalue/equals/
 ## DefaultBoxedValue::Equals method
 
 
-Détermine l'égalité des valeurs encapsulées représentées par les objets actuel et spécifié.
+Détermine l'égalité des valeurs encapsulées représentées par l'objet actuel et l'objet spécifié.
 
 ```cpp
 bool System::DefaultBoxedValue<T>::Equals(ptr obj) override

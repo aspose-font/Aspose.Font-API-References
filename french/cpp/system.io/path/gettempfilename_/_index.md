@@ -2,7 +2,7 @@
 title: "Méthode System::IO::Path::GetTempFileName_"
 linktitle: "GetTempFileName_"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Path::GetTempFileName_. Crée un nouveau fichier avec un nom unique et renvoie un chemin complet vers celui-ci en C++."
+description: "Méthode System::IO::Path::GetTempFileName_. Crée un nouveau fichier avec un nom unique et retourne un chemin complet vers celui-ci en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/path/gettempfilename_/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/path/gettempfilename_/
 ## Path::GetTempFileName_ method
 
 
-Crée un nouveau fichier avec un nom unique et renvoie le chemin complet vers celui-ci.
+Crée un nouveau fichier avec un nom unique et renvoie le chemin complet vers celui‑ci.
 
 ```cpp
 static String System::IO::Path::GetTempFileName_()

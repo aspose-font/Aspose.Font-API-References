@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XPath::XPathNavigator::MoveToFollowing"
 linktitle: "MoveToFollowing"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToFollowing méthode. Déplace le XPathNavigator vers l'élément dont le nom local et l'URI d'espace de noms sont spécifiés dans l'ordre du document en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::MoveToFollowing. Déplace le XPathNavigator vers l'élément dont le nom local et l'URI d'espace de noms sont spécifiés dans l'ordre du document en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetofollowing/
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 ## XPathNavigator::MoveToFollowing(String, String, SharedPtr\<XPathNavigator\>) method
 
 
-Déplace le [XPathNavigator](../) vers l'élément dont le nom local et l'URI d'espace de noms sont spécifiés, jusqu'à la limite spécifiée, dans l'ordre du document.
+Déplace le [XPathNavigator](../) vers l'élément dont le nom local et l'URI d'espace de noms sont spécifiés, jusqu'à la limite indiquée, dans l'ordre du document.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localName, String namespaceURI, SharedPtr<XPathNavigator> end)
@@ -44,8 +44,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(String localNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 | end | SharedPtr\<XPathNavigator\> | L'objet [XPathNavigator](../) positionné sur la limite de l'élément que le [XPathNavigator](../) actuel ne dépassera pas lors de la recherche de l'élément suivant. |
 
 ### ReturnValue
@@ -87,7 +87,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType t
 ## XPathNavigator::MoveToFollowing(XPathNodeType, SharedPtr\<XPathNavigator\>) method
 
 
-Déplace le [XPathNavigator](../) vers l'élément suivant du [XPathNodeType](../../xpathnodetype/) spécifié, jusqu'à la limite spécifiée, dans l'ordre du document.
+Déplace le [XPathNavigator](../) vers l'élément suivant du [XPathNodeType](../../xpathnodetype/) spécifié, jusqu'à la limite indiquée, dans l'ordre du document.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFollowing(XPathNodeType type, SharedPtr<XPathNavigator> end)

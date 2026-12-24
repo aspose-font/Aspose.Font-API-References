@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Stopwatch::Restart méthode"
 linktitle: "Restart"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Stopwatch::Restart méthode. Met l'intervalle mesuré à zéro, puis démarre la mesure du temps en C++."
+description: "Méthode System::Diagnostics::Stopwatch::Restart. Définit l'intervalle mesuré à zéro, puis démarre la mesure du temps en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.diagnostics/stopwatch/restart/

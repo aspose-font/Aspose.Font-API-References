@@ -1,5 +1,5 @@
 ---
-title: "System::IO::FileStream::FileStream constructeur"
+title: "Constructeur System::IO::FileStream::FileStream"
 linktitle: "FileStream"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur FileStream de la classe System::IO::FileStream en C++."
@@ -19,7 +19,6 @@ System::IO::FileStream::FileStream(const FileStream &)=delete
 ## Voir aussi
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## FileStream::FileStream(const String\&, FileMode) constructor
@@ -35,7 +34,7 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à ouvrir. |
-| mode | FileMode | Spécifie le mode dans lequel ouvrir le fichier. |
+| mode | FileMode | Spécifie le mode d'ouverture du fichier. |
 
 ## Voir aussi
 
@@ -57,16 +56,16 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à ouvrir. |
-| mode | FileMode | Spécifie le mode dans lequel ouvrir le fichier. |
+| mode | FileMode | Spécifie le mode d'ouverture du fichier. |
 | accès | FileAccess | Le type d'accès demandé. |
 | share | FileShare | Le type d'accès que les autres objets [FileStream](../) ont sur le fichier ouvert. |
-| buffer_size | int32_t | Le nombre d'octets tamponnés pendant les opérations de lecture et d'écriture. |
-| useAsync | bool | Spécifie s'il faut utiliser les E/S asynchrones ou les E/S synchrones. |
+| buffer_size | int32_t | Le nombre d'octets mis en mémoire tampon lors des opérations de lecture et d'écriture. |
+| useAsync | bool | Spécifie s'il faut utiliser une E/S asynchrone ou synchrone. |
 ## Remarques
 
 
 
-Le système d'exploitation sous-jacent pourrait ne pas prendre en charge les E/S asynchrones.
+Le système d'exploitation sous-jacent pourrait ne pas prendre en charge l'E/S asynchrone.
 
 ## Voir aussi
 
@@ -90,10 +89,10 @@ System::IO::FileStream::FileStream(const String &path, FileMode mode, FileAccess
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à ouvrir. |
-| mode | FileMode | Spécifie le mode dans lequel ouvrir le fichier. |
+| mode | FileMode | Spécifie le mode d'ouverture du fichier. |
 | accès | FileAccess | Le type d'accès demandé. |
 | share | FileShare | Le type d'accès que les autres objets [FileStream](../) ont sur le fichier ouvert. |
-| buffer_size | int32_t | Le nombre d'octets tamponnés pendant les opérations de lecture et d'écriture. |
+| buffer_size | int32_t | Le nombre d'octets mis en mémoire tampon lors des opérations de lecture et d'écriture. |
 | options | FileOptions | Options supplémentaires. |
 
 ## Voir aussi

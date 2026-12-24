@@ -1,8 +1,8 @@
 ---
-title: "System::ConsoleOutput::WriteLine méthode"
+title: "Méthode System::ConsoleOutput::WriteLine"
 linktitle: "WriteLine"
 second_title: "Aspose.Font pour C++"
-description: "System::ConsoleOutput::WriteLine méthode. Émet le séparateur de ligne actuel vers le flux de sortie représenté par l'objet actuel en C++."
+description: "Méthode System::ConsoleOutput::WriteLine. Écrit le séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/consoleoutput/writeline/
@@ -24,7 +24,7 @@ void System::ConsoleOutput::WriteLine() override
 ## ConsoleOutput::WriteLine(bool) method
 
 
-Écrit la représentation sous forme de chaîne de la valeur bool spécifiée, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur booléenne spécifiée suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(bool value) override
@@ -43,7 +43,7 @@ void System::ConsoleOutput::WriteLine(bool value) override
 ## ConsoleOutput::WriteLine(char_t) method
 
 
-Écrit la valeur de caractère spécifiée, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la valeur de caractère spécifiée suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(char_t value) override
@@ -62,7 +62,7 @@ void System::ConsoleOutput::WriteLine(char_t value) override
 ## ConsoleOutput::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Écrit la représentation sous forme de chaîne du tableau de caractères spécifié, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne du tableau de caractères spécifié suivi du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
@@ -82,7 +82,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer) override
 ## ConsoleOutput::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Écrit la représentation sous forme de chaîne d'une plage de valeurs du tableau de caractères spécifié, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne d’une plage de valeurs du tableau de caractères spécifié, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l’objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -92,7 +92,7 @@ void System::ConsoleOutput::WriteLine(const ArrayPtr<char_t> &buffer, int32_t in
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les valeurs à afficher |
-| indice | int32_t | L'index auquel commence la plage d'éléments à afficher |
+| indice | int32_t | L'index où commence la plage d'éléments à afficher |
 | count | int32_t | Le nombre d'éléments dans la plage d'éléments à afficher |
 
 ## Voir aussi
@@ -118,7 +118,7 @@ void System::ConsoleOutput::WriteLine(const char *)=delete
 ## ConsoleOutput::WriteLine(const char_t *) method
 
 
-Écrit la chaîne C spécifiée, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la chaîne C spécifiée, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l’objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const char_t *value) override
@@ -127,7 +127,7 @@ void System::ConsoleOutput::WriteLine(const char_t *value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à afficher |
+| valeur | const char_t * | La chaîne C à afficher |
 
 ## Voir aussi
 
@@ -158,7 +158,7 @@ void System::ConsoleOutput::WriteLine(const SharedPtr<Object> &value) override
 ## ConsoleOutput::WriteLine(const String\&) method
 
 
-Écrit l'objet chaîne spécifié, suivi du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit l'objet chaîne spécifié suivi du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const String &value) override
@@ -167,7 +167,7 @@ void System::ConsoleOutput::WriteLine(const String &value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const String\& | L'objet string à afficher |
+| valeur | const String\& | L'objet chaîne à afficher |
 
 ## Voir aussi
 
@@ -178,7 +178,7 @@ void System::ConsoleOutput::WriteLine(const String &value) override
 ## ConsoleOutput::WriteLine(const TypeInfo\&) method
 
 
-Produit la représentation sous forme de chaîne de l'objet [TypeInfo](../../typeinfo/) spécifié suivi du séparateur de ligne actuel vers le flux de sortie représenté par l'objet actuel.
+Affiche la représentation sous forme de chaîne de l'objet [TypeInfo](../../typeinfo/) spécifié suivi du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(const TypeInfo &value) override
@@ -198,7 +198,7 @@ void System::ConsoleOutput::WriteLine(const TypeInfo &value) override
 ## ConsoleOutput::WriteLine(Decimal) method
 
 
-Produit la représentation sous forme de chaîne de la valeur [Decimal](../../decimal/) suivie du séparateur de ligne actuel vers le flux de sortie représenté par l'objet actuel.
+Affiche la représentation sous forme de chaîne de la valeur [Decimal](../../decimal/) suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(Decimal value) override
@@ -207,7 +207,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | Décimal | La valeur à afficher |
+| valeur | Decimal | La valeur à afficher |
 
 ## Voir aussi
 
@@ -218,7 +218,7 @@ void System::ConsoleOutput::WriteLine(Decimal value) override
 ## ConsoleOutput::WriteLine(double) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur à virgule flottante double précision, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur à virgule flottante double précision suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(double value) override
@@ -237,7 +237,7 @@ void System::ConsoleOutput::WriteLine(double value) override
 ## ConsoleOutput::WriteLine(float) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur à virgule flottante simple précision, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur à virgule flottante simple précision suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(float value) override
@@ -256,7 +256,7 @@ void System::ConsoleOutput::WriteLine(float value) override
 ## ConsoleOutput::WriteLine(int) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur entière 32 bits, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur entière 32 bits suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int value) override
@@ -275,7 +275,7 @@ void System::ConsoleOutput::WriteLine(int value) override
 ## ConsoleOutput::WriteLine(int64_t) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur entière 64 bits, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur entière 64 bits suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(int64_t value) override
@@ -294,7 +294,7 @@ void System::ConsoleOutput::WriteLine(int64_t value) override
 ## ConsoleOutput::WriteLine(uint32_t) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur entière non signée 32 bits, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur entière non signée 32 bits suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint32_t value) override
@@ -313,7 +313,7 @@ void System::ConsoleOutput::WriteLine(uint32_t value) override
 ## ConsoleOutput::WriteLine(uint64_t) method
 
 
-Écrit la représentation sous forme de chaîne d'une valeur entière non signée 64 bits, suivie du séparateur de ligne actuel, dans le flux de sortie représenté par l'objet actuel.
+Écrit la représentation sous forme de chaîne de la valeur entière non signée 64 bits suivie du séparateur de ligne actuel dans le flux de sortie représenté par l'objet actuel.
 
 ```cpp
 void System::ConsoleOutput::WriteLine(uint64_t value) override

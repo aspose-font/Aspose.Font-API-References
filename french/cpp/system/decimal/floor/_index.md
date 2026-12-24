@@ -28,6 +28,5 @@ La plus grande valeur entière qui est inférieure ou égale à **d**
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

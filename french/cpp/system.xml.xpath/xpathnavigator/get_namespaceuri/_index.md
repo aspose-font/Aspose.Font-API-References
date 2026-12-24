@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/get_namespaceuri/
 ## XPathNavigator::get_NamespaceURI method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient l'URI d'espace de noms du nœud actuel.
+Lorsqu'il est remplacé dans une classe dérivée, obtient l'URI de l'espace de noms du nœud actuel.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_NamespaceURI()=0

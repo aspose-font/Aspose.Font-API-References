@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::DecoderFallback::CreateFallbackBuffer"
+title: "System::Text::DecoderFallback::CreateFallbackBuffer méthode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderFallback::CreateFallbackBuffer. Obtient le tampon associé à l'algorithme de repli en C++."
+description: "System::Text::DecoderFallback::CreateFallbackBuffer méthode. Obtient le tampon associé à l'algorithme de repli en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/decoderfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/decoderfallback/createfallbackbuffer/
 ## DecoderFallback::CreateFallbackBuffer method
 
 
-Obtient le tampon associé à l'algorithme de repli.
+Obtient le tampon associé à l'algorithme de secours.
 
 ```cpp
 virtual DecoderFallbackBufferPtr System::Text::DecoderFallback::CreateFallbackBuffer()=0

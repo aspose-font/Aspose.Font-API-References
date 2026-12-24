@@ -53,7 +53,30 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | Une instance de la classe MulticastDelegate pour copier la collection de délégués. |
+| o | const MulticastDelegate\& | Une instance de la classe MulticastDelegate dont il faut copier la collection de délégués. |
+
+## Voir aussi
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(F\&&) method
+
+
+Construit une instance et ajoute l'objet appelable spécifié à la collection de délégués. Accepte les lambdas, les foncteurs et tout appelable convertible en `std::function<ReturnType(ArgumentTypes...)>`.
+
+```cpp
+template<class F,typename std::enable_if< !std::is_same< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_convertible< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_same< typename std::decay< F >::type, std::nullptr_t >::value &&std::is_convertible< decltype(std::declval< typename std::decay< F >::type & >()(std::declval< ArgumentTypes >()...)), ReturnType >::value,int,::type> System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(F &&arg)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| F | Le type de l'appelable ; il doit être invoquable avec la liste d'arguments du délégué et retourner une valeur convertible au type de retour du délégué. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| arg | F\&& | Un appelable à ajouter à la collection de délégués |
 
 ## Voir aussi
 
@@ -72,7 +95,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Multi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | Une instance de la classe MulticastDelegate dont il faut déplacer la collection de délégués. |
+| o | MulticastDelegate\&& | Une instance de la classe MulticastDelegate d'où déplacer la collection de délégués. |
 
 ## Voir aussi
 
@@ -124,7 +147,7 @@ template<class T,typename> System::MulticastDelegate<ReturnType(ArgumentTypes...
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type de la valeur à ajouter à la collection de délégués de l'instance nouvellement construite ; le type doit être convertible en type [Callback](../callback/). |
+| T | Type de la valeur à ajouter à la collection de délégués de l'instance nouvellement construite ; le type doit être convertible au type [Callback](../callback/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

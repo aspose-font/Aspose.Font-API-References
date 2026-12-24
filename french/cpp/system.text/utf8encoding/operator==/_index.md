@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::operator== méthode"
+title: "Méthode System::Text::UTF8Encoding::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF8Encoding::operator== méthode. Compare les paramètres d'encodage en C++."
+description: "Méthode System::Text::UTF8Encoding::operator==. Compare les paramètres d'encodage en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text/utf8encoding/operator==/
@@ -27,7 +27,6 @@ Vrai si les paramètres correspondent, faux sinon.
 
 ## Voir aussi
 
-* Class [UTF8Encoding](../)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

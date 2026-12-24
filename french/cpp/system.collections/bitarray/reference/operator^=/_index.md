@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator^= méthode"
+title: "Méthode System::Collections::BitArray::Reference::operator^="
 linktitle: "operator^="
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Reference::operator^= méthode. Opérateur xor d'affectation en C++."
+description: "Méthode System::Collections::BitArray::Reference::operator^=. Opérateur d'affectation xor en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections/bitarray/reference/operator^=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/bitarray/reference/operator^=/
 ## Reference::operator^= method
 
 
-Opérateur d'affectation XOR.
+Opérateur d'affectation xor.
 
 ```cpp
 Reference & System::Collections::BitArray::Reference::operator^=(bool value)
@@ -27,7 +27,6 @@ Cette référence.
 
 ## Voir aussi
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

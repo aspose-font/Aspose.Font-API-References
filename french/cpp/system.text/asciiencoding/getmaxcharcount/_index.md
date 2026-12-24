@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ASCIIEncoding::GetMaxCharCount méthode"
+title: "Méthode System::Text::ASCIIEncoding::GetMaxCharCount"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::ASCIIEncoding::GetMaxCharCount méthode. Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets en C++."
+description: "Méthode System::Text::ASCIIEncoding::GetMaxCharCount. Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text/asciiencoding/getmaxcharcount/

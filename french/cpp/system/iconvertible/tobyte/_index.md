@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToByte méthode"
+title: "Méthode System::IConvertible::ToByte"
 linktitle: "ToByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IConvertible::ToByte méthode. Convertit la valeur de cette instance en un uint32_teger de 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToByte. Convertit la valeur de cette instance en un uint32_teger de 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/iconvertible/tobyte/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/tobyte/
 ## IConvertible::ToByte method
 
 
-Convertit la valeur de cette instance en un uint32_teger 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en un uint32_teger de 8 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
 
 ```cpp
 virtual uint8_t System::IConvertible::ToByte(System::SharedPtr<System::IFormatProvider> provider)=0

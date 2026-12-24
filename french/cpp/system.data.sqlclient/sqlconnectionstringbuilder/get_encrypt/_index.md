@@ -10,7 +10,7 @@ url: /fr/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_encrypt/
 ## SqlConnectionStringBuilder::get_Encrypt method
 
 
-Vérifie si le chiffrement est activé en ligne.
+Vérifie si le chiffrement est activé sur la ligne.
 
 ```cpp
 bool System::Data::SqlClient::SqlConnectionStringBuilder::get_Encrypt() const

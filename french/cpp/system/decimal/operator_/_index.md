@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Decimal::operator*"
-linktitle: "opérateur*"
+linktitle: "operator*"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Decimal::operator*. Retourne une nouvelle instance de la classe Decimal qui représente une valeur résultant de la multiplication des valeurs représentées par les objets actuel et spécifié en C++."
 type: docs
@@ -23,11 +23,10 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 
 ### ReturnValue
 
-Une nouvelle instance de la classe [Decimal](../) qui représente une valeur résultant de la multiplication des valeurs représentées par les objets actuel et spécifié
+Une nouvelle instance de la classe [Decimal](../) qui représente une valeur résultant de la multiplication des valeurs représentées par l'objet actuel et l'objet spécifié.
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -36,7 +35,7 @@ titre: System::Decimal::operator< method
 linktitle: operator<
 deuxième_titre: Aspose.Font pour C++
 description: 'System::Decimal::operator< method. Détermine si la valeur représentée par l'objet actuel est inférieure à la valeur représentée par l'objet spécifié en C++.'
-type: documentation
+type: docs
 poids: 2300
 url: /cpp/system/decimal/operator_/
 ---
@@ -52,24 +51,23 @@ bool System::Decimal::operator<(const Decimal &d) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d | const Decimal\& | L'objet [Decimal](../) avec lequel comparer l'objet actuel |
+| d | const Decimal\& | L'objet [Decimal](../) à comparer avec l'objet actuel |
 
 ### ReturnValue
 
-Vrai si la valeur représentée par l'objet actuel est inférieure à la valeur représentée par **d**, sinon - faux
+Vrai si la valeur représentée par l'objet actuel est inférieure à la valeur représentée par **d**, sinon - false
 
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titre: System::Decimal::operator> méthode
-titreLien: operator>
+titre: System::Decimal::operator> method
+linktitle: operator>
 deuxième_titre: Aspose.Font pour C++
-description: 'System::Decimal::operator> méthode. Détermine si la valeur représentée par l'objet actuel est supérieure à la valeur représentée par l'objet spécifié en C++.'
-type: documentation
+description: 'System::Decimal::operator> method. Détermine si la valeur représentée par l'objet actuel est supérieure à la valeur représentée par l'objet spécifié en C++.'
+type: docs
 poids: 2700
 url: /cpp/system/decimal/operator_/
 ---
@@ -85,15 +83,14 @@ bool System::Decimal::operator>(const Decimal &d) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d | const Decimal\& | L'objet [Decimal](../) avec lequel comparer l'objet actuel |
+| d | const Decimal\& | L'objet [Decimal](../) à comparer avec l'objet actuel |
 
 ### ReturnValue
 
-Vrai si la valeur représentée par l'objet actuel est supérieure à la valeur représentée par **d**, sinon - faux
+Vrai si la valeur représentée par l'objet actuel est supérieure à la valeur représentée par **d**, sinon - false
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

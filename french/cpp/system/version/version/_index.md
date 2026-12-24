@@ -24,7 +24,7 @@ System::Version::Version()
 ## Version::Version(const String\&) constructor
 
 
-Construit une instance qui représente le numéro de version représenté sous forme de chaîne.
+Construit une instance qui représente le numéro de version sous forme de chaîne.
 
 ```cpp
 System::Version::Version(const String &version)
@@ -44,7 +44,7 @@ System::Version::Version(const String &version)
 ## Version::Version(int, int) constructor
 
 
-Construit une instance qui représente la valeur majeure et les valeurs spécifiées.
+Construit une instance qui représente les valeurs majeures et spécifiées.
 
 ```cpp
 System::Version::Version(int major, int minor)
@@ -53,8 +53,8 @@ System::Version::Version(int major, int minor)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| majeur | int | Le numéro de version majeur |
-| mineur | int | Le numéro de version mineur |
+| major | int | Le numéro de version majeur |
+| minor | int | Le numéro de version mineur |
 
 ## Voir aussi
 
@@ -73,9 +73,9 @@ System::Version::Version(int major, int minor, int build)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| majeur | int | Le numéro de version majeur |
-| mineur | int | Le numéro de version mineur |
-| construction | int | Le numéro de construction |
+| major | int | Le numéro de version majeur |
+| minor | int | Le numéro de version mineur |
+| build | int | Le numéro de build |
 
 ## Voir aussi
 
@@ -94,9 +94,9 @@ System::Version::Version(int major, int minor, int build, int revision)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| majeur | int | Le numéro de version majeur |
-| mineur | int | Le numéro de version mineur |
-| construction | int | Le numéro de construction |
+| major | int | Le numéro de version majeur |
+| minor | int | Le numéro de version mineur |
+| build | int | Le numéro de build |
 | révision | int | Le numéro de révision |
 
 ## Voir aussi

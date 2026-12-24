@@ -1,6 +1,6 @@
 ---
 title: "System::Data::Common::DbProviderFactory::CreateCommand méthode"
-linktitle: "CréerCommande"
+linktitle: "CreateCommand"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::Common::DbProviderFactory::CreateCommand méthode. Informations RTTI en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection classe"
+title: "Classe System::Windows::Forms::Control::ControlCollection"
 linktitle: "ControlCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::Control::ControlCollection class. Collection de contrôles. Non implémenté en C++."
+description: "Classe System::Windows::Forms::Control::ControlCollection. Collection de contrôles. Non implémenté en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.windows.forms/control/controlcollection/
@@ -24,10 +24,10 @@ class ControlCollection : public System::Collections::Generic::IList<System::Sha
 | virtual [AddRange](./addrange/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>) | Ajoute plusieurs contrôles à la collection. |
 | [Clear](./clear/)() override | Supprime tous les contrôles de la collection. |
 | [Contains](./contains/)(const System::SharedPtr\<Control\>\&) const override | Vérifie si un contrôle spécifique est présent dans la collection. |
-| virtual [ContainsKey](./containskey/)(System::String) const | Vérifie si le contrôle avec un nom spécifique est présent dans la collection. |
+| virtual [ContainsKey](./containskey/)(System::String) const | Vérifie si un contrôle avec un nom spécifique est présent dans la collection. |
 | [ControlCollection](./controlcollection/)(const System::SharedPtr\<Control\>\&) | Constructeur. |
-| [CopyTo](./copyto/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>, int) override | Copie le contenu de la collection dans les éléments de tableau existants. |
-| [Find](./find/)(const System::String\&, bool) const | Recherche le contrôle nommé dans la collection. Vérifie éventuellement les collections des contrôles contenus de manière récursive. |
+| [CopyTo](./copyto/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>, int) override | Copie le contenu de la collection dans des éléments de tableau existants. |
+| [Find](./find/)(const System::String\&, bool) const | Recherche le contrôle nommé dans la collection. Vérifie éventuellement les collections de contrôles contenues de manière récursive. |
 | [get_Count](./get_count/)() const override | Obtient le nombre de contrôles dans la collection. |
 | [get_Owner](./get_owner/)() const | Obtient le contrôle propriétaire de la collection. |
 | [GetChildIndex](./getchildindex/)(const System::SharedPtr\<Control\>\&) const | Recherche un contrôle spécifique. |
@@ -38,7 +38,7 @@ class ControlCollection : public System::Collections::Generic::IList<System::Sha
 | [idx_set](./idx_set/)(int, System::SharedPtr\<Control\>) override | Accesseur par indice. |
 | virtual [idx_set](./idx_set/)(System::String, System::SharedPtr\<Control\>) | Accesseur par nom. |
 | [IndexOf](./indexof/)(const System::SharedPtr\<Control\>\&) const override | Recherche un contrôle dans la collection. |
-| virtual [IndexOfKey](./indexofkey/)(System::String) const | Recherche le contrôle nommé dans la collection. |
+| virtual [IndexOfKey](./indexofkey/)(System::String) const | Recherche un contrôle nommé dans la collection. |
 | [Insert](./insert/)(int, const System::SharedPtr\<Control\>\&) override | Insère le contrôle dans la collection. |
 | [Remove](./remove/)(const System::SharedPtr\<Control\>\&) override | Supprime le contrôle de la collection. |
 | [RemoveAt](./removeat/)(int) override | Supprime le contrôle de la collection. |

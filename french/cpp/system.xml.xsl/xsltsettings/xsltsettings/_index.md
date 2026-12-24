@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::XsltSettings constructeur"
+title: "Constructeur System::Xml::Xsl::XsltSettings::XsltSettings"
 linktitle: "XsltSettings"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::XsltSettings::XsltSettings constructeur. Initialise une nouvelle instance de la classe XsltSettings avec les paramètres par défaut en C++."
+description: "Constructeur System::Xml::Xsl::XsltSettings::XsltSettings. Initialise une nouvelle instance de la classe XsltSettings avec les paramètres par défaut en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.xsl/xsltsettings/xsltsettings/

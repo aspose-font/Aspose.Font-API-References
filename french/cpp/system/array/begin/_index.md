@@ -1,8 +1,8 @@
 ---
-title: "System::Array::begin méthode"
-linktitle: "début"
+title: "Méthode System::Array::begin"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::begin méthode. Retourne un itérateur vers le premier élément du conteneur const-qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
+description: "Méthode System::Array::begin. Retourne un itérateur vers le premier élément du conteneur qualifié const. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/array/begin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/array/begin/
 ## Array::begin() const method
 
 
-Retourne un itérateur vers le premier élément du conteneur const-qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../end/).
+Retourne un itérateur vers le premier élément du conteneur const‑qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../end/).
 
 ```cpp
 const_iterator System::Array<T>::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Array<T>::begin() const noexcept
 
 ### ReturnValue
 
-Un itérateur pointant vers le premier élément du conteneur const-qualifié.
+Un itérateur pointant vers le premier élément du conteneur const‑qualifié.
 
 ## Voir aussi
 

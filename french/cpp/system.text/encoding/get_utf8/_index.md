@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/get_utf8/
 ## Encoding::get_UTF8 method
 
 
-Obtient l'objet d'encodage UTF-8 standard.
+Obtient l'objet d'encodage standard UTF-8.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_UTF8()

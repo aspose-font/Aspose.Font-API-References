@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 ## XPathNavigator::MoveToNextNamespace(XPathNamespaceScope) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, déplace le [XPathNavigator](../) vers le nœud d'espace de noms suivant correspondant à la [XPathNamespaceScope](../../xpathnamespacescope/) spécifiée.
+Lorsqu'elle est remplacée dans une classe dérivée, déplace le [XPathNavigator](../) vers le nœud d'espace de noms suivant correspondant à la [XPathNamespaceScope](../../xpathnamespacescope/) spécifiée.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamespaceScope namespaceScope)=0
@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamesp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Une valeur [XPathNamespaceScope](../../xpathnamespacescope/) décrivant la portée d'espace de noms. |
+| namespaceScope | XPathNamespaceScope | Une valeur [XPathNamespaceScope](../../xpathnamespacescope/) décrivant la portée de l'espace de noms. |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ void System::Reflection::AssemblyName::set_Name(const String &name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | nom [Assembly](../../assembly/). |
+| name | const String\& | [Assembly](../../assembly/) nom. |
 
 ## Voir aussi
 

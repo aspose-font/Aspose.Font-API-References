@@ -2,9 +2,9 @@
 title: "Méthode System::Array::TrueForAll"
 linktitle: "TrueForAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::TrueForAll method. Détermine si tous les éléments du tableau spécifié satisfont les conditions définies par le prédicat spécifié en C++."
+description: "Méthode System::Array::TrueForAll. Détermine si tous les éléments du tableau spécifié satisfont les conditions définies par le prédicat spécifié en C++."
 type: docs
-weight: 5900
+weight: 6100
 url: /fr/cpp/system/array/trueforall/
 ---
 ## Array::TrueForAll method
@@ -19,12 +19,12 @@ static bool System::Array<T>::TrueForAll(System::ArrayPtr<T> arr, System::Predic
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Éléments de [Array](../) à faire correspondre aux conditions |
+| arr | System::ArrayPtr\<T\> | [Array](../) éléments à comparer aux conditions |
 | correspondance | System::Predicate\<T\> | Un prédicat qui définit les conditions pour correspondre aux éléments du tableau |
 
 ### ReturnValue
 
-vrai si tous les éléments du tableau arr satisfont les conditions définies par le prédicat match, sinon faux
+true si tous les éléments du tableau arr satisfont les conditions définies par le prédicat match, sinon false
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/basedictionary/map_t/
 ## map_t typedef
 
 
-Type de carte interne.
+Type de map interne.
 
 ```cpp
 typedef Map System::Collections::Generic::BaseDictionary< Map >::map_t

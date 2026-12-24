@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_Millisecond méthode"
+title: "Méthode System::DateTime::get_Millisecond"
 linktitle: "get_Millisecond"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::get_Millisecond méthode. Retourne le composant milliseconde de la valeur de date et d'heure représentée par l'objet actuel en C++."
+description: "Méthode System::DateTime::get_Millisecond. Retourne la composante milliseconde de la valeur de date et d'heure représentée par l'objet actuel en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system/datetime/get_millisecond/

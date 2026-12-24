@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/set_style/
 ## IFont::set_Style method
 
 
-Définit le style de la [Font](../../font/) . Il s'agit d'une valeur de chaîne brute fournie par le fichier [Font](../../font/).
+Définit le style du [Font](../../font/). Il s'agit d'une valeur de chaîne brute fournée par le fichier [Font](../../font/).
 
 ```cpp
 virtual void Aspose::Font::IFont::set_Style(System::String value)=0

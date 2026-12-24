@@ -28,6 +28,5 @@ true si les tailles et tous les bits correspondent, false sinon.
 ## Voir aussi
 
 * Class [BitArray](../)
-* Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

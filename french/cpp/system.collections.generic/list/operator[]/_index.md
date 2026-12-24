@@ -19,7 +19,7 @@ vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice pour obtenir l’élément. |
+| index | int | [Index](../../../system/index/) pour obtenir l'élément à partir de. |
 
 ### ReturnValue
 
@@ -42,11 +42,11 @@ vector_t::const_reference System::Collections::Generic::List<T>::operator[](int 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice pour obtenir l’élément. |
+| index | int | [Index](../../../system/index/) pour obtenir l'élément à partir de. |
 
 ### ReturnValue
 
-Référence constante à l'élément à la position spécifiée.
+Référence const à l'élément à la position spécifiée.
 
 ## Voir aussi
 

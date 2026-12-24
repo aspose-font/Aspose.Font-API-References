@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::GetTypeCode méthode"
+title: "Méthode System::IConvertible::GetTypeCode"
 linktitle: "GetTypeCode"
 second_title: "Aspose.Font pour C++"
-description: "System::IConvertible::GetTypeCode méthode. Retourne le code de type pour cette instance en C++."
+description: "Méthode System::IConvertible::GetTypeCode. Retourne le code de type pour cette instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/iconvertible/gettypecode/

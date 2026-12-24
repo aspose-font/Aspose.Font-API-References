@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::ConsoleOutput::get_Encoding"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ConsoleOutput::get_Encoding. Retourne toujours le codage ASCII en C++."
+description: "Méthode System::ConsoleOutput::get_Encoding. Retourne toujours l'encodage ASCII en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/consoleoutput/get_encoding/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/consoleoutput/get_encoding/
 ## ConsoleOutput::get_Encoding method
 
 
-Retourne toujours l'encodage ASCII.
+Renvoie toujours l'encodage ASCII.
 
 ```cpp
 SharedPtr<System::Text::Encoding> System::ConsoleOutput::get_Encoding() override

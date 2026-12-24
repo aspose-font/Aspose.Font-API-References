@@ -29,7 +29,7 @@ template<typename T0,typename T1> static T0 & System::ObjectExt::CoalesceAssign(
 
 ### ReturnValue
 
-Si la valeur LHS n'est pas null, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
+Si la valeur LHS n'est pas nulle, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
 
 ## Voir aussi
 

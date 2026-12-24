@@ -10,7 +10,7 @@ url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator==/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator==(const MulticastDelegate\&) const method
 
 
-Détermine si deux instances de MulticastDelegate - l'objet actuel et l'objet spécifié - sont égales.
+Détermine si deux instances de **MulticastDelegate** - l'objet courant et l'objet spécifié - sont égales.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator==(const MulticastDelegate &other) const
@@ -23,7 +23,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator==(const M
 
 ### ReturnValue
 
-Vrai si les deux objets représentent la même collection de délégués, sinon - false
+Vrai si les deux objets représentent la même collection de délégués, sinon - faux
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator==(const s
 
 ### ReturnValue
 
-Vrai si la collection de délégués est vide, sinon - false
+Vrai si la collection de délégués est vide, sinon - faux
 
 ## Voir aussi
 

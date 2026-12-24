@@ -1,8 +1,8 @@
 ---
 title: "System::Data::IDataReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::IDataReader::Read. Informations RTTI en C++."
+description: "System::Data::IDataReader::Read méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data/idatareader/read/

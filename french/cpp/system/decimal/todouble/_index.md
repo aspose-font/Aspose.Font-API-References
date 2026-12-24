@@ -19,6 +19,5 @@ static double System::Decimal::ToDouble(Decimal value)
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

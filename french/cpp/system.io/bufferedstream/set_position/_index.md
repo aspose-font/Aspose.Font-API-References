@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BufferedStream::set_Position method. Vide le tampon vers le flux sous-jacent puis définit la position du flux en C++."
+description: "System::IO::BufferedStream::set_Position méthode. Vide le tampon vers le flux sous‑jacent, puis définit la position du stream''s en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.io/bufferedstream/set_position/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/bufferedstream/set_position/
 ## BufferedStream::set_Position method
 
 
-Vide le tampon dans le flux sous-jacent puis définit la position du flux.
+Vide le tampon vers le flux sous-jacent, puis définit la position du flux.
 
 ```cpp
 virtual void System::IO::BufferedStream::set_Position(int64_t value) override

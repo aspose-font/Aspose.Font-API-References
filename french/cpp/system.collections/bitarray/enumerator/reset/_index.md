@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::BitArray::Enumerator::Reset"
+title: "System::Collections::BitArray::Enumerator::Reset méthode"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::BitArray::Enumerator::Reset. Réinitialise l'énumérateur à la position avant le premier élément en C++."
+description: "System::Collections::BitArray::Enumerator::Reset méthode. Réinitialise l'énumérateur à la position avant le premier élément en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections/bitarray/enumerator/reset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/bitarray/enumerator/reset/
 ## Enumerator::Reset method
 
 
-Réinitialise l'énumérateur à la position précédant le premier élément.
+Réinitialise l'énumérateur à la position avant le premier élément.
 
 ```cpp
 void System::Collections::BitArray::Enumerator::Reset() override

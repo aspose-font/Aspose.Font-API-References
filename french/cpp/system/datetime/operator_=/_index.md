@@ -23,11 +23,10 @@ bool System::DateTime::operator<=(DateTime other) const
 
 ### ReturnValue
 
-Vrai si la valeur de date et d'heure représentée par l'objet actuel est antérieure ou identique à la valeur représentée par **other**, sinon - faux
+Vrai si la valeur de date et d'heure représentée par l'objet actuel est antérieure ou égale à la valeur représentée par **other**, sinon - faux
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -50,8 +49,8 @@ title: System::DateTime::operator>= méthode
 titreLien: operator>=
 deuxième_titre: Aspose.Font pour C++
 description: 'System::DateTime::operator>= méthode. Détermine si l'objet actuel représente la valeur de date et d'heure qui est postérieure ou égale à la valeur représentée par l'objet DateTime spécifié en C++.'
-type: documentation
-poids: 4100
+type: docs
+weight: 4100
 url: /cpp/system/datetime/operator_=/
 ---
 ## DateTime::operator>=(DateTime) const method
@@ -70,11 +69,10 @@ bool System::DateTime::operator>=(DateTime other) const
 
 ### ReturnValue
 
-Vrai si la valeur de date et d'heure représentée par l'objet actuel est postérieure ou identique à la valeur représentée par **other**, sinon - false
+Vrai si la valeur de date et d'heure représentée par l'objet actuel est postérieure ou égale à la valeur représentée par **other**, sinon - faux
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

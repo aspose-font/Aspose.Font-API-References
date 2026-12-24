@@ -2,7 +2,7 @@
 title: "Champ System::DateTimeOffset::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::DateTimeOffset::MinValue. Obtient la première valeur DateTimeOffset en C++."
+description: "Champ System::DateTimeOffset::MinValue. Obtient la valeur DateTimeOffset la plus ancienne en C++."
 type: docs
 weight: 6300
 url: /fr/cpp/system/datetimeoffset/minvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/minvalue/
 ## MinValue field
 
 
-Obtient la première valeur [DateTimeOffset](../).
+Obtient la valeur [DateTimeOffset](../) la plus ancienne.
 
 ```cpp
 static const DateTimeOffset System::DateTimeOffset::MinValue

@@ -2,7 +2,7 @@
 title: "Constructeur System::DateTime::DateTime"
 linktitle: "DateTime"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::DateTime::DateTime. Construit une instance qui représente la plus petite valeur possible de date et d'heure égale à MinValue en C++."
+description: "Constructeur System::DateTime::DateTime. Crée une instance qui représente la plus petite valeur possible de date et d'heure égale à MinValue en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/datetime/datetime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/datetime/
 ## DateTime::DateTime() constructor
 
 
-Construit une instance qui représente la plus petite valeur possible de date et d'heure, égale à MinValue.
+Construit une instance qui représente la plus petite valeur possible de date et d'heure égale à MinValue.
 
 ```cpp
 System::DateTime::DateTime()
@@ -24,7 +24,7 @@ System::DateTime::DateTime()
 ## DateTime::DateTime(const DateTime\&) constructor
 
 
-Copie-constructeur d'une instance.
+Construit une instance par copie.
 
 ```cpp
 System::DateTime::DateTime(const DateTime &dt)=default
@@ -38,13 +38,12 @@ System::DateTime::DateTime(const DateTime &dt)=default
 ## Voir aussi
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::DateTime(int, int, int) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois et un jour particuliers.
+Construit une instance qui représente une valeur de date et d'heure spécifiée comme une année, un mois et un jour particuliers.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day)
@@ -65,7 +64,7 @@ System::DateTime::DateTime(int year, int month, int day)
 ## DateTime::DateTime(int, int, int, const SharedPtr\<Globalization::Calendar\>\&) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois et un jour particuliers dans le calendrier spécifié.
+Construit une instance qui représente une valeur de date et d'heure spécifiée comme une année, un mois et un jour particuliers dans le calendrier spécifié.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globalization::Calendar> &calendar)
@@ -89,7 +88,7 @@ System::DateTime::DateTime(int year, int month, int day, const SharedPtr<Globali
 ## DateTime::DateTime(int, int, int, int, int, int) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute et une seconde particuliers.
+Construit une instance qui représente une valeur de date et d'heure spécifiée comme une année, un mois, un jour, une heure, une minute et une seconde particuliers.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second)
@@ -103,7 +102,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | jour | int | Le jour du **month** à représenter par l'instance en cours de construction. |
 | heure | int | L'heure du **day** à représenter par l'instance en cours de construction. |
 | minute | int | La minute de l'**hour** à représenter par l'instance en cours de construction. |
-| seconde | int | La seconde du **minute** à représenter par l'instance en cours de construction. |
+| seconde | int | La seconde de la **minute** à représenter par l'instance en cours de construction. |
 
 ## Voir aussi
 
@@ -113,7 +112,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, const SharedPtr\<Globalization::Calendar\>\&) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute et une seconde particuliers dans le calendrier spécifié.
+Construit une instance qui représente une valeur de date et d'heure spécifiée comme une année, un mois, un jour, une heure, une minute et une seconde particuliers dans le calendrier spécifié.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, const SharedPtr<Globalization::Calendar> &calendar)
@@ -127,7 +126,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | jour | int | Le jour du **month** à représenter par l'instance en cours de construction. |
 | heure | int | L'heure du **day** à représenter par l'instance en cours de construction. |
 | minute | int | La minute de l'**hour** à représenter par l'instance en cours de construction. |
-| seconde | int | La seconde du **minute** à représenter par l'instance en cours de construction. |
+| seconde | int | La seconde de la **minute** à représenter par l'instance en cours de construction. |
 | calendrier | const SharedPtr\<Globalization::Calendar\>\& | Le calendrier utilisé pour interpréter le **year**, le **month** et le **day** spécifiés. |
 
 ## Voir aussi
@@ -140,7 +139,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, DateTimeKind) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute et une seconde particuliers.
+Construit une instance qui représente une valeur de date et d'heure spécifiée comme une année, un mois, un jour, une heure, une minute et une seconde particuliers.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, DateTimeKind kind)
@@ -154,7 +153,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | jour | int | Le jour du **month** à représenter par l'instance en cours de construction. |
 | heure | int | L'heure du **day** à représenter par l'instance en cours de construction. |
 | minute | int | La minute de l'**hour** à représenter par l'instance en cours de construction. |
-| seconde | int | La seconde du **minute** à représenter par l'instance en cours de construction. |
+| seconde | int | La seconde de la **minute** à représenter par l'instance en cours de construction. |
 | type | DateTimeKind | La valeur qui indique si les paramètres de date et d'heure fournis spécifient une heure locale, une heure UTC ou aucune des deux. |
 
 ## Voir aussi
@@ -166,7 +165,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, int, const SharedPtr\<Globalization::Calendar\>\&, DateTimeKind) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute, une seconde et une milliseconde particuliers dans le calendrier spécifié.
+Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute, une seconde et une milliseconde dans le calendrier spécifié.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, const SharedPtr<Globalization::Calendar> &calendar, DateTimeKind kind=DateTimeKind::Unspecified)
@@ -180,7 +179,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | jour | int | Le jour du **month** à représenter par l'instance en cours de construction. |
 | heure | int | L'heure du **day** à représenter par l'instance en cours de construction. |
 | minute | int | La minute de l'**hour** à représenter par l'instance en cours de construction. |
-| seconde | int | La seconde du **minute** à représenter par l'instance en cours de construction. |
+| seconde | int | La seconde de la **minute** à représenter par l'instance en cours de construction. |
 | milliseconde | int | La milliseconde de la **second** à représenter par l'instance en cours de construction. |
 | type | const SharedPtr\<Globalization::Calendar\>\& | La valeur qui indique si les paramètres de date et d'heure fournis spécifient une heure locale, une heure UTC ou aucune des deux. |
 | calendrier | DateTimeKind | Le calendrier utilisé pour interpréter le **year**, le **month** et le **day** spécifiés. |
@@ -196,7 +195,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 ## DateTime::DateTime(int, int, int, int, int, int, int, DateTimeKind) constructor
 
 
-Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute, une seconde et une milliseconde particuliers.
+Construit une instance qui représente une valeur de date et d'heure spécifiée par une année, un mois, un jour, une heure, une minute, une seconde et une milliseconde.
 
 ```cpp
 System::DateTime::DateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, DateTimeKind kind=DateTimeKind::Unspecified)
@@ -210,7 +209,7 @@ System::DateTime::DateTime(int year, int month, int day, int hour, int minute, i
 | jour | int | Le jour du **month** à représenter par l'instance en cours de construction. |
 | heure | int | L'heure du **day** à représenter par l'instance en cours de construction. |
 | minute | int | La minute de l'**hour** à représenter par l'instance en cours de construction. |
-| seconde | int | La seconde du **minute** à représenter par l'instance en cours de construction. |
+| seconde | int | La seconde de la **minute** à représenter par l'instance en cours de construction. |
 | milliseconde | int | La milliseconde de la **second** à représenter par l'instance en cours de construction. |
 | type | DateTimeKind | La valeur qui indique si les paramètres de date et d'heure fournis spécifient une heure locale, une heure UTC ou aucune des deux. |
 
@@ -234,7 +233,7 @@ System::DateTime::DateTime(int64_t ticks, DateTimeKind kind, bool is_ambiguous_l
 | --- | --- | --- |
 | ticks | int64_t | Le nombre d'intervalles de 100 ns écoulés depuis le 1er janvier 0001 00:00:00.000 dans le calendrier géorgien. |
 | type | DateTimeKind | La valeur qui indique si le paramètre **ticks** spécifie une heure locale, une heure UTC ou aucune des deux. |
-| is_ambiguous_local_dst | bool | Vrai si la date et l'heure spécifiées sont ambiguës et peuvent être mappées à de nombreuses heures UTC. |
+| is_ambiguous_local_dst | bool | Vrai si la date et l'heure spécifiées sont ambiguës et peuvent être associées à de nombreuses heures UTC. |
 
 ## Voir aussi
 

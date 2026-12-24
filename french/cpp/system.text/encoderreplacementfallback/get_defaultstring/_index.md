@@ -1,8 +1,8 @@
 ---
-title: "Méthode get_DefaultString de System::Text::EncoderReplacementFallback"
+title: "méthode System::Text::EncoderReplacementFallback::get_DefaultString"
 linktitle: "get_DefaultString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode get_DefaultString de System::Text::EncoderReplacementFallback. Obtient la chaîne de remplacement en C++."
+description: "Méthode System::Text::EncoderReplacementFallback::get_DefaultString. Obtient la chaîne de remplacement en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text/encoderreplacementfallback/get_defaultstring/

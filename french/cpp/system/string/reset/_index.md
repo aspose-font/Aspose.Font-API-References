@@ -1,10 +1,10 @@
 ---
-title: "System::String::reset méthode"
+title: "Méthode System::String::reset"
 linktitle: "reset"
 second_title: "Aspose.Font pour C++"
-description: "System::String::reset méthode. Définit la chaîne à null. Est analogue à ''string_variable_name = null'' en C# en C++."
+description: "Méthode System::String::reset. Définit la chaîne à null. Est analogue à ''string_variable_name = null'' en C# en C++."
 type: docs
-weight: 4100
+weight: 4200
 url: /fr/cpp/system/string/reset/
 ---
 ## String::reset method
@@ -23,7 +23,6 @@ Référence à soi-même.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

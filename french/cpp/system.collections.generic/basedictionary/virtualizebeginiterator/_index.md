@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<KVPair> * System::Collections::Generic:
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset méthode"
+title: "Méthode System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset"
 linktitle: "get_MiddleInset"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset méthode. Définit la distance entre la ligne et le capuchon représenté par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset. Définit la distance entre la ligne et le capuchon représenté par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/adjustablearrowcap/get_middleinset/
 ## AdjustableArrowCap::get_MiddleInset method
 
 
-Définit la distance entre la ligne et l’embout représenté par l’objet actuel.
+Définit la distance entre la ligne et le capuchon représentés par l'objet actuel.
 
 ```cpp
 float System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset() const
@@ -19,7 +19,7 @@ float System::Drawing::Drawing2D::AdjustableArrowCap::get_MiddleInset() const
 
 ### ReturnValue
 
-La valeur de l'encoche
+La valeur du retrait
 
 ## Voir aussi
 

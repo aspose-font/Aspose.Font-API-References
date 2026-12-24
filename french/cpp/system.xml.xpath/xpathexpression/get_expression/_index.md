@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::get_Expression méthode"
+title: "System::Xml::XPath::XPathExpression::get_Expression method"
 linktitle: "get_Expression"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathExpression::get_Expression méthode. Lorsqu'il est remplacé dans une classe dérivée, obtient une représentation sous forme de chaîne du XPathExpression en C++."
+description: "System::Xml::XPath::XPathExpression::get_Expression method. Lorsqu'il est remplacé dans une classe dérivée, obtient une représentation string du XPathExpression en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.xpath/xpathexpression/get_expression/

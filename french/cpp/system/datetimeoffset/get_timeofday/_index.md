@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::get_TimeOfDay"
+title: "System::DateTimeOffset::get_TimeOfDay méthode"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::get_TimeOfDay. Obtient l'heure du jour de l'objet actuel en C++."
+description: "System::DateTimeOffset::get_TimeOfDay méthode. Obtient l'heure du jour de l'objet actuel en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system/datetimeoffset/get_timeofday/

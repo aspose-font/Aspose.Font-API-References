@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::BoxedValue constructeur"
+title: "Constructeur System::BoxedValue::BoxedValue"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font pour C++"
-description: "System::BoxedValue::BoxedValue constructeur. Construit un objet qui représente la valeur spécifiée encapsulée en C++."
+description: "Constructeur System::BoxedValue::BoxedValue. Construit un objet qui représente la valeur spécifiée emballée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/boxedvalue/boxedvalue/
@@ -19,7 +19,7 @@ System::BoxedValue<T>::BoxedValue(const T &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const T\& | La valeur à encapsuler |
+| valeur | const T\& | La valeur à emballer |
 
 ## Voir aussi
 

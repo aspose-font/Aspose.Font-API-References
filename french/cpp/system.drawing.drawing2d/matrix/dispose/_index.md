@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Dispose méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::Dispose méthode. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::Dispose. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.drawing2d/matrix/dispose/

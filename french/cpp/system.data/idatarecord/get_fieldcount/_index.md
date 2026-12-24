@@ -1,6 +1,6 @@
 ---
 title: "System::Data::IDataRecord::get_FieldCount méthode"
-linktitle: "obtenir_FieldCount"
+linktitle: "get_FieldCount"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::IDataRecord::get_FieldCount méthode. Informations RTTI en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::SignedCms::Encode méthode"
+title: "Méthode System::Security::Cryptography::Pkcs::SignedCms::Encode"
 linktitle: "Encode"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::Pkcs::SignedCms::Encode méthode. Encode le message CMS/PKCS #7 en C++."
+description: "Méthode System::Security::Cryptography::Pkcs::SignedCms::Encode. Encode le message CMS/PKCS #7 en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography.pkcs/signedcms/encode/

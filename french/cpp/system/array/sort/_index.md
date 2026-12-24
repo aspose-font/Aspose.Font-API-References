@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Array::Sort"
-linktitle: "Tri"
+title: "System::Array::Sort méthode"
+linktitle: "Sort"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::Sort. Trie deux tableaux, l'un contenant les clés et l'autre les éléments correspondants, en se basant sur les valeurs du tableau contenant les clés, dont les éléments sont comparés à l'aide de l'opérateur< en C++."
+description: "System::Array::Sort méthode. Trie deux tableaux, l'un contenant les clés et l'autre les éléments correspondants, en fonction des valeurs du tableau contenant les clés, dont les éléments sont comparés à l'aide de l'opérateur< en C++."
 type: docs
-weight: 5800
+weight: 6000
 url: /fr/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
@@ -73,7 +73,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Tableau cible |
+| arr | const ArrayPtr\<Type\>\& | Tableau ciblé |
 
 ## Voir aussi
 
@@ -93,7 +93,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Tableau cible |
+| arr | const ArrayPtr\<Type\>\& | Tableau ciblé |
 | comparateur | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | Objet IComparer<T> utilisé pour comparer les éléments du tableau |
 
 ## Voir aussi
@@ -122,6 +122,22 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+Trie les éléments du tableau spécifié en utilisant la comparaison spécifiée.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## Voir aussi
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Array::Sort(const ArrayPtr\<Type\>\&, int, int) method
 
 
@@ -134,7 +150,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| arr | const ArrayPtr\<Type\>\& | Tableau cible |
+| arr | const ArrayPtr\<Type\>\& | Tableau ciblé |
 | startIndex | int | L'index désignant le début de la plage d'éléments à trier |
 | count | int | La taille de la plage d'éléments à trier |
 

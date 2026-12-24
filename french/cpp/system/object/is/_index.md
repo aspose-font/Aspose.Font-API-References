@@ -19,11 +19,11 @@ virtual bool System::Object::Is(const TypeInfo &targetType) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetType | const TypeInfo\& | Structure [TypeInfo](../../typeinfo/) décrivant le type contre lequel tester l'objet actuel. |
+| targetType | const TypeInfo\& | [TypeInfo](../../typeinfo/) structure décrivant le type contre lequel tester l'objet actuel. |
 
 ### ReturnValue
 
-Vrai si l'objet est du type balisé ou de l'une de ses sous‑classes, sinon faux.
+Vrai si l'objet est du type étiqueté ou de son sous‑classe, sinon faux.
 
 ## Voir aussi
 

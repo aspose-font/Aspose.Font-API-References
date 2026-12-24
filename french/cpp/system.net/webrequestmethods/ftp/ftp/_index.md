@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::Ftp constructeur"
 linktitle: "Ftp"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::WebRequestMethods::Ftp::Ftp. Le constructeur par défaut supprimé en C++."
+description: "System::Net::WebRequestMethods::Ftp::Ftp constructeur. Le constructeur par défaut supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webrequestmethods/ftp/ftp/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/propertyinfo/setvalue/
 ## PropertyInfo::SetValue(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) method
 
 
-Définit la valeur de la propriété pour un objet spécifique.
+Définit la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object> obj, System::SharedPtr<System::Object> value)
@@ -19,7 +19,7 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) sur lequel écrire la propriété. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) pour écrire la propriété. |
 | valeur | System::SharedPtr\<System::Object\> | Valeur de la propriété à définir. |
 
 ## Voir aussi
@@ -32,7 +32,7 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 ## PropertyInfo::SetValue(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) method
 
 
-Définit la valeur de la propriété pour un objet spécifique.
+Définit la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object> obj, System::SharedPtr<System::Object> value, System::ArrayPtr<System::SharedPtr<System::Object>> indexer)
@@ -41,7 +41,7 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) sur lequel écrire la propriété. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) pour écrire la propriété. |
 | indexeur | System::SharedPtr\<System::Object\> | Ce sont des valeurs d'index facultatives pour les propriétés indexées. Pour les propriétés non indexées, cette valeur doit être nulle. |
 | valeur | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Valeur de la propriété à définir. |
 

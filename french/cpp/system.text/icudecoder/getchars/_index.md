@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUDecoder::GetChars"
+title: "System::Text::ICUDecoder::GetChars méthode"
 linktitle: "GetChars"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUDecoder::GetChars. Obtient les caractères résultant du décodage d'un tampon en C++."
+description: "System::Text::ICUDecoder::GetChars méthode. Récupère les caractères résultant du décodage d'un tampon en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/icudecoder/getchars/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/icudecoder/getchars/
 ## ICUDecoder::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-Obtenez les caractères résultant du décodage d’un tampon.
+Récupère les caractères résultant du décodage d'un tampon.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byteIndex, int byteCount, ArrayPtr<char_t> chars, int charIndex)
@@ -20,7 +20,7 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
-| byteIndex | int | Décalage du tampon d'entrée. |
+| byteIndex | int | Offset du tampon d'entrée. |
 | byteCount | int | Taille du tampon d'entrée. |
 | chars | ArrayPtr\<char_t\> | Tampon de caractères de destination. |
 | charIndex | int | Décalage du tableau de destination. |
@@ -38,7 +38,7 @@ Nombre de caractères écrits.
 ## ICUDecoder::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) method
 
 
-Obtenez les caractères résultant du décodage d’un tampon.
+Récupère les caractères résultant du décodage d'un tampon.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byteIndex, int byteCount, ArrayPtr<char_t> chars, int charIndex, bool flush)
@@ -48,7 +48,7 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
-| byteIndex | int | Décalage du tampon d'entrée. |
+| byteIndex | int | Offset du tampon d'entrée. |
 | byteCount | int | Taille du tampon d'entrée. |
 | chars | ArrayPtr\<char_t\> | Tampon de caractères de destination. |
 | charIndex | int | Décalage du tableau de destination. |
@@ -67,7 +67,7 @@ Nombre de caractères écrits.
 ## ICUDecoder::GetChars(const uint8_t *, int, char_t *, int, bool) method
 
 
-Obtenez les caractères résultant du décodage d’un tampon.
+Récupère les caractères résultant du décodage d'un tampon.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetChars(const uint8_t *bytes, int byteCount, char_t *chars, int charCount, bool flush)

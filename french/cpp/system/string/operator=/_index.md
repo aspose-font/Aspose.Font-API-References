@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::operator="
+title: "System::String::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::operator=. Opérateur d'affectation en C++."
+description: "System::String::operator= méthode. Opérateur d’affectation en C++."
 type: docs
-weight: 3100
+weight: 3200
 url: /fr/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -28,7 +28,6 @@ Référence à soi-même.
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator=(String\&&) method
@@ -43,7 +42,7 @@ String & System::String::operator=(String &&str) noexcept
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String\&& | [String](../) dont les données sont déplacées. |
+| str | String\&& | [String](../) pour déplacer les données depuis. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Référence à soi-même.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

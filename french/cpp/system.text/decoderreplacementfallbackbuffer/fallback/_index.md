@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::DecoderReplacementFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::DecoderReplacementFallbackBuffer::Fallback méthode"
+linktitle: "Repli"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::DecoderReplacementFallbackBuffer::Fallback. Gère les échecs de décodage en C++."
+description: "System::Text::DecoderReplacementFallbackBuffer::Fallback méthode. Gère les échecs de décodage en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/decoderreplacementfallbackbuffer/fallback/
@@ -19,7 +19,7 @@ virtual bool System::Text::DecoderReplacementFallbackBuffer::Fallback(ArrayPtr<u
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) d'octets inconnus ; ignoré. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) de octets inconnus ; ignoré. |
 | indice | int | Décalage d'octets inconnus ; ignoré. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::ReadSByte method"
+title: "System::IO::BinaryReader::ReadSByte méthode"
 linktitle: "ReadSByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::ReadSByte method. Lit un octet unique du flux d'entrée et le renvoie sous forme de valeur entière signée de 8 bits en C++."
+description: "System::IO::BinaryReader::ReadSByte méthode. Lit un octet unique du flux d'entrée et le renvoie sous forme d'une valeur entière signée de 8 bits en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.io/binaryreader/readsbyte/

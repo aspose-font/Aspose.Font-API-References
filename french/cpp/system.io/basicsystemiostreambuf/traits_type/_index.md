@@ -1,5 +1,5 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::traits_type typedef"
+title: "typedef System::IO::BasicSystemIOStreamBuf::traits_type"
 linktitle: "traits_type"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::IO::BasicSystemIOStreamBuf::traits_type de la classe System::IO::BasicSystemIOStreamBuf en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicsystemiostreambuf/traits_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::traits_type =  Traits
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::traits_type = Traits
 ```
 
 ## Voir aussi

@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Delegate< ReturnType(ArgumentTypes...)>::operator= "
+title: "Méthode System::Delegate< ReturnType(ArgumentTypes...)>::operator="
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator= de la classe System::Delegate< ReturnType(ArgumentTypes...)> en C++."
@@ -24,7 +24,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(const Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::operator=(Delegate\&&) method
 
 
-Opérateur d'affectation en déplacement. Prend la possession d'une entité pointée par le delegate spécifié.
+Opérateur d'affectation de déplacement. Prend la possession d'une entité pointée par le délégué spécifié.
 
 ```cpp
 Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&o) noexcept
@@ -33,7 +33,7 @@ Delegate & System::Delegate<ReturnType(ArgumentTypes...)>::operator=(Delegate &&
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | Delegate\&& | L'objet Delegate dont il faut déplacer l'entité pointée |
+| o | Delegate\&& | L'objet Delegate dont l'entité pointée doit être déplacée |
 
 ### ReturnValue
 

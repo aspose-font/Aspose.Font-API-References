@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::XPath::XPathExpression::Compile"
-linktitle: "Compile"
+linktitle: "Compiler"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XPath::XPathExpression::Compile. Compile l'expression XPath spécifiée et renvoie un objet XPathExpression représentant l'expression XPath en C++."
 type: docs

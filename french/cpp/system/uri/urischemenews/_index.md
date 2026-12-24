@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeNews champ"
+title: "Champ System::Uri::UriSchemeNews"
 linktitle: "UriSchemeNews"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::UriSchemeNews champ. Indique que le Uri est un groupe de discussion Internet et qu'il est accessible via le protocole Network News Transport Protocol en C++."
+description: "Champ System::Uri::UriSchemeNews. Indique que l'Uri est un groupe de discussion Internet et qu'il est accessible via le protocole Network News Transport en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system/uri/urischemenews/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/urischemenews/
 ## UriSchemeNews field
 
 
-Spécifie que le [Uri](../) est un groupe de discussion Internet et qu’il est accessible via le Protocole Network News Transport.
+Spécifie que le [Uri](../) est un groupe de discussion Internet et qu’il est accessible via le protocole Network News Transport.
 
 ```cpp
 static const String System::Uri::UriSchemeNews

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::get_Ordinal"
+title: "System::StringComparer::get_Ordinal méthode"
 linktitle: "get_Ordinal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::get_Ordinal. Comparateur ordinal singleton en C++."
+description: "System::StringComparer::get_Ordinal méthode. Singleton du comparateur ordinal en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system/stringcomparer/get_ordinal/

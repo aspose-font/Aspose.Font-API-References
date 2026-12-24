@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::get_IsMailNewsDisplay"
+title: "System::Text::Encoding::get_IsMailNewsDisplay méthode"
 linktitle: "get_IsMailNewsDisplay"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::get_IsMailNewsDisplay. Vérifie si l'encodage peut être utilisé dans un client de messagerie pour afficher le contenu en C++."
+description: "System::Text::Encoding::get_IsMailNewsDisplay méthode. Vérifie si l'encodage peut être utilisé dans un client de messagerie pour afficher le contenu en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.text/encoding/get_ismailnewsdisplay/

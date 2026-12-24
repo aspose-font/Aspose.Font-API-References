@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Diagnostics::Process::GetCurrentProcess"
+title: "méthode System::Diagnostics::Process::GetCurrentProcess"
 linktitle: "GetCurrentProcess"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Diagnostics::Process::GetCurrentProcess. Obtient des informations sur le processus actuel. Windows uniquement en C++."
+description: "méthode System::Diagnostics::Process::GetCurrentProcess. Obtient des informations sur le processus actuel. Windows uniquement en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.diagnostics/process/getcurrentprocess/

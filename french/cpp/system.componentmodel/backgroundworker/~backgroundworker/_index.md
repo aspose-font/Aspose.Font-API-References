@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::~BackgroundWorker méthode"
+title: "Méthode System::ComponentModel::BackgroundWorker::~BackgroundWorker"
 linktitle: "~BackgroundWorker"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::BackgroundWorker::~BackgroundWorker méthode. Destructeur en C++."
+description: "Méthode System::ComponentModel::BackgroundWorker::~BackgroundWorker. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.componentmodel/backgroundworker/~backgroundworker/

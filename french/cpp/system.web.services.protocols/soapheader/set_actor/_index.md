@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_Actor méthode"
 linktitle: "set_Actor"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_Actor méthode. Définit l'URI du destinataire de l'en-tête SOAP lorsque la version SOAP 1.1 est utilisée en C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_Actor méthode. Définit l'URI du destinataire de l'en-tête SOAP lorsque la version 1.1 de SOAP est utilisée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.web.services.protocols/soapheader/set_actor/
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_Actor(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

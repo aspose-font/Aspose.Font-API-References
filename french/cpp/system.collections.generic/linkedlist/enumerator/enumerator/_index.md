@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructeur"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructeur. Crée un énumérateur en C++."
 type: docs
@@ -19,12 +19,11 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) pour itérer. |
+| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) pour parcourir. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

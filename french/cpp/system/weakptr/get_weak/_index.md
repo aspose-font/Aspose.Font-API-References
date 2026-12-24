@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::WeakPtr::get_weak"
+title: "System::WeakPtr::get_weak méthode"
 linktitle: "get_weak"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::WeakPtr::get_weak. Obtient l'objet référencé. Vérifie que le pointeur est en mode faible en C++."
+description: "System::WeakPtr::get_weak méthode. Obtient l'objet référencé. Vérifie que le pointeur est en mode faible en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/weakptr/get_weak/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/weakptr/get_weak/
 ## WeakPtr::get_weak method
 
 
-Obtient l'objet référencé. Vérifie que le pointeur est en mode faible.
+Obtient l''objet référencé. Vérifie que le pointeur est en mode faible.
 
 ```cpp
 Object * System::WeakPtr<T>::get_weak() const

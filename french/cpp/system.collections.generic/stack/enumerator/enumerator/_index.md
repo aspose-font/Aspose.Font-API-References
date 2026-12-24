@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Stack::Enumerator::Enumerator constructeur"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::Stack::Enumerator::Enumerator constructeur. Construit un énumérateur parcourant la pile donnée en C++."
 type: docs

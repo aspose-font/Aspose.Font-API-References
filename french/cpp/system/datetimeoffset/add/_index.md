@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::DateTimeOffset::Add"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DateTimeOffset::Add. Ajoute un intervalle de temps spécifié à l'objet DateTimeOffset en C++."
 type: docs
@@ -27,7 +27,6 @@ Résultat de l'opération.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

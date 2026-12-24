@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::IPathSegment::Shift méthode"
-linktitle: "Shift"
+title: "Méthode Shift de Aspose::Font::RenderingPath::IPathSegment"
+linktitle: "Maj"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::IPathSegment::Shift méthode. Effectue un décalage selon les coordonnées x et y en C++."
+description: "Méthode Shift de Aspose::Font::RenderingPath::IPathSegment. Effectue un décalage selon les coordonnées x et y en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.renderingpath/ipathsegment/shift/

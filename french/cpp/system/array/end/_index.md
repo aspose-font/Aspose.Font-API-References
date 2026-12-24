@@ -1,8 +1,8 @@
 ---
-title: "System::Array::end method"
-linktitle: "fin"
+title: "System::Array::end méthode"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::end method. Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur const‑qualifié. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini en C++."
+description: "Méthode System::Array::end. Retourne un itérateur vers l'élément suivant le dernier élément du conteneur const‑qualifié. Cet élément sert de repère ; tenter d’y accéder entraîne un comportement indéfini en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/array/end/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/array/end/
 ## Array::end() const method
 
 
-Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur const-qualifié. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur vers l'élément suivant le dernier élément du conteneur qualifié const. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 const_iterator System::Array<T>::end() const noexcept

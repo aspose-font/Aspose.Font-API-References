@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::TextWriter::~TextWriter"
+title: "System::IO::TextWriter::~TextWriter méthode"
 linktitle: "~TextWriter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::TextWriter::~TextWriter. Destructeur en C++."
+description: "System::IO::TextWriter::~TextWriter méthode. Destructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/textwriter/~textwriter/

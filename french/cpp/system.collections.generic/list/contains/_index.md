@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Contains method"
+title: "System::Collections::Generic::List::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::Contains method. Vérifie si l'élément est présent dans la liste en C++."
+description: "System::Collections::Generic::List::Contains méthode. Vérifie si l'élément est présent dans la liste en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.collections.generic/list/contains/

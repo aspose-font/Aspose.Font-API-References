@@ -1,8 +1,8 @@
 ---
-title: "méthode System::BoxedEnum::GetUnsignedLongLongValue"
+title: "System::BoxedEnum::GetUnsignedLongLongValue méthode"
 linktitle: "GetUnsignedLongLongValue"
 second_title: "Aspose.Font pour C++"
-description: "System::BoxedEnum::GetUnsignedLongLongValue méthode. Convertit la valeur de la constante d'énumération empaquetée en une valeur entière 64 bits en C++."
+description: "System::BoxedEnum::GetUnsignedLongLongValue méthode. Convertit la valeur de la constante d'énumération emballée en une valeur entière 64 bits en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/boxedenum/getunsignedlonglongvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/boxedenum/getunsignedlonglongvalue/
 ## BoxedEnum::GetUnsignedLongLongValue method
 
 
-Convertit la valeur de la constante d'énumération empaquetée en une valeur entière 64 bits.
+Convertit la valeur de la constante d'énumération emballée en une valeur entière 64 bits.
 
 ```cpp
 uint64_t System::BoxedEnum<E, UT>::GetUnsignedLongLongValue() const override

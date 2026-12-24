@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Array::Find"
-linktitle: "Rechercher"
+title: "méthode System::Array::Find"
+linktitle: "Find"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Array::Find. Recherche le premier élément dans le tableau spécifié qui satisfait les conditions du prédicat spécifié en C++."
+description: "méthode System::Array::Find. Recherche le premier élément dans le tableau spécifié qui satisfait les conditions du prédicat spécifié en C++."
 type: docs
-weight: 5100
+weight: 5300
 url: /fr/cpp/system/array/find/
 ---
 ## Array::Find method
 
 
-Recherche le premier élément dans le tableau spécifié qui satisfait les conditions du prédicat spécifié.
+Recherche le premier élément dans le tableau spécifié qui satisfait aux conditions du prédicat spécifié.
 
 ```cpp
 static T System::Array<T>::Find(System::ArrayPtr<T> arr, System::Predicate<T> match)

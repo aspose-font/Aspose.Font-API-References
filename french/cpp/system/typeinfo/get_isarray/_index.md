@@ -2,9 +2,9 @@
 title: "System::TypeInfo::get_IsArray méthode"
 linktitle: "get_IsArray"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::get_IsArray method. Obtient une valeur indiquant si le type est un tableau en C++."
+description: "System::TypeInfo::get_IsArray méthode. Obtient une valeur indiquant si le type est un tableau en C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /fr/cpp/system/typeinfo/get_isarray/
 ---
 ## TypeInfo::get_IsArray method

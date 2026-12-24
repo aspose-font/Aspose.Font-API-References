@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/set_b/
 ## TransformationMatrix::set_B method
 
 
-Définit la valeur de la matrice de transformation B.
+Définit la valeur B de la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_B(double value)

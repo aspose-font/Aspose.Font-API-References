@@ -10,7 +10,7 @@ url: /fr/cpp/system.componentmodel/backgroundworker/reportprogress/
 ## BackgroundWorker::ReportProgress(int) method
 
 
-Déclenche l'événement **System::ComponentModel::BackgroundWorker::ProgressChanged**.
+Déclenche l'événement [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/).
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress)
@@ -29,7 +29,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 ## BackgroundWorker::ReportProgress(int, const System::SharedPtr\<System::Object\>\&) method
 
 
-Déclenche l'événement **System::ComponentModel::BackgroundWorker::ProgressChanged** avec l'objet userState.
+Déclenche l'événement [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) avec l'objet userState.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress, const System::SharedPtr<System::Object> &userState)

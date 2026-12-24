@@ -1,5 +1,5 @@
 ---
-title: "System::Version::get_Revision méthode"
+title: "Méthode System::Version::get_Revision"
 linktitle: "get_Revision"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Version::get_Revision. Retourne le numéro de révision en C++."

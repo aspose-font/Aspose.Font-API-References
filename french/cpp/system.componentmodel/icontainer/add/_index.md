@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::IContainer::Add méthode"
-linktitle: "Add"
+title: "Méthode System::ComponentModel::IContainer::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::IContainer::Add méthode. Informations RTTI en C++."
+description: "Méthode System::ComponentModel::IContainer::Add. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/icontainer/add/

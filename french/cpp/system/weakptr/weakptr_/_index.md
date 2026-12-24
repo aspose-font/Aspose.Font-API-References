@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::WeakPtr_ typedef"
+title: "Typedef System::WeakPtr::WeakPtr_"
 linktitle: "WeakPtr_"
 second_title: "Aspose.Font pour C++"
-description: "System::WeakPtr::WeakPtr_ typedef. Alias pour le type lui-même en C++."
+description: "Typedef System::WeakPtr::WeakPtr_. Alias pour le type lui‑même en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/weakptr/weakptr_/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/weakptr/weakptr_/
 ## WeakPtr_ typedef
 
 
-Alias pour le type lui-même.
+Alias du type lui-même.
 
 ```cpp
 typedef WeakPtr<T> System::WeakPtr< T >::WeakPtr_

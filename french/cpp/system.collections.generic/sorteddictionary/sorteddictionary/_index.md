@@ -54,7 +54,7 @@ System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary(c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | Dictionnaire source à partir duquel copier les données. |
+| src | const SharedPtr\\<IDictionary\\<TKey, TValue\\>\\>\\& | Dictionnaire source dont copier les données. |
 
 ## Voir aussi
 
@@ -75,7 +75,7 @@ System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary(c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | Dictionnaire source à partir duquel copier les données. |
+| src | const SharedPtr\\<IDictionary\\<TKey, TValue\\>\\>\\& | Dictionnaire source dont copier les données. |
 | comparer | const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\& | [Comparer](../../comparer/) à utiliser. |
 
 ## Voir aussi

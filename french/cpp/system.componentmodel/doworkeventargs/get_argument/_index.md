@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::DoWorkEventArgs::get_Argument méthode"
+title: "Méthode System::ComponentModel::DoWorkEventArgs::get_Argument"
 linktitle: "get_Argument"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::DoWorkEventArgs::get_Argument méthode. Obtient la propriété Argument ; non implémenté en C++."
+description: "Méthode System::ComponentModel::DoWorkEventArgs::get_Argument. Obtient la propriété Argument ; non implémentée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.componentmodel/doworkeventargs/get_argument/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.componentmodel/doworkeventargs/get_argument/
 ## DoWorkEventArgs::get_Argument method
 
 
-Obtient la propriété Argument ; non implémenté.
+Obtient la propriété Argument ; non implémentée.
 
 ```cpp
 SharedPtr<System::Object> System::ComponentModel::DoWorkEventArgs::get_Argument()

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::Clear méthode"
-linktitle: "Clear"
+title: "méthode System::Collections::Generic::IKVCollection::Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IKVCollection::Clear méthode. Supprime tous les éléments du conteneur en C++."
+description: "méthode System::Collections::Generic::IKVCollection::Clear. Supprime tous les éléments du conteneur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/ikvcollection/clear/

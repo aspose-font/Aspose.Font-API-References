@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::KVPairIterator::operator* méthode"
-linktitle: "opérateur*"
+linktitle: "operator*"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator* de la classe System::Collections::Generic::KVPairIterator en C++."
 type: docs

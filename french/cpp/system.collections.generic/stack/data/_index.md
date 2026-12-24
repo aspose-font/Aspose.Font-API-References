@@ -39,7 +39,7 @@ const stack_t & System::Collections::Generic::Stack<T>::data() const
 
 ### ReturnValue
 
-Référence constante à la structure de données interne.
+Référence const à la structure de données interne.
 
 ## Voir aussi
 

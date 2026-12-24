@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Clone méthode"
+title: "Méthode System::Array::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Clone méthode. Clone le tableau en C++."
+description: "Méthode System::Array::Clone. Clone le tableau en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/array/clone/

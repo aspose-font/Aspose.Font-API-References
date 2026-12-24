@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::DataRelation::get_ChildTable"
-linktitle: "obtenir_TableEnfant"
+title: "System::Data::DataRelation::get_ChildTable method"
+linktitle: "get_ChildTable"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::DataRelation::get_ChildTable. Obtient les informations de la table enfant en C++."
+description: "System::Data::DataRelation::get_ChildTable method. Obtient les informations de la table enfant en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data/datarelation/get_childtable/

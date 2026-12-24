@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/set_a/
 ## TransformationMatrix::set_A method
 
 
-Définit la valeur de la matrice de transformation A.
+Définit la valeur A de la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::set_A(double value)

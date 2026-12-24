@@ -4,13 +4,13 @@ linktitle: "FindIndex"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Array::FindIndex. Recherche le premier élément du tableau spécifié qui satisfait les conditions du prédicat spécifié en C++."
 type: docs
-weight: 5300
+weight: 5500
 url: /fr/cpp/system/array/findindex/
 ---
 ## Array::FindIndex method
 
 
-Recherche le premier élément dans le tableau spécifié qui satisfait les conditions du prédicat spécifié.
+Recherche le premier élément dans le tableau spécifié qui satisfait aux conditions du prédicat spécifié.
 
 ```cpp
 static int System::Array<T>::FindIndex(System::ArrayPtr<T> arr, System::Predicate<T> match)

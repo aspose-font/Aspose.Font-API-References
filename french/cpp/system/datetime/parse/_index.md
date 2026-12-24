@@ -2,7 +2,7 @@
 title: "System::DateTime::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::Parse méthode. Convertit la représentation sous forme de chaîne spécifiée d'une valeur de date et d'heure en l'objet DateTime équivalent en C++."
+description: "System::DateTime::Parse méthode. Convertit la représentation sous forme de chaîne spécifiée d’une valeur de date et d’heure en l’objet DateTime équivalent en C++."
 type: docs
 weight: 6600
 url: /fr/cpp/system/datetime/parse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/parse/
 ## DateTime::Parse(const String\&) method
 
 
-Convertit la représentation sous forme de chaîne spécifiée d'une valeur de date et d'heure en l'objet [DateTime](../) équivalent.
+Convertit la représentation sous forme de chaîne spécifiée d’une valeur de date et d’heure en l’objet [DateTime](../) équivalent.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s)
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) qui représente la valeur de 
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -62,7 +60,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -73,7 +70,7 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 ## DateTime::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Convertit la représentation sous forme de chaîne spécifiée d'une valeur de date et d'heure en l'objet [DateTime](../) équivalent en utilisant des informations de format spécifiques à la culture.
+Convertit la représentation sous forme de chaîne spécifiée d’une valeur de date et d’heure en l’objet [DateTime](../) équivalent en utilisant des informations de format spécifiques à la culture.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -84,7 +81,7 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormat
 | --- | --- | --- |
 | s | const String\& | La représentation sous forme de chaîne d'une valeur de date et d'heure à convertir. |
 | provider | const SharedPtr\<IFormatProvider\>\& | L'objet [IFormatProvider](../../iformatprovider/) qui fournit des informations de format spécifiques à la culture. |
-| styles | Globalization::DateTimeStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en objet [DateTime](../). |
+| styles | Globalization::DateTimeStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en un objet [DateTime](../). |
 
 ### ReturnValue
 
@@ -92,7 +89,6 @@ Une nouvelle instance de la classe [DateTime](../) qui représente la valeur de 
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -111,7 +107,6 @@ static DateTime System::DateTime::Parse(const String &s, std::nullptr_t, Globali
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

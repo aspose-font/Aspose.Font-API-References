@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator méthode"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator méthode. Obtient l'implémentation de l'itérateur const end pour le conteneur actuel en C++."
+description: "System::Collections::Generic::IEnumerable::virtualizeEndConstIterator méthode. Obtient l'implémentation de l'itérateur constant de fin pour le conteneur actuel en C++."
 type: docs
-weight: 3400
+weight: 4200
 url: /fr/cpp/system.collections.generic/ienumerable/virtualizeendconstiterator/
 ---
 ## IEnumerable::virtualizeEndConstIterator method
@@ -19,7 +19,7 @@ virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::vir
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

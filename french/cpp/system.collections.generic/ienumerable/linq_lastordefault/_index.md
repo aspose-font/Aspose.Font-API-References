@@ -4,7 +4,7 @@ linktitle: "LINQ_LastOrDefault"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault méthode. Retourne le dernier élément d'une séquence, ou une valeur par défaut si la séquence est vide en C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /fr/cpp/system.collections.generic/ienumerable/linq_lastordefault/
 ---
 ## IEnumerable::LINQ_LastOrDefault method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_LastOrDefault()
 
 ### ReturnValue
 
-Dernier élément de la séquence ou valeur par défaut construite si la séquence est vide.
+Dernier élément de la séquence ou valeur construite par défaut si la séquence est vide.
 
 ## Voir aussi
 

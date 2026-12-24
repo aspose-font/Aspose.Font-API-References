@@ -1,6 +1,6 @@
 ---
 title: "System::Data::DataRowView::get_Row méthode"
-linktitle: "obtenir_Row"
+linktitle: "get_Row"
 second_title: "Aspose.Font pour C++"
 description: "System::Data::DataRowView::get_Row méthode. Informations RTTI en C++."
 type: docs

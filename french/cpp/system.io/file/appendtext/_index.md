@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::AppendText méthode"
+title: "Méthode System::IO::File::AppendText"
 linktitle: "AppendText"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::AppendText méthode. Crée un objet StreamWriter qui ajoute du texte au fichier spécifié en utilisant l'encodage UTF-8. Si le fichier spécifié n'existe pas, il est créé en C++."
+description: "Méthode System::IO::File::AppendText. Crée un objet StreamWriter qui ajoute du texte au fichier spécifié en utilisant l'encodage UTF-8. Si le fichier spécifié n'existe pas, il est créé en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.io/file/appendtext/
@@ -19,7 +19,7 @@ static StreamWriterPtr System::IO::File::AppendText(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Le chemin du fichier à ouvrir ou créer |
+| chemin | const String\& | Le chemin du fichier à ouvrir ou à créer |
 
 ### ReturnValue
 

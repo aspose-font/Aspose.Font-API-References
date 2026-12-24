@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::idx_set(const key_t &key
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé où définir la valeur. |
+| key | const key_t\& | Clé où définir la valeur. |
 | valeur | mapped_t | Valeur à définir. |
 
 ## Voir aussi

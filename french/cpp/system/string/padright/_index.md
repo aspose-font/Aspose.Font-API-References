@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::PadRight"
+title: "System::String::PadRight méthode"
 linktitle: "PadRight"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::PadRight. Ajoute un remplissage à droite de la chaîne originale en C++."
+description: "System::String::PadRight méthode. Ajoute un remplissage à droite de la chaîne originale en C++."
 type: docs
-weight: 3600
+weight: 3700
 url: /fr/cpp/system/string/padright/
 ---
 ## String::PadRight method
@@ -28,7 +28,6 @@ String System::String::PadRight(int totalWidth, char_t c=u' ') const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,10 +10,10 @@ url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/callback/
 ## Callback typedef
 
 
-Le type des délégués représentés par la classe MulticastDelegate.
+Le type des délégués représentés par la classe **MulticastDelegate**.
 
 ```cpp
-using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback =  Delegate<ReturnType(ArgumentTypes...)>
+using System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Callback = Delegate<ReturnType(ArgumentTypes...)>
 ```
 
 ## Voir aussi

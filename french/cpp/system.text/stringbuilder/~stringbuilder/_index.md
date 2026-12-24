@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::~StringBuilder méthode"
+title: "méthode System::Text::StringBuilder::~StringBuilder"
 linktitle: "~StringBuilder"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::StringBuilder::~StringBuilder méthode. Destructeur en C++."
+description: "méthode System::Text::StringBuilder::~StringBuilder. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/stringbuilder/~stringbuilder/

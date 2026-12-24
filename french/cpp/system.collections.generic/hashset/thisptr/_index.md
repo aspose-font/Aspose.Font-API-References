@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.generic/hashset/thisptr/
 Type de pointeur.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::HashSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Voir aussi

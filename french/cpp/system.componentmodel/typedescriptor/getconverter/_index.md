@@ -19,7 +19,7 @@ static System::SharedPtr<TypeConverter> System::ComponentModel::TypeDescriptor::
 ## Remarques
 
 
-Obtient le convertisseur pour un type spécifique ; non implémenté.
+Obtient le convertisseur pour un type spécifique ; non implémenté.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

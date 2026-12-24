@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::~Reference méthode"
+title: "Méthode System::Collections::BitArray::Reference::~Reference"
 linktitle: "~Reference"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Reference::~Reference méthode. Supprime la référence en C++."
+description: "Méthode System::Collections::BitArray::Reference::~Reference. Supprime la référence en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/bitarray/reference/~reference/

@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::String::TrimStart"
+title: "System::String::TrimStart méthode"
 linktitle: "TrimStart"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::TrimStart. Supprime tous les caractères d'espacement du début de la chaîne en C++."
 type: docs
-weight: 6000
+weight: 6100
 url: /fr/cpp/system/string/trimstart/
 ---
 ## String::TrimStart() const method
 
 
-Supprime tous les caractères d'espace blanc du début de la chaîne.
+Supprime tous les caractères d'espacement du début de la chaîne.
 
 ```cpp
 String System::String::TrimStart() const
@@ -24,13 +24,12 @@ String System::String::TrimStart() const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(char_t) const method
 
 
-Supprime toutes les occurrences du caractère passé du début de la chaîne.
+Supprime toutes les occurrences du caractère fourni du début de la chaîne.
 
 ```cpp
 String System::String::TrimStart(char_t ch) const
@@ -48,13 +47,12 @@ Résultat de la suppression.
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(const ArrayPtr\<char_t\>\&) const method
 
 
-Supprime toutes les occurrences des caractères passés du début de la chaîne.
+Supprime toutes les occurrences des caractères fournis du début de la chaîne.
 
 ```cpp
 String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
@@ -71,7 +69,6 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 ## String::TrimStart(const String\&) const method
 
 
-Supprime toutes les occurrences des caractères passés du début de la chaîne.
+Supprime toutes les occurrences des caractères fournis du début de la chaîne.
 
 ```cpp
 String System::String::TrimStart(const String &anyOf) const
@@ -96,7 +93,6 @@ String System::String::TrimStart(const String &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

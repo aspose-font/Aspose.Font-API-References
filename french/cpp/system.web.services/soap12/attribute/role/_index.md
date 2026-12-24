@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Role champ"
-linktitle: "Rôle"
+linktitle: "Role"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap12::Attribute::Role field. La représentation sous forme de chaîne du nom d'attribut ''role'' en C++."
+description: "System::Web::Services::Soap12::Attribute::Role champ. La représentation sous forme de chaîne du nom d'attribut ''role'' en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web.services/soap12/attribute/role/

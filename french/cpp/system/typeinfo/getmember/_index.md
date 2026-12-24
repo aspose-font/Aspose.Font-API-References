@@ -1,10 +1,10 @@
 ---
-title: "méthode System::TypeInfo::GetMember"
+title: "System::TypeInfo::GetMember méthode"
 linktitle: "GetMember"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::GetMember. Obtient la liste des membres portant le nom spécifié en C++."
+description: "System::TypeInfo::GetMember méthode. Obtient la liste des membres portant le nom spécifié en C++."
 type: docs
-weight: 3800
+weight: 4000
 url: /fr/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method

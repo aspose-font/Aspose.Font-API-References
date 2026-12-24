@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible"
-linktitle: "EstContourVisible"
+title: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible méthode"
+linktitle: "IsOutlineVisible"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible. Indique si le point spécifié est contenu dans (ou sous) le contour de ce GraphicsPath lorsqu'il est dessiné avec le Pen spécifié. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible méthode. Indique si le point spécifié est contenu à l'intérieur (ou sous) du contour de ce GraphicsPath lorsqu'il est dessiné avec le Pen spécifié. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/isoutlinevisible/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicspath/isoutlinevisible/
 ## GraphicsPath::IsOutlineVisible method
 
 
-Indique si le point spécifié est contenu dans (ou sous) le contour de ce [GraphicsPath](../) lorsqu'il est dessiné avec le [Pen](../../../system.drawing/pen/). NON IMPLEMENTÉ.
+Indique si le point spécifié est contenu à l'intérieur (ou sous) du contour de ce [GraphicsPath](../) lorsqu'il est dessiné avec le [Pen](../../../system.drawing/pen/) spécifié. NON IMPLEMENTÉ.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsOutlineVisible(const PointF &point, const SharedPtr<Pen> &pen)

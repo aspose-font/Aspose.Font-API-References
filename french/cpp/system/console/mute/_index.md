@@ -1,8 +1,8 @@
 ---
-title: "System::Console::Mute méthode"
+title: "méthode System::Console::Mute"
 linktitle: "Mute"
 second_title: "Aspose.Font pour C++"
-description: "System::Console::Mute méthode. Met en sourdine ou réactive le flux de sortie standard en C++."
+description: "Méthode System::Console::Mute. Met en sourdine ou réactive le flux de sortie standard en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/console/mute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/console/mute/
 ## Console::Mute method
 
 
-Met en sourdine ou réactive le flux de sortie standard.
+Coupe ou réactive le flux de sortie standard.
 
 ```cpp
 static void System::Console::Mute(bool muted)

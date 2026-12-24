@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::Int64BitsToDouble method"
+title: "System::BitConverter::Int64BitsToDouble méthode"
 linktitle: "Int64BitsToDouble"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::BitConverter::Int64BitsToDouble. Retourne une valeur à virgule flottante double précision dont la valeur est équivalente à la valeur en C++."
+description: "System::BitConverter::Int64BitsToDouble méthode. Retourne une valeur à virgule flottante double précision dont la valeur est équivalente à la valeur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/bitconverter/int64bitstodouble/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/bitconverter/int64bitstodouble/
 ## BitConverter::Int64BitsToDouble method
 
 
-Renvoie une valeur en virgule flottante double précision dont la valeur est équivalente à la valeur.
+Renvoie une valeur en virgule flottante double précision dont la valeur est équivalente à value.
 
 ```cpp
 static double System::BitConverter::Int64BitsToDouble(int64_t value)

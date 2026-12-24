@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetNames de System::EnumValuesBase"
+title: "System::EnumValuesBase::GetNames méthode"
 linktitle: "GetNames"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetNames de System::EnumValuesBase. Récupère un tableau des noms des constantes d'une énumération spécifiée en C++."
+description: "System::EnumValuesBase::GetNames méthode. Récupère un tableau des noms des constantes d'une énumération spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/enumvaluesbase/getnames/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvaluesbase/getnames/
 ## EnumValuesBase::GetNames method
 
 
-Récupère un tableau des noms des constantes d’une énumération spécifiée.
+Récupère un tableau des noms des constantes d'une énumération spécifiée.
 
 ```cpp
 static ArrayPtr<String> System::EnumValuesBase::GetNames(const TypeInfo &type)
@@ -23,7 +23,7 @@ static ArrayPtr<String> System::EnumValuesBase::GetNames(const TypeInfo &type)
 
 ### ReturnValue
 
-Un tableau de chaînes contenant les noms des constantes dans enumType.
+Un tableau de chaînes des noms des constantes dans enumType.
 
 ## Voir aussi
 

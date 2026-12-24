@@ -2,7 +2,7 @@
 title: "System::BoxedValueBase::GetUnsignedLongLongValue méthode"
 linktitle: "GetUnsignedLongLongValue"
 second_title: "Aspose.Font pour C++"
-description: "System::BoxedValueBase::GetUnsignedLongLongValue méthode. Convertit la valeur encapsulée représentée par l'objet actuel en une valeur entière 64 bits en C++."
+description: "System::BoxedValueBase::GetUnsignedLongLongValue méthode. Convertit le boxed représenté par l'objet actuel en une valeur entière 64 bits en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/boxedvaluebase/getunsignedlonglongvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/boxedvaluebase/getunsignedlonglongvalue/
 ## BoxedValueBase::GetUnsignedLongLongValue method
 
 
-Convertit la valeur encapsulée représentée par l’objet actuel en une valeur entière de 64 bits.
+Convertit la valeur encapsulée représentée par l'objet actuel en un entier 64 bits.
 
 ```cpp
 virtual uint64_t System::BoxedValueBase::GetUnsignedLongLongValue() const =0
@@ -19,7 +19,7 @@ virtual uint64_t System::BoxedValueBase::GetUnsignedLongLongValue() const =0
 
 ### ReturnValue
 
-Valeur entière 64 bits équivalente à la valeur encapsulée représentée par l'objet actuel
+Valeur entière 64 bits équivalente à la valeur boxed représentée par l'objet actuel.
 
 ## Voir aussi
 

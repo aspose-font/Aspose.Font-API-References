@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontRendering::get_RenderingContext"
+title: "Aspose::Font::IFontRendering::get_RenderingContext méthode"
 linktitle: "get_RenderingContext"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontRendering::get_RenderingContext méthode. Contexte de rendu de police en C++."
+description: "Aspose::Font::IFontRendering::get_RenderingContext méthode. Contexte de rendu de la Font en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/ifontrendering/get_renderingcontext/

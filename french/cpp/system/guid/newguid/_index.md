@@ -1,5 +1,5 @@
 ---
-title: "System::Guid::NewGuid méthode"
+title: "Méthode System::Guid::NewGuid"
 linktitle: "NewGuid"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Guid::NewGuid. Génère un nouveau GUID et renvoie un objet Guid qui le représente en C++."
@@ -18,7 +18,6 @@ static Guid System::Guid::NewGuid()
 
 ## Voir aussi
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

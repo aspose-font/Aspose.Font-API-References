@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Enumerator::Enumerator constructor"
-linktitle: "Énumérateur"
+title: "Constructeur System::Collections::Generic::List::Enumerator::Enumerator"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::Enumerator::Enumerator constructor. Crée un énumérateur parcourant une liste spécifique en C++."
+description: "Constructeur System::Collections::Generic::List::Enumerator::Enumerator. Crée un énumérateur parcourant une liste spécifique en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/list/enumerator/enumerator/

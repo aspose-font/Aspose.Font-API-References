@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XPath::XPathNavigator::Clone"
+title: "System::Xml::XPath::XPathNavigator::Clone méthode"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XPath::XPathNavigator::Clone. Lorsqu'elle est remplacée dans une classe dérivée, crée un nouveau XPathNavigator positionné sur le même nœud que ce XPathNavigator en C++."
+description: "System::Xml::XPath::XPathNavigator::Clone méthode. Lorsqu'elle est remplacée dans une classe dérivée, crée un nouveau XPathNavigator positionné sur le même nœud que ce XPathNavigator en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.xpath/xpathnavigator/clone/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/clone/
 ## XPathNavigator::Clone method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, crée un nouveau [XPathNavigator](../) positionné sur le même nœud que ce [XPathNavigator](../).
+Lorsqu'il est remplacé dans une classe dérivée, crée un nouveau [XPathNavigator](../) positionné sur le même nœud que ce [XPathNavigator](../).
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::Clone()=0

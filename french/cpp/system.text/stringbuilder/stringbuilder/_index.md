@@ -1,8 +1,8 @@
 ---
-title: "System::Text::StringBuilder::StringBuilder constructeur"
+title: "constructeur System::Text::StringBuilder::StringBuilder"
 linktitle: "StringBuilder"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::StringBuilder::StringBuilder constructeur. Constructeur en C++."
+description: "constructeur System::Text::StringBuilder::StringBuilder. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/stringbuilder/stringbuilder/
@@ -75,8 +75,8 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | Valeur initiale. |
-| startIndex | int | Indice du début de la tranche de valeur initiale. |
-| longueur | int | Longueur de tranche de valeur initiale. |
+| startIndex | int | [Index](../../../system/index/) du début de la tranche de valeur initiale. |
+| longueur | int | Longueur de la tranche de valeur initiale. |
 | capacité | int | Capacité initiale de la chaîne. |
 
 ## Voir aussi

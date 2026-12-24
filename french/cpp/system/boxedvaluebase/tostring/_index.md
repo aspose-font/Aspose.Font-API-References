@@ -2,7 +2,7 @@
 title: "System::BoxedValueBase::ToString méthode"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::BoxedValueBase::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne en C++."
+description: "System::BoxedValueBase::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne de caractères en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/boxedvaluebase/tostring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/boxedvaluebase/tostring/
 ## BoxedValueBase::ToString() const method
 
 
-Analogue de la méthode C# [Object.ToString()](../../object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../object/tostring/) . Permet de convertir des objets personnalisés en chaîne.
 
 ```cpp
 virtual String System::Object::ToString() const

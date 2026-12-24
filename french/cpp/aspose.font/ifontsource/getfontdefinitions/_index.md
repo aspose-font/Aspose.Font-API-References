@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontSource::GetFontDefinitions"
-linktitle: "ObtenirDéfinitionsPolice"
+title: "Aspose::Font::IFontSource::GetFontDefinitions méthode"
+linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontSource::GetFontDefinitions. Retourne le tableau de définitions de police de la source de police en C++."
+description: "Aspose::Font::IFontSource::GetFontDefinitions méthode. Retourne le tableau de définitions de police de la source de police en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/ifontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontsource/getfontdefinitions/
 ## IFontSource::GetFontDefinitions method
 
 
-Retourne le tableau de définitions de police de la source [Font](../../font/).
+Retourne le tableau de définitions de police de la source du [Font](../../font/).
 
 ```cpp
 virtual System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::IFontSource::GetFontDefinitions()=0

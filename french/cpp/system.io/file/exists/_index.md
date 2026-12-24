@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::Exists"
-linktitle: "Exists"
+title: "System::IO::File::Exists méthode"
+linktitle: "Existe"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::Exists. Détermine si le chemin spécifié fait référence à un fichier existant en C++."
+description: "System::IO::File::Exists méthode. Détermine si le chemin spécifié fait référence à un fichier existant en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.io/file/exists/
@@ -23,7 +23,7 @@ static bool System::IO::File::Exists(const String &path)
 
 ### ReturnValue
 
-Vrai si le **path** fait référence à un fichier existant, sinon - faux
+Vrai si le **path** fait référence à un fichier existant, sinon - false
 
 ## Voir aussi
 

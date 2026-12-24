@@ -1,8 +1,8 @@
 ---
-title: "System::UriShim::EscapeAsciiChar method"
+title: "Méthode System::UriShim::EscapeAsciiChar"
 linktitle: "EscapeAsciiChar"
 second_title: "Aspose.Font pour C++"
-description: "System::UriShim::EscapeAsciiChar method. Convertit le caractère en forme hexadécimale échappée en C++."
+description: "Méthode System::UriShim::EscapeAsciiChar. Convertit un caractère en forme hexadécimale échappée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/urishim/escapeasciichar/
@@ -21,7 +21,7 @@ static void System::UriShim::EscapeAsciiChar(char16_t ch, const System::ArrayPtr
 | --- | --- | --- |
 | ch | char16_t | Caractère à convertir. |
 | à | const System::ArrayPtr\<char16_t\>\& | Tampon de sortie. |
-| pos | int32_t\& | Position dans le tampon de sortie ; avance après l'encodage. |
+| pos | int32_t\& | Position dans le tampon de sortie ; avancée après l'encodage. |
 
 ## Voir aussi
 

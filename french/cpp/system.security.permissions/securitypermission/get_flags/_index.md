@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::get_Flags méthode"
+title: "Méthode System::Security::Permissions::SecurityPermission::get_Flags"
 linktitle: "get_Flags"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Permissions::SecurityPermission::get_Flags méthode. Informations RTTI en C++."
+description: "Méthode System::Security::Permissions::SecurityPermission::get_Flags. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.permissions/securitypermission/get_flags/
@@ -19,11 +19,11 @@ SecurityPermissionFlag System::Security::Permissions::SecurityPermission::get_Fl
 
 ### ReturnValue
 
-Drapeaux d'autorisation.
+Drapeaux d’autorisation.
 ## Remarques
 
 
-Obtient les drapeaux associés à l'autorisation.
+Obtient les drapeaux associés à l’autorisation.
 ## Voir aussi
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)

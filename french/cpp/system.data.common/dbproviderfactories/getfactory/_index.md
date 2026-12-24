@@ -19,11 +19,11 @@ static SharedPtr<DbProviderFactory> System::Data::Common::DbProviderFactories::G
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| providerInvariantName | const String\& | Nom du fournisseur (par ex. nom du vendeur de la base de données). |
+| providerInvariantName | const String\& | Nom du fournisseur (par ex. nom du vendeur de base de données). |
 
 ### ReturnValue
 
-Fabrique de fournisseur.
+Fabrique du fournisseur.
 
 ## Voir aussi
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Array::FindAll méthode"
+title: "Méthode System::Array::FindAll"
 linktitle: "FindAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::FindAll méthode. Récupère tous les éléments qui correspondent aux conditions définies par le prédicat spécifié en C++."
+description: "Méthode System::Array::FindAll. Récupère tous les éléments qui correspondent aux conditions définies par le prédicat spécifié en C++."
 type: docs
-weight: 5200
+weight: 5400
 url: /fr/cpp/system/array/findall/
 ---
 ## Array::FindAll method

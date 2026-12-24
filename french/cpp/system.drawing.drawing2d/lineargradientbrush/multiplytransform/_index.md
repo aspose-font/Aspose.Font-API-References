@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform méthode"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform méthode. Multiplie la matrice de transformation de l''objet actuel par la matrice spécifiée en C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform méthode. Multiplie la matrice de transformation de l'objet actuel par la matrice spécifiée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing.drawing2d/lineargradientbrush/multiplytransform/

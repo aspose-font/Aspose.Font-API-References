@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerator::ValueType typedef"
+title: "Typedef System::Collections::Generic::IEnumerator::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerator::ValueType typedef. Type de valeur en C++."
+description: "Typedef System::Collections::Generic::IEnumerator::ValueType. Type de valeur en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.collections.generic/ienumerator/valuetype/

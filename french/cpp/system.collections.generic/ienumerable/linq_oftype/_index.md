@@ -4,7 +4,7 @@ linktitle: "LINQ_OfType"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_OfType méthode. Filtre les éléments de la séquence en fonction du type spécifié en C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /fr/cpp/system.collections.generic/ienumerable/linq_oftype/
 ---
 ## IEnumerable::LINQ_OfType() method

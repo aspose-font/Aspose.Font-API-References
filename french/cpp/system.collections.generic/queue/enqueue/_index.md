@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::Queue::Enqueue"
-linktitle: "Enfiler"
+title: "System::Collections::Generic::Queue::Enqueue méthode"
+linktitle: "Enqueue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::Queue::Enqueue. Place l'élément à la fin de la file d'attente en C++."
+description: "System::Collections::Generic::Queue::Enqueue méthode. Place l'élément à la fin de la file d'attente en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/queue/enqueue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/queue/enqueue/
 ## Queue::Enqueue method
 
 
-Place l'élément à la fin de la queue.
+Place l'élément à la fin de la file d'attente.
 
 ```cpp
 void System::Collections::Generic::Queue<T>::Enqueue(const T &item)
@@ -19,7 +19,7 @@ void System::Collections::Generic::Queue<T>::Enqueue(const T &item)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à ajouter. |
+| élément | const T\& | Élément à pousser. |
 
 ## Voir aussi
 

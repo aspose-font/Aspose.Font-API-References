@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ISet::IsSubsetOf méthode"
 linktitle: "IsSubsetOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ISet::IsSubsetOf méthode. Vérifie si l'ensemble actuel est un sous-ensemble d'un autre conteneur en C++."
+description: "System::Collections::Generic::ISet::IsSubsetOf méthode. Vérifie si l'ensemble actuel est un sous‑ensemble d'un autre conteneur en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/iset/issubsetof/

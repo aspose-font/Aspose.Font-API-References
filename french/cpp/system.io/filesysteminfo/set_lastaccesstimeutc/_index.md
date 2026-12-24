@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_LastAccessTimeUtc méthode"
 linktitle: "set_LastAccessTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileSystemInfo::set_LastAccessTimeUtc méthode. Définit la date du dernier accès de l'entité représentée par l'objet actuel en temps UTC en C++."
+description: "System::IO::FileSystemInfo::set_LastAccessTimeUtc méthode. Définit la dernière heure d'accès de l'entité représentée par l'objet actuel en temps UTC en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.io/filesysteminfo/set_lastaccesstimeutc/

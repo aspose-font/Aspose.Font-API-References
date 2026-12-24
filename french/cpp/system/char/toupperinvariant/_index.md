@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::ToUpperInvariant"
+title: "System::Char::ToUpperInvariant méthode"
 linktitle: "ToUpperInvariant"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::ToUpperInvariant. Convertit le caractère spécifié en majuscules en C++."
+description: "System::Char::ToUpperInvariant méthode. Convertit le caractère spécifié en majuscule en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system/char/toupperinvariant/
@@ -23,7 +23,7 @@ static char_t System::Char::ToUpperInvariant(char_t c)
 
 ### ReturnValue
 
-Le caractère spécifié en majuscules si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
+Le caractère spécifié en majuscule si le caractère spécifié est une lettre minuscule, sinon - le caractère spécifié
 
 ## Voir aussi
 

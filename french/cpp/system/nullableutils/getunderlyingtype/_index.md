@@ -10,7 +10,7 @@ url: /fr/cpp/system/nullableutils/getunderlyingtype/
 ## NullableUtils::GetUnderlyingType method
 
 
-Renvoie le type d'argument sous-jacent du type nullable spécifié.
+Renvoie l'argument de type sous-jacent du type nullable spécifié.
 
 ```cpp
 static const System::TypeInfo & System::NullableUtils::GetUnderlyingType(const System::TypeInfo &nullableType)

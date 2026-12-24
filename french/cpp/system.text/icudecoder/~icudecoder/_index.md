@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUDecoder::~ICUDecoder"
+title: "System::Text::ICUDecoder::~ICUDecoder méthode"
 linktitle: "~ICUDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUDecoder::~ICUDecoder. Destructeur en C++."
+description: "System::Text::ICUDecoder::~ICUDecoder méthode. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/icudecoder/~icudecoder/

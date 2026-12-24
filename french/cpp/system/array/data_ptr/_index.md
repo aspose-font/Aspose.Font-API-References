@@ -1,8 +1,8 @@
 ---
-title: "System::Array::data_ptr méthode"
+title: "Méthode System::Array::data_ptr"
 linktitle: "data_ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::data_ptr méthode. Retourne un pointeur brut vers le début du tampon mémoire où les éléments du tableau sont stockés en C++."
+description: "Méthode System::Array::data_ptr. Retourne un pointeur brut vers le début du tampon mémoire où les éléments du tableau sont stockés en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/array/data_ptr/

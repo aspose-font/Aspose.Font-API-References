@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue méthode"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue method"
 linktitle: "get_RangeMinValue"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMinValue method. La valeur minimale pour une plage associée à l'ID de nom spécifié en C++."

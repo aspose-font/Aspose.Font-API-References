@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/findlast/
 ## LinkedList::FindLast method
 
 
-Effectue une recherche en sens inverse d’un **element** dans la liste.
+Effectue une recherche en arrière d'un **element** dans la liste.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::FindLast(const T &element) const
@@ -19,7 +19,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::FindLa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à rechercher. |
+| element | const T\& | Élément à trouver. |
 
 ### ReturnValue
 

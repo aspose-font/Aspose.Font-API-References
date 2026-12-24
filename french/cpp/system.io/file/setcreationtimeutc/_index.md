@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::SetCreationTimeUtc"
+title: "System::IO::File::SetCreationTimeUtc méthode"
 linktitle: "SetCreationTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::SetCreationTimeUtc. NON IMPLEMENTÉ en C++."
+description: "System::IO::File::SetCreationTimeUtc méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.io/file/setcreationtimeutc/

@@ -2,7 +2,7 @@
 title: "System::Linq::Enumerable::Empty méthode"
 linktitle: "Vide"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Linq::Enumerable::Empty. Renvoie un objet IEnumerable vide en C++."
+description: "System::Linq::Enumerable::Empty méthode. Retourne un objet IEnumerable vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.linq/enumerable/empty/

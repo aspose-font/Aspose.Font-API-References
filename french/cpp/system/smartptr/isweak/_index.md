@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsWeak méthode"
+title: "Méthode System::SmartPtr::IsWeak"
 linktitle: "IsWeak"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::IsWeak méthode. Vérifie si le pointeur est en mode faible en C++."
+description: "Méthode System::SmartPtr::IsWeak. Vérifie si le pointeur est en mode faible en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system/smartptr/isweak/
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsWeak() const
 
 ### ReturnValue
 
-Vrai si le pointeur est en mode faible, faux sinon.
+Vrai si le pointeur est en mode faible, sinon faux.
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::TicksPerMinute champ"
+title: "Champ System::DateTime::TicksPerMinute"
 linktitle: "TicksPerMinute"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::DateTime::TicksPerMinute. Le nombre de ticks dans une minute en C++."

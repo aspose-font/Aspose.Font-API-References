@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::SetException méthode"
 linktitle: "SetException"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetException méthode. Définit l'exception qui est levée par la méthode du service Web XML en C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetException méthode. Définit l'exception qui est levée par la méthode du service XML Web en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.web.services.protocols/soapmessage/setexception/

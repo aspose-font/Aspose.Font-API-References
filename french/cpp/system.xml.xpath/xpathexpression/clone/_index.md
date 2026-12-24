@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::Clone méthode"
+title: "System::Xml::XPath::XPathExpression::Clone method"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathExpression::Clone méthode. Lorsqu'il est remplacé dans une classe dérivée, renvoie un clone de cet XPathExpression en C++."
+description: "System::Xml::XPath::XPathExpression::Clone method. Lorsqu'il est remplacé dans une classe dérivée, renvoie un clone de cet XPathExpression en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xpath/xpathexpression/clone/

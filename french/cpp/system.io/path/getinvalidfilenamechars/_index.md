@@ -2,7 +2,7 @@
 title: "Méthode System::IO::Path::GetInvalidFileNameChars"
 linktitle: "GetInvalidFileNameChars"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Path::GetInvalidFileNameChars. Retourne un tableau contenant les caractères non autorisés dans les noms de fichiers en C++."
+description: "Méthode System::IO::Path::GetInvalidFileNameChars. Retourne un tableau contenant les caractères qui ne sont pas autorisés dans les noms de fichiers en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/path/getinvalidfilenamechars/

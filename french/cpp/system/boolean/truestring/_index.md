@@ -1,8 +1,8 @@
 ---
-title: "System::Boolean::TrueString champ"
+title: "Champ System::Boolean::TrueString"
 linktitle: "TrueString"
 second_title: "Aspose.Font pour C++"
-description: "System::Boolean::TrueString champ. Représentation sous forme de chaîne de la valeur booléenne ''true'' en C++."
+description: "Champ System::Boolean::TrueString. Représentation sous forme de chaîne de la valeur booléenne ''true'' en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/boolean/truestring/

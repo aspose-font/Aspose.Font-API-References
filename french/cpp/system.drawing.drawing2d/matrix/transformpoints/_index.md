@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformPoints méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::TransformPoints"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformPoints méthode. Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::TransformPoints. Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing.drawing2d/matrix/transformpoints/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/transformpoints/
 ## Matrix::TransformPoints(const ArrayPtr\<Point\>\&) method
 
 
-Applique la transformation géométrique définie par la matrice représentée par l’objet actuel aux points spécifiés.
+Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &pts)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<Point> &
 ## Matrix::TransformPoints(const ArrayPtr\<PointF\>\&) method
 
 
-Applique la transformation géométrique définie par la matrice représentée par l’objet actuel aux points spécifiés.
+Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> &pts)
@@ -52,7 +52,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const ArrayPtr<PointF> 
 ## Matrix::TransformPoints(const System::Details::ArrayView\<Point\>\&) method
 
 
-Applique la transformation géométrique définie par la matrice représentée par l’objet actuel aux points spécifiés.
+Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::ArrayView<Point> &pts)
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 ## Matrix::TransformPoints(const System::Details::ArrayView\<PointF\>\&) method
 
 
-Applique la transformation géométrique définie par la matrice représentée par l’objet actuel aux points spécifiés.
+Applique la transformation géométrique définie par la matrice représentée par l'objet actuel aux points spécifiés.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::ArrayView<PointF> &pts)

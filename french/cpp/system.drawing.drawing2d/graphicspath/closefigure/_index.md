@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::CloseFigure méthode"
-linktitle: "FermerFigure"
+linktitle: "CloseFigure"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::CloseFigure méthode. Ferme la figure actuelle et démarre une nouvelle en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::CloseFigure méthode. Ferme la figure actuelle et en commence une nouvelle en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/closefigure/

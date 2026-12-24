@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::IDictionary::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IDictionary::Add méthode. Ajoute une paire clé-valeur dans le conteneur en C++."
+description: "System::Collections::Generic::IDictionary::Add method. Ajoute une paire clé-valeur dans le conteneur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/idictionary/add/
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::Add(const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à ajouter. |
+| key | const TKey\& | Clé à ajouter. |
 | valeur | const TValue\& | Valeur à ajouter. |
 
 ## Voir aussi

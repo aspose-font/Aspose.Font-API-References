@@ -19,8 +19,8 @@ void System::Collections::CollectionBase<T>::ListImpl::CopyTo(const ArrayPtr<T> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| array | const ArrayPtr\<T\>\& | Le [Array](../../../../system/array/) unidimensionnel qui est la destination des éléments copiés depuis la collection. Le [Array](../../../../system/array/) doit avoir un indexage basé sur zéro. |
-| indice | int32_t | L'index basé sur zéro dans **array** où la copie commence. |
+| array | const ArrayPtr\<T\>\& | Le [Array](../../../../system/array/) unidimensionnel qui est la destination des éléments copiés depuis la collection. Le [Array](../../../../system/array/) doit avoir un indexage à base zéro. |
+| indice | int32_t | L'index à base zéro dans **array** où la copie commence. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetEnumerator méthode"
+title: "Méthode System::Array::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::GetEnumerator méthode. Retourne un pointeur vers l'objet Enumerator qui fournit l'interface IEnumerator aux éléments du tableau représenté par l'objet actuel en C++."
+description: "Méthode System::Array::GetEnumerator. Retourne un pointeur vers l'objet Enumerator qui fournit l'interface IEnumerator aux éléments du tableau représenté par l'objet actuel en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system/array/getenumerator/

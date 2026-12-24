@@ -23,12 +23,11 @@ static System::ArrayPtr<int> System::Decimal::GetBits(const Decimal &d)
 
 ### ReturnValue
 
-Un tableau dont les éléments représentent les bits distincts de la représentation binaire de la valeur représentée par **d**
+Un tableau dont les éléments représentent des bits distincts de la représentation binaire de la valeur représentée par **d**
 
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

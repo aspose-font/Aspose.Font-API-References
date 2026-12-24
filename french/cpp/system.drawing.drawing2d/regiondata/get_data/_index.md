@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::RegionData::get_Data méthode"
-linktitle: "obtenir_Données"
+title: "Méthode System::Drawing::Drawing2D::RegionData::get_Data"
+linktitle: "get_Data"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::RegionData::get_Data méthode. Retourne un tableau d'octets contenant des données qui définissent une région en C++."
+description: "Méthode System::Drawing::Drawing2D::RegionData::get_Data. Retourne un tableau d'octets contenant les données qui définissent une région en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.drawing2d/regiondata/get_data/

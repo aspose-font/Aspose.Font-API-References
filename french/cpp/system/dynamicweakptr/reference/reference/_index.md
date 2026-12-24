@@ -45,7 +45,6 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::Reference(Reference 
 ## Voir aussi
 
 * Class [Reference](../)
-* Class [Reference](../)
 * Class [DynamicWeakPtr](../../)
 * Namespace [System](../../../)
 * Library [Aspose.Font for C++](../../../../)

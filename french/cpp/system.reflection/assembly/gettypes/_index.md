@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetTypes méthode"
+title: "Méthode System::Reflection::Assembly::GetTypes"
 linktitle: "GetTypes"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::GetTypes méthode. Obtient les types déclarés par l'assembly en C++."
+description: "Méthode System::Reflection::Assembly::GetTypes. Obtient les types déclarés par l'assembly en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.reflection/assembly/gettypes/

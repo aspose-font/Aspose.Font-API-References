@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::FileStream::get_CanRead"
+title: "Méthode get_CanRead de System::IO::FileStream"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::FileStream::get_CanRead. Détermine si le flux est lisible en C++."
+description: "Méthode get_CanRead de System::IO::FileStream. Détermine si le flux est lisible en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/filestream/get_canread/

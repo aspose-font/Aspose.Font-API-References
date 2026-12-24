@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes méthode"
 linktitle: "get_ArgTypes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Xsl::IXsltContextFunction::get_ArgTypes. Retourne les types du langage de chemin XML (XPath) fournis pour la liste d'arguments de la fonction. Cette information peut être utilisée pour découvrir la signature de la fonction, ce qui vous permet de différencier les fonctions surchargées en C++."
+description: "System::Xml::Xsl::IXsltContextFunction::get_ArgTypes méthode. Retourne les types du langage de chemin XML (XPath) fournis pour la liste d'arguments de la fonction. Cette information peut être utilisée pour découvrir la signature de la fonction, ce qui vous permet de différencier les fonctions surchargées en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xsl/ixsltcontextfunction/get_argtypes/
@@ -19,7 +19,7 @@ virtual ArrayPtr<System::Xml::XPath::XPathResultType> System::Xml::Xsl::IXsltCon
 
 ### ReturnValue
 
-Un tableau de XPathResultType représentant les types de la liste d'arguments de la fonction.
+Un tableau de XPathResultType représentant les types de la liste des arguments de la fonction.
 
 ## Voir aussi
 

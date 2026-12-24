@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMetho
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| action | String | Une valeur de l'attribut 'SOAPAction'. |
+| action | Chaîne | Une valeur de l'attribut 'SOAPAction'. |
 
 ## Voir aussi
 

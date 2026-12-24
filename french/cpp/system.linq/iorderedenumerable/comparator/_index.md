@@ -1,6 +1,6 @@
 ---
 title: "System::Linq::IOrderedEnumerable::Comparator typedef"
-linktitle: "Comparator"
+linktitle: "Comparateur"
 second_title: "Aspose.Font pour C++"
 description: "System::Linq::IOrderedEnumerable::Comparator typedef. Informations RTTI en C++."
 type: docs
@@ -13,7 +13,7 @@ url: /fr/cpp/system.linq/iorderedenumerable/comparator/
 Informations RTTI.
 
 ```cpp
-using System::Linq::IOrderedEnumerable< T >::Comparator =  std::function<bool(const T&, const T&)>
+using System::Linq::IOrderedEnumerable< T >::Comparator = std::function<bool(const T&, const T&)>
 ```
 
 ## Voir aussi

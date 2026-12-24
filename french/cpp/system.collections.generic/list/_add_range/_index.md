@@ -13,13 +13,13 @@ url: /fr/cpp/system.collections.generic/list/_add_range/
 Spécifique à C++.
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| liste | std::initializer_list\<T\> | Plage à insérer dans le conteneur. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) à insérer dans le conteneur. |
 
 ## Voir aussi
 

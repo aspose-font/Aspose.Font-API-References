@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Contains method"
+title: "System::Collections::BitArray::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Contains method. Vérifie si une valeur spécifique est présente dans le conteneur. Non implémenté en C++."
+description: "System::Collections::BitArray::Contains méthode. Vérifie si une valeur spécifique est présente dans le conteneur. Non implémenté en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections/bitarray/contains/

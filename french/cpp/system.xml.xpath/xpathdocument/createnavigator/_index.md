@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathDocument::CreateNavigator méthode"
+title: "System::Xml::XPath::XPathDocument::CreateNavigator method"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathDocument::CreateNavigator méthode. Initialise un objet XPathNavigator en lecture seule pour parcourir les nœuds de ce XPathDocument en C++."
+description: "System::Xml::XPath::XPathDocument::CreateNavigator method. Initialise un objet XPathNavigator en lecture seule pour parcourir les nœuds de ce XPathDocument en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xpath/xpathdocument/createnavigator/

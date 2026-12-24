@@ -1,26 +1,26 @@
 ---
 title: "Aspose::Font::Font::Open méthode"
-linktitle: "Ouvrir"
+linktitle: "Open"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Font::Open méthode. Ouvre une police, en utilisant le type de police et le tableau d'octets de données de police en C++."
+description: "Méthode Aspose::Font::Font::Open. Ouvre une police, en utilisant le type de police et le tableau d'octets de données de police en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/aspose.font/font/open/
 ---
-## Font::Open(Aspose::Font::FontType, System::ArrayPtr\<uint8_t\>) method
+## Font::Open(Aspose::Font::FontType, const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Ouvre une police en utilisant le type de police et le tableau d'octets de données de police.
+Ouvre une police, en utilisant le type de police et le tableau d'octets de données de police.
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::ArrayPtr<uint8_t> fontData)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::ArrayPtr<uint8_t> &fontData)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) type. |
-| fontData | System::ArrayPtr\<uint8_t\> | Tableau d'octets pour charger la police à partir de. |
+| fontData | const System::ArrayPtr\<uint8_t\>\& | Tableau d'octets pour charger la police depuis. |
 
 ### ReturnValue
 
@@ -29,26 +29,25 @@ static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType f
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(Aspose::Font::FontType, System::SharedPtr\<Sources::StreamSource\>) method
+## Font::Open(Aspose::Font::FontType, const System::SharedPtr\<Sources::StreamSource\>\&) method
 
 
 Ouvre une police en utilisant le type de police et la source du flux.
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::SharedPtr<Sources::StreamSource> fontStreamSource)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::SharedPtr<Sources::StreamSource> &fontStreamSource)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) type. |
-| fontStreamSource | System::SharedPtr\<Sources::StreamSource\> | Source de flux pour la police. |
+| fontStreamSource | const System::SharedPtr\<Sources::StreamSource\>\& | Source de flux pour la police. |
 
 ### ReturnValue
 
@@ -57,26 +56,25 @@ static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType f
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Class [StreamSource](../../../aspose.font.sources/streamsource/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(Aspose::Font::FontType, System::String) method
+## Font::Open(Aspose::Font::FontType, const System::String\&) method
 
 
 Ouvre une police en utilisant le type de police et le nom du fichier de police.
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, System::String fileName)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType fontType, const System::String &fileName)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | fontType | Aspose::Font::FontType | [Font](../) type. |
-| fileName | System::String | [Font](../) nom de fichier. |
+| fileName | const System::String\& | [Font](../) nom de fichier. |
 
 ### ReturnValue
 
@@ -85,25 +83,24 @@ static System::SharedPtr<Font> Aspose::Font::Font::Open(Aspose::Font::FontType f
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
 * Class [String](../../../system/string/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Open(System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>) method
+## Font::Open(const System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>\&) method
 
 
 Ouvre une police en utilisant l'objet FontDefinition.
 
 ```cpp
-static System::SharedPtr<Font> Aspose::Font::Font::Open(System::SharedPtr<Aspose::Font::Sources::FontDefinition> fontDefinition)
+static System::SharedPtr<Font> Aspose::Font::Font::Open(const System::SharedPtr<Aspose::Font::Sources::FontDefinition> &fontDefinition)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontDefinition | System::SharedPtr\<Aspose::Font::Sources::FontDefinition\> | [Font](../) objet de définition. |
+| fontDefinition | const System::SharedPtr\<Aspose::Font::Sources::FontDefinition\>\& | [Font](../) objet de définition. |
 
 ### ReturnValue
 
@@ -112,7 +109,6 @@ static System::SharedPtr<Font> Aspose::Font::Font::Open(System::SharedPtr<Aspose
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)

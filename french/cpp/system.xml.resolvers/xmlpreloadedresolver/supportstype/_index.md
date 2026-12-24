@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType méthode"
-linktitle: "PrendEnChargeType"
+title: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::SupportsType"
+linktitle: "SupportsType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::SupportsType méthode. Détermine si le résolveur prend en charge d'autres Types que simplement Stream en C++."
+description: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::SupportsType. Détermine si le résolveur prend en charge d'autres **Type** que le simple Stream en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
 ## XmlPreloadedResolver::SupportsType method
 
 
-Détermine si le résolveur prend en charge d'autres types que le simple flux.
+Détermine si le résolveur prend en charge d’autres Types que le simple flux.
 
 ```cpp
 bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> absoluteUri, const TypeInfo &type) override
@@ -19,8 +19,8 @@ bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> a
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uriAbsolue | SharedPtr\<Uri\> | L'URI absolue à vérifier. |
-| type | const TypeInfo\& | Le Type à retourner. |
+| absoluteUri | SharedPtr\<Uri\> | L'URI absolue à vérifier. |
+| type | const TypeInfo\& | Le **Type** à renvoyer. |
 
 ### ReturnValue
 

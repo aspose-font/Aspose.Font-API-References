@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Text::UnicodeEncoding::UnicodeEncoding"
+title: "System::Text::UnicodeEncoding::UnicodeEncoding constructeur"
 linktitle: "UnicodeEncoding"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Text::UnicodeEncoding::UnicodeEncoding. Constructeur en C++."
+description: "System::Text::UnicodeEncoding::UnicodeEncoding constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/unicodeencoding/unicodeencoding/
@@ -33,8 +33,8 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| big_endian | bool | Si vrai, utilisez le big endian, sinon utilisez le little endian. |
-| byte_order_mark | bool | Si vrai, fournissez le BOM. |
+| big_endian | bool | Si vrai, utilise le big endian, sinon utilise le little endian. |
+| byte_order_mark | bool | Si vrai, fournit le BOM. |
 
 ## Voir aussi
 
@@ -53,9 +53,9 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| big_endian | bool | Si vrai, utilisez le big endian, sinon utilisez le little endian. |
-| byte_order_mark | bool | Si vrai, fournissez le BOM. |
-| throw_on_invalid_bytes | bool | Si vrai, lever une exception sur les octets invalides, sinon les ignorer. |
+| big_endian | bool | Si vrai, utilise le big endian, sinon utilise le little endian. |
+| byte_order_mark | bool | Si vrai, fournit le BOM. |
+| throw_on_invalid_bytes | bool | Si vrai, lève une exception sur les octets invalides, sinon les ignore. |
 
 ## Voir aussi
 

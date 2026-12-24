@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Array constructor"
+title: "Constructeur System::Array::Array"
 linktitle: "Tableau"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Array constructor. Construit un tableau vide en C++."
+description: "Constructeur System::Array::Array. Construit un tableau vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/array/array/
@@ -48,7 +48,7 @@ template<std::size_t> System::Array<T>::Array(const std::array<UnderlyingType, I
 ## Array::Array(const std::vector\<Q\>\&) constructor
 
 
-Construit un objet [Array](../) et le remplit avec des valeurs copiées d'un objet std::vector dont le type des valeurs est le même que **T** mais différent de **[UnderlyingType](../underlyingtype/)**.
+Construit un objet [Array](../) et le remplit avec les valeurs copiées d'un objet std::vector dont le type des valeurs est le même que **T** mais différent de **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &value)
@@ -57,11 +57,11 @@ template<typename Q,typename> System::Array<T>::Array(const std::vector<Q> &valu
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Le type des éléments de l'objet std::vector dont les éléments sont copiés |
+| Q | Le type des éléments de l'objet std::vector dont les éléments sont à copier. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const std::vector\<Q\>\& | std::vector dont les valeurs sont copiées |
+| valeur | const std::vector\<Q\>\& | std::vector dont copier les valeurs |
 
 ## Voir aussi
 
@@ -80,7 +80,7 @@ System::Array<T>::Array(const vector_t &assgn)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| assgn | const vector_t\& | std::vector dont les valeurs sont copiées |
+| assgn | const vector_t\& | std::vector dont copier les valeurs |
 
 ## Voir aussi
 
@@ -100,7 +100,7 @@ System::Array<T>::Array(int count, const T &init=T())
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | count | int | Taille initiale du tableau |
-| init | const T\& | La valeur initiale utilisée pour remplir le tableau |
+| init | const T\& | Valeur initiale utilisée pour remplir le tableau |
 
 ## Voir aussi
 
@@ -120,7 +120,7 @@ System::Array<T>::Array(int count, const T inits[])
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | count | int | Taille initiale du tableau |
-| initialisations | const T | Valeurs avec lesquelles remplir le tableau |
+| inits | const T | Valeurs avec lesquelles remplir le tableau |
 
 ## Voir aussi
 
@@ -130,7 +130,7 @@ System::Array<T>::Array(int count, const T inits[])
 ## Array::Array(std::initializer_list\<bool\>, int) constructor
 
 
-Construit un objet [Array](../) et le remplit avec des valeurs de la liste d'initialisation spécifiée contenant des éléments de type bool.
+Construit un objet [Array](../) et le remplit avec les valeurs de la liste d'initialisation spécifiée contenant des éléments de type bool.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<bool> init, int=0)
@@ -139,7 +139,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| init | std::initializer_list\<bool\> | Liste d'initialisation contenant des éléments avec lesquels remplir le tableau |
+| init | std::initializer_list\<bool\> | Liste d'initialisation contenant les éléments avec lesquels remplir le tableau |
 
 ## Voir aussi
 
@@ -149,7 +149,7 @@ System::Array<T>::Array(std::initializer_list<bool> init, int=0)
 ## Array::Array(std::initializer_list\<UnderlyingType\>) constructor
 
 
-Construit un objet [Array](../) et le remplit avec des valeurs de la liste d'initialisation spécifiée contenant des éléments de type **[UnderlyingType](../underlyingtype/)**.
+Construit un objet [Array](../) et le remplit avec les valeurs de la liste d'initialisation spécifiée contenant des éléments de type **[UnderlyingType](../underlyingtype/)**.
 
 ```cpp
 System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
@@ -158,7 +158,7 @@ System::Array<T>::Array(std::initializer_list<UnderlyingType> init)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| init | std::initializer_list\<UnderlyingType\> | Liste d'initialisation contenant des éléments avec lesquels remplir le tableau |
+| init | std::initializer_list\<UnderlyingType\> | Liste d'initialisation contenant les éléments avec lesquels remplir le tableau |
 
 ## Voir aussi
 
@@ -182,7 +182,7 @@ template<typename Q,typename> System::Array<T>::Array(std::vector<Q> &&value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | std::vector\<Q\>\&& | std::vector dont les valeurs sont copiées |
+| valeur | std::vector\<Q\>\&& | std::vector dont copier les valeurs |
 
 ## Voir aussi
 
@@ -206,7 +206,7 @@ template<typename ValueType> System::Array<T>::Array(typename std::enable_if<std
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | count | typename std::enable_if\<std::is_arithmetic\<T\>::value\&&std::is_arithmetic\<ValueType\>::value\&&std::is_convertible\<ValueType, T\>::value, int\>::type | Taille initiale du tableau |
-| init | ValueType | La valeur initiale utilisée pour remplir le tableau |
+| init | ValueType | Valeur initiale utilisée pour remplir le tableau |
 
 ## Voir aussi
 

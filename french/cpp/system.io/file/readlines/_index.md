@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/readlines/
 ## File::ReadLines method
 
 
-Lit le contenu du fichier texte spécifié ligne par ligne en utilisant l'encodage de caractères spécifié et renvoie une collection énumérable de chaînes, chacune représentant une ligne du contenu du fichier.
+Lit le contenu du fichier texte spécifié ligne par ligne en utilisant le codage de caractères spécifié et renvoie une collection énumérable de chaînes, chacune représentant une ligne du contenu du fichier.
 
 ```cpp
 static SharedPtr<Collections::Generic::IEnumerable<String>> System::IO::File::ReadLines(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8())
@@ -20,7 +20,7 @@ static SharedPtr<Collections::Generic::IEnumerable<String>> System::IO::File::Re
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à lire |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ### ReturnValue
 

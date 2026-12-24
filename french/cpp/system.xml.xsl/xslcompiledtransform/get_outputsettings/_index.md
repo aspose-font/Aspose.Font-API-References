@@ -19,7 +19,7 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-Un objet [XmlWriterSettings](../../../system.xml/xmlwritersettings/) en lecture seule qui contient les informations de sortie dérivées de l'élément **xsl:output** de la feuille de style. Cette valeur peut être **nullptr**.
+Un objet en lecture seule [XmlWriterSettings](../../../system.xml/xmlwritersettings/) qui contient les informations de sortie dérivées de l'élément **xsl:output** de la feuille de style. Cette valeur peut être **nullptr**.
 
 ## Voir aussi
 

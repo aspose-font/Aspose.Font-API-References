@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFiles méthode"
+title: "Méthode System::IO::DirectoryInfo::GetFiles"
 linktitle: "GetFiles"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::DirectoryInfo::GetFiles méthode. Retourne un tableau contenant des pointeurs partagés vers des objets FileInfo représentant tous les répertoires situés dans le répertoire représenté par l'objet actuel en C++."
+description: "Méthode System::IO::DirectoryInfo::GetFiles. Retourne un tableau contenant des pointeurs partagés vers des objets FileInfo représentant tous les répertoires situés dans le répertoire représenté par l'objet actuel en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/directoryinfo/getfiles/
@@ -26,7 +26,7 @@ ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles()
 ## DirectoryInfo::GetFiles(const String\&) method
 
 
-Recherche les fichiers qui satisfont les critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
+Recherche les fichiers qui répondent aux critères de recherche spécifiés dans le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPattern)
@@ -52,7 +52,7 @@ Un tableau de pointeurs partagés vers des objets [FileInfo](../../fileinfo/) re
 ## DirectoryInfo::GetFiles(const String\&, SearchOption) method
 
 
-Recherche les fichiers qui satisfont les critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires enracinée dans le répertoire représenté par l'objet actuel.
+Recherche les fichiers qui répondent aux critères de recherche spécifiés, soit dans le répertoire représenté par l'objet actuel, soit dans l'ensemble de l'arborescence de répertoires dont la racine est le répertoire représenté par l'objet actuel.
 
 ```cpp
 ArrayPtr<FileInfoPtr> System::IO::DirectoryInfo::GetFiles(const String &searchPattern, SearchOption searchOption)

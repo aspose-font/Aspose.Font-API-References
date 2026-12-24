@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::DictionaryIterator constructeur"
+title: "Constructeur System::Collections::Generic::DictionaryIterator::DictionaryIterator"
 linktitle: "DictionaryIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::DictionaryIterator::DictionaryIterator constructeur. Constructeur en C++."
+description: "Constructeur System::Collections::Generic::DictionaryIterator::DictionaryIterator. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/dictionaryiterator/dictionaryiterator/
@@ -19,8 +19,8 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| itérateur | const typename Dict::map_t::const_iterator\& | Itérateur à conserver. |
-| fin | const typename Dict::map_t::const_iterator\& | Itérateur à la fin du conteneur. |
+| itérateur | const typename Dict::map_t::const_iterator\& | Itérateur à retenir. |
+| end | const typename Dict::map_t::const_iterator\& | Itérateur vers la fin du conteneur. |
 
 ## Voir aussi
 
@@ -39,11 +39,10 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(Dicti
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | DictionaryIterator\&& | Iteratro pour déplacer les données depuis. |
+| autre | DictionaryIterator\&& | Itérateur pour déplacer les données depuis. |
 
 ## Voir aussi
 
-* Class [DictionaryIterator](../)
 * Class [DictionaryIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,8 +58,8 @@ System::Collections::Generic::DictionaryIterator<Dict>::DictionaryIterator(typen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| itérateur | typename Dict::map_t::const_iterator\&& | Itérateur à conserver. |
-| fin | typename Dict::map_t::const_iterator\&& | Itérateur à la fin du conteneur. |
+| itérateur | typename Dict::map_t::const_iterator\&& | Itérateur à retenir. |
+| end | typename Dict::map_t::const_iterator\&& | Itérateur vers la fin du conteneur. |
 
 ## Voir aussi
 

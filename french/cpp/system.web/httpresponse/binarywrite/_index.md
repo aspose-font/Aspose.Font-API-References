@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Web::HttpResponse::BinaryWrite"
+title: "System::Web::HttpResponse::BinaryWrite méthode"
 linktitle: "BinaryWrite"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Web::HttpResponse::BinaryWrite. Non implémentée en C++."
+description: "System::Web::HttpResponse::BinaryWrite méthode. Non implémenté en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.web/httpresponse/binarywrite/

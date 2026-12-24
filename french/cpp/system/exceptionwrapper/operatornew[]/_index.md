@@ -1,5 +1,5 @@
 ---
-title: "System::ExceptionWrapper::operator new[] méthode"
+title: "Méthode System::ExceptionWrapper::operator new[]"
 linktitle: "operator new[]"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator new[] de la classe System::ExceptionWrapper en C++."

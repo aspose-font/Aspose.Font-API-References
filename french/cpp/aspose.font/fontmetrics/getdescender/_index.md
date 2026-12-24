@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetDescender method"
+title: "Aspose::Font::FontMetrics::GetDescender méthode"
 linktitle: "GetDescender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontMetrics::GetDescender method. Renvoie le descender pour une taille de police spécifique en C++."
+description: "Aspose::Font::FontMetrics::GetDescender méthode. Retourne le descendeur pour une taille de police spécifique en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/aspose.font/fontmetrics/getdescender/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/fontmetrics/getdescender/
 ## FontMetrics::GetDescender method
 
 
-Retourne le descendeur pour une taille de [Font](../../font/) spécifique.
+Retourne le descendant pour une taille de [Font](../../font/) spécifique.
 
 ```cpp
 double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
@@ -19,11 +19,11 @@ double Aspose::Font::FontMetrics::GetDescender(double fontSize) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontSize | double | Taille du [Font](../../font/). |
+| fontSize | double | taille du [Font](../../font/). |
 
 ### ReturnValue
 
-Valeur du descendeur.
+Valeur du descendant.
 
 ## Voir aussi
 

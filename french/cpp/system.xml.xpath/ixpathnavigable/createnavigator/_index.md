@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::IXPathNavigable::CreateNavigator method"
+title: "System::Xml::XPath::IXPathNavigable::CreateNavigator méthode"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::IXPathNavigable::CreateNavigator method. Retourne un nouvel objet XPathNavigator en C++."
+description: "System::Xml::XPath::IXPathNavigable::CreateNavigator méthode. Retourne un nouvel objet XPathNavigator en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.xpath/ixpathnavigable/createnavigator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/ixpathnavigable/createnavigator/
 ## IXPathNavigable::CreateNavigator method
 
 
-Retourne un nouvel objet [XPathNavigator](../../xpathnavigator/).
+Retourne un nouvel objet [XPathNavigator](../../xpathnavigator/)
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::IXPathNavigable::CreateNavigator()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::IXPathNavigable::CreateNav
 
 ### ReturnValue
 
-Un objet [XPathNavigator](../../xpathnavigator/).
+Un objet [XPathNavigator](../../xpathnavigator/)
 
 ## Voir aussi
 

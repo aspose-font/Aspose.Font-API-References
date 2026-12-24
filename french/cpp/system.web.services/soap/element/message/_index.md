@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/element/message/
 ## Message field
 
 
-La représentation sous forme de chaîne du nom de l'élément 'Message'.
+La représentation sous forme de chaîne du nom d'élément 'Message'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::Message

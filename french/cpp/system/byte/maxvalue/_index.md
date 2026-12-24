@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Byte::MaxValue"
+title: "System::Byte::MaxValue champ"
 linktitle: "MaxValue"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Byte::MaxValue. Plus grande valeur possible en C++."
+description: "System::Byte::MaxValue champ. Plus grande valeur possible en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/byte/maxvalue/

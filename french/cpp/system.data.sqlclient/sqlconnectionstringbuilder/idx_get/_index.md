@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | String | Clé de l'élément. |
+| key | Chaîne | Clé de l'élément. |
 
 ### ReturnValue
 

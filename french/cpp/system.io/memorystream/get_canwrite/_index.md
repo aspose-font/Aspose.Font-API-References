@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_CanWrite method"
+title: "System::IO::MemoryStream::get_CanWrite méthode"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::get_CanWrite method. Détermine si le flux est accessible en écriture en C++."
+description: "System::IO::MemoryStream::get_CanWrite méthode. Détermine si le flux est accessible en écriture en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/memorystream/get_canwrite/

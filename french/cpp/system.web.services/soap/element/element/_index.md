@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Element::Element constructeur"
-linktitle: "Élément"
+linktitle: "Element"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap::Element::Element constructeur. Le constructeur par défaut est supprimé en C++."
 type: docs

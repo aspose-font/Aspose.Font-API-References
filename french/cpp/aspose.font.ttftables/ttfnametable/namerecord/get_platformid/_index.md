@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMax méthode"
-linktitle: "obtenir_IdPlateforme"
+title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId méthode"
+linktitle: "get_PlatformId"
 second_title: "Aspose.Font pour C++"
-description: "get_XMax"
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId méthode. Code d'identifiant de plateforme en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformid/

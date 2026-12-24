@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference< T >::TryGetTarget méthode"
+title: "Méthode TryGetTarget de System::WeakReference< T >"
 linktitle: "TryGetTarget"
 second_title: "Aspose.Font pour C++"
-description: "System::WeakReference< T >::TryGetTarget méthode. Obtient l'objet (la cible) référencé par l'objet WeakReference actuel en C++."
+description: "Méthode TryGetTarget de System::WeakReference< T >. Obtient l'objet (la cible) référencé par l'objet WeakReference actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system/weakreference_t_/trygettarget/
@@ -13,17 +13,17 @@ url: /fr/cpp/system/weakreference_t_/trygettarget/
 Obtient l'objet (la cible) référencé par l'objet [WeakReference](../../weakreference/) actuel.
 
 ```cpp
-bool System::WeakReference<T>::TryGetTarget(const SmartPtr<T> &data) const
+bool System::WeakReference<T>::TryGetTarget(SmartPtr<T> &data) const
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| data | const SmartPtr\<T\>\& | [Object](../../object/) référencé par l'objet [WeakReference](../../weakreference/) actuel. |
+| data | SmartPtr\<T\>\& | [Object](../../object/) référencé par l'objet [WeakReference](../../weakreference/) actuel. |
 
 ### ReturnValue
 
-Vrai si une opération a réussi, faux sinon.
+Vrai si une opération a réussi, sinon faux.
 
 ## Voir aussi
 

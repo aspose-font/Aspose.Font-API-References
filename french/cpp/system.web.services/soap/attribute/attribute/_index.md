@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Attribute::Attribute constructeur"
-linktitle: "Attribut"
+linktitle: "Attribute"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap::Attribute::Attribute constructeur. Le constructeur par défaut est supprimé en C++."
 type: docs

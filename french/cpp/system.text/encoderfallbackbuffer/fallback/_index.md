@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::EncoderFallbackBuffer::Fallback"
-linktitle: "Fallback"
+title: "System::Text::EncoderFallbackBuffer::Fallback méthode"
+linktitle: "Repli"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::EncoderFallbackBuffer::Fallback. Implémente la procédure de repli réelle en C++."
+description: "System::Text::EncoderFallbackBuffer::Fallback méthode. Implémente la procédure de repli réelle en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -20,7 +20,7 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | charUnknown | char_t | L'encodeur de caractères ne parvient pas à encoder. |
-| indice | int | Indice du caractère qui a déclenché l'erreur. |
+| index | int | [Index](../../../system/index/) du caractère qui a déclenché l'erreur. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| charUnknownHigh | char_t | Partie haute de la paire de substitution qui a déclenché l'erreur. |
-| charUnknownLow | char_t | Partie basse de la paire de substitution qui a déclenché l'erreur. |
-| indice | int | Indice du caractère qui a déclenché l'erreur. |
+| charUnknownHigh | char_t | Partie haute de la paire de substituts qui a déclenché l'erreur. |
+| charUnknownLow | char_t | Partie basse de la paire de substituts qui a déclenché l'erreur. |
+| index | int | [Index](../../../system/index/) du caractère qui a déclenché l'erreur. |
 
 ### ReturnValue
 

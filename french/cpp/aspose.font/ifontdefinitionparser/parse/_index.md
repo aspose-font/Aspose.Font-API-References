@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontDefinitionParser::Parse method"
+title: "Aspose::Font::IFontDefinitionParser::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontDefinitionParser::Parse method. Analyse le fichier de police en C++."
+description: "Aspose::Font::IFontDefinitionParser::Parse méthode. Analyse le fichier de police en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/ifontdefinitionparser/parse/
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font/ifontdefinitionparser/parse/
 Analyse le fichier de police.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## Voir aussi

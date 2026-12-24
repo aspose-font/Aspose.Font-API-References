@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLetterOrDigit method"
+title: "System::Char::IsLetterOrDigit méthode"
 linktitle: "IsLetterOrDigit"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsLetterOrDigit method. Détermine si le caractère spécifié est classé comme lettre Unicode ou chiffre décimal en C++."
+description: "System::Char::IsLetterOrDigit méthode. Détermine si le caractère spécifié est classé comme une lettre Unicode ou un chiffre décimal en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/char/isletterordigit/

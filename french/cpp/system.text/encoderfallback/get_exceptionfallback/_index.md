@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::get_ExceptionFallback méthode"
 linktitle: "get_ExceptionFallback"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::EncoderFallback::get_ExceptionFallback méthode. Obtient l'implémentation par défaut du repli d'exception en C++."
+description: "System::Text::EncoderFallback::get_ExceptionFallback method. Obtient l'implémentation de repli d'exception par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/encoderfallback/get_exceptionfallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoderfallback/get_exceptionfallback/
 ## EncoderFallback::get_ExceptionFallback method
 
 
-Obtient l'implémentation de repli d'exception par défaut.
+Obtient l'implémentation de secours d'exception par défaut.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_ExceptionFallback()

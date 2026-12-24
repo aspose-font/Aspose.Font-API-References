@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::Clear méthode"
-linktitle: "Clear"
+title: "méthode System::Collections::CollectionBase::Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::Clear méthode. Supprime tous les objets de l'instance de la collection. Cette méthode ne peut pas être surchargée en C++."
+description: "méthode System::Collections::CollectionBase::Clear. Supprime tous les objets de l'instance de la collection. Cette méthode ne peut pas être surdéfinie en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/collectionbase/clear/

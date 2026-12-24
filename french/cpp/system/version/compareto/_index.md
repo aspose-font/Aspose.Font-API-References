@@ -1,8 +1,8 @@
 ---
-title: "System::Version::CompareTo méthode"
+title: "Méthode System::Version::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Version::CompareTo méthode. Compare les versions représentées par l'objet actuel et l'objet spécifié en C++."
+description: "Méthode System::Version::CompareTo. Compare les versions représentées par l'objet actuel et l'objet spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/version/compareto/
@@ -27,7 +27,6 @@ int System::Version::CompareTo(const Version &ver) const
 
 ## Voir aussi
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

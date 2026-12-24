@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Xsl::XslTransform::Load"
 linktitle: "Charger"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Xsl::XslTransform::Load. Charge la feuille de style XSLT contenue dans l'IXPathNavigable en C++."
+description: "Méthode System::Xml::Xsl::XslTransform::Load. Charge la feuille de style XSLT contenue dans l’IXPathNavigable en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xsl/xsltransform/load/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l'interface IXPathNavigable. Il peut s'agir d'un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), ou d'un XPathDocument contenant la feuille de style XSLT. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l’interface IXPathNavigable. Il peut s’agir soit d’un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), soit d’un XPathDocument contenant la feuille de style XSLT. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::IX
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l'interface IXPathNavigable. Il peut s'agir d'un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), ou d'un XPathDocument contenant la feuille de style XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n'est pas mis en cache après l'exécution de cette méthode. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un objet implémentant l’interface IXPathNavigable. Il peut s’agir soit d’un [XmlNode](../../../system.xml/xmlnode/) (généralement un [XmlDocument](../../../system.xml/xmldocument/)), soit d’un XPathDocument contenant la feuille de style XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n’est pas mis en cache après l’exécution de cette méthode. |
 
 ## Voir aussi
 
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Un objet XPathNavigator qui contient la feuille de style XSLT. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Un objet XPathNavigator contenant la feuille de style XSLT. |
 
 ## Voir aussi
 
@@ -84,8 +84,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<System::Xml::XPath::XP
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Un objet XPathNavigator qui contient la feuille de style XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n'est pas mis en cache après l'exécution de cette méthode. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Un objet XPathNavigator contenant la feuille de style XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n’est pas mis en cache après l’exécution de cette méthode. |
 
 ## Voir aussi
 
@@ -107,7 +107,7 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Un objet [XmlReader](../../../system.xml/xmlreader/) qui contient la feuille de style XSLT. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | Un objet [XmlReader](../../../system.xml/xmlreader/) contenant la feuille de style XSLT. |
 
 ## Voir aussi
 
@@ -128,8 +128,8 @@ void System::Xml::Xsl::XslTransform::Load(const SharedPtr<XmlReader> &stylesheet
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<XmlReader\>\& | Un objet [XmlReader](../../../system.xml/xmlreader/) qui contient la feuille de style XSLT. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n'est pas mis en cache après l'exécution de cette méthode. |
+| stylesheet | const SharedPtr\<XmlReader\>\& | Un objet [XmlReader](../../../system.xml/xmlreader/) contenant la feuille de style XSLT. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) utilisé pour charger les feuilles de style référencées dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, les ressources externes ne sont pas résolues. Le [XmlResolver](../../../system.xml/xmlresolver/) n’est pas mis en cache après l’exécution de cette méthode. |
 
 ## Voir aussi
 
@@ -172,7 +172,7 @@ void System::Xml::Xsl::XslTransform::Load(const String &url, const SharedPtr<Sys
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | url | const String\& | L'URL qui spécifie la feuille de style XSLT à charger. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) à utiliser pour charger la feuille de style et toute(s) feuille(s) de style référencée(s) dans les éléments **xsl:import** et **xsl:include**. Si cette valeur est **nullptr**, un [XmlUrlResolver](../../../system.xml/xmlurlresolver/) par défaut sans informations d'identification utilisateur est utilisé pour ouvrir la feuille de style. Le [XmlUrlResolver](../../../system.xml/xmlurlresolver/) par défaut n'est pas utilisé pour résoudre les ressources externes de la feuille de style, de sorte que les éléments **xsl:import** et **xsl:include** ne sont pas résolus. Le [XmlResolver](../../../system.xml/xmlresolver/) n'est pas mis en cache après l'exécution de cette méthode. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Le [XmlResolver](../../../system.xml/xmlresolver/) à utiliser pour charger la feuille de style et toute(s) feuille(s) de style référencée(s) dans les éléments **xsl:import** et **xsl:include**. Si ceci est **nullptr**, un [XmlUrlResolver](../../../system.xml/xmlurlresolver/) par défaut sans informations d'identification utilisateur est utilisé pour ouvrir la feuille de style. Le [XmlUrlResolver](../../../system.xml/xmlurlresolver/) par défaut n'est pas utilisé pour résoudre les ressources externes dans la feuille de style, ainsi les éléments **xsl:import** et **xsl:include** ne sont pas résolus. Le [XmlResolver](../../../system.xml/xmlresolver/) n'est pas mis en cache après l'exécution de cette méthode. |
 
 ## Voir aussi
 

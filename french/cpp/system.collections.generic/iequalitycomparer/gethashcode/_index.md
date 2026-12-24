@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-Obtient le code de hachage pour un objet.
+Obtient le code de hachage d'un objet.
 
 ```cpp
 virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T obj) const =0

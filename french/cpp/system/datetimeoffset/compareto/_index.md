@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/compareto/
 ## DateTimeOffset::CompareTo(const DateTimeOffset\&) const method
 
 
-Compare deux objets [DateTimeOffset](../).
+Compare deux [DateTimeOffset](../) objets.
 
 ```cpp
 int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
@@ -28,13 +28,12 @@ int System::DateTimeOffset::CompareTo(const DateTimeOffset &other) const
 ## Voir aussi
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::CompareTo(const SharedPtr\<Object\>\&) const method
 
 
-Compare deux objets [DateTimeOffset](../).
+Compare deux [DateTimeOffset](../) objets.
 
 ```cpp
 int System::DateTimeOffset::CompareTo(const SharedPtr<Object> &obj) const

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::MeteredCountService::GetAndResetCount"
+title: "Aspose::Font::MeteredCountService::GetAndResetCount méthode"
 linktitle: "GetAndResetCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::MeteredCountService::GetAndResetCount. Récupère et réinitialise la taille des fichiers de consommation du client en C++."
+description: "Aspose::Font::MeteredCountService::GetAndResetCount méthode. Obtient et réinitialise la taille des fichiers de consommation du client en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font/meteredcountservice/getandresetcount/
@@ -19,7 +19,7 @@ System::Decimal Aspose::Font::MeteredCountService::GetAndResetCount()
 
 ### ReturnValue
 
-quantités de données de consommation du client
+quantités de données de consommation client
 
 ## Voir aussi
 

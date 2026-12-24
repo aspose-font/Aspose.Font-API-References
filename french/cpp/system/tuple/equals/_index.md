@@ -23,7 +23,7 @@ bool System::Tuple<Args>::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-Vrai si l'objet actuel et les objets spécifiés sont identiques, sinon - faux
+Vrai si l'objet actuel et l'objet spécifié sont identiques, sinon - faux
 
 ## Voir aussi
 

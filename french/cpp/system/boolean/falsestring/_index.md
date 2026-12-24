@@ -1,8 +1,8 @@
 ---
-title: "System::Boolean::FalseString champ"
+title: "Champ System::Boolean::FalseString"
 linktitle: "FalseString"
 second_title: "Aspose.Font pour C++"
-description: "System::Boolean::FalseString champ. Représentation sous forme de chaîne de la valeur booléenne ''false'' en C++."
+description: "Champ System::Boolean::FalseString. Représentation sous forme de chaîne de la valeur booléenne ''false'' en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/boolean/falsestring/

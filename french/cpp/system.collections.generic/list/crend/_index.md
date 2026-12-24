@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::crend method"
+title: "Méthode System::Collections::Generic::List::crend"
 linktitle: "crend"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::crend method. Obtient un itérateur inverse pour un élément const‑qualifié inexistant avant le début de la collection en C++."
+description: "Méthode System::Collections::Generic::List::crend. Obtient un itérateur inverse pour un élément const‑qualifié inexistant avant le début de la collection en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.collections.generic/list/crend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/crend/
 ## List::crend method
 
 
-Obtient un itérateur inverse pour un élément const inexistant avant le début de la collection.
+Obtient un itérateur inverse pour un élément const-qualified inexistant avant le début de la collection.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crend() const noex
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers l'élément théorique const‑qualifié précédant le premier élément de la liste (dernier en sens inverse).
+Un itérateur inverse pointant vers l'élément const‑qualifié théorique précédant le premier élément de la liste (dernier en sens inverse).
 
 ## Voir aussi
 

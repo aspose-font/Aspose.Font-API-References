@@ -1,8 +1,8 @@
 ---
-title: "System::ObjectExt::ArrayInitializerCast method"
+title: "Méthode System::ObjectExt::ArrayInitializerCast"
 linktitle: "ArrayInitializerCast"
 second_title: "Aspose.Font pour C++"
-description: "System::ObjectExt::ArrayInitializerCast method. Convertit les valeurs fondamentales de tableau (que C# fait implicitement mais C++ ne le fait apparemment pas) en C++."
+description: "Méthode System::ObjectExt::ArrayInitializerCast. Convertit les valeurs fondamentales de tableau (que C# fait implicitement mais C++ ne le fait apparemment pas) en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/objectext/arrayinitializercast/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/objectext/arrayinitializercast/
 ## ObjectExt::ArrayInitializerCast method
 
 
-Convertit les valeurs fondamentales des tableaux (ce que C# fait implicitement mais que C++ ne fait apparemment pas).
+Convertit les valeurs fondamentales de tableaux (ce que C# fait implicitement mais que C++ ne semble pas faire).
 
 ```cpp
 template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To>::value), std::array<To, sizeof...(From)>>::type System::ObjectExt::ArrayInitializerCast(From ...args)
@@ -19,7 +19,7 @@ template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To
 
 | Paramètre | Description |
 | --- | --- |
-| To | Type cible. |
+| Vers | Type cible. |
 | From | Types source. |
 
 | Paramètre | Type | Description |

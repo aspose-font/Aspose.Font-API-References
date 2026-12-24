@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ToArray méthode"
+title: "System::Collections::Generic::IEnumerable::LINQ_ToArray method"
 linktitle: "LINQ_ToArray"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ToArray method. Crée un tableau à partir d'une séquence en C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_ToArray method. Crée un tableau à partir d’une séquence en C++."
 type: docs
-weight: 2900
+weight: 3600
 url: /fr/cpp/system.collections.generic/ienumerable/linq_toarray/
 ---
 ## IEnumerable::LINQ_ToArray method

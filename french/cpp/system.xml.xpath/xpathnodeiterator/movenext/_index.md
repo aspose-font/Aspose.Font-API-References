@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNodeIterator::MoveNext"
+title: "System::Xml::XPath::XPathNodeIterator::MoveNext method"
 linktitle: "MoveNext"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNodeIterator::MoveNext. Lorsqu'elle est remplacée dans une classe dérivée, déplace l'objet XPathNavigator renvoyé par la méthode XPathNodeIterator::get_Current vers le nœud suivant dans l'ensemble de nœuds sélectionné en C++."
+description: "System::Xml::XPath::XPathNodeIterator::MoveNext method. Lorsqu'il est remplacé dans une classe dérivée, déplace l'objet XPathNavigator retourné par la méthode XPathNodeIterator::get_Current vers le nœud suivant dans l'ensemble de nœuds sélectionné en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.xpath/xpathnodeiterator/movenext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnodeiterator/movenext/
 ## XPathNodeIterator::MoveNext method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, déplace l'objet [XPathNavigator](../../xpathnavigator/) renvoyé par la méthode [XPathNodeIterator::get_Current](../get_current/) vers le nœud suivant dans l'ensemble de nœuds sélectionné.
+Lorsqu'il est remplacé dans une classe dérivée, déplace l'objet [XPathNavigator](../../xpathnavigator/) retourné par la méthode [XPathNodeIterator::get_Current](../get_current/) vers le nœud suivant dans l'ensemble de nœuds sélectionné.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNodeIterator::MoveNext()=0
