@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ReverseEnumerator::MoveNext method"
+title: "System::Collections::Generic::ReverseEnumerator::MoveNext Methode"
 linktitle: "MoveNext"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ReverseEnumerator::MoveNext method. Enumerator-artige Inkrementierung in C++."
+description: "System::Collections::Generic::ReverseEnumerator::MoveNext Methode. Inkrement im Enumerator-Stil in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/reverseenumerator/movenext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/reverseenumerator/movenext/
 ## ReverseEnumerator::MoveNext method
 
 
-Enumerator-artige Inkrementierung.
+Enumerator-ähnliche Inkrementierung.
 
 ```cpp
 bool System::Collections::Generic::ReverseEnumerator<Container, Element>::MoveNext() override

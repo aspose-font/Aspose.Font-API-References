@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUDecoder::ICUDecoder‑Konstruktor"
+title: "System::Text::ICUDecoder::ICUDecoder Konstruktor"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUDecoder::ICUDecoder‑Konstruktor. Konstruktor in C++."
+description: "System::Text::ICUDecoder::ICUDecoder Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.text/icudecoder/icudecoder/
@@ -19,7 +19,7 @@ System::Text::ICUDecoder::ICUDecoder(ICUEncoding *encoding)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| encoding | ICUEncoding * | [Encoding](../../encoding/) zum Kopieren von Parametern. |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) zum Kopieren von Parametern aus. |
 
 ## Siehe auch
 

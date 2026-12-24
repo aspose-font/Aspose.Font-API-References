@@ -1,8 +1,8 @@
 ---
-title: "System::ScopedCulture::operator-> Methode"
+title: "Methode System::ScopedCulture::operator->"
 linktitle: "operator->"
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator->-Methode der Klasse System::ScopedCulture in C++ verwendet."
+description: "Wie man die Methode operator-> der Klasse System::ScopedCulture in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system/scopedculture/operator-_/

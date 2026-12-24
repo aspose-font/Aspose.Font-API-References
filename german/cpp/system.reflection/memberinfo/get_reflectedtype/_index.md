@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/memberinfo/get_reflectedtype/
 ## MemberInfo::get_ReflectedType method
 
 
-Liefert den Typ des reflektierten Typs.
+Liefert den reflektierten Typ.
 
 ```cpp
 TypeInfo System::Reflection::MemberInfo::get_ReflectedType() const
@@ -19,7 +19,7 @@ TypeInfo System::Reflection::MemberInfo::get_ReflectedType() const
 
 ### ReturnValue
 
-Informationen zum reflektierten Typ.
+Information zum reflektierten Typ.
 
 ## Siehe auch
 

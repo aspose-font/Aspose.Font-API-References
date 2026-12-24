@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soaphttpclientprotocol/set_soapversio
 ## SoapHttpClientProtocol::set_SoapVersion method
 
 
-Setzt die SOAP-Version.
+Setzt die SOAP‑Version.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion(SoapProtocolVersion value)

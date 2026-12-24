@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_xmllang/
 ## XPathNavigator::get_XmlLang method
 
 
-Gibt den **xml:lang**-Bereich für den aktuellen Knoten zurück.
+Gibt den **xml:lang**-Geltungsbereich für den aktuellen Knoten zurück.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_XmlLang()
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_XmlLang()
 
 ### ReturnValue
 
-Ein [String](../../../system/string/) der den Wert des **xml:lang** Bereichs enthält, oder [String::Empty](../../../system/string/empty/) falls der aktuelle Knoten keinen **xml:lang** Bereichswert zum Zurückgeben hat.
+Ein [String](../../../system/string/), der den Wert des **xml:lang**‑Bereichs enthält, oder [String::Empty](../../../system/string/empty/), wenn der aktuelle Knoten keinen **xml:lang**‑Bereichswert zum Zurückgeben hat.
 
 ## Siehe auch
 

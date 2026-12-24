@@ -2,7 +2,7 @@
 title: "System::OperatingSystem::OperatingSystem Konstruktor"
 linktitle: "OperatingSystem"
 second_title: "Aspose.Font für C++"
-description: "System::OperatingSystem::OperatingSystem Konstruktor. Erstellt eine Instanz, die ein Betriebssystem darstellt, das durch eine bestimmte Plattform-ID und Version in C++ angegeben ist."
+description: "System::OperatingSystem::OperatingSystem Konstruktor. Erstellt eine Instanz, die ein Betriebssystem darstellt, das durch eine bestimmte Plattform‑ID und Version in C++ angegeben ist."
 type: docs
 weight: 100
 url: /de/cpp/system/operatingsystem/operatingsystem/
@@ -19,8 +19,8 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Plattform | PlatformID | Der Plattformbezeichner des Betriebssystems, das durch das zu erstellende Objekt dargestellt werden soll |
-| Version | const Version\& | Die Version des Betriebssystems, das durch das zu erstellende Objekt dargestellt werden soll |
+| Plattform | PlatformID | Der Plattformbezeichner des Betriebssystems, das vom zu erstellenden Objekt dargestellt wird |
+| Version | const Version\& | Die Version des Betriebssystems, das vom zu erstellenden Objekt dargestellt wird |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ System::OperatingSystem::OperatingSystem(PlatformID platform, const Version &ver
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Plattform | PlatformID | Der Plattformbezeichner des Betriebssystems, das durch das zu erstellende Objekt dargestellt werden soll |
-| Version | const Version\& | Die Version des Betriebssystems, das durch das zu erstellende Objekt dargestellt werden soll |
-| service_pack | const String\& | Der Name des Service Packs des Betriebssystems, das durch das zu erstellende Objekt dargestellt werden soll |
+| Plattform | PlatformID | Der Plattformbezeichner des Betriebssystems, das vom zu erstellenden Objekt dargestellt wird |
+| Version | const Version\& | Die Version des Betriebssystems, das vom zu erstellenden Objekt dargestellt wird |
+| service_pack | const String\& | Der Name des Service Packs des Betriebssystems, das vom zu erstellenden Objekt dargestellt wird |
 
 ## Siehe auch
 

@@ -20,8 +20,13 @@ class TypeInternal
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_FullName](./get_fullname/)() const | Ermittelt den vollständigen Typnamen. |
-| [get_Name](./get_name/)() const | Ermittelt den kurzen Typnamen. |
+| [get_FullName](./get_fullname/)() const | Gibt den vollständigen Namen des Typs zurück. |
+| [get_Name](./get_name/)() const | Gibt den kurzen Namen des Typs zurück. |
+## Felder
+
+| Feld | Beschreibung |
+| --- | --- |
+| [MemberInfo](./memberinfo/) | Friend-Deklaration. |
 ## Siehe auch
 
 * Class [MemberInfo](../)

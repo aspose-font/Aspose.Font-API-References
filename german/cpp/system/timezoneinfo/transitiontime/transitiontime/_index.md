@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::TransitionTime‑Konstruktor"
+title: "System::TimeZoneInfo::TransitionTime::TransitionTime-Konstruktor"
 linktitle: "TransitionTime"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::TransitionTime::TransitionTime‑Konstruktor. Standard‑Konstruktor. FÜR INTERNEN GEBRAUCH in C++."
+description: "System::TimeZoneInfo::TransitionTime::TransitionTime-Konstruktor. Standardkonstruktor. ZUR INTERNEN VERWENDUNG in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/timezoneinfo/transitiontime/transitiontime/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/transitiontime/transitiontime/
 ## TransitionTime::TransitionTime constructor
 
 
-Standardkonstruktor. NUR FÜR INTERNEN GEBRAUCH.
+Standardkonstruktor. FÜR INTERNEN GEBRAUCH.
 
 ```cpp
 System::TimeZoneInfo::TransitionTime::TransitionTime()

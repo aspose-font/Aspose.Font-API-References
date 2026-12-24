@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Object-Konstruktor"
-linktitle: "Object"
+title: "System::Object::Object Konstruktor"
+linktitle: "Objekt"
 second_title: "Aspose.Font für C++"
-description: "System::Object::Object-Konstruktor. Erstellt ein Objekt. Initialisiert alle internen Datenstrukturen in C++."
+description: "System::Object::Object Konstruktor. Erstellt ein Objekt. Initialisiert alle internen Datenstrukturen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/object/object/
@@ -24,7 +24,7 @@ System::Object::Object()
 ## Object::Object(Object const\&) constructor
 
 
-Kopierkonstruktor. Kopiert nichts, sondern initialisiert lediglich ein neues Objekt und ermöglicht das Kopierkonstrukt von Unterklassen.
+Kopierkonstruktor. Kopiert eigentlich nichts, sondern initialisiert nur ein neues Objekt und ermöglicht das Kopieren beim Konstruieren von Unterklassen.
 
 ```cpp
 System::Object::Object(Object const &x)
@@ -37,7 +37,6 @@ System::Object::Object(Object const &x)
 
 ## Siehe auch
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

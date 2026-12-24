@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator==-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die operator== Methode der System::TimeSpan Klasse in C++ verwendet."
 type: docs
 weight: 3000
 url: /de/cpp/system/timespan/operator==/
@@ -41,7 +41,6 @@ Wahr, wenn das aktuelle Objekt und das angegebene Objekt dasselbe Zeitintervall 
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

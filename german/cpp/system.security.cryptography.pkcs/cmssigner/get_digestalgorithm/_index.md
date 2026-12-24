@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm Methode"
+title: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm-Methode"
 linktitle: "get_DigestAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm Methode. Gibt den Hash-Algorithmus zurück, der mit der Signatur in C++ verwendet wird."
+description: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm-Methode. Gibt den Hash-Algorithmus zurück, der mit der Signatur in C++ verwendet wird."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.pkcs/cmssigner/get_digestalgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.pkcs/cmssigner/get_digestalgorithm/
 ## CmsSigner::get_DigestAlgorithm method
 
 
-Ermittelt den Hash-Algorithmus, der mit der Signatur verwendet wird.
+Ermittelt den Hash-Algorithmus, der für die Signatur verwendet wird.
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm() const

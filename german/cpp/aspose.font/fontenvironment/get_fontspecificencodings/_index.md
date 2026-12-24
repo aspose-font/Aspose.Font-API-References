@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings Methode"
 linktitle: "get_FontSpecificEncodings"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings Methode. Speichert spezifische Codierungen für verbraucherbewusste Schriften. Zum Beispiel verwendet PDF‑Dokumente die Adobe‑Symbol‑ und ZapfDingbats‑spezifischen Codierungen in C++."
+description: "Aspose::Font::FontEnvironment::get_FontSpecificEncodings Methode. Speichert spezifische Codierungen für verbraucherbewusste Schriften. Zum Beispiel verwenden PDF-Dokumente in C++ die Adobe Symbol- und ZapfDingbats-spezifischen Codierungen."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontenvironment/get_fontspecificencodings/
 ## FontEnvironment::get_FontSpecificEncodings method
 
 
-Speichert spezifische Codierungen für verbraucherbewusste Fonts. Zum Beispiel verwenden PDF-Dokumente Adobe Symbol- und ZapfDingbats-spezifische Codierungen.
+Speichert spezifische Codierungen für verbraucherorientierte Schriften. Zum Beispiel verwenden PDF-Dokumente Adobe Symbol- und ZapfDingbats-spezifische Codierungen.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Type1::FontSpecificEncodings> Aspose::Font::FontEnvironment::get_FontSpecificEncodings() const

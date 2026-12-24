@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::WriteTo-Methode"
+title: "System::IO::MemoryStream::WriteTo Methode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::WriteTo-Methode. Schreibt den Inhalt des zugrunde liegenden Puffers in den angegebenen Stream in C++."
+description: "System::IO::MemoryStream::WriteTo Methode. Schreibt den Inhalt des zugrunde liegenden Puffers in den angegebenen Stream in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.io/memorystream/writeto/

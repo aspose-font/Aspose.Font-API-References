@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::IndexOf-Methode"
+title: "System::Collections::CollectionBase::ListImpl::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::IndexOf-Methode. Durchsucht das angegebene Element und gibt den nullbasierten Index des ersten Auftretens innerhalb der gesamten Sammlung zurück in C++."
+description: "System::Collections::CollectionBase::ListImpl::IndexOf method. Durchsucht das angegebene Element und gibt den nullbasierten Index des ersten Vorkommens innerhalb der gesamten Sammlung in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.collections/collectionbase/listimpl/indexof/
@@ -19,11 +19,11 @@ int32_t System::Collections::CollectionBase<T>::ListImpl::IndexOf(const T &value
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Das Element, das in der Sammlung gefunden werden soll. |
+| Wert | const T\& | Das zu findende Element in der Sammlung. |
 
 ### ReturnValue
 
-Der nullbasierte Index des ersten Auftretens von **value** innerhalb der gesamten Sammlung, falls gefunden; andernfalls -1.
+Der nullbasierte Index des ersten Vorkommens von **value** innerhalb der gesamten Sammlung, falls gefunden; andernfalls -1.
 
 ## Siehe auch
 

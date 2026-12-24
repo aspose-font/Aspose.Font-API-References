@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::get_PrivateMemorySize64-Methode"
 linktitle: "get_PrivateMemorySize64"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Process::get_PrivateMemorySize64 Methode. Gibt die private Speichergröße des Prozesses in C++ zurück."
+description: "System::Diagnostics::Process::get_PrivateMemorySize64-Methode. Gibt die private Speichergröße des Prozesses in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.diagnostics/process/get_privatememorysize64/

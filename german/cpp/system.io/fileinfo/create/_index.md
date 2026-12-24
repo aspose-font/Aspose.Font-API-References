@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileInfo::Create Methode. Erstellt eine Datei am durch den Pfad des aktuellen Objekts angegebenen Ort und öffnet sie zum Lesen und Schreiben, im Truncate‑Modus und ohne Freigabe in C++."
+description: "System::IO::FileInfo::Create Methode. Erstellt eine Datei an dem durch den Pfad des aktuellen Objekts angegebenen Ort und öffnet sie zum Lesen und Schreiben, im Truncate-Modus und ohne Freigabe in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.io/fileinfo/create/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/fileinfo/create/
 ## FileInfo::Create method
 
 
-Erstellt eine Datei am vom Pfad des aktuellen Objekts angegebenen Ort und öffnet sie zum Lesen und Schreiben im Truncate-Modus ohne Freigabe.
+Erstellt eine Datei am durch den Pfad des aktuellen Objekts angegebenen Ort und öffnet sie zum Lesen und Schreiben im Truncate‑Modus ohne Freigabe.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Create()
@@ -19,7 +19,7 @@ FileStreamPtr System::IO::FileInfo::Create()
 
 ### ReturnValue
 
-Ein [FileStream](../../filestream/) Objekt, das mit der erstellten Datei verknüpft ist
+Ein [FileStream](../../filestream/)-Objekt, das mit der erstellten Datei verknüpft ist
 
 ## Siehe auch
 

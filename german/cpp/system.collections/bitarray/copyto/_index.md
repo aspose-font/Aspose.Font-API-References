@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::CopyTo Methode"
+title: "System::Collections::BitArray::CopyTo-Methode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::CopyTo Methode. Kopiert Daten zu vorhandenen Array-Elementen in C++."
+description: "System::Collections::BitArray::CopyTo-Methode. Kopiert Daten in vorhandene Array-Elemente in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.collections/bitarray/copyto/

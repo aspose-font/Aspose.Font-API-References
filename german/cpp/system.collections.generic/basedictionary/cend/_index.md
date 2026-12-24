@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::cend-Methode"
+title: "System::Collections::Generic::BaseDictionary::cend Methode"
 linktitle: "cend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::cend-Methode. Gibt einen Iterator auf das Element zurück, das dem letzten Element des Containers folgt. Implementiert im STL-Stil. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten in C++."
+description: "System::Collections::Generic::BaseDictionary::cend Methode. Gibt einen Iterator auf das Element zurück, das dem letzten Element des Containers folgt. Implementiert im STL-Stil. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/basedictionary/cend/
@@ -19,7 +19,7 @@ stl_const_iterator System::Collections::Generic::BaseDictionary<Map>::cend() con
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretisch const-qualifizierte Element zeigt, das nach dem End-Element der Sammlung liegt.
+Ein Iterator, der auf das theoretisch const-qualifizierte Element zeigt, das nach dem End-Element der Sammlung platziert ist.
 
 ## Siehe auch
 

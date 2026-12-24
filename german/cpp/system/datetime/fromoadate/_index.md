@@ -2,7 +2,7 @@
 title: "System::DateTime::FromOADate Methode"
 linktitle: "FromOADate"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::FromOADate Methode. Gibt eine Instanz der DateTime‑Klasse zurück, die den Datums‑ und Zeitwert darstellt, der dem angegebenen OLE Automation Date in C++ entspricht."
+description: "System::DateTime::FromOADate-Methode. Gibt eine Instanz der DateTime‑Klasse zurück, die den Datums‑ und Zeitwert darstellt, der dem angegebenen OLE Automation Date entspricht, in C++."
 type: docs
 weight: 6000
 url: /de/cpp/system/datetime/fromoadate/
@@ -27,7 +27,6 @@ Eine neue Instanz der [DateTime](../)-Klasse, die dasselbe Datum und dieselbe Uh
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

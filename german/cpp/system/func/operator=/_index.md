@@ -19,7 +19,7 @@ Func & System::Func<Args>::operator=(const Func &other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | const Func\& | [Func](../) Delegat zum Kopieren zum aktuellen Objekt. |
+| other | const Func\& | [Func](../) Delegat zum Kopieren in das aktuelle Objekt. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Referenz auf dieses.
 
 ## Siehe auch
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ Func & System::Func<Args>::operator=(Func &&other) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | Func\&& | [Func](../) Delegat zum Verschieben zum aktuellen Objekt. Der Zustand kann geändert werden. |
+| other | Func\&& | [Func](../) Delegat zum Verschieben in das aktuelle Objekt. Der Zustand kann geändert werden. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Referenz auf dieses.
 
 ## Siehe auch
 
-* Class [Func](../)
 * Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

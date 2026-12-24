@@ -1,8 +1,8 @@
 ---
-title: "System::Object::~Object Methode"
+title: "Methode System::Object::~Object"
 linktitle: "~Object"
 second_title: "Aspose.Font für C++"
-description: "System::Object::~Object Methode. Zerstört das Objekt. Gibt alle internen Datenstrukturen in C++ frei."
+description: "Methode System::Object::~Object. Zerstört das Objekt. Gibt alle internen Datenstrukturen in C++ frei."
 type: docs
 weight: 200
 url: /de/cpp/system/object/~object/

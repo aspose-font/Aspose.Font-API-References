@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::CreateAttributes Methode"
+title: "System::Xml::XPath::XPathNavigator::CreateAttributes-Methode"
 linktitle: "CreateAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::CreateAttributes Methode. Gibt ein XmlWriter-Objekt zurück, das zum Erstellen neuer Attribute im aktuellen Element in C++ verwendet wird."
+description: "System::Xml::XPath::XPathNavigator::CreateAttributes-Methode. Gibt ein XmlWriter-Objekt zurück, das zum Erstellen neuer Attribute am aktuellen Element in C++ verwendet wird."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.xpath/xpathnavigator/createattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/createattributes/
 ## XPathNavigator::CreateAttributes method
 
 
-Gibt ein [XmlWriter](../../../system.xml/xmlwriter/) Objekt zurück, das zum Erstellen neuer Attribute im aktuellen Element verwendet wird.
+Gibt ein [XmlWriter](../../../system.xml/xmlwriter/)-Objekt zurück, das zum Erstellen neuer Attribute am aktuellen Element verwendet wird.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::CreateAttributes()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::CreateAttribute
 
 ### ReturnValue
 
-Ein [XmlWriter](../../../system.xml/xmlwriter/) Objekt, das zum Erstellen neuer Attribute im aktuellen Element verwendet wird.
+Ein [XmlWriter](../../../system.xml/xmlwriter/)-Objekt, das zum Erstellen neuer Attribute am aktuellen Element verwendet wird.
 
 ## Siehe auch
 

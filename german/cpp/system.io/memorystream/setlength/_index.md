@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::SetLength-Methode"
+title: "System::IO::MemoryStream::SetLength Methode"
 linktitle: "SetLength"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::SetLength-Methode. Setzt die Länge des vom aktuellen Objekt dargestellten Streams in C++."
+description: "System::IO::MemoryStream::SetLength Methode. Setzt die Länge des Streams, der durch das aktuelle Objekt repräsentiert wird, in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.io/memorystream/setlength/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/memorystream/setlength/
 ## MemoryStream::SetLength method
 
 
-Setzt die Länge des Streams, die durch das aktuelle Objekt repräsentiert wird.
+Setzt die Länge des Streams, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 void System::IO::MemoryStream::SetLength(int64_t value) override
@@ -19,7 +19,7 @@ void System::IO::MemoryStream::SetLength(int64_t value) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Die Länge in Bytes, die gesetzt werden soll |
+| Wert | int64_t | Die in Bytes zu setzende Länge |
 
 ## Siehe auch
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IList::Add-Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::IList::Add-Methode. Fügt das Element am Ende der Liste in C++ hinzu."
 type: docs

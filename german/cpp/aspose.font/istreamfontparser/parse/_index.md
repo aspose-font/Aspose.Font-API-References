@@ -2,7 +2,7 @@
 title: "Aspose::Font::IStreamFontParser::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die Parse‑Methode der Klasse Aspose::Font::IStreamFontParser in C++."
+description: "Wie man die Parse-Methode der Klasse Aspose::Font::IStreamFontParser in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/istreamfontparser/parse/

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::CompareTo-Methode"
+title: "System::DateTime::CompareTo Methode"
 linktitle: "CompareTo"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::CompareTo-Methode. Vergleicht zwei Datums- und Zeitwerte, die vom aktuellen Objekt und der angegebenen Instanz der DateTime-Klasse dargestellt werden, und gibt den Wert zurück, der die relative Position der Werte auf der Zeitlinie in C++ anzeigt."
+description: "System::DateTime::CompareTo Methode. Vergleicht zwei von dem aktuellen Objekt und der angegebenen Instanz der DateTime‑Klasse dargestellte Datums‑ und Uhrzeitwerte und gibt den Wert zurück, der die relative Position der Werte auf der Zeitlinie in C++ angibt."
 type: docs
 weight: 1100
 url: /de/cpp/system/datetime/compareto/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/compareto/
 ## DateTime::CompareTo method
 
 
-Vergleicht zwei Datums- und Zeitwerte, die vom aktuellen Objekt und der angegebenen Instanz der [DateTime](../)-Klasse dargestellt werden, und gibt den Wert zurück, der die relative Position der Werte auf der Zeitlinie anzeigt.
+Vergleicht zwei von dem aktuellen Objekt und der angegebenen Instanz der [DateTime](../)-Klasse dargestellte Datums‑ und Uhrzeitwerte und gibt den Wert zurück, der die relative Position der Werte auf der Zeitlinie angibt.
 
 ```cpp
 int System::DateTime::CompareTo(DateTime value) const
@@ -27,7 +27,6 @@ Ein Wert, der kleiner als 0 ist, wenn das aktuelle Objekt einen Wert darstellt, 
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

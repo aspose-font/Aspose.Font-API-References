@@ -19,7 +19,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::FindSystemTimeZoneById(const String
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | const String\& | Zeitzonenbezeichner. |
+| ID | const String\& | Zeitzonenbezeichner. |
 
 ### ReturnValue
 

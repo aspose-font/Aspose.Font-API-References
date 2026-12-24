@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToInt32 Methode"
+title: "System::BitConverter::ToInt32-Methode"
 linktitle: "ToInt32"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::ToInt32 Methode. Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32‑Bit‑Ganzzahlwert in C++."
+description: "System::BitConverter::ToInt32-Methode. Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32‑Bit‑Integerwert in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/bitconverter/toint32/
@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/toint32/
 ## BitConverter::ToInt32(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32-bit Integerwert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32-Bit-Integer-Wert.
 
 ```cpp
 static int System::BitConverter::ToInt32(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static int System::BitConverter::ToInt32(const System::ArrayPtr<uint8_t> &value,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-32‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+32‑Bit‑Integerwert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ static int System::BitConverter::ToInt32(const System::ArrayPtr<uint8_t> &value,
 ## BitConverter::ToInt32(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32-bit Integerwert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen 32-Bit-Integer-Wert.
 
 ```cpp
 static int System::BitConverter::ToInt32(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,11 +45,11 @@ static int System::BitConverter::ToInt32(const System::Details::ArrayView<uint8_
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-32‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+32‑Bit‑Integerwert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 

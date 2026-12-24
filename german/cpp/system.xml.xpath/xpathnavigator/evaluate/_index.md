@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Evaluate-Methode"
+title: "System::Xml::XPath::XPathNavigator::Evaluate Methode"
 linktitle: "Evaluate"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::Evaluate-Methode. Bewertet den XPathExpression und gibt das typisierte Ergebnis in C++ zurück."
+description: "System::Xml::XPath::XPathNavigator::Evaluate method. Bewertet den XPathExpression und gibt das typisierte Ergebnis in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml.xpath/xpathnavigator/evaluate/
@@ -23,12 +23,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 
 ### ReturnValue
 
-Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht jeweils den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) oder [XPathNodeIterator](../../xpathnodeiterator/).
+Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) bzw. [XPathNodeIterator](../../xpathnodeiterator/).
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenke
 ## XPathNavigator::Evaluate(SharedPtr\<XPathExpression\>, SharedPtr\<XPathNodeIterator\>) method
 
 
-Verwendet den bereitgestellten Kontext, um den [XPathExpression](../../xpathexpression/) auszuwerten, und gibt das typisierte Ergebnis zurück.
+Verwendet den bereitgestellten Kontext, um den [XPathExpression](../../xpathexpression/) zu bewerten, und gibt das typisierte Ergebnis zurück.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr<XPathExpression> expr, SharedPtr<XPathNodeIterator> context)
@@ -46,16 +45,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | expr | SharedPtr\<XPathExpression\> | Ein [XPathExpression](../../xpathexpression/), der ausgewertet werden kann. |
-| context | SharedPtr\<XPathNodeIterator\> | Ein [XPathNodeIterator](../../xpathnodeiterator/), der auf die ausgewählte Knotengruppe zeigt, auf die die Auswertung angewendet werden soll. |
+| context | SharedPtr\<XPathNodeIterator\> | Ein [XPathNodeIterator](../../xpathnodeiterator/), der auf die ausgewählte Knotengruppe zeigt, auf der die Auswertung durchgeführt werden soll. |
 
 ### ReturnValue
 
-Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht jeweils den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) oder [XPathNodeIterator](../../xpathnodeiterator/).
+Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) bzw. [XPathNodeIterator](../../xpathnodeiterator/).
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
 * Class [XPathNavigator](../)
@@ -77,12 +75,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 ### ReturnValue
 
-Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht jeweils den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) oder [XPathNodeIterator](../../xpathnodeiterator/).
+Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) bzw. [XPathNodeIterator](../../xpathnodeiterator/).
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -104,12 +101,11 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 
 ### ReturnValue
 
-Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht jeweils den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) oder [XPathNodeIterator](../../xpathnodeiterator/).
+Das Ergebnis des Ausdrucks ([Boolean](../../../system/boolean/), Zahl, Zeichenkette oder Knotensatz). Dies entspricht den Objekten [Boolean](../../../system/boolean/), [Double](../../../system/double/), [String](../../../system/string/) bzw. [XPathNodeIterator](../../xpathnodeiterator/).
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

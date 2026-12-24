@@ -2,7 +2,7 @@
 title: "System::WeakPtr::get_weak Methode"
 linktitle: "get_weak"
 second_title: "Aspose.Font für C++"
-description: "System::WeakPtr::get_weak Methode. Gibt das referenzierte Objekt zurück. Stellt sicher, dass der Zeiger im schwachen Modus in C++ ist."
+description: "System::WeakPtr::get_weak Methode. Ruft das referenzierte Objekt ab. Stellt sicher, dass der Zeiger im schwachen Modus in C++ ist."
 type: docs
 weight: 300
 url: /de/cpp/system/weakptr/get_weak/
@@ -19,7 +19,7 @@ Object * System::WeakPtr<T>::get_weak() const
 
 ### ReturnValue
 
-Rohzeiger auf das referenzierte Objekt (falls zugewiesen und nicht abgelaufen) oder nullptr.
+Rohzeiger auf das referenzierte Objekt (wenn zugewiesen und nicht abgelaufen) oder nullptr.
 
 ## Siehe auch
 

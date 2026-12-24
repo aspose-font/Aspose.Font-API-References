@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator-> method"
+title: "System::SmartPtrInfo::operator-> Methode"
 linktitle: "operator->"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::operator-> method. Ermöglicht das Aufrufen von Methoden des Objekts, auf das der referenzierte Zeiger in C++ zeigt."
+description: "System::SmartPtrInfo::operator-> Methode. Ermöglicht das Aufrufen von Methoden des Object, auf das der referenzierte Zeiger in C++ zeigt."
 type: docs
 weight: 700
 url: /de/cpp/system/smartptrinfo/operator-_/

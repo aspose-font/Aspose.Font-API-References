@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsHexDigit-Methode"
+title: "System::Uri::IsHexDigit Methode"
 linktitle: "IsHexDigit"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::IsHexDigit-Methode. Bestimmt, ob das angegebene Zeichen eine gültige hexadezimale Ziffer in C++ darstellt."
+description: "System::Uri::IsHexDigit Methode. Bestimmt, ob das angegebene Zeichen eine gültige hexadezimale Ziffer in C++ darstellt."
 type: docs
 weight: 4100
 url: /de/cpp/system/uri/ishexdigit/
@@ -23,7 +23,7 @@ static bool System::Uri::IsHexDigit(char16_t character)
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Zeichen eine hexadezimale Ziffer ist, sonst - false
+True, wenn das angegebene Zeichen eine hexadezimale Ziffer ist, sonst false
 
 ## Siehe auch
 

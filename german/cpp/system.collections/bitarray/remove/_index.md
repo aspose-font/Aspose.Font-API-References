@@ -19,7 +19,7 @@ bool System::Collections::BitArray::Remove(const bool &item) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const bool\& | Wert zum Entfernen. |
+| Element | const bool\& | Zu entfernender Wert. |
 
 ### ReturnValue
 

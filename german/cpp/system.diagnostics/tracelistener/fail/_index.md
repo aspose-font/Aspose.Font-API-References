@@ -1,8 +1,8 @@
 ---
 title: "System::Diagnostics::TraceListener::Fail Methode"
-linktitle: "Fehlschlag"
+linktitle: "Fail"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::TraceListener::Fail-Methode. Schreibt Fehlermeldung an den Debugger in C++."
+description: "System::Diagnostics::TraceListener::Fail Methode. Schreibt eine Fehlermeldung an den Debugger in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.diagnostics/tracelistener/fail/

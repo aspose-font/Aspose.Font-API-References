@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Enumerator::Reset-Methode"
-linktitle: "Zurücksetzen"
+title: "System::Collections::BitArray::Enumerator::Reset method"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Enumerator::Reset-Methode. Setzt den Enumerator auf die Position vor dem ersten Element in C++ zurück."
+description: "System::Collections::BitArray::Enumerator::Reset Methode. Setzt den Enumerator auf die Position vor dem ersten Element in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.collections/bitarray/enumerator/reset/

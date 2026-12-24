@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() Methode"
 linktitle: "operator()"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() Methode. Ruft alle derzeit in der Delegatensammlung vorhandenen Delegaten auf. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Der Operator blockiert, während die Delegaten in C++ ausgeführt werden."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() Methode. Ruft alle derzeit im Delegaten‑Sammlung vorhandenen Delegaten auf. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Der Operator blockiert, während die Delegaten in C++ ausgeführt werden."
 type: docs
 weight: 1500
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-Ruft alle derzeit in der Delegaten‑Sammlung vorhandenen Delegaten auf. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Der Operator blockiert, solange die Delegaten ausgeführt werden.
+Ruft alle derzeit in der Delegaten-Sammlung vorhandenen Delegaten auf. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Der Operator blockiert, solange die Delegaten ausgeführt werden.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const
@@ -19,7 +19,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(A
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| args | ArgumentTypes... | Argumente, die an die aufzurufenden Delegaten übergeben werden sollen |
+| args | ArgumentTypes... | Argumente, die an die aufzurufenden Delegaten übergeben werden |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::operator[] Methode"
+title: "System::Array::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Array::operator[] Methode. Gibt ein Element am angegebenen Index in C++ zurück."
+description: "System::Array::operator[] method. Gibt ein Element am angegebenen Index in C++ zurück."
 type: docs
 weight: 3500
 url: /de/cpp/system/array/operator[]/
@@ -19,7 +19,7 @@ UnderlyingType & System::Array<T>::operator[](int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index des zurückzugebenden Elements |
+| index | int | [Index](../../index/) des Elements, das zurückgegeben werden soll |
 
 ### ReturnValue
 
@@ -43,11 +43,11 @@ UnderlyingType const  & System::Array<T>::operator[](int index) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index des zurückzugebenden Elements |
+| index | int | [Index](../../index/) des Elements, das zurückgegeben werden soll |
 
 ### ReturnValue
 
-Eine konstante Referenz auf ein Element an der angegebenen Position
+Eine const-Referenz auf ein Element an der angegebenen Position
 
 ## Siehe auch
 

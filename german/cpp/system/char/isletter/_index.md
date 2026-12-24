@@ -2,7 +2,7 @@
 title: "System::Char::IsLetter Methode"
 linktitle: "IsLetter"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsLetter Methode. Bestimmt, ob das angegebene Zeichen als Unicode-Buchstabe klassifiziert ist in C++."
+description: "System::Char::IsLetter Methode. Bestimmt, ob das angegebene Zeichen als Unicode‑Buchstabe klassifiziert ist in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/char/isletter/
@@ -10,7 +10,7 @@ url: /de/cpp/system/char/isletter/
 ## Char::IsLetter(char_t) method
 
 
-Bestimmt, ob das angegebene Zeichen als Unicode‑Buchstabe klassifiziert ist.
+Bestimmt, ob das angegebene Zeichen als Unicode-Buchstabe klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsLetter(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsLetter(char_t c)
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Zeichen ein Unicode-Buchstabe ist, sonst - falsch
+Wahr, wenn das angegebene Zeichen ein Unicode‑Buchstabe ist, sonst - falsch
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Wahr, wenn das angegebene Zeichen ein Unicode-Buchstabe ist, sonst - falsch
 ## Char::IsLetter(const char_t *, int) method
 
 
-Bestimmt, ob das Zeichen am angegebenen Index im angegebenen Zeichenpuffer als Unicode‑Buchstabe klassifiziert ist.
+Bestimmt, ob das Zeichen am angegebenen Index im angegebenen Zeichenpuffer als Unicode-Buchstabe klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsLetter(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsLetter(const char_t *str, int idx)
 
 ### ReturnValue
 
-Wahr, wenn das Zeichen am angegebenen Index ein Unicode-Buchstabe ist, sonst - falsch
+Wahr, wenn das Zeichen am angegebenen Index ein Unicode‑Buchstabe ist, sonst - falsch
 
 ## Siehe auch
 

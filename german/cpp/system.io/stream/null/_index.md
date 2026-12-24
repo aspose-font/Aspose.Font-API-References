@@ -1,8 +1,8 @@
 ---
-title: "Feld System::IO::Stream::Null"
+title: "System::IO::Stream::Null Feld"
 linktitle: "Null"
 second_title: "Aspose.Font für C++"
-description: "Feld System::IO::Stream::Null. Ein Stream ohne zugrunde liegenden Speicher in C++."
+description: "System::IO::Stream::Null Feld. Ein Stream ohne zugrunde liegenden Speicher in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.io/stream/null/

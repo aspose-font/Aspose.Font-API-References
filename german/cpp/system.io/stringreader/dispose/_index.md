@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Dispose Methode"
+title: "System::IO::StringReader::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StringReader::Dispose Methode. Tut nichts in C++."
+description: "System::IO::StringReader::Dispose-Methode. Tut nichts in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/stringreader/dispose/

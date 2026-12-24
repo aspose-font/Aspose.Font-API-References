@@ -2,7 +2,7 @@
 title: "System::IO::DirectoryInfo::EnumerateFileSystemInfos Methode"
 linktitle: "EnumerateFileSystemInfos"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos Methode. Gibt eine aufzählbare Sammlung zurück, die alle Dateien und Verzeichnisse enthält, die sich im Verzeichnis befinden, das durch das aktuelle Objekt in C++ repräsentiert wird."
+description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos Methode. Gibt eine aufzählbare Sammlung zurück, die alle Dateien und Verzeichnisse enthält, die sich im vom aktuellen Objekt dargestellten Verzeichnis in C++ befinden."
 type: docs
 weight: 700
 url: /de/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -27,7 +26,7 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 ## DirectoryInfo::EnumerateFileSystemInfos(const String\&) method
 
 
-Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien im vom aktuellen Objekt repräsentierten Verzeichnis erfüllen.
+Durchsucht das vom aktuellen Objekt repräsentierte Verzeichnis nach Dateien und Verzeichnissen, die die angegebenen Suchkriterien erfüllen.
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos(const String &searchPattern)
@@ -45,7 +44,6 @@ Die aufzählbare Sammlung von Shared-Pointern zu [FileSystemInfo](../../filesyst
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -54,7 +52,7 @@ Die aufzählbare Sammlung von Shared-Pointern zu [FileSystemInfo](../../filesyst
 ## DirectoryInfo::EnumerateFileSystemInfos(const String\&, SearchOption) method
 
 
-Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien entweder im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, erfüllen.
+Durchsucht entweder das vom aktuellen Objekt repräsentierte Verzeichnis oder den gesamten Verzeichnisbaum, der in diesem Verzeichnis verwurzelt ist, nach Dateien und Verzeichnissen, die die angegebenen Suchkriterien erfüllen.
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos(const String &searchPattern, SearchOption searchOption)
@@ -64,7 +62,7 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Dateien und Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im Verzeichnis, das vom aktuellen Objekt repräsentiert wird, oder im gesamten Verzeichnisbaum, der im Verzeichnis des aktuellen Objekts verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, durchgeführt werden muss |
 
 ### ReturnValue
 
@@ -73,7 +71,6 @@ Die aufzählbare Sammlung von Shared-Pointern zu [FileSystemInfo](../../filesyst
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

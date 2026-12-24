@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::set_OutParameters-Methode"
+title: "System::Web::Services::Protocols::SoapMessage::set_OutParameters Methode"
 linktitle: "set_OutParameters"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters-Methode. Setzt die Ausgabparameter, die an die XML-Webservice-Methode in C++ übergeben werden."
+description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters Methode. Setzt die Ausgabparameter, die an die XML-Webservice-Methode in C++ übergeben werden."
 type: docs
 weight: 2300
 url: /de/cpp/system.web.services.protocols/soapmessage/set_outparameters/
@@ -25,7 +25,6 @@ void System::Web::Services::Protocols::SoapMessage::set_OutParameters(System::Ar
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

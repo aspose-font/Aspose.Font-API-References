@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::DefaultBufferSize-Feld"
+title: "System::IO::File::DefaultBufferSize Feld"
 linktitle: "DefaultBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::DefaultBufferSize-Feld. Standardwert der Anzahl von Bytes, die beim Lesen aus und Schreiben in eine Datei in C++ gepuffert werden."
+description: "System::IO::File::DefaultBufferSize Feld. Standardwert für die Anzahl der während des Lesens und Schreibens einer Datei gepufferten Bytes in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.io/file/defaultbuffersize/

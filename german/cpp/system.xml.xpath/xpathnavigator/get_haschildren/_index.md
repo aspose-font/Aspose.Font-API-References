@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_haschildren/
 ## XPathNavigator::get_HasChildren method
 
 
-Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten Kindknoten hat.
+Gibt einen Wert zurück, der angibt, ob der aktuelle Knoten untergeordnete Knoten hat.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::get_HasChildren()

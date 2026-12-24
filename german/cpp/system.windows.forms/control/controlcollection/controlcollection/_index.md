@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::ControlCollection Konstruktor"
-linktitle: "ControlCollection"
+linktitle: "Sammlung von Steuerelementen. Nicht implementiert."
 second_title: "Aspose.Font für C++"
 description: "System::Windows::Forms::Control::ControlCollection::ControlCollection Konstruktor. Konstruktor in C++."
 type: docs

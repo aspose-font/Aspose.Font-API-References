@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::KeyValuePairType Typedef"
+title: "System::Collections::Generic::IDictionary::KeyValuePairType-Typedef"
 linktitle: "KeyValuePairType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::KeyValuePairType Typedef. Schlüssel‑Wert‑Paar‑Typ in C++."
+description: "System::Collections::Generic::IDictionary::KeyValuePairType-Typedef. Schlüssel‑Wert‑Paar‑Typ in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.generic/idictionary/keyvaluepairtype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/keyvaluepairtype/
 ## KeyValuePairType typedef
 
 
-Typ für Schlüssel‑Wert‑Paar.
+Typ des Schlüssel‑Wert‑Paares.
 
 ```cpp
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::IDictionary< TKey, TValue >::KeyValuePairType

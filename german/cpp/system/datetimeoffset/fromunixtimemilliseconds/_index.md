@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::FromUnixTimeMilliseconds Methode"
 linktitle: "FromUnixTimeMilliseconds"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::FromUnixTimeMilliseconds Methode. Konvertiert Unix‑Zeit in ein DateTimeOffset‑Objekt in C++."
+description: "System::DateTimeOffset::FromUnixTimeMilliseconds Methode. Konvertiert Unix-Zeit in ein DateTimeOffset-Objekt in C++."
 type: docs
 weight: 5100
 url: /de/cpp/system/datetimeoffset/fromunixtimemilliseconds/
@@ -19,15 +19,14 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeMilliseconds(int64_t m
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Millisekunden | int64_t | Unix‑Zeit (Anzahl der Millisekunden seit dem 01.01.1970). |
+| Millisekunden | int64_t | Unix-Zeit (Anzahl der Millisekunden seit dem 01.01.1970). |
 
 ### ReturnValue
 
-Datum und Uhrzeit mit Null‑Offset.
+Datum und Uhrzeit mit Null-Offset.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

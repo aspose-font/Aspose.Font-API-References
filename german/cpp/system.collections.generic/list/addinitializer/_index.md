@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::AddInitializer(int size, const T *in
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| size | int | Anzahl der einzufügenden Elemente. |
-| initialisiert | const T * | Einzufügende Elemente. |
+| Größe | int | Anzahl der einzufügenden Elemente. |
+| inits | const T * | Einzufügende Elemente. |
 
 ## Siehe auch
 

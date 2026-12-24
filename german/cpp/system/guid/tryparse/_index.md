@@ -24,12 +24,11 @@ static bool System::Guid::TryParse(const String &input, Guid &g)
 
 ### ReturnValue
 
-Wahr, wenn die Eingabezeichenkette ein gültiges [Guid](../) darstellt, sonst falsch.
+Wahr, wenn die Eingabezeichenkette eine gültige [Guid](../) darstellt, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

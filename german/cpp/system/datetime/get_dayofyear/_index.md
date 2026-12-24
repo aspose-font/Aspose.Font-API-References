@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_DayOfYear-Methode"
+title: "System::DateTime::get_DayOfYear‑Methode"
 linktitle: "get_DayOfYear"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::get_DayOfYear Methode. Gibt die Ordnungszahl des Tages im Jahr zurück, die vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::DateTime::get_DayOfYear‑Methode. Gibt die Ordnungszahl des Tages im Jahr zurück, die vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 1600
 url: /de/cpp/system/datetime/get_dayofyear/

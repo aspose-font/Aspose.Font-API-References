@@ -1,6 +1,6 @@
 ---
 title: "System::IO::StringWriter::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::IO::StringWriter::Write Methode. Schreibt das angegebene Zeichen in den Stream in C++."
 type: docs
@@ -38,9 +38,9 @@ virtual void System::IO::StringWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
-| Index | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Index | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich |
 
 ## Siehe auch
 

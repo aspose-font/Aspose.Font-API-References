@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::Add Methode"
-linktitle: "Add"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::Add Methode. Fügt dem XmlPreloadedResolver-Speicher ein Byte-Array hinzu und ordnet es einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung in C++ überschrieben."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::Add-Methode. Fügt dem XmlPreloadedResolver-Speicher ein Byte-Array hinzu und ordnet es einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung in C++ überschrieben."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/add/
@@ -19,8 +19,8 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die dem [XmlPreloadedResolver](../)-Speicher hinzugefügt werden. |
-| Wert | const ArrayPtr\<uint8_t\>\& | Ein Byte-Array mit den Daten, die zur angegebenen URI gehören. |
+| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die zum [XmlPreloadedResolver](../)-Speicher hinzugefügt wird. |
+| Wert | const ArrayPtr\<uint8_t\>\& | Ein Byte-Array mit den Daten, die der bereitgestellten URI entsprechen. |
 
 ## Siehe auch
 
@@ -42,10 +42,10 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die dem [XmlPreloadedResolver](../)-Speicher hinzugefügt werden. |
-| Wert | const ArrayPtr\<uint8_t\>\& | Ein Byte-Array mit den Daten, die zur angegebenen URI gehören. |
-| Offset | int32_t | Der Offset im bereitgestellten Byte-Array, an dem die Daten beginnen. |
-| count | int32_t | Die Anzahl der Bytes, die aus dem Byte-Array gelesen werden sollen, beginnend beim angegebenen Offset. |
+| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die zum [XmlPreloadedResolver](../)-Speicher hinzugefügt wird. |
+| Wert | const ArrayPtr\<uint8_t\>\& | Ein Byte-Array mit den Daten, die der bereitgestellten URI entsprechen. |
+| Versatz | int32_t | Der Offset im bereitgestellten Byte-Array, an dem die Daten beginnen. |
+| Anzahl | int32_t | Die Anzahl der Bytes, die aus dem Byte-Array gelesen werden sollen, beginnend beim bereitgestellten Offset. |
 
 ## Siehe auch
 
@@ -58,7 +58,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Fügt dem [XmlPreloadedResolver](../)-Speicher einen Stream hinzu und ordnet ihn einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung überschrieben.
+Fügt einen Stream zum [XmlPreloadedResolver](../)-Speicher hinzu und ordnet ihn einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung überschrieben.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const SharedPtr<IO::Stream> &value)
@@ -67,8 +67,8 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die dem [XmlPreloadedResolver](../)-Speicher hinzugefügt werden. |
-| Wert | const SharedPtr\<IO::Stream\>\& | Ein Stream mit den Daten, die zur angegebenen URI gehören. |
+| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die zum [XmlPreloadedResolver](../)-Speicher hinzugefügt wird. |
+| Wert | const SharedPtr\<IO::Stream\>\& | Ein Stream mit den Daten, die der bereitgestellten URI entsprechen. |
 
 ## Siehe auch
 
@@ -81,7 +81,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const String\&) method
 
 
-Fügt dem [XmlPreloadedResolver](../)-Speicher einen String mit vorab geladenen Daten hinzu und ordnet ihn einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung überschrieben.
+Fügt einen String mit vorab geladenen Daten zum [XmlPreloadedResolver](../)-Speicher hinzu und ordnet ihn einer URI zu. Wenn der Speicher bereits eine Zuordnung für dieselbe URI enthält, wird die vorhandene Zuordnung überschrieben.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const String &value)
@@ -90,8 +90,8 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die dem [XmlPreloadedResolver](../)-Speicher hinzugefügt werden. |
-| value | const String\& | Ein [String](../../../system/string/) mit den Daten, die zur angegebenen URI gehören. |
+| uri | const SharedPtr\<Uri\>\& | Die URI der Daten, die zum [XmlPreloadedResolver](../)-Speicher hinzugefügt wird. |
+| value | const String\& | Ein [String](../../../system/string/) mit den Daten, die der bereitgestellten URI entsprechen. |
 
 ## Siehe auch
 

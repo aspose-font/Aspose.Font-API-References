@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::get_Owner Methode"
+title: "System::Windows::Forms::Control::ControlCollection::get_Owner-Methode"
 linktitle: "get_Owner"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::get_Owner Methode. Gibt das Eigentümer‑Steuerelement der Sammlung in C++ zurück."
+description: "System::Windows::Forms::Control::ControlCollection::get_Owner-Methode. Gibt das Eigentümer-Steuerelement der Sammlung in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.windows.forms/control/controlcollection/get_owner/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/get_owner/
 ## ControlCollection::get_Owner method
 
 
-Ermittelt das übergeordnete Steuerelement der Sammlung.
+Zugriff per Index.
 
 ```cpp
 System::SharedPtr<Control> System::Windows::Forms::Control::ControlCollection::get_Owner() const

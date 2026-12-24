@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/stackframe/getfilelinenumber/
 ## StackFrame::GetFileLineNumber method
 
 
-Ruft die Zeilennummer ab.
+Liefert die Zeilennummer.
 
 ```cpp
 virtual int System::Diagnostics::StackFrame::GetFileLineNumber()

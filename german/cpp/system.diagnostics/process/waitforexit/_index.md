@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::WaitForExit Methode"
+title: "System::Diagnostics::Process::WaitForExit-Methode"
 linktitle: "WaitForExit"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Process::WaitForExit Methode. Wartet, bis der Prozess beendet ist, und kehrt erst zurück, wenn er abgeschlossen ist in C++."
+description: "System::Diagnostics::Process::WaitForExit Methode. Wartet, bis der Prozess beendet ist, kehrt erst zurück, wenn er abgeschlossen ist in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.diagnostics/process/waitforexit/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/process/waitforexit/
 ## Process::WaitForExit() method
 
 
-Wartet darauf, dass der Prozess beendet wird, kehrt erst zurück, wenn er abgeschlossen ist.
+Wartet, bis der Prozess beendet ist, kehrt erst zurück, wenn er fertig ist.
 
 ```cpp
 void System::Diagnostics::Process::WaitForExit()
@@ -24,7 +24,7 @@ void System::Diagnostics::Process::WaitForExit()
 ## Process::WaitForExit(int) method
 
 
-Wartet darauf, dass der Prozess beendet wird. Nicht implementiert.
+Wartet, bis der Prozess beendet ist. Nicht implementiert.
 
 ```cpp
 bool System::Diagnostics::Process::WaitForExit(int milliseconds)
@@ -37,7 +37,7 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 ### ReturnValue
 
-Wahr, wenn der Prozess beendet ist, falsch, wenn das Zeitlimit überschritten wird.
+True, wenn der Prozess beendet ist, false, wenn die Zeitüberschreitung überschritten wird.
 
 ## Siehe auch
 

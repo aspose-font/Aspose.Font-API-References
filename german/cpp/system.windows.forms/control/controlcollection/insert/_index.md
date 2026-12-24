@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::Insert Methode"
+title: "System::Windows::Forms::Control::ControlCollection::Insert-Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::Insert Methode. Fügt ein Steuerelement in die Sammlung in C++ ein."
+description: "System::Windows::Forms::Control::ControlCollection::Insert-Methode. Fügt das Steuerelement in die Sammlung in C++ ein."
 type: docs
 weight: 1700
 url: /de/cpp/system.windows.forms/control/controlcollection/insert/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/insert/
 ## ControlCollection::Insert method
 
 
-Fügt ein Steuerelement in die Sammlung ein.
+Fügt das Steuerelement in die Sammlung ein.
 
 ```cpp
 virtual void System::Windows::Forms::Control::ControlCollection::Insert(int index, const System::SharedPtr<Control> &item) override

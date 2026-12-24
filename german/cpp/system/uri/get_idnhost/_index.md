@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_idnhost/
 ## Uri::get_IdnHost method
 
 
-Gibt einen Internationalen Domainnamen des Hosts zurück.
+Gibt einen International Domain Name des Hosts zurück.
 
 ```cpp
 String System::Uri::get_IdnHost() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/getvalueornull/
 ## BaseDictionary::GetValueOrNull method
 
 
-Gibt den Wert zurück, wenn er gefunden wird; sonst **null**. Sinnvoll nur für Referenztypen.
+Gibt den Wert zurück, falls gefunden; sonst **null**. Sinnvoll nur für Referenztypen.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::GetValueOrNull(const key_t &key) const override

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_UnitsPerEM Methode"
+title: "Aspose::Font::FontMetrics::get_UnitsPerEM-Methode"
 linktitle: "get_UnitsPerEM"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::get_UnitsPerEM Methode. Liefert den UnitsPerEM-Wert in C++."
+description: "Aspose::Font::FontMetrics::get_UnitsPerEM-Methode. Gibt den UnitsPerEM-Wert in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font/fontmetrics/get_unitsperem/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontmetrics/get_unitsperem/
 ## FontMetrics::get_UnitsPerEM method
 
 
-Gibt den UnitsPerEM-Wert zurück.
+Liefert den UnitsPerEM-Wert.
 
 ```cpp
 uint32_t Aspose::Font::FontMetrics::get_UnitsPerEM() override

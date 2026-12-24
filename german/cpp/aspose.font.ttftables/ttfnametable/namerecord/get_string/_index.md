@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_String Methode"
 linktitle: "get_String"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_String Methode. String im String-Speicher, der zu diesem Namensdatensatz gehört, in C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_String Methode. Zeichenkette im Zeichenketten‑Speicher, die zu diesem Namensdatensatz in C++ gehört."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_string/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_string/
 ## NameRecord::get_String method
 
 
-Zeichenfolge im Zeichenfolgespeicher, die zu diesem NameRecord gehört.
+String im String‑Speicher, der zu diesem NameRecord gehört.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_String() const

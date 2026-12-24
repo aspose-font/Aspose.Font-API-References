@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix::Scale Methode"
-linktitle: "Skalieren"
+title: "Aspose::Font::TransformationMatrix::Scale-Methode"
+linktitle: "Scale"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TransformationMatrix::Scale Methode. Skaliert x und y mit der Transformationsmatrix: x1 = A*x + C*y; y1 = B*x + D*y in C++."
+description: "Aspose::Font::TransformationMatrix::Scale-Methode. Skaliert x und y mit der Transformationsmatrix: x1 = A*x + C*y; y1 = B*x + D*y in C++."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font/transformationmatrix/scale/
@@ -21,8 +21,8 @@ void Aspose::Font::TransformationMatrix::Scale(double x, double y, double &x1, d
 | --- | --- | --- |
 | x | double | Ursprüngliche x-Koordinate. |
 | y | double | Ursprüngliche y-Koordinate. |
-| x1 | double\& | Koordinate x skaliert. |
-| y1 | double\& | Koordinate y skaliert. |
+| x1 | double\& | x-Koordinate skaliert. |
+| y1 | double\& | y-Koordinate skaliert. |
 
 ## Siehe auch
 

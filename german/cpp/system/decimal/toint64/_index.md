@@ -19,6 +19,5 @@ static int64_t System::Decimal::ToInt64(Decimal value)
 ## Siehe auch
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::AppendChild Methode"
+title: "System::Xml::XPath::XPathNavigator::AppendChild-Methode"
 linktitle: "AppendChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::AppendChild Methode. Gibt ein XmlWriter-Objekt zurück, das verwendet wird, um ein oder mehrere neue Kindknoten am Ende der Liste der Kindknoten des aktuellen Knotens in C++ zu erstellen."
+description: "System::Xml::XPath::XPathNavigator::AppendChild-Methode. Gibt ein XmlWriter-Objekt zurück, das verwendet wird, um ein oder mehrere neue Kindknoten am Ende der Kindknotenliste des aktuellen Knotens in C++ zu erstellen."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xpath/xpathnavigator/appendchild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/appendchild/
 ## XPathNavigator::AppendChild() method
 
 
-Gibt ein [XmlWriter](../../../system.xml/xmlwriter/)-Objekt zurück, das verwendet wird, um ein oder mehrere neue Kindknoten am Ende der Liste der Kindknoten des aktuellen Knotens zu erstellen.
+Gibt ein [XmlWriter](../../../system.xml/xmlwriter/) Objekt zurück, das verwendet wird, um ein oder mehrere neue Kindknoten am Ende der Kindknotenliste des aktuellen Knotens zu erstellen.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::AppendChild()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::AppendChild()
 
 ### ReturnValue
 
-Ein [XmlWriter](../../../system.xml/xmlwriter/)-Objekt, das verwendet wird, um neue Kindknoten am Ende der Liste der Kindknoten des aktuellen Knotens zu erstellen.
+Ein [XmlWriter](../../../system.xml/xmlwriter/) Objekt, das verwendet wird, um neue Kindknoten am Ende der Kindknotenliste des aktuellen Knotens zu erstellen.
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ Ein [XmlWriter](../../../system.xml/xmlwriter/)-Objekt, das verwendet wird, um n
 ## XPathNavigator::AppendChild(SharedPtr\<XmlReader\>) method
 
 
-Erstellt einen neuen Kindknoten am Ende der Liste der Kindknoten des aktuellen Knotens unter Verwendung des XML-Inhalts des angegebenen [XmlReader](../../../system.xml/xmlreader/)-Objekts.
+Erstellt einen neuen Kindknoten am Ende der Kindknotenliste des aktuellen Knotens unter Verwendung des im angegebenen [XmlReader](../../../system.xml/xmlreader/) Objekt enthaltenen XML-Inhalts.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader> newChild)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlReader\> | Ein [XmlReader](../../../system.xml/xmlreader/)-Objekt, das auf die XML-Daten des neuen Kindknotens positioniert ist. |
+| newChild | SharedPtr\<XmlReader\> | Ein [XmlReader](../../../system.xml/xmlreader/) Objekt, das auf die XML-Daten für den neuen Kindknoten positioniert ist. |
 
 ## Siehe auch
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XmlReader
 ## XPathNavigator::AppendChild(SharedPtr\<XPathNavigator\>) method
 
 
-Erstellt einen neuen Kindknoten am Ende der Liste der Kindknoten des aktuellen Knotens unter Verwendung der im angegebenen [XPathNavigator](../) enthaltenen Knoten.
+Erstellt einen neuen Kindknoten am Ende der Kindknotenliste des aktuellen Knotens unter Verwendung der im angegebenen [XPathNavigator](../) enthaltenen Knoten.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavigator> newChild)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../)-Objekt, das auf den Knoten positioniert ist, der als neuer Kindknoten hinzugefügt werden soll. |
+| newChild | SharedPtr\<XPathNavigator\> | Ein [XPathNavigator](../) Objekt, das auf den Knoten positioniert ist, der als neuer Kindknoten hinzugefügt werden soll. |
 
 ## Siehe auch
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::AppendChild(SharedPtr<XPathNavi
 ## XPathNavigator::AppendChild(String) method
 
 
-Erstellt einen neuen Kindknoten am Ende der Kindknotenliste des aktuellen Knotens unter Verwendung der angegebenen XML‑Datenzeichenfolge.
+Erstellt einen neuen Kindknoten am Ende der Kindknotenliste des aktuellen Knotens mithilfe der angegebenen XML‑Datenzeichenfolge.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::AppendChild(String newChild)

@@ -1,6 +1,6 @@
 ---
 title: "System::TimeSpan::Zero Feld"
-linktitle: "Null"
+linktitle: "Zero"
 second_title: "Aspose.Font für C++"
 description: "System::TimeSpan::Zero Feld. Das TimeSpan-Objekt, das ein Nullintervall in C++ darstellt."
 type: docs

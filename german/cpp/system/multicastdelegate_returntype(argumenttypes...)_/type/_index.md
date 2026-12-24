@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method"
 linktitle: "Typ"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type Methode. Gibt eine Referenz auf das TypeInfo‑Objekt zurück, das die Typinformationen der MulticastDelegate‑Klasse in C++ darstellt."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method. Gibt eine Referenz auf das TypeInfo-Objekt zurück, das die Typinformationen der MulticastDelegate-Klasse in C++ darstellt."
 type: docs
 weight: 2200
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/type/
@@ -10,7 +10,7 @@ url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/type/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method
 
 
-Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)‑Objekt zurück, das die Typinformationen der MulticastDelegate‑Klasse darstellt.
+Gibt eine Referenz auf das [TypeInfo](../../typeinfo/)-Objekt zurück, das die Typinformationen der MulticastDelegate-Klasse darstellt.
 
 ```cpp
 static const TypeInfo & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::Type()

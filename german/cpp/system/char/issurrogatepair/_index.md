@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsSurrogatePair Methode"
+title: "System::Char::IsSurrogatePair-Methode"
 linktitle: "IsSurrogatePair"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsSurrogatePair Methode. Bestimmt, ob die beiden angegebenen Zeichen ein UTF-16-Surrogate-Paar bilden in C++."
+description: "System::Char::IsSurrogatePair-Methode. Bestimmt, ob die beiden angegebenen Zeichen ein UTF-16-Surrogate-Paar bilden in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system/char/issurrogatepair/
@@ -10,7 +10,7 @@ url: /de/cpp/system/char/issurrogatepair/
 ## Char::IsSurrogatePair(char_t, char_t) method
 
 
-Bestimmt, ob die beiden angegebenen Zeichen für ein UTF-16 Surrogate-Paar.
+Bestimmt, ob die beiden angegebenen Zeichen für ein UTF-16‑Surrogat‑Paar gelten.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrogate)
@@ -19,12 +19,12 @@ static bool System::Char::IsSurrogatePair(char_t highSurrogate, char_t lowSurrog
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| highSurrogate | char_t | Ein Zeichen, das darauf getestet wird, ein High Surrogate zu sein |
-| lowSurrogate | char_t | Ein Zeichen, das darauf getestet wird, ein Low Surrogate zu sein |
+| highSurrogate | char_t | Ein Zeichen, das darauf getestet wird, ein High-Surrogate zu sein. |
+| lowSurrogate | char_t | Ein Zeichen, das darauf getestet wird, ein Low-Surrogate zu sein. |
 
 ### ReturnValue
 
-True, wenn die angegebenen Zeichen ein Surrogatpaar bilden, sonst - false
+Wahr, wenn die angegebenen Zeichen ein Surrogate-Paar bilden, andernfalls - falsch.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ True, wenn die angegebenen Zeichen ein Surrogatpaar bilden, sonst - false
 ## Char::IsSurrogatePair(const String\&, int) method
 
 
-Bestimmt, ob zwei aufeinanderfolgende Zeichen im angegebenen Zeichenpuffer ein Surrogate-Paar bilden.
+Bestimmt, ob zwei aufeinanderfolgende Zeichen im angegebenen Zeichenpuffer ein Surrogat‑Paar bilden.
 
 ```cpp
 static bool System::Char::IsSurrogatePair(const String &str, int index)
@@ -48,7 +48,7 @@ static bool System::Char::IsSurrogatePair(const String &str, int index)
 
 ### ReturnValue
 
-True, wenn die angegebenen Zeichen ein Surrogatpaar sind, sonst - false
+True, wenn die angegebenen Zeichen ein Surrogatpaar bilden, sonst - false
 
 ## Siehe auch
 

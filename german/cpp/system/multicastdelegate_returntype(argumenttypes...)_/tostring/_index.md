@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::ToString-Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die ToString-Methode der Klasse System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++."
+description: "Wie man die ToString-Methode der Klasse System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++ verwendet."
 type: docs
 weight: 2100
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/tostring/

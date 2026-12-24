@@ -2,7 +2,7 @@
 title: "System::Text::Decoder::get_Fallback Methode"
 linktitle: "get_Fallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Decoder::get_Fallback Methode. Gibt das Fehlerbehandlungs-Fallback in C++ zurück."
+description: "System::Text::Decoder::get_Fallback Methode. Gibt die Fehlerbehandlungs-Fallback in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.text/decoder/get_fallback/
@@ -19,7 +19,7 @@ DecoderFallbackPtr System::Text::Decoder::get_Fallback() const
 
 ### ReturnValue
 
-Fallback-Objekt.
+Fallback‑Objekt.
 
 ## Siehe auch
 

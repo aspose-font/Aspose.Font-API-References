@@ -24,7 +24,6 @@ Der aktuelle Knoten als ein verpacktes Objekt des am besten geeigneten Typs.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

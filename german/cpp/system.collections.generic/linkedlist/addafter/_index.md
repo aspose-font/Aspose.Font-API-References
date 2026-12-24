@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::AddAfter Methode"
 linktitle: "AddAfter"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::AddAfter Methode. Fügt newNode nach dem Knoten der Liste in C++ hinzu."
+description: "System::Collections::Generic::LinkedList::AddAfter Methode. Fügt newNode nach einem Knoten der Liste in C++ hinzu."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/linkedlist/addafter/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/addafter/
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) method
 
 
-Fügt **newNode** nach **node** der Liste hinzu.
+Fügt **newNode** nach **node** der Liste ein.
 
 ```cpp
 void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const SharedPtr<LinkedListNode<T>> &newNode)
@@ -32,7 +32,7 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) method
 
 
-Fügt **element** nach **node** der Liste hinzu.
+Fügt **element** nach **node** der Liste ein.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const T &element)

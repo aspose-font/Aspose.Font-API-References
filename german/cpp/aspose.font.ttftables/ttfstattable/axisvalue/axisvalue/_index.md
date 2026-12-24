@@ -19,7 +19,7 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValue::AxisValue(uint16_t axisIndex, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| axisIndex | uint16_t | Nullbasierter Index in das Achsenaufzeichnungs-Array, der die Achse identifiziert, für die dieser Wert gilt. Muss kleiner sein als designAxisCount. |
+| axisIndex | uint16_t | Nullbasierter Index im Achsenaufzeichnungsarray, der die Achse identifiziert, für die dieser Wert gilt. Muss kleiner sein als designAxisCount. |
 | Wert | float | Der numerische Wert für diesen Attributwert. |
 
 ## Siehe auch

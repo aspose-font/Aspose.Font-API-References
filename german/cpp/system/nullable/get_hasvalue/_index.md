@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::get_HasValue-Methode"
+title: "System::Nullable::get_HasValue Methode"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::get_HasValue-Methode. Bestimmt, ob das aktuelle Objekt in C++ einen Wert darstellt."
+description: "System::Nullable::get_HasValue Methode. Bestimmt, ob das aktuelle Objekt in C++ einen Wert darstellt."
 type: docs
 weight: 300
 url: /de/cpp/system/nullable/get_hasvalue/
@@ -19,7 +19,7 @@ bool System::Nullable<T>::get_HasValue() const
 
 ### ReturnValue
 
-True, wenn das aktuelle Objekt einen Wert darstellt, sonst - false
+Wahr, wenn das aktuelle Objekt einen Wert darstellt, andernfalls - falsch
 
 ## Siehe auch
 

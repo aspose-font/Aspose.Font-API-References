@@ -37,7 +37,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) Objekt, das mit [SortedSet](../) verknüpft werden soll. |
+| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) Objekt zum Zuordnen mit [SortedSet](../). |
 
 ## Siehe auch
 

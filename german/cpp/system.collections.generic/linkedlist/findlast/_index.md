@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::FindLast method"
+title: "System::Collections::Generic::LinkedList::FindLast Methode"
 linktitle: "FindLast"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::FindLast method. Führt eine Suche in umgekehrter Richtung nach einem Element in der Liste in C++ durch."
+description: "System::Collections::Generic::LinkedList::FindLast Methode. Führt eine rückwärts gerichtete Suche nach einem Element in der Liste in C++ durch."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections.generic/linkedlist/findlast/

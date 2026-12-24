@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::CollectionBase::get_Capacity Methode"
+title: "System::Collections::CollectionBase::get_Capacity method"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::CollectionBase::get_Capacity Methode. Gibt die Anzahl der Elemente zurück, die die Sammlung in C++ enthalten kann."

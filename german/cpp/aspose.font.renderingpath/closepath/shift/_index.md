@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/closepath/shift/
 ## ClosePath::Shift method
 
 
-Führt eine Verschiebung um die x- und y-Koordinaten durch.
+Verschiebt um die x‑ und y‑Koordinaten.
 
 ```cpp
 void Aspose::Font::RenderingPath::ClosePath::Shift(double dx, double dy) override

@@ -1,8 +1,8 @@
 ---
-title: "System::String::Insert-Methode"
+title: "Methode System::String::Insert"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::String::Insert-Methode. Fügt eine Teilzeichenkette an der angegebenen Position in C++ ein."
+description: "System::String::Insert-Methode. Fügt die Teilzeichenkette an der angegebenen Position in C++ ein."
 type: docs
 weight: 1700
 url: /de/cpp/system/string/insert/
@@ -19,8 +19,8 @@ String System::String::Insert(int startIndex, const String &value) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| startIndex | int | Index in diesem String, ab dem eingefügt werden soll. |
-| Wert | const String\& | Einfüge-String. |
+| startIndex | int | [Index](../../index/) in diesem String, ab dem das Einfügen beginnt. |
+| Wert | const String\& | Einfügezeichenkette. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ String System::String::Insert(int startIndex, const String &value) const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

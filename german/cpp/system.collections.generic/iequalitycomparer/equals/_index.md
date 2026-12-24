@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IEqualityComparer::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::IEqualityComparer::Equals Methode. RTTI-Informationen in C++."
 type: docs
@@ -19,8 +19,8 @@ virtual bool System::Collections::Generic::IEqualityComparer<T>::Equals(T x, T y
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | T | LHS-Objekt. |
-| y | T | RHS-Objekt. |
+| x | T | Linkes Objekt. |
+| y | T | Rechtes Objekt. |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ Wahr, wenn Objekte als gleich betrachtet werden, sonst falsch.
 ## Hinweise
 
 
-Überprüft, ob zwei Objekte gleich sind.
+Prüft, ob zwei Objekte gleich sind.
 ## Siehe auch
 
 * Class [IEqualityComparer](../)

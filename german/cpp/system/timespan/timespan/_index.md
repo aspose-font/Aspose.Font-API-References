@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TimeSpan-Konstruktor"
+title: "System::TimeSpan::TimeSpan‑Konstruktor"
 linktitle: "TimeSpan"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::TimeSpan-Konstruktor. Erstellt ein TimeSpan-Objekt, das ein Null-Zeitintervall in C++ darstellt."
+description: "System::TimeSpan::TimeSpan‑Konstruktor. Erstellt ein TimeSpan‑Objekt, das ein Null‑Zeitintervall in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/timespan/timespan/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timespan/timespan/
 ## TimeSpan::TimeSpan() constructor
 
 
-Erstellt ein [TimeSpan](../)-Objekt, das ein Null-Zeitintervall darstellt.
+Erstellt ein [TimeSpan](../)-Objekt, das ein Null‑Zeitintervall darstellt.
 
 ```cpp
 System::TimeSpan::TimeSpan()
@@ -33,7 +33,6 @@ System::TimeSpan::TimeSpan(const TimeSpan &)=default
 ## Siehe auch
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TimeSpan(int, int, int, int, int) constructor
@@ -48,7 +47,7 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Tage | int | Die Anzahl der Tage im Tagesanteil des Zeitintervalls, das von der zu erstellenden Instanz dargestellt werden soll |
+| days | int | Die Anzahl der Tage im Tagesanteil des Zeitintervalls, das von der zu erstellenden Instanz dargestellt werden soll |
 | Stunden | int | Die Anzahl der Stunden im Stundenanteil des Zeitintervalls, das von der zu erstellenden Instanz dargestellt werden soll |
 | Minuten | int | Die Anzahl der Minuten im Minutenanteil des Zeitintervalls, das von der zu erstellenden Instanz dargestellt werden soll |
 | Sekunden | int | Die Anzahl der Sekunden im Sekundenanteil des Zeitintervalls, das von der zu erstellenden Instanz dargestellt werden soll |
@@ -62,7 +61,7 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 ## TimeSpan::TimeSpan(int, int, int) constructor
 
 
-Erstellt eine Instanz der [TimeSpan](../)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Anzahl von Stunden, Minuten und Sekunden entspricht.
+Konstruiert eine Instanz der [TimeSpan](../)-Klasse, die das Zeitintervall darstellt, das der Summe der angegebenen Anzahl von Stunden, Minuten und Sekunden entspricht.
 
 ```cpp
 System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
@@ -83,7 +82,7 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 ## TimeSpan::TimeSpan(int64_t) constructor
 
 
-Konstruiert eine Instanz der Klasse [TimeSpan](../), die das angegebene Zeitintervall darstellt.
+Konstruiert eine Instanz der [TimeSpan](../)-Klasse, die das angegebene Zeitintervall darstellt.
 
 ```cpp
 System::TimeSpan::TimeSpan(int64_t ticks)
@@ -92,7 +91,7 @@ System::TimeSpan::TimeSpan(int64_t ticks)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ticks | int64_t | Das Zeitintervall, das von der zu erstellenden Instanz dargestellt werden soll, ausgedrückt als Anzahl von 100‑Nanosekunden‑Intervallen. |
+| ticks | int64_t | Das Zeitintervall, das von der zu erstellenden Instanz dargestellt werden soll, ausgedrückt als Anzahl von 100-Nanosekunden-Intervallen. |
 
 ## Siehe auch
 

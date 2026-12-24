@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetEncodings Methode"
 linktitle: "GetEncodings"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::GetEncodings Methode. Gibt die Liste bekannter Kodierungen in C++ zurück."
+description: "System::Text::Encoding::GetEncodings Methode. Gibt die Liste bekannter Codierungen in C++ zurück."
 type: docs
 weight: 4200
 url: /de/cpp/system.text/encoding/getencodings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getencodings/
 ## Encoding::GetEncodings method
 
 
-Ruft Liste bekannter Kodierungen ab.
+Liefert eine Liste bekannter Codierungen.
 
 ```cpp
 static ArrayPtr<EncodingInfoPtr> System::Text::Encoding::GetEncodings()

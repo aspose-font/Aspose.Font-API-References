@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::BitArray Konstruktor"
+title: "System::Collections::BitArray::BitArray-Konstruktor"
 linktitle: "BitArray"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::BitArray Konstruktor. Kopierkonstruktor in C++."
+description: "System::Collections::BitArray::BitArray-Konstruktor. Kopierkonstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/bitarray/bitarray/
@@ -19,11 +19,10 @@ System::Collections::BitArray::BitArray(const BitArray &bits)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bits | const BitArray\& | Container zum Kopieren von Daten. |
+| Bits | const BitArray\& | Container, aus dem Daten kopiert werden. |
 
 ## Siehe auch
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,7 +38,7 @@ System::Collections::BitArray::BitArray(const BitArrayPtr &array)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| array | const BitArrayPtr\& | [BitArray](../) zum Kopieren von Daten. |
+| array | const BitArrayPtr\& | [BitArray](../) zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -59,7 +58,7 @@ System::Collections::BitArray::BitArray(const bitset &bits)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bits | const bitset\& | Container zum Kopieren von Daten. |
+| Bits | const bitset\& | Container, aus dem Daten kopiert werden. |
 
 ## Siehe auch
 
@@ -79,7 +78,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<bool> &values)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Werte | const System::ArrayPtr\<bool\>\& | Container zum elementweisen Kopieren von Daten. |
+| Werte | const System::ArrayPtr\<bool\>\& | Container zum elementweisen Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -99,7 +98,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<int> &values)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Werte | const System::ArrayPtr\<int\>\& | Container zum bitweisen Kopieren von Daten. |
+| Werte | const System::ArrayPtr\<int\>\& | Container zum bitweisen Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -119,7 +118,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | const System::ArrayPtr\<uint8_t\>\& | Container zum bitweisen Kopieren von Daten. |
+| Bytes | const System::ArrayPtr\<uint8_t\>\& | Container zum bitweisen Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -130,7 +129,7 @@ System::Collections::BitArray::BitArray(const System::ArrayPtr<uint8_t> &bytes)
 ## BitArray::BitArray(int, bool) constructor
 
 
-Füllkonstruktor.
+Fill‑Konstruktor.
 
 ```cpp
 System::Collections::BitArray::BitArray(int length, bool defaultValue=false)

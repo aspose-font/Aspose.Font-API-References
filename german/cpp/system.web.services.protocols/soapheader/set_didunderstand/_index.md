@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_DidUnderstand Methode"
 linktitle: "set_DidUnderstand"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_DidUnderstand Methode. Setzt einen Wert, der angibt, ob der SOAP-Header korrekt verarbeitet wurde, in C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_DidUnderstand Methode. Legt einen Wert fest, der angibt, ob der SOAP-Header korrekt verarbeitet wird in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.web.services.protocols/soapheader/set_didunderstand/

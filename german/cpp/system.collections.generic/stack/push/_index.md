@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Push Methode"
+title: "System::Collections::Generic::Stack::Push-Methode"
 linktitle: "Push"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::Push Methode. Legt das oberste Element auf den Stack in C++."
+description: "System::Collections::Generic::Stack::Push-Methode. Legt das Element oben auf den Stapel in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/stack/push/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/stack/push/
 ## Stack::Push method
 
 
-Legt das Element am oberen Ende des Stacks ab.
+Fügt das Element oben im Stack ein.
 
 ```cpp
 void System::Collections::Generic::Stack<T>::Push(const T &item)
@@ -19,7 +19,7 @@ void System::Collections::Generic::Stack<T>::Push(const T &item)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Element, das in den Stack geschoben werden soll. |
+| Element | const T\& | Element, das in den Stapel geschoben werden soll. |
 
 ## Siehe auch
 

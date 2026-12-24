@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetDirectoryRoot-Methode"
+title: "System::IO::Directory::GetDirectoryRoot Methode"
 linktitle: "GetDirectoryRoot"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::GetDirectoryRoot-Methode. Gibt das Stammverzeichnis des angegebenen Pfads in C++ zurück."
+description: "System::IO::Directory::GetDirectoryRoot Methode. Gibt das Stammverzeichnis des angegebenen Pfads in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/directory/getdirectoryroot/

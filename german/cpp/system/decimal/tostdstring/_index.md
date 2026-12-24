@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::ToStdString‑Methode"
+title: "System::Decimal::ToStdString-Methode"
 linktitle: "ToStdString"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::ToStdString‑Methode. Gibt eine Instanz von std::string zurück, die die Zeichenkettenrepräsentation des vom Objekt dargestellten Wertes in C++ enthält."
+description: "System::Decimal::ToStdString‑Methode. Gibt eine Instanz von std::string zurück, die die Stringdarstellung des vom Objekt in C++ dargestellten Werts enthält."
 type: docs
 weight: 2900
 url: /de/cpp/system/decimal/tostdstring/

@@ -1,8 +1,8 @@
 ---
 title: "System::IO::File::Replace-Methode"
-linktitle: "Ersetzen"
+linktitle: "Replace"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::Replace-Methode. Ersetzt den Inhalt einer Datei durch eine andere und erstellt ein Backup der ersetzten Datei in C++."
+description: "System::IO::File::Replace-Methode. Ersetzt den Inhalt einer Datei durch eine andere und erstellt in C++ eine Sicherungskopie der ersetzten Datei."
 type: docs
 weight: 2700
 url: /de/cpp/system.io/file/replace/

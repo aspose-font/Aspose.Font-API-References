@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::WeakReference Methode"
+title: "System::WeakReference<>::WeakReference-Methode"
 linktitle: "WeakReference"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference<>::WeakReference Methode. Standardkonstruktor in C++."
+description: "System::WeakReference<>::WeakReference-Methode. Standardkonstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/weakreference__/weakreference/
@@ -24,7 +24,7 @@ System::WeakReference<>::WeakReference()
 ## WeakReference<>::WeakReference(const SmartPtr\<Object\>\&) method
 
 
-Initialisiert eine neue Instanz der [WeakReference](../../weakreference/) Klasse, die das angegebene Objekt referenziert.
+Initialisiert eine neue Instanz der [WeakReference](../../weakreference/)-Klasse, die das angegebene Objekt referenziert.
 
 ```cpp
 System::WeakReference<>::WeakReference(const SmartPtr<Object> &data)
@@ -45,7 +45,7 @@ System::WeakReference<>::WeakReference(const SmartPtr<Object> &data)
 ## WeakReference<>::WeakReference(const SmartPtr\<Object\>\&, bool) method
 
 
-Initialisiert eine neue Instanz der [WeakReference](../../weakreference/) Klasse, die das angegebene Objekt referenziert.
+Initialisiert eine neue Instanz der [WeakReference](../../weakreference/)-Klasse, die das angegebene Objekt referenziert.
 
 ```cpp
 System::WeakReference<>::WeakReference(const SmartPtr<Object> &data, bool trackResurrection)

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_Url Methode"
 linktitle: "set_Url"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Url Methode. Legt die XML-Webservice-URL in C++ fest."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Url Methode. Legt die XML-Webdienst-URL in C++ fest."
 type: docs
 weight: 1600
 url: /de/cpp/system.web.services.protocols/webclientprotocol/set_url/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/set_url/
 ## WebClientProtocol::set_Url method
 
 
-Legt die XML [Web](../../../system.web/) Service-URL fest.
+Legt die XML [Web](../../../system.web/) Dienst-URL fest.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_Url(String value)

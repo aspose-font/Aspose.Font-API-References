@@ -19,7 +19,7 @@ SharedPtr<IEnumerator<TKey>> System::Collections::Generic::_KeyCollection<Dict>:
 
 ### ReturnValue
 
-Zeiger auf neu erstellten Enumerator.
+Zeiger auf den neu erstellten Enumerator.
 
 ## Siehe auch
 

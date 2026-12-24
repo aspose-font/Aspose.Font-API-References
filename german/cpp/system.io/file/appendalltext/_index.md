@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::AppendAllText method"
+title: "System::IO::File::AppendAllText-Methode"
 linktitle: "AppendAllText"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::AppendAllText method. Fügt die angegebene Zeichenkette an die angegebene Datei mit der angegebenen Kodierung in C++ an."
+description: "System::IO::File::AppendAllText-Methode. Fügt die angegebene Zeichenkette an die angegebene Datei unter Verwendung der angegebenen Kodierung in C++ an."
 type: docs
 weight: 200
 url: /de/cpp/system.io/file/appendalltext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/file/appendalltext/
 ## File::AppendAllText method
 
 
-Fügt die angegebene Zeichenkette an die angegebene Datei mit der angegebenen Kodierung an.
+Fügt die angegebene Zeichenkette mit der angegebenen Codierung an die angegebene Datei an.
 
 ```cpp
 static void System::IO::File::AppendAllText(const String &path, const String &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -20,7 +20,7 @@ static void System::IO::File::AppendAllText(const String &path, const String &co
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Pfad | const String\& | Der Pfad der Datei, an die die Zeichenkette angehängt werden soll |
-| Inhalte | const String\& | Die Zeichenkette, die in die Datei geschrieben werden soll |
+| Inhalt | const String\& | Die Zeichenkette, die in die Datei geschrieben werden soll |
 | encoding | const EncodingPtr\& | Die zu verwendende Zeichenkodierung |
 
 ## Siehe auch

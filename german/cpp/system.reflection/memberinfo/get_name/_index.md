@@ -2,7 +2,7 @@
 title: "System::Reflection::MemberInfo::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::MemberInfo::get_Name Methode. Ermittelt den Mitgliedsnamen in C++."
+description: "System::Reflection::MemberInfo::get_Name-Methode. Gibt den Mitgliedsnamen in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.reflection/memberinfo/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/memberinfo/get_name/
 ## MemberInfo::get_Name method
 
 
-Liefert den Namen des Mitglieds.
+Liefert den Namen des Members.
 
 ```cpp
 const String & System::Reflection::MemberInfo::get_Name() const
@@ -19,7 +19,7 @@ const String & System::Reflection::MemberInfo::get_Name() const
 
 ### ReturnValue
 
-Membername.
+Mitgliedsname.
 
 ## Siehe auch
 

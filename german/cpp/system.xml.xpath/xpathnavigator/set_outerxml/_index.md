@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::set_OuterXml-Methode"
+title: "System::Xml::XPath::XPathNavigator::set_OuterXml Methode"
 linktitle: "set_OuterXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::set_OuterXml-Methode. Legt das Markup fest, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner Kindknoten in C++ darstellt."
+description: "System::Xml::XPath::XPathNavigator::set_OuterXml Methode. Legt das Markup fest, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner Kindknoten in C++ darstellt."
 type: docs
 weight: 7700
 url: /de/cpp/system.xml.xpath/xpathnavigator/set_outerxml/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/set_outerxml/
 ## XPathNavigator::set_OuterXml method
 
 
-Legt das Markup fest, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner untergeordneten Knoten darstellt.
+Legt das Markup fest, das die öffnenden und schließenden Tags des aktuellen Knotens und seiner Kindknoten darstellt.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::set_OuterXml(String value)

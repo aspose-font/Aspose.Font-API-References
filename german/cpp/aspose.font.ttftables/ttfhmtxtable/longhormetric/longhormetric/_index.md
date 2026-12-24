@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::LongHorMetric Konstruktor"
 linktitle: "LongHorMetric"
 second_title: "Aspose.Font für C++"
-description: "Wie man den LongHorMetric Konstruktor der Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric Klasse in C++ verwendet."
+description: "Wie verwendet man den LongHorMetric‑Konstruktor der Klasse Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttftables/ttfhmtxtable/longhormetric/longhormetric/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::get_IsReadOnly-Methode"
+title: "System::Collections::Generic::ICollection::get_IsReadOnly Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ICollection::get_IsReadOnly-Methode. Prüft, ob die Sammlung schreibgeschützt ist in C++."
+description: "System::Collections::Generic::ICollection::get_IsReadOnly Methode. Prüft, ob die Sammlung schreibgeschützt ist in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/icollection/get_isreadonly/

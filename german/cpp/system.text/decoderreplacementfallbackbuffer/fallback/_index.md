@@ -20,11 +20,11 @@ virtual bool System::Text::DecoderReplacementFallbackBuffer::Fallback(ArrayPtr<u
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) unbekannter Bytes; ignoriert. |
-| Index | int | Offset unbekannter Bytes; ignoriert. |
+| Index | int | Unbekannter Byte-Offset; ignoriert. |
 
 ### ReturnValue
 
-Wahr, wenn eine Ersetzungszeichenfolge bereitgestellt wird und nicht leer ist, andernfalls falsch.
+True, wenn eine Ersetzungszeichenkette bereitgestellt wird und nicht leer ist, sonst false.
 
 ## Siehe auch
 

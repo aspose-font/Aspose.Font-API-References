@@ -1,10 +1,10 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::Ptr Typedef"
+title: "System::Xml::Xsl::XsltArgumentList::Ptr-Typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltArgumentList::Ptr Typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::Xsl::XsltArgumentList::Ptr-Typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system.xml.xsl/xsltargumentlist/ptr/
 ---
 ## Ptr typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.xsl/xsltargumentlist/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Xsl::XsltArgumentList::Ptr =  SharedPtr<XsltArgumentList>
+using System::Xml::Xsl::XsltArgumentList::Ptr = SharedPtr<XsltArgumentList>
 ```
 
 ## Siehe auch

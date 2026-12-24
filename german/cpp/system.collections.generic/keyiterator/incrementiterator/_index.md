@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::IncrementIterator-Methode"
+title: "System::Collections::Generic::KeyIterator::IncrementIterator Methode"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::KeyIterator::IncrementIterator-Methode. Bewegt den Iterator einen Schritt nach vorne in C++."
+description: "System::Collections::Generic::KeyIterator::IncrementIterator Methode. Bewegt den Iterator einen Schritt vorwärts in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/keyiterator/incrementiterator/

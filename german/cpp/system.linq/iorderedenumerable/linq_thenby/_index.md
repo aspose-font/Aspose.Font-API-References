@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy-Methode"
+title: "System::Linq::IOrderedEnumerable::LINQ_ThenBy Methode"
 linktitle: "LINQ_ThenBy"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die LINQ_ThenBy-Methode der System::Linq::IOrderedEnumerable-Klasse in C++."
+description: "Wie man die LINQ_ThenBy-Methode der System::Linq::IOrderedEnumerable-Klasse in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system.linq/iorderedenumerable/linq_thenby/
@@ -19,7 +19,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)
@@ -27,7 +26,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<Source>> System::Linq::IOrde
 ## IOrderedEnumerable::LINQ_ThenBy(const Func\<T, Key\>\&) method
 
 
-Führt eine nachfolgende Sortierung der Elemente einer Sequenz in aufsteigender Reihenfolge gemäß einem Schlüssel durch.
+Führt eine nachfolgende Sortierung der Elemente in einer Sequenz in aufsteigender Reihenfolge nach einem Schlüssel durch.
 
 ```cpp
 template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEnumerable<T>::LINQ_ThenBy(const Func<T, Key> &keySelector)
@@ -36,7 +35,7 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Schlüssel | Der Typ des von keySelector zurückgegebenen Schlüssels. |
+| Key | Der Typ des von keySelector zurückgegebenen Schlüssels. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -49,7 +48,6 @@ template<typename Key> SharedPtr<IOrderedEnumerable<T>> System::Linq::IOrderedEn
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IOrderedEnumerable](../)
 * Class [Func](../../../system/func/)
 * Class [IOrderedEnumerable](../)
 * Namespace [System::Linq](../../)

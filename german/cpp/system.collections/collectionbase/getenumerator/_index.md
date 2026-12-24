@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::CollectionBase::GetEnumerator Methode"
+title: "System::Collections::CollectionBase::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::CollectionBase::GetEnumerator Methode. Gibt einen Enumerator zurück, der durch die Sammlungsinstanz in C++ iteriert."

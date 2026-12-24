@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_Name Methode"
+title: "System::IO::FileSystemInfo::get_Name-Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::get_Name Methode. Gibt den Namen der vom aktuellen Objekt dargestellten Entität in C++ zurück."
+description: "System::IO::FileSystemInfo::get_Name-Methode. Gibt einen Namen des durch das aktuelle Objekt dargestellten Elements in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.io/filesysteminfo/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/get_name/
 ## FileSystemInfo::get_Name method
 
 
-Gibt einen Namen der Entität zurück, die vom aktuellen Objekt repräsentiert wird.
+Gibt einen Namen des vom aktuellen Objekt dargestellten Elements zurück.
 
 ```cpp
 virtual String System::IO::FileSystemInfo::get_Name()=0

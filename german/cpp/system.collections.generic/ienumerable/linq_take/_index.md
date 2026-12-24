@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Take Methode"
 linktitle: "LINQ_Take"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Take Methode. Gibt eine angegebene Anzahl zusammenhängender Elemente vom Anfang einer Sequenz in C++ zurück."
+description: "System::Collections::Generic::IEnumerable::LINQ_Take Methode. Gibt eine angegebene Anzahl zusammenhängender Elemente vom Beginn einer Sequenz in C++ zurück."
 type: docs
-weight: 2800
+weight: 3500
 url: /de/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method
@@ -19,11 +19,11 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| count | int32_t | Die Anzahl der zurückzugebenden Elemente. |
+| Anzahl | int32_t | Die Anzahl der zurückzugebenden Elemente. |
 
 ### ReturnValue
 
-Ein [System.Collections.Generic.IEnumerable](../), das die angegebene Anzahl von Elementen vom Anfang der Eingabesequenz enthält.
+Ein [System.Collections.Generic.IEnumerable](../), das die angegebene Anzahl von Elementen vom Beginn der Eingabesequenz enthält.
 
 ## Siehe auch
 

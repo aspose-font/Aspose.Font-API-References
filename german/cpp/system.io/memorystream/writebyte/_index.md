@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::WriteByte Methode"
 linktitle: "WriteByte"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::WriteByte Methode. Schreibt den angegebenen vorzeichenlosen 8‑Bit‑Integerwert in den Stream in C++."
+description: "System::IO::MemoryStream::WriteByte Methode. Schreibt den angegebenen vorzeichenlosen 8‑Bit‑Ganzzahlwert in den Stream in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/memorystream/writebyte/

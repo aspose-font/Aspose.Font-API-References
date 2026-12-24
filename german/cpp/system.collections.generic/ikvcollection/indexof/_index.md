@@ -19,11 +19,11 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Index des Elements im Container.
+[Index](../../../system/index/) of item in container.
 
 ## Siehe auch
 

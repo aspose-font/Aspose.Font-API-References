@@ -1,16 +1,16 @@
 ---
-title: "System::String::Concat Methode"
+title: "System::String::Concat-Methode"
 linktitle: "Concat"
 second_title: "Aspose.Font für C++"
-description: "System::String::Concat Methode. Verkettet Zeichenketten in C++."
+description: "System::String::Concat-Methode. Verkettet Zeichenketten in C++."
 type: docs
-weight: 6400
+weight: 6500
 url: /de/cpp/system/string/concat/
 ---
 ## String::Concat(const ArrayPtr\<String\>\&) method
 
 
-Verkettet Zeichenketten.
+Verkettet Strings.
 
 ```cpp
 static String System::String::Concat(const ArrayPtr<String> &parts)
@@ -27,7 +27,6 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static String System::String::Concat(const ArrayPtr<String> &parts)
 ## String::Concat(const String\&, const String\&) method
 
 
-Verkettet Zeichenketten.
+Verkettet Strings.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1)
@@ -54,13 +53,12 @@ static String System::String::Concat(const String &str0, const String &str1)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Concat(const String\&, const String\&, const String\&) method
 
 
-Verkettet Zeichenketten.
+Verkettet Strings.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1, const String &str2)
@@ -80,13 +78,12 @@ static String System::String::Concat(const String &str0, const String &str1, con
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Concat(const String\&, const String\&, const String\&, const String\&) method
 
 
-Verkettet Zeichenketten.
+Verkettet Strings.
 
 ```cpp
 static String System::String::Concat(const String &str0, const String &str1, const String &str2, const String &str3)
@@ -106,7 +103,6 @@ static String System::String::Concat(const String &str0, const String &str1, con
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

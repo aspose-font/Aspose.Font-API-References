@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::IOrderedEnumerable::IOrderedEnumerable-Konstruktor"
+title: "System::Linq::IOrderedEnumerable::IOrderedEnumerable Konstruktor"
 linktitle: "IOrderedEnumerable"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den IOrderedEnumerable-Konstruktor der System::Linq::IOrderedEnumerable-Klasse in C++."
+description: "Wie man den IOrderedEnumerable-Konstruktor der System::Linq::IOrderedEnumerable-Klasse in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.linq/iorderedenumerable/iorderedenumerable/

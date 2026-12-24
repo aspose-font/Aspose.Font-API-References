@@ -2,7 +2,7 @@
 title: "System::Uri::get_HostNameType Methode"
 linktitle: "get_HostNameType"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::get_HostNameType Methode. Gibt den Hostnamentyp in C++ zurück."
+description: "System::Uri::get_HostNameType Methode. Gibt den Hostnamen‑Typ zurück in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/uri/get_hostnametype/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_hostnametype/
 ## Uri::get_HostNameType method
 
 
-Gibt den Hostnamentyp zurück.
+Gibt den Hostnamen‑Typ zurück.
 
 ```cpp
 UriHostNameType System::Uri::get_HostNameType() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_keycollection/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Liefert den aktuellen Schlüssel.
+Gibt den aktuellen Schlüssel zurück.
 
 ```cpp
 MakeConstRef_t<TKey> System::Collections::Generic::_KeyCollection<Dict>::Enumerator::get_Current() const override

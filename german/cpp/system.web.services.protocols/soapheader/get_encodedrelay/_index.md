@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_EncodedRelay Methode"
 linktitle: "get_EncodedRelay"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_EncodedRelay Methode. Gibt eine String-Darstellung des ''relay''-Attributwertes in C++ zurück."
+description: "System::Web::Services::Protocols::SoapHeader::get_EncodedRelay Methode. Gibt eine Zeichenkettenrepräsentation des ''relay''-Attributwerts in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.web.services.protocols/soapheader/get_encodedrelay/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheader/get_encodedrelay/
 ## SoapHeader::get_EncodedRelay method
 
 
-Gibt eine Zeichenkettenrepräsentation des 'relay'-Attributwerts zurück.
+Liefert die String‑Darstellung des Attributwerts 'relay'.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_EncodedRelay()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedRelay()
 
 ### ReturnValue
 
-Eine String-Darstellung des 'relay'-Attributwertes.
+Eine Zeichenkettenrepräsentation des 'relay'-Attributwerts.
 
 ## Siehe auch
 

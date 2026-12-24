@@ -23,7 +23,7 @@ Berechtigungsflags.
 ## Hinweise
 
 
-Ermittelt Flags, die mit der Berechtigung verknüpft sind.
+Ermittelt Flags, die mit der Berechtigung verbunden sind.
 ## Siehe auch
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)

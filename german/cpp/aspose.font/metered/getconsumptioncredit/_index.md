@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/metered/getconsumptioncredit/
 ## Metered::GetConsumptionCredit method
 
 
-Liefert das Verbrauchsguthaben.
+Liefert Verbrauchsguthaben.
 
 ```cpp
 static System::Decimal Aspose::Font::Metered::GetConsumptionCredit()

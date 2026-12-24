@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::IEnumerablePtr typedef"
+title: "System::Collections::Generic::Stack::IEnumerablePtr Typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::IEnumerablePtr typedef. Sammlung, die Elemente desselben Typs in C++ enthält."
+description: "System::Collections::Generic::Stack::IEnumerablePtr Typedef. Sammlung, die Elemente desselben Typs in C++ enthält."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.generic/stack/ienumerableptr/

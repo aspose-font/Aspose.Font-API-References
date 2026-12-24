@@ -2,7 +2,7 @@
 title: "System::IO::Stream::set_WriteTimeout Methode"
 linktitle: "set_WriteTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Stream::set_WriteTimeout Methode. Legt einen Wert in Millisekunden fest, der bestimmt, wie lange der Stream versucht zu lesen, bevor ein Timeout in C++ eintritt."
+description: "System::IO::Stream::set_WriteTimeout Methode. Legt einen Wert in Millisekunden fest, der bestimmt, wie lange der Stream versucht zu lesen, bevor er in C++ abläuft."
 type: docs
 weight: 2400
 url: /de/cpp/system.io/stream/set_writetimeout/

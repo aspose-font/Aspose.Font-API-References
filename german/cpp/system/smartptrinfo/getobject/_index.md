@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getObject method"
+title: "System::SmartPtrInfo::getObject Methode"
 linktitle: "getObject"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::getObject method. Gibt das Objekt zurück, auf das der referenzierte Zeiger in C++ zeigt."
+description: "System::SmartPtrInfo::getObject Methode. Gibt das Objekt zurück, auf das der referenzierte Zeiger in C++ zeigt."
 type: docs
 weight: 300
 url: /de/cpp/system/smartptrinfo/getobject/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptrinfo/getobject/
 ## SmartPtrInfo::getObject method
 
 
-Ermittelt das Objekt, auf das der referenzierte Zeiger zeigt.
+Erhält das Objekt, auf das der referenzierte Zeiger zeigt.
 
 ```cpp
 Object * System::SmartPtrInfo::getObject() const
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::getObject() const
 
 ### ReturnValue
 
-Rohzeiger auf das Objekt, auf das der referenzierte Smart Pointer zeigt.
+Rohzeiger auf das Objekt, auf das der referenzierte Smart-Pointer zeigt.
 
 ## Siehe auch
 

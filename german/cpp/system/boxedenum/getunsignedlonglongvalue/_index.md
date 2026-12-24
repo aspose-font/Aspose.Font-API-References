@@ -10,7 +10,7 @@ url: /de/cpp/system/boxedenum/getunsignedlonglongvalue/
 ## BoxedEnum::GetUnsignedLongLongValue method
 
 
-Konvertiert den Wert der verpackten Enumerationskonstanten in einen 64‑Bit‑Ganzzahlwert.
+Konvertiert den Wert der verpackten Aufzählungskonstanten in einen 64‑Bit‑Ganzzahlwert.
 
 ```cpp
 uint64_t System::BoxedEnum<E, UT>::GetUnsignedLongLongValue() const override

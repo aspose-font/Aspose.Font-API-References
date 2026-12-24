@@ -1,8 +1,8 @@
 ---
-title: "System::GC::GetTotalMemory Methode"
+title: "Methode System::GC::GetTotalMemory"
 linktitle: "GetTotalMemory"
 second_title: "Aspose.Font für C++"
-description: "System::GC::GetTotalMemory Methode. Gibt die Anzahl der Bytes des privaten Speichers zurück, die derzeit vom aktuellen Prozess in C++ belegt sind."
+description: "Methode System::GC::GetTotalMemory. Gibt die Anzahl der Bytes des privaten Speichers zurück, die derzeit vom aktuellen Prozess in C++ belegt sind."
 type: docs
 weight: 200
 url: /de/cpp/system/gc/gettotalmemory/

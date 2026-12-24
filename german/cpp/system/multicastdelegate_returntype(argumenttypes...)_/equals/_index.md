@@ -1,6 +1,6 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "Wie verwendet man die Equals‑Methode der Klasse System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++."
 type: docs

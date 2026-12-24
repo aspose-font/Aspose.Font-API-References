@@ -33,7 +33,7 @@ template<typename T> System::SmartPtrInfo::SmartPtrInfo(const SmartPtr<T> &ptr)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Zeigenden. |
+| T | Typ des Zeigers. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |

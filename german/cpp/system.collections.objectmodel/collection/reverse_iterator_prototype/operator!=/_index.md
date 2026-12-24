@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::reverse_iterator_prototype::operator!= Methode"
 linktitle: "operator!="
 second_title: "Aspose.Font für C++"
-description: "Wie man die operator!= Methode der Klasse System::Collections::ObjectModel::Collection::reverse_iterator_prototype in C++ verwendet."
+description: "Wie verwendet man die operator!= Methode der Klasse System::Collections::ObjectModel::Collection::reverse_iterator_prototype in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.objectmodel/collection/reverse_iterator_prototype/operator!=/
@@ -18,7 +18,6 @@ bool System::Collections::ObjectModel::Collection<T>::reverse_iterator_prototype
 
 ## Siehe auch
 
-* Class [reverse_iterator_prototype](../)
 * Class [reverse_iterator_prototype](../)
 * Class [Collection](../../)
 * Namespace [System::Collections::ObjectModel](../../../)

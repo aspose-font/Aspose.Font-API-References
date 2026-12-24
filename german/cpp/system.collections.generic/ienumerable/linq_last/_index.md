@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Last method"
+title: "System::Collections::Generic::IEnumerable::LINQ_Last Methode"
 linktitle: "LINQ_Last"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Last method. Gibt das letzte Element einer Sequenz in C++ zurück."
+description: "System::Collections::Generic::IEnumerable::LINQ_Last Methode. Gibt das letzte Element einer Sequenz in C++ zurück."
 type: docs
-weight: 1800
+weight: 2000
 url: /de/cpp/system.collections.generic/ienumerable/linq_last/
 ---
 ## IEnumerable::LINQ_Last method

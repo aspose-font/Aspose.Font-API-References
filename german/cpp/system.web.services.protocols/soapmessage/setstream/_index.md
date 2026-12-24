@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetStream Methode"
+title: "System::Web::Services::Protocols::SoapMessage::SetStream method"
 linktitle: "SetStream"
 second_title: "Aspose.Font für C++"
 description: "System::Web::Services::Protocols::SoapMessage::SetStream method. Setzt den Stream, der die SOAP-Nachrichtendaten enthält, in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/setstream/
 ## SoapMessage::SetStream method
 
 
-Setzt den Stream, der die SOAP-Nachrichtendaten enthält.
+Legt den Stream fest, der die SOAP-Nachrichtendaten enthält.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::SetStream(System::SharedPtr<System::IO::Stream> stream)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetStream(System::SharedPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | System::SharedPtr\<System::IO::Stream\> | Der Stream, der festgelegt werden muss. |
+| Stream | System::SharedPtr\<System::IO::Stream\> | Der Stream, der gesetzt werden muss. |
 
 ## Siehe auch
 

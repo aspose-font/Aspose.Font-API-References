@@ -2,7 +2,7 @@
 title: "System::Decimal::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::ToString Methode. Gibt die Zeichenkettenrepräsentation des vom Objekt dargestellten Werts in C++ zurück."
+description: "System::Decimal::ToString Methode. Gibt die Zeichenkettenrepräsentation des vom Objekt dargestellten Wertes in C++ zurück."
 type: docs
 weight: 3000
 url: /de/cpp/system/decimal/tostring/
@@ -34,7 +34,6 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,7 +74,7 @@ String System::Decimal::ToString(const SharedPtr<Globalization::NumberFormatInfo
 ## Decimal::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Konvertiert das aktuelle Objekt mithilfe der kulturspezifischen Formatinformationen in eine Zeichenkette.
+Konvertiert das aktuelle Objekt in eine Zeichenkette unter Verwendung der kulturspezifischen Formatinformationen.
 
 ```cpp
 String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) const

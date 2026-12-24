@@ -20,7 +20,7 @@ virtual SharedPtr<System::Object> System::Collections::IListImplValueType<T>::id
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int | Index des Elements |
-| Platzhalter | int | Scheinparameter, um Mehrdeutigkeit zu lösen |
+| Platzhalter | int | Scheinparameter zur Auflösung von Mehrdeutigkeiten |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::get_StandardSafeFallback-Methode"
 linktitle: "get_StandardSafeFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderFallback::get_StandardSafeFallback-Methode. Gibt die standardmäßige sichere Fallback-Implementierung zurück in C++."
+description: "System::Text::EncoderFallback::get_StandardSafeFallback-Methode. Gibt die standardmäßige sichere Standard-Fallback-Implementierung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text/encoderfallback/get_standardsafefallback/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderfallback/get_standardsafefallback/
 ## EncoderFallback::get_StandardSafeFallback method
 
 
-Ruft die standardmäßige sichere Standard-Fallback-Implementierung ab.
+Liefert die standardmäßige sichere Standard‑Fallback‑Implementierung.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_StandardSafeFallback()
@@ -19,7 +19,7 @@ static const EncoderFallbackPtr System::Text::EncoderFallback::get_StandardSafeF
 
 ### ReturnValue
 
-Fallback-Objekt.
+Fallback‑Objekt.
 
 ## Siehe auch
 

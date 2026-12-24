@@ -1,8 +1,8 @@
 ---
 title: "System::Array::Add method"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Add-Methode. Nicht unterstützt, weil das vom aktuellen Objekt dargestellte Array in C++ schreibgeschützt ist."
+description: "System::Array::Add method. Nicht unterstützt, weil das vom aktuellen Objekt dargestellte Array in C++ schreibgeschützt ist."
 type: docs
 weight: 200
 url: /de/cpp/system/array/add/

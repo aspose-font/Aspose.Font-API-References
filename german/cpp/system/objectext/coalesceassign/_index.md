@@ -2,7 +2,7 @@
 title: "System::ObjectExt::CoalesceAssign-Methode"
 linktitle: "CoalesceAssign"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectExt::CoalesceAssign-Methode. Implementierung der Übersetzung des ''??='' Operators in C++."
+description: "System::ObjectExt::CoalesceAssign-Methode. Implementierung der ''??='' Operator-Übersetzung in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/objectext/coalesceassign/
@@ -25,11 +25,11 @@ template<typename T0,typename T1> static T0 & System::ObjectExt::CoalesceAssign(
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | T0\& | LHS-Wert. |
-| func | T1 | RHS‑Ausdruck. |
+| func | T1 | RHS-Ausdruck. |
 
 ### ReturnValue
 
-Wenn der LHS‑Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS‑Ausdruck berechnet und das Ergebnis zurückgegeben.
+Wenn der LHS-Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS-Ausdruck berechnet und das Ergebnis zurückgegeben.
 
 ## Siehe auch
 

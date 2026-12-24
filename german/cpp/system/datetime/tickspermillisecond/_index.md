@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::TicksPerMillisecond Feld"
+title: "System::DateTime::TicksPerMillisecond-Feld"
 linktitle: "TicksPerMillisecond"
 second_title: "Aspose.Font für C++"
 description: "System::DateTime::TicksPerMillisecond-Feld. Die Anzahl der Ticks in einer Millisekunde in C++."

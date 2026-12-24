@@ -1,8 +1,8 @@
 ---
-title: "System::ICustomFormatter::Format Methode"
+title: "System::ICustomFormatter::Format-Methode"
 linktitle: "Format"
 second_title: "Aspose.Font für C++"
-description: "System::ICustomFormatter::Format-Methode. Gibt eine Zeichenkettenrepräsentation eines Werts zurück, der vom aktuellen Objekt dargestellt wird, wobei das angegebene Format in C++ verwendet wird."
+description: "System::ICustomFormatter::Format-Methode. Gibt eine Zeichenkettenrepräsentation eines vom aktuellen Objekt dargestellten Werts zurück, wobei das angegebene Format in C++ verwendet wird."
 type: docs
 weight: 100
 url: /de/cpp/system/icustomformatter/format/
@@ -10,7 +10,7 @@ url: /de/cpp/system/icustomformatter/format/
 ## ICustomFormatter::Format method
 
 
-Gibt eine Zeichenkettenrepräsentation eines durch das aktuelle Objekt dargestellten Wertes zurück, wobei das angegebene Format verwendet wird.
+Gibt eine Zeichenkettenrepräsentation eines durch das aktuelle Objekt dargestellten Werts zurück, wobei das angegebene Format verwendet wird.
 
 ```cpp
 virtual System::String System::ICustomFormatter::Format(System::String format, System::SharedPtr<System::Object> arg, System::SharedPtr<System::IFormatProvider> formatProvider)=0
@@ -25,7 +25,7 @@ virtual System::String System::ICustomFormatter::Format(System::String format, S
 
 ### ReturnValue
 
-Die Zeichenkettenrepräsentation von **arg**, formatiert nach dem durch **format** und **formatProvider** angegebenen Format
+Die Zeichenkettenrepräsentation von **arg**, formatiert gemäß dem durch **format** und **formatProvider** angegebenen Format
 
 ## Siehe auch
 

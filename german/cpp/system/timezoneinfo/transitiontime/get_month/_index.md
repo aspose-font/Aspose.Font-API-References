@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::get_Month‑Methode"
+title: "System::TimeZoneInfo::TransitionTime::get_Month-Methode"
 linktitle: "get_Month"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::TransitionTime::get_Month‑Methode. Gibt die Ordnungszahl des Monats im Jahr zurück, in dem die Zeitumstellung in C++ erfolgt."
+description: "System::TimeZoneInfo::TransitionTime::get_Month-Methode. Gibt die Ordnungszahl des Monats des Jahres zurück, in dem die Zeitumstellung in C++ erfolgt."
 type: docs
 weight: 500
 url: /de/cpp/system/timezoneinfo/transitiontime/get_month/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/transitiontime/get_month/
 ## TransitionTime::get_Month method
 
 
-Gibt die Ordnungszahl des Monats im Jahr zurück, in dem die Zeitumstellung erfolgt.
+Gibt die Ordnungszahl des Monats im Jahr zurück, an dem die Zeitumstellung erfolgt.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Month() const

@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/getadjustmentrules/
 ## TimeZoneInfo::GetAdjustmentRules method
 
 
-Gibt ein Array zurück, das aus [AdjustmentRule](../adjustmentrule/)‑Objekten besteht, die Anpassungsregeln darstellen, die auf das aktuelle [TimeZoneInfo](../)‑Objekt angewendet werden.
+Gibt ein Array zurück, das aus [AdjustmentRule](../adjustmentrule/)-Objekten besteht, die Anpassungsregeln darstellen, die auf das aktuelle [TimeZoneInfo](../)-Objekt angewendet werden.
 
 ```cpp
 ArrayPtr<AdjustmentRulePtr> System::TimeZoneInfo::GetAdjustmentRules() const

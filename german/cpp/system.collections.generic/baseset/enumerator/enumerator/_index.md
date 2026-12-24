@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::Enumerator::Enumerator Konstruktor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::Enumerator::Enumerator Konstruktor. Erstellt einen Enumerator, der durch das Set-Objekt iteriert in C++."
+description: "System::Collections::Generic::BaseSet::Enumerator::Enumerator Konstruktor. Erstellt einen Enumerator, der durch ein Set-Objekt in C++ iteriert."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/baseset/enumerator/enumerator/

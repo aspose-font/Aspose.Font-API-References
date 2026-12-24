@@ -10,7 +10,7 @@ url: /de/cpp/system.io/streamwriter/streamwriter/
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&) constructor
 
 
-Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in den angegebenen zugrunde liegenden Stream schreibt, wobei UTF-8-Kodierung und ein Puffer mit Standardgröße von 1024 Bytes verwendet werden.
+Erstellt eine Instanz des [StreamWriter](../) Objekts, das Zeichen in den angegebenen zugrunde liegenden Stream schreibt, wobei UTF-8-Kodierung und ein Puffer mit Standardgröße von 1024 Bytes verwendet werden.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
@@ -31,7 +31,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&, const EncodingPtr\&) constructor
 
 
-Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in den angegebenen zugrunde liegenden Stream schreibt, wobei die angegebene Kodierung und ein Puffer mit Standardgröße von 1024 Bytes verwendet werden.
+Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in den angegebenen zugrunde liegenden Stream schreibt, wobei die angegebene Kodierung und ein Puffer mit einer Standardgröße von 1024 Byte verwendet werden.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const EncodingPtr &encoding)
@@ -65,8 +65,8 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 | --- | --- | --- |
 | Stream | const SharedPtr\<Stream\>\& | Der zugrunde liegende Stream, in den Zeichen geschrieben werden sollen |
 | encoding | const EncodingPtr\& | Die zu verwendende Kodierung |
-| buffer_size | int | Die minimale Größe des Puffers in Bytes |
-| leave_open | bool | Gibt an, ob der zugrunde liegende Stream nach dem Entsorgen des aktuellen [StreamWriter](../)-Objekts offen bleiben soll |
+| buffer_size | int | Die minimale Größe des Puffers in Byte |
+| leave_open | bool | Gibt an, ob der zugrunde liegende Stream nach der Freigabe des aktuellen [StreamWriter](../)-Objekts offen bleiben soll |
 
 ## Siehe auch
 
@@ -79,7 +79,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 ## StreamWriter::StreamWriter(const String\&) constructor
 
 
-Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei UTF-8-Kodierung und ein Puffer mit einer Standardgröße von 1024 Bytes verwendet werden.
+Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei UTF‑8‑Kodierung und ein Puffer mit einer Standardgröße von 1024 Byte verwendet werden.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path)
@@ -99,7 +99,7 @@ System::IO::StreamWriter::StreamWriter(const String &path)
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&, int) constructor
 
 
-Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei die angegebene Kodierung und Puffergröße verwendet werden. Ein Parameter gibt an, ob die Daten an die Datei angehängt oder die Datei überschrieben werden soll.
+Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei die angegebene Kodierung und Puffergröße verwendet werden. Ein Parameter gibt an, ob die Daten an die Datei angehängt werden sollen oder die Datei überschrieben werden soll.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding, int buffer_size)
@@ -123,7 +123,7 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&) constructor
 
 
-Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei die angegebene Kodierung und ein Puffer mit einer Standardgröße von 1024 Bytes verwendet werden. Ein Parameter gibt an, ob die Daten an die Datei angehängt oder die Datei überschrieben werden soll.
+Erstellt eine Instanz des [StreamWriter](../)-Objekts, das Zeichen in die angegebene Datei schreibt, wobei die angegebene Kodierung und ein Puffer mit einer Standardgröße von 1024 Byte verwendet werden. Ein Parameter gibt an, ob die Daten an die Datei angehängt werden sollen oder die Datei überschrieben werden soll.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding=System::Text::Encoding::get_UTF8Unmarked())

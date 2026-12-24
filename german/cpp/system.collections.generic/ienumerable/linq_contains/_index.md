@@ -4,7 +4,7 @@ linktitle: "LINQ_Contains"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Contains Methode. Bestimmt, ob eine Sequenz einen angegebenen Wert in C++ enthält."
 type: docs
-weight: 1100
+weight: 1200
 url: /de/cpp/system.collections.generic/ienumerable/linq_contains/
 ---
 ## IEnumerable::LINQ_Contains method
@@ -23,7 +23,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Contains(T value)
 
 ### ReturnValue
 
-true, wenn die Sequenz den angegebenen Wert enthält, andernfalls false.
+Wahr, wenn die Sequenz den angegebenen Wert enthält, andernfalls falsch.
 
 ## Siehe auch
 

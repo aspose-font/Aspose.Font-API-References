@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_respo
 ## SoapDocumentMethodAttribute::set_ResponseNamespace method
 
 
-Legt den Namensraum fest, der mit der SOAP-Antwort verknüpft ist.
+Setzt den Namespace, der mit der SOAP-Antwort verknüpft ist.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ResponseNamespace(String value)

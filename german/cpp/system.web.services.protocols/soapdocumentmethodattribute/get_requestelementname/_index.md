@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestElementName Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestElementName method"
 linktitle: "get_RequestElementName"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestElementName Methode. Gibt den Namen des XML-Elements zurück, das mit der SOAP-Anforderung verknüpft ist und das in einer Servicebeschreibung als Operation in C++ definiert wird."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestElementName method. Gibt den Namen des XML-Elements zurück, das mit der SOAP-Anforderung verknüpft ist und in einer Servicebeschreibung als Operation in C++ definiert wird."
 type: docs
 weight: 600
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_requestelementname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_reque
 ## SoapDocumentMethodAttribute::get_RequestElementName method
 
 
-Gibt den Namen des XML-Elements zurück, das mit der SOAP-Anforderung verknüpft ist und in einer Servicebeschreibung als Operation definiert wird.
+Liefert den Namen des XML-Elements, das mit der SOAP-Anforderung verknüpft ist und in einer Servicebeschreibung als Operation definiert wird.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestElementName()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Reques
 
 ### ReturnValue
 
-Der Name des XML-Elements, das mit der SOAP-Anforderung verknüpft ist und das in einer Servicebeschreibung als Operation definiert wird.
+Der Name des XML-Elements, das mit der SOAP-Anforderung verknüpft ist und in einer Servicebeschreibung als Operation definiert wird.
 
 ## Siehe auch
 

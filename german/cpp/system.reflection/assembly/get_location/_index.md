@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::get_Location Methode"
+title: "System::Reflection::Assembly::get_Location-Methode"
 linktitle: "get_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::get_Location Methode. Gibt den Speicherort der Assembly zurück. Nicht in C++ implementiert."
+description: "System::Reflection::Assembly::get_Location-Methode. Gibt den Speicherort der Assembly zurück. Nicht in C++ implementiert."
 type: docs
 weight: 400
 url: /de/cpp/system.reflection/assembly/get_location/

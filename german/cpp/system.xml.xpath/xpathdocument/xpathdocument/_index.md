@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathDocument::XPathDocument Konstruktor"
 linktitle: "XPathDocument"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathDocument::XPathDocument Konstruktor. Initialisiert eine neue Instanz der XPathDocument-Klasse aus den XML-Daten im angegebenen Stream-Objekt in C++."
+description: "System::Xml::XPath::XPathDocument::XPathDocument Konstruktor. Initialisiert eine neue Instanz der XPathDocument‑Klasse aus den XML‑Daten im angegebenen Stream‑Objekt in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.xpath/xpathdocument/xpathdocument/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathdocument/xpathdocument/
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::Stream\>\&) constructor
 
 
-Initialisiert eine neue Instanz der [XPathDocument](../)-Klasse aus den XML-Daten im angegebenen Stream-Objekt.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten im angegebenen Stream‑Objekt.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &stream)
@@ -19,7 +19,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | const SharedPtr\<IO::Stream\>\& | Das Stream-Objekt, das die XML-Daten enthält. |
+| Stream | const SharedPtr\<IO::Stream\>\& | Das Stream‑Objekt, das die XML‑Daten enthält. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::TextReader\>\&) constructor
 
 
-Initialisiert eine neue Instanz der [XPathDocument](../)-Klasse aus den XML-Daten, die im angegebenen TextReader-Objekt enthalten sind.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten, die im angegebenen TextReader‑Objekt enthalten sind.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader> &textReader)
@@ -40,7 +40,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| textReader | const SharedPtr\<IO::TextReader\>\& | Das TextReader-Objekt, das die XML-Daten enthält. |
+| textReader | const SharedPtr\<IO::TextReader\>\& | Das TextReader‑Objekt, das die XML‑Daten enthält. |
 
 ## Siehe auch
 
@@ -52,7 +52,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader>
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XPathDocument](../) aus den XML-Daten, die im angegebenen [XmlReader](../../../system.xml/xmlreader/) Objekt enthalten sind.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten, die im angegebenen [XmlReader](../../../system.xml/xmlreader/)‑Objekt enthalten sind.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader)
@@ -61,7 +61,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| reader | const SharedPtr\<XmlReader\>\& | Das [XmlReader](../../../system.xml/xmlreader/) Objekt, das die XML-Daten enthält. |
+| reader | const SharedPtr\<XmlReader\>\& | Das [XmlReader](../../../system.xml/xmlreader/)‑Objekt, das die XML‑Daten enthält. |
 
 ## Siehe auch
 
@@ -73,7 +73,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&, XmlSpace) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XPathDocument](../) aus den XML-Daten, die im angegebenen [XmlReader](../../../system.xml/xmlreader/) Objekt enthalten sind, mit der angegebenen Leerzeichenbehandlung.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten, die im angegebenen [XmlReader](../../../system.xml/xmlreader/)‑Objekt mit der angegebenen Leerzeichenbehandlung enthalten sind.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader, XmlSpace space)
@@ -82,8 +82,8 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| reader | const SharedPtr\<XmlReader\>\& | Das [XmlReader](../../../system.xml/xmlreader/) Objekt, das die XML-Daten enthält. |
-| space | XmlSpace | Ein [XmlSpace](../../../system.xml/xmlspace/) Objekt. |
+| reader | const SharedPtr\<XmlReader\>\& | Das [XmlReader](../../../system.xml/xmlreader/)‑Objekt, das die XML‑Daten enthält. |
+| space | XmlSpace | Ein [XmlSpace](../../../system.xml/xmlspace/)‑Objekt. |
 
 ## Siehe auch
 
@@ -96,7 +96,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const String\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XPathDocument](../) aus den XML-Daten in der angegebenen Datei.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten in der angegebenen Datei.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
@@ -105,7 +105,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const String\& | Der Pfad der Datei, die die XML-Daten enthält. |
+| uri | const String\& | Der Pfad der Datei, die die XML‑Daten enthält. |
 
 ## Siehe auch
 
@@ -116,7 +116,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 ## XPathDocument::XPathDocument(const String\&, XmlSpace) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XPathDocument](../) aus den XML-Daten in der angegebenen Datei mit der angegebenen Leerzeichenbehandlung.
+Initialisiert eine neue Instanz der [XPathDocument](../)‑Klasse aus den XML‑Daten in der angegebenen Datei mit der angegebenen Leerzeichenbehandlung.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace space)
@@ -125,8 +125,8 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace spa
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| uri | const String\& | Der Pfad der Datei, die die XML-Daten enthält. |
-| space | XmlSpace | Ein [XmlSpace](../../../system.xml/xmlspace/) Objekt. |
+| uri | const String\& | Der Pfad der Datei, die die XML‑Daten enthält. |
+| space | XmlSpace | Ein [XmlSpace](../../../system.xml/xmlspace/)‑Objekt. |
 
 ## Siehe auch
 

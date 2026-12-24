@@ -24,7 +24,6 @@ virtual void System::Xml::XPath::XPathNavigator::SetTypedValue(SharedPtr<Object>
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

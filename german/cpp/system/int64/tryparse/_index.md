@@ -46,7 +46,7 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 ## Int64::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int64_t\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die String-Darstellung einer Zahl enthält, in das entsprechende 64-Bit-Vorzeichen-Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende 64‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static bool System::Int64::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, int64_t &result)
@@ -55,14 +55,14 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
-| result | int64_t\& | Die Referenz auf eine 64‑Bit vorzeichenbehaftete Integer‑Variable, in die das Ergebnis der Konvertierung geschrieben wird. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettendarstellung einer Zahl angibt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Ergebnis | int64_t\& | Die Referenz auf eine 64‑Bit vorzeichenbehaftete Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, sonst – falsch.
+True, wenn die Konvertierung erfolgreich war, sonst - false.
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 ## Int64::TryParse(const String\&, int64_t\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die String-Darstellung einer Zahl enthält, in das entsprechende 64-Bit-Vorzeichen-Integer.
+Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende 64‑Bit‑vorzeichenbehaftete Integer.
 
 ```cpp
 static bool System::Int64::TryParse(const String &value, int64_t &result)
@@ -101,12 +101,12 @@ static bool System::Int64::TryParse(const String &value, int64_t &result)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| result | int64_t\& | Die Referenz auf eine 64‑Bit vorzeichenbehaftete Integer‑Variable, in die das Ergebnis der Konvertierung geschrieben wird. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Ergebnis | int64_t\& | Die Referenz auf eine 64‑Bit vorzeichenbehaftete Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, sonst – falsch.
+True, wenn die Konvertierung erfolgreich war, sonst - false.
 
 ## Siehe auch
 

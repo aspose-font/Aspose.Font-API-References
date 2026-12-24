@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::AssemblyConstants::Title Feld"
-linktitle: "Title"
+title: "Aspose::Font::AssemblyConstants::Title-Feld"
+linktitle: "Titel"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie das Feld Title der Klasse Aspose::Font::AssemblyConstants in C++."
+description: "Wie man das Title-Feld der Klasse Aspose::Font::AssemblyConstants in C++ verwendet."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font/assemblyconstants/title/

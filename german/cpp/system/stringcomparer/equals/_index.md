@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::Equals Methode"
-linktitle: "Gleich"
+title: "System::StringComparer::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::Equals Methode. Prüft, ob zwei Zeichenketten mit den aktuellen Einstellungen in C++ gleich sind."
+description: "System::StringComparer::Equals-Methode. Prüft, ob zwei Zeichenketten unter Verwendung der aktuellen Einstellungen in C++ gleich sind."
 type: docs
 weight: 900
 url: /de/cpp/system/stringcomparer/equals/
@@ -19,8 +19,8 @@ virtual bool System::StringComparer::Equals(String x, String y) const override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | String | LHS Zeichenkettenwert. |
-| y | String | RHS Zeichenkettenwert. |
+| x | String | Wert der linken Zeichenkette (LHS). |
+| y | String | Wert der rechten Zeichenkette (RHS). |
 
 ### ReturnValue
 

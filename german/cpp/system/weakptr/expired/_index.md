@@ -1,8 +1,8 @@
 ---
 title: "System::WeakPtr::expired Methode"
-linktitle: "abgelaufen"
+linktitle: "expired"
 second_title: "Aspose.Font für C++"
-description: "System::WeakPtr::expired Methode. Prüft, ob das referenzierte Objekt bereits in C++ gelöscht wurde."
+description: "System::WeakPtr::expired Methode. Prüft, ob das referenzierte Objekt bereits gelöscht wurde in C++."
 type: docs
 weight: 200
 url: /de/cpp/system/weakptr/expired/
@@ -10,7 +10,7 @@ url: /de/cpp/system/weakptr/expired/
 ## WeakPtr::expired method
 
 
-Überprüft, ob das referenzierte Objekt bereits gelöscht wurde.
+Prüft, ob das referenzierte Objekt bereits gelöscht wurde.
 
 ```cpp
 bool System::WeakPtr<T>::expired() const

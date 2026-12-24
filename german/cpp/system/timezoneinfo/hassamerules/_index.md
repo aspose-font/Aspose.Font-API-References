@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::HasSameRules Methode"
 linktitle: "HasSameRules"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::HasSameRules Methode. Prüft, ob die aktuelle und eine andere Zeitzone dieselben Anpassungsregeln in C++ haben."
+description: "System::TimeZoneInfo::HasSameRules Methode. Prüft, ob die aktuelle und eine andere Zeitzone dieselben Anpassungsregeln haben in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system/timezoneinfo/hassamerules/
@@ -19,7 +19,7 @@ bool System::TimeZoneInfo::HasSameRules(const TimeZoneInfoPtr &other) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const TimeZoneInfoPtr\& | Zeitzoneninformationen. |
+| anderes | const TimeZoneInfoPtr\& | Zeitzoneninformationen. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplValueType::Add-Methode"
-linktitle: "Add"
+title: "System::Collections::IListImplValueType::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListImplValueType::Add-Methode. Fügt ein Element am Ende der Liste hinzu in C++."
+description: "System::Collections::IListImplValueType::Add Methode. Fügt ein Element am Ende der Liste in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/ilistimplvaluetype/add/

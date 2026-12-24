@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetCreationTimeUtc Methode"
 linktitle: "GetCreationTimeUtc"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::GetCreationTimeUtc Methode. Gibt die Erstellungszeit des angegebenen Elements als UTC‑Zeit in C++ zurück."
+description: "System::IO::Directory::GetCreationTimeUtc Methode. Gibt die Erstellungszeit der angegebenen Entität als UTC-Zeit in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.io/directory/getcreationtimeutc/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/getcreationtimeutc/
 ## Directory::GetCreationTimeUtc method
 
 
-Gibt die Erstellungszeit der angegebenen Entität als UTC‑Zeit zurück.
+Gibt die Erstellungszeit der angegebenen Entität als UTC-Zeit zurück.
 
 ```cpp
 static DateTime System::IO::Directory::GetCreationTimeUtc(const String &path)
@@ -23,7 +23,7 @@ static DateTime System::IO::Directory::GetCreationTimeUtc(const String &path)
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)‑Objekt, das die Erstellungszeit des angegebenen Elements als UTC‑Zeit darstellt
+Ein [DateTime](../../../system/datetime/)-Objekt, das die Erstellungszeit des angegebenen Elements als UTC-Zeit darstellt
 
 ## Siehe auch
 

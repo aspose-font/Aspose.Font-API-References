@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_default/
 ## Encoding::get_Default method
 
 
-Liefert die Standardkodierung.
+Liefert die Standard‑Kodierung.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Default()

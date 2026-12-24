@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_fragment/
 ## Uri::get_Fragment method
 
 
-Gibt das maskierte URI‑Fragment zurück.
+Gibt das escaped URI‑Fragment zurück.
 
 ```cpp
 String System::Uri::get_Fragment() const

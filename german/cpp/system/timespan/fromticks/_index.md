@@ -19,7 +19,7 @@ static constexpr TimeSpan System::TimeSpan::FromTicks(int64_t ticks)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ticks | int64_t | Das Zeitintervall ausgedrückt als Anzahl von 100‑Nanosekunden‑Intervallen. |
+| ticks | int64_t | Das Zeitintervall ausgedrückt als die Anzahl von 100-Nanosekunden-Intervallen. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Ein neues [TimeSpan](../)-Objekt, das das angegebene Intervall darstellt.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

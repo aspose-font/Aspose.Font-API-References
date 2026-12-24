@@ -1,10 +1,10 @@
 ---
 title: "System::Array::Reverse method"
-linktitle: "Reverse"
+linktitle: "Umkehren"
 second_title: "Aspose.Font für C++"
 description: "System::Array::Reverse method. Kehrt die Elemente im angegebenen Array in C++ um."
 type: docs
-weight: 5700
+weight: 5900
 url: /de/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -40,8 +40,8 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Ziel-Array |
-| startIndex | int | Index im Array, an dem der umzukehrende Bereich beginnt |
-| count | int | Die Größe des umzukehrenden Bereichs |
+| startIndex | int | [Index](../../index/) im Array, an dem der umzukehrende Bereich beginnt |
+| Anzahl | int | Die Größe des umzukehrenden Bereichs |
 
 ## Siehe auch
 

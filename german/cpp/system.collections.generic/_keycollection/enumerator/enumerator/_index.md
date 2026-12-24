@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator Konstruktor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator Konstruktor. Erstellt einen Schlüssel-Enumerator für das angegebene Wörterbuch in C++."
+description: "System::Collections::Generic::_KeyCollection::Enumerator::Enumerator Konstruktor. Erstellt einen Schlüssel‑Enumerator für das angegebene Wörterbuch in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/_keycollection/enumerator/enumerator/

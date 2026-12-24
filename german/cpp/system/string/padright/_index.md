@@ -1,16 +1,16 @@
 ---
-title: "System::String::PadRight-Methode"
+title: "Methode System::String::PadRight"
 linktitle: "PadRight"
 second_title: "Aspose.Font für C++"
-description: "System::String::PadRight-Methode. Fügt rechts an der ursprünglichen Zeichenkette Auffüllzeichen in C++ hinzu."
+description: "Methode System::String::PadRight. Fügt rechts an der ursprünglichen Zeichenkette Auffüllzeichen in C++ hinzu."
 type: docs
-weight: 3600
+weight: 3700
 url: /de/cpp/system/string/padright/
 ---
 ## String::PadRight method
 
 
-Fügt rechts von der ursprünglichen Zeichenkette Auffüllung hinzu.
+Fügt rechts vom ursprünglichen String Auffüllzeichen hinzu.
 
 ```cpp
 String System::String::PadRight(int totalWidth, char_t c=u' ') const
@@ -28,7 +28,6 @@ String System::String::PadRight(int totalWidth, char_t c=u' ') const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::idx_get-Methode"
+title: "System::Collections::Generic::BaseDictionary::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::idx_get-Methode. Schlüsselbasierte Getter-Funktion in C++."
+description: "System::Collections::Generic::BaseDictionary::idx_get Methode. Schlüsselbasierte Getter-Funktion in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.generic/basedictionary/idx_get/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/idx_get/
 ## BaseDictionary::idx_get method
 
 
-Schlüsselbasierte Getter-Funktion.
+Schlüsselbasierte Getter‑Funktion.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t &key) const override
@@ -19,11 +19,11 @@ mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const key_t\& | Schlüssel, um den Wert abzurufen. |
+| Schlüssel | const key_t\& | Schlüssel, um den Wert zu erhalten. |
 
 ### ReturnValue
 
-Kopie des Elements an der Position **key**.
+Kopie des Elements an **key** Position.
 
 ## Siehe auch
 

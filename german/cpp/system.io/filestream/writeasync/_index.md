@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::WriteAsync-Methode"
+title: "System::IO::FileStream::WriteAsync Methode"
 linktitle: "WriteAsync"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileStream::WriteAsync-Methode. Schreibt asynchron eine Sequenz von Bytes in den aktuellen Stream, verschiebt die aktuelle Position innerhalb dieses Streams um die Anzahl der geschriebenen Bytes und überwacht Abbruchanforderungen in C++."
+description: "System::IO::FileStream::WriteAsync Methode. Schreibt asynchron eine Sequenz von Bytes in den aktuellen Stream, verschiebt die aktuelle Position innerhalb dieses Streams um die Anzahl der geschriebenen Bytes und überwacht Abbruchanforderungen in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/filestream/writeasync/
@@ -19,9 +19,9 @@ TaskPtr System::IO::FileStream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int3
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält. |
-| Offset | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt. |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält. |
+| Versatz | int32_t | Ein nullbasierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt. |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich. |
 | cancellationToken | const Threading::CancellationToken\& | Das Token, das auf Abbruchanforderungen überwacht wird. |
 
 ### ReturnValue

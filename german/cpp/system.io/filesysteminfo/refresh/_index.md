@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::Refresh Methode"
-linktitle: "Aktualisieren"
+title: "System::IO::FileSystemInfo::Refresh-Methode"
+linktitle: "Refresh"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::Refresh Methode. Aktualisiert den Zustand des aktuellen Objekts in C++."
+description: "System::IO::FileSystemInfo::Refresh-Methode. Aktualisiert den Zustand des aktuellen Objekts in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/filesysteminfo/refresh/

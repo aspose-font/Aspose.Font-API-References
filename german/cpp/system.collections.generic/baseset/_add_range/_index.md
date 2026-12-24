@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/baseset/_add_range/
 ## BaseSet::_add_range method
 
 
-C++-spezifisch.
+C++‑spezifisch.
 
 ```cpp
 void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initializer_list<T> list)
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initialize
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Liste | std::initializer_list\<T\> | Bereich, der in den Container eingefügt werden soll. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) zum Einfügen in den Container. |
 
 ## Siehe auch
 

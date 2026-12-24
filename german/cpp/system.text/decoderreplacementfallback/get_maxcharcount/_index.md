@@ -19,7 +19,7 @@ virtual int System::Text::DecoderReplacementFallback::get_MaxCharCount() const o
 
 ### ReturnValue
 
-Länge des Ersetzungsstrings.
+Länge der Ersetzungszeichenfolge.
 
 ## Siehe auch
 

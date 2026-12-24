@@ -30,7 +30,7 @@ Ein Iterator, der auf das erste Element (falls vorhanden) der Sammlung zeigt
 ## IEnumerable::begin() const method
 
 
-Gibt einen Iterator zurück, der auf das erste Element (falls vorhanden) der const‑qualifizierten Instanz der Sammlung zeigt.
+Gibt einen Iterator zurück, der auf das erste Element (falls vorhanden) der const-qualifizierten Instanz der Sammlung zeigt.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
 
 ### ReturnValue
 
-Ein Iterator, der auf das erste Element (falls vorhanden) der const-qualifizierten Instanz der Sammlung zeigt
+Ein Iterator, der auf das erste Element (falls vorhanden) der const‑qualifizierten Instanz der Sammlung zeigt
 
 ## Siehe auch
 

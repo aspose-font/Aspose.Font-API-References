@@ -19,7 +19,7 @@ virtual int64_t System::IO::BinaryReader::ReadInt64()
 
 ### ReturnValue
 
-Ein 64‑Bit‑Ganzzahlwert gelesen
+Ein gelesener 64‑Bit‑Ganzzahlwert
 
 ## Siehe auch
 

@@ -2,9 +2,9 @@
 title: "Aspose::Font::MeteredCountService::MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL Feld"
 linktitle: "MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL der Klasse Aspose::Font::MeteredCountService in C++ verwendet."
+description: "Wie verwendet man das Feld MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL der Klasse Aspose::Font::MeteredCountService in C++."
 type: docs
-weight: 1100
+weight: 1600
 url: /de/cpp/aspose.font/meteredcountservice/max_upload_fail_reset_time_interval/
 ---
 ## MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL field

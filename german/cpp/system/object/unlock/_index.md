@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Unlock method"
-linktitle: "Entsperren"
+title: "System::Object::Unlock-Methode"
+linktitle: "Unlock"
 second_title: "Aspose.Font für C++"
-description: "System::Object::Unlock method. Implementiert das Entsperren der C# lock()-Anweisung. Direkt aufrufen oder das LockContext-Wächterobjekt in C++ verwenden."
+description: "System::Object::Unlock-Methode. Implementiert das Entsperren der C# lock()-Anweisung. Direkt aufrufen oder das LockContext-Wächterobjekt in C++ verwenden."
 type: docs
 weight: 1900
 url: /de/cpp/system/object/unlock/

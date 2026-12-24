@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::set_UseShellExecute Methode"
+title: "System::Diagnostics::ProcessStartInfo::set_UseShellExecute-Methode"
 linktitle: "set_UseShellExecute"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::set_UseShellExecute Methode. Setzt die UseShellExecute-Eigenschaft in C++."
+description: "System::Diagnostics::ProcessStartInfo::set_UseShellExecute-Methode. Legt die UseShellExecute-Eigenschaft in C++ fest."
 type: docs
 weight: 1800
 url: /de/cpp/system.diagnostics/processstartinfo/set_useshellexecute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/set_useshellexecute/
 ## ProcessStartInfo::set_UseShellExecute method
 
 
-Setzt die UseShellExecute-Eigenschaft.
+Setzt UseShellExecute-Eigenschaft.
 
 ```cpp
 void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | Wenn true, wird die Shell zum Ausführen des Prozesses verwendet, andernfalls false. |
+| Wert | bool | Wenn true, wird die Shell zum Ausführen des Prozesses verwendet, sonst false. |
 
 ## Siehe auch
 

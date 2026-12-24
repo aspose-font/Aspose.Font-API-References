@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assemblyname/get_name/
 ## AssemblyName::get_Name method
 
 
-Liefert den Namen der Assembly.
+Gibt den Namen der Assembly zurück.
 
 ```cpp
 String System::Reflection::AssemblyName::get_Name()

@@ -1,10 +1,10 @@
 ---
-title: "System::Text::Encoding::Ptr Typedef"
+title: "System::Text::Encoding::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::Ptr Typedef. RTTI in C++."
+description: "System::Text::Encoding::Ptr typedef. RTTI in C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /de/cpp/system.text/encoding/ptr/
 ---
 ## Ptr typedef

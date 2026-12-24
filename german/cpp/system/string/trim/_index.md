@@ -1,10 +1,10 @@
 ---
 title: "System::String::Trim-Methode"
-linktitle: "Trim"
+linktitle: "Trimmen"
 second_title: "Aspose.Font für C++"
 description: "System::String::Trim-Methode. Entfernt alle Leerzeichenzeichen sowohl am Anfang als auch am Ende der Zeichenkette in C++."
 type: docs
-weight: 5800
+weight: 5900
 url: /de/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -23,7 +23,6 @@ String System::String::Trim() const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Entfernungsergebnis.
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

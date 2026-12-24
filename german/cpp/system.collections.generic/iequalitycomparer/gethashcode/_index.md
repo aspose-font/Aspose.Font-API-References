@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IEqualityComparer::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::IEqualityComparer::GetHashCode Methode. Gibt den Hashcode für ein Objekt in C++ zurück."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-Gibt den Hashcode für ein Objekt zurück.
+Ermittelt den Hashcode für ein Objekt.
 
 ```cpp
 virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T obj) const =0
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IEqualityComparer<T>::GetHashCode(T ob
 
 ### ReturnValue
 
-Hashcode für **obj** berechnet.
+Hashcode berechnet für **obj**.
 
 ## Siehe auch
 

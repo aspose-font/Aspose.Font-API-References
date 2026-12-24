@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::WriteAllLines-Methode"
+title: "System::IO::File::WriteAllLines Methode"
 linktitle: "WriteAllLines"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::WriteAllLines-Methode. Erstellt eine neue Textdatei oder überschreibt die vorhandene und schreibt alle Zeichenketten aus dem angegebenen Zeichenketten‑Array in die Datei, jede Zeichenkette in einer neuen Zeile, unter Verwendung der angegebenen Kodierung in C++."
+description: "System::IO::File::WriteAllLines Methode. Erstellt eine neue Textdatei oder überschreibt die vorhandene und schreibt alle Zeichenketten aus dem angegebenen Zeichenketten‑Array in die Datei, jede Zeichenkette in einer neuen Zeile, unter Verwendung der angegebenen Kodierung in C++."
 type: docs
 weight: 3600
 url: /de/cpp/system.io/file/writealllines/
@@ -19,8 +19,8 @@ static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Die Datei, die erstellt oder überschrieben werden soll |
-| Inhalte | const ArrayPtr\<String\>\& | Ein Zeichenketten‑Array |
+| Pfad | const String\& | Die zu erstellende oder zu überschreibende Datei |
+| Inhalt | const ArrayPtr\<String\>\& | Ein Zeichenketten-Array |
 | encoding | const EncodingPtr\& | Die zu verwendende Zeichenkodierung |
 
 ## Siehe auch
@@ -43,8 +43,8 @@ static void System::IO::File::WriteAllLines(const String &path, const SharedPtr<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Die Datei, die erstellt oder überschrieben werden soll |
-| Inhalte | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Eine aufzählbare Sammlung von Zeichenketten |
+| Pfad | const String\& | Die zu erstellende oder zu überschreibende Datei |
+| Inhalt | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Eine aufzählbare Sammlung von Zeichenketten |
 | encoding | const EncodingPtr\& | Die zu verwendende Zeichenkodierung |
 
 ## Siehe auch

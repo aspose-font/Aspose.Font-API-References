@@ -2,7 +2,7 @@
 title: "System::Nullable::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
-description: "System::Nullable::ValueType typedef. Ein Alias für einen Typ des von dieser Klasse in C++ dargestellten Wertes."
+description: "System::Nullable::ValueType typedef. Ein Alias für einen Typ des von dieser Klasse dargestellten Werts in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system/nullable/valuetype/

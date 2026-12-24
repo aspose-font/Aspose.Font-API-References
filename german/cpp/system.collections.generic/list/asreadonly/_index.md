@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::AsReadOnly Methode"
+title: "System::Collections::Generic::List::AsReadOnly-Methode"
 linktitle: "AsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::AsReadOnly Methode. Gibt eine schreibgeschützte Referenz auf diese Sammlung in C++ zurück."
+description: "System::Collections::Generic::List::AsReadOnly-Methode. Gibt eine schreibgeschützte Referenz auf diese Sammlung in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/list/asreadonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/asreadonly/
 ## List::AsReadOnly method
 
 
-Erhält eine schreibgeschützte Referenz auf diese Sammlung.
+Gibt eine schreibgeschützte Referenz auf diese Sammlung zurück.
 
 ```cpp
 SharedPtr<System::Collections::ObjectModel::ReadOnlyCollection<T>> System::Collections::Generic::List<T>::AsReadOnly()

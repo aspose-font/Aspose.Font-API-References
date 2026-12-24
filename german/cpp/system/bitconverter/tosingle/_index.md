@@ -2,7 +2,7 @@
 title: "System::BitConverter::ToSingle Methode"
 linktitle: "ToSingle"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::ToSingle Methode. Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single‑Precision‑Gleitkommawert in C++."
+description: "System::BitConverter::ToSingle Methode. Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single-precision Gleitkommawert in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system/bitconverter/tosingle/
@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/tosingle/
 ## BitConverter::ToSingle(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single-precision Gleitkommawert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single-precision-Floating-Point-Wert.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Single‑Precision‑Gleitkommawert, der aus der Konvertierung resultiert
+Single-precision Gleitkommawert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Single‑Precision‑Gleitkommawert, der aus der Konvertierung resultiert
 ## BitConverter::ToSingle(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single-precision Gleitkommawert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen single-precision-Floating-Point-Wert.
 
 ```cpp
 static float System::BitConverter::ToSingle(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,11 +45,11 @@ static float System::BitConverter::ToSingle(const System::Details::ArrayView<uin
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Single‑Precision‑Gleitkommawert, der aus der Konvertierung resultiert
+Single-precision Gleitkommawert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 

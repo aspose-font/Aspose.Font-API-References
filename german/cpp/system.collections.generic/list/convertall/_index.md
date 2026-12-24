@@ -19,7 +19,7 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 | Parameter | Beschreibung |
 | --- | --- |
-| OutputType | Ausgabetyp des Listenelements. |
+| OutputType | Ausgabetyp der Listenelemente. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -32,7 +32,6 @@ Eine neu erstellte Liste konvertierter Elemente.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

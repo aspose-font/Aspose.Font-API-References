@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/keycollection/
 ## KeyCollection typedef
 
 
-Schlüssel‑Sammlungstyp.
+Typ der Schlüsselsammlung.
 
 ```cpp
 typedef ICollection<TKey> System::Collections::Generic::SortedDictionary< TKey, TValue >::KeyCollection

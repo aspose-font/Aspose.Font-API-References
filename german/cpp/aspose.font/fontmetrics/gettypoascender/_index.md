@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontMetrics::GetTypoAscender Methode"
 linktitle: "GetTypoAscender"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::GetTypoAscender Methode. Gibt den Descender für eine bestimmte Font-Größe in C++ zurück."
+description: "Aspose::Font::FontMetrics::GetTypoAscender Methode. Gibt den Descender für eine bestimmte Schriftgröße in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/aspose.font/fontmetrics/gettypoascender/

@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToSingle Methode"
+title: "System::IConvertible::ToSingle-Methode"
 linktitle: "ToSingle"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToSingle Methode. Konvertiert den Wert dieser Instanz in eine äquivalente einfach‑präzise Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToSingle-Methode. Konvertiert den Wert dieser Instanz in eine entsprechende single‑Precision‑Gleitkommazahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system/iconvertible/tosingle/
@@ -23,7 +23,7 @@ virtual float System::IConvertible::ToSingle(System::SharedPtr<System::IFormatPr
 
 ### ReturnValue
 
-Eine einfach‑präzise Gleitkommazahl, die dem Wert dieser Instanz entspricht.
+Eine single‑Precision‑Gleitkommazahl, die dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontenvironment/get_cffcommonfontssettings/
 ## FontEnvironment::get_CffCommonFontsSettings method
 
 
-Allgemeine Einstellungen für CFF-Schriften.
+Einstellungen, die für CFF-Schriften üblich sind.
 
 ```cpp
 static System::SharedPtr<Cff::CffFontsSettings> Aspose::Font::FontEnvironment::get_CffCommonFontsSettings()

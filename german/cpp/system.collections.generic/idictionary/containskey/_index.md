@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::ContainsKey Methode"
+title: "System::Collections::Generic::IDictionary::ContainsKey-Methode"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::ContainsKey Methode. Prüft, ob der Container einen Schlüssel in C++ enthält."
+description: "System::Collections::Generic::IDictionary::ContainsKey-Methode. Prüft, ob der Container in C++ einen Schlüssel enthält."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/idictionary/containskey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/containskey/
 ## IDictionary::ContainsKey method
 
 
-Prüft, ob der Container den Schlüssel enthält.
+Überprüft, ob der Container den Schlüssel enthält.
 
 ```cpp
 virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKey(const TKey &key) const =0
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKe
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Schlüssel zum Suchen. |
+| Schlüssel | const TKey\& | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 

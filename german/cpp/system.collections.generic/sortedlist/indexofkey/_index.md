@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::IndexOfKey‑Methode"
+title: "System::Collections::Generic::SortedList::IndexOfKey Methode"
 linktitle: "IndexOfKey"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::IndexOfKey‑Methode. Sucht nach einem bestimmten Schlüssel in C++."
+description: "System::Collections::Generic::SortedList::IndexOfKey Methode. Sucht nach einem bestimmten Schlüssel in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/sortedlist/indexofkey/
@@ -19,11 +19,11 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfKey(TKey key)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | TKey | Schlüssel zum Suchen. |
+| Schlüssel | TKey | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 
-Index des angegebenen Schlüssels oder -1, falls nicht gefunden.
+Index des angegebenen Schlüssels oder -1, wenn nicht gefunden.
 
 ## Siehe auch
 

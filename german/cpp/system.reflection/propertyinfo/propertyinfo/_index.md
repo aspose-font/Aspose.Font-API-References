@@ -37,7 +37,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-Konstruktor. Eigenschaft mit nur non-const Getter.
+Konstruktor. Eigenschaft mit nur nicht-konstantem Getter.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -64,7 +64,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(bool), bool(ClassType::*)() const) constructor
 
 
-Konstruiert boolesche Property-Informationen aus einer Klasse mit const-Getter.
+Erstellt Informationen zur booleschen Eigenschaft aus Klasse mit konstantem Getter.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(bool), bool(ClassType::*get_prop_method)() const)
@@ -90,7 +90,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(bool), bool(ClassType::*)()) constructor
 
 
-Erstellt boolesche Eigenschaftsinformationen.
+Erstellt Informationen zur booleschen Eigenschaft.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(bool), bool(ClassType::*get_prop_method)())
@@ -116,7 +116,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) constructor
 
 
-Konstruiert int64_t-Property-Informationen aus einer Klasse mit const-Getter.
+Erstellt Informationen zur int64_t‑Eigenschaft aus Klasse mit konstantem Getter.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)() const)
@@ -142,7 +142,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) constructor
 
 
-Konstruiert int64_t-Property-Informationen.
+Erstellt Informationen zur int64_t‑Eigenschaft.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)())
@@ -168,7 +168,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) constructor
 
 
-Erstellt die [Decimal](../../../system/decimal/)-Eigenschaftsinformationen aus der Klasse mit const-Getter.
+Konstruiert [Decimal](../../../system/decimal/) Eigenschaftsinformationen aus der Klasse mit const-Getter.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)() const)
@@ -195,7 +195,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)()) constructor
 
 
-Erstellt die [Decimal](../../../system/decimal/)-Eigenschaftsinformationen.
+Konstruiert [Decimal](../../../system/decimal/) Eigenschaftsinformationen.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)())
@@ -222,7 +222,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)() const) constructor
 
 
-Konstruktor. [Nullable](../../../system/nullable/)-Eigenschaft mit nur const-Getter.
+Konstruktor. [Nullable](../../../system/nullable/) Eigenschaft mit nur const-Getter.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)() const)
@@ -250,7 +250,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)()) constructor
 
 
-Konstruktor. [Nullable](../../../system/nullable/)-Eigenschaft mit Setter und Getter.
+Konstruktor. [Nullable](../../../system/nullable/) Eigenschaft mit Setter und Getter.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)())
@@ -306,7 +306,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-Konstruktor. [Object](../../../system/object/)-Eigenschaft mit nur Getter.
+Konstruktor. [Object](../../../system/object/) Eigenschaft mit nur Getter.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -334,7 +334,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::String), System::String(ClassType::*)() const) constructor
 
 
-Erstellt Informationen zur String-Eigenschaft aus einer Klasse mit const Getter.
+Erstellt Informationen zur Zeichenketten‑Eigenschaft aus Klasse mit konstantem Getter.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::String), System::String(ClassType::*get_prop_method)() const)
@@ -360,7 +360,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::String), System::String(ClassType::*)()) constructor
 
 
-Erstellt Informationen zur String-Eigenschaft.
+Erstellt Informationen zur Zeichenketten‑Eigenschaft.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::String), System::String(ClassType::*get_prop_method)())

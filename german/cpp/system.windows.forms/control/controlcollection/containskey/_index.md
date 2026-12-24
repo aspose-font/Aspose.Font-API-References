@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::ContainsKey Methode"
+title: "System::Windows::Forms::Control::ControlCollection::ContainsKey-Methode"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::ContainsKey Methode. Überprüft, ob ein Steuerelement mit einem bestimmten Namen in der Sammlung in C++ vorhanden ist."
+description: "System::Windows::Forms::Control::ControlCollection::ContainsKey-Methode. Prüft, ob ein Steuerelement mit einem bestimmten Namen in der Sammlung in C++ vorhanden ist."
 type: docs
 weight: 600
 url: /de/cpp/system.windows.forms/control/controlcollection/containskey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/containskey/
 ## ControlCollection::ContainsKey method
 
 
-Überprüft, ob ein Steuerelement mit einem bestimmten Namen in der Sammlung vorhanden ist.
+Sucht das benannte Steuerelement in der Sammlung. Optional werden die Sammlungen enthaltener Steuerelemente rekursiv geprüft.
 
 ```cpp
 virtual bool System::Windows::Forms::Control::ControlCollection::ContainsKey(System::String key) const

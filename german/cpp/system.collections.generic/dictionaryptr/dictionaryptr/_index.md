@@ -24,7 +24,7 @@ System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr()
 ## DictionaryPtr::DictionaryPtr(const SharedPtr\<Dictionary\<T, V\>\>\&) constructor
 
 
-Konvertiert den Zeigertyp.
+Konvertiert Zeigertyp.
 
 ```cpp
 System::Collections::Generic::DictionaryPtr<T, V>::DictionaryPtr(const SharedPtr<Dictionary<T, V>> &obj)

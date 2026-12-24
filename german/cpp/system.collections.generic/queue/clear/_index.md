@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Queue::Clear Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Queue::Clear Methode. Löscht alle Elemente in der Warteschlange in C++."
 type: docs

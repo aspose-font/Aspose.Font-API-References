@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::StackTrace::GetFrame Methode"
+title: "System::Diagnostics::StackTrace::GetFrame-Methode"
 linktitle: "GetFrame"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::StackTrace::GetFrame Methode. Gibt den Stack-Frame in C++ zurück."
+description: "System::Diagnostics::StackTrace::GetFrame-Methode. Gibt den Stack-Frame in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.diagnostics/stacktrace/getframe/
@@ -19,7 +19,7 @@ virtual SharedPtr<StackFrame> System::Diagnostics::StackTrace::GetFrame(uint32_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | uint32_t | Stack-Frame-Index, muss zwischen 0 und FrameCount-1 liegen. |
+| Index | uint32_t | Index des Stack-Frames, muss zwischen 0 und FrameCount-1 liegen. |
 
 ### ReturnValue
 

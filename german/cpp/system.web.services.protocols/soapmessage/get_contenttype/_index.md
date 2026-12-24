@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/get_contenttype/
 ## SoapMessage::get_ContentType method
 
 
-Liest einen Wert des 'Content-Type'-Headers.
+Liest den Wert des 'Content-Type'-Headers.
 
 ```cpp
 String System::Web::Services::Protocols::SoapMessage::get_ContentType()

@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertificate Methode"
 linktitle: "get_TrustServerCertificate"
 second_title: "Aspose.Font für C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertificate Methode. Prüft, ob die Verbindung mit einem vertrauenswürdigen Serverzertifikat in C++ geschützt ist."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertificate Methode. Prüft, ob die Verbindung in C++ mithilfe eines vertrauenswürdigen Serverzertifikats geschützt ist."
 type: docs
 weight: 600
 url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_trustservercertificate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_trustservercer
 ## SqlConnectionStringBuilder::get_TrustServerCertificate method
 
 
-Überprüft, ob die Verbindung mit einem vertrauenswürdigen Serverzertifikat geschützt ist.
+Überprüft, ob die Verbindung mittels vertrauenswürdigem Serverzertifikat geschützt ist.
 
 ```cpp
 bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertificate() const
@@ -19,7 +19,7 @@ bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertifi
 
 ### ReturnValue
 
-True, wenn ein vertrauenswürdiges Serverzertifikat bereitgestellt wird, andernfalls false.
+Wahr, wenn ein vertrauenswürdiges Serverzertifikat bereitgestellt wird, andernfalls falsch.
 
 ## Siehe auch
 

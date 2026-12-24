@@ -2,7 +2,7 @@
 title: "System::Array::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font für C++"
-description: "System::Array::get_Length method. Gibt einen 32-Bit-Integer zurück, der die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
+description: "System::Array::get_Length method. Gibt einen 32‑Bit‑Integer zurück, der die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
 type: docs
 weight: 1800
 url: /de/cpp/system/array/get_length/
@@ -13,13 +13,13 @@ url: /de/cpp/system/array/get_length/
 Gibt einen 32‑Bit‑Integer zurück, der die Gesamtzahl aller Elemente in allen Dimensionen des Arrays darstellt.
 
 ```cpp
-int32_t System::Array<T>::get_Length() const
+int32_t System::Array<T>::get_Length() const override
 ```
 
 
 ### ReturnValue
 
-Gesamtzahl aller Elemente in allen Dimensionen
+Methode System::Array::Find. Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats in C++ erfüllt.
 
 ## Siehe auch
 

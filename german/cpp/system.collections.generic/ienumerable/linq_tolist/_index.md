@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ToList method"
+title: "System::Collections::Generic::IEnumerable::LINQ_ToList Methode"
 linktitle: "LINQ_ToList"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ToList method. Erstellt eine List<T> aus einer Sequenz in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_ToList Methode. Erstellt eine List<T> aus einer Sequenz in C++."
 type: docs
-weight: 3000
+weight: 3700
 url: /de/cpp/system.collections.generic/ienumerable/linq_tolist/
 ---
 ## IEnumerable::LINQ_ToList method

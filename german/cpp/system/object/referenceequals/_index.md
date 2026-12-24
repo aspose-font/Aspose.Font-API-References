@@ -43,12 +43,12 @@ bool System::Object::ReferenceEquals(String const &str1, String const &str2)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str1 | String const\& | Erster zu vergleichender String. |
-| str2 | String const\& | Zweiter zu vergleichender String. |
+| str1 | String const\& | Erster String zum Vergleichen. |
+| str2 | String const\& | Zweiter String zum Vergleichen. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -73,7 +73,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 
 ### ReturnValue
 
-Wahr, wenn Zeiger übereinstimmen, sonst falsch.
+Wahr, wenn Zeiger übereinstimmen, andernfalls falsch.
 
 ## Siehe auch
 
@@ -84,7 +84,7 @@ Wahr, wenn Zeiger übereinstimmen, sonst falsch.
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-Vergleicht den Werttyp‑Objekt referenziell mit nullptr.
+Vergleicht ein Werttyp-Objekt referenziell mit nullptr.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -129,7 +129,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-Wahr, wenn Objektadressen übereinstimmen, sonst falsch.
+True, wenn die Objektadressen übereinstimmen, sonst false.
 
 ## Siehe auch
 

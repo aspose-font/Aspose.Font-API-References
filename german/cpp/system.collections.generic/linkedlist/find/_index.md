@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Find Methode"
+title: "System::Collections::Generic::LinkedList::Find-Methode"
 linktitle: "Find"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::Find Methode. Führt eine Vorwärtssuche nach einem Element in der Liste in C++ durch."
+description: "System::Collections::Generic::LinkedList::Find-Methode. Führt eine Vorwärtssuche nach einem Element in der Liste in C++ durch."
 type: docs
 weight: 1600
 url: /de/cpp/system.collections.generic/linkedlist/find/

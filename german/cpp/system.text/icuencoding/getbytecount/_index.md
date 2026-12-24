@@ -40,7 +40,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 ## ICUEncoding::GetByteCount(const char_t *, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Codieren eines Zeichenpuffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Kodieren eines Zeichenpuffers benötigt werden.
 
 ```cpp
 int System::Text::ICUEncoding::GetByteCount(const char_t *chars, int count) override

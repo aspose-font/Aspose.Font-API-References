@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::cbegin Methode"
 linktitle: "cbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::cbegin Methode. Gibt einen Iterator zum ersten const‑qualifizierten Element der Sammlung in C++ zurück."
+description: "System::Collections::Generic::BaseSet::cbegin Methode. Gibt einen Iterator auf das erste const‑qualifizierte Element der Sammlung in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/baseset/cbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/baseset/cbegin/
 ## BaseSet::cbegin method
 
 
-Erhält einen Iterator zum ersten const‑qualifizierten Element der Sammlung.
+Gibt einen Iterator auf das erste const‑qualifizierte Element der Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::cbegin() const noexcept

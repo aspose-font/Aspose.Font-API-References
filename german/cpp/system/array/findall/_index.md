@@ -1,10 +1,10 @@
 ---
-title: "System::Array::FindAll method"
+title: "System::Array::FindAll-Methode"
 linktitle: "FindAll"
 second_title: "Aspose.Font für C++"
-description: "System::Array::FindAll method. Ruft alle Elemente ab, die den durch das angegebene Prädikat definierten Bedingungen entsprechen, in C++."
+description: "System::Array::FindAll-Methode. Ruft alle Elemente ab, die den durch das angegebene Prädikat definierten Bedingungen in C++ entsprechen."
 type: docs
-weight: 5200
+weight: 5400
 url: /de/cpp/system/array/findall/
 ---
 ## Array::FindAll method
@@ -20,11 +20,11 @@ static System::ArrayPtr<T> System::Array<T>::FindAll(System::ArrayPtr<T> arr, Sy
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | System::ArrayPtr\<T\> | [Array](../) zum Durchsuchen von Elementen |
-| Übereinstimmung | System::Predicate\<T\> | Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen. |
+| Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen | Kopie des ersten Elements im Array, das die durch das Prädikat definierten Bedingungen erfüllt, andernfalls der Standardwert des Typs T | Methode System::Array::GetUpperBound |
 
 ### ReturnValue
 
-Ein [Array](../), das alle Elemente enthält, die den durch das angegebene Prädikat definierten Bedingungen entsprechen, falls gefunden; andernfalls ein leeres [Array](../).
+Ein [Array](../), das alle Elemente enthält, die den durch das angegebene Prädikat definierten Bedingungen entsprechen, falls vorhanden; andernfalls ein leeres [Array](../).
 
 ## Siehe auch
 

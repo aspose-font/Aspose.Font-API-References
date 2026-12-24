@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructor"
+title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute Konstruktor"
 linktitle: "SoapDocumentServiceAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructor. Erstellt eine neue Instanz in C++."
+description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute Konstruktor. Konstruiert eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services.protocols/soapdocumentserviceattribute/soapdocumentserviceattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentserviceattribute/soapdocu
 ## SoapDocumentServiceAttribute::SoapDocumentServiceAttribute() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute()
@@ -24,7 +24,7 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 ## SoapDocumentServiceAttribute::SoapDocumentServiceAttribute(Description::SoapBindingUse) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute(Description::SoapBindingUse use)
@@ -44,7 +44,7 @@ System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServ
 ## SoapDocumentServiceAttribute::SoapDocumentServiceAttribute(Description::SoapBindingUse, SoapParameterStyle) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute(Description::SoapBindingUse use, SoapParameterStyle paramStyle)

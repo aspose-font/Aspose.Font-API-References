@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Is method"
-linktitle: "Ist"
+title: "System::Object::Is-Methode"
+linktitle: "Is"
 second_title: "Aspose.Font für C++"
-description: "System::Object::Is method. Prüft, ob das Objekt eine Instanz des durch targetType beschriebenen Typs darstellt. Analog zum C#-Operator ''is'' in C++."
+description: "System::Object::Is-Methode. Prüft, ob das Objekt eine Instanz des durch targetType beschriebenen Typs darstellt. Analog zum C#-Operator ''is'' in C++."
 type: docs
 weight: 800
 url: /de/cpp/system/object/is/
@@ -10,7 +10,7 @@ url: /de/cpp/system/object/is/
 ## Object::Is method
 
 
-Prüft, ob das Objekt eine Instanz des durch targetType beschriebenen Typs darstellt. Analog zum C#-Operator 'is'.
+Überprüfen, ob das Objekt eine Instanz des durch targetType beschriebenen Typs darstellt. Analogie zum C#-Operator 'is'.
 
 ```cpp
 virtual bool System::Object::Is(const TypeInfo &targetType) const

@@ -1,16 +1,16 @@
 ---
-title: "System::String::ToU32Str-Methode"
+title: "System::String::ToU32Str method"
 linktitle: "ToU32Str"
 second_title: "Aspose.Font für C++"
-description: "System::String::ToU32Str-Methode. Konvertiert die Zeichenkette in std::u32string in C++."
+description: "System::String::ToU32Str-Methode. Konvertiert Zeichenkette zu std::u32string in C++."
 type: docs
-weight: 5300
+weight: 5400
 url: /de/cpp/system/string/tou32str/
 ---
 ## String::ToU32Str method
 
 
-Konvertiert die Zeichenkette zu std::u32string.
+Konvertiert Zeichenkette zu std::u32string.
 
 ```cpp
 std::u32string System::String::ToU32Str() const

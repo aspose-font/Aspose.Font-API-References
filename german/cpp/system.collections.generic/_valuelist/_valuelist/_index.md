@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_ValueList::_ValueList-Konstruktor"
+title: "System::Collections::Generic::_ValueList::_ValueList Konstruktor"
 linktitle: "_ValueList"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueList::_ValueList-Konstruktor. Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist, in C++."
+description: "System::Collections::Generic::_ValueList::_ValueList Konstruktor. Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist, in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/_valuelist/_valuelist/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuelist/_valuelist/
 ## _ValueList::_ValueList constructor
 
 
-Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist.
+Initialisiert die Sammlung, die das angegebene Wörterbuch referenziert.
 
 ```cpp
 System::Collections::Generic::_ValueList<Dict>::_ValueList(const typename Dict::Ptr &dict)

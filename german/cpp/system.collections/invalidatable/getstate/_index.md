@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Invalidatable::GetState Methode"
+title: "System::Collections::Invalidatable::GetState-Methode"
 linktitle: "GetState"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Invalidatable::GetState Methode. Gibt den aktuellen Zustand in C++ zurück."
+description: "System::Collections::Invalidatable::GetState-Methode. Gibt den aktuellen Zustand in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/invalidatable/getstate/

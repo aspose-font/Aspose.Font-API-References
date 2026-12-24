@@ -2,7 +2,7 @@
 title: "Aspose::Font::MultiLanguageString::GetAllStrings Methode"
 linktitle: "GetAllStrings"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MultiLanguageString::GetAllStrings Methode. Gibt alle Strings aller Sprachen in C++ zurück."
+description: "Aspose::Font::MultiLanguageString::GetAllStrings-Methode. Gibt alle Zeichenketten aller Sprachen in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font/multilanguagestring/getallstrings/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/multilanguagestring/getallstrings/
 ## MultiLanguageString::GetAllStrings method
 
 
-Gibt alle Zeichenketten aller Sprachen zurück.
+Gibt alle Strings aller Sprachen zurück.
 
 ```cpp
 System::ArrayPtr<System::String> Aspose::Font::MultiLanguageString::GetAllStrings()
@@ -19,7 +19,7 @@ System::ArrayPtr<System::String> Aspose::Font::MultiLanguageString::GetAllString
 
 ### ReturnValue
 
-Array aller Strings aller Sprachen.
+Array aller Zeichenketten aller Sprachen.
 
 ## Siehe auch
 

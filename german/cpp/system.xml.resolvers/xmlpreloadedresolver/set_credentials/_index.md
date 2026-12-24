@@ -2,7 +2,7 @@
 title: "System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials Methode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials Methode. Legt die Anmeldeinformationen fest, die zur Authentifizierung der zugrunde liegenden Net::WebRequest in C++ verwendet werden."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials Methode. Legt die Anmeldeinformationen fest, die verwendet werden, um die zugrunde liegende Net::WebRequest in C++ zu authentifizieren."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
 ## XmlPreloadedResolver::set_Credentials method
 
 
-Legt die Anmeldeinformationen fest, die zur Authentifizierung der zugrunde liegenden [Net::WebRequest](../../../system.net/webrequest/) verwendet werden.
+Legt die Anmeldeinformationen fest, die verwendet werden, um die zugrunde liegende [Net::WebRequest](../../../system.net/webrequest/) zu authentifizieren.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override

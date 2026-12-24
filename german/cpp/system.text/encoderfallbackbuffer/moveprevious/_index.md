@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderfallbackbuffer/moveprevious/
 ## EncoderFallbackBuffer::MovePrevious method
 
 
-Verschiebt die Pufferposition einen Schritt zurück, falls möglich.
+Verschiebt die Pufferposition um einen Schritt zurück, falls möglich.
 
 ```cpp
 virtual bool System::Text::EncoderFallbackBuffer::MovePrevious()=0
@@ -19,7 +19,7 @@ virtual bool System::Text::EncoderFallbackBuffer::MovePrevious()=0
 
 ### ReturnValue
 
-Wahr, wenn ein Schritt zurück genommen wurde, sonst falsch.
+Wahr, wenn ein Schritt zurück genommen wurde, andernfalls falsch.
 
 ## Siehe auch
 

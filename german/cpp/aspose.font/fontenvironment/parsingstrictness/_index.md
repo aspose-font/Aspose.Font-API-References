@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::FontEnvironment::ParsingStrictness Aufzählung"
+title: "Aspose::Font::FontEnvironment::ParsingStrictness Enum"
 linktitle: "ParsingStrictness"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::FontEnvironment::ParsingStrictness Enum. Parsing‑Striktheits‑Typen in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontenvironment/parsingstrictness/
 ## ParsingStrictness enum
 
 
-Parsing‑Strengheitsarten.
+Parsing‑Striktheitsarten.
 
 ```cpp
 enum class ParsingStrictness

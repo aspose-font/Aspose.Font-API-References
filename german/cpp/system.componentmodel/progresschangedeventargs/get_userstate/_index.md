@@ -2,7 +2,7 @@
 title: "System::ComponentModel::ProgressChangedEventArgs::get_UserState Methode"
 linktitle: "get_UserState"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::ProgressChangedEventArgs::get_UserState Methode. Gibt einen eindeutigen Benutzerstatus in C++ zurück."
+description: "System::ComponentModel::ProgressChangedEventArgs::get_UserState Methode. Gibt einen eindeutigen Benutzerzustand zurück in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.componentmodel/progresschangedeventargs/get_userstate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/progresschangedeventargs/get_userstate/
 ## ProgressChangedEventArgs::get_UserState method
 
 
-Liefert einen eindeutigen Benutzerstatus.
+Gibt einen eindeutigen Benutzerzustand zurück.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::ProgressChangedEventArgs::get_UserState() const

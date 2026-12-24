@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::Transform-Methode"
-linktitle: "Transformation"
+title: "System::Xml::Xsl::XslTransform::Transform Methode"
+linktitle: "Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslTransform::Transform-Methode. Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen args und gibt das Ergebnis an einen XmlReader in C++ aus."
+description: "System::Xml::Xsl::XslTransform::Transform Methode. Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen args und gibt das Ergebnis an einen XmlReader in C++ aus."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.xsl/xsltransform/transform/
@@ -20,7 +20,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 
 ### ReturnValue
 
@@ -38,7 +38,7 @@ Ein [XmlReader](../../../system.xml/xmlreader/) mit den Ergebnissen der Transfor
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen Stream aus.
+Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis in einen Stream aus.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output)
@@ -48,7 +48,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -63,7 +63,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 ## XslTransform::Transform(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) method
 
 
-Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen Stream aus.
+Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis in einen Stream aus.
 
 ```cpp
 void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPath::IXPathNavigable> &input, const SharedPtr<XsltArgumentList> &args, const SharedPtr<IO::Stream> &output, const SharedPtr<System::Xml::XmlResolver> &resolver)
@@ -73,9 +73,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss der [XslTransform::Transform](./)-Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss der [XslTransform::Transform](./) Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -100,7 +100,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -125,9 +125,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -152,8 +152,8 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ### ReturnValue
 
@@ -182,7 +182,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | output | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -207,9 +207,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Ein Objekt, das das IXPathNavigable-Interface implementiert. Es kann entweder ein [XmlNode](../../../system.xml/xmlnode/) (typischerweise ein [XmlDocument](../../../system.xml/xmldocument/)) oder ein XPathDocument sein, das die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | output | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -234,7 +234,7 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 
 ### ReturnValue
 
@@ -262,7 +262,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -287,9 +287,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::Stream\>\& | Der Stream, in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -314,7 +314,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -339,9 +339,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | Ausgabe | const SharedPtr\<IO::TextWriter\>\& | Der TextWriter, in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -366,8 +366,8 @@ SharedPtr<XmlReader> System::Xml::Xsl::XslTransform::Transform(const SharedPtr<S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ### ReturnValue
 
@@ -396,7 +396,7 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | output | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den Sie ausgeben möchten. |
 
 ## Siehe auch
@@ -421,9 +421,9 @@ void System::Xml::Xsl::XslTransform::Transform(const SharedPtr<System::Xml::XPat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const SharedPtr\<System::Xml::XPath::XPathNavigator\>\& | Ein XPathNavigator, der die zu transformierenden Daten enthält. |
-| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespacespezifischen Argumenten, die als Eingabe für die Transformation verwendet werden. |
+| args | const SharedPtr\<XsltArgumentList\>\& | Eine [XsltArgumentList](../../xsltargumentlist/) mit den namespace-qualifizierten Argumenten, die als Eingabe für die Transformation verwendet werden. |
 | output | const SharedPtr\<XmlWriter\>\& | Der [XmlWriter](../../../system.xml/xmlwriter/), in den Sie ausgeben möchten. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss dieser Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 
@@ -447,8 +447,8 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| inputfile | const String\& | Die URL des Quelldokuments, das transformiert werden soll. |
-| outputfile | const String\& | Die URL der Ausgabedatei. |
+| Eingabedatei | const String\& | Die URL des zu transformierenden Quelldokuments. |
+| Ausgabedatei | const String\& | Die URL der Ausgabedatei. |
 
 ## Siehe auch
 
@@ -468,9 +468,9 @@ void System::Xml::Xsl::XslTransform::Transform(const String &inputfile, const St
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| inputfile | const String\& | Die URL des Quelldokuments, das transformiert werden soll. |
-| outputfile | const String\& | Die URL der Ausgabedatei. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/), der zur Auflösung der XSLT **document()**-Funktion verwendet wird. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss der [XslTransform::Transform](./)-Methode nicht zwischengespeichert. |
+| Eingabedatei | const String\& | Die URL des zu transformierenden Quelldokuments. |
+| Ausgabedatei | const String\& | Die URL der Ausgabedatei. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) zur Auflösung der XSLT **document()**-Funktion. Wenn dies **nullptr** ist, wird die **document()**-Funktion nicht aufgelöst. Der [XmlResolver](../../../system.xml/xmlresolver/) wird nach Abschluss der [XslTransform::Transform](./) Methode nicht zwischengespeichert. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_FontNames Methode"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Font::get_FontNames Methode. Gibt Font-Namen in C++ zurück."
+description: "Aspose::Font::Font::get_FontNames Methode. Liest Schriftartnamen in C++."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font/font/get_fontnames/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/font/get_fontnames/
 ## Font::get_FontNames method
 
 
-Gibt [Font](../)-Namen zurück.
+Liest die [Font](../)-Namen.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Font::get_FontNames() override=0

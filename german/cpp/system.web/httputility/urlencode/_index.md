@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlEncode Methode"
 linktitle: "UrlEncode"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpUtility::UrlEncode Methode. Kodiert URI-Fragment in C++."
+description: "System::Web::HttpUtility::UrlEncode Methode. Kodiert URI‑Fragment in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.web/httputility/urlencode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web/httputility/urlencode/
 ## HttpUtility::UrlEncode(const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t> &bytes)
@@ -19,7 +19,7 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | const System::ArrayPtr\<uint8_t\>\& | URI-Fragment zu kodieren. |
+| Bytes | const System::ArrayPtr\<uint8_t\>\& | Zu kodierendes URI-Fragment. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncode(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count)
@@ -44,9 +44,9 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | const System::ArrayPtr\<uint8_t\>\& | URI-Fragment zu kodieren. |
-| Offset | int32_t | Versatz im angegebenen Byte-Array. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
+| Bytes | const System::ArrayPtr\<uint8_t\>\& | Zu kodierendes URI-Fragment. |
+| Versatz | int32_t | Versatz im angegebenen Byte-Array. |
+| Anzahl | int32_t | Anzahl der Bytes, die gelesen werden sollen. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncode(String) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(String str)
@@ -71,7 +71,7 @@ static String System::Web::HttpUtility::UrlEncode(String str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | String | URI-Fragment zu kodieren. |
+| str | String | Zu kodierendes URI-Fragment. |
 
 ### ReturnValue
 
@@ -86,7 +86,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncode(String, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(String str, const System::SharedPtr<Text::Encoding> &e)
@@ -95,8 +95,8 @@ static String System::Web::HttpUtility::UrlEncode(String str, const System::Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | String | URI-Fragment zu kodieren. |
-| e | const System::SharedPtr\<Text::Encoding\>\& | Kodierung zu verwenden. |
+| str | String | Zu kodierendes URI-Fragment. |
+| e | const System::SharedPtr\\<Text::Encoding\\>\\& | Zu verwendende Kodierung. |
 
 ### ReturnValue
 

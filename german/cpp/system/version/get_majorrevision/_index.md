@@ -10,7 +10,7 @@ url: /de/cpp/system/version/get_majorrevision/
 ## Version::get_MajorRevision method
 
 
-Gibt den hohen 16‑Bit‑Wert der Revisionsnummer zurück.
+Gibt den hohen 16-Bit-Wert der Revisionsnummer zurück.
 
 ```cpp
 int16_t System::Version::get_MajorRevision() const

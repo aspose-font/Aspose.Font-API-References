@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Comparer::BaseType Typedef"
+title: "System::Collections::Generic::Comparer::BaseType-Typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Comparer::BaseType Typedef. In C++ implementiertes Interface."
+description: "System::Collections::Generic::Comparer::BaseType-Typedef. In C++ implementiertes Interface."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/comparer/basetype/
@@ -10,10 +10,10 @@ url: /de/cpp/system.collections.generic/comparer/basetype/
 ## BaseType typedef
 
 
-Implementierte Schnittstelle.
+Implementiertes Interface.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::BaseType =  IComparer<T>
+using System::Collections::Generic::Comparer< T >::BaseType = IComparer<T>
 ```
 
 ## Siehe auch

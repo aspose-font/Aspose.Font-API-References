@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToSByte Methode"
+title: "System::IConvertible::ToSByte-Methode"
 linktitle: "ToSByte"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToSByte Methode. Konvertiert den Wert dieser Instanz in einen äquivalenten 8‑Bit vorzeichenbehafteten Ganzzahlwert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToSByte-Methode. Konvertiert den Wert dieser Instanz in einen entsprechenden 8‑Bit‑vorzeichenbehafteten Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system/iconvertible/tosbyte/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/tosbyte/
 ## IConvertible::ToSByte method
 
 
-Konvertiert den Wert dieser Instanz in ein äquivalentes 8‑Bit‑vorzeichenbehaftetes Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in einen äquivalenten 8‑Bit‑vorzeichenbehafteten Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int8_t System::IConvertible::ToSByte(System::SharedPtr<System::IFormatPr
 
 ### ReturnValue
 
-Ein 8‑Bit vorzeichenbehafteter Ganzzahlwert, der dem Wert dieser Instanz entspricht.
+Ein 8‑Bit‑vorzeichenbehafteter Integer, der dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

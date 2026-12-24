@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::virtualized_iterator_element typedef"
+title: "System::Collections::Generic::IEnumerable::virtualized_iterator_element Typedef"
 linktitle: "virtualized_iterator_element"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::virtualized_iterator_element typedef. Innerer Iterator-Elementtyp in C++."
+description: "System::Collections::Generic::IEnumerable::virtualized_iterator_element Typedef. Innerer Iterator-Elementtyp in C++."
 type: docs
-weight: 4100
+weight: 4900
 url: /de/cpp/system.collections.generic/ienumerable/virtualized_iterator_element/
 ---
 ## virtualized_iterator_element typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/ienumerable/virtualized_iterator_element
 Elementtyp des inneren Iterators.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::virtualized_iterator_element =  T
+using System::Collections::Generic::IEnumerable< T >::virtualized_iterator_element = T
 ```
 
 ## Siehe auch

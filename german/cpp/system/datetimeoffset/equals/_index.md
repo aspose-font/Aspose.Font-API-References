@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::Equals Methode"
-linktitle: "Gleich"
+title: "System::DateTimeOffset::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::Equals Methode. Prüft, ob zwei DateTimeOffset‑Objekte denselben Zeitpunkt in C++ darstellen."
+description: "System::DateTimeOffset::Equals-Methode. Prüft, ob zwei DateTimeOffset-Objekte denselben Zeitpunkt in C++ darstellen."
 type: docs
 weight: 1200
 url: /de/cpp/system/datetimeoffset/equals/
@@ -27,7 +27,6 @@ true, wenn das aktuelle Objekt gleich **other** ist, sonst - false.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -59,7 +58,7 @@ true, wenn das aktuelle Objekt gleich **obj** ist, sonst - false.
 ## DateTimeOffset::Equals(const DateTimeOffset\&, const DateTimeOffset\&) method
 
 
-Überprüft, ob zwei [DateTimeOffset](../)-Objekte denselben Zeitpunkt darstellen.
+Prüft, ob zwei [DateTimeOffset](../)-Objekte denselben Zeitpunkt darstellen.
 
 ```cpp
 static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -73,11 +72,10 @@ static bool System::DateTimeOffset::Equals(const DateTimeOffset &first, const Da
 
 ### ReturnValue
 
-wahr, wenn **first** gleich **second** ist, sonst - falsch.
+true, wenn **first** gleich **second** ist, sonst - false.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

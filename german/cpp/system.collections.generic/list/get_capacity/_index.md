@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::get_Capacity Methode"
+title: "System::Collections::Generic::List::get_Capacity-Methode"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::get_Capacity Methode. Gibt die aktuelle Kapazität der Liste in C++ zurück."
+description: "System::Collections::Generic::List::get_Capacity-Methode. Gibt die aktuelle Listenkapazität in C++ zurück."
 type: docs
 weight: 2500
 url: /de/cpp/system.collections.generic/list/get_capacity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/get_capacity/
 ## List::get_Capacity method
 
 
-Ermittelt die aktuelle Listenkapazität.
+Gibt die aktuelle Kapazität der Liste zurück.
 
 ```cpp
 int System::Collections::Generic::List<T>::get_Capacity() const

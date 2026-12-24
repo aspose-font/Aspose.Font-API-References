@@ -10,7 +10,7 @@ url: /de/cpp/system.text/decoderreplacementfallbackbuffer/get_remaining/
 ## DecoderReplacementFallbackBuffer::get_Remaining method
 
 
-Liefert die Anzahl der verbleibenden Zeichen im Puffer.
+Ermittelt die Anzahl der verbleibenden Zeichen im Puffer.
 
 ```cpp
 virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() const override
@@ -19,7 +19,7 @@ virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-Anzahl der zu lesenden Zeichen oder 0, wenn die Fallback‑Methode noch nicht aufgerufen wurde.
+Anzahl der zu lesenden Zeichen oder 0, wenn die Fallback-Methode noch nicht aufgerufen wurde.
 
 ## Siehe auch
 

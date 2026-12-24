@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedEnum::ToString Methode"
+title: "Methode System::BoxedEnum::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedEnum::ToString Methode. Konvertiert den verpackten Wert, der vom aktuellen Objekt dargestellt wird, in einen String in C++."
+description: "Methode System::BoxedEnum::ToString. Konvertiert den vom aktuellen Objekt dargestellten verpackten Wert in einen String in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/boxedenum/tostring/

@@ -2,7 +2,7 @@
 title: "System::IO::Stream::FlushAsync Methode"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Stream::FlushAsync Methode. Löscht asynchron alle Puffer dieses Streams, veranlasst, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen in C++."
+description: "System::IO::Stream::FlushAsync Methode. Löscht asynchron alle Puffer für diesen Stream, bewirkt, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.io/stream/flushasync/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/stream/flushasync/
 ## Stream::FlushAsync() method
 
 
-Löscht asynchron alle Puffer für diesen Stream, sorgt dafür, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
+Löscht asynchron alle Puffer für diesen Stream, veranlasst, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
 
 ```cpp
 TaskPtr System::IO::Stream::FlushAsync()
@@ -30,7 +30,7 @@ Eine Aufgabe, die den asynchronen Flush-Vorgang darstellt.
 ## Stream::FlushAsync(const Threading::CancellationToken\&) method
 
 
-Löscht asynchron alle Puffer für diesen Stream, sorgt dafür, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
+Löscht asynchron alle Puffer für diesen Stream, veranlasst, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
 
 ```cpp
 virtual TaskPtr System::IO::Stream::FlushAsync(const Threading::CancellationToken &cancellationToken)

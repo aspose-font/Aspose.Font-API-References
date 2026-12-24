@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::IEqualityComparer::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IEqualityComparer::GetHashCode Methode. Gibt den Hashcode für ein Objekt in C++ zurück."
+description: "System::Collections::IEqualityComparer::GetHashCode-Methode. Gibt den Hashcode für ein Objekt in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/iequalitycomparer/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/iequalitycomparer/gethashcode/
 ## IEqualityComparer::GetHashCode method
 
 
-Gibt den Hashcode für ein Objekt zurück.
+Ermittelt den Hashcode für ein Objekt.
 
 ```cpp
 virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<Object> &obj) const =0
@@ -23,12 +23,11 @@ virtual int System::Collections::IEqualityComparer::GetHashCode(const SharedPtr<
 
 ### ReturnValue
 
-Hashcode für **obj** berechnet.
+Hashcode berechnet für **obj**.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

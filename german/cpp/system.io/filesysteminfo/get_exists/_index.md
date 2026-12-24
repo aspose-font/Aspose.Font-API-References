@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::get_Exists Methode"
 linktitle: "get_Exists"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::get_Exists Methode. Bestimmt, ob die vom Pfad referenzierte Entität, die vom aktuellen Objekt dargestellt wird, in C++ existiert."
+description: "System::IO::FileSystemInfo::get_Exists Methode. Bestimmt, ob das durch den Pfad des aktuellen Objekts referenzierte Element in C++ existiert."
 type: docs
 weight: 600
 url: /de/cpp/system.io/filesysteminfo/get_exists/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/get_exists/
 ## FileSystemInfo::get_Exists method
 
 
-Bestimmt, ob das durch den Pfad des aktuellen Objekts referenzierte Element existiert.
+Ermittelt, ob das durch den Pfad, der vom aktuellen Objekt dargestellt wird, referenzierte Element existiert.
 
 ```cpp
 virtual bool System::IO::FileSystemInfo::get_Exists()=0
@@ -19,7 +19,7 @@ virtual bool System::IO::FileSystemInfo::get_Exists()=0
 
 ### ReturnValue
 
-Wahr, wenn die durch den Pfad referenzierte Entität, die vom aktuellen Objekt dargestellt wird, existiert, andernfalls - false
+Wahr, wenn das durch den Pfad des aktuellen Objekts referenzierte Element existiert, andernfalls - falsch
 
 ## Siehe auch
 

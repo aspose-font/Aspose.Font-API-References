@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseEnumerator::IsValid Methode"
 linktitle: "IsValid"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseEnumerator::IsValid Methode. Prüft, ob MoveNext() aufgerufen wurde und das Ende nicht erreicht wurde in C++."
+description: "System::Collections::Generic::BaseEnumerator::IsValid Methode. Prüft, ob MoveNext() aufgerufen wurde und das Ende in C++ nicht erreicht wurde."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/baseenumerator/isvalid/

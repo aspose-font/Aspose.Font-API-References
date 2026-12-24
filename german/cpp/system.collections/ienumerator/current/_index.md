@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::Current Methode"
 linktitle: "Aktuell"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IEnumerator::Current Methode. Gibt das aktuelle Element in C++ zurück."
+description: "System::Collections::IEnumerator::Current Methode. Liefert das aktuelle Element in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/ienumerator/current/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ienumerator/current/
 ## IEnumerator::Current method
 
 
-Gibt das aktuelle Element zurück.
+Liest das aktuelle Element.
 
 ```cpp
 virtual const SharedPtr<System::Object> & System::Collections::IEnumerator::Current() const
@@ -19,7 +19,7 @@ virtual const SharedPtr<System::Object> & System::Collections::IEnumerator::Curr
 
 ### ReturnValue
 
-Kopie des derzeit referenzierten Elements.
+Kopie des aktuell referenzierten Elements.
 
 ## Siehe auch
 

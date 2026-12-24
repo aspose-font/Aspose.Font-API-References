@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::data-Methode"
+title: "System::Collections::BitArray::data Methode"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::data-Methode. Zugriff auf die zugrundeliegende Datenstruktur in C++."
+description: "System::Collections::BitArray::data Methode. Zugriff auf die zugrunde liegende Datenstruktur in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections/bitarray/data/
@@ -39,7 +39,7 @@ const bitset & System::Collections::BitArray::data() const
 
 ### ReturnValue
 
-Konstante Referenz auf die zugrundeliegende Datenstruktur.
+Konstante Referenz auf die zugrunde liegende Datenstruktur.
 
 ## Siehe auch
 

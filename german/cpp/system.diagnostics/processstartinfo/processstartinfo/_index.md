@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo Konstruktor"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo Konstruktor. Erstellt ein leeres Start‑Info‑Objekt in C++."
+description: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo Konstruktor. Erstellt ein leeres Startinfo-Objekt in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.diagnostics/processstartinfo/processstartinfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/processstartinfo/processstartinfo/
 ## ProcessStartInfo::ProcessStartInfo() constructor
 
 
-Erstellt ein leeres Startinfo-Objekt.
+Erstellt leeres Startinfo-Objekt.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
@@ -24,7 +24,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo()
 ## ProcessStartInfo::ProcessStartInfo(const String\&) constructor
 
 
-Erstellt ein Startinfo-Objekt.
+Erstellt Startinfo-Objekt.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
@@ -44,7 +44,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
 ## ProcessStartInfo::ProcessStartInfo(const String\&, const String\&) constructor
 
 
-Erstellt ein Startinfo-Objekt.
+Erstellt Startinfo-Objekt.
 
 ```cpp
 System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, const String &arguments)

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::set_Fallback Methode"
+title: "System::Text::Encoder::set_Fallback-Methode"
 linktitle: "set_Fallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoder::set_Fallback Methode. Legt den Fehlerbehandlungs-Fallback in C++ fest."
+description: "System::Text::Encoder::set_Fallback-Methode. Legt den Fehlerbehandlungs-Fallback in C++ fest."
 type: docs
 weight: 700
 url: /de/cpp/system.text/encoder/set_fallback/
@@ -19,7 +19,7 @@ void System::Text::Encoder::set_Fallback(const EncoderFallbackPtr &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const EncoderFallbackPtr\& | Fallback-Objekt. |
+| Wert | const EncoderFallbackPtr\& | Fallback‑Objekt. |
 
 ## Siehe auch
 

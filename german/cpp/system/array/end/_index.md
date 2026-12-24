@@ -1,8 +1,8 @@
 ---
-title: "System::Array::end Methode"
+title: "System::Array::end method"
 linktitle: "end"
 second_title: "Aspose.Font für C++"
-description: "System::Array::end Methode. Gibt einen Iterator auf das Element zurück, das dem letzten Element des const‑qualifizierten Containers folgt. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten in C++."
+description: "System::Array::end method. Gibt einen Iterator auf das Element zurück, das dem letzten Element des const-qualifizierten Containers folgt. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system/array/end/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/end/
 ## Array::end() const method
 
 
-Gibt einen Iterator auf das Element zurück, das dem letzten Element des const‑qualifizierten Containers folgt. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Iterator auf das Element nach dem letzten Element des const‑qualifizierten Containers zurück. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 const_iterator System::Array<T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Array<T>::end() const noexcept
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretische Element zeigt, das nach dem letzten Element des const-qualifizierten Containers platziert ist.
+Ein Iterator, der auf das theoretische Element zeigt, das nach dem letzten Element des const-qualifizierten Containers liegt.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Ein Iterator, der auf das theoretische Element zeigt, das nach dem letzten Eleme
 ## Array::end() method
 
 
-Gibt einen Iterator auf das Element zurück, das dem letzten Element des Containers folgt. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Iterator auf das Element nach dem letzten Element des Containers zurück. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 iterator System::Array<T>::end() noexcept
@@ -39,7 +39,7 @@ iterator System::Array<T>::end() noexcept
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretische Element zeigt, das nach dem letzten Element des Containers platziert ist.
+Ein Iterator, der auf das theoretische Element zeigt, das nach dem letzten Element des Containers liegt.
 
 ## Siehe auch
 

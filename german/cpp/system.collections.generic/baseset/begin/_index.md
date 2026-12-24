@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::begin Methode"
 linktitle: "begin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::begin Methode. Erhält einen Iterator zum ersten Element der const-qualifizierten Sammlung in C++."
+description: "System::Collections::Generic::BaseSet::begin Methode. Gibt Iterator zum ersten Element der const‑qualifizierten Sammlung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/baseset/begin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/baseset/begin/
 ## BaseSet::begin method
 
 
-Erhält einen Iterator zum ersten Element der const‑qualifizierten Sammlung.
+Gibt einen Iterator auf das erste Element der const‑qualifizierten Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::begin() const no
 
 ### ReturnValue
 
-Ein Iterator, der auf das erste Element in der const-qualifizierten Instanz des Hash-Sets zeigt.
+Ein Iterator, der auf das erste Element der const‑qualifizierten Instanz des Hash‑Sets zeigt.
 
 ## Siehe auch
 

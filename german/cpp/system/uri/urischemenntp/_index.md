@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeNntp-Feld"
+title: "System::Uri::UriSchemeNntp Feld"
 linktitle: "UriSchemeNntp"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::UriSchemeNntp-Feld. Gibt an, dass die Uri eine Internet‑Newsgroup ist und über das Network News Transport Protocol in C++ zugegriffen wird."
+description: "System::Uri::UriSchemeNntp Feld. Gibt an, dass die Uri eine Internet‑Newsgroup ist und über das Network News Transport Protocol in C++ zugegriffen wird."
 type: docs
 weight: 5600
 url: /de/cpp/system/uri/urischemenntp/

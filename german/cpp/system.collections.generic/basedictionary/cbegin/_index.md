@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::cbegin-Methode"
+title: "System::Collections::Generic::BaseDictionary::cbegin Methode"
 linktitle: "cbegin"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::BaseDictionary::cbegin-Methode. Gibt einen Iterator auf das erste Element des Containers zurück. Implementiert im STL-Stil. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich end() in C++."

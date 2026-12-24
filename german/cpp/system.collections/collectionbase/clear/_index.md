@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::CollectionBase::Clear Methode"
-linktitle: "Clear"
+title: "System::Collections::CollectionBase::Clear method"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::CollectionBase::Clear Methode. Entfernt alle Objekte aus der Sammlungsinstanz. Diese Methode kann in C++ nicht überschrieben werden."
 type: docs

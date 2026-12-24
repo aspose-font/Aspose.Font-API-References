@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/collectionbase/set_capacity/
 ## CollectionBase::set_Capacity method
 
 
-Setzt die Anzahl der Elemente, die die Sammlung enthalten kann.
+Legt die Anzahl der Elemente fest, die die Sammlung enthalten kann.
 
 ```cpp
 void System::Collections::CollectionBase<T>::set_Capacity(int32_t value)

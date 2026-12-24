@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator^=(bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | RHS-Operand. |
+| Wert | bool | RHS‑Operand. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Diese Referenz.
 
 ## Siehe auch
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetUtcOffsetNoThrow Methode"
+title: "Methode System::TimeZoneInfo::GetUtcOffsetNoThrow"
 linktitle: "GetUtcOffsetNoThrow"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::GetUtcOffsetNoThrow Methode. Berechnet die Differenz zwischen der Zeit in dieser Zeitzone und der UTC-Zeitzone für ein angegebenes Datum und eine angegebene Uhrzeit. FÜR INTERNEN GEBRAUCH in C++."
+description: "Methode System::TimeZoneInfo::GetUtcOffsetNoThrow. Berechnet die Differenz zwischen der Zeit in dieser Zeitzone und der UTC-Zeitzone für ein angegebenes Datum und eine angegebene Uhrzeit. FÜR INTERNEN GEBRAUCH in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system/timezoneinfo/getutcoffsetnothrow/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/getutcoffsetnothrow/
 ## TimeZoneInfo::GetUtcOffsetNoThrow method
 
 
-Berechnet die Differenz zwischen der Zeit in dieser Zeitzone und der UTC-Zeitzone für ein angegebenes Datum und eine angegebene Uhrzeit. ZUR INTERNEN VERWENDUNG.
+Berechnet die Differenz zwischen der Zeit in dieser Zeitzone und der UTC-Zeitzone für ein angegebenes Datum und eine angegebene Uhrzeit. FÜR INTERNEN GEBRAUCH.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::GetUtcOffsetNoThrow(DateTime date_time) const
@@ -23,7 +23,7 @@ TimeSpan System::TimeZoneInfo::GetUtcOffsetNoThrow(DateTime date_time) const
 
 ### ReturnValue
 
-Zeitunterschied zwischen Zeitzonen.
+Zeitdifferenz zwischen Zeitzonen.
 
 ## Siehe auch
 

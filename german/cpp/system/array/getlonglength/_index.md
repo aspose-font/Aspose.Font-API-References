@@ -23,7 +23,7 @@ int64_t System::Array<T>::GetLongLength(int dimension)
 
 ### ReturnValue
 
-Ein 64‑Bit‑Integer, der die Anzahl der Elemente in der angegebenen Dimension darstellt
+Ein 64‑Bit‑Integer, der die Anzahl der Elemente in der angegebenen Dimension darstellt.
 
 ## Siehe auch
 

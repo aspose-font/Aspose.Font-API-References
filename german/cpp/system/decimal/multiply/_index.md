@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Multiply-Methode"
-linktitle: "Multiplizieren"
+title: "System::Decimal::Multiply Methode"
+linktitle: "Multiplikation"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Multiply-Methode. Multipliziert zwei angegebene Decimal-Werte in C++."
+description: "System::Decimal::Multiply Methode. Multipliziert zwei angegebene Decimal‑Werte in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system/decimal/multiply/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/multiply/
 ## Decimal::Multiply method
 
 
-Multipliziert zwei angegebene [Decimal](../)-Werte.
+Multipliziert zwei angegebene [Decimal](../) Werte.
 
 ```cpp
 static Decimal System::Decimal::Multiply(const Decimal &d1, const Decimal &d2)
@@ -28,7 +28,6 @@ Das Ergebnis der Multiplikation von **d1** und **d2**.
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

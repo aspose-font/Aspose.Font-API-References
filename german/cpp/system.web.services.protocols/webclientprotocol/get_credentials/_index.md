@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/get_credentials/
 ## WebClientProtocol::get_Credentials method
 
 
-Liest die Authentifizierungsinformationen.
+Liefert die Authentifizierungsinformationen.
 
 ```cpp
 System::SharedPtr<Net::ICredentials> System::Web::Services::Protocols::WebClientProtocol::get_Credentials()

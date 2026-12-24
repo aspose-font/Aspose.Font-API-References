@@ -2,7 +2,7 @@
 title: "System::TimeSpan::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "Wie man die TryParse-Methode der System::TimeSpan-Klasse in C++ verwendet."
+description: "Wie man die TryParse‑Methode der System::TimeSpan‑Klasse in C++ verwendet."
 type: docs
 weight: 4400
 url: /de/cpp/system/timespan/tryparse/
@@ -22,7 +22,6 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -40,13 +39,12 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<Glob
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) method
 
 
-Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](../)-Objekt unter Verwendung des angegebenen Formatproviders und gibt das Ergebnis der Konvertierung zurück.
+Konvertiert einen String in ein entsprechendes [TimeSpan](../)-Objekt mithilfe des angegebenen Formatproviders und gibt das Ergebnis der Konvertierung zurück.
 
 ```cpp
 static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFormatProvider> &provider, TimeSpan &result)
@@ -56,8 +54,8 @@ static bool System::TimeSpan::TryParse(const String &input, const SharedPtr<IFor
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -68,7 +66,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -85,13 +82,12 @@ static bool System::TimeSpan::TryParse(const String &input, std::nullptr_t, Time
 
 * Class [String](../../string/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParse(const String\&, TimeSpan\&) method
 
 
-Konvertiert eine Zeichenkette in ein entsprechendes [TimeSpan](../)-Objekt und gibt das Ergebnis der Konvertierung zurück.
+Konvertiert einen String in ein entsprechendes [TimeSpan](../)-Objekt und gibt das Ergebnis der Konvertierung zurück.
 
 ```cpp
 static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
@@ -101,7 +97,7 @@ static bool System::TimeSpan::TryParse(const String &input, TimeSpan &result)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -110,7 +106,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

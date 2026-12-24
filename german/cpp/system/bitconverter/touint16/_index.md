@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToUInt16 Methode"
+title: "System::BitConverter::ToUInt16-Methode"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::ToUInt16 Methode. Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 16‑Bit‑Ganzzahlwert in C++."
+description: "System::BitConverter::ToUInt16-Methode. Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 16‑Bit‑Integerwert in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system/bitconverter/touint16/
@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/touint16/
 ## BitConverter::ToUInt16(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 16-bit Integerwert.
+Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 16-Bit-Integer-Wert.
 
 ```cpp
 static uint16_t System::BitConverter::ToUInt16(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static uint16_t System::BitConverter::ToUInt16(const System::ArrayPtr<uint8_t> &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Vorzeichenloser 16‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+Vorzeichenloser 16‑Bit‑Integerwert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Vorzeichenloser 16‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
 ## BitConverter::ToUInt16(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 16-bit Integerwert.
+Konvertiert zwei Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 16-Bit-Integer-Wert.
 
 ```cpp
 static uint16_t System::BitConverter::ToUInt16(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,11 +45,11 @@ static uint16_t System::BitConverter::ToUInt16(const System::Details::ArrayView<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Vorzeichenloser 16‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+Vorzeichenloser 16‑Bit‑Integerwert, der aus der Konvertierung resultiert
 
 ## Siehe auch
 

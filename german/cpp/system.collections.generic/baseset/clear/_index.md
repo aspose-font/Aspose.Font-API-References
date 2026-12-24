@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Clear method"
-linktitle: "Clear"
+title: "System::Collections::Generic::BaseSet::Clear Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::Clear method. Löscht alle Elemente im Set in C++."
+description: "System::Collections::Generic::BaseSet::Clear Methode. Löscht alle Elemente im Set in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/baseset/clear/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::operator[]-Methode"
+title: "System::Collections::Generic::List::operator[] Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::operator[]-Methode. Zugriffs‑Funktion in C++."
+description: "System::Collections::Generic::List::operator[] Methode. Zugriffs-Funktion in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.collections.generic/list/operator[]/
@@ -19,11 +19,11 @@ vector_t::reference System::Collections::Generic::List<T>::operator[](int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem das Element abgerufen wird. |
+| index | int | [Index](../../../system/index/) zum Abrufen des Elements aus. |
 
 ### ReturnValue
 
-Referenz auf das Element an der angegebenen Position.
+Verweis auf das Element an der angegebenen Position.
 
 ## Siehe auch
 
@@ -42,7 +42,7 @@ vector_t::const_reference System::Collections::Generic::List<T>::operator[](int 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem das Element abgerufen wird. |
+| index | int | [Index](../../../system/index/) zum Abrufen des Elements aus. |
 
 ### ReturnValue
 

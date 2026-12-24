@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace Methode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace method"
 linktitle: "get_RequestNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace Methode. Gibt den Namespace zurück, der mit der SOAP-Anforderung in C++ verknüpft ist."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace method. Gibt den Namespace zurück, der mit der SOAP-Anforderung in C++ verknüpft ist."
 type: docs
 weight: 700
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_requestnamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_reque
 ## SoapDocumentMethodAttribute::get_RequestNamespace method
 
 
-Gibt den Namespace zurück, der mit der SOAP-Anforderung verknüpft ist.
+Liefert den Namespace, der mit der SOAP-Anforderung verknüpft ist.
 
 ```cpp
 String System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_RequestNamespace()

@@ -1,8 +1,8 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke Methode"
-linktitle: "invoke"
+linktitle: "aufrufen"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke Methode. Ruft alle Delegaten auf, die derzeit in der Delegaten‑Sammlung vorhanden sind. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Die Methode blockiert, während die Delegaten in C++ ausgeführt werden."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::invoke Methode. Ruft alle derzeit in der Delegaten‑Sammlung vorhandenen Delegaten auf. Delegaten werden in derselben Reihenfolge aufgerufen, in der sie zur Sammlung hinzugefügt wurden. Die Methode blockiert, während die Delegaten in C++ ausgeführt werden."
 type: docs
 weight: 1200
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/invoke/
@@ -19,7 +19,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::invoke(Argum
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| args | ArgumentTypes... | Argumente, die an die aufzurufenden Delegaten übergeben werden sollen |
+| args | ArgumentTypes... | Argumente, die an die aufzurufenden Delegaten übergeben werden |
 
 ### ReturnValue
 

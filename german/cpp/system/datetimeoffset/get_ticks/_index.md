@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/get_ticks/
 ## DateTimeOffset::get_Ticks method
 
 
-Gibt die Anzahl der Ticks des aktuellen Objekts zurück.
+Liefert die Anzahl der Ticks des aktuellen Objekts.
 
 ```cpp
 int64_t System::DateTimeOffset::get_Ticks() const

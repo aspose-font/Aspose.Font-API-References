@@ -1,16 +1,16 @@
 ---
-title: "System::String::StartsWith-Methode"
+title: "System::String::StartsWith Methode"
 linktitle: "StartsWith"
 second_title: "Aspose.Font für C++"
-description: "System::String::StartsWith-Methode. Prüft, ob die Zeichenkette mit dem angegebenen Teilstring in C++ beginnt."
+description: "System::String::StartsWith Methode. Prüft, ob die Zeichenkette mit dem angegebenen Teilstring in C++ beginnt."
 type: docs
-weight: 4400
+weight: 4500
 url: /de/cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
 
 
-Prüft, ob die Zeichenkette mit der angegebenen Teilzeichenkette beginnt.
+Prüft, ob der String mit dem angegebenen Teilstring beginnt.
 
 ```cpp
 bool System::String::StartsWith(const String &value) const
@@ -19,22 +19,21 @@ bool System::String::StartsWith(const String &value) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Nachschlagezeichenkette. |
+| Wert | const String\& | Lookup-Zeichenkette. |
 
 ### ReturnValue
 
-true, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst false.
+wahr, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst falsch.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::StartsWith(const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Prüft, ob die Zeichenkette mit der angegebenen Teilzeichenkette beginnt.
+Prüft, ob der String mit dem angegebenen Teilstring beginnt.
 
 ```cpp
 bool System::String::StartsWith(const String &value, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &culture=nullptr) const
@@ -43,17 +42,16 @@ bool System::String::StartsWith(const String &value, bool ignoreCase, const Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Nachschlagezeichenkette. |
-| ignoreCase | bool | Gibt an, ob der Vergleich ohne Berücksichtigung der Groß-/Kleinschreibung erfolgt. |
+| Wert | const String\& | Lookup-Zeichenkette. |
+| ignoreCase | bool | Gibt an, ob der Vergleich Groß-/Kleinschreibung ignoriert. |
 | Kultur | const SharedPtr\<System::Globalization::CultureInfo\>\& | Kultur, die beim Durchführen des Zeichenkettenvergleichs verwendet wird. |
 
 ### ReturnValue
 
-true, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst false.
+wahr, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst falsch.
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -62,7 +60,7 @@ true, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst false.
 ## String::StartsWith(const String\&, System::StringComparison) const method
 
 
-Prüft, ob die Zeichenkette mit der angegebenen Teilzeichenkette beginnt.
+Prüft, ob der String mit dem angegebenen Teilstring beginnt.
 
 ```cpp
 bool System::String::StartsWith(const String &value, System::StringComparison comparisonType) const
@@ -71,16 +69,15 @@ bool System::String::StartsWith(const String &value, System::StringComparison co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Nachschlagezeichenkette. |
+| Wert | const String\& | Lookup-Zeichenkette. |
 | comparisonType | System::StringComparison | [Comparison](../../comparison/) Modus, siehe [System::StringComparison](../../stringcomparison/) für Details. |
 
 ### ReturnValue
 
-true, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst false.
+wahr, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, sonst falsch.
 
 ## Siehe auch
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

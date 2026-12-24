@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/bitvector32/section/tostring/
 ## Section::ToString() const method
 
 
-Konvertiert den durch das aktuelle Objekt dargestellten Wert in eine Zeichenkette.
+Konvertiert den durch das aktuelle Objekt dargestellten Wert in einen String.
 
 ```cpp
 String System::Collections::Specialized::BitVector32::Section::ToString() const

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::GetGlyphBBox Methode"
+title: "Aspose::Font::IFontMetrics::GetGlyphBBox-Methode"
 linktitle: "GetGlyphBBox"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontMetrics::GetGlyphBBox Methode. Gibt das Glyphen-BBox in C++ zurück."
+description: "Aspose::Font::IFontMetrics::GetGlyphBBox-Methode. Gibt das Glyph-BBox in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/aspose.font/ifontmetrics/getglyphbbox/
@@ -13,17 +13,17 @@ url: /de/cpp/aspose.font/ifontmetrics/getglyphbbox/
 Gibt die Glyphen-BBox zurück.
 
 ```cpp
-virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph‑Bezeichner |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph-Identifikator |
 
 ### ReturnValue
 
-Glyphen-BBox
+Glyph-BBox
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallbackBuffer::Fallback Methode"
 linktitle: "Fallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::Fallback Methode. Behandelt Codierungsfehler in C++."
+description: "System::Text::EncoderReplacementFallbackBuffer::Fallback Methode. Behandelt Kodierungsfehler in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
 ## EncoderReplacementFallbackBuffer::Fallback(char_t, int) method
 
 
-Behandelt Kodierungsfehler.
+Behandelt Codierungsfehler.
 
 ```cpp
 virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t charUnknown, int index) override
@@ -24,7 +24,7 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 ### ReturnValue
 
-Wahr, wenn eine Ersetzungszeichenfolge bereitgestellt wird und nicht leer ist, andernfalls falsch.
+True, wenn eine Ersetzungszeichenkette bereitgestellt wird und nicht leer ist, sonst false.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Wahr, wenn eine Ersetzungszeichenfolge bereitgestellt wird und nicht leer ist, a
 ## EncoderReplacementFallbackBuffer::Fallback(char_t, char_t, int) method
 
 
-Behandelt Kodierungsfehler.
+Behandelt Codierungsfehler.
 
 ```cpp
 virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t charUnknownHigh, char_t charUnknownLow, int index) override
@@ -49,7 +49,7 @@ virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t cha
 
 ### ReturnValue
 
-Wahr, wenn eine Ersetzungszeichenfolge bereitgestellt wird und nicht leer ist, andernfalls falsch.
+True, wenn eine Ersetzungszeichenkette bereitgestellt wird und nicht leer ist, sonst false.
 
 ## Siehe auch
 

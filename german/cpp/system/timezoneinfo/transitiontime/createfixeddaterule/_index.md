@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule‑Methode"
+title: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule-Methode"
 linktitle: "CreateFixedDateRule"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule‑Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine feste Datumsregel darstellt (Zeitumstellung, die an einem bestimmten Tag eines bestimmten Monats erfolgt) in C++."
+description: "System::TimeZoneInfo::TransitionTime::CreateFixedDateRule-Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine feste Datumsregel darstellt (Zeitumstellung, die an einem bestimmten Tag eines bestimmten Monats erfolgt) in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system/timezoneinfo/transitiontime/createfixeddaterule/
@@ -29,7 +29,6 @@ Eine Instanz der Klasse [TransitionTime](../), die die beschriebene Zeitumstellu
 
 ## Siehe auch
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)

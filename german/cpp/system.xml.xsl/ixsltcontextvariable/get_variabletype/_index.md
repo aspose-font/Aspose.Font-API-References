@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_VariableType Methode"
+title: "System::Xml::Xsl::IXsltContextVariable::get_VariableType-Methode"
 linktitle: "get_VariableType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType Methode. Gibt den XPathResultType zurück, der den XML Path Language (XPath)-Typ der Variable in C++ darstellt."
+description: "System::Xml::Xsl::IXsltContextVariable::get_VariableType-Methode. Gibt den XPathResultType zurück, der den XML Path Language (XPath)-Typ der Variable in C++ darstellt."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.xsl/ixsltcontextvariable/get_variabletype/

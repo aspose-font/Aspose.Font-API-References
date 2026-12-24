@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::And-Methode"
+title: "System::Collections::BitArray::And Methode"
 linktitle: "Und"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::And-Methode. Berechnet das bitweise ''und'' zwischen zwei BitSets in C++."
+description: "System::Collections::BitArray::And Methode. Berechnet das bitweise ''and'' zwischen zwei BitSets in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections/bitarray/and/
@@ -19,11 +19,11 @@ BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const BitArrayPtr\& | RHS-Operand. |
+| Wert | const BitArrayPtr\& | RHS‑Operand. |
 
 ### ReturnValue
 
-Bitweises 'und'-Ergebnis.
+Bitweises 'and'-Ergebnis.
 
 ## Siehe auch
 

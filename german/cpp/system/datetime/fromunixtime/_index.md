@@ -2,7 +2,7 @@
 title: "System::DateTime::FromUnixTime Methode"
 linktitle: "FromUnixTime"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::FromUnixTime Methode. Konvertiert den angegebenen Unix‑Zeitwert in eine Instanz der DateTime‑Klasse. NUR ZUR INTERNEN VERWENDUNG in C++."
+description: "System::DateTime::FromUnixTime-Methode. Konvertiert den angegebenen Unix-Zeitwert in eine Instanz der DateTime-Klasse. FÜR INTERNEN GEBRAUCH in C++."
 type: docs
 weight: 6100
 url: /de/cpp/system/datetime/fromunixtime/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/fromunixtime/
 ## DateTime::FromUnixTime method
 
 
-Konvertiert den angegebenen Unix‑Zeitwert in eine Instanz der [DateTime](../)-Klasse. NUR ZUR INTERNEN VERWENDUNG.
+Konvertiert den angegebenen Unix-Zeitwert in eine Instanz der [DateTime](../)-Klasse. FÜR INTERNEN GEBRAUCH.
 
 ```cpp
 static DateTime System::DateTime::FromUnixTime(time_t value)
@@ -19,15 +19,14 @@ static DateTime System::DateTime::FromUnixTime(time_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | time_t | Zu konvertierender Unix‑Zeitwert |
+| Wert | time_t | Unix-Zeitwert zum Konvertieren |
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)-Klasse, die dasselbe Datum und dieselbe Uhrzeit wie **value** darstellt.
+Eine neue Instanz der [DateTime](../)-Klasse, die dasselbe Datum und dieselbe Uhrzeit wie **value** darstellt
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

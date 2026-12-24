@@ -2,9 +2,9 @@
 title: "System::String::Copy Methode"
 linktitle: "Copy"
 second_title: "Aspose.Font für C++"
-description: "System::String::Copy-Methode. Erstellt eine Kopie der Zeichenkette in C++."
+description: "System::String::Copy Methode. Erstellt eine Kopie der Zeichenkette in C++."
 type: docs
-weight: 6500
+weight: 6600
 url: /de/cpp/system/string/copy/
 ---
 ## String::Copy method
@@ -23,11 +23,10 @@ static String System::String::Copy(const String &str)
 
 ### ReturnValue
 
-Kopie des übergebenen Strings.
+Kopie der übergebenen Zeichenkette.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

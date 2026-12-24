@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting Methode"
+title: "Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting-Methode"
 linktitle: "set_EnforceHinting"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting Methode. Dieses Flag steuert die Logik der Verwendung von Bytecode-Hinting. Wenn es true ist, muss die Schriftart Bytecode-Hinting aktivieren; wenn es false ist, wird Bytecode-Hinting je nach Standardlogik ein- oder ausgeschaltet. Standardmäßig false in C++."
+description: "Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting-Methode. Dieses Flag steuert die Logik der Verwendung von Bytecode-Hinting. Wenn es true ist, muss die Schriftart Bytecode-Hinting aktivieren; wenn false – wird das Bytecode-Hinting je nach Standardlogik ein- oder ausgeschaltet. Standardmäßig ist es in C++ false."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font/ifontenvironmentsettings/set_enforcehinting/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontenvironmentsettings/set_enforcehinting/
 ## IFontEnvironmentSettings::set_EnforceHinting method
 
 
-Dieses Flag steuert die Logik der Verwendung von Bytecode-Hinting. Wenn es wahr ist, muss die Schriftart Bytecode-Hinting aktivieren; wenn es falsch ist, wird Bytecode-Hinting je nach Standardlogik ein- oder ausgeschaltet. Standardmäßig false.
+Dieses Flag steuert die Logik der Verwendung von Bytecode-Hinting. Wenn es wahr ist, muss die Schrift das Bytecode-Hinting aktivieren; wenn es falsch ist, wird das Bytecode-Hinting je nach Standardlogik ein- oder ausgeschaltet. Standardmäßig ist es false.
 
 ```cpp
 virtual void Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting(bool value)=0

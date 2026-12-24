@@ -1,6 +1,6 @@
 ---
 title: "System::DateTime::IsNull Methode"
-linktitle: "IsNull"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
 description: "Wie man die IsNull‑Methode der System::DateTime‑Klasse in C++ verwendet."
 type: docs

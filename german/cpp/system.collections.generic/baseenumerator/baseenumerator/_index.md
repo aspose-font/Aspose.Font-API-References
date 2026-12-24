@@ -20,7 +20,7 @@ System::Collections::Generic::BaseEnumerator<Container, Element>::BaseEnumerator
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Besitzer | const Object::ptr\& | Zeiger auf den Eigentümer-Container. |
-| cont | Container\& | Referenz auf die tatsächliche Container-Implementierung. |
+| cont | Container\& | Referenz zur tatsächlichen Container-Implementierung. |
 
 ## Siehe auch
 

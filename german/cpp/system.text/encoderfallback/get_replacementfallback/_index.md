@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::get_ReplacementFallback-Methode"
 linktitle: "get_ReplacementFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderFallback::get_ReplacementFallback-Methode. Gibt die standardmäßige Ersatz-Fallback-Implementierung zurück in C++."
+description: "System::Text::EncoderFallback::get_ReplacementFallback-Methode. Gibt die standardmäßige Ersetzungs-Fallback-Implementierung in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.text/encoderfallback/get_replacementfallback/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderfallback/get_replacementfallback/
 ## EncoderFallback::get_ReplacementFallback method
 
 
-Ruft die standardmäßige Ersetzungs-Fallback-Implementierung ab.
+Liefert die standardmäßige Ersetzungs‑Fallback‑Implementierung.
 
 ```cpp
 static const EncoderFallbackPtr System::Text::EncoderFallback::get_ReplacementFallback()
@@ -19,7 +19,7 @@ static const EncoderFallbackPtr System::Text::EncoderFallback::get_ReplacementFa
 
 ### ReturnValue
 
-Fallback-Objekt.
+Fallback‑Objekt.
 
 ## Siehe auch
 

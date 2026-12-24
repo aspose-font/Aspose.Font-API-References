@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::StringComparer::GetHashCode-Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::GetHashCode Methode. Gibt den Hashcode einer Zeichenkette in C++ zurück."
+description: "System::StringComparer::GetHashCode-Methode. Ermittelt den Hashcode einer Zeichenkette in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system/stringcomparer/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system/stringcomparer/gethashcode/
 ## StringComparer::GetHashCode method
 
 
-Liefert den Hashcode der Zeichenkette.
+Ermittelt den Hashcode des Strings.
 
 ```cpp
 virtual int System::StringComparer::GetHashCode(String obj) const override
@@ -23,7 +23,7 @@ virtual int System::StringComparer::GetHashCode(String obj) const override
 
 ### ReturnValue
 
-Hashcode für **obj** berechnet.
+Hashcode berechnet für **obj**.
 
 ## Siehe auch
 

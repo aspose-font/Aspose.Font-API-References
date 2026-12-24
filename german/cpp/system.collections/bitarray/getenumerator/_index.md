@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::GetEnumerator-Methode"
+title: "System::Collections::BitArray::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::GetEnumerator-Methode. Erstellt ein Enumerator-Objekt in C++."
+description: "System::Collections::BitArray::GetEnumerator Methode. Erstellt ein Enumerator-Objekt in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections/bitarray/getenumerator/

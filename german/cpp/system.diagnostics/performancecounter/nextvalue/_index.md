@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/performancecounter/nextvalue/
 ## PerformanceCounter::NextValue method
 
 
-Ermittelt den nächsten gemessenen Wert.
+Gibt den nächsten gemessenen Wert zurück.
 
 ```cpp
 float System::Diagnostics::PerformanceCounter::NextValue()

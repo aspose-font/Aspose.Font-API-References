@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_All method"
+title: "System::Collections::Generic::IEnumerable::LINQ_All Methode"
 linktitle: "LINQ_All"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_All method. Bestimmt, ob alle Elemente einer Sequenz eine Bedingung in C++ erfüllen."
+description: "System::Collections::Generic::IEnumerable::LINQ_All Methode. Bestimmt, ob alle Elemente einer Sequenz eine Bedingung in C++ erfüllen."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.generic/ienumerable/linq_all/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_All(std::function<bool(T
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Prädikat | std::function\<bool(T)> | Eine Funktion, um jedes Element auf eine Bedingung zu prüfen. |
+| Prädikat | std::function\<bool(T)> | Eine Funktion, um jedes Element auf eine Bedingung zu testen. |
 
 ### ReturnValue
 
-true, wenn jedes Element der Quellsequenz den Test im angegebenen Prädikat besteht, oder wenn die Sequenz leer ist; andernfalls false.
+true, wenn jedes Element der Quellsequenz den Test im angegebenen Prädikat besteht oder die Sequenz leer ist; andernfalls false.
 
 ## Siehe auch
 

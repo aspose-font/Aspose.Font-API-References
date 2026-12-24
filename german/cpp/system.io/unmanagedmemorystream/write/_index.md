@@ -1,8 +1,8 @@
 ---
-title: "System::IO::UnmanagedMemoryStream::Write-Methode"
-linktitle: "Write"
+title: "System::IO::UnmanagedMemoryStream::Write method"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::IO::UnmanagedMemoryStream::Write-Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::IO::UnmanagedMemoryStream::Write method. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.io/unmanagedmemorystream/write/

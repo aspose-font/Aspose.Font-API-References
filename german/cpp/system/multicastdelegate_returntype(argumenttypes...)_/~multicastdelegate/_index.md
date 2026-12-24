@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate method"
 linktitle: "~MulticastDelegate"
 second_title: "Aspose.Font für C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::~MulticastDelegate Methode. Destruktor in C++."

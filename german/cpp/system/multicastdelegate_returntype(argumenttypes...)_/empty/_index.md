@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty Methode"
-linktitle: "leer"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty method"
+linktitle: "empty"
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty Methode. Bestimmt, ob die Delegatensammlung in C++ leer ist."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty method. Bestimmt, ob die Delegatensammlung in C++ leer ist."
 type: docs
 weight: 700
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/empty/
@@ -19,7 +19,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::empty() const
 
 ### ReturnValue
 
-True, wenn die Delegatensammlung leer ist, andernfalls – false
+Wahr, wenn die Delegatensammlung leer ist, andernfalls – falsch
 
 ## Siehe auch
 

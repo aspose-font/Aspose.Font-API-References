@@ -1,8 +1,8 @@
 ---
-title: "System::Array::crbegin Methode"
+title: "System::Array::crbegin method"
 linktitle: "crbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Array::crbegin Methode. Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich crend() in C++."
+description: "System::Array::crbegin method. Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich crend() in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system/array/crbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system/array/crbegin/
 ## Array::crbegin method
 
 
-Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich [crend()](../crend/).
+Gibt einen Reverse‑Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich [crend()](../crend/).
 
 ```cpp
 const_reverse_iterator System::Array<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::crbegin() const noexcept
 
 ### ReturnValue
 
-Ein Iterator, der auf das letzte const-qualifizierte Element des Containers zeigt.
+Ein Iterator, der auf das letzte const‑qualifizierte Element des Containers zeigt.
 
 ## Siehe auch
 

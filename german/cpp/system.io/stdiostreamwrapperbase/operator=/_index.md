@@ -19,6 +19,5 @@ STDIOStreamWrapperBase & System::IO::STDIOStreamWrapperBase<T, typename>::operat
 ## Siehe auch
 
 * Class [STDIOStreamWrapperBase](../)
-* Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

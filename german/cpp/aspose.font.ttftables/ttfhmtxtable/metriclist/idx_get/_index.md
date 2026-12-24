@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get Methode. Ruft Metriken nach Glyphenindex in C++ ab."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get Methode. Gibt Metriken nach Glyphenindex in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/idx_get/

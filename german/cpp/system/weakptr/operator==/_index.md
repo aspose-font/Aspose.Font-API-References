@@ -2,7 +2,7 @@
 title: "System::WeakPtr::operator== Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::WeakPtr::operator== Methode. Prüft, ob der schwache Zeiger in C++ null ist."
+description: "System::WeakPtr::operator== Methode. Prüft, ob der schwache Zeiger null ist in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/weakptr/operator==/
@@ -10,7 +10,7 @@ url: /de/cpp/system/weakptr/operator==/
 ## WeakPtr::operator== method
 
 
-Überprüft, ob der Weak‑Zeiger null ist.
+Prüft, ob der Weak‑Zeiger null ist.
 
 ```cpp
 bool System::WeakPtr<T>::operator==(std::nullptr_t) const

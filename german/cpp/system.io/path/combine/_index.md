@@ -2,7 +2,7 @@
 title: "System::IO::Path::Combine Methode"
 linktitle: "Combine"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::Combine Methode. Kombiniert die angegebenen Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein in C++."
+description: "System::IO::Path::Combine Methode. Kombiniert die angegebenen Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnis‑Trennzeichen zwischen den Segmenten ein in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/path/combine/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/path/combine/
 ## Path::Combine(const ArrayPtr\<String\>\&) method
 
 
-Kombiniert die angegebenen Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein.
+Fügt die angegebenen Pfadsegmente zu einem einzigen Pfad zusammen und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein.
 
 ```cpp
 static String System::IO::Path::Combine(const ArrayPtr<String> &paths)
@@ -35,7 +35,7 @@ Der kombinierte Pfad
 ## Path::Combine(const String\&, const String\&) method
 
 
-Kombiniert zwei angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf ein Verzeichnistrennzeichen zwischen den Segmenten ein.
+Fügt zwei angegebene Pfadsegmente zu einem einzigen Pfad zusammen und fügt bei Bedarf ein Trennzeichen für Verzeichnisse zwischen den Segmenten ein.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2)
@@ -60,7 +60,7 @@ Der kombinierte Pfad
 ## Path::Combine(const String\&, const String\&, const String\&) method
 
 
-Kombiniert drei angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein.
+Kombiniert drei angegebene Pfadsegmente zu einem einzelnen Pfad und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2, const String &path3)
@@ -86,7 +86,7 @@ Der kombinierte Pfad
 ## Path::Combine(const String\&, const String\&, const String\&, const String\&) method
 
 
-Kombiniert vier angegebene Pfadsegmente zu einem einzigen Pfad und fügt bei Bedarf Verzeichnistrennzeichen zwischen den Segmenten ein.
+Kombiniert vier angegebene Pfadsegmente zu einem einzelnen Pfad und fügt bei Bedarf Trennzeichen für Verzeichnisse zwischen den Segmenten ein.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2, const String &path3, const String &path4)

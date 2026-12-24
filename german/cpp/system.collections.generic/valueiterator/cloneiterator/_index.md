@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ValueIterator::CloneIterator method"
+title: "System::Collections::Generic::ValueIterator::CloneIterator Methode"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::ValueIterator::CloneIterator Methode. Klont den aktuellen Iterator in C++."

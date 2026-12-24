@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::IsDaylightSavingTime Methode"
 linktitle: "IsDaylightSavingTime"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::IsDaylightSavingTime Methode. Prüft, ob das angegebene Datum und die Uhrzeit in den Zeitraum der Sommerzeit fällt in C++."
+description: "System::TimeZoneInfo::IsDaylightSavingTime Methode. Prüft, ob das angegebene Datum und die Uhrzeit in den Zeitraum der Sommerzeit fallen in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system/timezoneinfo/isdaylightsavingtime/

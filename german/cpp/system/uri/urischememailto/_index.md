@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeMailto-Feld"
+title: "System::Uri::UriSchemeMailto Feld"
 linktitle: "UriSchemeMailto"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::UriSchemeMailto-Feld. Gibt an, dass die Uri eine E‑Mail‑Adresse ist und über das Simple Mail Transport Protocol in C++ zugegriffen wird."
+description: "System::Uri::UriSchemeMailto Feld. Gibt an, dass die Uri eine E‑Mail‑Adresse ist und über das Simple Mail Transport Protocol in C++ zugegriffen wird."
 type: docs
 weight: 5200
 url: /de/cpp/system/uri/urischememailto/

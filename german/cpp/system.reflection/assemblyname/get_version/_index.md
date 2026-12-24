@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assemblyname/get_version/
 ## AssemblyName::get_Version method
 
 
-Liest die Assembly-Version.
+Liest die Versionsnummer der Assembly.
 
 ```cpp
 Version System::Reflection::AssemblyName::get_Version()

@@ -23,7 +23,7 @@ static DateTime System::IO::Directory::GetCreationTime(const String &path)
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Objekt, das die Erstellungszeit der angegebenen Entität als lokale Zeit darstellt
+Ein [DateTime](../../../system/datetime/)-Objekt, das die Erstellungszeit der angegebenen Entität als lokale Zeit darstellt.
 
 ## Siehe auch
 

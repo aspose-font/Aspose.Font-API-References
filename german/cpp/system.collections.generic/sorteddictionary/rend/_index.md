@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::rend Methode"
+title: "System::Collections::Generic::SortedDictionary::rend method"
 linktitle: "rend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::rend Methode. Gibt einen Reverse-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung in C++ zurück."
+description: "System::Collections::Generic::SortedDictionary::rend method. Gibt einen Reverse-Iterator für ein nicht existierendes Element vor dem Beginn der const-qualifizierten Sammlung in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/sorteddictionary/rend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/rend/
 ## SortedDictionary::rend() const method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der const‑qualifizierten Map vorausgeht (letztes im Reverse).
+Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der const-qualifizierten Karte vorausgeht (letztes im Reverse).
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Ele
 ## SortedDictionary::rend() method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung.
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::r
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der Map vorausgeht (letztes im Reverse).
+Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Element in der Karte vorausgeht (letztes im Reverse).
 
 ## Siehe auch
 

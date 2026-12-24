@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::Remove Methode"
+title: "System::Collections::Generic::IDictionary::Remove-Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::Remove Methode. Entfernt den Schlüssel aus dem Container in C++."
+description: "System::Collections::Generic::IDictionary::Remove-Methode. Entfernt einen Schlüssel aus dem Container in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.generic/idictionary/remove/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const TKey\& | Schlüssel zum Entfernen. |
+| Schlüssel | const TKey\& | Zu entfernender Schlüssel. |
 
 ### ReturnValue
 
-True, wenn der Schlüssel gefunden und entfernt wurde, sonst false.
+Wahr, wenn der Schlüssel gefunden und entfernt wurde, sonst falsch.
 
 ## Siehe auch
 

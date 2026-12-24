@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MinValue Feld"
+title: "System::DateTimeOffset::MinValue-Feld"
 linktitle: "MinValue"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::MinValue Feld. Gibt den frühesten DateTimeOffset‑Wert in C++ zurück."
+description: "System::DateTimeOffset::MinValue-Feld. Liefert den frühesten DateTimeOffset-Wert in C++."
 type: docs
 weight: 6300
 url: /de/cpp/system/datetimeoffset/minvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/minvalue/
 ## MinValue field
 
 
-Gibt den frühesten [DateTimeOffset](../)-Wert zurück.
+Liefert den frühesten [DateTimeOffset](../)-Wert.
 
 ```cpp
 static const DateTimeOffset System::DateTimeOffset::MinValue

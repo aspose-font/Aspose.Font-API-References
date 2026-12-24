@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Select Methode"
 linktitle: "LINQ_Select"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LINQ_Select-Methode der System::Collections::Generic::IEnumerable-Klasse in C++ verwendet."
+description: "Wie man die LINQ_Select Methode der System::Collections::Generic::IEnumerable Klasse in C++ verwendet."
 type: docs
-weight: 2600
+weight: 2800
 url: /de/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method
@@ -61,7 +61,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Ein [IEnumerable](../), das Elemente enthält, die von der **selector**-Funktion zurückgegeben werden.
+Ein [IEnumerable](../), das Elemente enthält, die von der **selector** Funktion zurückgegeben werden.
 
 ## Siehe auch
 
@@ -91,7 +91,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Ein [IEnumerable](../), das Elemente enthält, die von der **selector**-Funktion zurückgegeben werden.
+Ein [IEnumerable](../), das Elemente enthält, die von der **selector** Funktion zurückgegeben werden.
 
 ## Siehe auch
 

@@ -23,11 +23,10 @@ static ThisType System::ReadOnlySpan<T>::to_ReadOnlySpan(const typename BaseType
 
 ### ReturnValue
 
-Ein schreibgeschützter Span, der das Array repräsentiert.
+Ein schreibgeschützter Span, der das Array darstellt.
 
 ## Siehe auch
 
-* Class [ReadOnlySpan](../)
 * Class [ReadOnlySpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

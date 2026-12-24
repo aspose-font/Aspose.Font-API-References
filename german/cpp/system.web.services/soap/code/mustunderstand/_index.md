@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Code::MustUnderstand Feld"
 linktitle: "MustUnderstand"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Code::MustUnderstand Feld. Die Zeichenkettenrepräsentation des ''MustUnderstand'' SOAP-Codes in C++."
+description: "System::Web::Services::Soap::Code::MustUnderstand Feld. Die Zeichenkettenrepräsentation des ''MustUnderstand''-SOAP-Codes in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/soap/code/mustunderstand/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/code/mustunderstand/
 ## MustUnderstand field
 
 
-Die Zeichenkettenrepräsentation des SOAP-Codes 'MustUnderstand'.
+Die String-Darstellung des 'MustUnderstand'-SOAP-Codes.
 
 ```cpp
 static const String System::Web::Services::Soap::Code::MustUnderstand

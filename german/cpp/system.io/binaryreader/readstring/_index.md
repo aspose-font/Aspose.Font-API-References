@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadString Methode"
 linktitle: "ReadString"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::ReadString Methode. Liest eine Zeichenkette aus dem aktuellen Strom. Der Zeichenkette wird die Länge vorangestellt, kodiert als Ganzzahl, sieben Bits auf einmal, in C++."
+description: "System::IO::BinaryReader::ReadString Methode. Liest einen String aus dem aktuellen Stream. Der String wird mit der Länge vorangestellt, kodiert als ein Integer, sieben Bits auf einmal in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/binaryreader/readstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/binaryreader/readstring/
 ## BinaryReader::ReadString method
 
 
-Liest einen String aus dem aktuellen Stream. Der String ist mit der Länge vorangestellt, die als Integer sieben Bits gleichzeitig codiert wird.
+Liest einen String aus dem aktuellen Stream. Der String wird mit der Länge vorangestellt, die als Ganzzahl sieben Bits gleichzeitig kodiert wird.
 
 ```cpp
 virtual String System::IO::BinaryReader::ReadString()
@@ -19,7 +19,7 @@ virtual String System::IO::BinaryReader::ReadString()
 
 ### ReturnValue
 
-Die gelesene Zeichenkette
+Der gelesene String
 
 ## Siehe auch
 

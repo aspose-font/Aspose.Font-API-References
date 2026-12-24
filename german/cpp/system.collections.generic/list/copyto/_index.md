@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::CopyTo-Methode"
+title: "System::Collections::Generic::List::CopyTo Methode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::CopyTo-Methode. Kopiert alle Elemente in vorhandene Array-Elemente in C++."
+description: "System::Collections::Generic::List::CopyTo Methode. Kopiert alle Elemente in vorhandene Array-Elemente in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.collections.generic/list/copyto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/copyto/
 ## List::CopyTo(const System::ArrayPtr\<T\>\&) method
 
 
-Kopiert alle Elemente in vorhandene Array-Elemente.
+Kopiert alle Elemente in vorhandene Array‑Elemente.
 
 ```cpp
 void System::Collections::Generic::List<T>::CopyTo(const System::ArrayPtr<T> &array)
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::CopyTo(const System::ArrayPtr<T> &ar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) zum Kopieren der Elemente. |
+| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) zum Kopieren von Elementen. |
 
 ## Siehe auch
 
@@ -39,10 +39,10 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Ein nullbasierter Index des Elements in der von dem aktuellen Objekt dargestellten Liste, ab dem das Kopieren beginnen soll |
-| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) zum Kopieren der Elemente. |
+| Index | int | Ein 0-basierter Index des Elements in der Liste, das durch das aktuelle Objekt dargestellt wird, von dem aus das Kopieren beginnt. |
+| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) zum Kopieren von Elementen. |
 | arrayIndex | int | Anfangsposition im Zielarray. |
-| count | int | Anzahl der zu kopierenden Elemente. |
+| Anzahl | int | Anzahl der zu kopierenden Elemente. |
 
 ## Siehe auch
 
@@ -53,7 +53,7 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 ## List::CopyTo(System::ArrayPtr\<T\>, int) method
 
 
-Kopiert Listenelemente in vorhandene Array-Elemente.
+Kopiert Listenelemente in vorhandene Array‑Elemente.
 
 ```cpp
 void System::Collections::Generic::List<T>::CopyTo(System::ArrayPtr<T> array, int arrayIndex) override

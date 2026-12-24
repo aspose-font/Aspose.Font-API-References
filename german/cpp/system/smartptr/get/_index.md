@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get Methode"
+title: "System::SmartPtr::get method"
 linktitle: "get"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::get Methode. Gibt das referenzierte Objekt in C++ zurück."
+description: "System::SmartPtr::get method. Gibt das referenzierte Objekt in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system/smartptr/get/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/get/
 ## SmartPtr::get method
 
 
-Gibt das referenzierte Objekt zurück.
+Liefert das referenzierte Objekt.
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::get() const

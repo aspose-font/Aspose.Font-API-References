@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Stack::stack_t Typedef"
 linktitle: "stack_t"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::stack_t Typedef. RTTI‑Informationen in C++."
+description: "System::Collections::Generic::Stack::stack_t Typedef. RTTI-Informationen in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.collections.generic/stack/stack_t/

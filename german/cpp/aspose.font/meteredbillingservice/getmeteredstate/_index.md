@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::GetMeteredState Methode"
+title: "Aspose::Font::MeteredBillingService::GetMeteredState-Methode"
 linktitle: "GetMeteredState"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MeteredBillingService::GetMeteredState Methode. Ermittelt den gemessenen Zustand in C++."
+description: "Aspose::Font::MeteredBillingService::GetMeteredState-Methode. Ruft den gemessenen Zustand in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/meteredbillingservice/getmeteredstate/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/meteredbillingservice/getmeteredstate/
 ## MeteredBillingService::GetMeteredState method
 
 
-Ermittelt den materierten Zustand.
+Ermittelt den gemessenen Zustand.
 
 ```cpp
 static MeteredState Aspose::Font::MeteredBillingService::GetMeteredState()

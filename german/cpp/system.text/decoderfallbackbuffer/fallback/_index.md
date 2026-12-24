@@ -10,7 +10,7 @@ url: /de/cpp/system.text/decoderfallbackbuffer/fallback/
 ## DecoderFallbackBuffer::Fallback method
 
 
-Implementiert das eigentliche Fallback-Verfahren.
+Implementiert das eigentliche Fallback‑Verfahren.
 
 ```cpp
 virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> bytesUnknown, int index)=0
@@ -20,11 +20,11 @@ virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> byt
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) von Bytes, einschließlich desjenigen, den der Decoder nicht dekodieren kann. |
-| Index | int | Index des Bytes, das den Fehler ausgelöst hat. |
+| index | int | [Index](../../../system/index/) des Bytes, das den Fehler ausgelöst hat. |
 
 ### ReturnValue
 
-Wahr, wenn der Puffer unbekannte Bytes verarbeitet, falsch, wenn er sie ignoriert.
+True, wenn der Puffer unbekannte Bytes verarbeitet, false, wenn er sie ignoriert.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::GetEnumerator Methode"
+title: "System::Windows::Forms::Control::ControlCollection::GetEnumerator-Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Control::ControlCollection::GetEnumerator Methode. Gibt einen Enumerator zurück, um durch die Sammlung in C++ zu iterieren."
+description: "System::Windows::Forms::Control::ControlCollection::GetEnumerator-Methode. Gibt einen Enumerator zurück, um durch die Sammlung zu iterieren in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.windows.forms/control/controlcollection/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/control/controlcollection/getenumerator/
 ## ControlCollection::GetEnumerator method
 
 
-Liefert einen Enumerator, um durch die Sammlung zu iterieren.
+Ruft den Enumerator ab, um durch die Sammlung zu iterieren.
 
 ```cpp
 virtual SharedPtr<System::Collections::Generic::IEnumerator<System::SharedPtr<Control>>> System::Windows::Forms::Control::ControlCollection::GetEnumerator() override

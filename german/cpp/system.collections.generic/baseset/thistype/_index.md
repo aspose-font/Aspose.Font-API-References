@@ -4,7 +4,7 @@ linktitle: "ThisType"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::BaseSet::ThisType typedef. Selbsttyp in C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /de/cpp/system.collections.generic/baseset/thistype/
 ---
 ## ThisType typedef
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/baseset/thistype/
 Selbsttyp.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisType =  System::Collections::Generic::BaseSet<T, SET_T>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisType = System::Collections::Generic::BaseSet<T, SET_T>
 ```
 
 ## Siehe auch

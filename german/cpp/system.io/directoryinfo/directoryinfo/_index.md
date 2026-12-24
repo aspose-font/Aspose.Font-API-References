@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::DirectoryInfo-Konstruktor"
+title: "System::IO::DirectoryInfo::DirectoryInfo Konstruktor"
 linktitle: "DirectoryInfo"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::DirectoryInfo-Konstruktor. Erstellt eine Instanz der DirectoryInfo-Klasse für den angegebenen Pfad in C++."
+description: "System::IO::DirectoryInfo::DirectoryInfo Konstruktor. Erstellt eine Instanz der DirectoryInfo‑Klasse für den angegebenen Pfad in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/directoryinfo/directoryinfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/directoryinfo/
 ## DirectoryInfo::DirectoryInfo constructor
 
 
-Erstellt eine Instanz der [DirectoryInfo](../)-Klasse für den angegebenen Pfad.
+Erstellt eine Instanz der [DirectoryInfo](../)‑Klasse für den angegebenen Pfad.
 
 ```cpp
 System::IO::DirectoryInfo::DirectoryInfo(const String &path)

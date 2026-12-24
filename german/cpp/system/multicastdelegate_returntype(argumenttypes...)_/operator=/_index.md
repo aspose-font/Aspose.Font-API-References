@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=‑Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=‑Methode. Weist die von dem angegebenen Objekt repräsentierte Delegatensammlung dem aktuellen Objekt zu. Infolgedessen zeigen beide Objekte auf dieselbe Delegatensammlung in C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= Methode. Weist die von dem angegebenen Objekt repräsentierte Delegatensammlung dem aktuellen Objekt zu. Infolgedessen verweisen beide Objekte auf dieselbe Delegatensammlung in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
@@ -10,7 +10,7 @@ url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate\&) method
 
 
-Weist die von dem angegebenen Objekt repräsentierte Delegaten‑Sammlung dem aktuellen Objekt zu. Infolgedessen zeigen beide Objekte auf dieselbe Delegaten‑Sammlung.
+Weist dem aktuellen Objekt die von dem angegebenen Objekt repräsentierte Delegaten-Sammlung zu. Infolgedessen verweisen beide Objekte auf dieselbe Delegaten-Sammlung.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate &o)
@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| o | const MulticastDelegate\& | Eine Instanz der MulticastDelegate‑Klasse, die die Delegatensammlung enthält, die dem aktuellen Objekt zugewiesen werden soll. |
+| o | const MulticastDelegate\& | Eine Instanz der Klasse MulticastDelegate, die die Delegatensammlung enthält, die dem aktuellen Objekt zugewiesen werden soll. |
 
 ## Siehe auch
 
@@ -38,7 +38,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | Eine Instanz der MulticastDelegate‑Klasse, aus der die Delegatensammlung verschoben werden soll. |
+| o | MulticastDelegate\&& | Eine Instanz der Klasse MulticastDelegate, aus der die Delegatensammlung verschoben werden soll. |
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_keylist/contains/
 ## _KeyList::Contains method
 
 
-Überprüft, ob der angegebene Schlüssel in der Sammlung vorhanden ist.
+Prüft, ob der angegebene Schlüssel in der Sammlung vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::_KeyList<Dict>::Contains(const TKey &item) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::_KeyList<Dict>::Contains(const TKey &item) co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const TKey\& | Schlüssel zum Suchen. |
+| Element | const TKey\& | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 

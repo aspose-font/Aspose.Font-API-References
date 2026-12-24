@@ -1,8 +1,8 @@
 ---
-title: "System::GC::GetTotalAllocatedBytes Methode"
+title: "Methode System::GC::GetTotalAllocatedBytes"
 linktitle: "GetTotalAllocatedBytes"
 second_title: "Aspose.Font für C++"
-description: "System::GC::GetTotalAllocatedBytes Methode. Gibt die insgesamt zugewiesenen Bytes in C++ zurück."
+description: "Methode System::GC::GetTotalAllocatedBytes. Gibt die insgesamt zugewiesenen Bytes in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system/gc/gettotalallocatedbytes/
@@ -28,7 +28,7 @@ Die Anzahl der Bytes des privaten Speichers, die derzeit vom aktuellen Prozess b
 
 
 
-Dies ist eine Stub-Implementierung für die .NET-Methode
+Dies ist eine Stub-Implementierung für .NET-Methode
 
 ## Siehe auch
 

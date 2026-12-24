@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ValueIterator::IncrementIterator method"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ValueIterator::IncrementIterator Methode. Bewegt den Iterator einen Schritt vorwärts in C++."
+description: "System::Collections::Generic::ValueIterator::IncrementIterator method. Bewegt den Iterator einen Schritt vorwärts in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/valueiterator/incrementiterator/

@@ -2,7 +2,7 @@
 title: "System::IConvertible::ToBoolean-Methode"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToBoolean-Methode. Konvertiert den Wert dieser Instanz in einen äquivalenten Booleschen Wert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToBoolean-Methode. Konvertiert den Wert dieser Instanz in einen entsprechenden Booleschen Wert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system/iconvertible/toboolean/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/toboolean/
 ## IConvertible::ToBoolean method
 
 
-Konvertiert den Wert dieser Instanz in einen äquivalenten [Boolean](../../boolean/)-Wert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in einen entsprechenden [Boolean](../../boolean/)-Wert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual bool System::IConvertible::ToBoolean(System::SharedPtr<System::IFormatProvider> provider)=0

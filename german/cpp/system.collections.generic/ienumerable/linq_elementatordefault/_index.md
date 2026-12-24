@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault Methode"
 linktitle: "LINQ_ElementAtOrDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault Methode. Gibt das Element an einem angegebenen Index in einer Sequenz in C++ zurück."
+description: "System::Collections::Generic::IEnumerable::LINQ_ElementAtOrDefault-Methode. Gibt das Element an einem angegebenen Index in einer Sequenz in C++ zurück."
 type: docs
-weight: 1400
+weight: 1600
 url: /de/cpp/system.collections.generic/ienumerable/linq_elementatordefault/
 ---
 ## IEnumerable::LINQ_ElementAtOrDefault method
@@ -19,7 +19,7 @@ T System::Collections::Generic::IEnumerable<T>::LINQ_ElementAtOrDefault(int inde
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index zum Abrufen des Elements. |
+| index | int | [Index](../../../system/index/) zum Abrufen des Elements an. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/touint32/
 ## BitConverter::ToUInt32(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 32-bit Integerwert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 32-Bit-Integer-Wert.
 
 ```cpp
 static uint32_t System::BitConverter::ToUInt32(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static uint32_t System::BitConverter::ToUInt32(const System::ArrayPtr<uint8_t> &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Vorzeichenloser 32‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
 ## BitConverter::ToUInt32(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 32-bit Integerwert.
+Konvertiert vier Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 32-Bit-Integer-Wert.
 
 ```cpp
 static uint32_t System::BitConverter::ToUInt32(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static uint32_t System::BitConverter::ToUInt32(const System::Details::ArrayView<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 

@@ -28,6 +28,5 @@ Wahr, wenn die Parameter übereinstimmen, sonst falsch.
 ## Siehe auch
 
 * Class [UTF8Encoding](../)
-* Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

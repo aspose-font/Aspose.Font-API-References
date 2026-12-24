@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::get_CodeBase Methode"
 linktitle: "get_CodeBase"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::get_CodeBase Methode. Gibt das Verzeichnis der aktuellen Assembly zurück. Unterstützung ist in C++ eingeschränkt."
+description: "System::Reflection::Assembly::get_CodeBase Methode. Ermittelt das Verzeichnis der aktuellen Assembly. Die Unterstützung ist in C++ eingeschränkt."
 type: docs
 weight: 200
 url: /de/cpp/system.reflection/assembly/get_codebase/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assembly/get_codebase/
 ## Assembly::get_CodeBase method
 
 
-Liefert das Verzeichnis der aktuellen Assembly. Unterstützung ist eingeschränkt.
+Liefert das Verzeichnis der aktuellen Assembly. Unterstützung ist begrenzt.
 
 ```cpp
 virtual String System::Reflection::Assembly::get_CodeBase() const

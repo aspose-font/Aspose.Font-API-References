@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::HttpRequestCreator::Create-Methode"
+title: "System::Net::WebRequest::HttpRequestCreator::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::HttpRequestCreator::Create-Methode. Erstellt eine neue Instanz der WebRequest-Klasse mit der angegebenen URI in C++."
+description: "System::Net::WebRequest::HttpRequestCreator::Create Methode. Erstellt eine neue Instanz der WebRequest-Klasse unter Verwendung der angegebenen URI in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/webrequest/httprequestcreator/create/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/httprequestcreator/create/
 ## HttpRequestCreator::Create method
 
 
-Erstellt eine neue Instanz der WebRequest‑Klasse unter Verwendung der angegebenen URI.
+Erstellt eine neue Instanz der WebRequest-Klasse unter Verwendung der angegebenen URI.
 
 ```cpp
 System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Create(System::SharedPtr<Uri> Uri)
@@ -23,12 +23,11 @@ System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Creat
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

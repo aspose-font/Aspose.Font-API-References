@@ -54,7 +54,7 @@ System::DateTimeOffset::DateTimeOffset(DateTime date_time, TimeSpan offset)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | date_time | DateTime | Datum und Uhrzeit. |
-| Offset | TimeSpan | Zeitversatz von UTC. |
+| Versatz | TimeSpan | Zeitversatz von UTC. |
 
 ## Siehe auch
 
@@ -83,7 +83,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | Sekunde | int | Sekunde (0 bis 59). |
 | Millisekunde | int | Millisekunde (0 bis 999). |
 | Kalender | const SharedPtr\<Globalization::Calendar\>\& | Kalender, der zur Interpretation von Jahr, Monat und Tag verwendet wird. |
-| Offset | TimeSpan | Zeitversatz von UTC. |
+| Versatz | TimeSpan | Zeitversatz von UTC. |
 
 ## Siehe auch
 
@@ -112,7 +112,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | Minute | int | Minute (0 bis 59). |
 | Sekunde | int | Sekunde (0 bis 59). |
 | Millisekunde | int | Millisekunde (0 bis 999). |
-| Offset | TimeSpan | Zeitversatz von UTC. |
+| Versatz | TimeSpan | Zeitversatz von UTC. |
 
 ## Siehe auch
 
@@ -138,7 +138,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | Stunde | int | Stunde (0 bis 23). |
 | Minute | int | Minute (0 bis 59). |
 | Sekunde | int | Sekunde (0 bis 59). |
-| Offset | TimeSpan | Zeitversatz von UTC. |
+| Versatz | TimeSpan | Zeitversatz von UTC. |
 
 ## Siehe auch
 
@@ -158,8 +158,8 @@ System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ticks | int64_t | Anzahl der Ticks. |
-| Offset | TimeSpan | Zeitversatz von UTC. |
+| ticks | int64_t | Anzahl der Ticks. |
+| Versatz | TimeSpan | Zeitversatz von UTC. |
 
 ## Siehe auch
 

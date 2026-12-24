@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Or-Methode"
+title: "System::Collections::BitArray::Or Methode"
 linktitle: "Oder"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Or-Methode. Berechnet das bitweise ''or'' zwischen zwei BitSets in C++."
+description: "System::Collections::BitArray::Or Methode. Berechnet das bitweise ''or'' zwischen zwei BitSets in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.collections/bitarray/or/
@@ -19,11 +19,11 @@ BitArrayPtr System::Collections::BitArray::Or(const BitArrayPtr &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const BitArrayPtr\& | RHS-Operand. |
+| Wert | const BitArrayPtr\& | RHS‑Operand. |
 
 ### ReturnValue
 
-Bitweises 'or'-Ergebnis.
+Bitweises 'or' Ergebnis.
 
 ## Siehe auch
 

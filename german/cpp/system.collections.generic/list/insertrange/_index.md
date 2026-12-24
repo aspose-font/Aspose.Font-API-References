@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::InsertRange Methode"
+title: "System::Collections::Generic::List::InsertRange-Methode"
 linktitle: "InsertRange"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::InsertRange-Methode. Fügt Datenbereich an einer bestimmten Position in C++ ein."
+description: "System::Collections::Generic::List::InsertRange-Methode. Fügt einen Datenbereich an einer bestimmten Position in C++ ein."
 type: docs
 weight: 3300
 url: /de/cpp/system.collections.generic/list/insertrange/
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::InsertRange(int index, IEnumerablePt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem Daten eingefügt werden. |
-| Sammlung | IEnumerablePtr | Sammlung von einzufügenden Elementen. |
+| index | int | [Index](../../../system/index/) zum Einfügen von Daten an. |
+| Sammlung | IEnumerablePtr | Sammlung von Elementen zum Einfügen. |
 
 ## Siehe auch
 

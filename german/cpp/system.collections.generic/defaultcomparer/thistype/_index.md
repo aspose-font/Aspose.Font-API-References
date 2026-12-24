@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DefaultComparer::ThisType typedef"
+title: "System::Collections::Generic::DefaultComparer::ThisType Typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::DefaultComparer::ThisType typedef. Aktueller Typ in C++."
+description: "System::Collections::Generic::DefaultComparer::ThisType Typedef. Aktueller Typ in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/defaultcomparer/thistype/
@@ -13,7 +13,7 @@ url: /de/cpp/system.collections.generic/defaultcomparer/thistype/
 Aktueller Typ.
 
 ```cpp
-using System::Collections::Generic::DefaultComparer< T >::ThisType =  DefaultComparer<T>
+using System::Collections::Generic::DefaultComparer< T, typename >::ThisType = DefaultComparer<T>
 ```
 
 ## Siehe auch

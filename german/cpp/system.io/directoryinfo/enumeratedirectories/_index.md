@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateDirectories method"
+title: "System::IO::DirectoryInfo::EnumerateDirectories Methode"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::EnumerateDirectories-Methode. Gibt eine aufzählbare Sammlung zurück, die alle Verzeichnisse enthält, die sich im Verzeichnis befinden, das durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::IO::DirectoryInfo::EnumerateDirectories Methode. Gibt eine aufzählbare Sammlung zurück, die alle Verzeichnisse enthält, die sich im Verzeichnis befinden, das vom aktuellen Objekt repräsentiert wird, in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/directoryinfo/enumeratedirectories/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/enumeratedirectories/
 ## DirectoryInfo::EnumerateDirectories() method
 
 
-Gibt eine aufzählbare Sammlung zurück, die alle im vom aktuellen Objekt repräsentierten Verzeichnis befindlichen Verzeichnisse enthält.
+Gibt eine aufzählbare Sammlung zurück, die alle im vom aktuellen Objekt repräsentierten Verzeichnis befindlichen Unterverzeichnisse enthält.
 
 ```cpp
 SharedPtr<IEnumerable<DirectoryInfoPtr>> System::IO::DirectoryInfo::EnumerateDirectories()
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<DirectoryInfoPtr>> System::IO::DirectoryInfo::EnumerateDir
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [DirectoryInfoPtr](../../../system/directoryinfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -40,12 +39,11 @@ SharedPtr<IEnumerable<DirectoryInfoPtr>> System::IO::DirectoryInfo::EnumerateDir
 
 ### ReturnValue
 
-Die aufzählbare Sammlung von Shared-Pointern zu [DirectoryInfo](../)-Objekten, die die gefundenen Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen.
+Die aufzählbare Sammlung von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen dem **searchPattern** entsprechen.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [DirectoryInfoPtr](../../../system/directoryinfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -64,16 +62,15 @@ SharedPtr<IEnumerable<DirectoryInfoPtr>> System::IO::DirectoryInfo::EnumerateDir
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im Verzeichnis, das vom aktuellen Objekt repräsentiert wird, oder im gesamten Verzeichnisbaum, der im Verzeichnis des aktuellen Objekts verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im vom aktuellen Objekt repräsentierten Verzeichnis oder im gesamten Verzeichnisbaum, der im vom aktuellen Objekt repräsentierten Verzeichnis verwurzelt ist, durchgeführt werden muss |
 
 ### ReturnValue
 
-Die aufzählbare Sammlung von Shared-Pointern zu [DirectoryInfo](../)-Objekten, die die gefundenen Verzeichnisse darstellen, deren Namen mit **searchPattern** übereinstimmen.
+Die aufzählbare Sammlung von Shared-Pointern auf [DirectoryInfo](../)-Objekte, die die gefundenen Verzeichnisse darstellen, deren Namen dem **searchPattern** entsprechen.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [DirectoryInfoPtr](../../../system/directoryinfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

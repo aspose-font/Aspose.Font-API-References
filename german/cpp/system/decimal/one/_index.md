@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::One-Feld"
-linktitle: "Eins"
+title: "System::Decimal::One Feld"
+linktitle: "One"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::One-Feld. Stellt die Zahl 1 in C++ dar."
+description: "System::Decimal::One Feld. Stellt die Zahl 1 in C++ dar."
 type: docs
 weight: 6300
 url: /de/cpp/system/decimal/one/

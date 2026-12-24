@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::_add_range-Methode"
+title: "System::Collections::Generic::BaseDictionary::_add_range Methode"
 linktitle: "_add_range"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::_add_range-Methode. C++-spezifisch in C++."
+description: "System::Collections::Generic::BaseDictionary::_add_range Methode. C++-spezifisch in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/basedictionary/_add_range/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/_add_range/
 ## BaseDictionary::_add_range method
 
 
-C++-spezifisch.
+C++‑spezifisch.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initializer_list<typename Map::value_type> list)
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initiali
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Liste | std::initializer_list\<typename Map::value_type\> | Bereich, der in den Container eingefügt werden soll. |
+| list | std::initializer_list\<typename Map::value_type\> | [Range](../../../system/range/) zum Einfügen in den Container. |
 
 ## Siehe auch
 

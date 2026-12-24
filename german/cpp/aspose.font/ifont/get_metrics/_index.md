@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_Metrics Methode"
+title: "Aspose::Font::IFont::get_Metrics method"
 linktitle: "get_Metrics"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::get_Metrics Methode. Ruft die Font-Metriken in C++ ab."
+description: "Aspose::Font::IFont::get_Metrics method. Ruft die Font-Metriken in C++ ab."
 type: docs
 weight: 1100
 url: /de/cpp/aspose.font/ifont/get_metrics/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/get_metrics/
 ## IFont::get_Metrics method
 
 
-Ruft die [Font](../../font/) Metriken ab.
+Ruft die Metriken von [Font](../../font/) ab.
 
 ```cpp
 virtual System::SharedPtr<IFontMetrics> Aspose::Font::IFont::get_Metrics()=0

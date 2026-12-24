@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Reverse-Methode"
-linktitle: "Reverse"
+title: "System::Collections::Generic::List::Reverse Methode"
+linktitle: "Umkehren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::Reverse-Methode. Kehrt die Reihenfolge aller Elemente der gesamten Liste in C++ um."
+description: "System::Collections::Generic::List::Reverse Methode. Kehrt die Reihenfolge aller Elemente der gesamten Liste in C++ um."
 type: docs
 weight: 4200
 url: /de/cpp/system.collections.generic/list/reverse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/reverse/
 ## List::Reverse() method
 
 
-Kehrt die Reihenfolge der Elemente der gesamten Liste um.
+Kehrt die Reihenfolge aller Elemente der gesamten Liste um.
 
 ```cpp
 void System::Collections::Generic::List<T>::Reverse()
@@ -34,7 +34,7 @@ void System::Collections::Generic::List<T>::Reverse(int index, int count)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int | Startindex des Abschnitts. |
-| count | int | Slice-Größe. |
+| Anzahl | int | Abschnittsgröße. |
 
 ## Siehe auch
 

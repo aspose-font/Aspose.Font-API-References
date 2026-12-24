@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::get_Current Methode"
+title: "~Enumerator"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Enumerator::get_Current Methode. Gibt eine Kopie des aktuellen Elements in C++ zurück."
+description: "System::Array::Enumerator::~Enumerator Methode. Destruktor in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/array/enumerator/get_current/

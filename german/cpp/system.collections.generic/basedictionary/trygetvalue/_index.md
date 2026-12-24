@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::TryGetValue-Methode"
+title: "System::Collections::Generic::BaseDictionary::TryGetValue Methode"
 linktitle: "TryGetValue"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::TryGetValue-Methode. Sucht nach dem Schlüsselwert und ruft ihn ab, wenn er in C++ gefunden wird."
+description: "System::Collections::Generic::BaseDictionary::TryGetValue Methode. Sucht nach einem Schlüsselwert und ruft ihn ab, falls er in C++ gefunden wird."
 type: docs
 weight: 2100
 url: /de/cpp/system.collections.generic/basedictionary/trygetvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/trygetvalue/
 ## BaseDictionary::TryGetValue method
 
 
-Sucht nach dem Schlüsselwert und gibt ihn zurück, falls gefunden.
+Sucht nach dem Schlüsselwert und ruft ihn ab, falls gefunden.
 
 ```cpp
 bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t &key, mapped_t &value) const override
@@ -19,8 +19,8 @@ bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const key_t\& | Schlüssel zum Suchen. |
-| Wert | mapped_t\& | Referenz zum Speichern des gefundenen Werts. |
+| Schlüssel | const key_t\& | Schlüssel, nach dem gesucht wird. |
+| Wert | mapped_t\& | Referenz, um den gefundenen Wert zu speichern. |
 
 ### ReturnValue
 

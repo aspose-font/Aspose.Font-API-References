@@ -1,8 +1,8 @@
 ---
-title: "System::String::String-Konstruktor"
+title: "System::String::String Konstruktor"
 linktitle: "String"
 second_title: "Aspose.Font für C++"
-description: "System::String::String-Konstruktor. Standardkonstruktor. Erstellt ein String-Objekt, das in C++ als null betrachtet wird."
+description: "System::String::String Konstruktor. Standardkonstruktor. Erstellt ein String-Objekt, das in C++ als null betrachtet wird."
 type: docs
 weight: 100
 url: /de/cpp/system/string/string/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/string/
 ## String::String() constructor
 
 
-Standardkonstruktor. Erstellt ein Zeichenkettenobjekt, das als null betrachtet wird.
+Standardkonstruktor. Erstellt ein String‑Objekt, das als null betrachtet wird.
 
 ```cpp
 System::String::String()
@@ -24,7 +24,7 @@ System::String::String()
 ## String::String(codeporting_icu::UnicodeString\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::String::String(codeporting_icu::UnicodeString &&str) noexcept
@@ -33,7 +33,7 @@ System::String::String(codeporting_icu::UnicodeString &&str) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | codeporting_icu::UnicodeString\&& | UnicodeString, um in [String](../) zu verpacken. |
+| str | codeporting_icu::UnicodeString\&& | UnicodeString zum Einwickeln in [String](../). |
 
 ## Siehe auch
 
@@ -43,7 +43,7 @@ System::String::String(codeporting_icu::UnicodeString &&str) noexcept
 ## String::String(const ArrayPtr\<char16_t\>\&) constructor
 
 
-Konvertiert das gesamte Zeichenarray in eine Zeichenkette.
+Konvertiert ein ganzes Zeichenarray in einen String.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr)
@@ -63,7 +63,7 @@ System::String::String(const ArrayPtr<char16_t> &arr)
 ## String::String(const ArrayPtr\<char16_t\>\&, int, int) constructor
 
 
-Konvertiert einen Teilbereich eines Zeichenarrays in eine Zeichenkette. Wenn Parameter außerhalb der Array‑Grenzen liegen, wird eine leere Zeichenkette erstellt.
+Konvertiert einen Teilbereich eines Zeichenarrays in einen String. Wenn die Parameter außerhalb der Arraygrenzen liegen, wird ein leerer String erstellt.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
@@ -73,7 +73,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | const ArrayPtr\<char16_t\>\& | Zeichenarray. |
-| Offset | int | Startindex des Teilarrays. |
+| Versatz | int | Startindex des Teilarrays. |
 | len | int | Länge des Teilarrays. |
 
 ## Siehe auch
@@ -85,7 +85,7 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 ## String::String(const char *, int) constructor
 
 
-Konstruiert eine Zeichenkette aus einem Zeiger auf eine Zeichenkette und einer expliziten Länge.
+Konstruiert einen String aus einem Zeiger auf eine Zeichenkette und einer expliziten Länge.
 
 ```cpp
 System::String::String(const char *str, int length)
@@ -94,8 +94,8 @@ System::String::String(const char *str, int length)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const char * | [String](../) Zeiger auf die UTF8-Daten, kann wörtlich oder ein Array sein. |
-| Länge | int | Explizite Zeichenkettenlänge |
+| str | const char * | [String](../) Zeiger auf die UTF8-Daten, kann ein Literal oder ein Array sein. |
+| Länge | int | Explizite String-Länge |
 
 ## Siehe auch
 
@@ -105,7 +105,7 @@ System::String::String(const char *str, int length)
 ## String::String(const char16_t *, int) constructor
 
 
-Konstruiert eine Zeichenkette aus einem Zeiger auf eine Zeichenkette und einer expliziten Länge.
+Konstruiert einen String aus einem Zeiger auf eine Zeichenkette und einer expliziten Länge.
 
 ```cpp
 System::String::String(const char16_t *str, int length)
@@ -115,7 +115,7 @@ System::String::String(const char16_t *str, int length)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | const char16_t * | [String](../) Zeiger, kann wörtlich oder ein Array sein. |
-| Länge | int | Explizite Zeichenkettenlänge |
+| Länge | int | Explizite String-Länge |
 
 ## Siehe auch
 
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-Konstruiert eine Zeichenkette aus einem Zeiger auf eine Zeichenkette ab einer Startposition unter Verwendung einer Länge.
+Konstruiert einen String aus einem Zeiger auf eine Zeichenkette ab einer Startposition unter Verwendung einer Länge.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -146,7 +146,7 @@ System::String::String(const char16_t *str, int start, int length)
 ## String::String(const char16_t, int) constructor
 
 
-Füllkonstruktor.
+Fill‑Konstruktor.
 
 ```cpp
 System::String::String(const char16_t ch, int count)
@@ -156,7 +156,7 @@ System::String::String(const char16_t ch, int count)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | ch | const char16_t | Füllzeichen. |
-| count | int | Ziel-Länge. |
+| Anzahl | int | Ziel-Länge. |
 
 ## Siehe auch
 
@@ -175,17 +175,37 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const codeporting_icu::UnicodeString\& | UnicodeString, um in [String](../) zu verpacken. |
+| str | const codeporting_icu::UnicodeString\& | UnicodeString zum Einwickeln in [String](../). |
 
 ## Siehe auch
 
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+Initialisiert eine neue Instanz der Klasse [System.String](../) mit den Unicode‑Zeichen, die im angegebenen schreibgeschützten Span angegeben sind.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Wert | const ReadOnlySpan\<char16_t\>\& | Ein schreibgeschützter Span von Unicode‑Zeichen. |
+
+## Siehe auch
+
+* Class [ReadOnlySpan](../../readonlyspan/)
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## String::String(const std::string\&) constructor
 
 
-Erstellt [String](../) aus einer std::string-Zeichenkette im UTF-8-Format.
+Erstellt [String](../) aus einem std::string, der im UTF‑8‑Format vorliegt.
 
 ```cpp
 System::String::String(const std::string &utf8str)
@@ -194,7 +214,7 @@ System::String::String(const std::string &utf8str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| utf8str | const std::string\& | std::string-Zeichenkette, die in [String](../) konvertiert werden soll. |
+| utf8str | const std::string\& | std::string, das in [String](../) konvertiert werden soll. |
 
 ## Siehe auch
 
@@ -204,7 +224,7 @@ System::String::String(const std::string &utf8str)
 ## String::String(const std::u16string\&) constructor
 
 
-Erstellt [String](../) aus einer utf16-Zeichenkette.
+Erstellt [String](../) aus einem UTF‑16‑String.
 
 ```cpp
 System::String::String(const std::u16string &str)
@@ -213,7 +233,7 @@ System::String::String(const std::u16string &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const std::u16string\& | Utf16-Zeichenkette, die in [String](../) konvertiert werden soll. |
+| str | const std::u16string\& | UTF‑16‑String, der in [String](../) konvertiert werden soll. |
 
 ## Siehe auch
 
@@ -223,7 +243,7 @@ System::String::String(const std::u16string &str)
 ## String::String(const std::u32string\&) constructor
 
 
-Erstellt [String](../) aus einer std::u32string-Zeichenkette.
+Erstellt [String](../) aus einem std::u32string.
 
 ```cpp
 System::String::String(const std::u32string &u32str)
@@ -232,7 +252,7 @@ System::String::String(const std::u32string &u32str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| u32str | const std::u32string\& | std::u32string-Zeichenkette, die in [String](../) konvertiert werden soll. |
+| u32str | const std::u32string\& | std::u32string, das in [String](../) konvertiert werden soll. |
 
 ## Siehe auch
 
@@ -242,7 +262,7 @@ System::String::String(const std::u32string &u32str)
 ## String::String(const std::wstring\&) constructor
 
 
-Erstellt [String](../) aus einer Wide-String.
+Erstellt [String](../) aus einem Wide‑String.
 
 ```cpp
 System::String::String(const std::wstring &str)
@@ -251,7 +271,7 @@ System::String::String(const std::wstring &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const std::wstring\& | Wide-String, der in [String](../) konvertiert werden soll. |
+| str | const std::wstring\& | Wide‑String, der in [String](../) konvertiert werden soll. |
 
 ## Siehe auch
 
@@ -275,13 +295,12 @@ System::String::String(const String &str)
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem Zeiger auf eine Zeichenkette. Behandelt die referenzierte Zeichenkette als nullterminiert in UTF‑8 und berechnet die Zielzeichenkettenlänge anhand des Null‑Zeichens.
+Konstruiert einen String basierend auf einem Zeiger auf eine Zeichenkette. Behandelt die referenzierte Zeichenkette als nullterminiert in UTF‑8 und berechnet die Zielstringlänge anhand des Nullzeichens.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -290,7 +309,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Zeichenkettenzeiger. |
+| Wert | const T\& | Zeichenketten‑Zeiger. |
 
 ## Siehe auch
 
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem Zeiger auf eine Zeichenkette. Behandelt die referenzierte Zeichenkette als nullterminiert und berechnet die Zielzeichenkettenlänge anhand des Null‑Zeichens.
+Konstruiert einen String basierend auf einem Zeiger auf eine Zeichenkette. Behandelt die referenzierte Zeichenkette als nullterminiert und berechnet die Länge des Ziel-Strings anhand des Nullzeichens.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -309,7 +328,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Zeichenkettenzeiger. |
+| Wert | const T\& | Zeichenketten‑Zeiger. |
 
 ## Siehe auch
 
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem Zeiger auf eine Wide‑Character‑Zeichenkette. Behandelt die referenzierte Zeichenkette als nullterminiert und berechnet die Zielzeichenkettenlänge anhand des Null‑Zeichens. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwändig, daher sind implizite Konvertierungen nicht erlaubt.
+Konstruiert einen String basierend auf einem Zeiger auf einen Wide‑Character‑String. Behandelt die referenzierte Zeichenkette als nullterminiert und berechnet die Zielstringlänge anhand des Nullzeichens. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwendig, daher sind implizite Konvertierungen nicht erlaubt.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -328,7 +347,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Zeichenkettenzeiger. |
+| Wert | const T\& | Zeichenketten‑Zeiger. |
 
 ## Siehe auch
 
@@ -338,7 +357,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<std::is_same\<T, std::nullptr_t\>::value\>::type *) constructor
 
 
-Nullptr‑Konstruktor. Als Template deklariert, um Prioritäten mit anderen Template‑Konstruktoren aufzulösen.
+Nullptr‑Konstruktor. Als Template deklariert, um Prioritäten gegenüber anderen Template‑Konstruktoren aufzulösen.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<std::is_same<T, std::nullptr_t>::value>::type *=nullptr)
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-Konstruiert eine Zeichenkette aus einem Zeiger auf eine Wide‑Character‑Zeichenkette und einer expliziten Länge. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwändig, daher sind implizite Konvertierungen nicht erlaubt.
+Konstruiert einen String aus einem Zeiger auf einen Wide‑Character‑String und einer expliziten Länge. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwendig, daher sind implizite Konvertierungen nicht erlaubt.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -371,7 +390,7 @@ System::String::String(const wchar_t *str, int length)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | const wchar_t * | [String](../) Zeiger, kann wörtlich oder ein Array sein. |
-| Länge | int | Explizite Zeichenkettenlänge |
+| Länge | int | Explizite String-Länge |
 
 ## Siehe auch
 
@@ -381,7 +400,7 @@ System::String::String(const wchar_t *str, int length)
 ## String::String(const wchar_t, int) constructor
 
 
-Füllkonstruktor. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwändig, daher sind implizite Konvertierungen nicht erlaubt.
+Fill‑Konstruktor. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwendig, daher sind implizite Konvertierungen nicht erlaubt.
 
 ```cpp
 System::String::String(const wchar_t ch, int count=1)
@@ -391,7 +410,7 @@ System::String::String(const wchar_t ch, int count=1)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | ch | const wchar_t | Füllzeichen. |
-| count | int | Ziel-Länge. |
+| Anzahl | int | Ziel-Länge. |
 
 ## Siehe auch
 
@@ -401,7 +420,7 @@ System::String::String(const wchar_t ch, int count=1)
 ## String::String(String\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::String::String(String &&str) noexcept
@@ -410,18 +429,17 @@ System::String::String(String &&str) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | String\&& | [String](../) zum Verschieben von Daten. |
+| str | String\&& | [String](../) zum Verschieben von Daten aus. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem String‑Literal. Betrachtet das Literal als nullterminierte Zeichenkette in UTF‑8 und berechnet die Zielzeichenkettenlänge anhand der Literalgröße.
+Konstruiert einen String basierend auf einem String-Literal. Betrachtet das Literal als nullterminierten String in UTF‑8 und berechnet die Zielstringlänge anhand der Literalgröße.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char>::value>::type *=nullptr)
@@ -430,7 +448,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | T\& | [String](../) Literalzeiger. |
+| value | T\& | [String](../) Literal‑Zeiger. |
 
 ## Siehe auch
 
@@ -440,7 +458,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char16_t\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem String‑Literal. Betrachtet das Literal als nullterminierte Zeichenkette und berechnet die Zielzeichenkettenlänge anhand der Literalgröße.
+Konstruiert einen String basierend auf einem String‑Literal. Betrachtet das Literal als nullterminierten String und berechnet die Ziel‑String‑Länge anhand der Literalgröße.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char16_t>::value>::type *=nullptr)
@@ -449,7 +467,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | T\& | [String](../) Literalzeiger. |
+| value | T\& | [String](../) Literal‑Zeiger. |
 
 ## Siehe auch
 
@@ -459,7 +477,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) constructor
 
 
-Konstruiert eine Zeichenkette basierend auf einem Wide‑String‑Literal. Betrachtet das Literal als nullterminierte Zeichenkette und berechnet die Zielzeichenkettenlänge anhand der Literalgröße. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwändig, daher sind implizite Konvertierungen nicht erlaubt.
+Konstruiert einen String basierend auf einem Wide‑String‑Literal. Betrachtet das Literal als nullterminierten String und berechnet die Zielstringlänge anhand der Literalgröße. Die Konvertierung von wchar_t ist auf einigen Plattformen zeitaufwendig, daher sind implizite Konvertierungen nicht erlaubt.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, wchar_t>::value>::type *=nullptr)
@@ -468,7 +486,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | T\& | [String](../) Literalzeiger. |
+| value | T\& | [String](../) Literal‑Zeiger. |
 
 ## Siehe auch
 

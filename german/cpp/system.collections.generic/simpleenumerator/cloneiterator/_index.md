@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SimpleEnumerator::CloneIterator Methode"
+title: "System::Collections::Generic::SimpleEnumerator::CloneIterator-Methode"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SimpleEnumerator::CloneIterator Methode. Klont den aktuellen Iterator in C++."
+description: "System::Collections::Generic::SimpleEnumerator::CloneIterator-Methode. Klont den aktuellen Iterator in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/simpleenumerator/cloneiterator/

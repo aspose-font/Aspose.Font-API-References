@@ -19,7 +19,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | const String\& | Zeitzonenbezeichner. |
+| ID | const String\& | Zeitzonenbezeichner. |
 | base_utc_offset | TimeSpan | Zeitintervall zwischen der Standardzeit der aktuellen Zeitzone und der UTC-Zeit. |
 | display_name | const String\& | Anzeigename. |
 | standard_display_name | const String\& | Standardzeitname. |
@@ -48,12 +48,12 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | const String\& | Zeitzonenbezeichner. |
+| ID | const String\& | Zeitzonenbezeichner. |
 | base_utc_offset | TimeSpan | Zeitintervall zwischen der Standardzeit der aktuellen Zeitzone und der UTC-Zeit. |
 | display_name | const String\& | Anzeigename. |
 | standard_display_name | const String\& | Standardzeitname. |
-| daylight_display_name | const String\& | Sommerzeitname. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) der Anpassungsregeln. |
+| daylight_display_name | const String\& | Name der Sommerzeit. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) von Anpassungsregeln. |
 
 ### ReturnValue
 
@@ -81,13 +81,13 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | const String\& | Zeitzonenbezeichner. |
+| ID | const String\& | Zeitzonenbezeichner. |
 | base_utc_offset | TimeSpan | Zeitintervall zwischen der Standardzeit der aktuellen Zeitzone und der UTC-Zeit. |
 | display_name | const String\& | Anzeigename. |
 | standard_display_name | const String\& | Standardzeitname. |
-| daylight_display_name | const String\& | Sommerzeitname. |
-| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) der Anpassungsregeln. |
-| disable_daylight_saving_time | bool | True, um alle in adjustment_rules vorhandenen Sommerzeitinformationen zu verwerfen. |
+| daylight_display_name | const String\& | Name der Sommerzeit. |
+| adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) von Anpassungsregeln. |
+| disable_daylight_saving_time | bool | True, um alle Informationen zur Sommerzeit, die in adjustment_rules vorhanden sind, zu verwerfen. |
 
 ### ReturnValue
 

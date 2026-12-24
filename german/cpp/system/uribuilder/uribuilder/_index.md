@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::UriBuilder Konstruktor"
+title: "System::UriBuilder::UriBuilder-Konstruktor"
 linktitle: "UriBuilder"
 second_title: "Aspose.Font für C++"
-description: "System::UriBuilder::UriBuilder Konstruktor. Erstellt ein UriBuilder-Objekt, das die angegebene URI in C++ repräsentiert."
+description: "System::UriBuilder::UriBuilder-Konstruktor. Erstellt ein UriBuilder-Objekt, das die angegebene URI in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/uribuilder/uribuilder/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uribuilder/uribuilder/
 ## UriBuilder::UriBuilder(const SharedPtr\<Uri\>\&) constructor
 
 
-Erstellt ein [UriBuilder](../)-Objekt, das die angegebene URI repräsentiert.
+Erstellt ein [UriBuilder](../)-Objekt, das die angegebene URI darstellt.
 
 ```cpp
 System::UriBuilder::UriBuilder(const SharedPtr<Uri> &uri)
@@ -26,7 +26,7 @@ System::UriBuilder::UriBuilder(const SharedPtr<Uri> &uri)
 ## UriBuilder::UriBuilder(const String\&) constructor
 
 
-Erstellt ein [UriBuilder](../)-Objekt, das die angegebene URI repräsentiert.
+Erstellt ein [UriBuilder](../)-Objekt, das die angegebene URI darstellt.
 
 ```cpp
 System::UriBuilder::UriBuilder(const String &uri)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Copy-Methode"
+title: "System::IO::File::Copy Methode"
 linktitle: "Copy"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::Copy-Methode. Kopiert die angegebene Datei an den angegebenen Speicherort. Wenn die Zieldatei bereits existiert, gibt ein Parameter an, ob sie in C++ überschrieben werden soll."
+description: "System::IO::File::Copy Methode. Kopiert die angegebene Datei an den angegebenen Ort. Wenn die Zieldatei bereits existiert, gibt ein Parameter an, ob sie in C++ überschrieben werden soll."
 type: docs
 weight: 400
 url: /de/cpp/system.io/file/copy/

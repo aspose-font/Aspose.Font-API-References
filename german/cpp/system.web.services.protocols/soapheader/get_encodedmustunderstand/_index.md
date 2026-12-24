@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand Methode"
 linktitle: "get_EncodedMustUnderstand"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand Methode. Gibt einen Wert des ''mustUnderstand''-Attributs zurück, wenn die SOAP-Version 1.1 in C++ verwendet wird."
+description: "System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand Methode. Gibt einen Wert des ''mustUnderstand''-Attributs zurück, wenn SOAP-Version 1.1 in C++ verwendet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services.protocols/soapheader/get_encodedmustunderstand/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheader/get_encodedmustunderstand/
 ## SoapHeader::get_EncodedMustUnderstand method
 
 
-Gibt den Wert des Attributs 'mustUnderstand' zurück, wenn SOAP-Version 1.1 verwendet wird.
+Liefert den Wert des Attributs 'mustUnderstand', wenn SOAP-Version 1.1 verwendet wird.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
 
 ### ReturnValue
 
-Ein Wert des 'mustUnderstand'-Attributs, wenn die SOAP-Version 1.1 verwendet wird.
+Ein Wert des 'mustUnderstand'-Attributs, wenn SOAP-Version 1.1 verwendet wird.
 
 ## Siehe auch
 

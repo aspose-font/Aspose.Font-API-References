@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::Stop Methode"
-linktitle: "Stoppen"
+title: "System::Diagnostics::Stopwatch::Stop-Methode"
+linktitle: "Stopp"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Stopwatch::Stop Methode. Stoppt die Zeitmessung in C++."
+description: "System::Diagnostics::Stopwatch::Stop-Methode. Stoppt die Zeitmessung in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.diagnostics/stopwatch/stop/

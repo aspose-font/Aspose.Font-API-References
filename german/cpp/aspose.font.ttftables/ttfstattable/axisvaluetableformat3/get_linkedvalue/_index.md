@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue Methode"
 linktitle: "get_LinkedValue"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue method. Der numerische Wert für eine stilverknüpfte Zuordnung von diesem Wert in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_LinkedValue Methode. Der numerische Wert für eine stilverknüpfte Zuordnung von diesem Wert in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_linkedvalue/

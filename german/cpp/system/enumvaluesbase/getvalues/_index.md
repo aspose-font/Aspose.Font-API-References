@@ -23,7 +23,7 @@ static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
 
 ### ReturnValue
 
-Ein Array, das die Werte aller Aufzählungskonstanten des Aufzählungstyps enthält, der durch **type** angegeben ist.
+Ein Array, das die Werte aller Aufzählungskonstanten des durch **type** angegebenen Aufzählungstyps enthält.
 
 ## Siehe auch
 

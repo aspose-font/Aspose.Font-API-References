@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::Create Methode"
+title: "System::StringComparer::Create-Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::Create Methode. Erstellt einen kulturspezifischen Vergleicher in C++."
+description: "System::StringComparer::Create-Methode. Erstellt kulturspezifischen Vergleicher in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/stringcomparer/create/
@@ -10,7 +10,7 @@ url: /de/cpp/system/stringcomparer/create/
 ## StringComparer::Create method
 
 
-Erstellt kulturspezifischen Comparer.
+Erstellt einen kulturspezifischen Vergleichsoperator.
 
 ```cpp
 static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<System::Globalization::CultureInfo> &culture, bool ignoreCase)
@@ -20,7 +20,7 @@ static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Kultur | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Kultur, für die der Vergleicher erstellt werden soll. |
-| ignoreCase | bool | Ob der Vergleicher die Groß-/Kleinschreibung ignorieren soll. |
+| ignoreCase | bool | Gibt an, ob der Vergleicher die Groß-/Kleinschreibung ignorieren soll. |
 
 ### ReturnValue
 

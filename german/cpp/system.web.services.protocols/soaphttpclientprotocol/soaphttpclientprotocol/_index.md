@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soaphttpclientprotocol/soaphttpclient
 ## SoapHttpClientProtocol::SoapHttpClientProtocol constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol()

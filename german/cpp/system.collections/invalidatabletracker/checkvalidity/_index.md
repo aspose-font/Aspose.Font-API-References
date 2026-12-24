@@ -2,7 +2,7 @@
 title: "System::Collections::InvalidatableTracker::CheckValidity Methode"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::InvalidatableTracker::CheckValidity Methode. Überprüft, ob sich der Zustand des verfolgten Objekts in C++ geändert hat."
+description: "System::Collections::InvalidatableTracker::CheckValidity Methode. Prüft, ob sich der Zustand des verfolgten Objekts in C++ geändert hat."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/invalidatabletracker/checkvalidity/

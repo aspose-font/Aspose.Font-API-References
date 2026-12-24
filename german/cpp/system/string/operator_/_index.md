@@ -1,16 +1,16 @@
 ---
-title: "System::String::operator<-Methode"
+title: "System::String::operator< Methode"
 linktitle: "operator<"
 second_title: "Aspose.Font für C++"
-description: "System::String::operator<-Methode. Vergleicht Zeichenketten in C++ in Reihenfolge."
+description: "System::String::operator< Methode. Vergleicht Zeichenketten in C++ nach Reihenfolge."
 type: docs
-weight: 3000
+weight: 3100
 url: /de/cpp/system/string/operator_/
 ---
 ## String::operator< method
 
 
-Vergleicht Zeichenketten in ihrer Reihenfolge.
+Vergleicht die Reihenfolge von Strings.
 
 ```cpp
 bool System::String::operator<(const String &str) const
@@ -23,27 +23,26 @@ bool System::String::operator<(const String &str) const
 
 ### ReturnValue
 
-true, wenn dies als kleiner als str betrachtet wird, sonst false.
+wahr, wenn dies als kleiner als str betrachtet wird, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::String::operator>-Methode
+title: System::String::operator> Methode
 Linktitel: operator>
 second_title: Aspose.Font für C++
-description: 'System::String::operator>-Methode. Vergleicht Zeichenketten in C++ in Reihenfolge.'
+description: 'System::String::operator> Methode. Vergleicht Zeichenketten in C++ nach Reihenfolge.'
 type: docs
-weight: 3300
+weight: 3400
 url: /cpp/system/string/operator_/
 ---
 ## String::operator> method
 
 
-Vergleicht Zeichenketten in ihrer Reihenfolge.
+Vergleicht die Reihenfolge von Strings.
 
 ```cpp
 bool System::String::operator>(const String &str) const
@@ -56,11 +55,10 @@ bool System::String::operator>(const String &str) const
 
 ### ReturnValue
 
-true, wenn dies als größer als str betrachtet wird, sonst false.
+wahr, wenn dies als größer als str betrachtet wird, sonst falsch.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

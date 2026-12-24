@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::ToString Methode"
+title: "System::BoxedValue::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedValue::ToString Methode. Konvertiert den vom aktuellen Objekt dargestellten verpackten Wert in einen String in C++."
+description: "System::BoxedValue::ToString-Methode. Konvertiert den vom aktuellen Objekt dargestellten verpackten Wert in einen String in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/boxedvalue/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system/boxedvalue/tostring/
 ## BoxedValue::ToString method
 
 
-Konvertiert den von dem aktuellen Objekt dargestellten verpackten Wert in einen String.
+Konvertiert den von dem aktuellen Objekt dargestellten verpackten Wert in eine Zeichenkette.
 
 ```cpp
 String System::BoxedValue<T>::ToString() const override

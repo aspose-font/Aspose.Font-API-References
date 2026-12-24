@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::Insert Methode"
+title: "System::Collections::IList::Insert-Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IList::Insert-Methode. Fügt das Element in die Liste an dem angegebenen Index ein in C++."
+description: "System::Collections::IList::Insert-Methode. Fügt das Element an der angegebenen Position in die Liste in C++ ein."
 type: docs
 weight: 700
 url: /de/cpp/system.collections/ilist/insert/
@@ -19,7 +19,7 @@ virtual void System::Collections::IList::Insert(int index, SharedPtr<System::Obj
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Der Index, in den das Element eingefügt werden soll. |
+| Index | int | Der Index, an dem das Element eingefügt werden soll. |
 | Element | SharedPtr\<System::Object\> | Das einzufügende Element. |
 
 ## Siehe auch

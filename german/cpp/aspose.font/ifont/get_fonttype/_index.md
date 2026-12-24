@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontType Methode"
+title: "Aspose::Font::IFont::get_FontType-Methode"
 linktitle: "get_FontType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::get_FontType Methode. Ruft Schriftarttyp in C++ ab."
+description: "Aspose::Font::IFont::get_FontType-Methode. Gibt den Font-Typ in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font/ifont/get_fonttype/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/get_fonttype/
 ## IFont::get_FontType method
 
 
-Ruft [Font](../../font/) Typ ab.
+Gibt den [Font](../../font/)-Typ zurück.
 
 ```cpp
 virtual Aspose::Font::FontType Aspose::Font::IFont::get_FontType()=0

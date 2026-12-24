@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_NumGlyphs Methode"
+title: "Aspose::Font::IFont::get_NumGlyphs-Methode"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::get_NumGlyphs Methode. Ruft Anzahl der Glyphen in der Schriftart in C++ ab."
+description: "Aspose::Font::IFont::get_NumGlyphs-Methode. Gibt die Anzahl der Glyphen im Font in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/aspose.font/ifont/get_numglyphs/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/get_numglyphs/
 ## IFont::get_NumGlyphs method
 
 
-Ruft Anzahl der Glyphen in der [Font](../../font/) ab.
+Gibt die Anzahl der Glyphen im [Font](../../font/) zurück.
 
 ```cpp
 virtual int32_t Aspose::Font::IFont::get_NumGlyphs()=0

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderexceptionfallback/createfallbackbuffer/
 ## EncoderExceptionFallback::CreateFallbackBuffer method
 
 
-Erstellt den Rückfallpuffer.
+Erstellt einen Fallback-Puffer.
 
 ```cpp
 virtual EncoderFallbackBufferPtr System::Text::EncoderExceptionFallback::CreateFallbackBuffer() override
@@ -19,7 +19,7 @@ virtual EncoderFallbackBufferPtr System::Text::EncoderExceptionFallback::CreateF
 
 ### ReturnValue
 
-Neu erstelltes Fallback-Puffer-Objekt.
+Neu erstelltes Fallback-Pufferobjekt.
 
 ## Siehe auch
 

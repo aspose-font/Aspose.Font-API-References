@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::BoxValue Methode"
+title: "System::Collections::IListImplRefType::BoxValue-Methode"
 linktitle: "BoxValue"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListImplRefType::BoxValue Methode. Konvertiert Typreferenz in einen Objektwert in C++."
+description: "System::Collections::IListImplRefType::BoxValue-Methode. Konvertiert eine Typreferenz in einen Objektwert in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.collections/ilistimplreftype/boxvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ilistimplreftype/boxvalue/
 ## IListImplRefType::BoxValue method
 
 
-Konvertieren einer Typreferenz in einen Objektwert.
+Typreferenz in Objektwert umwandeln.
 
 ```cpp
 static System::SharedPtr<System::Object> System::Collections::IListImplRefType<T>::BoxValue(System::SharedPtr<T> value)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Write-Methode"
-linktitle: "Write"
+title: "System::IO::BinaryWriter::Write Methode"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryWriter::Write-Methode. Schreibt ein einzelnes Byte mit dem Wert 0, wenn der Wert ''true'' ist, und 1, wenn der Wert ''false'' ist, in den Ausgabestream in C++."
+description: "System::IO::BinaryWriter::Write Methode. Schreibt ein einzelnes Byte mit dem Wert 0, wenn der Wert ''true'' ist, und 1, wenn der Wert ''false'' ist, in den Ausgabestream in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.io/binarywriter/write/
@@ -29,7 +29,7 @@ virtual void System::IO::BinaryWriter::Write(bool value)
 ## BinaryWriter::Write(char16_t) method
 
 
-Schreibt den angegebenen 16‑Bit‑Wide‑Character‑Wert in den Ausgabestream.
+Schreibt den angegebenen 16-Bit-Breitzeichenwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(char16_t value)
@@ -48,7 +48,7 @@ virtual void System::IO::BinaryWriter::Write(char16_t value)
 ## BinaryWriter::Write(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Schreibt den angegebenen Teilbereich von UTF‑16‑Zeichen aus dem angegebenen Zeichenarray in den Ausgabestream.
+Schreibt den angegebenen Teilbereich von UTF-16-Zeichen aus dem angegebenen Zeichen-Array in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int index=0, int count=-1)
@@ -57,9 +57,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
-| Index | int | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Index | int | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**‑Array endet |
 
 ## Siehe auch
 
@@ -70,7 +70,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<char_t> &buffer, int
 ## BinaryWriter::Write(const ArrayPtr\<uint8_t\>\&, int, int) method
 
 
-Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte‑Array in den Ausgabestream.
+Schreibt den angegebenen Teilbereich von Bytes aus dem angegebenen Byte-Array in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, int index=0, int count=-1)
@@ -79,9 +79,9 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
-| Index | int | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int | Die Anzahl der Elemente im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält |
+| Index | int | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int | Die Anzahl der Elemente im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ virtual void System::IO::BinaryWriter::Write(const ArrayPtr<uint8_t> &buffer, in
 ## BinaryWriter::Write(const char_t *) method
 
 
-Schreibt einen Längen‑vorangestellten String in der aktuellen Kodierung in den Ausgabestream.
+Schreibt einen Längen-vorangestellten String in der aktuellen Kodierung in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const char_t *value)
@@ -111,7 +111,7 @@ virtual void System::IO::BinaryWriter::Write(const char_t *value)
 ## BinaryWriter::Write(const Decimal\&) method
 
 
-Schreibt die Byte-Darstellung des angegebenen [Decimal](../../../system/decimal/)-Werts in den Ausgabestream.
+Schreibt die Byte-Darstellung des angegebenen [Decimal](../../../system/decimal/) Werts in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const Decimal &value)
@@ -131,7 +131,7 @@ virtual void System::IO::BinaryWriter::Write(const Decimal &value)
 ## BinaryWriter::Write(const String\&) method
 
 
-Schreibt einen Längen‑vorangestellten String in der aktuellen Kodierung in den Ausgabestream.
+Schreibt einen Längen-vorangestellten String in der aktuellen Kodierung in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(const String &value)
@@ -189,7 +189,7 @@ virtual void System::IO::BinaryWriter::Write(float value)
 ## BinaryWriter::Write(int) method
 
 
-Schreibt den angegebenen 32‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen 32-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int value)
@@ -208,7 +208,7 @@ virtual void System::IO::BinaryWriter::Write(int value)
 ## BinaryWriter::Write(int16_t) method
 
 
-Schreibt den angegebenen 16‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen 16-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int16_t value)
@@ -227,7 +227,7 @@ virtual void System::IO::BinaryWriter::Write(int16_t value)
 ## BinaryWriter::Write(int64_t) method
 
 
-Schreibt den angegebenen 64‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen 64-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(int64_t value)
@@ -243,10 +243,29 @@ virtual void System::IO::BinaryWriter::Write(int64_t value)
 * Class [BinaryWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
+## BinaryWriter::Write(int8_t) method
+
+
+Schreibt den angegebenen vorzeichenbehafteten 8-Bit-Ganzzahlwert in den Ausgabestream.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| Wert | int8_t | Der zu schreibende Wert |
+
+## Siehe auch
+
+* Class [BinaryWriter](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
 ## BinaryWriter::Write(uint16_t) method
 
 
-Schreibt den angegebenen vorzeichenlosen 16‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen vorzeichenlosen 16-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint16_t value)
@@ -265,7 +284,7 @@ virtual void System::IO::BinaryWriter::Write(uint16_t value)
 ## BinaryWriter::Write(uint32_t) method
 
 
-Schreibt den angegebenen vorzeichenlosen 32‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen vorzeichenlosen 32-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint32_t value)
@@ -284,7 +303,7 @@ virtual void System::IO::BinaryWriter::Write(uint32_t value)
 ## BinaryWriter::Write(uint64_t) method
 
 
-Schreibt den angegebenen vorzeichenlosen 64‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen vorzeichenlosen 64-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint64_t value)
@@ -303,7 +322,7 @@ virtual void System::IO::BinaryWriter::Write(uint64_t value)
 ## BinaryWriter::Write(uint8_t) method
 
 
-Schreibt den angegebenen unsigned 8‑Bit‑Integer‑Wert in den Ausgabestream.
+Schreibt den angegebenen vorzeichenlosen 8-Bit-Ganzzahlwert in den Ausgabestream.
 
 ```cpp
 virtual void System::IO::BinaryWriter::Write(uint8_t value)

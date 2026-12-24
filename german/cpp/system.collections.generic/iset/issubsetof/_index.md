@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSubsetOf method"
+title: "System::Collections::Generic::ISet::IsSubsetOf-Methode"
 linktitle: "IsSubsetOf"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::IsSubsetOf method. Überprüft, ob die aktuelle Menge eine Teilmenge eines anderen Containers in C++ ist."
+description: "System::Collections::Generic::ISet::IsSubsetOf-Methode. Prüft, ob die aktuelle Menge eine Teilmenge eines anderen Containers in C++ ist."
 type: docs
 weight: 600
 url: /de/cpp/system.collections.generic/iset/issubsetof/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::IsSubsetOf(IEnumerablePtr ot
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | IEnumerablePtr | Superset, gegen das geprüft wird. |
+| anderes | IEnumerablePtr | Superset, gegen das geprüft werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn alle Elemente der aktuellen Menge in **other** vorhanden sind, sonst falsch.
+Wahr, wenn alle Elemente der aktuellen Menge in **other** vorhanden sind, andernfalls falsch.
 
 ## Siehe auch
 

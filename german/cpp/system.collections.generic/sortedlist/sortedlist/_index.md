@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::SortedList-Konstruktor"
+title: "System::Collections::Generic::SortedList::SortedList Konstruktor"
 linktitle: "SortedList"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::SortedList-Konstruktor. Erstellt eine leere Liste in C++."
+description: "System::Collections::Generic::SortedList::SortedList Konstruktor. Erstellt eine leere Liste in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/sortedlist/sortedlist/
@@ -33,7 +33,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const map_t &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Map | const map_t\& | Map, aus der Daten kopiert werden sollen. |
+| Map | const map_t\& | Map zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -74,7 +74,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const SharedP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../../dictionary/) zum Kopieren von Daten. |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | [Dictionary](../../dictionary/) zum Kopieren von Daten aus. |
 
 ## Siehe auch
 
@@ -95,7 +95,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(int capacity)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Kapazität | int | Anzahl der zu reservierenden Elemente. |
+| Kapazität | int | Anzahl der Elemente, die reserviert werden sollen. |
 
 ## Siehe auch
 

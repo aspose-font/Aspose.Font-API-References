@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_use/
 ## SoapDocumentMethodAttribute::get_Use method
 
 
-Gibt einen Wert zurück, der die Methode zur Nachrichtenkodierung bestimmt.
+Liefert einen Wert, der die Kodierungsmethode der Nachricht bestimmt.
 
 ```cpp
 Description::SoapBindingUse System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Use()

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::ContainsKey-Methode"
+title: "System::Collections::Generic::BaseDictionary::ContainsKey Methode"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::ContainsKey-Methode. Prüft, ob ein Schlüssel im Wörterbuch in C++ vorhanden ist."
+description: "System::Collections::Generic::BaseDictionary::ContainsKey Methode. Prüft, ob der Schlüssel im Wörterbuch in C++ vorhanden ist."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/basedictionary/containskey/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/containskey/
 ## BaseDictionary::ContainsKey method
 
 
-Prüft, ob ein Schlüssel im Wörterbuch vorhanden ist.
+Prüft, ob der Schlüssel im Wörterbuch vorhanden ist.
 
 ```cpp
 bool System::Collections::Generic::BaseDictionary<Map>::ContainsKey(const key_t &key) const override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::ContainsKey(const key_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | const key_t\& | Schlüssel zum Suchen. |
+| Schlüssel | const key_t\& | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 

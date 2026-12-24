@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashDictionary::operator[] Methode"
+title: "System::Collections::Generic::HashDictionary::operator[]-Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::HashDictionary::operator[] Methode. Stub der Zugriffs-Methode in C++."
+description: "System::Collections::Generic::HashDictionary::operator[]-Methode. Zugriffsmethoden-Platzhalter in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/hashdictionary/operator[]/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/hashdictionary/operator[]/
 ## HashDictionary::operator[] method
 
 
-Stub für Zugriffs-Methode.
+Stub für Zugriffsmethode.
 
 ```cpp
 T2 System::Collections::Generic::HashDictionary<T, T2>::operator[](const T &key) const
@@ -19,7 +19,7 @@ T2 System::Collections::Generic::HashDictionary<T, T2>::operator[](const T &key)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| key | const T\& | Schlüssel für [Dictionary](../../dictionary/); ignoriert. |
+| key | const T\& | [Dictionary](../../dictionary/) Schlüssel; ignoriert. |
 
 ### ReturnValue
 

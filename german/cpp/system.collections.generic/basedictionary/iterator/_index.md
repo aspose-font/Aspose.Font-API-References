@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::iterator typedef"
+title: "System::Collections::Generic::BaseDictionary::iterator-Typedef"
 linktitle: "Iterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::iterator typedef. Iterator‑Typ in C++."
+description: "System::Collections::Generic::BaseDictionary::iterator-Typedef. Iterator-Typ in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.collections.generic/basedictionary/iterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/iterator/
 ## iterator typedef
 
 
-Iteratortyp.
+Iterator-Typ.
 
 ```cpp
 typedef KVPairIterator<KVPair, Map> System::Collections::Generic::BaseDictionary< Map >::iterator

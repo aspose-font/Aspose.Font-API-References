@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IKVCollection<T>::idx_set(int index, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem das Element gesetzt wird. |
-| Wert | T | Wert, der dem angegebenen Element zugewiesen wird. |
+| index | int | [Index](../../../system/index/) zum Setzen des Elements an. |
+| Wert | T | Wert, der für das angegebene Element gesetzt werden soll. |
 
 ## Siehe auch
 

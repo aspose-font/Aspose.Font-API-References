@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/get_kind/
 ## DateTime::get_Kind method
 
 
-Gibt den Wert zurück, der angibt, ob das vom aktuellen Objekt dargestellte Datum und die Uhrzeit ein lokales oder UTC‑Datum und -Uhrzeit ist oder keines von beidem.
+Gibt den Wert zurück, der angibt, ob das vom aktuellen Objekt dargestellte Datum und die Uhrzeit lokal, UTC oder weder noch ist.
 
 ```cpp
 DateTimeKind System::DateTime::get_Kind() const

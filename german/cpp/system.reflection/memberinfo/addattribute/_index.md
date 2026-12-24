@@ -19,7 +19,7 @@ void System::Reflection::MemberInfo::AddAttribute(const ObjectPtr &attribute)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| attribute | const ObjectPtr\& | [Attribute](../../../system/attribute/) zum Hinzufügen zum aktuellen Member. |
+| attribute | const ObjectPtr\& | [Attribute](../../../system/attribute/) zum Hinzufügen zum aktuellen Mitglied. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetPathRoot Methode"
+title: "System::IO::Path::GetPathRoot-Methode"
 linktitle: "GetPathRoot"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetPathRoot Methode. Gibt das Stammverzeichnis des angegebenen Pfads in C++ zurück."
+description: "System::IO::Path::GetPathRoot-Methode. Gibt das Stammverzeichnis des angegebenen Pfads in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/path/getpathroot/

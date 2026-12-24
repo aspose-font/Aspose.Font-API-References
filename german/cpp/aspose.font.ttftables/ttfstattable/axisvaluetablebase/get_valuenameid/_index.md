@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId Methode"
 linktitle: "get_ValueNameId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId Methode. Ruft die Namens-ID für Einträge in der ''name''-Tabelle ab, die einen Anzeigestring für diesen Attributwert in C++ bereitstellen."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId Methode. Gibt die Namens‑ID für Einträge in der ''name''‑Tabelle zurück, die eine Anzeigekette für diesen Attributwert in C++ bereitstellt."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuenameid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_valuename
 ## AxisValueTableBase::get_ValueNameId method
 
 
-Gibt die Name‑ID für Einträge in der 'name'-Tabelle zurück, die eine Anzeigekette für diesen Attributwert bereitstellen.
+Liest die Namens‑ID für Einträge in der 'name'-Tabelle, die eine Anzeigekette für diesen Attributwert bereitstellen.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_ValueNameId() const

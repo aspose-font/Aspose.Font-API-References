@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::GetValueOrDefault-Methode"
+title: "System::Collections::Generic::BaseDictionary::GetValueOrDefault Methode"
 linktitle: "GetValueOrDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::GetValueOrDefault-Methode. Gibt den Wert zurück, wenn er gefunden wird; andernfalls Value() in C++."
+description: "System::Collections::Generic::BaseDictionary::GetValueOrDefault Methode. Gibt den Wert zurück, wenn er gefunden wird; andernfalls Value() in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.collections.generic/basedictionary/getvalueordefault/

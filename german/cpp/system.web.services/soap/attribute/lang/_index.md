@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/attribute/lang/
 ## Lang field
 
 
-Die Zeichenkettenrepräsentation des Attributnamens 'lang'.
+Die String-Darstellung des Attributnamens 'lang'.
 
 ```cpp
 static const String System::Web::Services::Soap::Attribute::Lang

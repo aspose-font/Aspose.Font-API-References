@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::FromOACurrency-Methode"
+title: "System::Decimal::FromOACurrency Methode"
 linktitle: "FromOACurrency"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::FromOACurrency-Methode. Konvertiert den angegebenen OLE-Währungswert in den entsprechenden Decimal-Wert. NICHT IMPLEMENTIERT in C++."
+description: "System::Decimal::FromOACurrency Methode. Konvertiert den angegebenen OLE-Währungswert in den entsprechenden Dezimalwert. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 3700
 url: /de/cpp/system/decimal/fromoacurrency/
@@ -18,7 +18,6 @@ static Decimal System::Decimal::FromOACurrency(int64_t currency)
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

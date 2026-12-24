@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::ToString-Methode. Analogie zur C# Object.ToString()-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String in C++."
+description: "System::TimeZoneInfo::ToString-Methode. Analog zur C# Object.ToString()-Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 3100
 url: /de/cpp/system/timezoneinfo/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/tostring/
 ## TimeZoneInfo::ToString method
 
 
-Analogie zur C# [Object.ToString()](../../object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
+Analog zur C# [Object.ToString()](../../object/tostring/)-Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::TimeZoneInfo::ToString() const override

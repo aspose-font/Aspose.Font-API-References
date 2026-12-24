@@ -23,7 +23,7 @@ static bool System::Char::IsLower(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein Kleinbuchstabe ist, sonst - false
+True, wenn das angegebene Zeichen ein Kleinbuchstabe ist, andernfalls - false
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ static bool System::Char::IsLower(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Kleinbuchstabe ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein Kleinbuchstabe ist, andernfalls - false
 
 ## Siehe auch
 
@@ -57,7 +57,7 @@ True, wenn das Zeichen am angegebenen Index ein Kleinbuchstabe ist, sonst - fals
 ## Char::IsLower(const String\&, int) method
 
 
-Bestimmt, ob das Zeichen am angegebenen Index im angegebenen String als Kleinbuchstabe klassifiziert ist.
+Bestimmt, ob das Zeichen am angegebenen Index in der angegebenen Zeichenkette als Kleinbuchstabe klassifiziert ist.
 
 ```cpp
 static bool System::Char::IsLower(const String &str, int idx)
@@ -71,7 +71,7 @@ static bool System::Char::IsLower(const String &str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Kleinbuchstabe ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein Kleinbuchstabe ist, andernfalls - false
 
 ## Siehe auch
 

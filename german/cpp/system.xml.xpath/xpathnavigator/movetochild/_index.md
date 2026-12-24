@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToChild Methode"
 linktitle: "MoveToChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToChild Methode. Verschiebt den XPathNavigator zum Kindknoten mit dem angegebenen lokalen Namen und dem Namespace‑URI in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToChild Methode. Verschiebt den XPathNavigator zum Kindknoten mit dem angegebenen lokalen Namen und Namespace‑URI in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetochild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetochild/
 ## XPathNavigator::MoveToChild(String, String) method
 
 
-Verschiebt den [XPathNavigator](../) zum Kindknoten mit dem angegebenen lokalen Namen und Namespace-URI.
+Verschiebt den [XPathNavigator](../) zum Kindknoten mit dem angegebenen lokalen Namen und Namespace‑URI.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, String namespaceURI)
@@ -20,7 +20,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | String | Der lokale Name des Kindknotens, zu dem verschoben werden soll. |
-| namespaceURI | String | Der Namespace-URI des Kindknotens, zu dem verschoben werden soll. |
+| namespaceURI | String | Der Namespace‑URI des Kindknotens, zu dem verschoben werden soll. |
 
 ### ReturnValue
 

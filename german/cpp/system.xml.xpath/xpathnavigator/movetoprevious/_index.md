@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToPrevious-Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveToPrevious Methode"
 linktitle: "MoveToPrevious"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToPrevious-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator zum vorherigen Geschwisterknoten des aktuellen Knotens in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToPrevious Methode. Wenn in einer abgeleiteten Klasse überschrieben, bewegt sie den XPathNavigator zum vorherigen Geschwisterknoten des aktuellen Knotens in C++."
 type: docs
 weight: 6400
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
 ## XPathNavigator::MoveToPrevious method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den [XPathNavigator](../) zum vorherigen Geschwisterknoten des aktuellen Knotens.
+Wenn in einer abgeleiteten Klasse überschrieben, bewegt sie den [XPathNavigator](../) zum vorherigen Geschwisterknoten des aktuellen Knotens.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToPrevious()=0

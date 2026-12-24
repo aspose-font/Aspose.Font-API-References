@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::FromSeconds Methode"
+title: "System::TimeSpan::FromSeconds-Methode"
 linktitle: "FromSeconds"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::FromSeconds Methode. Gibt ein neues TimeSpan‑Objekt zurück, das das angegebene Intervall in C++ darstellt."
+description: "System::TimeSpan::FromSeconds-Methode. Gibt ein neues TimeSpan-Objekt zurück, das das angegebene Intervall in C++ darstellt."
 type: docs
 weight: 4000
 url: /de/cpp/system/timespan/fromseconds/
@@ -27,7 +27,6 @@ Ein neues [TimeSpan](../)-Objekt, das das angegebene Intervall darstellt.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

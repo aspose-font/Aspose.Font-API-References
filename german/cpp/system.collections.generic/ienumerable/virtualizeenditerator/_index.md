@@ -4,13 +4,13 @@ linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::IEnumerable::virtualizeEndIterator Methode. Gibt die Implementierung des End-Iterators für den aktuellen Container in C++ zurück."
 type: docs
-weight: 3500
+weight: 4300
 url: /de/cpp/system.collections.generic/ienumerable/virtualizeenditerator/
 ---
 ## IEnumerable::virtualizeEndIterator method
 
 
-Liefert die Implementierung des end‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end-Iterators für den aktuellen Container zurück.
 
 ```cpp
 virtual virtualized_iterator * System::Collections::Generic::IEnumerable<T>::virtualizeEndIterator()

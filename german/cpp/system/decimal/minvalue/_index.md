@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::MinValue-Feld"
+title: "System::Decimal::MinValue Feld"
 linktitle: "MinValue"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::MinValue-Feld. Stellt die kleinste Zahl dar, die von der Decimal-Klasse in C++ dargestellt werden kann."
+description: "System::Decimal::MinValue Feld. Stellt die kleinste Zahl dar, die von der Decimal‑Klasse in C++ dargestellt werden kann."
 type: docs
 weight: 6200
 url: /de/cpp/system/decimal/minvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/minvalue/
 ## MinValue field
 
 
-Stellt die kleinste Zahl dar, die von der [Decimal](../)-Klasse dargestellt werden kann.
+Stellt die kleinste Zahl dar, die von der [Decimal](../)‑Klasse dargestellt werden kann.
 
 ```cpp
 static const Decimal System::Decimal::MinValue

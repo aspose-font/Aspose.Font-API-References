@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::GetTypes Methode"
 linktitle: "GetTypes"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::GetTypes Methode. Erhält die von der Assembly deklarierten Typen in C++."
+description: "System::Reflection::Assembly::GetTypes Methode. Gibt die von der Assembly deklarierten Typen in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.reflection/assembly/gettypes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assembly/gettypes/
 ## Assembly::GetTypes method
 
 
-Liefert die von der Assembly deklarierten Typen.
+Gibt die von der Assembly deklarierten Typen zurück.
 
 ```cpp
 virtual ArrayPtr<System::TypeInfo> System::Reflection::Assembly::GetTypes() const

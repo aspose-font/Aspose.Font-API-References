@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::MoveTo::get_X Methode"
+title: "Aspose::Font::RenderingPath::MoveTo::get_X-Methode"
 linktitle: "get_X"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::MoveTo::get_X Methode. Gibt die Koordinate x in C++ zurück."
+description: "Aspose::Font::RenderingPath::MoveTo::get_X-Methode. Liefert die x-Koordinate in C++."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.renderingpath/moveto/get_x/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/moveto/get_x/
 ## MoveTo::get_X method
 
 
-Liest Koordinate x.
+Liefert die Koordinate x.
 
 ```cpp
 double Aspose::Font::RenderingPath::MoveTo::get_X() const

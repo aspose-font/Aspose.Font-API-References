@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Queue::Queue Konstruktor"
-linktitle: "Warteschlange"
+linktitle: "Queue"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Queue::Queue Konstruktor. Erstellt eine leere Warteschlange in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/queue/queue/
 ## Queue::Queue() constructor
 
 
-Erstellt eine leere Warteschlange.
+Konstruiert eine leere Warteschlange.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue()
@@ -33,7 +33,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Elemente | const SharedPtr\<IEnumerable\<T\>\>\& | Container zum Kopieren von Daten. |
+| Elemente | const SharedPtr\<IEnumerable\<T\>\>\& | Container, aus dem Daten kopiert werden. |
 
 ## Siehe auch
 
@@ -45,7 +45,7 @@ System::Collections::Generic::Queue<T>::Queue(const SharedPtr<IEnumerable<T>> &i
 ## Queue::Queue(int) constructor
 
 
-Erstellt eine leere Warteschlange.
+Konstruiert eine leere Warteschlange.
 
 ```cpp
 System::Collections::Generic::Queue<T>::Queue(int capacity)
@@ -54,7 +54,7 @@ System::Collections::Generic::Queue<T>::Queue(int capacity)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Kapazität | int | Anzahl der zu reservierenden Elemente. |
+| Kapazität | int | Anzahl der Elemente, die reserviert werden sollen. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_CreationTimeUtc Methode"
 linktitle: "set_CreationTimeUtc"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::set_CreationTimeUtc Methode. Setzt die Erstellungszeit der vom aktuellen Objekt dargestellten Entität als UTC-Zeit in C++."
+description: "System::IO::FileSystemInfo::set_CreationTimeUtc Methode. Legt die Erstellungszeit des durch das aktuelle Objekt dargestellten Elements als UTC-Zeit in C++ fest."
 type: docs
 weight: 1700
 url: /de/cpp/system.io/filesysteminfo/set_creationtimeutc/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/set_creationtimeutc/
 ## FileSystemInfo::set_CreationTimeUtc method
 
 
-Setzt die Erstellungszeit der Entität, die vom aktuellen Objekt repräsentiert wird, als UTC-Zeit.
+Setzt die Erstellungszeit des vom aktuellen Objekt dargestellten Elements als UTC‑Zeit.
 
 ```cpp
 void System::IO::FileSystemInfo::set_CreationTimeUtc(DateTime value)
@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_CreationTimeUtc(DateTime value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit darstellt |
+| value | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit repräsentiert |
 
 ## Siehe auch
 

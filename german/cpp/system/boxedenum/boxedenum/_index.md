@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedEnum::BoxedEnum Konstruktor"
+title: "Konstruktor System::BoxedEnum::BoxedEnum"
 linktitle: "BoxedEnum"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedEnum::BoxedEnum Konstruktor. Erstellt eine Instanz, die den angegebenen Aufzählungswert in C++ darstellt."
+description: "Konstruktor System::BoxedEnum::BoxedEnum. Erstellt eine Instanz, die den angegebenen Aufzählungswert in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/boxedenum/boxedenum/
@@ -10,7 +10,7 @@ url: /de/cpp/system/boxedenum/boxedenum/
 ## BoxedEnum::BoxedEnum constructor
 
 
-Erzeugt eine Instanz, die den angegebenen Enumerationswert darstellt.
+Konstruiert eine Instanz, die den angegebenen Enumerationswert darstellt.
 
 ```cpp
 System::BoxedEnum<E, UT>::BoxedEnum(E e)

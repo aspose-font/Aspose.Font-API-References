@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Read Methode"
-linktitle: "Read"
+title: "System::IO::StringReader::Read-Methode"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StringReader::Read Methode. Liest ein einzelnes Zeichen aus dem Stream in C++."
+description: "System::IO::StringReader::Read-Methode. Liest ein einzelnes Zeichen aus dem Stream in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/stringreader/read/
@@ -19,7 +19,7 @@ virtual int System::IO::StringReader::Read() override
 
 ### ReturnValue
 
-Ein gelesenes Zeichen oder -1, wenn kein Zeichen gelesen wurde
+Ein gelesenes Zeichen oder -1, wenn kein Zeichen gelesen wurde.
 
 ## Siehe auch
 
@@ -38,9 +38,9 @@ virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | Das Zeichenarray, in das die aus dem Stream gelesenen Zeichen geschrieben werden sollen |
+| Puffer | ArrayPtr\<char_t\> | Das Zeichenarray, in das die aus dem Stream gelesenen Zeichen geschrieben werden sollen |
 | Index | int | Ein 0‑basierter Index in **buffer**, an dem das Schreiben beginnen soll |
-| count | int | Die Anzahl der Zeichen, die aus dem Strom gelesen werden sollen |
+| Anzahl | int | Die Anzahl der Zeichen, die aus dem Stream gelesen werden sollen |
 
 ### ReturnValue
 

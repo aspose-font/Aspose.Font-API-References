@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding Methode"
 linktitle: "set_Binding"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding Methode. Legt die Bindung fest, für die eine XML-Webservice-Methode eine Operation in C++ implementiert."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding method. Legt die Bindung fest, für die eine XML-Webservice-Methode eine Operation in C++ implementiert."
 type: docs
 weight: 1200
 url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_binding/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_bindi
 ## SoapDocumentMethodAttribute::set_Binding method
 
 
-Legt die Bindung fest, für die eine XML-Webdienst-Methode eine Operation implementiert.
+Setzt die Bindung, für die eine XML-Webservice-Methode eine Operation implementiert.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding(String value)

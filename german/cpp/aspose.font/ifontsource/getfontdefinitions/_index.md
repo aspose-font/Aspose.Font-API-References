@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontsource/getfontdefinitions/
 ## IFontSource::GetFontDefinitions method
 
 
-Gibt das Font-Definitions-Array der [Font](../../font/)-Quelle zurück.
+Gibt das Font-Definitions-Array der [Font](../../font/) Quelle zurück.
 
 ```cpp
 virtual System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::IFontSource::GetFontDefinitions()=0

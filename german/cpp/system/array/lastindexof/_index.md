@@ -1,16 +1,16 @@
 ---
-title: "System::Array::LastIndexOf method"
+title: "System::Array::LastIndexOf Methode"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Array::LastIndexOf method. Bestimmt den Index des letzten Vorkommens des angegebenen Elements in einem Bereich von Elementen des Arrays, der durch den Startindex und die Anzahl der Elemente im Bereich in C++ festgelegt ist."
+description: "System::Array::LastIndexOf Methode. Bestimmt den Index des letzten Vorkommens des angegebenen Elements in einem Bereich von Elementen des Arrays, der durch den Startindex und die Anzahl der Elemente im Bereich in C++ festgelegt ist."
 type: docs
-weight: 5500
+weight: 5700
 url: /de/cpp/system/array/lastindexof/
 ---
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Bestimmt den Index des letzten Vorkommens des angegebenen Elements in einem Bereich von Elementen des Arrays, der durch den Startindex und die Anzahl der Elemente im Bereich festgelegt ist.
+Bestimmt den Index des letzten Vorkommens des angegebenen Elements in einem durch den Startindex und die Anzahl der Elemente im Bereich definierten Teilbereich des Arrays.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -24,14 +24,14 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) in dem das angegebene Element gesucht wird |
-| Wert | const ValueType\& | Elementindex, dessen Wert ermittelt werden soll |
-| startIndex | int | Index, an dem die Suche gestartet wird |
-| count | int | Anzahl der Elemente des zu durchsuchenden Bereichs |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) zum Durchsuchen des angegebenen Elements in |
+| Wert | const ValueType\& | Item-Index, dessen ermittelt werden soll |
+| startIndex | int | [Index](../../index/) bei dem die Suche gestartet wird |
+| Anzahl | int | Anzahl der Elemente des zu durchsuchenden Bereichs |
 
 ### ReturnValue
 
-Index des letzten Vorkommens des angegebenen Elements, falls das Element gefunden wird, sonst -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Siehe auch
 
@@ -57,12 +57,12 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) in dem das angegebene Element gesucht wird |
-| Wert | const ValueType\& | Elementindex, dessen Wert ermittelt werden soll |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) zum Durchsuchen des angegebenen Elements in |
+| Wert | const ValueType\& | Item-Index, dessen ermittelt werden soll |
 
 ### ReturnValue
 
-Index des letzten Vorkommens des angegebenen Elements, falls das Element gefunden wird, sonst -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Siehe auch
 
@@ -74,7 +74,7 @@ Index des letzten Vorkommens des angegebenen Elements, falls das Element gefunde
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int) method
 
 
-Bestimmt den Index des letzten Vorkommens des angegebenen Elements im Array, beginnend beim angegebenen Index.
+Bestimmt den Index des letzten Vorkommens des angegebenen Elements im Array, beginnend ab dem angegebenen Index.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &items, const ValueType &value, int startIndex)
@@ -88,13 +88,13 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) in dem das angegebene Element gesucht wird |
-| Wert | const ValueType\& | Elementindex, dessen Wert ermittelt werden soll |
-| startIndex | int | Index, an dem die Suche gestartet wird |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) zum Durchsuchen des angegebenen Elements in |
+| Wert | const ValueType\& | Item-Index, dessen ermittelt werden soll |
+| startIndex | int | [Index](../../index/) bei dem die Suche gestartet wird |
 
 ### ReturnValue
 
-Index des letzten Vorkommens des angegebenen Elements, falls das Element gefunden wird, sonst -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Siehe auch
 
